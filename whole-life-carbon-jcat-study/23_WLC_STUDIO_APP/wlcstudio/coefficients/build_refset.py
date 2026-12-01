@@ -43,7 +43,7 @@ SRC = HERE / "source"
 APP_BASE = HERE.parents[2] / "12_APP_BASE"
 OUT = HERE / "refset_public.json"
 SOURCE_COMMIT = "0c989ab"
-NAME, VERSION = "wlc-coefficient-set-100", "2026-12-01.2"
+NAME, VERSION = "wlc-coefficient-set-100", "2026-12-01.3"
 GASES = ["CO2", "CH4", "N2O", "SF6"]
 REGION_SENSITIVE = ("en_electricity_grid_jp", "en_district_heat", "en_grid_future_path", "wt_", "wa_", "eeio_", "eui_per_m2",
                     "price_index")                              # tools/build_factor_db.py of the study
