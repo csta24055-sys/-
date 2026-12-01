@@ -25,6 +25,7 @@ from wlcstudio import bridge, fields as FL  # noqa: E402
 from wlcstudio.project import ProjectError  # noqa: E402
 from wlcstudio.provenance import Uncertainty, Value  # noqa: E402
 from wlcstudio.server import ApiError, App, AppWorker, make_handler  # noqa: E402
+from wlcstudio.engine import FICTIONAL_REFSET  # noqa: E402  (calculation-mechanics tests use the fictional fixture)
 
 REFSET = json.loads((HERE.parent / "12_APP_BASE" / "samples" / "refset_fictional.json").read_text(encoding="utf-8"))
 
@@ -98,7 +99,7 @@ class SixteenthRoundBridgeTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.td = tempfile.TemporaryDirectory()
-        cls.app = App(cls.td.name)
+        cls.app = App(cls.td.name, refset_path=FICTIONAL_REFSET)
         cls.E = cls.app.engine
 
     @classmethod

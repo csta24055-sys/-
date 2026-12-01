@@ -30,7 +30,10 @@ from lcaapp import store as _store  # noqa: E402
 
 from .five_family import app_engine as _ff  # noqa: E402
 
-FICTIONAL_REFSET = APP_BASE / "samples" / "refset_fictional.json"
+FICTIONAL_REFSET = APP_BASE / "samples" / "refset_fictional.json"     # tests and research tools only, never production
+# production reference set: the study's coefficient database (rights class 1 rows only), built by
+# wlcstudio/coefficients/build_refset.py from the correspondence table mapping.csv
+PUBLIC_REFSET = Path(__file__).resolve().parent / "coefficients" / "refset_public.json"
 
 
 class Engine:
@@ -41,7 +44,7 @@ class Engine:
         self.store.db.execute("PRAGMA secure_delete = ON")       # deleted rows are overwritten, not left in free pages
         self.svc = _ff.FiveFamilyService(self.store, _binding.default())
         self.lock = threading.Lock()
-        self.refset_path = Path(refset_path) if refset_path else FICTIONAL_REFSET
+        self.refset_path = Path(refset_path) if refset_path else PUBLIC_REFSET
         self.set_id, self.refset = self._ensure_refset()
 
     def _ensure_refset(self) -> tuple[int, dict]:
@@ -50,6 +53,8 @@ class Engine:
         if sid is None:
             sid = self.svc.register_refset(ref)["reference_set_id"]
         full = self.store.get_refset(sid)
+        if "wlcstudio_profile" in ref:        # the store keeps the data only; the correspondence table comes with the file
+            full["wlcstudio_profile"] = ref["wlcstudio_profile"]
         return sid, full
 
     def refset_dict(self) -> dict:

@@ -48,7 +48,8 @@ PUBLIC_REFUSED_MSG = ("公開デモでは資料の読み込みと住所の調査
 USER_STATES = ("confirmed", "assumption", "not_applicable", "not_obtained", "not_computable")
 NA_CONTEXT = tuple(f for f, F_ in FL.FIELDS.items() if F_.get("na_context"))   # 適用外 only where the value cannot act
 DISCLAIMER = ("WLC Studio は研究用の試作です。計算の核は独立に作った概念モデル（70 評価単位）で、J-CAT の複製・認定品・互換品ではありません。"
-              "いま登録されている原単位は架空（研究用）なので、表示される排出量は実在の建物の値ではありません。")
+              "原単位は研究の係数データベースのうち公開アプリに組み込める値（権利区分 1）だけで、多くは海外の値を日本の代用にしたものです。"
+              "参照セットに無い原単位は 0 にせず未算定として扱います。実在の建物での算定精度は検証していません。")
 PRIVACY = ("入力・資料・住所はこの端末の中（var/）にだけ保存します。住所は検索のときだけ国土地理院に、座標は市区町村を調べるときだけ国土地理院に送り、"
            "端末のキャッシュには残しません（PLATEAU・統計のファイルは cache/ に残ります）。資料の原本は、起動時に残すと決めたときだけ保存します。"
            "プロジェクトを削除すると、その入力・候補・資料の記録と、計算用に変換した入力・計算の記録も消えます（削除した部分は上書きされます）。")
@@ -75,11 +76,13 @@ class ApiError(Exception):
 class App:
     """The API without sockets (used by the HTTP handler and by the tests)."""
 
-    def __init__(self, var: str | Path, keep_uploads: bool = False):
+    def __init__(self, var: str | Path, keep_uploads: bool = False, refset_path: str | Path | None = None):
+        # refset_path: None = the production set (engine.PUBLIC_REFSET, class-1 coefficients of the study). The fictional
+        # set is passed only by the tests of the calculation mechanics; the server entry point never passes it.
         var = Path(var)
         var.mkdir(parents=True, exist_ok=True)
         self.projects = Projects(var / "projects.sqlite3", upload_dir=var / "uploads", keep_uploads=keep_uploads)
-        self.engine = Engine(var / "engine.sqlite3")
+        self.engine = Engine(var / "engine.sqlite3", refset_path=refset_path)
         self.refset = self.engine.refset_dict()
 
     def close(self):
@@ -635,7 +638,14 @@ def _factor_note(refset: dict) -> str:
     if refset.get("data_kind") == "fictional":
         return ("原単位は架空の研究用セット（%s / %s）。計算の流れを確かめるためのもので、表示される排出量は実在の建物の排出量ではない。"
                 "実在の建物の評価には、権利を確認した実際の原単位セットの登録が要る。" % (refset["name"], refset["version"]))
-    return "原単位セット %s / %s（利用許諾の記録あり）。" % (refset["name"], refset["version"])
+    counts: dict = {}
+    for rec in (refset.get("data") or {}).get("factors", {}).values():
+        k = rec.get("data_class") or "区分の記録なし"
+        counts[k] = counts.get(k, 0) + 1
+    detail = "、".join("%s %d" % kv for kv in sorted(counts.items()))
+    return ("原単位セット %s / %s（研究の係数データベースのうち、公開アプリに組み込める権利区分 1 の値だけ。%s）。"
+            "海外の値は日本の代用で、参照セットに無い原単位は 0 にせず未算定として表示する。"
+            % (refset["name"], refset["version"], detail))
 
 
 # engine unit -> stage it counts in (specs/system.py COMP and its feeders) and the screen fields that usually complete it
@@ -848,19 +858,19 @@ CSP = ("default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inlin
 class AppWorker:
     """Runs the App in one dedicated thread; HTTP threads hand it (method, path, body) and wait for the answer."""
 
-    def __init__(self, var, keep_uploads: bool = False):
+    def __init__(self, var, keep_uploads: bool = False, refset_path=None):
         self.q: queue.Queue = queue.Queue()
         self.ready = threading.Event()
         self.error = None
-        self.t = threading.Thread(target=self._run, args=(var, keep_uploads), name="wlcstudio-app", daemon=True)
+        self.t = threading.Thread(target=self._run, args=(var, keep_uploads, refset_path), name="wlcstudio-app", daemon=True)
         self.t.start()
         self.ready.wait()
         if self.error:
             raise self.error
 
-    def _run(self, var, keep_uploads):
+    def _run(self, var, keep_uploads, refset_path=None):
         try:
-            self.app = App(var, keep_uploads=keep_uploads)
+            self.app = App(var, keep_uploads=keep_uploads, refset_path=refset_path)
         except BaseException as e:            # reported to the caller of __init__
             self.error = e
             self.ready.set()

@@ -24,6 +24,7 @@ from wlcstudio.project import ProjectError, Projects  # noqa: E402
 from wlcstudio.provenance import ProvenanceError, Uncertainty, Value, best, conflicts  # noqa: E402
 from wlcstudio.server import ApiError, App, make_handler  # noqa: E402
 from wlcstudio import server as server_mod  # noqa: E402
+from wlcstudio.engine import FICTIONAL_REFSET  # noqa: E402  (calculation-mechanics tests use the fictional fixture)
 
 REFSET = json.loads((HERE.parent / "12_APP_BASE" / "samples" / "refset_fictional.json").read_text(encoding="utf-8"))
 
@@ -246,7 +247,7 @@ class EngineTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.td = tempfile.TemporaryDirectory()
-        cls.E = Engine(Path(cls.td.name) / "e.sqlite3")
+        cls.E = Engine(Path(cls.td.name) / "e.sqlite3", refset_path=FICTIONAL_REFSET)
         cls.ref = cls.E.refset_dict()
 
     @classmethod
@@ -454,7 +455,7 @@ class ServerTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.td = tempfile.TemporaryDirectory()
-        cls.app = App(cls.td.name)
+        cls.app = App(cls.td.name, refset_path=FICTIONAL_REFSET)
 
     @classmethod
     def tearDownClass(cls):
@@ -544,7 +545,7 @@ class ReviewFixTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.td = tempfile.TemporaryDirectory()
-        cls.app = App(cls.td.name)
+        cls.app = App(cls.td.name, refset_path=FICTIONAL_REFSET)
         cls.E = cls.app.engine
 
     @classmethod

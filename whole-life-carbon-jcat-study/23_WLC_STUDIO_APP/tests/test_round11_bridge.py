@@ -22,6 +22,7 @@ sys.path.insert(0, str(HERE))
 from wlcstudio import bridge, fields as FL  # noqa: E402
 from wlcstudio.provenance import Uncertainty, Value  # noqa: E402
 from wlcstudio.server import App  # noqa: E402
+from wlcstudio.engine import FICTIONAL_REFSET  # noqa: E402  (calculation-mechanics tests use the fictional fixture)
 
 REFSET = json.loads((HERE.parent / "12_APP_BASE" / "samples" / "refset_fictional.json").read_text(encoding="utf-8"))
 MASS = ("m_rebar", "m_steel", "m_aluminium", "m_plastic", "m_mortar")
@@ -113,7 +114,7 @@ class EleventhRoundBridgeTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.td = tempfile.TemporaryDirectory()
-        cls.app = App(cls.td.name)
+        cls.app = App(cls.td.name, refset_path=FICTIONAL_REFSET)
         cls.E = cls.app.engine
 
     @classmethod

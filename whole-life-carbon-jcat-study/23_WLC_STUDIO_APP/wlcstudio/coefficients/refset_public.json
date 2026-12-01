@@ -1,0 +1,2091 @@
+{
+ "format": "lca-refset/1",
+ "name": "wlc-coefficient-db-public",
+ "version": "2026-12-01.1",
+ "data_kind": "licensed",
+ "licence_status": "PERMITTED_PUBLIC",
+ "source_note": "LCA 研究の係数データベース（wlc_essential_structure/09_coefficients/factor_db_public.csv、コミット 0c989ab、SHA-256 6c42f3dcad70f5a4）から、権利区分 1（公開アプリへの組み込み可）の行だけを対応表 mapping.csv で接続した。値の再推定はしていない（換算は単位の定義と DB の定義値の密度だけ）。区分 2〜5 と架空の係数は入れていない。内訳：実データ 7、実データ（海外の代用） 50。GWP は AR5（算定・報告・公表制度）。",
+ "wlcstudio_profile": {
+  "material": {
+   "CONCRETE": {
+    "kg": "F-MATKG-CONCRETE-01",
+    "m3": "F-MAT-CONCRETE-01"
+   },
+   "REBAR": {
+    "kg": "F-MATKG-REBAR-01"
+   },
+   "STRUCTURAL_STEEL": {
+    "kg": "F-MATKG-STRUCTURAL_STEEL-01"
+   },
+   "TIMBER": {
+    "kg": "F-MATKG-TIMBER-01"
+   },
+   "GLASS": {
+    "kg": "F-MATKG-GLASS-01"
+   },
+   "ALUMINIUM": {
+    "kg": "F-MATKG-ALUMINIUM-01"
+   },
+   "MASONRY": {
+    "kg": "F-MATKG-MASONRY-01"
+   },
+   "MEMBRANE": {
+    "kg": "F-MATKG-MEMBRANE-01"
+   },
+   "INSULATION": {
+    "kg": "F-MATKG-INSULATION-01"
+   },
+   "BOARD": {
+    "kg": "F-MATKG-BOARD-01"
+   },
+   "PLASTIC": {
+    "kg": "F-MATKG-PLASTIC-01"
+   }
+  },
+  "delivery": {
+   "CONCRETE": "F-DEL-CONCRETE",
+   "REBAR": "F-DEL-REBAR",
+   "STRUCTURAL_STEEL": "F-DEL-STRUCTURAL_STEEL",
+   "TIMBER": "F-DEL-TIMBER",
+   "GLASS": "F-DEL-GLASS",
+   "ALUMINIUM": "F-DEL-ALUMINIUM",
+   "INSULATION": "F-DEL-INSULATION",
+   "BOARD": "F-DEL-BOARD"
+  },
+  "install": {},
+  "eol": {
+   "CONCRETE": {
+    "RECYCLE": "F-EOL-CONCRETE-RECYCLE",
+    "LANDFILL": "F-EOL-CONCRETE-LANDFILL"
+   },
+   "MASONRY": {
+    "RECYCLE": "F-EOL-MASONRY-RECYCLE",
+    "LANDFILL": "F-EOL-MASONRY-LANDFILL"
+   },
+   "REBAR": {
+    "RECYCLE": "F-EOL-REBAR-RECYCLE",
+    "LANDFILL": "F-EOL-REBAR-LANDFILL"
+   },
+   "STRUCTURAL_STEEL": {
+    "RECYCLE": "F-EOL-STRUCTURAL_STEEL-RECYCLE",
+    "LANDFILL": "F-EOL-STRUCTURAL_STEEL-LANDFILL"
+   },
+   "ALUMINIUM": {
+    "RECYCLE": "F-EOL-ALUMINIUM-RECYCLE",
+    "LANDFILL": "F-EOL-ALUMINIUM-LANDFILL"
+   },
+   "TIMBER": {
+    "RECYCLE": "F-EOL-TIMBER-RECYCLE",
+    "PROCESSING": "F-EOL-TIMBER-PROCESSING",
+    "LANDFILL": "F-EOL-TIMBER-LANDFILL"
+   },
+   "GLASS": {
+    "RECYCLE": "F-EOL-GLASS-RECYCLE",
+    "LANDFILL": "F-EOL-GLASS-LANDFILL"
+   },
+   "INSULATION": {
+    "RECYCLE": "F-EOL-INSULATION-RECYCLE",
+    "LANDFILL": "F-EOL-INSULATION-LANDFILL"
+   },
+   "BOARD": {
+    "RECYCLE": "F-EOL-BOARD-RECYCLE",
+    "LANDFILL": "F-EOL-BOARD-LANDFILL"
+   },
+   "PLASTIC": {
+    "RECYCLE": "F-EOL-PLASTIC-RECYCLE",
+    "PROCESSING": "F-EOL-PLASTIC-PROCESSING",
+    "LANDFILL": "F-EOL-PLASTIC-LANDFILL"
+   },
+   "MEMBRANE": {
+    "RECYCLE": "F-EOL-MEMBRANE-RECYCLE",
+    "PROCESSING": "F-EOL-MEMBRANE-PROCESSING",
+    "LANDFILL": "F-EOL-MEMBRANE-LANDFILL"
+   }
+  },
+  "transport": {
+   "TRUCK_SMALL": "F-TR-TRUCK_SMALL",
+   "TRUCK_LARGE": "F-TR-TRUCK_LARGE",
+   "RAIL": "F-TR-RAIL",
+   "SHIP": "F-TR-SHIP"
+  },
+  "haul": "F-HAUL-1",
+  "fuel": {
+   "DIESEL": "F-SITE-DIESEL"
+  },
+  "op": {
+   "gas": "F-OP-GAS",
+   "oil": "F-OP-OIL",
+   "district_heat": "F-OP-DHEAT"
+  },
+  "water": {
+   "water": "F-WATER",
+   "sewage": "F-SEWAGE",
+   "municipal_waste": "F-MSW"
+  },
+  "equipment": {}
+ },
+ "data": {
+  "gases": [
+   "CO2",
+   "CH4",
+   "N2O",
+   "SF6"
+  ],
+  "gwp": {
+   "CO2": 1.0,
+   "CH4": 28.0,
+   "N2O": 265.0,
+   "SF6": 23500.0
+  },
+  "unit_conversions": [
+   {
+    "from_unit": "t",
+    "to_unit": "kg",
+    "factor": 1000.0,
+    "basis": "DEFINITION: 1 t = 1000 kg"
+   },
+   {
+    "from_unit": "kg",
+    "to_unit": "t",
+    "factor": 0.001,
+    "basis": "DEFINITION: 1 t = 1000 kg"
+   },
+   {
+    "from_unit": "g",
+    "to_unit": "kg",
+    "factor": 0.001,
+    "basis": "DEFINITION: 1 kg = 1000 g"
+   },
+   {
+    "from_unit": "kg",
+    "to_unit": "g",
+    "factor": 1000.0,
+    "basis": "DEFINITION: 1 kg = 1000 g"
+   },
+   {
+    "from_unit": "kL",
+    "to_unit": "L",
+    "factor": 1000.0,
+    "basis": "DEFINITION: 1 kL = 1000 L"
+   },
+   {
+    "from_unit": "L",
+    "to_unit": "kL",
+    "factor": 0.001,
+    "basis": "DEFINITION: 1 kL = 1000 L"
+   },
+   {
+    "from_unit": "m3",
+    "to_unit": "L",
+    "factor": 1000.0,
+    "basis": "DEFINITION: 1 m3 = 1000 L"
+   },
+   {
+    "from_unit": "L",
+    "to_unit": "m3",
+    "factor": 0.001,
+    "basis": "DEFINITION: 1 m3 = 1000 L"
+   },
+   {
+    "from_unit": "MWh",
+    "to_unit": "kWh",
+    "factor": 1000.0,
+    "basis": "DEFINITION: 1 MWh = 1000 kWh"
+   },
+   {
+    "from_unit": "kWh",
+    "to_unit": "MWh",
+    "factor": 0.001,
+    "basis": "DEFINITION: 1 MWh = 1000 kWh"
+   },
+   {
+    "from_unit": "kWh",
+    "to_unit": "MJ",
+    "factor": 3.6,
+    "basis": "DEFINITION: 1 kWh = 3.6 MJ"
+   },
+   {
+    "from_unit": "MJ",
+    "to_unit": "kWh",
+    "factor": 0.2777777777777778,
+    "basis": "DEFINITION: 1 kWh = 3.6 MJ"
+   },
+   {
+    "from_unit": "GJ",
+    "to_unit": "MJ",
+    "factor": 1000.0,
+    "basis": "DEFINITION: 1 GJ = 1000 MJ"
+   },
+   {
+    "from_unit": "MJ",
+    "to_unit": "GJ",
+    "factor": 0.001,
+    "basis": "DEFINITION: 1 GJ = 1000 MJ"
+   },
+   {
+    "from_unit": "km",
+    "to_unit": "m",
+    "factor": 1000.0,
+    "basis": "DEFINITION: 1 km = 1000 m"
+   },
+   {
+    "from_unit": "m",
+    "to_unit": "km",
+    "factor": 0.001,
+    "basis": "DEFINITION: 1 km = 1000 m"
+   },
+   {
+    "from_unit": "year",
+    "to_unit": "month",
+    "factor": 12.0,
+    "basis": "DEFINITION: 1 year = 12 months"
+   },
+   {
+    "from_unit": "month",
+    "to_unit": "year",
+    "factor": 0.08333333333333333,
+    "basis": "DEFINITION: 1 year = 12 months"
+   },
+   {
+    "from_unit": "tCO2e",
+    "to_unit": "kgCO2e",
+    "factor": 1000.0,
+    "basis": "DEFINITION: 1 t = 1000 kg"
+   },
+   {
+    "from_unit": "kgCO2e",
+    "to_unit": "tCO2e",
+    "factor": 0.001,
+    "basis": "DEFINITION: 1 t = 1000 kg"
+   }
+  ],
+  "factors": {
+   "F-MATKG-CONCRETE-01": {
+    "factor_id": "F-MATKG-CONCRETE-01",
+    "value": 0.116,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.116,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:concrete_ready_mix_c30_37",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Ready-mix made concrete, buildings C30/37 - A1-A3 typical",
+    "source_value": "0.116",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MAT-CONCRETE-01": {
+    "factor_id": "F-MAT-CONCRETE-01",
+    "value": 272.6,
+    "unit": "m3",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 272.6,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:concrete_ready_mix_c30_37",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 m3; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Ready-mix made concrete, buildings C30/37 - A1-A3 typical",
+    "source_value": "0.116",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "kg/kg × 密度 2350 kg/m3（DB の定義値 DEF）",
+    "conversion_reliability": "DEF"
+   },
+   "F-MATKG-REBAR-01": {
+    "factor_id": "F-MATKG-REBAR-01",
+    "value": 0.596,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.596,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:rebar",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Steel rebar, unprocessed, 100 % scrap-based, excl. alloy - A1-A3 typical",
+    "source_value": "0.596",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-STRUCTURAL_STEEL-01": {
+    "factor_id": "F-MATKG-STRUCTURAL_STEEL-01",
+    "value": 2.52,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 2.52,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:steel_structural_section",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Structural steel, all sorts, 80 % primary material - A1-A3 typical",
+    "source_value": "2.52",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-TIMBER-01": {
+    "factor_id": "F-MATKG-TIMBER-01",
+    "value": 0.064,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.064,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:timber_sawn_softwood",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Sawn timber, u 16 %, coniferous - A1-A3 typical",
+    "source_value": "0.064",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-GLASS-01": {
+    "factor_id": "F-MATKG-GLASS-01",
+    "value": 1.56,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 1.56,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:glass_igu_double",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Insulating glass (IG), double glazing (4-16-4) - A1-A3 typical",
+    "source_value": "1.56",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-ALUMINIUM-01": {
+    "factor_id": "F-MATKG-ALUMINIUM-01",
+    "value": 6.0,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 6.0,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:aluminium_extrusion_primary",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Aluminium profile, primary - A1-A3 typical",
+    "source_value": "6",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-MASONRY-01": {
+    "factor_id": "F-MATKG-MASONRY-01",
+    "value": 0.431,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.431,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:aac_block",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Autoclaved Aerated Concrete, (AAC) - A1-A3 typical",
+    "source_value": "0.431",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-MEMBRANE-01": {
+    "factor_id": "F-MATKG-MEMBRANE-01",
+    "value": 4.55,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 4.55,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:pvc_membrane_roofing",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Waterproofing sheet, PVC - A1-A3 typical",
+    "source_value": "4.55",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-INSULATION-01": {
+    "factor_id": "F-MATKG-INSULATION-01",
+    "value": 3.2,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 3.2,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:insulation_eps",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "EPS, expanded polystyrene - A1-A3 typical",
+    "source_value": "3.2",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-BOARD-01": {
+    "factor_id": "F-MATKG-BOARD-01",
+    "value": 0.227,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.227,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:gypsum_board_standard",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: A1-A3; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Gypsum, standard plasterboard - A1-A3 typical",
+    "source_value": "0.227",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MATKG-PLASTIC-01": {
+    "factor_id": "F-MATKG-PLASTIC-01",
+    "value": 2.94243735,
+    "unit": "kg",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 2.94243735,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:pvc",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A1-A3; source modules: cradle-to-gate (A1-A3) incl. transport to point of sale; biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC_PER_MASS",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Plastics: PVC (incl. forming) - material use, Primary material production",
+    "source_value": "2942.43735",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義 1 t = 1000 kg）",
+    "conversion_reliability": ""
+   },
+   "F-DEL-CONCRETE": {
+    "factor_id": "F-DEL-CONCRETE",
+    "value": 11.092,
+    "unit": "m3",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 11.092,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_concrete_ready_mix_c30_37",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 m3; stage A4; source modules: A4; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Ready-mix made concrete, buildings C30/37 - A4 transport",
+    "source_value": "0.00472",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "kg/kg × 密度 2350 kg/m3（DB の定義値 DEF）",
+    "conversion_reliability": "DEF"
+   },
+   "F-DEL-REBAR": {
+    "factor_id": "F-DEL-REBAR",
+    "value": 0.0989,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.0989,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_rebar",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Steel rebar, unprocessed, 100 % scrap-based, excl. alloy - A4 transport",
+    "source_value": "0.0989",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-DEL-STRUCTURAL_STEEL": {
+    "factor_id": "F-DEL-STRUCTURAL_STEEL",
+    "value": 0.0989,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.0989,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_steel_structural_section",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Structural steel, all sorts, 80 % primary material - A4 transport",
+    "source_value": "0.0989",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-DEL-TIMBER": {
+    "factor_id": "F-DEL-TIMBER",
+    "value": 0.045,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.045,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_timber_glulam",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Glulam, u 12 %, spruce - A4 transport",
+    "source_value": "0.045",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-DEL-GLASS": {
+    "factor_id": "F-DEL-GLASS",
+    "value": 0.045,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.045,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_glass_float",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Floatglass (FG) - A4 transport",
+    "source_value": "0.045",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-DEL-ALUMINIUM": {
+    "factor_id": "F-DEL-ALUMINIUM",
+    "value": 0.0629,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.0629,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_aluminium_extrusion_primary",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Aluminium profile, primary - A4 transport",
+    "source_value": "0.0629",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-DEL-INSULATION": {
+    "factor_id": "F-DEL-INSULATION",
+    "value": 0.045,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.045,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_insulation_eps",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "EPS, expanded polystyrene - A4 transport",
+    "source_value": "0.045",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-DEL-BOARD": {
+    "factor_id": "F-DEL-BOARD",
+    "value": 0.0315,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.0315,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_gypsum_board_standard",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Gypsum, standard plasterboard - A4 transport",
+    "source_value": "0.0315",
+    "source_unit": "kg CO₂e/kg",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-TR-TRUCK_SMALL": {
+    "factor_id": "F-TR-TRUCK_SMALL",
+    "value": 0.54001,
+    "unit": "tkm",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.54001,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:transport_truck_freight",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 tkm; stage A4; source modules: A4/C2 transport; tank-to-wheel (excl. WTT); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "TRANSPORT",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "HGV non-refrigerated diesel Rigid (>3.5 - 7.5 tonnes), Average laden",
+    "source_value": "0.54001",
+    "source_unit": "kg CO2e/tonne.km",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-TR-TRUCK_LARGE": {
+    "factor_id": "F-TR-TRUCK_LARGE",
+    "value": 0.17256,
+    "unit": "tkm",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.17256,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:transport_truck_freight",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 tkm; stage A4; source modules: A4/C2 transport; tank-to-wheel (excl. WTT); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "TRANSPORT",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "HGV non-refrigerated diesel Rigid (>17 tonnes), Average laden",
+    "source_value": "0.17256",
+    "source_unit": "kg CO2e/tonne.km",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-TR-RAIL": {
+    "factor_id": "F-TR-RAIL",
+    "value": 0.02583,
+    "unit": "tkm",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.02583,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:transport_rail_freight",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 tkm; stage A4; source modules: A4/C2 transport; tank-to-wheel (incl. electric traction at UK grid); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "TRANSPORT",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Freight train",
+    "source_value": "0.02583",
+    "source_unit": "kg CO2e/tonne.km",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-TR-SHIP": {
+    "factor_id": "F-TR-SHIP",
+    "value": 0.01321,
+    "unit": "tkm",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.01321,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:transport_ship_freight",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 tkm; stage A4; source modules: A4 transport; tank-to-wheel; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "TRANSPORT",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Cargo ship General cargo Average",
+    "source_value": "0.01321",
+    "source_unit": "kg CO2e/tonne.km",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-HAUL-1": {
+    "factor_id": "F-HAUL-1",
+    "value": 0.10356,
+    "unit": "tkm",
+    "stages": [
+     "C2"
+    ],
+    "gas_amounts": {
+     "CO2": 0.10356,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:transport_truck_freight",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 tkm; stage C2; source modules: A4/C2 transport; tank-to-wheel (excl. WTT); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "WASTE_HAUL",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "HGV non-refrigerated diesel Average non-refrigerated HGVs, Average laden",
+    "source_value": "0.10356",
+    "source_unit": "kg CO2e/tonne.km",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-SITE-DIESEL": {
+    "factor_id": "F-SITE-DIESEL",
+    "value": 2.62,
+    "unit": "L",
+    "stages": [
+     "A5"
+    ],
+    "gas_amounts": {
+     "CO2": 2.62,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (公共データ利用規約（第1.0版）PDL1.0（環境省サイト著作権・リンクについて）; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:fuel_diesel_jp",
+    "source_url": "https://policies.env.go.jp/earth/ghg-santeikohyo/files/calc/ichiran_2025r.pdf",
+    "release_year": 2026,
+    "region": "Japan",
+    "valid_until": null,
+    "boundary": "declared unit 1 L; stage A5; source modules: combustion only (direct, Scope1); GHG basis: CO2",
+    "quality_score": "CONFIRMED",
+    "category": "SITE_FUEL",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ",
+    "source_org": "環境省・経済産業省",
+    "source_item": "軽油 燃料使用量当たり排出係数",
+    "source_value": "2.62",
+    "source_unit": "tCO2/kl",
+    "conversion": "t/kL = kg/L（定義）",
+    "conversion_reliability": ""
+   },
+   "F-OP-GAS": {
+    "factor_id": "F-OP-GAS",
+    "value": 2.05,
+    "unit": "m3",
+    "stages": [
+     "B6"
+    ],
+    "gas_amounts": {
+     "CO2": 2.05,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (公共データ利用規約（第1.0版）PDL1.0（環境省サイト著作権・リンクについて）; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:fuel_city_gas_jp_substitute",
+    "source_url": "https://policies.env.go.jp/earth/ghg-santeikohyo/files/calc/r08_gas_coefficient.pdf",
+    "release_year": 2026,
+    "region": "Japan",
+    "valid_until": null,
+    "boundary": "declared unit 1 m3; stage B6; source modules: combustion only; GHG basis: CO2",
+    "quality_score": "CONFIRMED",
+    "category": "OPERATION_FUEL",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ",
+    "source_org": "環境省・経済産業省",
+    "source_item": "都市ガス 代替値（省令の排出係数）",
+    "source_value": "2.05",
+    "source_unit": "t-CO2/千m3",
+    "conversion": "t/千m3 = kg/m3（定義）",
+    "conversion_reliability": ""
+   },
+   "F-OP-OIL": {
+    "factor_id": "F-OP-OIL",
+    "value": 2.75,
+    "unit": "L",
+    "stages": [
+     "B6"
+    ],
+    "gas_amounts": {
+     "CO2": 2.75,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (公共データ利用規約（第1.0版）PDL1.0（環境省サイト著作権・リンクについて）; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:fuel_heavy_oil_a_jp",
+    "source_url": "https://policies.env.go.jp/earth/ghg-santeikohyo/files/calc/ichiran_2025r.pdf",
+    "release_year": 2026,
+    "region": "Japan",
+    "valid_until": null,
+    "boundary": "declared unit 1 L; stage B6; source modules: combustion only (direct, Scope1); GHG basis: CO2",
+    "quality_score": "CONFIRMED",
+    "category": "OPERATION_FUEL",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ",
+    "source_org": "環境省・経済産業省",
+    "source_item": "A重油 燃料使用量当たり排出係数",
+    "source_value": "2.75",
+    "source_unit": "tCO2/kl",
+    "conversion": "t/kL = kg/L（定義）",
+    "conversion_reliability": ""
+   },
+   "F-OP-DHEAT": {
+    "factor_id": "F-OP-DHEAT",
+    "value": 0.0532,
+    "unit": "MJ",
+    "stages": [
+     "B6"
+    ],
+    "gas_amounts": {
+     "CO2": 0.0532,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (公共データ利用規約（第1.0版）PDL1.0（環境省サイト著作権・リンクについて）; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:district_heat_jp_substitute",
+    "source_url": "https://policies.env.go.jp/earth/ghg-santeikohyo/files/calc/r08_heat_coefficient.pdf",
+    "release_year": 2026,
+    "region": "Japan",
+    "valid_until": null,
+    "boundary": "declared unit 1 MJ; stage B6; source modules: B6; combustion only; GHG basis: CO2",
+    "quality_score": "CONFIRMED",
+    "category": "OPERATION_FUEL",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ",
+    "source_org": "環境省・経済産業省",
+    "source_item": "熱供給（蒸気・温水・冷水） 代替値（省令の排出係数）",
+    "source_value": "0.0532",
+    "source_unit": "t-CO2/GJ",
+    "conversion": "t/GJ = kg/MJ（定義）",
+    "conversion_reliability": ""
+   },
+   "F-WATER": {
+    "factor_id": "F-WATER",
+    "value": 0.132,
+    "unit": "m3",
+    "stages": [
+     "B7"
+    ],
+    "gas_amounts": {
+     "CO2": 0.132,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Licence Ouverte / Open Licence (Etalab) as stated on data.ademe.fr dataset base-carboner; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:water_supply",
+    "source_url": "https://data.ademe.fr/data-fair/api/v1/datasets/base-carboner/raw",
+    "release_year": 2014,
+    "region": "France continentale",
+    "valid_until": null,
+    "boundary": "declared unit 1 m3; stage B7; source modules: operation of drinking-water production and distribution, excluding infrastructure; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "WATER",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "ADEME (Agence de la transition ecologique)",
+    "source_item": "Water - mains drinking water, France (ASTEE sector guide)",
+    "source_value": "0.132",
+    "source_unit": "kgCO2e/m³",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-SEWAGE": {
+    "factor_id": "F-SEWAGE",
+    "value": 0.262,
+    "unit": "m3",
+    "stages": [
+     "B7"
+    ],
+    "gas_amounts": {
+     "CO2": 0.262,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Licence Ouverte / Open Licence (Etalab) as stated on data.ademe.fr dataset base-carboner; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:wastewater_treatment",
+    "source_url": "https://data.ademe.fr/data-fair/api/v1/datasets/base-carboner/raw",
+    "release_year": 2021,
+    "region": "France continentale",
+    "valid_until": null,
+    "boundary": "declared unit 1 m3; stage B7; source modules: collection and treatment incl. process N2O/CH4 and sludge, excluding infrastructure; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "SEWAGE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "ADEME (Agence de la transition ecologique)",
+    "source_item": "Wastewater treatment - urban wastewater treatment, France (ASTEE sector guide)",
+    "source_value": "0.262",
+    "source_unit": "kgCO2e/m3",
+    "conversion": "×1",
+    "conversion_reliability": ""
+   },
+   "F-MSW": {
+    "factor_id": "F-MSW",
+    "value": 0.374,
+    "unit": "kg",
+    "stages": [
+     "B7"
+    ],
+    "gas_amounts": {
+     "CO2": 0.374,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Licence Ouverte / Open Licence (Etalab) as stated on data.ademe.fr dataset base-carboner; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_incineration_mixed",
+    "source_url": "https://data.ademe.fr/data-fair/api/v1/datasets/base-carboner/raw",
+    "release_year": 2024,
+    "region": "France continentale",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage B7; source modules: end-of-life treatment impacts (avoided emissions reported separately); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "MUNICIPAL_WASTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "ADEME (Agence de la transition ecologique)",
+    "source_item": "Residual household waste - residual household waste - incineration",
+    "source_value": "374",
+    "source_unit": "kgCO2e/tonne de déchets",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-CONCRETE-RECYCLE": {
+    "factor_id": "F-EOL-CONCRETE-RECYCLE",
+    "value": 0.00101398,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00101398,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_concrete_recycling_open_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Concrete - waste disposal, Open-loop",
+    "source_value": "1.01398",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-CONCRETE-LANDFILL": {
+    "factor_id": "F-EOL-CONCRETE-LANDFILL",
+    "value": 0.00127043,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00127043,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_concrete_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Concrete - waste disposal, Landfill",
+    "source_value": "1.27043",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-MASONRY-RECYCLE": {
+    "factor_id": "F-EOL-MASONRY-RECYCLE",
+    "value": 0.00101398,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00101398,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_clay_brick_recycling_open_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Bricks - waste disposal, Open-loop",
+    "source_value": "1.01398",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-MASONRY-LANDFILL": {
+    "factor_id": "F-EOL-MASONRY-LANDFILL",
+    "value": 0.00127043,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00127043,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_clay_brick_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Bricks - waste disposal, Landfill",
+    "source_value": "1.27043",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-REBAR-RECYCLE": {
+    "factor_id": "F-EOL-REBAR-RECYCLE",
+    "value": 0.00101398,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00101398,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_metals_recycling_closed_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Metals - waste disposal, Closed-loop",
+    "source_value": "1.01398",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-REBAR-LANDFILL": {
+    "factor_id": "F-EOL-REBAR-LANDFILL",
+    "value": 0.00126435,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00126435,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_metals_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Metals - waste disposal, Landfill",
+    "source_value": "1.26435",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-STRUCTURAL_STEEL-RECYCLE": {
+    "factor_id": "F-EOL-STRUCTURAL_STEEL-RECYCLE",
+    "value": 0.00101398,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00101398,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_metals_recycling_closed_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Metals - waste disposal, Closed-loop",
+    "source_value": "1.01398",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-STRUCTURAL_STEEL-LANDFILL": {
+    "factor_id": "F-EOL-STRUCTURAL_STEEL-LANDFILL",
+    "value": 0.00126435,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00126435,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_metals_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Metals - waste disposal, Landfill",
+    "source_value": "1.26435",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-ALUMINIUM-RECYCLE": {
+    "factor_id": "F-EOL-ALUMINIUM-RECYCLE",
+    "value": 0.00101398,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00101398,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_metals_recycling_closed_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Metals - waste disposal, Closed-loop",
+    "source_value": "1.01398",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-ALUMINIUM-LANDFILL": {
+    "factor_id": "F-EOL-ALUMINIUM-LANDFILL",
+    "value": 0.00126435,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00126435,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_metals_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Metals - waste disposal, Landfill",
+    "source_value": "1.26435",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-TIMBER-RECYCLE": {
+    "factor_id": "F-EOL-TIMBER-RECYCLE",
+    "value": 0.00465358,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00465358,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_timber_wood_recycling_closed_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Wood - waste disposal, Closed-loop",
+    "source_value": "4.65358",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-TIMBER-PROCESSING": {
+    "factor_id": "F-EOL-TIMBER-PROCESSING",
+    "value": 0.00465358,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00465358,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_timber_wood_combustion",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Wood - waste disposal, Combustion",
+    "source_value": "4.65358",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-TIMBER-LANDFILL": {
+    "factor_id": "F-EOL-TIMBER-LANDFILL",
+    "value": 2.1,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.0,
+     "CH4": 0.075,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (公共データ利用規約（第1.0版）PDL1.0（環境省サイト著作権・リンクについて）; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_landfill_wood_semiaerobic_ch4",
+    "source_url": "https://policies.env.go.jp/earth/ghg-santeikohyo/files/calc/ichiran_2025r.pdf",
+    "release_year": 2026,
+    "region": "Japan",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C4; GHG basis: CH4",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ",
+    "source_org": "環境省・経済産業省",
+    "source_item": "廃棄物の埋立処分 繊維くず・木くず等（嫌気性埋立構造以外）",
+    "source_value": "0.075",
+    "source_unit": "tCH4/t",
+    "conversion": "t/t = kg/kg（定義）。CH4 の質量で持ち GWP で CO2e にする",
+    "conversion_reliability": ""
+   },
+   "F-EOL-GLASS-RECYCLE": {
+    "factor_id": "F-EOL-GLASS-RECYCLE",
+    "value": 0.00465358,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00465358,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_glass_recycling_open_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Glass - waste disposal, Open-loop",
+    "source_value": "4.65358",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-GLASS-LANDFILL": {
+    "factor_id": "F-EOL-GLASS-LANDFILL",
+    "value": 0.00900687,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00900687,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_glass_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Glass - waste disposal, Landfill",
+    "source_value": "9.00687",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-INSULATION-RECYCLE": {
+    "factor_id": "F-EOL-INSULATION-RECYCLE",
+    "value": 0.00101398,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00101398,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_insulation_recycling_closed_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Insulation - waste disposal, Closed-loop",
+    "source_value": "1.01398",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-INSULATION-LANDFILL": {
+    "factor_id": "F-EOL-INSULATION-LANDFILL",
+    "value": 0.00127043,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00127043,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_insulation_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Insulation - waste disposal, Landfill",
+    "source_value": "1.27043",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-BOARD-RECYCLE": {
+    "factor_id": "F-EOL-BOARD-RECYCLE",
+    "value": 0.00465358,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00465358,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_plasterboard_drywall_recycling_closed_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Plasterboard - waste disposal, Closed-loop",
+    "source_value": "4.65358",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-BOARD-LANDFILL": {
+    "factor_id": "F-EOL-BOARD-LANDFILL",
+    "value": 0.07195,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.07195,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_plasterboard_drywall_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Plasterboard - waste disposal, Landfill",
+    "source_value": "71.95",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-PLASTIC-RECYCLE": {
+    "factor_id": "F-EOL-PLASTIC-RECYCLE",
+    "value": 0.00465358,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00465358,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_plastics_average_recycling_open_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Plastics: average plastics - waste disposal, Open-loop",
+    "source_value": "4.65358",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-PLASTIC-PROCESSING": {
+    "factor_id": "F-EOL-PLASTIC-PROCESSING",
+    "value": 2.56,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 2.56,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (公共データ利用規約（第1.0版）PDL1.0（環境省サイト著作権・リンクについて）; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_incineration_plastics_iw",
+    "source_url": "https://policies.env.go.jp/earth/ghg-santeikohyo/files/calc/ichiran_2025r.pdf",
+    "release_year": 2026,
+    "region": "Japan",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3/C4 (waste processing/disposal); GHG basis: CO2",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ",
+    "source_org": "環境省・経済産業省",
+    "source_item": "合成繊維及び廃タイヤ以外の廃プラスチック類（産業廃棄物）の焼却",
+    "source_value": "2.56",
+    "source_unit": "tCO2/t",
+    "conversion": "t/t = kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-PLASTIC-LANDFILL": {
+    "factor_id": "F-EOL-PLASTIC-LANDFILL",
+    "value": 0.00900687,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00900687,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_plastics_average_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Plastics: average plastics - waste disposal, Landfill",
+    "source_value": "9.00687",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-MEMBRANE-RECYCLE": {
+    "factor_id": "F-EOL-MEMBRANE-RECYCLE",
+    "value": 0.00465358,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00465358,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_plastics_average_recycling_open_loop",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C2 only: transport to energy-recovery / materials reclamation facility (processing attributed to next user; no module D credit); GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Plastics: average plastics - waste disposal, Open-loop",
+    "source_value": "4.65358",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-MEMBRANE-PROCESSING": {
+    "factor_id": "F-EOL-MEMBRANE-PROCESSING",
+    "value": 2.56,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 2.56,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (公共データ利用規約（第1.0版）PDL1.0（環境省サイト著作権・リンクについて）; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_incineration_plastics_iw",
+    "source_url": "https://policies.env.go.jp/earth/ghg-santeikohyo/files/calc/ichiran_2025r.pdf",
+    "release_year": 2026,
+    "region": "Japan",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3/C4 (waste processing/disposal); GHG basis: CO2",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ",
+    "source_org": "環境省・経済産業省",
+    "source_item": "合成繊維及び廃タイヤ以外の廃プラスチック類（産業廃棄物）の焼却",
+    "source_value": "2.56",
+    "source_unit": "tCO2/t",
+    "conversion": "t/t = kg/kg（定義）",
+    "conversion_reliability": ""
+   },
+   "F-EOL-MEMBRANE-LANDFILL": {
+    "factor_id": "F-EOL-MEMBRANE-LANDFILL",
+    "value": 0.00900687,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.00900687,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Open Government Licence v3.0; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:waste_plastics_average_landfill",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a6c9748862aaf18d9c62ac9/ghg-conversion-factors-2026-flat-format-revised.xlsx",
+    "release_year": 2026,
+    "region": "UK",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C2+C4 landfill: collection, transport and landfill emissions (gate-to-grave); biogenic CO2 excluded; GHG basis: CO2e（ガス別内訳なし。CO2 の欄に CO2e で入れた）",
+    "quality_score": "CONFIRMED",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "source_org": "UK Department for Energy Security and Net Zero (DESNZ)",
+    "source_item": "Plastics: average plastics - waste disposal, Landfill",
+    "source_value": "9.00687",
+    "source_unit": "kg CO2e/tonnes",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_reliability": ""
+   }
+  },
+  "price_index": {},
+  "standard_values": {}
+ }
+}
