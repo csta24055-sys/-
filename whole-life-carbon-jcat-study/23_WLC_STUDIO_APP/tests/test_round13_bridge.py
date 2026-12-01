@@ -327,7 +327,7 @@ class ThirteenthRoundBridgeTests(unittest.TestCase):
                 self.assertIn("計算は止まる", w)
                 # the calculation stops for the same reason
                 _, res = self.app.handle("POST", "/api/projects/%d/calculate" % pid, {"period": 60})
-                self.assertEqual(res["status"], "blocked")
+                self.assertTrue(res["status"] == "ok" and res["summary"]["provisional"] and res["missing_required"], res.get("message"))  # five-family: provisional, not blocked
                 # a save that makes it usable again carries no warning
                 self.put(pid, other, {"state": "not_applicable"})
                 st, out = self.put(pid, "o_gas_m3", {"state": "confirmed", "value": 2100})

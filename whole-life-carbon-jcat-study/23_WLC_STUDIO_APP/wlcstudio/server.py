@@ -545,15 +545,11 @@ class App:
                 "fields": bridge.reflection_table(rep),
                 "factor_note": _factor_note(self.refset), "notes": rep["notes"], "double_count": rep["double_count"],
                 "stale_estimates": rep.get("stale_estimates") or []}
-        if rep["missing_required"]:
-            out = dict(base, status="blocked", message="計算に必須の入力が足りないので計算していない（%s）" % "、".join(rep["missing_required"]),
-                       summary=None, trace=trace)
-            self.projects.save_run(pid, None, rep["input_hash"], T, "blocked", out)
-            # the period of the last calculation, blocked or not (the screen shows it again after a reload, as it does
-            # right after the calculation)
-            self.projects.touch(pid, last_period=T)
-            return out
-        r = self.engine.run(doc, p["lca_project_id"], T, name="WLC Studio #%d" % pid)
+        # missing required inputs no longer stop the calculation: they are UNKNOWN, the rows that need them are held,
+        # and the computable part is shown as 算定済み排出量（暫定） with the list of what is missing (never as 0)
+        provisional_required = list(rep["missing_required"])
+        boundary_known = not any("評価範囲" in m for m in provisional_required)
+        r = self.engine.run(doc, p["lca_project_id"], T, name="WLC Studio #%d" % pid, boundary_known=boundary_known)
         if p["lca_project_id"] != r["lca_project_id"]:
             self.projects.touch(pid, lca_project_id=r["lca_project_id"])
         self.projects.touch(pid, last_period=T)
@@ -565,10 +561,19 @@ class App:
         if run["status"] != "ok":
             out = dict(base, status=run["status"], message=run["message"], summary=None, trace=trace)
         else:
-            out = dict(base, status="ok", message="", summary=_summary(r["results"], run.get("view") or {}, rep), trace=trace,
+            msg = ("計算に必須の入力が足りないので、算定できた部分だけを暫定で表示（%s）" % "、".join(provisional_required)
+                   if provisional_required else "")
+            out = dict(base, status="ok", message=msg, summary=_summary(r["results"], run.get("view") or {}, rep), trace=trace,
                        checks=_checks(r["results"]))
+            pend = r.get("pending") or {}
+            out["pending"] = pend
+            out["complete_fields"] = _complete_fields(rep, provisional_required)
+            if provisional_required or pend.get("n_pending_rows") or pend.get("n_invalid_rows"):
+                out["summary"]["lower_bound"] = True
+                out["summary"]["complete"] = False
+            out["summary"]["provisional"] = bool(out["summary"]["lower_bound"] or not out["summary"]["complete"])
             base_total = ((r["results"] or {}).get("SUM-03") or {}).get("value")
-            out["range"] = None if out["summary"]["nothing_counted"] else \
+            out["range"] = None if out["summary"]["nothing_counted"] or provisional_required else \
                 self._range(vals, T, r["lca_project_id"], pid, rep, base_total)
             if out["range"] and out["summary"]["lower_bound"]:
                 out["range"]["lower_bound"] = True
@@ -776,6 +781,37 @@ def _summary(res: dict, view: dict, rep: dict) -> dict:
             "split_stages": sorted(split),
             # nothing that carries emissions reached the engine: the headline must not read as a real 0
             "nothing_counted": not total}
+
+
+def _complete_fields(rep: dict, required: list) -> list[dict]:
+    """Screen fields that can fill what is missing, each once (a required input named by its label, an omitted input by
+    its field), with the stages it reaches: the result screen offers an input box for each and recalculates."""
+    by_label = {F["label"]: fid for fid, F in FL.FIELDS.items()}
+    out, seen = [], set()
+
+    def add(fid, why, stages=()):
+        if fid not in FL.FIELDS or fid in seen:
+            return
+        F = FL.FIELDS[fid]
+        if F["type"] not in ("number", "integer", "enum", "text"):
+            return
+        seen.add(fid)
+        out.append({"field": fid, "label": F["label"], "type": F["type"], "unit": F.get("unit", ""), "why": why,
+                    "stages": list(stages), "choices": [list(c[:2]) for c in F.get("enum", [])] if F.get("enum") else None})
+    for label in required:
+        if label in by_label:
+            add(by_label[label], "計算に必須（未入力の間はこの入力に関わる行を保留）")
+        elif "用途と延床面積" in label:
+            add("b_use", "用途別面積に必須")
+            add("b_gfa", "用途別面積に必須")
+        elif "評価範囲" in label:
+            add("a_stages", "評価範囲が未設定（全段階を暫定表示）")
+        elif "処理シナリオ" in label:
+            add("a_eol_route", "解体後の処理（C3・C4）に必須")
+    for m in rep.get("missing_inputs") or []:
+        if m.get("gap", "omitted") == "omitted":
+            add(m.get("field"), m.get("reason", ""), m.get("stages") or ())
+    return out
 
 
 def _checks(res: dict) -> list[dict]:

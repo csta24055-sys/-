@@ -214,7 +214,7 @@ class FourteenthRoundBridgeTests(unittest.TestCase):
         self.assertEqual(len(out.get("warnings") or []), 1, out.get("warnings"))
         self.assertTrue(out["warnings"][0].startswith("「解体後の処理（シナリオ）」の「適用外」は、いまの入力では使えない"))
         _, res = self.app.handle("POST", "/api/projects/%d/calculate" % pid, {"period": 60})
-        self.assertEqual(res["status"], "blocked")
+        self.assertTrue(res["status"] == "ok" and res["summary"]["provisional"] and res["missing_required"], res.get("message"))  # five-family: provisional, not blocked
         # the grid factor: 適用外 with the purchase unknown; a statistical purchase makes it unusable
         pid = self.project(complete(o_elec_kwh=None))
         self.assertEqual(self.put(pid, "o_grid_value", {"state": "not_applicable"})[0], 200)
@@ -312,7 +312,7 @@ class FourteenthRoundBridgeTests(unittest.TestCase):
                 self.assertEqual(st, 200)                                   # the save keeps accepting it
                 self.assertNotIn("warnings", out)
                 _, res = self.app.handle("POST", "/api/projects/%d/calculate" % pid, {"period": 60})
-                self.assertEqual(res["status"], "blocked")
+                self.assertTrue(res["status"] == "ok" and res["summary"]["provisional"] and res["missing_required"], res.get("message"))  # five-family: provisional, not blocked
                 d = detail(res, fid)
                 self.assertNotIn("適用外にはできない", d)
                 self.assertTrue(d.startswith("評価範囲が未取得なので、この適用外"), d)
@@ -353,9 +353,9 @@ class FourteenthRoundBridgeTests(unittest.TestCase):
             with self.subTest(fid=fid, ctx=sorted(ctx)):
                 vals = complete(**dict(ctx, a_stages=V("a_stages", None, "not_obtained"), **{fid: NA(fid)}))
                 _, out = self.calc(vals)
-                self.assertEqual(out["status"], "blocked")
+                self.assertTrue(out["status"] == "ok" and out["summary"]["provisional"] and out["missing_required"], out.get("message"))  # five-family: provisional, not blocked
                 self.assertEqual(out["missing_required"], [stages_label] + ([label] if listed else []))
-                self.assertEqual(out["message"], "計算に必須の入力が足りないので計算していない（%s）" % "、".join(out["missing_required"]))
+                self.assertEqual(out["message"], "計算に必須の入力が足りないので、算定できた部分だけを暫定で表示（%s）" % "、".join(out["missing_required"]))
                 self.assertTrue(detail(out, fid).startswith("評価範囲が未取得なので、この適用外"), detail(out, fid))
                 # listed exactly when every boundary the screen offers refuses the same stored 適用外
                 refused = [k for k in presets

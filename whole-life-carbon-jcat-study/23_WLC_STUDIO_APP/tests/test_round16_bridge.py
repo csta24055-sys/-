@@ -279,7 +279,7 @@ class SixteenthRoundBridgeTests(unittest.TestCase):
                 self.assertEqual(p2["not_applicable"], p0["not_applicable"])
                 self.assertEqual(p2["by_screen"]["basic"], p1["by_screen"]["basic"])
                 _, out = self.app.handle("POST", "/api/projects/%d/calculate" % pid, {"period": 60})
-                self.assertEqual(out["status"], "blocked")
+                self.assertTrue(out["status"] == "ok" and out["summary"]["provisional"] and out["missing_required"], out.get("message"))  # five-family: provisional, not blocked
                 self.assertEqual(out["missing_required"], ["評価範囲（ライフサイクル段階）"] if fid == "a_stages"
                                  else ["用途と延床面積（用途別面積はエンジンの必須入力）"])
                 row = detail(out, fid)

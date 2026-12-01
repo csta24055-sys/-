@@ -474,7 +474,7 @@ class ServerTests(unittest.TestCase):
         with self.assertRaises(ApiError):                                 # statistical only through candidates
             a.handle("PUT", "/api/projects/%d/fields/b_gfa" % pid, {"value": 5, "state": "statistical"})
         _, blocked = a.handle("POST", "/api/projects/%d/calculate" % pid, {"period": 60})
-        self.assertEqual(blocked["status"], "blocked")
+        self.assertTrue(blocked["status"] == "ok" and blocked["summary"]["provisional"] and blocked["missing_required"], blocked.get("message"))  # five-family: provisional, not blocked
         for fid, v in minimal().items():
             body = {"state": v.state, "value": v.value, "unit": v.unit}
             a.handle("PUT", "/api/projects/%d/fields/%s" % (pid, fid), body)

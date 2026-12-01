@@ -1402,7 +1402,7 @@ function showResult(r, base) {
   }
   const s = r.summary, maxStage = Math.max(...s.stages.map((x) => Math.abs(x.value || 0)), 1);
   const tot = s.total_t === null ? null : s.total_t.toLocaleString("ja-JP", { maximumFractionDigits: 1 });
-  const head = s.nothing_counted ? "未計算（計算に入った量がありません）" : tot === null ? "未計算" : (s.lower_bound ? `少なくとも ${tot} tCO2e` : `${tot} tCO2e`);
+  const head = s.nothing_counted ? "未計算（計算に入った量がありません）" : tot === null ? "未計算" : (s.provisional || s.lower_bound ? `算定済み排出量（暫定） ${tot} tCO2e` : `${tot} tCO2e`);
   const miss = (r.omitted_inputs || (r.missing_inputs || []).filter((x) => (x.gap || "omitted") === "omitted"));
   const assumed = (r.assumed_inputs || (r.missing_inputs || []).filter((x) => x.gap === "assumed"));
   el.innerHTML = `
@@ -1421,6 +1421,7 @@ function showResult(r, base) {
       <ul>${assumed.map((x) => `<li>${esc(x.label)}（${esc(x.stages.join("・"))}）：${esc(x.reason)}</li>`).join("")}</ul></div>` : ""}
     ${(r.double_count || []).map((x) => `<div class="notice">二重計上の防止：${esc(x)}</div>`).join("")}
     ${(r.stale_estimates || []).map((x) => `<div class="notice bad">「${esc(x.label)}」の推定は、前提が変わっています（${esc(x.changes.join("、"))}）。材料の画面で概算し直してください。</div>`).join("")}</div>
+  ${pendingHtml(r)}
   <div class="card"><h3 style="margin-top:0">推定値の影響</h3><p>${esc(r.reflection.summary)}</p>
     <table class="t"><tr><th>状態</th><th>計算に入った入力</th></tr>${Object.entries(r.reflection.by_state).map(([k, n]) => `<tr><td>${badge(k)}</td><td class="num">${n}</td></tr>`).join("")}</table></div>
   <div class="card"><h3 style="margin-top:0">段階別</h3><table class="t">${s.stages.map((x) => `<tr><td>${esc(x.stage)}</td>
@@ -1428,10 +1429,46 @@ function showResult(r, base) {
     ${(s.hints || []).length ? `<h4>不完全な段階を埋めるには</h4><ul>${s.hints.map((h) => `<li><strong>${esc(h.stage)}</strong>（${esc(h.unit)}）：${esc(h.note)}${(h.also || []).length ? `<div class="muted">別に：${esc(h.also.join("。"))}</div>` : ""}</li>`).join("")}</ul>` : ""}
     <p class="muted">単位 kgCO2e。出所：エンジンの結果のキー（${esc(s.source_keys)}）。</p></div>
   <div class="card"><h3 style="margin-top:0">時間の変化</h3>${curve(s.by_year)}<p class="muted">年ごとの排出（研究のモデルの X-07）。評価期間の関数 C(T) の傾きを、そのまま実際の排出率と読まないでください。</p></div>
-  ${missingHtml(r)}
+  ${missingHtml(r, (r.missing_required || []).length > 0)}
   ${fieldsHtml(r.fields)}
   ${checksHtml(r.checks)}
   <div class="card"><h3 style="margin-top:0">計算の記録</h3><table class="t">${Object.entries(r.trace).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(typeof v === "object" ? JSON.stringify(v) : v)}</td></tr>`).join("")}</table></div>`;
+  bindPending();
+}
+
+/* not yet computed (five-family evaluation): each missing input once with the units and rows that need it, and an input
+   box per screen field that can fill it (saved as 確認済み, then the calculation runs again) */
+function pendingHtml(r) {
+  const p = r.pending || {}, miss = p.missing || [], inv = p.invalid || [], cf = r.complete_fields || [];
+  if (!miss.length && !inv.length && !cf.length) return "";
+  const box = (f) => f.type === "enum" ? `<select data-cf="${esc(f.field)}">${(f.choices || []).map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("")}</select>`
+    : `<input data-cf="${esc(f.field)}" inputmode="${f.type === "text" ? "text" : "decimal"}" placeholder="${esc(f.unit || "")}">`;
+  return `<div class="card" id="pending"><h3 style="margin-top:0">未算定の項目（合計に入っていません）</h3>
+    <p class="muted">上の値は算定できた部分だけの合計（暫定）です。未入力は 0 として計算していません。</p>
+    ${cf.length ? `<h4>入力して再計算</h4><table class="t">${cf.map((f) => `<tr><td>${esc(f.label)}<div class="muted">${esc(f.why || "")}${(f.stages || []).length ? `（${esc(f.stages.join("・"))}）` : ""}</div></td>
+      <td><div class="edit">${box(f)}<button class="btn small" data-cfsave="${esc(f.field)}">保存して再計算</button></div></td></tr>`).join("")}</table><div id="cf-msg" role="status"></div>` : ""}
+    ${miss.length ? `<details><summary>不足している入力（${miss.length} 件。同じ入力は 1 回だけ）</summary><table class="t"><tr><th>入力</th><th>使う評価単位</th><th>保留した行</th></tr>${miss.slice(0, 60).map((m) => `<tr><td>${esc(m.label ? m.label + "（" + m.input + "）" : m.input)}</td>
+      <td>${esc((m.units || []).join("、") || "—")}</td><td class="num">${(m.rows || []).length}</td></tr>`).join("")}</table>${miss.length > 60 ? `<p class="muted">ほか ${miss.length - 60} 件</p>` : ""}</details>` : ""}
+    ${inv.length ? `<details><summary>定義域の外の値で算定しなかった行（${inv.length} 件）</summary><ul>${inv.slice(0, 30).map((x) => `<li>${esc(x.unit)}・${esc(x.row)}：${esc((x.invalid || []).join("、"))}</li>`).join("")}</ul></details>` : ""}</div>`;
+}
+
+function bindPending() {
+  document.querySelectorAll("[data-cfsave]").forEach((b) => {
+    b.onclick = guard(b, async () => {
+      const fid = b.dataset.cfsave, F = state.meta.fields[fid] || {}, el = document.querySelector(`[data-cf="${fid}"]`);
+      let value = el.value.trim();
+      if (!value) { $("#cf-msg").innerHTML = `<div class="notice bad">「${esc(F.label || fid)}」が空です（空欄は 0 にしません）</div>`; return; }
+      if (F.type === "number" || F.type === "integer") {
+        const n = parseNumber(value);
+        if (n.bad) { $("#cf-msg").innerHTML = `<div class="notice bad">${esc(n.why || "数値として読めません")}</div>`; return; }
+        value = n.value;
+      }
+      try {
+        await api(`/projects/${state.project.id}/fields/${fid}`, { method: "PUT", body: { value, unit: F.unit || "", state: "confirmed", method: "user_entered" } });
+      } catch (e) { $("#cf-msg").innerHTML = `<div class="notice bad">「${esc(F.label || fid)}」：${esc(e.message)}</div>`; return; }
+      $("#calc").click();
+    });
+  });
 }
 
 /* the required inputs that are missing, each with the calculation's reason when an input of that name is not used

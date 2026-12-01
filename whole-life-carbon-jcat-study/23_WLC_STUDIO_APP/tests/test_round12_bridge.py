@@ -357,7 +357,7 @@ class TwelfthRoundBridgeTests(unittest.TestCase):
         self.put(pid, "o_grid_value", {"state": "not_applicable"})
         self.put(pid, "o_elec_kwh", {"state": "confirmed", "value": 100000})
         _, out = self.app.handle("POST", "/api/projects/%d/calculate" % pid, {"period": 60})
-        self.assertEqual(out["status"], "blocked")
+        self.assertTrue(out["status"] == "ok" and out["summary"]["provisional"] and out["missing_required"], out.get("message"))  # five-family: provisional, not blocked
         d = detail(out, "o_grid_value")
         self.assertIn("購入電力がある", d)
         self.assertNotIn("電力を使わない建物でも", d)

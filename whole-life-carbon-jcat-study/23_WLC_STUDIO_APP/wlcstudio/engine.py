@@ -1,8 +1,9 @@
-"""Connection to the existing app and engine (12_APP_BASE `lcaapp` -> 10_TRANSFORM_STUDY unified System).
+"""Connection to the existing app (12_APP_BASE `lcaapp`) and the calculation of the 70 units.
 
-Nothing of the 70-unit system is re-implemented here. We call lcaapp.service.Service, which converts the
-document, prepares System(scenario) once per input version and evaluates System.at(T) per study period
-(an in-process cache: changing only T re-uses the prepared system).
+Production path (2026-12-01): lcaapp's storage, import and conversion are reused unchanged; the calculation is the
+five-family evaluator (wlcstudio.five_family: F1-F5 + G over the 70 independent units, app_engine.FiveFamilyService).
+The legacy unified System (10_TRANSFORM_STUDY) is no longer called here; it is kept for the differential test
+(wlcstudio.five_family.parity). The prepared scenario is cached per input version, so changing only T is fast.
 
 Thread safety: lcaapp's Store is bound to the thread that opened it and System.at() mutates shared state,
 so an Engine must be used from one thread only (the WLC Studio server is single-threaded; Engine also holds
@@ -27,6 +28,8 @@ from lcaapp import binding as _binding  # noqa: E402
 from lcaapp import service as _service  # noqa: E402
 from lcaapp import store as _store  # noqa: E402
 
+from .five_family import app_engine as _ff  # noqa: E402
+
 FICTIONAL_REFSET = APP_BASE / "samples" / "refset_fictional.json"
 
 
@@ -36,7 +39,7 @@ class Engine:
             Path(path).parent.mkdir(parents=True, exist_ok=True)
         self.store = _store.Store(str(path))
         self.store.db.execute("PRAGMA secure_delete = ON")       # deleted rows are overwritten, not left in free pages
-        self.svc = _service.Service(self.store, _binding.default())
+        self.svc = _ff.FiveFamilyService(self.store, _binding.default())
         self.lock = threading.Lock()
         self.refset_path = Path(refset_path) if refset_path else FICTIONAL_REFSET
         self.set_id, self.refset = self._ensure_refset()
@@ -56,7 +59,8 @@ class Engine:
                 "licence_status": r.get("licence_status"), "data": r["data"],
                 **({"wlcstudio_profile": r["wlcstudio_profile"]} if "wlcstudio_profile" in r else {})}
 
-    def run(self, doc: dict, lca_project_id: int | None, period: float, name: str = "WLC Studio") -> dict:
+    def run(self, doc: dict, lca_project_id: int | None, period: float, name: str = "WLC Studio",
+            boundary_known: bool = True) -> dict:
         """Import the document as a new input version (or the same version when unchanged) and calculate at T."""
         with self.lock:
             t0 = time.perf_counter()
@@ -73,10 +77,13 @@ class Engine:
                 imp = self.svc.import_document(doc, name=name)
             pid, vid = imp["project_id"], imp["input_version_id"]
             t1 = time.perf_counter()
-            run = self.svc.calculate(pid, period, input_version_id=vid, reference_set_id=self.set_id)
+            run = self.svc.calculate(pid, period, input_version_id=vid, reference_set_id=self.set_id,
+                                     boundary_known=boundary_known)
             t2 = time.perf_counter()
             full = self.store.get_run(run["id"], with_results=True)
+            ff = (full.get("report") or {}).get("five_family") or {}
             return {"lca_project_id": pid, "input_version_id": vid, "run": run, "results": full.get("results"),
+                    "pending": _ff.pending_summary(ff.get("pending") or [], ff.get("unknown_required") or []),
                     "reused_input_version": bool(imp.get("reused")),
                     "import_issues": imp.get("issues", [])[:20], "unsupported": imp.get("unsupported", [])[:20],
                     "timing_ms": {"import": round((t1 - t0) * 1000, 1), "calculate": round((t2 - t1) * 1000, 1)},

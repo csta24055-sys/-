@@ -318,7 +318,7 @@ class EleventhRoundBridgeTests(unittest.TestCase):
                 self.assertIn("B2", out["summary"]["incomplete_stages"])
             # control: the factor alone unknown still blocks, and names the factor
             _, out = self.calc(drop(complete(), factor))
-            self.assertEqual(out["status"], "blocked")
+            self.assertTrue(out["status"] == "ok" and out["summary"]["provisional"] and out["missing_required"], out.get("message"))  # five-family: provisional, not blocked
             self.assertIn(FL.FIELDS[factor]["label"], out["message"])
         # sibling: the route is required per material row, but acts only through an end-of-life mass
         for name, over in (("ORDERED, waste rate unknown", dict(m_quantity_basis=V("m_quantity_basis", "ORDERED"), m_waste_rate=None)),
@@ -331,7 +331,7 @@ class EleventhRoundBridgeTests(unittest.TestCase):
             self.assertTrue({"C3", "C4"} <= set(out["summary"]["incomplete_stages"]), name)
             self.assertAlmostEqual(out["summary"]["total_kg"], self.total(vals), delta=1e-6 * self.total(vals))
         _, out = self.calc(drop(complete(), "a_eol_route"))                  # design quantities: the mass is known
-        self.assertEqual(out["status"], "blocked")
+        self.assertTrue(out["status"] == "ok" and out["summary"]["provisional"] and out["missing_required"], out.get("message"))  # five-family: provisional, not blocked
         self.assertIn("解体後の処理シナリオ", out["message"])
 
     # --- sweep#4: the ledger uses the period of the last run (also a blocked one)
@@ -343,7 +343,7 @@ class EleventhRoundBridgeTests(unittest.TestCase):
         self.assertFalse(any(refl(out)[f] for f in rf))
         self.app.handle("PUT", "/api/projects/%d/fields/o_grid_value" % pid, {"state": "not_obtained"})
         _, out = self.app.handle("POST", "/api/projects/%d/calculate" % pid, {"period": 100})
-        self.assertEqual(out["status"], "blocked")
+        self.assertTrue(out["status"] == "ok" and out["summary"]["provisional"] and out["missing_required"], out.get("message"))  # five-family: provisional, not blocked
         self.assertTrue(all(refl(out)[f] for f in rf))               # a replacement falls inside 100 years
         _, res = self.app.handle("GET", "/api/projects/%d/result" % pid, None)
         _, led = self.app.handle("GET", "/api/projects/%d/ledger" % pid, None)

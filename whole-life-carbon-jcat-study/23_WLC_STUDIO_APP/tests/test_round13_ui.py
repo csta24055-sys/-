@@ -168,7 +168,9 @@ const blocked = async (b, setup) => {
   await page.waitForFunction(() => /計算していません/.test(document.querySelector('#res').textContent), null, { timeout: 60000 });
   await page.evaluate(() => document.querySelectorAll('#res details').forEach((d) => (d.open = true)));
   const res = await page.locator('#res').innerText();
-  return { res, missing: await page.locator('#res .card').first().innerText(), ...(await width(page)), errors };
+  // five-family: a missing required input no longer blocks; the card of missing required inputs follows the provisional total
+  const req = page.locator('#res .card', { hasText: '計算に必須で足りない入力' });
+  return { res, missing: await ((await req.count()) ? req.first() : page.locator('#res .card').first()).innerText(), ...(await width(page)), errors };
 };
 F.blockedGrid = (b) => blocked(b, async (page) => {
   await screen(page, 'operation');
