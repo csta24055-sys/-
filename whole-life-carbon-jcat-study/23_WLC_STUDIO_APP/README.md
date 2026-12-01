@@ -24,7 +24,7 @@ python3 -B -m wlcstudio validate              # 材料の統計概算の精度�
 python3 -B -m wlcstudio ledger --md docs/unconnected_inputs.md
 python3 -B -m wlcstudio sources --md docs/sources_rights.md
 python3 -B -m wlcstudio.coefficients.build_refset   # 係数 DB → 本番の参照セット（refset_public.json）を作り直す
-WLCSTUDIO_OFFLINE=1 python3 -B -m unittest discover -s tests -t .     # 試験 455 件（約 5 分、外部に出ない。画面の流れは node と Playwright があるときだけ）
+WLCSTUDIO_OFFLINE=1 python3 -B -m unittest discover -s tests -t .     # 試験 456 件（約 5 分、外部に出ない。画面の流れは node と Playwright があるときだけ）
 ```
 
 保存先は `var/`（Git に入れない）。外部から取ったデータのキャッシュは `cache/`（同じく Git に入れない）。赤べこの写真は利用者のものを
@@ -68,8 +68,14 @@ LCA 研究で完成させた係数充足率 100% の係数セット（`claude/am
   処理経路の枠に運搬を含む値を入れない（木くず焼却の暫定値は運搬を含み C2 と重なるので不使用）、平均積載の輸送係数に積載率を掛けない、
   設備の台数と床面積あたりの設備一式を併用しない、セメント・骨材を生コン・モルタルと別に数えない、未数量工事の上乗せ率を掛けない。
   計算の結果でも、同じ材料行がトンキロと配送原単位を併用しないこと、合計 SUM-03 が 22 行の符号つき合成・段階の和と一致することを確かめた。
-- 値の無い枠（`unconnected.csv`）は 0 にせず未算定：例えば m2 のガラス（面密度の DB 行が無い）、設備の搬入・施工、一般廃棄物
-  （日本の実データは廃プラの焼却だけで全量には当てられない）。
+- 下流の評価単位での再利用：m3・m2 で入れた材料の質量は、その材料の原単位と同じ DB の行が示す換算係数（F1）で求め
+  （コンクリート 2350 kg/m3、製材 455 kg/m3、複層ガラス 20 kg/m2、塗装 0.1 kg/m2、EPS 断熱材 1.49 kg/m2、石膏ボード 8.1 kg/m2）、
+  運搬（A4）・解体材の運搬（C2）・処理（C3・C4）・更新（B4）に渡す。同じ換算を材料の行の換算表にも渡すので、エンジンの F1 が
+  kg あたりの原単位を m2 の数量に掛ける。製品別の搬入の行が無い材料は Boverket の共通の搬入シナリオ（last mile 40 km）の値、
+  処理経路はほかの材料と同じ経路→需要の対応、設備の廃棄時は暫定の比 × EPD の 1 台の値 ÷ 宣言単位の質量。
+  これでデモの未算定は 19 行から 6 行になった。
+- 値の無い枠（`unconnected.csv`）は 0 にせず未算定：アスファルト防水（面質量が DB に無い）、m2 の組積、材料別の施工、
+  再使用の処理経路、設備の搬入・施工、一般廃棄物（日本の実データは廃プラの焼却だけで全量には当てられない）。
 
 | ファイル（`wlcstudio/coefficients/`） | 中身 |
 |---|---|

@@ -223,6 +223,41 @@ class ProductionApp(unittest.TestCase):
         self.assertAlmostEqual(R["B7-01"]["by_year"][1], op["water_waste.water.base"] * 0.203, delta=1e-9)
         self.assertAlmostEqual(R["B6-01"]["by_year"][1], R["B6-04"]["by_year"][1] * 0.423, delta=1e-9 * R["B6-04"]["by_year"][1])
 
+    def test_downstream_units_reuse_the_f1_mass_and_existing_factors(self):
+        """m3 / m2 rows get their mass from the set's own F1 conversion; A4, C2-C4 and B4 reuse it (2026-12-01)."""
+        st, d = self.app.handle("POST", "/api/demo", {})
+        vals = self.app.projects.values(d["id"])
+        doc, rep = bridge.build(vals, self.app.refset, period=60.0)
+        res = self.app.engine.run(doc, None, 60.0)
+        R, F = res["results"], self.ref["data"]["factors"]
+        mass = self.ref["wlcstudio_profile"]["mass"]
+        mats = doc["categories"]["construction"]["tables"]["materials"]
+        haul = doc["categories"]["construction"]["tables"]["materials"][0]["end_of_life.haul_distance_km"]
+        by_cls = {m["material_class"]: (i, m) for i, m in enumerate(mats)}
+        i, m = by_cls["CONCRETE"]                                   # 42.26 m3 x 2350 kg/m3 (DEF)
+        self.assertAlmostEqual(m["end_of_life.mass_kg"], m["quantity"] * 2350.0)
+        self.assertAlmostEqual(R["C3-01"]["by_item"][i], m["end_of_life.mass_kg"] * F["F-EOL-CONCRETE-RECYCLE"]["value"], delta=1e-9)
+        self.assertAlmostEqual(R["C2-01"]["by_item"][i], m["end_of_life.mass_kg"] / 1000.0 * haul * F["F-HAUL-1"]["value"], delta=1e-6)
+        i, m = by_cls["INSULATION"]                                 # m2: EPD per m2, 1.49 kg/m2 of the same EPD
+        ordered = m["quantity"] / (1.0 - m["waste_rate"])
+        self.assertAlmostEqual(R["A13-01"]["by_item"][i], ordered * F["F-MAT-INSULATION-01"]["value"], delta=1e-9)
+        self.assertAlmostEqual(R["A4-02"]["by_item"][i], ordered * mass["INSULATION"]["m2"] * F["F-DEL-INSULATION"]["value"], delta=1e-9)
+        self.assertIn({"from_unit": "m2", "to_unit": "kg", "factor": 1.49}, [{k: c[k] for k in ("from_unit", "to_unit", "factor")}
+                                                                           for c in m["@tables"]["conversions"]])
+        i, m = by_cls["FINISH"]                                     # paint 0.1 kg/m2; common delivery scenario; sorting
+        self.assertAlmostEqual(m["end_of_life.mass_kg"], m["quantity"] * 0.1)
+        self.assertAlmostEqual(R["C3-01"]["by_item"][i], m["end_of_life.mass_kg"] * F["F-EOL-FINISH-RECYCLE"]["value"], delta=1e-12)
+        i, m = by_cls["MORTAR"]                                     # t: common delivery scenario (no product row)
+        self.assertEqual(m["transport.delivery_factor_id"], "F-DEL-MORTAR")
+        self.assertAlmostEqual(R["A4-02"]["by_item"][i], m["quantity"] * 1000.0 / (1.0 - m["waste_rate"]) * 0.045, delta=1e-9)
+        eq = {e["trade"]: (j, e) for j, e in enumerate(doc["categories"]["equipment"]["tables"]["equipment"])}
+        j, e = eq["ELECTRICAL"]                                     # 0.14 x 1200 kgCO2e / 180 kg (EPD, F1)
+        self.assertAlmostEqual(R["X-14"]["by_item"][j], e["end_of_life_mass_kg"] * 0.14 * 1200.0 / 180.0, delta=1e-9)
+        # what is left is what the data does not hold: the bitumen membrane has no areal mass, municipal waste no total value
+        left = {p["input"].split(".")[0] for p in res["pending"]["missing"]}
+        mem = by_cls["MEMBRANE"][0]
+        self.assertEqual(left, {"materials[%d]" % mem, "materials[%d]（更新 1 回分の構成要素：上流の未算定）" % mem, "water_waste"})
+
     def test_api_calculation_is_labelled(self):
         st, d = self.app.handle("POST", "/api/demo", {})
         st, out = self.app.handle("POST", "/api/projects/%d/calculate" % d["id"], {"period": 60})
@@ -238,10 +273,10 @@ class ProductionApp(unittest.TestCase):
                 "a_eol_route": V("a_eol_route", "LANDFILL"), "m_rebar": V("m_rebar", 10.0, unit="t"),
                 "m_waste_rate": V("m_waste_rate", None, "not_applicable"), "m_reuse_rate": V("m_reuse_rate", None, "not_applicable"),
                 "o_grid_value": V("o_grid_value", 0.4), "o_grid_construction": V("o_grid_construction", 0.4)}
-        # glass in m2: no m2 value and no DB areal density -> not counted, reported
+        # masonry in m2: no m2 value and no areal mass in the data (brick densities are per m3) -> not counted, reported
         doc0, rep0 = bridge.build(base, self.app.refset, period=60.0)
-        doc1, rep1 = bridge.build(dict(base, m_glass=V("m_glass", 100.0, unit="m2")), self.app.refset, period=60.0)
-        self.assertTrue([m for m in rep1["missing_inputs"] if m["field"] == "m_glass"], rep1["missing_inputs"])
+        doc1, rep1 = bridge.build(dict(base, m_masonry=V("m_masonry", 100.0, unit="m2")), self.app.refset, period=60.0)
+        self.assertTrue([m for m in rep1["missing_inputs"] if m["field"] == "m_masonry"], rep1["missing_inputs"])
         r0, r1 = self.app.engine.run(doc0, None, 60.0), self.app.engine.run(doc1, None, 60.0)
         self.assertEqual(r1["results"]["A13-01"]["value"], r0["results"]["A13-01"]["value"])
         # equipment: delivery / installation factors are not in the demand ledger -> named as left out of the total

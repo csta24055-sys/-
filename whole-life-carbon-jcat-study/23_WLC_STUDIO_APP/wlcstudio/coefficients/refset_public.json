@@ -34,10 +34,12 @@
     "m2": "F-MAT-MEMBRANE-01"
    },
    "INSULATION": {
-    "kg": "F-MATKG-INSULATION-01"
+    "kg": "F-MATKG-INSULATION-01",
+    "m2": "F-MAT-INSULATION-01"
    },
    "BOARD": {
-    "kg": "F-MATKG-BOARD-01"
+    "kg": "F-MATKG-BOARD-01",
+    "m2": "F-MAT-BOARD-01"
    },
    "FINISH": {
     "m2": "F-MAT-FINISH-01",
@@ -58,41 +60,54 @@
    "GLASS": "F-DEL-GLASS",
    "ALUMINIUM": "F-DEL-ALUMINIUM",
    "INSULATION": "F-DEL-INSULATION",
-   "BOARD": "F-DEL-BOARD"
+   "BOARD": "F-DEL-BOARD",
+   "MORTAR": "F-DEL-MORTAR",
+   "MASONRY": "F-DEL-MASONRY",
+   "PLASTIC": "F-DEL-PLASTIC",
+   "FINISH": "F-DEL-FINISH",
+   "MEMBRANE": "F-DEL-MEMBRANE"
   },
   "install": {},
   "eol": {
    "CONCRETE": {
     "RECYCLE": "F-EOL-CONCRETE-RECYCLE",
-    "LANDFILL": "F-EOL-CONCRETE-LANDFILL"
+    "LANDFILL": "F-EOL-CONCRETE-LANDFILL",
+    "PROCESSING": "F-EOL-CONCRETE-PROCESSING"
    },
    "MASONRY": {
     "RECYCLE": "F-EOL-MASONRY-RECYCLE",
-    "LANDFILL": "F-EOL-MASONRY-LANDFILL"
+    "LANDFILL": "F-EOL-MASONRY-LANDFILL",
+    "PROCESSING": "F-EOL-MASONRY-PROCESSING"
    },
    "MORTAR": {
     "RECYCLE": "F-EOL-MORTAR-RECYCLE",
-    "LANDFILL": "F-EOL-MORTAR-LANDFILL"
+    "LANDFILL": "F-EOL-MORTAR-LANDFILL",
+    "PROCESSING": "F-EOL-MORTAR-PROCESSING"
    },
    "REBAR": {
     "RECYCLE": "F-EOL-REBAR-RECYCLE",
-    "LANDFILL": "F-EOL-REBAR-LANDFILL"
+    "LANDFILL": "F-EOL-REBAR-LANDFILL",
+    "PROCESSING": "F-EOL-REBAR-PROCESSING"
    },
    "STRUCTURAL_STEEL": {
     "RECYCLE": "F-EOL-STRUCTURAL_STEEL-RECYCLE",
-    "LANDFILL": "F-EOL-STRUCTURAL_STEEL-LANDFILL"
+    "LANDFILL": "F-EOL-STRUCTURAL_STEEL-LANDFILL",
+    "PROCESSING": "F-EOL-STRUCTURAL_STEEL-PROCESSING"
    },
    "ALUMINIUM": {
     "RECYCLE": "F-EOL-ALUMINIUM-RECYCLE",
-    "LANDFILL": "F-EOL-ALUMINIUM-LANDFILL"
+    "LANDFILL": "F-EOL-ALUMINIUM-LANDFILL",
+    "PROCESSING": "F-EOL-ALUMINIUM-PROCESSING"
    },
    "GLASS": {
     "RECYCLE": "F-EOL-GLASS-RECYCLE",
-    "LANDFILL": "F-EOL-GLASS-LANDFILL"
+    "LANDFILL": "F-EOL-GLASS-LANDFILL",
+    "PROCESSING": "F-EOL-GLASS-PROCESSING"
    },
    "TIMBER": {
     "RECYCLE": "F-EOL-TIMBER-RECYCLE",
-    "LANDFILL": "F-EOL-TIMBER-LANDFILL"
+    "LANDFILL": "F-EOL-TIMBER-LANDFILL",
+    "PROCESSING": "F-EOL-TIMBER-PROCESSING"
    },
    "INSULATION": {
     "RECYCLE": "F-EOL-INSULATION-RECYCLE",
@@ -101,7 +116,8 @@
    },
    "BOARD": {
     "RECYCLE": "F-EOL-BOARD-RECYCLE",
-    "PROCESSING": "F-EOL-BOARD-PROCESSING"
+    "PROCESSING": "F-EOL-BOARD-PROCESSING",
+    "LANDFILL": "F-EOL-BOARD-LANDFILL"
    },
    "PLASTIC": {
     "RECYCLE": "F-EOL-PLASTIC-RECYCLE",
@@ -110,7 +126,13 @@
    },
    "MEMBRANE": {
     "PROCESSING": "F-EOL-MEMBRANE-PROCESSING",
-    "LANDFILL": "F-EOL-MEMBRANE-LANDFILL"
+    "LANDFILL": "F-EOL-MEMBRANE-LANDFILL",
+    "RECYCLE": "F-EOL-MEMBRANE-RECYCLE"
+   },
+   "FINISH": {
+    "RECYCLE": "F-EOL-FINISH-RECYCLE",
+    "PROCESSING": "F-EOL-FINISH-PROCESSING",
+    "LANDFILL": "F-EOL-FINISH-LANDFILL"
    }
   },
   "transport": {
@@ -141,21 +163,41 @@
    },
    "ELECTRICAL": {
     "factor": "F-EQ-ELECTRICAL-01",
-    "eol": null,
+    "eol": "F-EQEOL-ELECTRICAL",
     "delivery": null,
     "install": null
    },
    "PLUMBING": {
     "factor": "F-EQ-PLUMBING-01",
-    "eol": null,
+    "eol": "F-EQEOL-PLUMBING",
     "delivery": null,
     "install": null
    },
    "CONVEYANCE": {
     "factor": "F-EQ-CONVEYANCE-01",
-    "eol": null,
+    "eol": "F-EQEOL-CONVEYANCE",
     "delivery": null,
     "install": null
+   }
+  },
+  "mass": {
+   "CONCRETE": {
+    "m3": 2350.0
+   },
+   "TIMBER": {
+    "m3": 455.0
+   },
+   "GLASS": {
+    "m2": 20.0
+   },
+   "FINISH": {
+    "m2": 0.1
+   },
+   "INSULATION": {
+    "m2": 1.49
+   },
+   "BOARD": {
+    "m2": 8.1
    }
   }
  },
@@ -177,6 +219,7 @@
    "source_value": 0.000423,
    "source_unit": "t-CO2/kWh",
    "source_year": "FY2024 actual (used for FY2025 emissions, reported 2026)",
+   "stated_in_row": "",
    "conversion": "t → kg（定義）",
    "conversion_row": ""
   },
@@ -197,6 +240,7 @@
    "source_value": 0.000423,
    "source_unit": "t-CO2/kWh",
    "source_year": "FY2024 actual (used for FY2025 emissions, reported 2026)",
+   "stated_in_row": "",
    "conversion": "t → kg（定義）",
    "conversion_row": ""
   },
@@ -217,6 +261,7 @@
    "source_value": 677.0,
    "source_unit": "kg-CO2e/kg",
    "source_year": "applies to reports from FY2024 (FY2023 actual)",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -237,6 +282,7 @@
    "source_value": 0.029,
    "source_unit": "fraction of charge per year",
    "source_year": "inventory 2025 (2016- EF)",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -257,6 +303,7 @@
    "source_value": 1.0,
    "source_unit": "% of initial charge",
    "source_year": "2019",
+   "stated_in_row": "",
    "conversion": "% → 割合（定義）",
    "conversion_row": ""
   },
@@ -277,6 +324,7 @@
    "source_value": 40.0,
    "source_unit": "%",
    "source_year": "2024",
+   "stated_in_row": "",
    "conversion": "% → 割合（定義）",
    "conversion_row": ""
   },
@@ -297,6 +345,7 @@
    "source_value": 20.0,
    "source_unit": "年",
    "source_year": "2026",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -317,6 +366,7 @@
    "source_value": 20.0,
    "source_unit": "years",
    "source_year": "2020 (BIMMS-N planned cycle in worked example)",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -337,6 +387,7 @@
    "source_value": 20.0,
    "source_unit": "years",
    "source_year": "2020 (BIMMS-N planned cycle in worked example)",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -357,6 +408,7 @@
    "source_value": 30.0,
    "source_unit": "years",
    "source_year": "2020 (BIMMS-N planned cycle in worked example)",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -377,6 +429,7 @@
    "source_value": 20.0,
    "source_unit": "years",
    "source_year": "2023",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -397,6 +450,7 @@
    "source_value": 0.05,
    "source_unit": "—",
    "source_year": "2026",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -417,6 +471,7 @@
    "source_value": 0.0,
    "source_unit": "—",
    "source_year": "2026",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -437,6 +492,7 @@
    "source_value": 30.0,
    "source_unit": "年",
    "source_year": "2026",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   },
@@ -457,6 +513,7 @@
    "source_value": 0.25,
    "source_unit": "—",
    "source_year": "2026",
+   "stated_in_row": "",
    "conversion": "×1",
    "conversion_row": ""
   }
@@ -630,6 +687,7 @@
     "source_value": 0.116,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-11-05",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -666,6 +724,7 @@
     "source_value": 0.116,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-11-05",
+    "stated_in_row": "",
     "conversion": "kg/kg × 密度 2350 kg/m3（DB の定義値 DEF）",
     "conversion_row": "density_concrete / コンクリートの密度 = 2350（DEF）"
    },
@@ -702,6 +761,7 @@
     "source_value": 0.5,
     "source_unit": "t-CO2/t-steel",
     "source_year": "2025 presentation",
+    "stated_in_row": "",
     "conversion": "t/t = kg/kg（定義）",
     "conversion_row": ""
    },
@@ -738,6 +798,7 @@
     "source_value": 2.0,
     "source_unit": "t-CO2/t-steel",
     "source_year": "2025 presentation",
+    "stated_in_row": "",
     "conversion": "t/t = kg/kg（定義）",
     "conversion_row": ""
    },
@@ -774,6 +835,7 @@
     "source_value": 80.0,
     "source_unit": "kg-CO2e/m3",
     "source_year": "2018-2025 studies",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -810,6 +872,7 @@
     "source_value": 0.064,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-10-23",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -846,6 +909,7 @@
     "source_value": 1.56,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -882,6 +946,7 @@
     "source_value": 6.0,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-09",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -918,6 +983,7 @@
     "source_value": 0.251,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -954,6 +1020,7 @@
     "source_value": 5.8,
     "source_unit": "kgCO2e/m2",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -990,6 +1057,44 @@
     "source_value": 3.2,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
+    "conversion": "×1",
+    "conversion_row": ""
+   },
+   "F-MAT-INSULATION-01": {
+    "factor_id": "F-MAT-INSULATION-01",
+    "value": 6.15,
+    "unit": "m2",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 6.15,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 3: single value cited with its source (the study's rule: only values used in a calculation)",
+    "source_tag": "WLC-COEF-DB:insulation_eps",
+    "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/b85606ef-f5ae-4ecb-52c0-08ded2026326/Documents",
+    "release_year": 2026,
+    "region": "GB",
+    "valid_until": null,
+    "boundary": "declared unit 1 m2; stage A1-A3; source modules: A1-A3; GHG: CO2e",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "demand_key": "mat_eps",
+    "demand_status": "REAL",
+    "rights_class": "3",
+    "source_org": "Styrene Packaging & Insulation Ltd",
+    "source_item": "White EPS 70 thermal insulation",
+    "source_value": 6.15,
+    "source_unit": "kgCO2e/m2",
+    "source_year": "see EPD",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1026,6 +1131,44 @@
     "source_value": 0.227,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-11-26",
+    "stated_in_row": "",
+    "conversion": "×1",
+    "conversion_row": ""
+   },
+   "F-MAT-BOARD-01": {
+    "factor_id": "F-MAT-BOARD-01",
+    "value": 1.87,
+    "unit": "m2",
+    "stages": [
+     "A1-A3"
+    ],
+    "gas_amounts": {
+     "CO2": 1.87,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 3: single value cited with its source (the study's rule: only values used in a calculation)",
+    "source_tag": "WLC-COEF-DB:plasterboard_12_5mm",
+    "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/1a5934a2-dbfb-4c70-0815-08ddcffe75a2/Documents",
+    "release_year": 2026,
+    "region": "LV",
+    "valid_until": null,
+    "boundary": "declared unit 1 m2; stage A1-A3; source modules: A1-A3; GHG: CO2e",
+    "quality_score": "CONFIRMED",
+    "category": "MATERIAL_GENERIC",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "demand_key": "mat_gypsum_board",
+    "demand_status": "REAL",
+    "rights_class": "3",
+    "source_org": "Norgips (Saurieši, Latvia)",
+    "source_item": "Norgips GKB 12.5 mm",
+    "source_value": 1.87,
+    "source_unit": "kgCO2e/m2",
+    "source_year": "see EPD",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1062,6 +1205,7 @@
     "source_value": 0.645,
     "source_unit": "kg CO2-eq/m2",
     "source_year": "KBOB/ecobau-Liste 2009/1:2022 (background UVEK LCI DQRv2:2022)",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1098,6 +1242,7 @@
     "source_value": 2.5,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-05",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1134,6 +1279,7 @@
     "source_value": 2942.43735,
     "source_unit": "kg CO2e/tonnes",
     "source_year": "2026 reporting year",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -1170,6 +1316,7 @@
     "source_value": 0.19,
     "source_unit": "kgCO2e/kg",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1206,6 +1353,7 @@
     "source_value": 0.00472,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-11-05",
+    "stated_in_row": "",
     "conversion": "kg/kg × 密度 2350 kg/m3（DB の定義値 DEF）",
     "conversion_row": "density_concrete / コンクリートの密度 = 2350（DEF）"
    },
@@ -1242,6 +1390,7 @@
     "source_value": 0.0989,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-08",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1278,6 +1427,7 @@
     "source_value": 0.0989,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-18",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1314,6 +1464,7 @@
     "source_value": 0.045,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-17",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1350,6 +1501,7 @@
     "source_value": 0.045,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-03",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1386,6 +1538,7 @@
     "source_value": 0.0629,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-09",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1422,6 +1575,7 @@
     "source_value": 0.045,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1458,6 +1612,192 @@
     "source_value": 0.0315,
     "source_unit": "kg CO₂e/kg",
     "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-11-26",
+    "stated_in_row": "",
+    "conversion": "×1",
+    "conversion_row": ""
+   },
+   "F-DEL-MORTAR": {
+    "factor_id": "F-DEL-MORTAR",
+    "value": 0.045,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.045,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_cement_cem_ii_a_ll",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG: CO2e",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "demand_key": "tr_delivery_product",
+    "demand_status": "REAL",
+    "rights_class": "1",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Cement, type CEM II/A-LL 42.5 R - A4 transport",
+    "source_value": 0.045,
+    "source_unit": "kg CO₂e/kg",
+    "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
+    "conversion": "×1",
+    "conversion_row": ""
+   },
+   "F-DEL-MASONRY": {
+    "factor_id": "F-DEL-MASONRY",
+    "value": 0.045,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.045,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_cement_cem_ii_a_ll",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG: CO2e",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "demand_key": "tr_delivery_product",
+    "demand_status": "REAL",
+    "rights_class": "1",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Cement, type CEM II/A-LL 42.5 R - A4 transport",
+    "source_value": 0.045,
+    "source_unit": "kg CO₂e/kg",
+    "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
+    "conversion": "×1",
+    "conversion_row": ""
+   },
+   "F-DEL-PLASTIC": {
+    "factor_id": "F-DEL-PLASTIC",
+    "value": 0.045,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.045,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_cement_cem_ii_a_ll",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG: CO2e",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "demand_key": "tr_delivery_product",
+    "demand_status": "REAL",
+    "rights_class": "1",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Cement, type CEM II/A-LL 42.5 R - A4 transport",
+    "source_value": 0.045,
+    "source_unit": "kg CO₂e/kg",
+    "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
+    "conversion": "×1",
+    "conversion_row": ""
+   },
+   "F-DEL-FINISH": {
+    "factor_id": "F-DEL-FINISH",
+    "value": 0.045,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.045,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_cement_cem_ii_a_ll",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG: CO2e",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "demand_key": "tr_delivery_product",
+    "demand_status": "REAL",
+    "rights_class": "1",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Cement, type CEM II/A-LL 42.5 R - A4 transport",
+    "source_value": 0.045,
+    "source_unit": "kg CO₂e/kg",
+    "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
+    "conversion": "×1",
+    "conversion_row": ""
+   },
+   "F-DEL-MEMBRANE": {
+    "factor_id": "F-DEL-MEMBRANE",
+    "value": 0.045,
+    "unit": "kg",
+    "stages": [
+     "A4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.045,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (Boverket Anvandarvillkor - Licens for anvandning av Boverkets oppna data om klimatdata (dnr 5913/2024; adapted Svensk API-licens); db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:a4_transport_cement_cem_ii_a_ll",
+    "source_url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
+    "release_year": 2026,
+    "region": "Sweden (Swedish market)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage A4; source modules: A4; GHG: CO2e",
+    "quality_score": "CONFIRMED",
+    "category": "DELIVERY_PER_QUANTITY",
+    "reliability": "CONFIRMED",
+    "data_class": "実データ（海外の代用）",
+    "demand_key": "tr_delivery_product",
+    "demand_status": "REAL",
+    "rights_class": "1",
+    "source_org": "Boverket (Swedish National Board of Housing, Building and Planning)",
+    "source_item": "Cement, type CEM II/A-LL 42.5 R - A4 transport",
+    "source_value": 0.045,
+    "source_unit": "kg CO₂e/kg",
+    "source_year": "valid from 2026-01-21 (v02.07.000); record updated 2025-12-10",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1494,6 +1834,7 @@
     "source_value": 0.54001,
     "source_unit": "kg CO2e/tonne.km",
     "source_year": "2026 reporting year",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1530,6 +1871,7 @@
     "source_value": 0.17256,
     "source_unit": "kg CO2e/tonne.km",
     "source_year": "2026 reporting year",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1566,6 +1908,7 @@
     "source_value": 0.02583,
     "source_unit": "kg CO2e/tonne.km",
     "source_year": "2026 reporting year",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1602,6 +1945,7 @@
     "source_value": 0.01321,
     "source_unit": "kg CO2e/tonne.km",
     "source_year": "2026 reporting year",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1638,6 +1982,7 @@
     "source_value": 0.10356,
     "source_unit": "kg CO2e/tonne.km",
     "source_year": "2026 reporting year",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -1674,6 +2019,7 @@
     "source_value": 2.62,
     "source_unit": "tCO2/kl",
     "source_year": "current",
+    "stated_in_row": "",
     "conversion": "t/kL = kg/L（定義）",
     "conversion_row": ""
    },
@@ -1710,6 +2056,7 @@
     "source_value": 2.05,
     "source_unit": "t-CO2/千m3",
     "source_year": "current",
+    "stated_in_row": "",
     "conversion": "t/千m3 = kg/m3（定義）",
     "conversion_row": ""
    },
@@ -1746,6 +2093,7 @@
     "source_value": 2.75,
     "source_unit": "tCO2/kl",
     "source_year": "current",
+    "stated_in_row": "",
     "conversion": "t/kL = kg/L（定義）",
     "conversion_row": ""
    },
@@ -1782,6 +2130,7 @@
     "source_value": 0.0532,
     "source_unit": "t-CO2/GJ",
     "source_year": "current",
+    "stated_in_row": "",
     "conversion": "t/GJ = kg/MJ（定義）",
     "conversion_row": ""
    },
@@ -1818,6 +2167,7 @@
     "source_value": 203.0,
     "source_unit": "g-CO2/m3",
     "source_year": "FY2024 (R6)",
+    "stated_in_row": "",
     "conversion": "g → kg（定義）",
     "conversion_row": ""
    },
@@ -1854,6 +2204,7 @@
     "source_value": 8.8e-07,
     "source_unit": "tCH4/m3",
     "source_year": "current",
+    "stated_in_row": "",
     "conversion": "t → kg（定義）。CH4 の質量",
     "conversion_row": ""
    },
@@ -1890,6 +2241,7 @@
     "source_value": 26.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -1926,6 +2278,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -1962,6 +2315,7 @@
     "source_value": 26.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -1998,6 +2352,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2034,6 +2389,7 @@
     "source_value": 26.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2070,6 +2426,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2106,6 +2463,7 @@
     "source_value": 12.2,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2142,6 +2500,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2178,6 +2537,7 @@
     "source_value": 12.2,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2214,6 +2574,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2250,6 +2611,7 @@
     "source_value": 12.2,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2286,6 +2648,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2322,6 +2685,7 @@
     "source_value": 4.2,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2358,6 +2722,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2394,6 +2759,7 @@
     "source_value": 4.2,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2430,7 +2796,45 @@
     "source_value": 0.075,
     "source_unit": "tCH4/t",
     "source_year": "current",
+    "stated_in_row": "",
     "conversion": "t/t = kg/kg（定義）。CH4 の質量",
+    "conversion_row": ""
+   },
+   "F-EOL-TIMBER-PROCESSING": {
+    "factor_id": "F-EOL-TIMBER-PROCESSING",
+    "value": 0.08700000000000001,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.08700000000000001,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_construction_waste_mixed",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_construction_waste_mixed",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: A5;C3-C4; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_construction_waste_mixed",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "建設混合廃棄物の処理（日本の代用）",
+    "source_value": 87.0,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
    "F-EOL-INSULATION-RECYCLE": {
@@ -2466,6 +2870,7 @@
     "source_value": 4.2,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2502,6 +2907,7 @@
     "source_value": 2.56,
     "source_unit": "tCO2/t",
     "source_year": "current",
+    "stated_in_row": "",
     "conversion": "t/t = kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2538,6 +2944,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2574,6 +2981,7 @@
     "source_value": 4.2,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2610,6 +3018,7 @@
     "source_value": 87.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2646,6 +3055,7 @@
     "source_value": 4.2,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2682,6 +3092,7 @@
     "source_value": 2.56,
     "source_unit": "tCO2/t",
     "source_year": "current",
+    "stated_in_row": "",
     "conversion": "t/t = kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2718,6 +3129,7 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2754,6 +3166,7 @@
     "source_value": 87.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2790,6 +3203,451 @@
     "source_value": 13.0,
     "source_unit": "kgCO2e/t",
     "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-CONCRETE-PROCESSING": {
+    "factor_id": "F-EOL-CONCRETE-PROCESSING",
+    "value": 0.026000000000000002,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.026000000000000002,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_concrete_crushing",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_concrete_crushing",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_concrete_crushing",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "コンクリート塊の破砕・再生（日本の代用）",
+    "source_value": 26.0,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-MASONRY-PROCESSING": {
+    "factor_id": "F-EOL-MASONRY-PROCESSING",
+    "value": 0.026000000000000002,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.026000000000000002,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_concrete_crushing",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_concrete_crushing",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_concrete_crushing",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "コンクリート塊の破砕・再生（日本の代用）",
+    "source_value": 26.0,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-MORTAR-PROCESSING": {
+    "factor_id": "F-EOL-MORTAR-PROCESSING",
+    "value": 0.026000000000000002,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.026000000000000002,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_concrete_crushing",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_concrete_crushing",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_concrete_crushing",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "コンクリート塊の破砕・再生（日本の代用）",
+    "source_value": 26.0,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-REBAR-PROCESSING": {
+    "factor_id": "F-EOL-REBAR-PROCESSING",
+    "value": 0.012199999999999999,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.012199999999999999,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_metal_recycling",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_metal_recycling",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_metal_recycling",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "金属の再資源化の処理（日本の代用）",
+    "source_value": 12.2,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-STRUCTURAL_STEEL-PROCESSING": {
+    "factor_id": "F-EOL-STRUCTURAL_STEEL-PROCESSING",
+    "value": 0.012199999999999999,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.012199999999999999,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_metal_recycling",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_metal_recycling",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_metal_recycling",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "金属の再資源化の処理（日本の代用）",
+    "source_value": 12.2,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-ALUMINIUM-PROCESSING": {
+    "factor_id": "F-EOL-ALUMINIUM-PROCESSING",
+    "value": 0.012199999999999999,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.012199999999999999,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_metal_recycling",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_metal_recycling",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_metal_recycling",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "金属の再資源化の処理（日本の代用）",
+    "source_value": 12.2,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-GLASS-PROCESSING": {
+    "factor_id": "F-EOL-GLASS-PROCESSING",
+    "value": 0.08700000000000001,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.08700000000000001,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_construction_waste_mixed",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_construction_waste_mixed",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: A5;C3-C4; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_construction_waste_mixed",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "建設混合廃棄物の処理（日本の代用）",
+    "source_value": 87.0,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-BOARD-LANDFILL": {
+    "factor_id": "F-EOL-BOARD-LANDFILL",
+    "value": 0.08700000000000001,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.08700000000000001,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_construction_waste_mixed",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_construction_waste_mixed",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: A5;C3-C4; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_construction_waste_mixed",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "建設混合廃棄物の処理（日本の代用）",
+    "source_value": 87.0,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-FINISH-RECYCLE": {
+    "factor_id": "F-EOL-FINISH-RECYCLE",
+    "value": 0.004200000000000001,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.004200000000000001,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (value set by this study; cited single values with attribution; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:wa_sorting",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_sorting",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3; GHG: CO2e",
+    "quality_score": "P3",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P3",
+    "data_class": "暫定",
+    "demand_key": "wa_sorting",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "1",
+    "source_org": "this study (provisional fill)",
+    "source_item": "選別（建設廃棄物の中間処理）",
+    "source_value": 4.2,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-FINISH-PROCESSING": {
+    "factor_id": "F-EOL-FINISH-PROCESSING",
+    "value": 0.08700000000000001,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.08700000000000001,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_construction_waste_mixed",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_construction_waste_mixed",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: A5;C3-C4; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_construction_waste_mixed",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "建設混合廃棄物の処理（日本の代用）",
+    "source_value": 87.0,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-FINISH-LANDFILL": {
+    "factor_id": "F-EOL-FINISH-LANDFILL",
+    "value": 0.013000000000000001,
+    "unit": "kg",
+    "stages": [
+     "C4"
+    ],
+    "gas_amounts": {
+     "CO2": 0.013000000000000001,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:wa_landfill_inert",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_landfill_inert",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C4; source modules: C4; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "wa_landfill_inert",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "安定型埋立（日本の代用）",
+    "source_value": 13.0,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "kg/t → kg/kg（定義）",
+    "conversion_row": ""
+   },
+   "F-EOL-MEMBRANE-RECYCLE": {
+    "factor_id": "F-EOL-MEMBRANE-RECYCLE",
+    "value": 0.004200000000000001,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.004200000000000001,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "rights class 1 (value set by this study; cited single values with attribution; db_incorporation=yes)",
+    "source_tag": "WLC-COEF-DB:wa_sorting",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#wa_sorting",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3; GHG: CO2e",
+    "quality_score": "P3",
+    "category": "END_OF_LIFE_ROUTE",
+    "reliability": "P3",
+    "data_class": "暫定",
+    "demand_key": "wa_sorting",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "1",
+    "source_org": "this study (provisional fill)",
+    "source_item": "選別（建設廃棄物の中間処理）",
+    "source_value": 4.2,
+    "source_unit": "kgCO2e/t",
+    "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "kg/t → kg/kg（定義）",
     "conversion_row": ""
    },
@@ -2826,6 +3684,7 @@
     "source_value": 3180.0,
     "source_unit": "kg CO2-eq/Stk.",
     "source_year": "KBOB/ecobau-Liste 2009/1:2022 (background UVEK LCI DQRv2:2022)",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -2862,8 +3721,120 @@
     "source_value": 0.14,
     "source_unit": "ratio to A1-A3 of the equipment",
     "source_year": "2026",
+    "stated_in_row": "",
     "conversion": "比 × 同じ機器の質量あたり A1-A3（研究の定義どおりの使い方）",
     "conversion_row": "heat_pump_air_water / Air-water heat pump 7 kW (per kg) = 12.4（CONFIRMED）"
+   },
+   "F-EQEOL-ELECTRICAL": {
+    "factor_id": "F-EQEOL-ELECTRICAL",
+    "value": 0.9333333333333335,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.9333333333333335,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:eq_eol",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#eq_eol",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3-C4; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "EQUIPMENT_END_OF_LIFE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "eq_eol",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "設備機器の廃棄時（製造に対する比）",
+    "source_value": 0.14,
+    "source_unit": "ratio to A1-A3 of the equipment",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "比 × 同じ配電盤の質量あたり A1-A3（EPD の 1 台 1200 kgCO2e ÷ 宣言単位の質量 180 kg、F1）",
+    "conversion_row": "switchboard_lv / Holtab HMS 1600 A low-voltage switchboard = 1200（CONFIRMED）"
+   },
+   "F-EQEOL-PLUMBING": {
+    "factor_id": "F-EQEOL-PLUMBING",
+    "value": 0.3328850325379609,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.3328850325379609,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:eq_eol",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#eq_eol",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3-C4; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "EQUIPMENT_END_OF_LIFE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "eq_eol",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "設備機器の廃棄時（製造に対する比）",
+    "source_value": 0.14,
+    "source_unit": "ratio to A1-A3 of the equipment",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "比 × 同じ機器の質量あたり A1-A3（EPD の 1 台の値 ÷ 宣言単位の質量、F1）",
+    "conversion_row": "sanitary_wc / Villeroy & Boch Nautic 1500 floor-standing WC (complete) = 76.73（CONFIRMED）"
+   },
+   "F-EQEOL-CONVEYANCE": {
+    "factor_id": "F-EQEOL-CONVEYANCE",
+    "value": 0.4489676380143506,
+    "unit": "kg",
+    "stages": [
+     "C3"
+    ],
+    "gas_amounts": {
+     "CO2": 0.4489676380143506,
+     "CH4": 0.0,
+     "N2O": 0.0,
+     "SF6": 0.0
+    },
+    "licence_status": "PERMITTED_PUBLIC",
+    "licence_basis": "value set by this study (P1), published with its derivation",
+    "source_tag": "WLC-COEF-DB:eq_eol",
+    "source_url": "study://wlc_essential_structure/09_coefficients/provisional_fill.csv@0c989ab#eq_eol",
+    "release_year": 2026,
+    "region": "Japan (provisional)",
+    "valid_until": null,
+    "boundary": "declared unit 1 kg; stage C3; source modules: C3-C4; GHG: CO2e",
+    "quality_score": "P1",
+    "category": "EQUIPMENT_END_OF_LIFE",
+    "reliability": "P1",
+    "data_class": "暫定",
+    "demand_key": "eq_eol",
+    "demand_status": "PROVISIONAL",
+    "rights_class": "3",
+    "source_org": "this study (provisional fill)",
+    "source_item": "設備機器の廃棄時（製造に対する比）",
+    "source_value": 0.14,
+    "source_unit": "ratio to A1-A3 of the equipment",
+    "source_year": "2026",
+    "stated_in_row": "",
+    "conversion": "比 × 同じ機器の質量あたり A1-A3（EPD の 1 台の値 ÷ 宣言単位の質量、F1）",
+    "conversion_row": "lift_elevator / Otis GEN2 machine-room elevator (1000 kg, 1.75 m/s, 19 stops, UC4) = 21900（CONFIRMED）"
    },
    "F-EQ-ELECTRICAL-01": {
     "factor_id": "F-EQ-ELECTRICAL-01",
@@ -2898,6 +3869,7 @@
     "source_value": 1200.0,
     "source_unit": "kgCO2e/unit",
     "source_year": "see EPD",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -2934,6 +3906,7 @@
     "source_value": 76.73,
     "source_unit": "kgCO2e/unit",
     "source_year": "2019",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    },
@@ -2970,6 +3943,7 @@
     "source_value": 21900.0,
     "source_unit": "kgCO2e/unit",
     "source_year": "see EPD",
+    "stated_in_row": "",
     "conversion": "×1",
     "conversion_row": ""
    }
@@ -3069,7 +4043,8 @@
     "url": "https://www.mlit.go.jp/common/001898983.pdf",
     "used_in_calculation": [
      "F-MAT-TIMBER-01",
-     "F-MATKG-TIMBER-01"
+     "F-MATKG-TIMBER-01",
+     "mass:TIMBER.m3"
     ]
    },
    "mat_timber_glulam": {
@@ -3145,7 +4120,8 @@
     "source": "Boverket (Swedish National Board of Housing, Building and Planning) / Insulating glass (IG), double glazing (4-16-4) - A1-A3 typical",
     "url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
     "used_in_calculation": [
-     "F-MATKG-GLASS-01"
+     "F-MATKG-GLASS-01",
+     "mass:GLASS.m2"
     ]
    },
    "mat_aluminium": {
@@ -3192,7 +4168,9 @@
     "source": "Boverket (Swedish National Board of Housing, Building and Planning) / Gypsum, standard plasterboard - A1-A3 typical",
     "url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
     "used_in_calculation": [
-     "F-MATKG-BOARD-01"
+     "F-MAT-BOARD-01",
+     "F-MATKG-BOARD-01",
+     "mass:BOARD.m2"
     ]
    },
    "mat_mineral_wool": {
@@ -3238,7 +4216,9 @@
     "source": "Boverket (Swedish National Board of Housing, Building and Planning) / EPS, expanded polystyrene - A1-A3 typical",
     "url": "https://www.boverket.se/contentassets/4668ed4cc3da447385788ed30bff7d49/boverkets-climate-database-version-02.07.000-en-gb.xlsx",
     "used_in_calculation": [
-     "F-MATKG-INSULATION-01"
+     "F-MAT-INSULATION-01",
+     "F-MATKG-INSULATION-01",
+     "mass:INSULATION.m2"
     ]
    },
    "mat_xps": {
@@ -3316,7 +4296,8 @@
     "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
     "used_in_calculation": [
      "F-MAT-FINISH-01",
-     "F-MATKG-FINISH-01"
+     "F-MATKG-FINISH-01",
+     "mass:FINISH.m2"
     ]
    },
    "mat_copper": {
@@ -3517,7 +4498,8 @@
     "source": "Holtab AB / Holtab HMS 1600 A low-voltage switchboard",
     "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/0db08121-5994-4df0-d6a2-08dd715076f5/Documents",
     "used_in_calculation": [
-     "F-EQ-ELECTRICAL-01"
+     "F-EQ-ELECTRICAL-01",
+     "F-EQEOL-ELECTRICAL（換算）"
     ]
    },
    "eq_cable": {
@@ -3563,7 +4545,8 @@
     "source": "Otis Electric Elevator Co. / Otis GEN2 machine-room elevator (1000 kg, 1.75 m/s, 19 stops, UC4)",
     "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/7d51af67-b78d-4aeb-93b9-08dc3c72202b/Documents",
     "used_in_calculation": [
-     "F-EQ-CONVEYANCE-01"
+     "F-EQ-CONVEYANCE-01",
+     "F-EQEOL-CONVEYANCE（換算）"
     ]
    },
    "eq_sanitary_ware": {
@@ -3579,7 +4562,8 @@
     "source": "Villeroy & Boch AG / Villeroy & Boch Nautic 1500 floor-standing WC (complete)",
     "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/b567b22a-7353-4905-411c-08d92a4c0fd0/Data",
     "used_in_calculation": [
-     "F-EQ-PLUMBING-01"
+     "F-EQ-PLUMBING-01",
+     "F-EQEOL-PLUMBING（換算）"
     ]
    },
    "eq_pv_panel": {
@@ -3625,7 +4609,10 @@
     "source": "this study (provisional fill) / 設備機器の廃棄時（製造に対する比）",
     "url": "",
     "used_in_calculation": [
-     "F-EQEOL-HVAC"
+     "F-EQEOL-CONVEYANCE",
+     "F-EQEOL-ELECTRICAL",
+     "F-EQEOL-HVAC",
+     "F-EQEOL-PLUMBING"
     ]
    },
    "tr_truck": {
@@ -3709,8 +4696,13 @@
      "F-DEL-ALUMINIUM",
      "F-DEL-BOARD",
      "F-DEL-CONCRETE",
+     "F-DEL-FINISH",
      "F-DEL-GLASS",
      "F-DEL-INSULATION",
+     "F-DEL-MASONRY",
+     "F-DEL-MEMBRANE",
+     "F-DEL-MORTAR",
+     "F-DEL-PLASTIC",
      "F-DEL-REBAR",
      "F-DEL-STRUCTURAL_STEEL",
      "F-DEL-TIMBER"
@@ -3932,8 +4924,12 @@
     "source": "this study (provisional fill) / 建設混合廃棄物の処理（日本の代用）",
     "url": "",
     "used_in_calculation": [
+     "F-EOL-BOARD-LANDFILL",
      "F-EOL-BOARD-PROCESSING",
-     "F-EOL-MEMBRANE-PROCESSING"
+     "F-EOL-FINISH-PROCESSING",
+     "F-EOL-GLASS-PROCESSING",
+     "F-EOL-MEMBRANE-PROCESSING",
+     "F-EOL-TIMBER-PROCESSING"
     ]
    },
    "wa_landfill_inert": {
@@ -3951,6 +4947,7 @@
     "used_in_calculation": [
      "F-EOL-ALUMINIUM-LANDFILL",
      "F-EOL-CONCRETE-LANDFILL",
+     "F-EOL-FINISH-LANDFILL",
      "F-EOL-GLASS-LANDFILL",
      "F-EOL-INSULATION-LANDFILL",
      "F-EOL-MASONRY-LANDFILL",
@@ -4022,8 +5019,11 @@
     "source": "this study (provisional fill) / コンクリート塊の破砕・再生（日本の代用）",
     "url": "",
     "used_in_calculation": [
+     "F-EOL-CONCRETE-PROCESSING",
      "F-EOL-CONCRETE-RECYCLE",
+     "F-EOL-MASONRY-PROCESSING",
      "F-EOL-MASONRY-RECYCLE",
+     "F-EOL-MORTAR-PROCESSING",
      "F-EOL-MORTAR-RECYCLE"
     ]
    },
@@ -4040,8 +5040,11 @@
     "source": "this study (provisional fill) / 金属の再資源化の処理（日本の代用）",
     "url": "",
     "used_in_calculation": [
+     "F-EOL-ALUMINIUM-PROCESSING",
      "F-EOL-ALUMINIUM-RECYCLE",
+     "F-EOL-REBAR-PROCESSING",
      "F-EOL-REBAR-RECYCLE",
+     "F-EOL-STRUCTURAL_STEEL-PROCESSING",
      "F-EOL-STRUCTURAL_STEEL-RECYCLE"
     ]
    },
@@ -4059,8 +5062,10 @@
     "url": "",
     "used_in_calculation": [
      "F-EOL-BOARD-RECYCLE",
+     "F-EOL-FINISH-RECYCLE",
      "F-EOL-GLASS-RECYCLE",
      "F-EOL-INSULATION-RECYCLE",
+     "F-EOL-MEMBRANE-RECYCLE",
      "F-EOL-PLASTIC-RECYCLE",
      "F-EOL-TIMBER-RECYCLE"
     ]
@@ -4890,7 +5895,8 @@
     "url": "",
     "used_in_calculation": [
      "F-DEL-CONCRETE（換算）",
-     "F-MAT-CONCRETE-01（換算）"
+     "F-MAT-CONCRETE-01（換算）",
+     "mass:CONCRETE.m3"
     ]
    },
    "density_steel": {

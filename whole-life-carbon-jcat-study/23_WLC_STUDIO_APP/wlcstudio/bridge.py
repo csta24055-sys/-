@@ -389,6 +389,25 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
     fp = factor_profile(refset)
     P = fp["profile"]
     F_ = refset["data"]["factors"]
+    MASS = P.get("mass") or {}
+
+    def kg_per(cls, u):
+        """kg per unit of a quantity: t / kg by definition, m3 / m2 by the F1 mass conversion the reference set states
+        for the class (a density of its own data, never assumed here). None: the mass is not known."""
+        return TO_KG.get(u) or (MASS.get(cls) or {}).get(u)
+
+    def row_conv(cls, qu, fu):
+        """the row conversion quantity unit -> factor unit the engine needs (F1; it neither chains nor inverts)"""
+        if not fu or fu == qu or (qu in TO_KG and fu in TO_KG):
+            return None
+        a, b = kg_per(cls, qu), kg_per(cls, fu)
+        if a is None or b is None:
+            return None
+        return {"from_unit": qu, "to_unit": fu, "factor": a / b,
+                "basis": "F1 質量換算：%s %g kg/%s（参照セット %s）" % (cls, a, qu, refset.get("name"))}
+
+    def unit_ok(cls, fu, qu):
+        return _same_dim(fu, qu) or row_conv(cls, qu, fu) is not None
     d = _Doc(today)
     V = values.get
     missing_inputs: list[dict] = []
@@ -632,7 +651,7 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
     def _mass_row(f_, c_, u_):
         """Would this field make a row with an installed mass? (a mass unit with a factor, as in the loop below)"""
         v_ = V(f_)
-        if not _competes(v_) or f_ in skip or (v_.unit or u_) not in TO_KG:
+        if not _competes(v_) or f_ in skip or kg_per(c_, v_.unit or u_) is None:
             return False
         fac_ = P["material"].get(c_, {})
         return bool(fac_.get(v_.unit or u_) or fac_.get("kg")) and (basis == "DESIGN" or w is not None)
@@ -668,10 +687,10 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
         Q/(1-w), installed = Q; otherwise ordered = Q, installed = Q(1-w)); the other arguments let the shared inputs be
         tried at another value (would another basis, a distance other than 0, another route … let the row act?). Also
         asked for a quantity of 0 (no row): would a quantity other than 0 act?"""
-        kg_ = TO_KG.get(qu)
+        kg_ = kg_per(cls, qu)
         if eol_ == "route":
             eol_ = P["eol"].get(cls, {}).get(route)
-        del_ok_ = bool(P["delivery"].get(cls)) and _same_dim(F_[P["delivery"][cls]]["unit"], qu)
+        del_ok_ = bool(P["delivery"].get(cls)) and unit_ok(cls, F_[P["delivery"][cls]]["unit"], qu)
         has_ord = kg_ is not None and (b_ != "DESIGN" or (w is not None and w < 1))
         has_ins = kg_ is not None and (b_ == "DESIGN" or w is not None)
         a_ = {"A1-A3"} if w is not None else set()
@@ -697,7 +716,7 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
         only the massless placeholder (not given, an end-of-life stage in the boundary)? Then the route would be
         required (_mass_row above) and the calculation refused: such a value is not one that changes the total."""
         fac_ = P["material"].get(cls, {})
-        return route_massless and qu in TO_KG and bool(fac_.get(qu) or fac_.get("kg")) and (b_ == "DESIGN" or w is not None)
+        return route_massless and kg_per(cls, qu) is not None and bool(fac_.get(qu) or fac_.get("kg")) and (b_ == "DESIGN" or w is not None)
 
     for fid, cls, label, unit, units, div, grp in FL.MATERIALS:
         v = V(fid)
@@ -727,7 +746,7 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
             blocked_u = {}             # accepted unit -> why a value other than 0 in it could not change the total
             if stages is not None and not whole_:
                 for u_ in units0:
-                    if not (fac0.get(u_) or (fac0.get("kg") if u_ in TO_KG else None)):
+                    if not (fac0.get(u_) or (fac0.get("kg") if kg_per(cls, u_) else None)):
                         blocked_u[u_] = "factor"
                     elif needs_route(u_, cls, basis):
                         # a row with an end-of-life mass, which needs the route (not given): such a value refuses the
@@ -763,7 +782,7 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
             continue
         q, qu = float(v.value), v.unit or unit
         fac = P["material"].get(cls, {})
-        factor_id = fac.get(qu) or (fac.get("kg") if qu in TO_KG else None)
+        factor_id = fac.get(qu) or (fac.get("kg") if kg_per(cls, qu) else None)
         if factor_id is None:
             d.unconnected.append({"label": label, "reason": "単位 %s の原単位が参照セットに無い（%s）" % (qu, "・".join(fac) or "なし")})
             missing(fid, mat_stages, "数量の単位 %s の原単位が無いので計算に入っていない" % qu, kind="material")
@@ -776,7 +795,7 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
         qst = _es(v)
         states = {"quantity": qst}
         inst = P["install"].get(cls)
-        if inst and not _same_dim(F_[inst]["unit"], qu):
+        if inst and not unit_ok(cls, F_[inst]["unit"], qu):
             d.unconnected.append({"label": label + "の更新時の施工（B4）",
                                   "reason": "施工の原単位の単位 %s と数量の単位 %s が合わないので数えない" % (F_[inst]["unit"], qu)})
             rc, _, _ = _num(common["m_refresh_cycle"])
@@ -800,7 +819,9 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
         row["quantity_basis"] = basis
         # masses as the engine reads them (A13-05): DESIGN: ordered = Q/(1-w), installed = Q; otherwise ordered = Q,
         # installed = Q(1-w). Delivery carries the ordered mass, end of life the installed mass.
-        kg = TO_KG.get(qu)
+        kg = kg_per(cls, qu)
+        if kg is not None and qu not in TO_KG:
+            how.append("質量 %g kg/%s（参照セットの F1 換算。運搬・解体・更新に使う）" % (kg, qu))
         if kg is None:
             ordered_kg = installed_kg = None
         elif basis == "DESIGN":
@@ -830,7 +851,7 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
             states.update({"transport.mass_t": _derived(qst, *(wb if basis == "DESIGN" else (b_state,))), "transport.distance_km": dst})
             how.append("運搬 トンキロ（%s・%s km）" % (mv_, dist))
             used_tkm = True
-        elif P["delivery"].get(cls) and _same_dim(F_[P["delivery"][cls]]["unit"], qu) and delivered_known:
+        elif P["delivery"].get(cls) and unit_ok(cls, F_[P["delivery"][cls]]["unit"], qu) and delivered_known:
             row.update({"transport.mass_t": None, "transport.distance_km": None, "transport.mode": None,
                         "transport.factor_id": None, "transport.delivery_factor_id": P["delivery"][cls]})
             how.append("運搬 参照セットの配送原単位 %s（数量あたり。距離・手段の入力ではない）" % P["delivery"][cls])
@@ -838,7 +859,7 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
         else:
             row.update({"transport.mass_t": None, "transport.distance_km": None, "transport.mode": None,
                         "transport.factor_id": None, "transport.delivery_factor_id": None})
-            has_del = bool(P["delivery"].get(cls)) and _same_dim(F_[P["delivery"][cls]]["unit"], qu)
+            has_del = bool(P["delivery"].get(cls)) and unit_ok(cls, F_[P["delivery"][cls]]["unit"], qu)
             if kg is not None and ordered_kg is None:
                 # DESIGN: the delivered (ordered) mass Q/(1-w) needs the waste rate (then tonne-km or the delivery factor)
                 why, cause = "廃棄率が未取得で発注量（運搬する量）が決まらない", "waste"
@@ -878,7 +899,12 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
         row["states"] = states
         eol = P["eol"].get(cls, {}).get(route)
         # no "composition" key: an empty composition list counts as present and would make the row a composite
-        row["@tables"] = {"end_of_life.routes": [{"route": route, "fraction": 1.0, "factor_id": eol}], "conversions": []}
+        convs = []
+        for fid_ in (factor_id, row.get("transport.delivery_factor_id"), row.get("installation_factor_id")):
+            c_ = row_conv(cls, qu, F_[fid_]["unit"]) if fid_ else None
+            if c_ and c_ not in convs:
+                convs.append(c_)
+        row["@tables"] = {"end_of_life.routes": [{"route": route, "fraction": 1.0, "factor_id": eol}], "conversions": convs}
         rows.append(row)
         for s in states.values():
             d.used_states.add("OBSERVED" if s == "EXPLICIT_ZERO" else s)
@@ -917,7 +943,7 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
         # the end-of-life stages (C2〜C4, and B4 / B5 that repeat them) are reached only through a row with a mass: an
         # m3 / m2 row has no end-of-life mass whatever the basis, the waste rate or the haul distance (its own gap says
         # 「t か kg で入れると」), so these inputs are not named as gaps of C2〜C4 without one
-        mass_rows = any(r_["quantity_unit"] in TO_KG for r_ in rows)
+        mass_rows = any(kg_per(r_["material_class"], r_["quantity_unit"]) is not None for r_ in rows)
         eol_st = (("C2",) + route_st) if mass_rows else ()
         if _never("m_quantity_basis", qb) and (w is None or w > 0):
             missing("m_quantity_basis", ("A1-A3", "A4") + eol_st, "数量の基準（設計・発注・竣工）が%s：廃棄分の扱いが決まらない"

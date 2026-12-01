@@ -1,14 +1,6 @@
 slot,reason
-material.BOARD.m2,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（kg）なら計算できる
-material.GLASS.m2,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（kg）なら計算できる
-material.INSULATION.m2,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（kg）なら計算できる
 material.MASONRY.m2,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（kg）なら計算できる
 material.MEMBRANE.kg,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（m2）なら計算できる
-delivery.FINISH,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
-delivery.MASONRY,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
-delivery.MEMBRANE,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
-delivery.MORTAR,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
-delivery.PLASTIC,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
 install.ALUMINIUM,材料別の施工（A5）の係数は需要台帳に無い
 install.BOARD,材料別の施工（A5）の係数は需要台帳に無い
 install.CONCRETE,材料別の施工（A5）の係数は需要台帳に無い
@@ -22,41 +14,25 @@ install.PLASTIC,材料別の施工（A5）の係数は需要台帳に無い
 install.REBAR,材料別の施工（A5）の係数は需要台帳に無い
 install.STRUCTURAL_STEEL,材料別の施工（A5）の係数は需要台帳に無い
 install.TIMBER,材料別の施工（A5）の係数は需要台帳に無い
-eol.ALUMINIUM.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.ALUMINIUM.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.BOARD.LANDFILL,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.BOARD.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.CONCRETE.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.CONCRETE.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.FINISH.LANDFILL,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.FINISH.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.FINISH.RECYCLE,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.FINISH.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.GLASS.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.GLASS.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.INSULATION.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.MASONRY.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.MASONRY.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.MEMBRANE.RECYCLE,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.MEMBRANE.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.MORTAR.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.MORTAR.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.PLASTIC.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.REBAR.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.REBAR.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.STRUCTURAL_STEEL.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.STRUCTURAL_STEEL.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
-eol.TIMBER.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
 eol.TIMBER.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
 equipment.CONVEYANCE.delivery,設備の搬入係数は需要台帳に無い
 equipment.CONVEYANCE.install,設備の施工係数は需要台帳に無い
-equipment.CONVEYANCE.eol,廃棄時の比を掛ける質量あたりの製造値が無い（1 台あたりの値だけ）
 equipment.ELECTRICAL.delivery,設備の搬入係数は需要台帳に無い
 equipment.ELECTRICAL.install,設備の施工係数は需要台帳に無い
-equipment.ELECTRICAL.eol,廃棄時の比を掛ける質量あたりの製造値が無い（1 台あたりの値だけ）
 equipment.HVAC.delivery,設備の搬入係数は需要台帳に無い
 equipment.HVAC.install,設備の施工係数は需要台帳に無い
 equipment.PLUMBING.delivery,設備の搬入係数は需要台帳に無い
 equipment.PLUMBING.install,設備の施工係数は需要台帳に無い
-equipment.PLUMBING.eol,廃棄時の比を掛ける質量あたりの製造値が無い（1 台あたりの値だけ）
 water.municipal_waste,日本の実データは廃プラの焼却だけで、一般廃棄物の全量には当てられない（参照データとして登録）

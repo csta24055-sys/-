@@ -105,6 +105,21 @@ def _url(r) -> str:
     return "study://wlc_essential_structure/09_coefficients/%s@%s#%s" % (r.get("batch") or "factor_db", SOURCE_COMMIT, r["factor_key"])
 
 
+def _from_text(r, spec: str):
+    """F1 on the stated data of one row: "regex:<rx>" = a number stated in its notes / declared unit;
+    "value/regex:<rx>" = its value divided by that number (e.g. per unit / declared mass per unit = per kg)."""
+    op, rx = spec.split(":", 1)
+    m = re.search(rx, (r.get("notes") or "") + " | " + (r.get("declared_unit") or ""))
+    if not m:
+        raise BuildError("%s: 行の記載から数値が読めない（%s）" % (r["factor_key"], rx))
+    x = float(m.group(1).replace(",", ""))
+    if op == "regex":
+        return x
+    if op == "value/regex":
+        return r["v"] / x
+    raise BuildError("換算の指定が不明：%s" % spec)
+
+
 def _range(note: str):
     m = re.search(r"range \[([-0-9.eE]+),\s*([-0-9.eE]+)\]", note or "")
     return (float(m.group(1)), float(m.group(2))) if m else None
@@ -189,7 +204,7 @@ def build(private_path=None):
     mapping = _rows(HERE / "mapping.csv")
     factors, gwp, fields, table = {}, {}, {}, []
     profile = {"material": {}, "delivery": {}, "install": {}, "eol": {}, "transport": {}, "haul": None,
-               "fuel": {}, "op": {}, "water": {}, "equipment": {}}
+               "fuel": {}, "op": {}, "water": {}, "equipment": {}, "mass": {}}
     used_by, first_row = {}, {}
     for m in mapping:
         tgt, slot, dk = m["target"], m["slot"], m["demand_key"]
@@ -217,13 +232,13 @@ def build(private_path=None):
                 raise BuildError("%s: 解体時の処理の枠に運搬を含む行（C2 と二重）：%s" % (tgt, r["item"]))
         src.note_cited(r)
         first_row.setdefault(dk, r)
-        v = r["v"]
+        v = _from_text(r, m["value_from"]) if m["value_from"] else r["v"]
         if m["multiplier_key"]:
             mh = src.find(m["multiplier_key"], m["multiplier_item"] or None)
             if len(mh) != 1 or not src.permitted(mh[0]):
                 raise BuildError("%s: 換算の行が決まらない：%s" % (tgt, m["multiplier_key"]))
             src.note_cited(mh[0])
-            mult, mrow = mh[0]["v"], mh[0]
+            mult, mrow = (_from_text(mh[0], m["multiplier_from"]) if m["multiplier_from"] else mh[0]["v"]), mh[0]
         else:
             mult, mrow = _num(m["multiplier"]), None
         amount = v * mult
@@ -232,13 +247,20 @@ def build(private_path=None):
             used_by.setdefault(mrow["demand_key"], []).append(tgt + "（換算）")
         rec_src = {"reliability": r["reliability"], "data_class": data_class(r), "demand_key": dk, "demand_status": status.get(dk, ""),
                    "rights_class": r["rights_class"], "source_org": r["source_org"], "source_item": r["item"],
-                   "source_value": v, "source_unit": r["unit"], "source_year": r.get("reference_year", ""),
+                   "source_value": r["v"], "source_unit": r["unit"], "source_year": r.get("reference_year", ""),
+                   "stated_in_row": ("%g（%s）" % (v, m["value_from"].split(":", 1)[0])) if m["value_from"] else "",
                    "conversion": m["multiplier_basis"] or ("×1" if mult == 1 else "×%g" % mult),
                    "conversion_row": (mrow["factor_key"] + " / " + mrow["item"] + " = %g（%s）" % (mrow["v"], mrow["reliability"])) if mrow else ""}
         table.append(dict({"target": tgt, "slot": slot, "value": amount, "unit": m["unit"], "gas": m["gas"],
                            "db_factor_key": r["factor_key"], "url": _url(r), "basis": m["basis"], "note": m["note"]}, **rec_src))
         if kind == "gwp":
             gwp[tgt.split(":")[1]] = amount
+            continue
+        if kind == "mass":
+            # F1: mass per unit of a class (kg per m3 / m2), stated by the row that also gives its factor (or the DB's
+            # DEF density). The bridge derives ordered / installed masses with it and passes it as the row's conversion
+            cls_, u_ = tgt.split(":", 1)[1].split(".")
+            profile["mass"].setdefault(cls_, {})[u_] = amount
             continue
         if kind == "field":
             fid = tgt.split(":", 1)[1]
@@ -363,9 +385,20 @@ def unconnected(profile):
     from wlcstudio.bridge import factor_profile
     fp = factor_profile(json.loads((APP_BASE / "samples" / "refset_fictional.json").read_text(encoding="utf-8")))["profile"]
     out = []
+    mass = profile.get("mass") or {}
+    to_kg = {"kg": 1.0, "t": 1000.0}
+
+    def kgp(cls, u):
+        return to_kg.get(u) or (mass.get(cls) or {}).get(u)
+
+    def usable(cls, u):              # a factor in u, or one reached by the F1 mass conversion (as the bridge does)
+        for fu in profile["material"].get(cls, {}):
+            if fu == u or (fu in to_kg and u in to_kg) or (kgp(cls, u) and kgp(cls, fu)):
+                return True
+        return False
     for cls, units in sorted(fp["material"].items()):
         for u in sorted(units):
-            if u not in profile["material"].get(cls, {}):
+            if not usable(cls, u):
                 out.append({"slot": "material.%s.%s" % (cls, u),
                             "reason": "この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。%s" % (
                                 "ほかの単位（%s）なら計算できる" % "・".join(sorted(profile["material"][cls])) if cls in profile["material"] else "")})
