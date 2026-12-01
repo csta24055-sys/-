@@ -48,7 +48,7 @@ PUBLIC_REFUSED_MSG = ("公開デモでは資料の読み込みと住所の調査
 USER_STATES = ("confirmed", "assumption", "not_applicable", "not_obtained", "not_computable")
 NA_CONTEXT = tuple(f for f, F_ in FL.FIELDS.items() if F_.get("na_context"))   # 適用外 only where the value cannot act
 DISCLAIMER = ("WLC Studio は研究用の試作です。計算の核は独立に作った概念モデル（70 評価単位）で、J-CAT の複製・認定品・互換品ではありません。"
-              "原単位は研究の係数データベースのうち公開アプリに組み込める値（権利区分 1）だけで、多くは海外の値を日本の代用にしたものです。"
+              "原単位は研究の係数セット（実データ・推定・暫定の区別つき。暫定値は信頼性未確認、海外の値は日本の代用を含む）です。"
               "参照セットに無い原単位は 0 にせず未算定として扱います。実在の建物での算定精度は検証していません。")
 PRIVACY = ("入力・資料・住所はこの端末の中（var/）にだけ保存します。住所は検索のときだけ国土地理院に、座標は市区町村を調べるときだけ国土地理院に送り、"
            "端末のキャッシュには残しません（PLATEAU・統計のファイルは cache/ に残ります）。資料の原本は、起動時に残すと決めたときだけ保存します。"
@@ -60,7 +60,7 @@ ATTRIBUTION = ("住所検索・逆ジオコーダ：国土地理院（地理院�
 
 
 METHOD_LABEL = {
-    "user_entered": "手入力", "structure_card": "構造の選択画面", "initial_setting": "初期設定", "fictional_sample": "架空デモの値",
+    "user_entered": "手入力", "structure_card": "構造の選択画面", "initial_setting": "初期設定", "coefficient_db": "係数データベース（初期設定）", "fictional_sample": "架空デモの値",
     "plateau_attribute": "PLATEAU の属性", "plateau_roof_x_storeys": "PLATEAU の屋根面積×地上階数（仮定）",
     "plateau_usage_hint": "PLATEAU の用途からの対応", "rasmi_mi_x_gfa": "RASMI の kg/m2 × 延床面積",
     "mlit_area_unit_x_gfa": "国交省の面積原単位 × 延床面積", "csv_quantity_sum": "数量表（CSV）の行の合計",
@@ -88,6 +88,25 @@ class App:
     def close(self):
         self.projects.close()
         self.engine.close()
+
+    def _apply_coefficient_defaults(self, pid: int) -> int:
+        """Coefficient-type fields (grid factor, refrigerant GWP / rates, equipment lives, waste rate, ...) start from the
+        connected coefficient set as 「仮定」 values the user can change. Quantities of the building are never filled.
+        Only the production set carries defaults; nothing is filled from the fictional fixture."""
+        n = 0
+        for fid, d in (self.refset.get("wlcstudio_defaults") or {}).items():
+            if fid not in FL.FIELDS:
+                continue
+            lo, hi = d.get("low"), d.get("high")
+            unc = Uncertainty("scenario", lo, hi, basis="研究の暫定値の幅") if lo is not None and hi is not None and lo <= d["value"] <= hi \
+                else Uncertainty("unknown")
+            note = "初期設定（係数データベース・%s・%s）：%s %s。%s。%s" % (
+                d["data_class"], d["reliability"], d["source_org"], d["source_item"], d["note"] or "", "実際の値が分かれば入れ直す")
+            self.projects.put(pid, Value(fid, "assumption", d["value"], FL.FIELDS[fid].get("unit", ""), method="coefficient_db",
+                                         source_detail=d.get("url") or "", factor_version="%s %s" % (self.refset["name"], self.refset["version"]),
+                                         permission="権利区分 %s" % d["rights_class"], uncertainty=unc, note=note[:400]))
+            n += 1
+        return n
 
     # ------------------------------------------------------------------ helpers
     def _project_view(self, pid: int) -> dict:
@@ -125,7 +144,9 @@ class App:
                                   "structure_label": next(s["label"] for s in FL.STRUCTURES if s["id"] == p["structure"]),
                                   "progress": self.projects.progress(p["id"])} for p in self.projects.list()]
                 if method == "POST":
-                    return 201, {"id": self.projects.create(str(b.get("name") or ""), str(b.get("structure") or ""))}
+                    pid_ = self.projects.create(str(b.get("name") or ""), str(b.get("structure") or ""))
+                    self._apply_coefficient_defaults(pid_)
+                    return 201, {"id": pid_}
             pid = _int(parts[1]) if len(parts) > 1 else None
             if pid is None:
                 raise ApiError(404, "そのページは無い")
@@ -191,7 +212,9 @@ class App:
                              "missing_required": rep["missing_required"], "binding_coverage": bridge.binding_coverage()}
         if method == "POST" and parts == ["demo"]:
             from .demo import create_demo
-            return 201, {"id": create_demo(self.projects)}
+            pid_ = create_demo(self.projects)
+            self._apply_coefficient_defaults(pid_)        # coefficients of the demo come from the coefficient set, not fictional
+            return 201, {"id": pid_}
         raise ApiError(404, "そのページは無い")
 
     def meta(self) -> dict:
@@ -643,9 +666,9 @@ def _factor_note(refset: dict) -> str:
         k = rec.get("data_class") or "区分の記録なし"
         counts[k] = counts.get(k, 0) + 1
     detail = "、".join("%s %d" % kv for kv in sorted(counts.items()))
-    return ("原単位セット %s / %s（研究の係数データベースのうち、公開アプリに組み込める権利区分 1 の値だけ。%s）。"
-            "海外の値は日本の代用で、参照セットに無い原単位は 0 にせず未算定として表示する。"
-            % (refset["name"], refset["version"], detail))
+    return ("原単位セット %s / %s（研究の係数セット：需要 124 行、実データ 74.2%%・推定 0.8%%・暫定 25.0%% の構成のまま接続。"
+            "公開の条件も研究のまま。計算に使う原単位の内訳：%s）。暫定値は信頼性未確認、海外の値は日本の代用。"
+            "参照セットに無い原単位は 0 にせず未算定として表示する。" % (refset["name"], refset["version"], detail))
 
 
 # engine unit -> stage it counts in (specs/system.py COMP and its feeders) and the screen fields that usually complete it

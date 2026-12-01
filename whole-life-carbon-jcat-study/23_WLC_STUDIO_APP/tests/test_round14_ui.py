@@ -583,7 +583,9 @@ class FourteenthRoundUiTests(unittest.TestCase):
         self.assertFalse(any("（「地上階数」） ／ " in x for x in r["t"]), r["t"])
         self.assertFalse(any(x.startswith(WARN_GRID) or "／ " + WARN_GRID in x for x in r["t"]), r["t"])
         self.assertEqual(r["a"]["value"], 1000, r)
-        self.assertEqual(r["bGrid"]["state"], None, r)
+        # B's grid factor is untouched by A's warning: only its initial value (the coefficient set's, 2026-12-01), no save
+        self.assertIn(r["bGrid"]["state"], (None, "assumption"), r)
+        self.assertLessEqual(len(r["bGrid"]["hist"]), 1, r)
         r = self.flow("wrongProjectHub")
         self.assertEqual(r["where"]["name"], "B社ビル", r)
         self.assertIn("「A社ビル」：" + WARN_GRID, r["now"], r)

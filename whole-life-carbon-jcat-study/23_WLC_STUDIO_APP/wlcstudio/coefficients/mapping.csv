@@ -1,58 +1,87 @@
-factor_id,slot,unit,db_factor_key,db_item_prefix,db_unit,multiplier,multiplier_key,multiplier_basis,gas,note
-F-MATKG-CONCRETE-01,material.CONCRETE.kg,kg,concrete_ready_mix_c30_37,"Ready-mix made concrete, buildings C30/37 - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,普通強度の代表として C30/37（研究 10 章と同じ行）
-F-MAT-CONCRETE-01,material.CONCRETE.m3,m3,concrete_ready_mix_c30_37,"Ready-mix made concrete, buildings C30/37 - A1-A3 typical",kg CO₂e/kg,,density_concrete,kg/kg × 密度 2350 kg/m3（DB の定義値 DEF）,CO2e,研究 10 章と同じ換算（rho_conc）
-F-MATKG-REBAR-01,material.REBAR.kg,kg,rebar,"Steel rebar, unprocessed, 100 % scrap-based, excl. alloy - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,電炉（スクラップ 100%）の鉄筋
-F-MATKG-STRUCTURAL_STEEL-01,material.STRUCTURAL_STEEL.kg,kg,steel_structural_section,"Structural steel, all sorts, 80 % primary material - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,
-F-MATKG-TIMBER-01,material.TIMBER.kg,kg,timber_sawn_softwood,"Sawn timber, u 16 %, coniferous - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,製材（針葉樹）。m3 の係数は密度の DB 行が無いので作らない
-F-MATKG-GLASS-01,material.GLASS.kg,kg,glass_igu_double,"Insulating glass (IG), double glazing (4-16-4) - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,研究 10 章と同じ複層ガラス。m2 の係数は面密度の DB 行が無いので作らない
-F-MATKG-ALUMINIUM-01,material.ALUMINIUM.kg,kg,aluminium_extrusion_primary,"Aluminium profile, primary - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,研究 10 章と同じ（サッシの形材、新地金）
-F-MATKG-MASONRY-01,material.MASONRY.kg,kg,aac_block,"Autoclaved Aerated Concrete, (AAC) - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,画面の分類「組積・ALC・押出成形板」の代表として ALC（AAC）。れんがは 0.251
-F-MATKG-MEMBRANE-01,material.MEMBRANE.kg,kg,pvc_membrane_roofing,"Waterproofing sheet, PVC - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,塩ビ系防水シート。アスファルト防水（研究 10 章の暫定値）は区分 3 のため公開アプリには入れない
-F-MATKG-INSULATION-01,material.INSULATION.kg,kg,insulation_eps,"EPS, expanded polystyrene - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,研究 10 章と同じ EPS
-F-MATKG-BOARD-01,material.BOARD.kg,kg,gypsum_board_standard,"Gypsum, standard plasterboard - A1-A3 typical",kg CO₂e/kg,1,,,CO2e,研究 10 章と同じ石膏ボード
-F-MATKG-PLASTIC-01,material.PLASTIC.kg,kg,pvc,Plastics: PVC (incl. forming) - material use,kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義 1 t = 1000 kg）,CO2e,配管・シートの代表として成形を含む PVC
-F-DEL-CONCRETE,delivery.CONCRETE,m3,a4_transport_concrete_ready_mix_c30_37,"Ready-mix made concrete, buildings C30/37 - A4 transport",kg CO₂e/kg,,density_concrete,kg/kg × 密度 2350 kg/m3（DB の定義値 DEF）,CO2e,距離・手段が無いときだけ使う数量あたりの配送（スウェーデンの輸送シナリオ）
-F-DEL-REBAR,delivery.REBAR,kg,a4_transport_rebar,"Steel rebar, unprocessed, 100 % scrap-based, excl. alloy - A4 transport",kg CO₂e/kg,1,,,CO2e,同上
-F-DEL-STRUCTURAL_STEEL,delivery.STRUCTURAL_STEEL,kg,a4_transport_steel_structural_section,"Structural steel, all sorts, 80 % primary material - A4 transport",kg CO₂e/kg,1,,,CO2e,同上
-F-DEL-TIMBER,delivery.TIMBER,kg,a4_transport_timber_glulam,"Glulam, u 12 %, spruce - A4 transport",kg CO₂e/kg,1,,,CO2e,同上（集成材の輸送を木材の代表に）
-F-DEL-GLASS,delivery.GLASS,kg,a4_transport_glass_float,Floatglass (FG) - A4 transport,kg CO₂e/kg,1,,,CO2e,同上
-F-DEL-ALUMINIUM,delivery.ALUMINIUM,kg,a4_transport_aluminium_extrusion_primary,"Aluminium profile, primary - A4 transport",kg CO₂e/kg,1,,,CO2e,同上
-F-DEL-INSULATION,delivery.INSULATION,kg,a4_transport_insulation_eps,"EPS, expanded polystyrene - A4 transport",kg CO₂e/kg,1,,,CO2e,同上
-F-DEL-BOARD,delivery.BOARD,kg,a4_transport_gypsum_board_standard,"Gypsum, standard plasterboard - A4 transport",kg CO₂e/kg,1,,,CO2e,同上
-F-TR-TRUCK_SMALL,transport.TRUCK_SMALL,tkm,transport_truck_freight,"HGV non-refrigerated diesel Rigid (>3.5 - 7.5 tonnes), Average laden",kg CO2e/tonne.km,1,,,CO2e,小型トラック＝単車 3.5〜7.5 t、平均積載。燃料の上流（WTT）は含めない
-F-TR-TRUCK_LARGE,transport.TRUCK_LARGE,tkm,transport_truck_freight,"HGV non-refrigerated diesel Rigid (>17 tonnes), Average laden",kg CO2e/tonne.km,1,,,CO2e,大型トラック＝単車 17 t 超（日本の 10 t 車級）、平均積載。WTT は含めない
-F-TR-RAIL,transport.RAIL,tkm,transport_rail_freight,Freight train,kg CO2e/tonne.km,1,,,CO2e,WTT は含めない
-F-TR-SHIP,transport.SHIP,tkm,transport_ship_freight,Cargo ship General cargo Average,kg CO2e/tonne.km,1,,,CO2e,建材の内航を想定し一般貨物船の平均。WTT は含めない
-F-HAUL-1,haul,tkm,transport_truck_freight,"HGV non-refrigerated diesel Average non-refrigerated HGVs, Average laden",kg CO2e/tonne.km,1,,,CO2e,研究 10 章と同じ HGV 平均（解体材の運搬 C2）。WTT は含めない
-F-SITE-DIESEL,fuel.DIESEL,L,fuel_diesel_jp,軽油 燃料使用量当たり排出係数,tCO2/kl,1,,t/kL = kg/L（定義）,CO2,燃焼のみ（直接）
-F-OP-GAS,op.gas,m3,fuel_city_gas_jp_substitute,都市ガス 代替値（省令の排出係数）,t-CO2/千m3,1,,t/千m3 = kg/m3（定義）,CO2,研究 10 章と同じ代替値
-F-OP-OIL,op.oil,L,fuel_heavy_oil_a_jp,A重油 燃料使用量当たり排出係数,tCO2/kl,1,,t/kL = kg/L（定義）,CO2,画面の「灯油・重油」の代表として A 重油。灯油なら 2.50（-9%）
-F-OP-DHEAT,op.district_heat,MJ,district_heat_jp_substitute,熱供給（蒸気・温水・冷水） 代替値（省令の排出係数）,t-CO2/GJ,1,,t/GJ = kg/MJ（定義）,CO2,
-F-WATER,water.water,m3,water_supply,"Water - mains drinking water, France (ASTEE sector guide)",kgCO2e/m³,1,,,CO2e,日本の区分 1 の値が無い（東京都水道局は区分 3）。下水と同じ ADEME
-F-SEWAGE,water.sewage,m3,wastewater_treatment,"Wastewater treatment - urban wastewater treatment, France (ASTEE sector guide)",kgCO2e/m3,1,,,CO2e,研究 10 章の中央値と同じ（日本の処理過程の CH4・N2O だけの 0.0617 は下限）
-F-MSW,water.municipal_waste,kg,waste_incineration_mixed,Residual household waste - residual household waste - incineration,kgCO2e/tonne de déchets,0.001,,kg/t → kg/kg（定義）,CO2e,日本の一般廃棄物は焼却が主のため焼却の値
-F-EOL-CONCRETE-RECYCLE,eol.CONCRETE.RECYCLE,kg,waste_concrete_recycling_open_loop,"Concrete - waste disposal, Open-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,英国の廃棄処理係数（収集・運搬を含む値。C2 の運搬と一部重なりうる）
-F-EOL-CONCRETE-LANDFILL,eol.CONCRETE.LANDFILL,kg,waste_concrete_landfill,"Concrete - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-MASONRY-RECYCLE,eol.MASONRY.RECYCLE,kg,waste_clay_brick_recycling_open_loop,"Bricks - waste disposal, Open-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-MASONRY-LANDFILL,eol.MASONRY.LANDFILL,kg,waste_clay_brick_landfill,"Bricks - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-REBAR-RECYCLE,eol.REBAR.RECYCLE,kg,waste_metals_recycling_closed_loop,"Metals - waste disposal, Closed-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-REBAR-LANDFILL,eol.REBAR.LANDFILL,kg,waste_metals_landfill,"Metals - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-STRUCTURAL_STEEL-RECYCLE,eol.STRUCTURAL_STEEL.RECYCLE,kg,waste_metals_recycling_closed_loop,"Metals - waste disposal, Closed-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-STRUCTURAL_STEEL-LANDFILL,eol.STRUCTURAL_STEEL.LANDFILL,kg,waste_metals_landfill,"Metals - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-ALUMINIUM-RECYCLE,eol.ALUMINIUM.RECYCLE,kg,waste_metals_recycling_closed_loop,"Metals - waste disposal, Closed-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-ALUMINIUM-LANDFILL,eol.ALUMINIUM.LANDFILL,kg,waste_metals_landfill,"Metals - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-TIMBER-RECYCLE,eol.TIMBER.RECYCLE,kg,waste_timber_wood_recycling_closed_loop,"Wood - waste disposal, Closed-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-TIMBER-PROCESSING,eol.TIMBER.PROCESSING,kg,waste_timber_wood_combustion,"Wood - waste disposal, Combustion",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上（生物由来の CO2 は計上しない英国の扱い）。日本の暫定値 P3 30 kg/t より実データを優先
-F-EOL-TIMBER-LANDFILL,eol.TIMBER.LANDFILL,kg,waste_landfill_wood_semiaerobic_ch4,廃棄物の埋立処分 繊維くず・木くず等（嫌気性埋立構造以外）,tCH4/t,1,,t/t = kg/kg（定義）。CH4 の質量で持ち GWP で CO2e にする,CH4,日本の実データ（準好気性の管理型処分場を想定）
-F-EOL-GLASS-RECYCLE,eol.GLASS.RECYCLE,kg,waste_glass_recycling_open_loop,"Glass - waste disposal, Open-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,英国の廃棄処理係数（収集・運搬を含む値）
-F-EOL-GLASS-LANDFILL,eol.GLASS.LANDFILL,kg,waste_glass_landfill,"Glass - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-INSULATION-RECYCLE,eol.INSULATION.RECYCLE,kg,waste_insulation_recycling_closed_loop,"Insulation - waste disposal, Closed-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-INSULATION-LANDFILL,eol.INSULATION.LANDFILL,kg,waste_insulation_landfill,"Insulation - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-BOARD-RECYCLE,eol.BOARD.RECYCLE,kg,waste_plasterboard_drywall_recycling_closed_loop,"Plasterboard - waste disposal, Closed-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-BOARD-LANDFILL,eol.BOARD.LANDFILL,kg,waste_plasterboard_drywall_landfill,"Plasterboard - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-PLASTIC-RECYCLE,eol.PLASTIC.RECYCLE,kg,waste_plastics_average_recycling_open_loop,"Plastics: average plastics - waste disposal, Open-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
-F-EOL-PLASTIC-PROCESSING,eol.PLASTIC.PROCESSING,kg,waste_incineration_plastics_iw,合成繊維及び廃タイヤ以外の廃プラスチック類（産業廃棄物）の焼却,tCO2/t,1,,t/t = kg/kg（定義）,CO2,日本の実データ（産業廃棄物の廃プラの焼却）
-F-EOL-PLASTIC-LANDFILL,eol.PLASTIC.LANDFILL,kg,waste_plastics_average_landfill,"Plastics: average plastics - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,英国の廃棄処理係数（収集・運搬を含む値）
-F-EOL-MEMBRANE-RECYCLE,eol.MEMBRANE.RECYCLE,kg,waste_plastics_average_recycling_open_loop,"Plastics: average plastics - waste disposal, Open-loop",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,塩ビ系防水シートを樹脂として扱う
-F-EOL-MEMBRANE-PROCESSING,eol.MEMBRANE.PROCESSING,kg,waste_incineration_plastics_iw,合成繊維及び廃タイヤ以外の廃プラスチック類（産業廃棄物）の焼却,tCO2/t,1,,t/t = kg/kg（定義）,CO2,同上（日本の実データ）
-F-EOL-MEMBRANE-LANDFILL,eol.MEMBRANE.LANDFILL,kg,waste_plastics_average_landfill,"Plastics: average plastics - waste disposal, Landfill",kg CO2e/tonnes,0.001,,kg/t → kg/kg（定義）,CO2e,同上
+target,slot,unit,demand_key,db_factor_key,db_item,db_unit,db_year,multiplier,multiplier_key,multiplier_item,multiplier_basis,gas,basis,note
+F-MATKG-CONCRETE-01,material.CONCRETE.kg,kg,mat_concrete_ready_mix,concrete_ready_mix_c30_37,"Ready-mix made concrete, buildings C30/37 - A1-A3 typical",kg CO₂e/kg,,1,,,,CO2e,,需要の実データに日本の生コンの値が無い（日本の行は型枠合板）ので Boverket C30/37（研究 10 章の幅の一つ）
+F-MAT-CONCRETE-01,material.CONCRETE.m3,m3,mat_concrete_ready_mix,concrete_ready_mix_c30_37,"Ready-mix made concrete, buildings C30/37 - A1-A3 typical",kg CO₂e/kg,,,density_concrete,,kg/kg × 密度 2350 kg/m3（DB の定義値 DEF）,CO2e,,研究 10 章と同じ換算
+F-MATKG-REBAR-01,material.REBAR.kg,kg,mat_rebar,rebar_eaf_jp,電炉材（EAF）鉄鋼製品 CFP 概数,t-CO2/t-steel,,1,,,t/t = kg/kg（定義）,CO2e,,日本の値（鉄鋼連盟の概数、区分 3 の引用値）
+F-MATKG-STRUCTURAL_STEEL-01,material.STRUCTURAL_STEEL.kg,kg,mat_structural_steel,steel_bf_bof_jp,高炉材（BF-BOF）鉄鋼製品 CFP 概数,t-CO2/t-steel,,1,,,t/t = kg/kg（定義）,CO2e,,日本の値（鉄鋼連盟の概数、区分 3 の引用値）
+F-MAT-TIMBER-01,material.TIMBER.m3,m3,mat_timber_sawn,timber_sawn_kd_jp,JAS構造用製材（人工乾燥材） 製品製造時排出原単位（日本平均）,kg-CO2e/m3,,1,,,,CO2e,,日本の値（m3 あたり、区分 3 の引用値）。炭素貯留は別（STO）
+F-MATKG-TIMBER-01,material.TIMBER.kg,kg,mat_timber_sawn,timber_sawn_softwood,"Sawn timber, u 16 %, coniferous - A1-A3 typical",kg CO₂e/kg,,1,,,,CO2e,,質量あたりの日本の値が無いので Boverket（区分 1）
+F-MATKG-GLASS-01,material.GLASS.kg,kg,mat_glass_igu,glass_igu_double,"Insulating glass (IG), double glazing (4-16-4) - A1-A3 typical",kg CO₂e/kg,,1,,,,CO2e,,日本の複層ガラスの値は A1-C4（解体まで）を含むので A1-A3 の枠に使わない（二重計上の防止）
+F-MATKG-ALUMINIUM-01,material.ALUMINIUM.kg,kg,mat_aluminium,aluminium_extrusion_primary,"Aluminium profile, primary - A1-A3 typical",kg CO₂e/kg,,1,,,,CO2e,,研究 10 章と同じ
+F-MATKG-MASONRY-01,material.MASONRY.kg,kg,mat_brick,brick_clay,Bricks - A1-A3 typical,kg CO₂e/kg,,1,,,,CO2e,,対応表で組積の需要はれんが（ALC は対応表で生コンに入っている）
+F-MAT-MEMBRANE-01,material.MEMBRANE.m2,m2,mat_bitumen_membrane,mat_bitumen_membrane,改質アスファルト防水シート（1 層）,kgCO2e/m2,,1,,,,CO2e,,需要は暫定（P2）。1 層あたり
+F-MATKG-INSULATION-01,material.INSULATION.kg,kg,mat_eps,insulation_eps,"EPS, expanded polystyrene - A1-A3 typical",kg CO₂e/kg,,1,,,,CO2e,,研究 10 章と同じ EPS
+F-MATKG-BOARD-01,material.BOARD.kg,kg,mat_gypsum_board,gypsum_board_standard,"Gypsum, standard plasterboard - A1-A3 typical",kg CO₂e/kg,,1,,,,CO2e,,研究 10 章と同じ
+F-MAT-FINISH-01,material.FINISH.m2,m2,mat_paint,paint_wall_dispersion,"Paint, water-borne, 2 coats (per m2)",kg CO2-eq/m2,,1,,,,CO2e,,仕上げ材の代表として塗装（水性 2 回塗り、区分 3 の引用値）
+F-MATKG-FINISH-01,material.FINISH.kg,kg,mat_paint,paint_acrylic_exterior,"Paint, acrylic, water-borne for exterior use - A1-A3 typical",kg CO₂e/kg,,1,,,,CO2e,,同上（質量あたり、区分 1）
+F-MATKG-PLASTIC-01,material.PLASTIC.kg,kg,mat_pvc_pipe,pvc,"Plastics: PVC (incl. forming) - material use, Primary material production",kg CO2e/tonnes,,0.001,,,kg/t → kg/kg（定義）,CO2e,,配管・シートの代表として成形を含む PVC（区分 1）
+F-MATKG-MORTAR-01,material.MORTAR.kg,kg,mat_mortar,mat_mortar,モルタル（セメント:砂=1:3）,kgCO2e/kg,,1,,,,CO2e,,需要は暫定（P1）
+F-DEL-CONCRETE,delivery.CONCRETE,m3,tr_delivery_product,a4_transport_concrete_ready_mix_c30_37,"Ready-mix made concrete, buildings C30/37 - A4 transport",kg CO₂e/kg,,,density_concrete,,kg/kg × 密度 2350 kg/m3（DB の定義値 DEF）,CO2e,,距離・手段が無いときだけ使う数量あたりの配送。トンキロとは同じ行で併用しない
+F-DEL-REBAR,delivery.REBAR,kg,tr_delivery_product,a4_transport_rebar,"Steel rebar, unprocessed, 100 % scrap-based, excl. alloy - A4 transport",kg CO₂e/kg,,1,,,,CO2e,,同上
+F-DEL-STRUCTURAL_STEEL,delivery.STRUCTURAL_STEEL,kg,tr_delivery_product,a4_transport_steel_structural_section,"Structural steel, all sorts, 80 % primary material - A4 transport",kg CO₂e/kg,,1,,,,CO2e,,同上
+F-DEL-TIMBER,delivery.TIMBER,kg,tr_delivery_product,a4_transport_timber_glulam,"Glulam, u 12 %, spruce - A4 transport",kg CO₂e/kg,,1,,,,CO2e,,同上
+F-DEL-GLASS,delivery.GLASS,kg,tr_delivery_product,a4_transport_glass_float,Floatglass (FG) - A4 transport,kg CO₂e/kg,,1,,,,CO2e,,同上
+F-DEL-ALUMINIUM,delivery.ALUMINIUM,kg,tr_delivery_product,a4_transport_aluminium_extrusion_primary,"Aluminium profile, primary - A4 transport",kg CO₂e/kg,,1,,,,CO2e,,同上
+F-DEL-INSULATION,delivery.INSULATION,kg,tr_delivery_product,a4_transport_insulation_eps,"EPS, expanded polystyrene - A4 transport",kg CO₂e/kg,,1,,,,CO2e,,同上
+F-DEL-BOARD,delivery.BOARD,kg,tr_delivery_product,a4_transport_gypsum_board_standard,"Gypsum, standard plasterboard - A4 transport",kg CO₂e/kg,,1,,,,CO2e,,同上
+F-TR-TRUCK_SMALL,transport.TRUCK_SMALL,tkm,tr_truck,transport_truck_freight,"HGV non-refrigerated diesel Rigid (>3.5 - 7.5 tonnes), Average laden",kg CO2e/tonne.km,,1,,,,CO2e,,平均積載の値なので積載率（tr_load_factor）は掛けない（二重計上の防止）
+F-TR-TRUCK_LARGE,transport.TRUCK_LARGE,tkm,tr_truck,transport_truck_freight,"HGV non-refrigerated diesel Rigid (>17 tonnes), Average laden",kg CO2e/tonne.km,,1,,,,CO2e,,同上
+F-TR-RAIL,transport.RAIL,tkm,tr_rail,transport_rail_freight,Freight train,kg CO2e/tonne.km,,1,,,,CO2e,,
+F-TR-SHIP,transport.SHIP,tkm,tr_ship,transport_ship_freight,Cargo ship General cargo Average,kg CO2e/tonne.km,,1,,,,CO2e,,
+F-HAUL-1,haul,tkm,tr_truck,transport_truck_freight,"HGV non-refrigerated diesel Average non-refrigerated HGVs, Average laden",kg CO2e/tonne.km,,1,,,,CO2e,,研究 10 章と同じ HGV 平均（解体材の運搬 C2）
+F-SITE-DIESEL,fuel.DIESEL,L,en_diesel,fuel_diesel_jp,軽油 燃料使用量当たり排出係数,tCO2/kl,,1,,,t/kL = kg/L（定義）,CO2,,
+F-OP-GAS,op.gas,m3,en_city_gas,fuel_city_gas_jp_substitute,都市ガス 代替値（省令の排出係数）,t-CO2/千m3,,1,,,t/千m3 = kg/m3（定義）,CO2,,研究 10 章と同じ
+F-OP-OIL,op.oil,L,en_heavy_oil_a,fuel_heavy_oil_a_jp,A重油 燃料使用量当たり排出係数,tCO2/kl,,1,,,t/kL = kg/L（定義）,CO2,,画面の「灯油・重油」の代表として A 重油
+F-OP-DHEAT,op.district_heat,MJ,en_district_heat,district_heat_jp_substitute,熱供給（蒸気・温水・冷水） 代替値（省令の排出係数）,t-CO2/GJ,,1,,,t/GJ = kg/MJ（定義）,CO2,,
+F-WATER,water.water,m3,wt_water_supply,water_supply_jp_tokyo,上水道 配水量1m3当たりCO2排出量（東京都水道局）,g-CO2/m3,FY2024,0.001,,,g → kg（定義）,CO2,,研究 10 章と同じ（区分 3 の引用値）
+F-SEWAGE,water.sewage,m3,wt_wastewater,wastewater_treatment_ch4_jp,終末処理場における下水処理 CH4,tCH4/m3,,1000,,,t → kg（定義）。CH4 の質量,CH4,,日本の処理過程の CH4（処理のエネルギーは含まない）
+F-SEWAGE,water.sewage,m3,wt_wastewater,wastewater_treatment_n2o_conventional_jp,下水処理 N2O 標準活性汚泥法,tN2O/m3,,1000,,,t → kg（定義）。N2O の質量,N2O,,同上の N2O（標準活性汚泥法）
+F-EOL-CONCRETE-RECYCLE,eol.CONCRETE.RECYCLE,kg,wa_concrete_crushing,wa_concrete_crushing,コンクリート塊の破砕・再生（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,需要は暫定（P1）
+F-EOL-CONCRETE-LANDFILL,eol.CONCRETE.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,需要は暫定（P1）
+F-EOL-MASONRY-RECYCLE,eol.MASONRY.RECYCLE,kg,wa_concrete_crushing,wa_concrete_crushing,コンクリート塊の破砕・再生（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,元の値はコンクリート・れんが・タイルの区分
+F-EOL-MASONRY-LANDFILL,eol.MASONRY.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-MORTAR-RECYCLE,eol.MORTAR.RECYCLE,kg,wa_concrete_crushing,wa_concrete_crushing,コンクリート塊の破砕・再生（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-MORTAR-LANDFILL,eol.MORTAR.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-REBAR-RECYCLE,eol.REBAR.RECYCLE,kg,wa_metal_recycling,wa_metal_recycling,金属の再資源化の処理（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,需要は暫定（P1）
+F-EOL-REBAR-LANDFILL,eol.REBAR.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,金属くずは安定型品目
+F-EOL-STRUCTURAL_STEEL-RECYCLE,eol.STRUCTURAL_STEEL.RECYCLE,kg,wa_metal_recycling,wa_metal_recycling,金属の再資源化の処理（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-STRUCTURAL_STEEL-LANDFILL,eol.STRUCTURAL_STEEL.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-ALUMINIUM-RECYCLE,eol.ALUMINIUM.RECYCLE,kg,wa_metal_recycling,wa_metal_recycling,金属の再資源化の処理（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-ALUMINIUM-LANDFILL,eol.ALUMINIUM.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-GLASS-RECYCLE,eol.GLASS.RECYCLE,kg,wa_sorting,wa_sorting,選別（建設廃棄物の中間処理）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,需要は暫定（P3）。選別の電力だけ
+F-EOL-GLASS-LANDFILL,eol.GLASS.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,ガラスくずは安定型品目
+F-EOL-TIMBER-RECYCLE,eol.TIMBER.RECYCLE,kg,wa_sorting,wa_sorting,選別（建設廃棄物の中間処理）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,需要は暫定（P3）。木くずの焼却の暫定値は運搬を含み C2 と重なるので使わない
+F-EOL-TIMBER-LANDFILL,eol.TIMBER.LANDFILL,kg,wa_landfill_mixed,waste_landfill_wood_semiaerobic_ch4,廃棄物の埋立処分 繊維くず・木くず等（嫌気性埋立構造以外）,tCH4/t,,1,,,t/t = kg/kg（定義）。CH4 の質量,CH4,,日本の実データ（管理型・準好気性）
+F-EOL-INSULATION-RECYCLE,eol.INSULATION.RECYCLE,kg,wa_sorting,wa_sorting,選別（建設廃棄物の中間処理）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-INSULATION-PROCESSING,eol.INSULATION.PROCESSING,kg,wa_incineration_plastic,waste_incineration_plastics_iw,合成繊維及び廃タイヤ以外の廃プラスチック類（産業廃棄物）の焼却,tCO2/t,,1,,,t/t = kg/kg（定義）,CO2,,断熱材の代表が EPS（廃プラ）なので廃プラの焼却
+F-EOL-INSULATION-LANDFILL,eol.INSULATION.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,廃プラは安定型品目
+F-EOL-BOARD-RECYCLE,eol.BOARD.RECYCLE,kg,wa_sorting,wa_sorting,選別（建設廃棄物の中間処理）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-BOARD-PROCESSING,eol.BOARD.PROCESSING,kg,wa_construction_waste_mixed,wa_construction_waste_mixed,建設混合廃棄物の処理（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,需要は暫定（P1）
+F-EOL-PLASTIC-RECYCLE,eol.PLASTIC.RECYCLE,kg,wa_sorting,wa_sorting,選別（建設廃棄物の中間処理）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-PLASTIC-PROCESSING,eol.PLASTIC.PROCESSING,kg,wa_incineration_plastic,waste_incineration_plastics_iw,合成繊維及び廃タイヤ以外の廃プラスチック類（産業廃棄物）の焼却,tCO2/t,,1,,,t/t = kg/kg（定義）,CO2,,日本の実データ
+F-EOL-PLASTIC-LANDFILL,eol.PLASTIC.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-MEMBRANE-PROCESSING,eol.MEMBRANE.PROCESSING,kg,wa_construction_waste_mixed,wa_construction_waste_mixed,建設混合廃棄物の処理（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EOL-MEMBRANE-LANDFILL,eol.MEMBRANE.LANDFILL,kg,wa_landfill_inert,wa_landfill_inert,安定型埋立（日本の代用）,kgCO2e/t,,0.001,,,kg/t → kg/kg（定義）,CO2e,,
+F-EQ-HVAC-01,equipment.HVAC.factor,unit,eq_heat_pump_vrf,heat_pump_air_water,Air-water heat pump 7 kW (per unit),kg CO2-eq/Stk.,,1,,,,CO2e,,空調機 1 台の代表（KBOB、区分 3 の引用値）
+F-EQEOL-HVAC,equipment.HVAC.eol,kg,eq_eol,eq_eol,設備機器の廃棄時（製造に対する比）,ratio to A1-A3 of the equipment,,,heat_pump_air_water,Air-water heat pump 7 kW (per kg),比 × 同じ機器の質量あたり A1-A3（研究の定義どおりの使い方）,CO2e,,需要は暫定（P1）
+F-EQ-ELECTRICAL-01,equipment.ELECTRICAL.factor,unit,eq_switchboard,switchboard_lv,Holtab HMS 1600 A low-voltage switchboard,kgCO2e/unit,,1,,,,CO2e,,電気機器 1 台の代表として低圧配電盤（EPD、区分 3 の引用値）
+F-EQ-PLUMBING-01,equipment.PLUMBING.factor,unit,eq_sanitary_ware,sanitary_wc,Villeroy & Boch Nautic 1500 floor-standing WC (complete),kgCO2e/unit,,1,,,,CO2e,,衛生機器 1 台の代表として便器（EPD、区分 3 の引用値）
+F-EQ-CONVEYANCE-01,equipment.CONVEYANCE.factor,unit,eq_lift,lift_elevator,"Otis GEN2 machine-room elevator (1000 kg, 1.75 m/s, 19 stops, UC4)",kgCO2e/unit,,1,,,,CO2e,,昇降機 1 台（EPD、区分 3 の引用値）
+gwp:CO2,gwp,,gwp_co2,gwp_co2,GWP100 CO2,—,,1,,,,,,
+gwp:CH4,gwp,,gwp_ch4,gwp_ch4_ar5_jp,地球温暖化係数 CH4（算定・報告・公表制度）,kg-CO2e/kg,,1,,,,,,
+gwp:N2O,gwp,,gwp_n2o,gwp_n2o_ar5_jp,地球温暖化係数 N2O（算定・報告・公表制度）,kg-CO2e/kg,,1,,,,,,
+gwp:SF6,gwp,,,gwp_sf6_ar5_jp,地球温暖化係数 SF6（算定・報告・公表制度）,kg-CO2e/kg,,1,,,,,extra,需要台帳の外（区分 1）
+field:o_grid_value,field,kgCO2e/kWh,en_electricity_grid_jp,grid_electricity_jp,系統電力 全国平均係数（非化石証書控除用・一般送配電事業者の代用係数）,t-CO2/kWh,FY2024,1000,,,t → kg（定義）,,,研究 10 章と同じ全国平均 FY2024。契約の係数に置き換える
+field:o_grid_construction,field,kgCO2e/kWh,en_electricity_grid_jp,grid_electricity_jp,系統電力 全国平均係数（非化石証書控除用・一般送配電事業者の代用係数）,t-CO2/kWh,FY2024,1000,,,t → kg（定義）,,,同上
+field:r_gwp,field,kgCO2e/kg,rf_gwp_r32,refrigerant_gwp_r32,冷媒GWP R-32（算定漏えい量等報告告示係数）,kg-CO2e/kg,,1,,,,,,研究 10 章と同じ R-32 を想定。冷媒が違えば変える
+field:r_leak_rate,field,,rf_leak_rate,refrigerant_leak_rate_vrf_building,使用時排出係数（年間漏えい率）2016年～ 業務用空調機器 ビル用パッケージエアコン（R-410A、R-407C等）,fraction of charge per year,,1,,,,,chapter10,研究 10 章が採用したビル用マルチの値（DB の対応表では rf_gwp_r410a に付いている行）
+field:r_loss_rate,field,,rf_replacement_loss,refrigerant_charge_loss_install_ac_res_comm_hp,"Residential & commercial A/C incl. heat pumps (split, VRF, packaged) - emission at time of charge (k), upper bound",% of initial charge,,0.01,,,% → 割合（定義）,,,
+field:r_recovery_rate,field,,rf_recovery_rate,refrigerant_recovery_rate_commercial_ac,業務用エアコン 廃棄時冷媒回収率（冷媒量ベース）,%,,0.01,,,% → 割合（定義）,,,研究 10 章と同じ
+field:r_life,field,年,rf_device_life,rf_device_life,冷媒機器（空調）の交換周期,年,,1,,,,,,需要は暫定（P1）
+field:e_hvac_life,field,年,life_hvac,replacement_cycle_air_conditioner,更新周期 空調機（機械設備）,years,,1,,,,,,研究 10 章と同じ（国交省 BIMMS-N）
+field:e_electrical_life,field,年,life_electrical,replacement_cycle_distribution_board,更新周期 分電盤,years,,1,,,,,chapter10,研究 10 章が採用した行（DB の対応表では需要が空欄）
+field:e_plumbing_life,field,年,life_sanitary,replacement_cycle_sanitary_fixtures,更新周期 衛生器具,years,,1,,,,,,研究 10 章と同じ
+field:e_conveyance_life,field,年,life_lift,service_life_lift,Lift and conveyor installations [RICS Table 20],years,,1,,,,,,日本の法定耐用年数 17 年は DB の注記で「下限としてだけ使う」ため RICS の値
+field:m_waste_rate,field,,wa_waste_rate,wa_waste_rate,端材率（日本の代用、材料別）,—,,1,,,,,,需要は暫定（P1）
+field:m_reuse_rate,field,,wa_reuse_rate,wa_reuse_rate,端材の再使用率,—,,1,,,,,,需要は暫定（P3）
+field:a_replacement_cycle,field,年,ren_cycle,ren_cycle,大規模改修の周期,年,,1,,,,,,需要は暫定（P3）
+field:a_recon_fraction,field,,ren_fraction,ren_fraction,大規模改修の割合 φ,—,,1,,,,,,需要は暫定（P3）

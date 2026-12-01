@@ -53,8 +53,9 @@ class Engine:
         if sid is None:
             sid = self.svc.register_refset(ref)["reference_set_id"]
         full = self.store.get_refset(sid)
-        if "wlcstudio_profile" in ref:        # the store keeps the data only; the correspondence table comes with the file
-            full["wlcstudio_profile"] = ref["wlcstudio_profile"]
+        for k in ("wlcstudio_profile", "wlcstudio_defaults"):   # the store keeps the data only; these come with the file
+            if k in ref:
+                full[k] = ref[k]
         return sid, full
 
     def refset_dict(self) -> dict:
@@ -62,7 +63,7 @@ class Engine:
         r = self.refset
         return {"name": r.get("name"), "version": r.get("version"), "data_kind": r.get("data_kind"),
                 "licence_status": r.get("licence_status"), "data": r["data"],
-                **({"wlcstudio_profile": r["wlcstudio_profile"]} if "wlcstudio_profile" in r else {})}
+                **{k: r[k] for k in ("wlcstudio_profile", "wlcstudio_defaults") if k in r}}
 
     def run(self, doc: dict, lca_project_id: int | None, period: float, name: str = "WLC Studio",
             boundary_known: bool = True) -> dict:

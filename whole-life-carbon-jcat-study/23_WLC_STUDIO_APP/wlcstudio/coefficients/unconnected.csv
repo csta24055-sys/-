@@ -1,61 +1,62 @@
 slot,reason
-material.BOARD.m2,質量あたりの値はあるが、m2 への換算に要る密度・面密度の DB 行が無い（仮定しない）。t か kg で入れると計算できる
-material.FINISH.kg,区分 1 の行が無い
-material.FINISH.m2,区分 1 の行が無い
-material.GLASS.m2,質量あたりの値はあるが、m2 への換算に要る密度・面密度の DB 行が無い（仮定しない）。t か kg で入れると計算できる
-material.INSULATION.m2,質量あたりの値はあるが、m2 への換算に要る密度・面密度の DB 行が無い（仮定しない）。t か kg で入れると計算できる
-material.MASONRY.m2,質量あたりの値はあるが、m2 への換算に要る密度・面密度の DB 行が無い（仮定しない）。t か kg で入れると計算できる
-material.MEMBRANE.m2,質量あたりの値はあるが、m2 への換算に要る密度・面密度の DB 行が無い（仮定しない）。t か kg で入れると計算できる
-material.MORTAR.kg,区分 1 の行が無い
-material.TIMBER.m3,質量あたりの値はあるが、m3 への換算に要る密度・面密度の DB 行が無い（仮定しない）。t か kg で入れると計算できる
-delivery.FINISH,数量あたりの配送の区分 1 の行が無い（距離と手段を入れればトンキロで計算できる）
-delivery.MASONRY,数量あたりの配送の区分 1 の行が無い（距離と手段を入れればトンキロで計算できる）
-delivery.MEMBRANE,数量あたりの配送の区分 1 の行が無い（距離と手段を入れればトンキロで計算できる）
-delivery.MORTAR,数量あたりの配送の区分 1 の行が無い（距離と手段を入れればトンキロで計算できる）
-delivery.PLASTIC,数量あたりの配送の区分 1 の行が無い（距離と手段を入れればトンキロで計算できる）
-install.ALUMINIUM,施工（A5）の材料別の区分 1 の行が無い
-install.BOARD,施工（A5）の材料別の区分 1 の行が無い
-install.CONCRETE,施工（A5）の材料別の区分 1 の行が無い
-install.FINISH,施工（A5）の材料別の区分 1 の行が無い
-install.GLASS,施工（A5）の材料別の区分 1 の行が無い
-install.INSULATION,施工（A5）の材料別の区分 1 の行が無い
-install.MASONRY,施工（A5）の材料別の区分 1 の行が無い
-install.MEMBRANE,施工（A5）の材料別の区分 1 の行が無い
-install.MORTAR,施工（A5）の材料別の区分 1 の行が無い
-install.PLASTIC,施工（A5）の材料別の区分 1 の行が無い
-install.REBAR,施工（A5）の材料別の区分 1 の行が無い
-install.STRUCTURAL_STEEL,施工（A5）の材料別の区分 1 の行が無い
-install.TIMBER,施工（A5）の材料別の区分 1 の行が無い
-eol.ALUMINIUM.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.ALUMINIUM.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.BOARD.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.BOARD.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.CONCRETE.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.CONCRETE.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.FINISH.LANDFILL,この材料・処理経路の区分 1 の行が無い
-eol.FINISH.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.FINISH.RECYCLE,この材料・処理経路の区分 1 の行が無い
-eol.FINISH.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.GLASS.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.GLASS.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.INSULATION.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.INSULATION.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.MASONRY.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.MASONRY.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.MEMBRANE.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.MORTAR.LANDFILL,この材料・処理経路の区分 1 の行が無い
-eol.MORTAR.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.MORTAR.RECYCLE,この材料・処理経路の区分 1 の行が無い
-eol.MORTAR.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.PLASTIC.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.REBAR.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.REBAR.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.STRUCTURAL_STEEL.PROCESSING,この材料・処理経路の区分 1 の行が無い
-eol.STRUCTURAL_STEEL.REUSE,この材料・処理経路の区分 1 の行が無い
-eol.TIMBER.REUSE,この材料・処理経路の区分 1 の行が無い
-equipment.CONVEYANCE,設備の台あたりの区分 1 の値が無い（KBOB・EPiC・EPD は区分 2・3）
-equipment.ELECTRICAL,設備の台あたりの区分 1 の値が無い（KBOB・EPiC・EPD は区分 2・3）
-equipment.HVAC,設備の台あたりの区分 1 の値が無い（KBOB・EPiC・EPD は区分 2・3）
-equipment.PLUMBING,設備の台あたりの区分 1 の値が無い（KBOB・EPiC・EPD は区分 2・3）
-price_index,物価指数の系列が無い（DB は 2020→2025 の比 1.2 の暫定値だけ）
-gwp.HFCs/PFCs/NF3,ガス群としての GWP は DB に無い。係数のガス内訳に無いので計算に影響しない（冷媒の GWP は画面の入力）
+material.BOARD.m2,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（kg）なら計算できる
+material.GLASS.m2,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（kg）なら計算できる
+material.INSULATION.m2,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（kg）なら計算できる
+material.MASONRY.m2,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（kg）なら計算できる
+material.MEMBRANE.kg,この単位の値も、換算に使える DB の密度・面密度も無い（仮定しない）。ほかの単位（m2）なら計算できる
+delivery.FINISH,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
+delivery.MASONRY,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
+delivery.MEMBRANE,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
+delivery.MORTAR,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
+delivery.PLASTIC,製品別の搬入係数が無い（距離と手段を入れればトンキロで計算できる）
+install.ALUMINIUM,材料別の施工（A5）の係数は需要台帳に無い
+install.BOARD,材料別の施工（A5）の係数は需要台帳に無い
+install.CONCRETE,材料別の施工（A5）の係数は需要台帳に無い
+install.FINISH,材料別の施工（A5）の係数は需要台帳に無い
+install.GLASS,材料別の施工（A5）の係数は需要台帳に無い
+install.INSULATION,材料別の施工（A5）の係数は需要台帳に無い
+install.MASONRY,材料別の施工（A5）の係数は需要台帳に無い
+install.MEMBRANE,材料別の施工（A5）の係数は需要台帳に無い
+install.MORTAR,材料別の施工（A5）の係数は需要台帳に無い
+install.PLASTIC,材料別の施工（A5）の係数は需要台帳に無い
+install.REBAR,材料別の施工（A5）の係数は需要台帳に無い
+install.STRUCTURAL_STEEL,材料別の施工（A5）の係数は需要台帳に無い
+install.TIMBER,材料別の施工（A5）の係数は需要台帳に無い
+eol.ALUMINIUM.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.ALUMINIUM.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.BOARD.LANDFILL,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.BOARD.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.CONCRETE.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.CONCRETE.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.FINISH.LANDFILL,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.FINISH.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.FINISH.RECYCLE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.FINISH.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.GLASS.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.GLASS.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.INSULATION.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.MASONRY.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.MASONRY.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.MEMBRANE.RECYCLE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.MEMBRANE.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.MORTAR.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.MORTAR.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.PLASTIC.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.REBAR.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.REBAR.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.STRUCTURAL_STEEL.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.STRUCTURAL_STEEL.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.TIMBER.PROCESSING,この材料・経路の処理の需要が無い、または値が C2 と重なる
+eol.TIMBER.REUSE,この材料・経路の処理の需要が無い、または値が C2 と重なる
+equipment.CONVEYANCE.delivery,設備の搬入係数は需要台帳に無い
+equipment.CONVEYANCE.install,設備の施工係数は需要台帳に無い
+equipment.CONVEYANCE.eol,廃棄時の比を掛ける質量あたりの製造値が無い（1 台あたりの値だけ）
+equipment.ELECTRICAL.delivery,設備の搬入係数は需要台帳に無い
+equipment.ELECTRICAL.install,設備の施工係数は需要台帳に無い
+equipment.ELECTRICAL.eol,廃棄時の比を掛ける質量あたりの製造値が無い（1 台あたりの値だけ）
+equipment.HVAC.delivery,設備の搬入係数は需要台帳に無い
+equipment.HVAC.install,設備の施工係数は需要台帳に無い
+equipment.PLUMBING.delivery,設備の搬入係数は需要台帳に無い
+equipment.PLUMBING.install,設備の施工係数は需要台帳に無い
+equipment.PLUMBING.eol,廃棄時の比を掛ける質量あたりの製造値が無い（1 台あたりの値だけ）
+water.municipal_waste,日本の実データは廃プラの焼却だけで、一般廃棄物の全量には当てられない（参照データとして登録）

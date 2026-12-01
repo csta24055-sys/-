@@ -1,0 +1,79 @@
+{
+ "demand_rows": 124,
+ "rows_total": 1967,
+ "rows_with_value": 1923,
+ "rows_unmapped": 176,
+ "rows_by_class": {
+  "1": 1217,
+  "2": 130,
+  "3": 495,
+  "4": 81,
+  "5": 0
+ },
+ "real_data_rate": 0.7419354838709677,
+ "real_foreign_only_rate": 0.0,
+ "commercial_usable_rate": 0.6370967741935484,
+ "estimate_only_rate": 0.008064516129032258,
+ "not_obtained_rate": 0.0,
+ "provisional_rate": 0.25,
+ "provisional_by_flag": {
+  "P1": 9,
+  "P2": 2,
+  "P1;P3": 1,
+  "P3": 16,
+  "DEF": 3
+ },
+ "fill_rate": 1.0,
+ "simulated_data_rate": 0.0,
+ "japan_specific_rate": 0.4032258064516129,
+ "multi_source_rate": 0.6935483870967742,
+ "by_category": {
+  "eeio": {
+   "REAL": 1,
+   "PROVISIONAL": 1
+  },
+  "energy": {
+   "REAL": 10,
+   "PROVISIONAL": 1
+  },
+  "equipment": {
+   "REAL": 13,
+   "PROVISIONAL": 1
+  },
+  "lifetime": {
+   "REAL": 10,
+   "PROVISIONAL": 2
+  },
+  "material": {
+   "REAL": 26,
+   "PROVISIONAL": 2
+  },
+  "other": {
+   "PROVISIONAL": 4,
+   "REAL": 2
+  },
+  "refrigerant": {
+   "REAL": 16,
+   "PROVISIONAL": 2
+  },
+  "repair": {
+   "REAL": 1,
+   "PROVISIONAL": 8,
+   "ESTIMATE": 1
+  },
+  "storage": {
+   "REAL": 3
+  },
+  "transport": {
+   "REAL": 4,
+   "PROVISIONAL": 1
+  },
+  "waste": {
+   "PROVISIONAL": 9,
+   "REAL": 3
+  },
+  "water": {
+   "REAL": 3
+  }
+ }
+}

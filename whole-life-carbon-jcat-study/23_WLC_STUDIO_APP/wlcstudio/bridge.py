@@ -1179,6 +1179,14 @@ def build(values: dict[str, Value], refset: dict, title: str = "WLC Studio proje
         row = {"equipment_id": "E-" + trade, "trade": trade, "model": None, "quantity": float(x), "quantity_unit": "unit",
                "factor_id": ids["factor"], "eol_factor_id": ids["eol"], "delivery_factor_id": ids["delivery"],
                "installation_factor_id": ids["install"], "replacement_event_list": None, "provenance_id": _prov(st)}
+        if not (ids.get("delivery") and ids.get("install")):
+            # the engine treats a missing delivery / installation factor of equipment as "none" (applicability 0): the
+            # total does not hold that share, so it is named here as left out (never counted as 0 silently)
+            lacking = "・".join(n for k, n in (("delivery", "運搬（A4）"), ("install", "施工（A5）")) if not ids.get(k))
+            missing("e_%s@A4A5" % t, tuple(st_ for k, st_ in (("delivery", "A4"), ("install", "A5")) if not ids.get(k)),
+                    "%s機器の%sの原単位が参照セットに無いので計算に入っていない" % (tl, lacking),
+                    label="%s機器の%sの原単位" % (tl, lacking), gap="omitted")
+            d.unconnected.append({"label": "%s機器の%s" % (tl, lacking), "reason": "参照セットに原単位が無い（計算に入っていない）"})
         lx, lst, lhow = _num(lv)
         row["service_life"] = lx if isinstance(lx, float) else None
         if row["service_life"] is not None:
