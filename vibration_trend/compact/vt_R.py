@@ -1,17 +1,17 @@
-"""R: single merged scan on log-amplitudes of active readings.
+"""R: single merged scan on log-amplitudes of active readings (mirror of R/main.py).
 active = v >= 0.2; restart = first active reading after a floor reading or a >5 d gap.
-For each candidate onset k (>=6 readings, >=10 d before), with prefix order statistics of y[:k]
-(hi = 80 % quantile, md = median, top = robust max) and suffix order statistics of y[k:]
-(lo = 2nd smallest, l1 = min), a departure is
-  sustained : lo > hi + D (long post) or l1 > top + D (any post, rule-C tail)
-  spike run : >= 3 consecutive readings above hi + SPK that end before the series does
-unless it is a restart transient (within 1 d of a restart and < +60 %).
-Onset = backtracked cumulative excess over hi.  Post-onset shape: short tail -> rule C;
-final level F recovered below half the peak -> spike; F - mid-level M large -> rise; else step."""
+For each candidate onset k (>= 6 readings and >= 10 d before it), with prefix order statistics of y[:k]
+(hi = 80 % quantile, top = robust max) and suffix order statistics of y[k:] (lo = 2nd smallest, l1 = min),
+a departure is
+  sustained : lo > hi + D (post >= 7 readings and >= 14 d)  or  l1 > top + D (any post: rule-C tail)
+  spike run : 3 consecutive readings above hi + SPK (post >= 7 readings and >= 14 d)
+unless it is a restart transient (within 1 d of a restart and < hi + 0.47).
+Onset = backtracked cumulative excess over hi.  Post-onset shape: tail < 7 d -> rule C (if sustained);
+final level F (median of last 3) below half the post peak above the prefix median -> spike;
+F above the 2nd largest reading of the first half of the change -> rise; else step."""
 from math import log
 from bisect import insort
-ABS, GAP, QH, D, TOPQ, SPK, REC, TR, RSD = 0.2, 5.0, 0.8, 0.06, 0.02, 0.18, 0.5, 0.47, 1.0
-TAIL, RISE, RN, R2, STOP = 7.0, 0.15, 1.0, 3.0, 0.01
+ABS, GAP, QH, D, TOPQ, SPK, TR, RSD, TAIL, STOP = 0.2, 5.0, 0.8, 0.06, 0.02, 0.18, 0.47, 1.0, 7.0, 0.01
 
 
 def classify(T, V):
@@ -51,10 +51,7 @@ def _c(T, V):
             continue
         lng = n - k >= 7 and end - t[k] >= 14
         sus = lng and lo[k] > h or l1[k] > top[k] + D
-        j = k
-        while j < n and y[j] > hi[k] + SPK:
-            j += 1
-        if sus or lng and j - k > 2 and j < n:
+        if sus or lng and min(y[k:k + 3]) > hi[k] + SPK:
             break
     else:
         return 'no_change', None
@@ -69,17 +66,9 @@ def _c(T, V):
     if end - (t[k - 1] + t[k]) / 2 < TAIL:
         return ('insufficient_data', None) if sus else ('no_change', None)
     b = md[k]
-    P = sorted(y[k:])[-3]
     F = sorted(y[-3:])[1]
-    if F - b < REC * (P - b):
+    if F - b < (sorted(y[k:])[-3:][0] - b) / 2:
         return 'spike_recovery', on
-    S = end - t[k]
-
-    def lev(a, z):
-        w = sorted(y[i] for i in range(k, n) if t[k] + a * S <= t[i] <= t[k] + z * S) or [y[(k + n) // 2]]
-        return w[len(w) // 2]
-    M = lev(.35, .65)
-    nz = hi[k] - b
-    if F - M > RISE * (F - b) or F - M > R2 * nz and M - lev(0, .3) > R2 * nz:
+    if F > sorted(y[k:(k + n) // 2])[-2:][0]:
         return 'sustained_rise', on
     return 'step_stable', on
