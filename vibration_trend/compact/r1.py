@@ -1,11 +1,18 @@
 """R1: merged single-scan model (readable)."""
 from math import log
 from bisect import insort
-ABS = 0.2; GAP = 5.0; GF = 6.0
+ABS = 0.2; GAP = 5.0; GF = 1e9
 QH = 0.8; D = 0.06; TOPQ = 0.02; SPK = 0.18; REC = 0.5; TR = 0.47; RSD = 1.0
-TAIL = 10.0; RISE = 0.15; RN = 1.0
+TAIL = 7.0; RISE = 0.15; RN = 1.0
 MERGE = 1   # 1: spike test merged into the onset scan
 BACK = 1
+LNG = 1
+FT = 5
+SPD = 1.0
+GAPR = 1
+TOPF = 1
+R2 = 3.0
+BMED = 1
 STOP = 0.01
 
 def classify(T, V):
@@ -22,15 +29,16 @@ def _c(T, V):
     for a, v in zip(T, V):
         if v < ABS:
             g = 1; continue
-        if t and (g or a - t[-1] > gr):
+        if t and (g or GAPR and a - t[-1] > gr):
             last = a
         lr.append(last); t.append(a); y.append(log(v)); g = 0
     n = len(t)
     if n < 15 or t[-1] - t[0] < 14:
         return 'insufficient_data', None
-    hi = [0] * n; top = [0] * n; p = []
+    md = [0] * n; hi = [0] * n; top = [0] * n; p = []
     for k in range(n):
         hi[k] = p[int(QH * k)] if p else 0
+        md[k] = p[k // 2] if p else 0
         top[k] = p[max(0, k - 2 - int(TOPQ * k))] if p else 0
         insort(p, y[k])
     lo = [0] * n; l1 = [0] * n; q = []
@@ -42,11 +50,11 @@ def _c(T, V):
         if t[k - 1] - t[0] < 10 or y[k] <= h or t[k] - lr[k] < RSD and y[k] - hi[k] < TR:
             continue
         lng = n - k >= 7 and end - t[k] >= 14
-        sus = (lng and lo[k] > h) or l1[k] > top[k] + D
+        sus = ((lng or not LNG) and lo[k] > h) or TOPF and l1[k] > top[k] + D
         j = k
         while j < n and y[j] > hi[k] + SPK:
             j += 1
-        spk = MERGE and lng and j - k > 2 and j < n and t[j - 1] - t[k] >= 1 \
+        spk = MERGE and lng and j - k > 2 and j < n and t[j - 1] - t[k] >= SPD \
 
         if sus or spk:
             break
@@ -62,15 +70,18 @@ def _c(T, V):
     on = (t[o - 1] + t[o]) / 2
     if end - (t[k - 1] + t[k]) / 2 < TAIL:
         return ('insufficient_data', None) if sus else ('no_change', None)
-    b = hi[k]
+    b = md[k] if BMED else hi[k]
     post = sorted(y[k:]); m = n - k
-    tl = sorted(y[n - max(3, m // 5):]); F = tl[len(tl) // 2]
+    tl = sorted(y[n - max(3, m // FT):]); F = tl[len(tl) // 2]
     P = post[-3]
     if F - b < REC * (P - b):
         return 'spike_recovery', on
     S = end - t[k]
-    w = sorted(y[i] for i in range(k, n) if t[i] >= t[k] + .35 * S and t[i] <= t[k] + .65 * S) or [y[(k + n) // 2]]
-    M = w[len(w) // 2]
-    if F - M > RISE * (F - b):
+    def lev(a, z):
+        w = sorted(y[i] for i in range(k, n) if t[k] + a * S <= t[i] <= t[k] + z * S) or [y[(k + n) // 2]]
+        return w[len(w) // 2]
+    M = lev(.35, .65)
+    nz = hi[k] - md[k]
+    if F - M > max(RISE * (F - b), RN * nz) or R2 and F - M > R2 * nz and M - lev(0, .3) > R2 * nz:
         return 'sustained_rise', on
     return 'step_stable', on
