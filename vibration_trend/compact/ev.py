@@ -32,7 +32,7 @@ def _init(path, params):
     global _f
     m = load(path)
     for k, v in params:
-        setattr(m, k, type(getattr(m, k))(v) if not isinstance(getattr(m, k), bool) else v == 'True')
+        setattr(m, k, __import__('ast').literal_eval(v))
     _f = m.classify
 
 def _run(i):
@@ -69,3 +69,7 @@ if __name__ == '__main__':
         print({k: round(100 * sum(v) / len(v), 1) for k, v in sorted(sub.items())})
     if os.environ.get('CONF'):
         print(collections.Counter((r[0][:4], r[3][:4]) for r in R if not r[2]).most_common(12))
+
+def fails(R, lab):
+    c = collections.Counter((r[1], r[3][:4]) for r in R if r[0].startswith(lab) and not r[2])
+    return c.most_common(12)

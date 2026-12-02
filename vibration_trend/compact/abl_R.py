@@ -11,6 +11,7 @@ final level F recovered below half the peak -> spike; F - mid-level M large -> r
 from math import log
 from bisect import insort
 ABS, GAP, QH, D, TOPQ, SPK, REC, TR, RSD = 0.2, 5.0, 0.8, 0.06, 0.02, 0.18, 0.5, 0.47, 1.0
+A_RS=A_BK=A_SP=A_C=A_R2=A_RN=A_TL=A_LNG=A_ABS=1
 TAIL, RISE, RN, R2, STOP = 7.0, 0.15, 1.0, 3.0, 0.01
 
 
@@ -26,7 +27,7 @@ def _c(T, V):
     g = 0
     last = -1e9
     for a, v in zip(T, V):
-        if v < ABS:
+        if A_ABS and v < ABS:
             g = 1
             continue
         if t and (g or a - t[-1] > GAP):
@@ -47,26 +48,26 @@ def _c(T, V):
     end = t[-1]
     for k in range(6, n - 1):
         h = hi[k] + D
-        if t[k - 1] - t[0] < 10 or y[k] <= h or t[k] - lr[k] < RSD and y[k] - hi[k] < TR:
+        if t[k - 1] - t[0] < 10 or y[k] <= h or A_RS and t[k] - lr[k] < RSD and y[k] - hi[k] < TR:
             continue
         lng = n - k >= 7 and end - t[k] >= 14
-        sus = lng and lo[k] > h or l1[k] > top[k] + D
+        sus = (lng or not A_LNG) and lo[k] > h or A_C and l1[k] > top[k] + D
         j = k
         while j < n and y[j] > hi[k] + SPK:
             j += 1
-        if sus or lng and j - k > 2 and j < n:
+        if sus or A_SP and lng and j - k > 2 and j < n:
             break
     else:
         return 'no_change', None
     o, c, best = k, 0, 0
-    for i in range(k - 1, 5, -1):
+    for i in (range(k - 1, 5, -1) if A_BK else ()):
         c += y[i] - hi[k]
         if c > best:
             best, o = c, i
         elif c < best - STOP:
             break
     on = (t[o - 1] + t[o]) / 2
-    if end - (t[k - 1] + t[k]) / 2 < TAIL:
+    if A_TL and end - (t[k - 1] + t[k]) / 2 < TAIL:
         return ('insufficient_data', None) if sus else ('no_change', None)
     b = md[k]
     P = sorted(y[k:])[-3]
@@ -80,6 +81,6 @@ def _c(T, V):
         return w[len(w) // 2]
     M = lev(.35, .65)
     nz = hi[k] - b
-    if F - M > max(RISE * (F - b), RN * nz) or F - M > R2 * nz and M - lev(0, .3) > R2 * nz:
+    if F - M > max(RISE * (F - b), RN * nz * A_RN) or A_R2 and F - M > R2 * nz and M - lev(0, .3) > R2 * nz:
         return 'sustained_rise', on
     return 'step_stable', on
