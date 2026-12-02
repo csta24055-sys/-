@@ -9,3 +9,5 @@ Accuracy: own generator, val seeds 100000-119999 (20000 cases), official pass ru
 
 Reference: compact/S 361.4 B / 78.05; compact/R 598.6 B / 83.56; full ~3265 B / 83.74.
 g3g.py (300.5 B) crashes when a late departure has <3 readings after it (empty max) - rejected.
+
+Restore point before the minimal-evidence redesign: commit 9cfc127 (local tag vt-before-minimal-evidence; tags cannot be pushed from this session).
