@@ -1,0 +1,315 @@
+{
+ "sha256": {
+  "vt_full.py": "58bd8f2f9b80aa977905e1115a1050d161fca1f1964bd6c83a891d164f9948cf",
+  "generator.py": "15ef223d27dcb024c226d074fcde54f3f650fe103875df100d6c437fc753293b",
+  "evaluate.py": "886af7fe6cd1d3aa564471253e5d75f3cc86d87e131963adcd8a3b239409c106",
+  "baselines.py": "e25b7a4a73307546a8ae57512b64825bf34bff901a121442c79e969035d0f934"
+ },
+ "note": "val = 100000..159999 (60000 seeds: the whole val range); dev = 0..39999",
+ "dev": {
+  "count": 40000,
+  "accuracy": 0.8412,
+  "per_label": {
+   "insufficient_data": 0.9394,
+   "no_change": 0.9765,
+   "spike_recovery": 0.8759,
+   "step_stable": 0.7149,
+   "sustained_rise": 0.6964
+  },
+  "per_sub": {
+   "insufficient_data/A": [
+    0.9899,
+    2280
+   ],
+   "insufficient_data/B_floor": [
+    0.9949,
+    1180
+   ],
+   "insufficient_data/B_off": [
+    0.9845,
+    840
+   ],
+   "insufficient_data/B_short": [
+    1.0,
+    971
+   ],
+   "insufficient_data/C": [
+    0.8437,
+    2898
+   ],
+   "no_change/drift": [
+    0.9831,
+    1184
+   ],
+   "no_change/duty": [
+    0.9939,
+    814
+   ],
+   "no_change/glitch_end": [
+    0.9798,
+    744
+   ],
+   "no_change/oplevels": [
+    0.9839,
+    996
+   ],
+   "no_change/plain": [
+    0.9822,
+    787
+   ],
+   "no_change/regime_return": [
+    0.9798,
+    1187
+   ],
+   "no_change/restart_end": [
+    0.943,
+    1245
+   ],
+   "no_change/shift": [
+    0.9782,
+    962
+   ],
+   "spike_recovery/full": [
+    0.8843,
+    4347
+   ],
+   "spike_recovery/mostly": [
+    0.866,
+    3680
+   ],
+   "step_stable/abrupt": [
+    0.7088,
+    2428
+   ],
+   "step_stable/across_inactive": [
+    0.7519,
+    1955
+   ],
+   "step_stable/overshoot": [
+    0.6884,
+    1614
+   ],
+   "step_stable/ramp": [
+    0.7075,
+    1986
+   ],
+   "sustained_rise/accel": [
+    0.7523,
+    1934
+   ],
+   "sustained_rise/linear": [
+    0.6487,
+    2340
+   ],
+   "sustained_rise/slowing": [
+    0.7043,
+    2056
+   ],
+   "sustained_rise/two_stage": [
+    0.6883,
+    1572
+   ]
+  },
+  "per_diff": {
+   "easy": 0.9631,
+   "hard": 0.5942,
+   "typical": 0.8953
+  },
+  "confusion": {
+   "insufficient_data->no_change": 428,
+   "insufficient_data->spike_recovery": 49,
+   "insufficient_data->step_stable": 9,
+   "insufficient_data->sustained_rise": 9,
+   "no_change->insufficient_data": 68,
+   "no_change->spike_recovery": 63,
+   "no_change->step_stable": 48,
+   "no_change->sustained_rise": 7,
+   "spike_recovery->insufficient_data": 12,
+   "spike_recovery->no_change": 867,
+   "spike_recovery->step_stable": 12,
+   "spike_recovery->sustained_rise": 12,
+   "step_stable->insufficient_data": 19,
+   "step_stable->no_change": 1454,
+   "step_stable->spike_recovery": 229,
+   "step_stable->sustained_rise": 291,
+   "sustained_rise->insufficient_data": 340,
+   "sustained_rise->no_change": 666,
+   "sustained_rise->spike_recovery": 87,
+   "sustained_rise->step_stable": 451
+  },
+  "onset_err": {
+   "n": 19472,
+   "median_abs": 0.365,
+   "p90_abs": 3.573,
+   "mean": 0.213,
+   "out_of_bracket": 1231
+  },
+  "label_right_onset_wrong": 1231,
+  "exceptions": 0,
+  "exception_examples": [],
+  "runtime": {
+   "max_s": 0.405,
+   "mean_s": 0.00128,
+   "max_n": 27644,
+   "max_s_n>=10000": 0.405
+  },
+  "seed_range": [
+   0,
+   39999
+  ],
+  "wall_s": 79.8
+ },
+ "val": {
+  "count": 60000,
+  "accuracy": 0.8364333333333334,
+  "per_label": {
+   "insufficient_data": 0.9402,
+   "no_change": 0.9778,
+   "spike_recovery": 0.8718,
+   "step_stable": 0.6954,
+   "sustained_rise": 0.6958
+  },
+  "per_sub": {
+   "insufficient_data/A": [
+    0.9892,
+    3429
+   ],
+   "insufficient_data/B_floor": [
+    0.9973,
+    1863
+   ],
+   "insufficient_data/B_off": [
+    0.9844,
+    1220
+   ],
+   "insufficient_data/B_short": [
+    1.0,
+    1480
+   ],
+   "insufficient_data/C": [
+    0.8411,
+    4209
+   ],
+   "no_change/drift": [
+    0.9809,
+    1725
+   ],
+   "no_change/duty": [
+    0.9959,
+    1228
+   ],
+   "no_change/glitch_end": [
+    0.9728,
+    1176
+   ],
+   "no_change/oplevels": [
+    0.9813,
+    1550
+   ],
+   "no_change/plain": [
+    0.9793,
+    1206
+   ],
+   "no_change/regime_return": [
+    0.9854,
+    1782
+   ],
+   "no_change/restart_end": [
+    0.9549,
+    1751
+   ],
+   "no_change/shift": [
+    0.9764,
+    1441
+   ],
+   "spike_recovery/full": [
+    0.8804,
+    6581
+   ],
+   "spike_recovery/mostly": [
+    0.8613,
+    5452
+   ],
+   "step_stable/abrupt": [
+    0.6892,
+    3530
+   ],
+   "step_stable/across_inactive": [
+    0.729,
+    2952
+   ],
+   "step_stable/overshoot": [
+    0.6864,
+    2494
+   ],
+   "step_stable/ramp": [
+    0.677,
+    3000
+   ],
+   "sustained_rise/accel": [
+    0.7634,
+    2904
+   ],
+   "sustained_rise/linear": [
+    0.651,
+    3559
+   ],
+   "sustained_rise/slowing": [
+    0.6922,
+    3129
+   ],
+   "sustained_rise/two_stage": [
+    0.6845,
+    2339
+   ]
+  },
+  "per_diff": {
+   "easy": 0.9597,
+   "hard": 0.584,
+   "typical": 0.8939
+  },
+  "confusion": {
+   "insufficient_data->no_change": 635,
+   "insufficient_data->spike_recovery": 73,
+   "insufficient_data->step_stable": 8,
+   "insufficient_data->sustained_rise": 14,
+   "no_change->insufficient_data": 91,
+   "no_change->spike_recovery": 120,
+   "no_change->step_stable": 44,
+   "no_change->sustained_rise": 8,
+   "spike_recovery->insufficient_data": 30,
+   "spike_recovery->no_change": 1327,
+   "spike_recovery->step_stable": 23,
+   "spike_recovery->sustained_rise": 23,
+   "step_stable->insufficient_data": 39,
+   "step_stable->no_change": 2261,
+   "step_stable->spike_recovery": 376,
+   "step_stable->sustained_rise": 443,
+   "sustained_rise->insufficient_data": 568,
+   "sustained_rise->no_change": 978,
+   "sustained_rise->spike_recovery": 142,
+   "sustained_rise->step_stable": 680
+  },
+  "onset_err": {
+   "n": 29050,
+   "median_abs": 0.388,
+   "p90_abs": 3.708,
+   "mean": 0.139,
+   "out_of_bracket": 1931
+  },
+  "label_right_onset_wrong": 1931,
+  "exceptions": 0,
+  "exception_examples": [],
+  "runtime": {
+   "max_s": 0.4561,
+   "mean_s": 0.00124,
+   "max_n": 29214,
+   "max_s_n>=10000": 0.4561
+  },
+  "seed_range": [
+   100000,
+   159999
+  ],
+  "wall_s": 113.1
+ }
+}
