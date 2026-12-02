@@ -1,0 +1,12 @@
+scaffold                    1 label 5 labels
+glob+json.dump(dict)           98.9    138.6
+no loop                        96.3    136.2
+os.listdir                     98.5    138.5
+pathlib                       108.1    148.0
+replace(in,out) UNSAFE         94.6    134.2
+eval+write                    102.0    141.1
+print file=                   103.3    142.9
+natural style                 111.7    152.0
+tabs                          101.3    141.1
+no final newline               98.4    138.1
+LICENSE only + empty main: 10.529
