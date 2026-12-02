@@ -5,6 +5,9 @@ QH, D, SPK, REC, RISE, TAIL = 0.8, 0.06, 0.18, 0.5, 0.07, 7.0
 BK = 1        # 0 none, 1 cumsum w/ stop, 2 walk back while above md, 3 while above hi
 STOP = 0.01
 RS = 0
+LF = 0
+TOPC = 0
+GP = 99
 
 
 def classify(T, V):
@@ -48,6 +51,11 @@ def _c(T, V):
     po = sorted(y[k:])
     F = sorted(y[-3:])[1]
     if t[-1] - t[k] < TAIL:
+        lf = max([a for a, v in zip(T, V) if v <= .2] + [-1])
+        if LF and (lf > t[k - 1] or t[k] - t[k - 1] > GP):
+            return 'no_change', None
+        if TOPC and m[k] <= p[-2] + D:
+            return 'no_change', None
         return ('insufficient_data', None) if m[k] > h + D else ('no_change', None)
     if F - b < REC * (po[-3] - b):
         return 'spike_recovery', on
