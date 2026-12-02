@@ -20,7 +20,7 @@ def size(src, lic=LIC, extra=()):
 def cases(which):
     return ev.cases('val', 20000)[:SETS[which][1]]
 def prep(which):
-    L, N = SETS[which]; mark = '/tmp/%s/.ok' % L[0]
+    L, N = SETS[which]; mark = '/tmp/golfmark_%s' % L[0]
     if os.path.exists(mark): return
     CS = cases(which)
     for j, l in enumerate(L):
@@ -32,7 +32,7 @@ def prep(which):
 def run(src, which='small', env_mode=False):
     """returns dict stem -> (label, onset) or '?'"""
     L, N = SETS[which]
-    if not os.path.exists('/tmp/%s/.okx' % L[0]): prep(which)
+    if not os.path.exists('/tmp/golfmark_%sx' % L[0]): prep(which)
     ps = []
     for l in L:
         o = '/tmp/o' + l; shutil.rmtree(o, True); os.makedirs(o)
