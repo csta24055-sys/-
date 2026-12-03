@@ -1,0 +1,187 @@
+id,parent,config,solved,n,q25,q50,q75,q90,cpu_s
+V000,grid,alpha=0.4 gamma=0.48,61,80,549,1222,5253,-1,84
+V001,grid,alpha=0.4 gamma=0.52,66,80,547,947,2799,-1,70
+V002,grid,alpha=0.4 gamma=0.56,72,80,407,827,2365,-1,60
+V003,grid,alpha=0.4 gamma=0.6,71,80,476,753,2575,-1,59
+V004,grid,alpha=0.4 gamma=0.64,71,80,449,724,2193,-1,59
+V005,grid,alpha=0.4 gamma=0.72,71,80,393,854,2196,-1,58
+V006,grid,alpha=0.5 gamma=0.6,64,80,514,976,2941,-1,74
+V007,grid,alpha=0.5 gamma=0.65,69,80,415,932,2052,-1,63
+V008,grid,alpha=0.5 gamma=0.7,75,80,418,737,1654,4682,53
+V009,grid,alpha=0.5 gamma=0.75,74,80,301,582,1569,3212,46
+V010,grid,alpha=0.5 gamma=0.8,73,80,341,586,1763,4680,49
+V011,grid,alpha=0.5 gamma=0.9,72,80,296,583,1507,-1,47
+V012,grid,alpha=0.6 gamma=0.72,70,80,310,750,2101,-1,54
+V013,grid,alpha=0.6 gamma=0.78,72,80,297,673,1732,-1,47
+V014,grid,alpha=0.6 gamma=0.84,74,80,252,542,1431,4052,46
+V015,grid,alpha=0.6 gamma=0.9,77,80,278,502,1110,2643,34
+V016,grid,alpha=0.6 gamma=0.96,75,80,275,466,1429,2594,39
+V017,grid,alpha=0.6 gamma=1.08,74,80,235,418,1023,4799,42
+V018,grid,alpha=0.7 gamma=0.84,71,80,327,612,1187,-1,49
+V019,grid,alpha=0.7 gamma=0.91,74,80,288,486,1649,3907,41
+V020,grid,alpha=0.7 gamma=0.98,74,80,274,423,1154,3838,39
+V021,grid,alpha=0.7 gamma=1.05,72,80,259,604,1447,-1,43
+V022,grid,alpha=0.7 gamma=1.12,72,80,225,406,1383,-1,44
+V023,grid,alpha=0.7 gamma=1.26,67,80,250,569,2119,-1,57
+V024,grid,alpha=0.8 gamma=0.96,75,80,279,493,1514,4159,42
+V025,grid,alpha=0.8 gamma=1.04,76,80,213,436,1135,3114,37
+V026,grid,alpha=0.8 gamma=1.12,73,80,223,433,1131,4314,41
+V027,grid,alpha=0.8 gamma=1.2,42,80,295,1942,-1,-1,104
+V028,grid,alpha=0.8 gamma=1.28,57,80,232,444,-1,-1,73
+V029,grid,alpha=0.8 gamma=1.44,41,80,413,3149,-1,-1,113
+V030,grid,alpha=0.9 gamma=1.08,73,80,208,364,1517,5201,43
+V031,grid,alpha=0.9 gamma=1.17,40,80,329,-1,-1,-1,109
+V032,grid,alpha=0.9 gamma=1.26,43,80,288,2995,-1,-1,106
+V033,grid,alpha=0.9 gamma=1.35,38,80,421,-1,-1,-1,118
+V034,grid,alpha=0.9 gamma=1.44,37,80,496,-1,-1,-1,125
+V035,grid,alpha=0.9 gamma=1.62,0,80,-1,-1,-1,-1,212
+V036,B1+theta,alpha=0.5 gamma=0.75 theta=0.1,73,80,361,593,1646,5289,51
+V037,B1+theta,alpha=0.5 gamma=0.75 theta=0.25,75,80,303,579,1226,4620,46
+V038,B1+theta,alpha=0.5 gamma=0.75 theta=0.5,69,80,355,661,2528,-1,73
+V039,B1+theta,alpha=0.5 gamma=0.75 theta=-0.2,73,80,406,814,1886,5671,71
+V040,B1+leak,alpha=0.5 gamma=0.75 leak=0.002,78,80,359,681,1696,3562,56
+V041,B1+leak,alpha=0.5 gamma=0.75 leak=0.005,70,80,366,724,2150,-1,64
+V042,B1+leak,alpha=0.5 gamma=0.75 leak=0.01,69,80,428,1181,3048,-1,73
+V043,B1+hdecay,alpha=0.5 gamma=0.75 hdecay=10,73,80,389,697,2112,4343,56
+V044,B1+hdecay,alpha=0.5 gamma=0.75 hdecay=50,71,80,428,764,1899,-1,67
+V045,B1+hdecay,alpha=0.5 gamma=0.75 hdecay=200,75,80,316,769,1459,3628,59
+V046,B1+period,alpha=0.5 gamma=0.75 period=50 damp=0.5,60,80,440,1394,-1,-1,102
+V047,B1+period,alpha=0.5 gamma=0.75 period=100 damp=0.7,70,80,376,689,1806,-1,74
+V048,B1+period,alpha=0.5 gamma=0.75 period=200 damp=0.5,73,80,332,647,2863,5699,87
+V049,B1+period,alpha=0.5 gamma=0.75 period=500 damp=0.3,74,80,301,599,1720,5571,74
+V050,B1+modg,alpha=0.5 gamma=0.75 modp=0.618 modq=1 modamp=0.3,77,80,327,605,1657,3785,75
+V051,B1+modg,alpha=0.5 gamma=0.75 modp=0.618 modq=1 modamp=0.6,77,80,343,552,1586,2911,72
+V052,B1+modg,alpha=0.5 gamma=0.75 modp=81 modq=2.2 modamp=0.5,73,80,333,719,1536,4104,83
+V053,B1+modg,alpha=0.5 gamma=0.75 modp=7 modq=11 modamp=0.5,74,80,335,663,1749,4171,84
+V054,B1+moda,alpha=0.5 gamma=0.75 modp=0.618 modq=1 modamp=0.3 modt=1,77,80,343,642,1526,4257,85
+V055,B1+moda,alpha=0.5 gamma=0.75 modp=81 modq=2.2 modamp=0.5 modt=1,76,80,337,664,2115,3877,81
+V056,B1+moda,alpha=0.5 gamma=0.75 modp=0.618 modq=1 modamp=0.3 modt=2,76,80,356,620,1744,4081,83
+V057,B1+parity,alpha=0.5 gamma=0.75 parity=1,73,80,433,817,2019,5060,61
+V058,B1+wconf,alpha=0.5 gamma=0.75 wconf=1,75,80,357,545,1751,4168,91
+V059,B1+wconf,alpha=0.5 gamma=0.75 wconf=3,74,80,376,658,1750,5257,93
+V060,B1+wconf,alpha=0.5 gamma=0.75 wconf=10,72,80,374,706,1638,-1,92
+V061,B1+asym,alpha=0.5 gamma=0.75 ga=0.9 gc=0.6,75,80,341,657,1712,3361,78
+V062,B1+asym,alpha=0.5 gamma=0.75 ga=0.6 gc=0.9,73,80,352,613,1481,4077,85
+V063,B1+asym,alpha=0.5 gamma=0.75 ga=1.05 gc=0.45,76,80,314,606,1740,3891,86
+V064,B1+asym,alpha=0.5 gamma=0.75 ga=0.45 gc=1.05,72,80,348,630,2041,-1,85
+V065,B1+sched,alpha=0.5 gamma=0.75 sched=2000 alpha2=0.35 gamma2=0.525,73,80,301,582,1569,5011,79
+V066,B1+sched,alpha=0.5 gamma=0.75 sched=2000 gamma2=0.8625,72,80,301,582,1569,-1,82
+V067,B1+sched,alpha=0.5 gamma=0.75 sched=3000 gamma2=0.6375,75,80,301,582,1569,3937,75
+V068,B1+sched,alpha=0.5 gamma=0.75 sched=1000 alpha2=0.65 gamma2=0.975,76,80,301,582,1518,3175,77
+V069,B1+parity,alpha=0.75 gamma=1.125 parity=1,0,80,-1,-1,-1,-1,265
+V070,B2+theta,alpha=0.7 gamma=1.05 theta=0.1,73,80,206,403,1465,5892,130
+V071,B2+theta,alpha=0.7 gamma=1.05 theta=0.25,53,80,422,918,-1,-1,212
+V072,B2+theta,alpha=0.7 gamma=1.05 theta=0.5,0,80,-1,-1,-1,-1,513
+V073,B2+theta,alpha=0.7 gamma=1.05 theta=-0.2,74,80,241,418,1112,3878,75
+V074,B2+leak,alpha=0.7 gamma=1.05 leak=0.002,72,80,251,441,1455,-1,93
+V075,B2+leak,alpha=0.7 gamma=1.05 leak=0.005,69,80,231,487,1584,-1,105
+V076,B2+leak,alpha=0.7 gamma=1.05 leak=0.01,71,80,286,633,2256,-1,113
+V077,B2+hdecay,alpha=0.7 gamma=1.05 hdecay=10,74,80,249,468,1115,4396,102
+V078,B2+hdecay,alpha=0.7 gamma=1.05 hdecay=50,76,80,258,410,1321,3453,111
+V079,B2+hdecay,alpha=0.7 gamma=1.05 hdecay=200,75,80,292,525,1376,4165,153
+V080,B2+period,alpha=0.7 gamma=1.05 period=50 damp=0.5,69,80,295,564,2096,-1,216
+V081,B2+period,alpha=0.7 gamma=1.05 period=100 damp=0.7,72,80,268,436,1191,-1,162
+V082,B2+period,alpha=0.7 gamma=1.05 period=200 damp=0.5,73,80,264,513,1746,4616,165
+V083,B2+period,alpha=0.7 gamma=1.05 period=500 damp=0.3,74,80,259,567,1754,5498,179
+V084,B2+modg,alpha=0.7 gamma=1.05 modp=0.618 modq=1 modamp=0.3,75,80,253,409,1115,2951,137
+V085,B2+modg,alpha=0.7 gamma=1.05 modp=0.618 modq=1 modamp=0.6,79,80,222,398,1044,2445,112
+V086,B2+modg,alpha=0.7 gamma=1.05 modp=81 modq=2.2 modamp=0.5,76,80,251,396,1029,2703,108
+V087,B2+modg,alpha=0.7 gamma=1.05 modp=7 modq=11 modamp=0.5,76,80,247,393,1005,2712,71
+V088,B2+moda,alpha=0.7 gamma=1.05 modp=0.618 modq=1 modamp=0.3 modt=1,74,80,264,485,1449,4720,90
+V089,B2+moda,alpha=0.7 gamma=1.05 modp=81 modq=2.2 modamp=0.5 modt=1,76,80,220,424,984,4077,71
+V090,B2+moda,alpha=0.7 gamma=1.05 modp=0.618 modq=1 modamp=0.3 modt=2,79,80,219,363,914,2261,57
+V091,B2+parity,alpha=0.7 gamma=1.05 parity=1,0,80,-1,-1,-1,-1,230
+V092,B2+wconf,alpha=0.7 gamma=1.05 wconf=1,75,80,241,411,1334,4803,83
+V093,B2+wconf,alpha=0.7 gamma=1.05 wconf=3,75,80,259,373,1029,3065,73
+V094,B2+wconf,alpha=0.7 gamma=1.05 wconf=10,69,80,285,444,978,-1,99
+V095,B2+asym,alpha=0.7 gamma=1.05 ga=1.26 gc=0.84,74,80,253,524,1407,4096,85
+V096,B2+asym,alpha=0.7 gamma=1.05 ga=0.84 gc=1.26,77,80,251,416,1120,3812,73
+V097,B2+asym,alpha=0.7 gamma=1.05 ga=1.47 gc=0.63,10,80,-1,-1,-1,-1,316
+V098,B2+asym,alpha=0.7 gamma=1.05 ga=0.63 gc=1.47,15,80,-1,-1,-1,-1,298
+V099,B2+sched,alpha=0.7 gamma=1.05 sched=2000 alpha2=0.49 gamma2=0.735,74,80,259,604,1447,3515,87
+V100,B2+sched,alpha=0.7 gamma=1.05 sched=2000 gamma2=1.208,74,80,259,604,1447,3311,87
+V101,B2+sched,alpha=0.7 gamma=1.05 sched=3000 gamma2=0.8925,75,80,259,604,1447,3680,88
+V102,B2+sched,alpha=0.7 gamma=1.05 sched=1000 alpha2=0.91 gamma2=1.365,68,80,259,604,1340,-1,79
+V103,B2+parity,alpha=1.05 gamma=1.575 parity=1,0,80,-1,-1,-1,-1,171
+V104,B3+theta,alpha=0.35 gamma=0.7 theta=0.1,71,80,454,781,2098,-1,101
+V105,B3+theta,alpha=0.35 gamma=0.7 theta=0.25,67,80,370,816,2947,-1,99
+V106,B3+theta,alpha=0.35 gamma=0.7 theta=0.5,59,80,430,788,-1,-1,128
+V107,B3+theta,alpha=0.35 gamma=0.7 theta=-0.2,73,80,421,763,1642,4386,73
+V108,B3+leak,alpha=0.35 gamma=0.7 leak=0.002,69,80,481,917,2454,-1,151
+V109,B3+leak,alpha=0.35 gamma=0.7 leak=0.005,63,80,458,1136,5098,-1,215
+V110,B3+leak,alpha=0.35 gamma=0.7 leak=0.01,55,80,603,1644,-1,-1,293
+V111,B3+hdecay,alpha=0.35 gamma=0.7 hdecay=10,74,80,482,912,2467,4139,186
+V112,B3+hdecay,alpha=0.35 gamma=0.7 hdecay=50,68,80,486,870,2395,-1,211
+V113,B3+hdecay,alpha=0.35 gamma=0.7 hdecay=200,72,80,455,778,2479,-1,198
+V114,B3+period,alpha=0.35 gamma=0.7 period=50 damp=0.5,56,80,734,2111,-1,-1,329
+V115,B3+period,alpha=0.35 gamma=0.7 period=100 damp=0.7,70,80,486,950,2727,-1,215
+V116,B3+period,alpha=0.35 gamma=0.7 period=200 damp=0.5,68,80,465,802,2632,-1,212
+V117,B3+period,alpha=0.35 gamma=0.7 period=500 damp=0.3,74,80,450,877,2522,5321,185
+V118,B3+modg,alpha=0.35 gamma=0.7 modp=0.618 modq=1 modamp=0.3,74,80,401,782,1816,4185,165
+V119,B3+modg,alpha=0.35 gamma=0.7 modp=0.618 modq=1 modamp=0.6,71,80,417,780,2113,-1,184
+V120,B3+modg,alpha=0.35 gamma=0.7 modp=81 modq=2.2 modamp=0.5,72,80,382,670,2115,-1,187
+V121,B3+modg,alpha=0.35 gamma=0.7 modp=7 modq=11 modamp=0.5,75,80,442,786,2001,4888,170
+V122,B3+moda,alpha=0.35 gamma=0.7 modp=0.618 modq=1 modamp=0.3 modt=1,74,80,492,918,1700,4468,180
+V123,B3+moda,alpha=0.35 gamma=0.7 modp=81 modq=2.2 modamp=0.5 modt=1,73,80,347,753,1978,5155,164
+V124,B3+moda,alpha=0.35 gamma=0.7 modp=0.618 modq=1 modamp=0.3 modt=2,74,80,413,730,2029,5468,156
+V125,B3+parity,alpha=0.35 gamma=0.7 parity=1,70,80,416,843,2847,-1,127
+V126,B3+wconf,alpha=0.35 gamma=0.7 wconf=1,70,80,398,686,2301,-1,125
+V127,B3+wconf,alpha=0.35 gamma=0.7 wconf=3,72,80,439,697,1762,-1,110
+V128,B3+wconf,alpha=0.35 gamma=0.7 wconf=10,71,80,397,811,1751,-1,115
+V129,B3+asym,alpha=0.35 gamma=0.7 ga=0.84 gc=0.56,69,80,364,721,2127,-1,119
+V130,B3+asym,alpha=0.35 gamma=0.7 ga=0.56 gc=0.84,73,80,450,742,1808,4919,110
+V131,B3+asym,alpha=0.35 gamma=0.7 ga=0.98 gc=0.42,74,80,427,712,1702,5829,102
+V132,B3+asym,alpha=0.35 gamma=0.7 ga=0.42 gc=0.98,71,80,398,859,1689,-1,110
+V133,B3+sched,alpha=0.35 gamma=0.7 sched=2000 alpha2=0.245 gamma2=0.49,70,80,450,719,2653,-1,121
+V134,B3+sched,alpha=0.35 gamma=0.7 sched=2000 gamma2=0.805,72,80,450,719,2438,-1,115
+V135,B3+sched,alpha=0.35 gamma=0.7 sched=3000 gamma2=0.595,73,80,450,719,2311,5831,112
+V136,B3+sched,alpha=0.35 gamma=0.7 sched=1000 alpha2=0.455 gamma2=0.91,72,80,450,719,2170,-1,119
+V137,B3+parity,alpha=0.525 gamma=1.05 parity=1,27,80,1652,-1,-1,-1,176
+V138,rand:modg+sched,alpha=0.5 gamma=0.65 modp=81 modq=2.2 modamp=0.5 sched=2000 alpha2=0.35 gamma2=0.455,69,80,408,620,1753,-1,109
+V139,rand:asym+parity,alpha=0.6 gamma=0.84 ga=0.504 gc=1.176 parity=1,0,80,-1,-1,-1,-1,237
+V140,rand:asym+modg,alpha=0.7 gamma=1.05 ga=0.63 gc=1.47 modp=0.618 modq=1 modamp=0.6,27,80,1681,-1,-1,-1,297
+V141,rand:asym+wconf,alpha=0.7 gamma=0.91 ga=1.092 gc=0.728 wconf=3,75,80,281,582,1644,4075,91
+V142,rand:modg+sched,alpha=0.4 gamma=0.64 modp=81 modq=2.2 modamp=0.5 sched=3000 gamma2=0.544,75,80,448,828,1765,5575,107
+V143,rand:leak+sched,alpha=0.6 gamma=0.9 leak=0.005 sched=2000 gamma2=1.035,71,80,310,508,1459,-1,99
+V144,rand:sched+moda,alpha=0.4 gamma=0.6 sched=2000 gamma2=0.69 modp=81 modq=2.2 modamp=0.5 modt=1,74,80,409,797,2237,4565,112
+V145,rand:theta+leak+sched,alpha=0.6 gamma=0.96 theta=-0.2 leak=0.005 sched=2000 alpha2=0.42 gamma2=0.672,69,80,330,573,1896,-1,114
+V146,rand:sched+parity,alpha=0.4 gamma=0.52 sched=1000 alpha2=0.52 gamma2=0.676 parity=1,68,80,535,1161,3220,-1,84
+V147,rand:sched+hdecay,alpha=0.5 gamma=0.8 sched=1000 alpha2=0.65 gamma2=1.04 hdecay=200,72,80,334,647,1425,-1,98
+V148,rand:hdecay+theta,alpha=0.6 gamma=0.84 hdecay=200 theta=0.25,71,80,282,550,1710,-1,106
+V149,rand:period+modg+sched,alpha=0.5 gamma=0.75 period=100 damp=0.7 modp=0.618 modq=1 modamp=0.3 sched=2000 gamma2=0.8625,69,80,411,691,2101,-1,106
+V150,rand:period+moda,alpha=0.4 gamma=0.56 period=200 damp=0.5 modp=0.618 modq=1 modamp=0.3 modt=2,68,80,506,1055,3217,-1,136
+V151,rand:moda+hdecay,alpha=0.7 gamma=1.12 modp=81 modq=2.2 modamp=0.5 modt=1 hdecay=50,76,80,243,465,1056,3384,75
+V152,rand:sched+asym,alpha=0.5 gamma=0.65 sched=1000 alpha2=0.65 gamma2=0.845 ga=0.78 gc=0.52,71,80,435,834,1858,-1,111
+V153,rand:leak+wconf,alpha=0.5 gamma=0.65 leak=0.01 wconf=1,66,80,511,1198,4393,-1,151
+V154,rand:modg+wconf+parity,alpha=0.5 gamma=0.65 modp=81 modq=2.2 modamp=0.5 wconf=3 parity=1,72,80,513,968,2868,-1,80
+V155,rand:hdecay+moda,alpha=0.5 gamma=0.65 hdecay=10 modp=81 modq=2.2 modamp=0.5 modt=1,71,80,450,811,2585,-1,109
+V156,rand:asym+theta+hdecay,alpha=0.5 gamma=0.75 ga=0.9 gc=0.6 theta=0.1 hdecay=50,73,80,360,618,1513,5397,92
+V157,rand:sched+modg,alpha=0.7 gamma=1.05 sched=2000 gamma2=1.208 modp=81 modq=2.2 modamp=0.5,75,80,251,396,1029,3181,68
+V158,rand:moda+wconf,alpha=0.7 gamma=1.05 modp=0.618 modq=1 modamp=0.3 modt=1 wconf=3,75,80,250,445,1032,4083,75
+V159,rand:leak+modg,alpha=0.7 gamma=0.91 leak=0.005 modp=0.618 modq=1 modamp=0.6,75,80,262,413,1195,2736,68
+V160,rand:period+modg+wconf,alpha=0.7 gamma=1.05 period=500 damp=0.3 modp=7 modq=11 modamp=0.5 wconf=1,77,80,275,420,1255,3255,71
+V161,rand:period+modg+leak,alpha=0.4 gamma=0.52 period=200 damp=0.5 modp=81 modq=2.2 modamp=0.5 leak=0.01,58,80,791,1746,-1,-1,182
+V162,rand:sched+asym,alpha=0.7 gamma=0.91 sched=1000 alpha2=0.91 gamma2=1.183 ga=1.274 gc=0.546,27,80,603,-1,-1,-1,268
+V163,rand:parity+moda+wconf,alpha=0.4 gamma=0.6 parity=1 modp=0.618 modq=1 modamp=0.3 modt=2 wconf=1,71,80,501,849,2208,-1,75
+V164,rand:parity+leak,alpha=0.7 gamma=0.91 parity=1 leak=0.002,23,80,4744,-1,-1,-1,193
+V165,rand:hdecay+theta,alpha=0.6 gamma=0.84 hdecay=200 theta=0.5,65,80,422,733,2769,-1,127
+V166,rand:hdecay+sched+period,alpha=0.4 gamma=0.64 hdecay=10 sched=1000 alpha2=0.52 gamma2=0.832 period=50 damp=0.5,62,80,853,1662,4529,-1,172
+V167,rand:hdecay+wconf,alpha=0.7 gamma=1.12 hdecay=50 wconf=1,73,80,240,449,922,4906,79
+V168,rand:sched+parity,alpha=0.5 gamma=0.75 sched=1000 alpha2=0.65 gamma2=0.975 parity=1,57,80,433,817,-1,-1,90
+V169,rand:leak+asym+moda,alpha=0.6 gamma=0.96 leak=0.005 ga=0.768 gc=1.152 modp=0.618 modq=1 modamp=0.3 modt=2,71,80,303,602,1758,-1,105
+V170,rand:leak+parity,alpha=0.4 gamma=0.52 leak=0.01 parity=1,60,80,809,1921,-1,-1,116
+V171,rand:theta+wconf,alpha=0.4 gamma=0.56 theta=0.5 wconf=3,72,80,458,825,2494,-1,126
+V172,rand:asym+moda,alpha=0.6 gamma=0.78 ga=1.092 gc=0.468 modp=0.618 modq=1 modamp=0.3 modt=1,68,80,422,720,1958,-1,113
+V173,rand:sched+period,alpha=0.6 gamma=0.96 sched=1000 alpha2=0.78 gamma2=1.248 period=500 damp=0.3,75,80,275,466,1218,4386,80
+V174,rand:sched+hdecay+moda,alpha=0.6 gamma=0.9 sched=3000 gamma2=0.765 hdecay=50 modp=81 modq=2.2 modamp=0.5 modt=1,74,80,361,587,1503,2898,78
+V175,rand:wconf+period,alpha=0.4 gamma=0.52 wconf=1 period=100 damp=0.7,70,80,526,1204,3408,-1,134
+V176,rand:moda+parity,alpha=0.4 gamma=0.56 modp=0.618 modq=1 modamp=0.3 modt=2 parity=1,73,80,581,1091,2580,5926,74
+V177,rand:hdecay+theta,alpha=0.4 gamma=0.6 hdecay=50 theta=0.1,72,80,493,748,1859,-1,108
+V178,rand:wconf+parity,alpha=0.6 gamma=0.84 wconf=1 parity=1,64,80,464,943,4556,-1,85
+V179,rand:sched+hdecay,alpha=0.4 gamma=0.6 sched=2000 gamma2=0.69 hdecay=200,73,80,449,799,1844,5621,97
+V180,rand:period+wconf,alpha=0.6 gamma=0.9 period=100 damp=0.7 wconf=1,69,80,284,529,2308,-1,101
+V181,rand:leak+sched,alpha=0.7 gamma=1.05 leak=0.01 sched=3000 gamma2=0.8925,69,80,286,633,2256,-1,104
+V182,rand:sched+modg,alpha=0.5 gamma=0.7 sched=2000 gamma2=0.805 modp=0.618 modq=1 modamp=0.3,72,80,394,687,2209,-1,106
+V183,rand:period+wconf,alpha=0.5 gamma=0.65 period=500 damp=0.3 wconf=3,73,80,477,807,2245,5648,100
+V184,rand:theta+leak,alpha=0.5 gamma=0.8 theta=0.25 leak=0.01,55,80,447,1376,-1,-1,98
+V185,rand:hdecay+modg,alpha=0.4 gamma=0.64 hdecay=50 modp=0.618 modq=1 modamp=0.6,74,80,444,831,2363,4378,63
