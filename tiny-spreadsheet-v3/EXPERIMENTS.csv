@@ -1,0 +1,29 @@
+id,stage,what,command,seed_set,result,bytes,decision
+E01,G0,kit downloaded and rules/spec/generator/scorer read,sh lab/fetch_kit.sh,-,bundle_sha256 2e94f06b...b514; rules locked in RULES_LOCK.md,-,rules fixed before any design
+E02,G1,entry v1 (regex rewrite + eval; cycles pre-marked) against the kit evaluator,node lab/difftest.mjs lab/history/entry-v1.ts <corpus>,dev/0-99 + val/0-99 (20000 wb at the time),exact on the corpora used then; later found 97% under cyc=preset semantics on dev/0-99,2054 raw,first complete candidate
+E03,G1,self-extracting Brotli form of v1,node lab/pack.mjs lab/history/entry-v1.ts,practice,1000000 on practice (in-process),1232 packed (size 1239),packing adopted as a second candidate form
+E04,W0,builder default configuration,node lab/try.mjs lab/.cache/dev-0-100.jsonl 300 '{}',dev/0-29,300/300,2013 raw / 1216 packed,reference point of all switch measurements
+E05,W0,cycle rule variants,node lab/try.mjs ... '{"cyc":"owner"}' '{"cyc":"static"}' '{"cyc":"preset"}' '{"cyc":"none"}',dev/0-29,owner 300; static 300; preset 292; none 151,1244; 1334; -; -,marker kept (smallest exact)
+E06,W0,IF variants,node lab/try.mjs ... iff sel / both / eager; lazy on,dev/0-29,sel 300; both+marker 209; both+owner 300; eager 202; lazy 300,1227; -; 1308; -; 1286,comma scan kept
+E07,W0,error representation variants,node lab/try.mjs ... err ord; tag hash; ech on,dev/0-29,300; 300; 300,1234; 1224; 1256,boxed code strings kept
+E08,W0,comparison variants,node lab/try.mjs ... cmp plain / key / rank; ltq off,dev/0-29,plain 278; key 219; rank 300; ltq off 281,1172; -; 1277; -,case fold + number<text template kept
+E09,W0,range representation variants,node lab/try.mjs ... rng parts / list / unit / lin / grid,dev/0-29,all 300,1224; 1230; 1248; 1291; 1250,split kept
+E10,W0,date variants,node lab/try.mjs ... dates getters / civil; dchk off,dev/0-29,300; 300; 271,1225; 1325; -,ISO text split kept; 1900 rule needed
+E11,W0,aggregate kernels,node lab/try.mjs ... agg kernel / msel / alg,dev/0-29,all 300,1232; 1243; 1245,functions written out
+E12,W0,memo variants,node lab/try.mjs ... memo all / off / text,dev/0-29,all 300 (off is slow),1223; 1214; 1212,memo keyed by cell text adopted in v2
+E13,W0,evaluation models,node lab/try.mjs ... ev flow / tramp; pre on,dev/0-29,all 300,1277; 1304; 1224,recursion kept
+E14,W0,15-digit rule,node lab/try.mjs ... prec15 off / edge,dev/0-29,off 268; edge 300,-; 1211,rounding only where a number becomes text
+E15,W0,parser instead of regular expressions,node lab/try.mjs ... syn ast / rpn,dev/0-29,300; 300,1511; 1539,+300 B: not for the entry; needed off-distribution
+E16,W0,synthetic families,node lab/try.mjs lab/.cache/dense-0-300.jsonl 300 ...; cross likewise,dense/0-299; cross/0-299,dense: default 35; owner 87; static 227; both+owner 159; flow 103; tramp 35. cross: default 0 (crashes on undefined values),-,the entry is exact only on the official distribution: recorded as a known limit
+E17,W0,single coercion rules switched off,node lab/try.mjs lab/.cache/dev-0-100.jsonl 1000 '{"numq":"off"}' ...,dev/0-99,numq 776; pct 232; pow0 893; boolcat 913; cnt3 929; ltq 935; div0 670; blank0 845; neg2 806; prec15 off 854; cmp plain 916,-,every rule is needed
+E18,golf,other compressors on the v2 payload,node -e (zlib deflateRaw/gzip/zstd/brotli),-,deflateRaw 1165; gzip 1183; zstd 1179; Brotli 1078,-,Brotli
+E19,golf,dictionary packer with plain JavaScript output,node lab/crush.mjs,dev/0-29 (20 wb equality check),2013 -> 1618,1618,not competitive with Brotli (1216)
+E20,golf,order of the definition lines,node lab/tune.mjs entry/main.ts 2000 1,-,-16 B packed,-,adopted in v2
+E21,golf,hand micro alternatives (first batches),node lab/alt.mjs entry/main.ts <alts.json>,-,per alternative raw/payload change: ds split +1/0; g original +13/-6; g half +3/-2; json out +9/-1; left default +2/+1; numq spaces +4/+3; utf8 arg -2/-4; no fs line -16/-9,-,payload-negative ones adopted when exact
+E22,golf,no case folding + capital-literal template,node lab/difftest.mjs <variant> lab/.cache/dev-0-100.jsonl,dev/0-99,816/1000,-,rejected (F09)
+E23,G1,entry v2 in-process,node lab/difftest.mjs entry/main.ts <corpus>,dev/0-999 + val/0-1999,30000/30000 workbooks exact,1995 raw; 1184 packed (--stub-fs); 1181 (--keep-tail),v2 = candidate
+E24,G1,real processes as the judge runs them,node lab/proc.mjs entry <corpus> --max 50; same for entry-packed and the house baseline,dev/0-4,entry 50000/50000; packed 50000/50000; both byte-identical twice; baseline 15000/50000,-,beats the house baseline; deterministic
+E25,W0,classification of the 1024 planned worlds,node lab/worlds.mjs plan,-,FULL 490; PARTIAL_NOT_IMPLEMENTED 410; INCOMPATIBLE 124,-,three axis levels not implemented (F12)
+E26,W1,measurement of every compatible world (and projections of partial ones),node lab/worlds.mjs work <i> 4; assemble,dev/0-29; dense/0-99; cross/0-99 (per world),490 executed; 242 exact on all qualifying workbooks; 410 projections run and not counted,per world in WORLD_RESULTS.csv,basis of W2/W3
+E27,golf,range function with split arguments,node lab/variant.mjs entry/main.ts <edits> --fs --corpus lab/.cache/dev-0-100.jsonl,dev/0-99,1000/1000; raw -17; packed +9,1193,not adopted (F13)
+E28,W5,official practice set as real processes,node lab/proc.mjs entry lab/.cache/practice.jsonl (and entry-packed; baseline),practice,entry 10000/10000 (= 1000000); packed 10000/10000; baseline 3000/10000,-,official practice score confirmed

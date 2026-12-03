@@ -102,13 +102,13 @@ const matrix = [['axis', 'level', 'planned_meaning', 'realisation', 'bytes_brotl
 // which levels the hand-written entry (entry/main.ts) uses, and what happened to the others
 const ENTRY = {
   value_space: [1, 0, 0, 0], dependency: [0, 0, 0, 1], syntax: [1, 0, 0, 0], evaluation: [1, 0, 0, 0], reference: [1, 0, 0, 0], errors: [1, 0, 0, 0], functions: [1, 0, 0, 0],
-  branch: [1, 0, 0, 0], arithmetic: [1, 0, 0, 0], comparison: [1, 0, 0, 0], dates: [1, 0, 0, 0], text: [1, 0, 0, 0], storage: [0, 0, 0, 1], compression: [1, 0, 1, 0], workbook: [1, 0, 0, 0],
+  branch: [1, 0, 0, 0], arithmetic: [0, 0, 0, 1], comparison: [1, 0, 0, 0], dates: [1, 0, 0, 0], text: [1, 0, 0, 0], storage: [0, 0, 0, 1], compression: [1, 0, 1, 0], workbook: [1, 0, 0, 0],
 };
 const cellRate = (r) => (r && measured(r) && Number(r.cells) > 0 ? (Number(r.cells_exact) / Number(r.cells)).toFixed(4) : '');
 const rowOf = (label, key, id, lv) => {
   const rs = corp.map((c) => ctl.get(`${key}|${c}`));
   const v = rs[1] ?? rs[0];
-  const bytes = v && v.bytes ? Number(v.bytes) : '';
+  const bytes = v && v.bytes && v.validity !== 'PARTIAL_NOT_IMPLEMENTED' ? Number(v.bytes) : '';
   const diff = bytes !== '' && base && base.bytes ? bytes - Number(base.bytes) : '';
   p(`| ${label} | ${bytes} | ${diff === '' ? '' : (diff > 0 ? '+' : '') + diff} | ${rs.map(cellOf).join(' | ')} | ${v?.wall_ms_per_10 ?? ''} |`);
   if (id) {
@@ -121,6 +121,7 @@ const rowOf = (label, key, id, lv) => {
   }
 };
 rowOf('all-zero world', 'base');
+if (ctl.get('base|dev2')) p(`| all-zero world as plain text (compression 0) | ${ctl.get('base|dev2').bytes} | +${Number(ctl.get('base|dev2').bytes) - Number(base?.bytes ?? 0)} | ${cellOf(ctl.get('base|dev2'))} | | | | |`);
 AXIS_IDS.forEach((id) => {
   if (id === 'workbook') return;
   for (let lv = 1; lv < 4; lv++) rowOf(`${id} ${lv}`, `${id}${lv}`, id, lv);
@@ -176,4 +177,13 @@ p();
 writeFileSync(at('../WORLD_SUMMARY.md'), out.join('\n'));
 const csv = (v) => (/[",\n]/.test(String(v ?? '')) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v ?? ''));
 writeFileSync(at('../TRANSFER_MATRIX.csv'), matrix.map((r) => r.map(csv).join(',')).join('\n') + '\n');
+// COUNTERFACTUALS.csv: the same controls read as counterfactuals, joined with the hand-written notes
+const notes = JSON.parse(readFileSync(at('./notes/counterfactuals.json'), 'utf8'));
+const cf = [['id', 'virtual_condition', 'realised_as', 'bytes_diff_from_all_zero_world', 'official_dev2', 'official_val', 'dense2', 'cross2', 'cause', 'counterexample', 'restored_to_real_rules', 'transfer_status']];
+for (const m of matrix.slice(1)) {
+  const [id, lv, meaning, kind, , diff, e1, e2, e3, e4] = m;
+  const n = notes[`${id}${lv}`] ?? {};
+  cf.push([`CF-${id}${lv}`, `${id}: ${meaning}`, kind === 'NOT_IMPLEMENTED' ? 'NOT_IMPLEMENTED' : `${kind}: ${LEVELS[id][lv].how}`, diff, e1, e2, e3, e4, n.cause ?? '', n.counterexample ?? '', n.restored ?? '', m[m.length - 1]]);
+}
+writeFileSync(at('../COUNTERFACTUALS.csv'), cf.map((r) => r.map(csv).join(',')).join('\n') + '\n');
 console.log(`WORLD_SUMMARY.md: ${out.length} lines; TRANSFER_MATRIX.csv: ${matrix.length - 1} rows`);

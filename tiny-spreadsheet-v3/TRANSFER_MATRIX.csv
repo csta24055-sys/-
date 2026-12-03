@@ -1,43 +1,43 @@
 axis,level,planned_meaning,realisation,bytes_brotli,bytes_diff_from_base,exact_dev2,exact_val,exact_dense2,exact_cross2,cells_dev2,cells_val,cells_dense2,cells_cross2,ms_per_10_val,in_entry,transfer_status
-value_space,1,数値のみ,RC,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-value_space,2,共通タグ付きスカラー,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-value_space,3,型と値の独立チャネル,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-dependency,1,DAGのみ,RC,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-dependency,2,SCC縮約グラフ,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-dependency,3,動的な評価依存のみ,R,,,not planned,not planned,not planned,not planned,,,,,,yes,IN_ENTRY
-syntax,1,正規化AST,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-syntax,2,逆ポーランド命令列,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-syntax,3,等価JS式,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-evaluation,1,全値遅延,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-evaluation,2,継続・トランポリン,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-evaluation,3,データフロー伝播,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-reference,1,セルを長さ1の列と仮定,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-reference,2,線形整数アドレス,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-reference,3,仮想疎行列,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-errors,1,単一エラー状態,RC,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-errors,2,エラーを別チャネル化,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-errors,3,順序付き結果型,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-functions,1,共通fold核,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-functions,2,共通map/select核,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-functions,3,小型命令代数,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-branch,1,分岐なしの部分集合,RC,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-branch,2,遅延選択,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-branch,3,条件付き依存グラフ,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-arithmetic,1,整数のみ,RC,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-arithmetic,2,有理数理想演算,NOT_IMPLEMENTED,,,not planned,not planned,not planned,not planned,,,,,,no,NOT_IMPLEMENTED
-arithmetic,3,値域分割と境界補正,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-comparison,1,全値の全順序キー,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-comparison,2,型別順序と値別順序,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-comparison,3,正規化後の比較,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-dates,1,理想的な連続日数,RC,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-dates,2,年月日分解,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-dates,3,日付を整数演算へ還元,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-text,1,ASCIIのみの仮想部分集合,S,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-text,2,辞書符号,NOT_IMPLEMENTED,,,not planned,not planned,not planned,not planned,,,,,,no,NOT_IMPLEMENTED
-text,3,文字列と長さの遅延表現,NOT_IMPLEMENTED,,,not planned,not planned,not planned,not planned,,,,,,no,NOT_IMPLEMENTED
-storage,1,無限キャッシュ仮定,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-storage,2,完全再計算,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-storage,3,同値部分式の共有,R,,,not planned,not planned,not planned,not planned,,,,,,yes,IN_ENTRY
-compression,1,共通辞書,R,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
-compression,2,命令符号化,R,,,not planned,not planned,not planned,not planned,,,,,,yes,IN_ENTRY
-compression,3,理想圧縮の診断下界候補,D,,,not planned,not planned,not planned,not planned,,,,,,no,DOES_NOT_TRANSFER
+value_space,1,数値のみ,RC,1170,-76,1000/1000,1000/1000,37/100,0/100,1.0000,1.0000,0.9435,0.2634,33,no,CONDITIONAL_ONLY
+value_space,2,共通タグ付きスカラー,R,1253,7,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.3124,35,no,TRANSFERS_TO_OFFICIAL_ONLY
+value_space,3,型と値の独立チャネル,R,1275,29,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,29,no,TRANSFERS_TO_OFFICIAL_ONLY
+dependency,1,DAGのみ,RC,1212,-34,514/514,515/515,5/5,0/77,1.0000,1.0000,1.0000,0.1286,212,no,CONDITIONAL_ONLY
+dependency,2,SCC縮約グラフ,R,1339,93,1000/1000,1000/1000,81/100,0/100,1.0000,1.0000,0.9955,0.1353,51,no,TRANSFERS_TO_OFFICIAL_ONLY
+dependency,3,動的な評価依存のみ,R,1223,-23,1000/1000,1000/1000,16/100,0/100,1.0000,1.0000,0.8347,0.1337,33,yes,IN_ENTRY
+syntax,1,正規化AST,R,1544,298,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1117,38,no,TRANSFERS_TO_OFFICIAL_ONLY
+syntax,2,逆ポーランド命令列,R,1568,322,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1117,49,no,TRANSFERS_TO_OFFICIAL_ONLY
+syntax,3,等価JS式,R,1257,11,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,37,no,TRANSFERS_TO_OFFICIAL_ONLY
+evaluation,1,全値遅延,R,1318,72,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,42,no,TRANSFERS_TO_OFFICIAL_ONLY
+evaluation,2,継続・トランポリン,R,1311,65,1000/1000,1000/1000,16/100,0/100,1.0000,1.0000,0.8347,0.1337,42,no,TRANSFERS_TO_OFFICIAL_ONLY
+evaluation,3,データフロー伝播,R,1284,38,1000/1000,1000/1000,41/100,0/100,1.0000,1.0000,0.9801,0.3103,67,no,TRANSFERS_TO_OFFICIAL_ONLY
+reference,1,セルを長さ1の列と仮定,R,1279,33,1000/1000,1000/1000,48/100,0/100,1.0000,1.0000,0.9787,0.4751,83,no,TRANSFERS_TO_OFFICIAL_ONLY
+reference,2,線形整数アドレス,R,1325,79,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,37,no,TRANSFERS_TO_OFFICIAL_ONLY
+reference,3,仮想疎行列,R,1288,42,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,38,no,TRANSFERS_TO_OFFICIAL_ONLY
+errors,1,単一エラー状態,RC,1198,-48,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.2058,57,no,CONDITIONAL_ONLY
+errors,2,エラーを別チャネル化,R,1292,46,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.3122,50,no,TRANSFERS_TO_OFFICIAL_ONLY
+errors,3,順序付き結果型,R,1261,15,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,46,no,TRANSFERS_TO_OFFICIAL_ONLY
+functions,1,共通fold核,R,1263,17,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,57,no,TRANSFERS_TO_OFFICIAL_ONLY
+functions,2,共通map/select核,R,1275,29,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,44,no,TRANSFERS_TO_OFFICIAL_ONLY
+functions,3,小型命令代数,R,1276,30,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,49,no,TRANSFERS_TO_OFFICIAL_ONLY
+branch,1,分岐なしの部分集合,RC,1182,-64,1000/1000,1000/1000,97/97,0/100,1.0000,1.0000,1.0000,0.1841,40,no,CONDITIONAL_ONLY
+branch,2,遅延選択,R,1259,13,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1294,48,no,TRANSFERS_TO_OFFICIAL_ONLY
+branch,3,条件付き依存グラフ,R,1313,67,1000/1000,1000/1000,60/100,0/100,1.0000,1.0000,0.9681,0.1677,55,no,TRANSFERS_TO_OFFICIAL_ONLY
+arithmetic,1,整数のみ,RC,1227,-19,844/1000,890/1000,48/98,0/100,0.9937,0.9961,0.8531,0.1405,47,no,CONDITIONAL_ONLY
+arithmetic,2,有理数理想演算,NOT_IMPLEMENTED,,,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,1.0000,1.0000,0.9447,0.1340,33,no,NOT_IMPLEMENTED
+arithmetic,3,値域分割と境界補正,R,1244,-2,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,50,yes,IN_ENTRY
+comparison,1,全値の全順序キー,R,1272,26,721/1000,730/1000,36/100,0/100,0.9924,0.9929,0.9447,0.1384,50,no,DOES_NOT_TRANSFER
+comparison,2,型別順序と値別順序,R,1310,64,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1315,52,no,TRANSFERS_TO_OFFICIAL_ONLY
+comparison,3,正規化後の比較,R,1241,-5,931/1000,928/1000,36/100,0/100,0.9987,0.9985,0.9447,0.1340,56,no,DOES_NOT_TRANSFER
+dates,1,理想的な連続日数,RC,1241,-5,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1343,53,no,CONDITIONAL_ONLY
+dates,2,年月日分解,R,1257,11,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1347,50,no,TRANSFERS_TO_OFFICIAL_ONLY
+dates,3,日付を整数演算へ還元,R,1358,112,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1345,64,no,TRANSFERS_TO_OFFICIAL_ONLY
+text,1,ASCIIのみの仮想部分集合,S,1246,0,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,33,no,CONDITIONAL_ONLY
+text,2,辞書符号,NOT_IMPLEMENTED,,,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,1.0000,1.0000,0.9447,0.1340,33,no,NOT_IMPLEMENTED
+text,3,文字列と長さの遅延表現,NOT_IMPLEMENTED,,,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,1.0000,1.0000,0.9447,0.1340,33,no,NOT_IMPLEMENTED
+storage,1,無限キャッシュ仮定,R,1255,9,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,43,no,TRANSFERS_TO_OFFICIAL_ONLY
+storage,2,完全再計算,R,1243,-3,1000/1000,1000/1000,16/100,0/100,1.0000,1.0000,0.4777,0.1340,147,no,TRANSFERS_TO_OFFICIAL_ONLY
+storage,3,同値部分式の共有,R,1246,0,1000/1000,1000/1000,36/100,0/100,1.0000,1.0000,0.9447,0.1340,57,yes,IN_ENTRY
+compression,1,共通辞書,R,1665,419,1000/1000,not planned,not planned,not planned,1.0000,,,,48,no,DOES_NOT_TRANSFER
+compression,2,命令符号化,R,1246,0,1000/1000,not planned,not planned,not planned,1.0000,,,,48,yes,IN_ENTRY
+compression,3,理想圧縮の診断下界候補,D,1143,-103,1000/1000,not planned,not planned,not planned,1.0000,,,,48,no,DOES_NOT_TRANSFER

@@ -10,10 +10,10 @@ implemented axes, flagged as such.
 | stage | generated | incompatible | partial (NOT_IMPLEMENTED) | compatible | executed | measured success | projections run (not counted) |
 |---|---|---|---|---|---|---|---|
 | W1 | 1024 | 124 | 410 | 490 | 490 | 242 | 410 |
-| W2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| W3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| W4 | 13 | 0 | 0 | 13 | 6 | 6 | 0 |
-| all | 1037 | 124 | 410 | 503 | 496 | 248 | 410 |
+| W2 | 200 | 0 | 12 | 188 | 188 | 93 | 12 |
+| W3 | 599 | 7 | 0 | 592 | 592 | 261 | 0 |
+| W4 | 19 | 0 | 0 | 19 | 19 | 16 | 0 |
+| all | 1842 | 131 | 422 | 1289 | 1289 | 612 | 422 |
 
 ## 2. Main effect of every axis level over the W1 worlds
 
@@ -91,49 +91,50 @@ dev/100-199 (1,000 workbooks); val = val/0-99 (1,000); dense2, cross2 = the synt
 
 | axis level | bytes | diff from base | dev2 | val | dense2 | cross2 | ms per 10 (val) |
 |---|---|---|---|---|---|---|---|
-| all-zero world |  |  | not planned | not planned | not planned | not planned |  |
-| value_space 1 |  |  | not planned | not planned | not planned | not planned |  |
-| value_space 2 |  |  | not planned | not planned | not planned | not planned |  |
-| value_space 3 |  |  | not planned | not planned | not planned | not planned |  |
-| dependency 1 |  |  | not planned | not planned | not planned | not planned |  |
-| dependency 2 |  |  | not planned | not planned | not planned | not planned |  |
-| dependency 3 |  |  | not planned | not planned | not planned | not planned |  |
-| syntax 1 |  |  | not planned | not planned | not planned | not planned |  |
-| syntax 2 |  |  | not planned | not planned | not planned | not planned |  |
-| syntax 3 |  |  | not planned | not planned | not planned | not planned |  |
-| evaluation 1 |  |  | not planned | not planned | not planned | not planned |  |
-| evaluation 2 |  |  | not planned | not planned | not planned | not planned |  |
-| evaluation 3 |  |  | not planned | not planned | not planned | not planned |  |
-| reference 1 |  |  | not planned | not planned | not planned | not planned |  |
-| reference 2 |  |  | not planned | not planned | not planned | not planned |  |
-| reference 3 |  |  | not planned | not planned | not planned | not planned |  |
-| errors 1 |  |  | not planned | not planned | not planned | not planned |  |
-| errors 2 |  |  | not planned | not planned | not planned | not planned |  |
-| errors 3 |  |  | not planned | not planned | not planned | not planned |  |
-| functions 1 |  |  | not planned | not planned | not planned | not planned |  |
-| functions 2 |  |  | not planned | not planned | not planned | not planned |  |
-| functions 3 |  |  | not planned | not planned | not planned | not planned |  |
-| branch 1 |  |  | not planned | not planned | not planned | not planned |  |
-| branch 2 |  |  | not planned | not planned | not planned | not planned |  |
-| branch 3 |  |  | not planned | not planned | not planned | not planned |  |
-| arithmetic 1 |  |  | not planned | not planned | not planned | not planned |  |
-| arithmetic 2 |  |  | not planned | not planned | not planned | not planned |  |
-| arithmetic 3 |  |  | not planned | not planned | not planned | not planned |  |
-| comparison 1 |  |  | not planned | not planned | not planned | not planned |  |
-| comparison 2 |  |  | not planned | not planned | not planned | not planned |  |
-| comparison 3 |  |  | not planned | not planned | not planned | not planned |  |
-| dates 1 |  |  | not planned | not planned | not planned | not planned |  |
-| dates 2 |  |  | not planned | not planned | not planned | not planned |  |
-| dates 3 |  |  | not planned | not planned | not planned | not planned |  |
-| text 1 |  |  | not planned | not planned | not planned | not planned |  |
-| text 2 |  |  | not planned | not planned | not planned | not planned |  |
-| text 3 |  |  | not planned | not planned | not planned | not planned |  |
-| storage 1 |  |  | not planned | not planned | not planned | not planned |  |
-| storage 2 |  |  | not planned | not planned | not planned | not planned |  |
-| storage 3 |  |  | not planned | not planned | not planned | not planned |  |
-| compression 1 |  |  | not planned | not planned | not planned | not planned |  |
-| compression 2 |  |  | not planned | not planned | not planned | not planned |  |
-| compression 3 |  |  | not planned | not planned | not planned | not planned |  |
+| all-zero world | 1246 | 0 | 1000/1000 | 1000/1000 | 36/100 | 0/100 T1 | 33 |
+| all-zero world as plain text (compression 0) | 2063 | +817 | 1000/1000 | | | | |
+| value_space 1 | 1170 | -76 | 1000/1000 (numeric) | 1000/1000 (numeric) | 37/100 (numeric) | 0/100 (numeric) | 33 |
+| value_space 2 | 1253 | +7 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 35 |
+| value_space 3 | 1275 | +29 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 29 |
+| dependency 1 | 1212 | -34 | 514/514 (acyclic) | 515/515 (acyclic) | 5/5 (acyclic) | 0/77 (acyclic) T2 | 212 |
+| dependency 2 | 1339 | +93 | 1000/1000 | 1000/1000 | 81/100 | 0/100 | 51 |
+| dependency 3 | 1223 | -23 | 1000/1000 | 1000/1000 | 16/100 | 0/100 | 33 |
+| syntax 1 | 1544 | +298 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 38 |
+| syntax 2 | 1568 | +322 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 49 |
+| syntax 3 | 1257 | +11 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 37 |
+| evaluation 1 | 1318 | +72 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 42 |
+| evaluation 2 | 1311 | +65 | 1000/1000 | 1000/1000 | 16/100 | 0/100 T57 | 42 |
+| evaluation 3 | 1284 | +38 | 1000/1000 | 1000/1000 | 41/100 | 0/100 | 67 |
+| reference 1 | 1279 | +33 | 1000/1000 | 1000/1000 | 48/100 | 0/100 | 83 |
+| reference 2 | 1325 | +79 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 37 |
+| reference 3 | 1288 | +42 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 38 |
+| errors 1 | 1198 | -48 | 1000/1000 (onecode) | 1000/1000 (onecode) | 36/100 (onecode) | 0/100 (onecode) | 57 |
+| errors 2 | 1292 | +46 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 50 |
+| errors 3 | 1261 | +15 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 46 |
+| functions 1 | 1263 | +17 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 57 |
+| functions 2 | 1275 | +29 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 44 |
+| functions 3 | 1276 | +30 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 49 |
+| branch 1 | 1182 | -64 | 1000/1000 (noif) | 1000/1000 (noif) | 97/97 (noif) | 0/100 (noif) | 40 |
+| branch 2 | 1259 | +13 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 48 |
+| branch 3 | 1313 | +67 | 1000/1000 | 1000/1000 | 60/100 | 0/100 | 55 |
+| arithmetic 1 | 1227 | -19 | 844/1000 (integer) | 890/1000 (integer) | 48/98 (integer) | 0/100 (integer) | 47 |
+| arithmetic 2 |  |  | NOT_IMPLEMENTED | NOT_IMPLEMENTED | NOT_IMPLEMENTED | NOT_IMPLEMENTED | 33 |
+| arithmetic 3 | 1244 | -2 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 50 |
+| comparison 1 | 1272 | +26 | 721/1000 | 730/1000 | 36/100 | 0/100 | 50 |
+| comparison 2 | 1310 | +64 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 52 |
+| comparison 3 | 1241 | -5 | 931/1000 | 928/1000 | 36/100 | 0/100 | 56 |
+| dates 1 | 1241 | -5 | 1000/1000 (idealdate) | 1000/1000 (idealdate) | 36/100 (idealdate) | 0/100 (idealdate) | 53 |
+| dates 2 | 1257 | +11 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 50 |
+| dates 3 | 1358 | +112 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 64 |
+| text 1 | 1246 | 0 | 1000/1000 (ascii) | 1000/1000 (ascii) | 36/100 (ascii) | 0/100 (ascii) T1 | 33 |
+| text 2 |  |  | NOT_IMPLEMENTED | NOT_IMPLEMENTED | NOT_IMPLEMENTED | NOT_IMPLEMENTED | 33 |
+| text 3 |  |  | NOT_IMPLEMENTED | NOT_IMPLEMENTED | NOT_IMPLEMENTED | NOT_IMPLEMENTED | 33 |
+| storage 1 | 1255 | +9 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 43 |
+| storage 2 | 1243 | -3 | 1000/1000 | 1000/1000 | 16/100 T51 | 0/100 | 147 |
+| storage 3 | 1246 | 0 | 1000/1000 | 1000/1000 | 36/100 | 0/100 | 57 |
+| compression 1 | 1665 | +419 | 1000/1000 | not planned | not planned | not planned | 48 |
+| compression 2 | 1246 | 0 | 1000/1000 | not planned | not planned | not planned | 48 |
+| compression 3 | 1143 | -103 | 1000/1000 | not planned | not planned | not planned | 48 |
 
 `T n` = chunks of ten workbooks that hit the 4 s limit. A condition in parentheses means only the workbooks/cells that satisfy the
 virtual condition were scored (the world is then a statement about that subset, not about the contest).
@@ -142,8 +143,45 @@ virtual condition were scored (the world is then a statement about that subset, 
 
 | re-test | parent | parent seeds | parent exact | re-test seeds | re-test exact | same verdict | why chosen |
 |---|---|---|---|---|---|---|---|
+| W2R00-W0083 | W0083 | dev/0-29 | 300/300 | dev/100-199 | 1000/1000 | yes | smallest exact (brotli) |
+| W2R01-W0041 | W0041 | dev/0-29 | 300/300 | dev/100-199 | 1000/1000 | yes | smallest exact (brotli) |
+| W2R02-W0494 | W0494 | dev/0-29 | 300/300 | dev/100-199 | 1000/1000 | yes | smallest exact (brotli) |
+| W2R03-W0821 | W0821 | dev/0-29 | 300/300 | dev/100-199 | 1000/1000 | yes | smallest exact (brotli) |
+| W2R04-W0578 | W0578 | dev/0-29 | 151/151 | dev/100-199 | 514/514 | yes | smallest exact (crush) |
+| W2R05-W0928 | W0928 | dev/0-29 | 300/300 | dev/100-199 | 1000/1000 | yes | smallest exact (crush) |
+| W2R06-W0593 | W0593 | dev/0-29 | 300/300 | dev/100-199 | 1000/1000 | yes | smallest exact (crush) |
+| W2R07-W0318 | W0318 | dev/0-29 | 151/151 | dev/100-199 | 514/514 | yes | smallest exact (crush) |
+| W2R08-W0279 | W0279 | dev/0-29 | 300/300 | dev/100-199 | 1000/1000 | yes | smallest exact (raw) |
+| W2R09-W0848 | W0848 | dense/0-99 | 3/3 | dense/100-199 | 5/5 | yes | smallest exact (raw) |
+| W2R10-W0591 | W0591 | dev/0-29 | 151/151 | dev/100-199 | 514/514 | yes | smallest exact (raw) |
+| W2R11-W0328 | W0328 | dev/0-29 | 151/151 | dev/100-199 | 514/514 | yes | smallest exact (raw) |
+| W2R12-W0986 | W0986 | dense/0-99 | 86/86 | dense/100-199 | 90/90 | yes | exact on a synthetic family |
+| W2R13-W0749 | W0749 | dense/0-99 | 3/3 | dense/100-199 | 5/5 | yes | exact on a synthetic family |
+| W2R14-W0497 | W0497 | dense/0-99 | 99/99 | dense/100-199 | 97/97 | yes | exact on a synthetic family |
+| W2R15-W0252 | W0252 | dense/0-99 | 3/3 | dense/100-199 | 5/5 | yes | exact on a synthetic family |
+| W2R16-W0381 | W0381 | dense/0-99 | 3/3 | dense/100-199 | 5/5 | yes | exact on a synthetic family |
+| W2R17-W0379 | W0379 | dense/0-99 | 3/3 | dense/100-199 | 5/5 | yes | exact on a synthetic family |
+| W2R18-W0030 | W0030 | dev/0-29 | 281/300 | dev/100-199 | 931/1000 | yes | failure boundary: under 0.5% of cells wrong on the official distribution |
+| W2R19-W0091 | W0091 | dev/0-29 | 281/300 | dev/100-199 | 931/1000 | yes | failure boundary: under 0.5% of cells wrong on the official distribution |
+| W2R20-W0215 | W0215 | dev/0-29 | 281/300 | dev/100-199 | 931/1000 | yes | failure boundary: under 0.5% of cells wrong on the official distribution |
+| W2R21-W0293 | W0293 | dev/0-29 | 281/300 | dev/100-199 | 931/1000 | yes | failure boundary: under 0.5% of cells wrong on the official distribution |
+| W2R22-W0298 | W0298 | dev/0-29 | 281/300 | dev/100-199 | 931/1000 | yes | failure boundary: under 0.5% of cells wrong on the official distribution |
+| W2R23-W0446 | W0446 | dev/0-29 | 281/300 | dev/100-199 | 931/1000 | yes | failure boundary: under 0.5% of cells wrong on the official distribution |
+| W2R24-W0536 | W0536 | dev/0-29 | 281/300 | dev/100-199 | 931/1000 | yes | failure boundary: under 0.5% of cells wrong on the official distribution |
+| W2R25-W0564 | W0564 | dev/0-29 | 281/300 | dev/100-199 | 931/1000 | yes | failure boundary: under 0.5% of cells wrong on the official distribution |
+| W2R26-W0941 | W0941 | dense/0-99 | 0/3 | dense/100-199 | 0/5 | yes | time-outs |
+| W2R27-W0747 | W0747 | dense/0-99 | 2/3 | dense/100-199 | 1/5 | yes | time-outs |
+| W2R28-W0975 | W0975 | cross/0-99 | 0/79 | cross/100-199 | 0/77 | yes | time-outs |
+| W2R29-W0078 | W0078 | dense/0-99 | 92/93 | dense/100-199 | 94/98 | yes | best on dense dependencies |
+| W2R30-W0101 | W0101 | dense/0-99 | 92/93 | dense/100-199 | 94/98 | yes | best on dense dependencies |
+| W2R31-W1022 | W1022 | dense/0-99 | 92/93 | dense/100-199 | 94/98 | yes | best on dense dependencies |
+| W2R32-W0677 | W0677 | cross/0-99 | 0/79 | cross/100-199 | 0/77 | yes | best on cross-feature stress |
+| W2R33-W0286 | W0286 | cross/0-99 | 1/79 | cross/100-199 | 0/77 | yes | best on cross-feature stress |
+| W2R34-W0056 | W0056 | cross/0-99 | 0/100 | cross/100-199 | 0/100 | yes | best on cross-feature stress |
+| W2R35-W0664 | W0664 | dev/0-29 | 151/151 | dev/100-199 | 514/514 | yes | slowest exact |
+| W2R36-W0253 | W0253 | dense/0-99 | 3/3 | dense/100-199 | 5/5 | yes | slowest exact |
 
-Verdict (all exact / not all exact) unchanged in 0 of 0 executed re-tests.
+Verdict (all exact / not all exact) unchanged in 37 of 37 executed re-tests.
 
 ## 5. Parent lines and their children (W3)
 
@@ -152,18 +190,36 @@ with the same packer as child `…-self`, when present, or taken from the smalle
 
 | parent | children | incompatible | executed | exact | parent exact | smallest exact child | bytes | switches that lose exactness |
 |---|---|---|---|---|---|---|---|---|
+| W0006 (dev/0-29) | 50 | 0 | 50 | 32 | 300/300 | prec15.edge | 1218 | numq.off pct.off pow0.off boolcat.off cnt3.off ltq.off div0.off blank0.off neg2.off prec15.off cyc.preset cyc.none cmp.plain cmp.key dchk.off iff.both iff.eager fsvar.stub |
+| W0240 (dev/0-29) | 50 | 0 | 50 | 32 | 300/300 | agg.each | 1223 | numq.off pct.off pow0.off boolcat.off cnt3.off ltq.off div0.off blank0.off neg2.off prec15.off cyc.preset cyc.none cmp.plain cmp.key dchk.off iff.both iff.eager fsvar.stub |
+| W0038 (dev/0-29) | 50 | 3 | 47 | 31 | 300/300 | cyc.marker | 1221 | numq.off pct.off pow0.off boolcat.off cnt3.off ltq.off div0.off blank0.off neg2.off prec15.off cyc.none cmp.plain cmp.key dchk.off iff.eager fsvar.stub |
+| W0019 (dev/0-29) | 50 | 0 | 50 | 33 | 300/300 | cyc.marker | 1239 | numq.off pct.off pow0.off boolcat.off cnt3.off ltq.off div0.off blank0.off neg2.off prec15.off cyc.preset cyc.none cmp.plain cmp.key dchk.off iff.eager fsvar.stub |
+| W0000 (dev/0-29) | 50 | 0 | 50 | 33 | 300/300 | cyc.marker | 1223 | numq.off pct.off pow0.off boolcat.off cnt3.off ltq.off div0.off blank0.off neg2.off prec15.off cyc.preset cyc.none cmp.plain cmp.key dchk.off iff.eager fsvar.stub |
+| W0030 (dev/0-29) | 49 | 0 | 49 | 1 | 281/300 | cmp.rank | 1310 | (parent not exact) children that become exact: cmp.rank |
+| W0091 (dev/0-29) | 49 | 0 | 49 | 1 | 281/300 | cmp.rank | 1381 | (parent not exact) children that become exact: cmp.rank |
+| W0215 (dev/0-29) | 49 | 1 | 48 | 2 | 281/300 | cmp.key | 1702 | (parent not exact) children that become exact: cmp.key cmp.rank |
+| W0848 (dense/0-99) | 51 | 1 | 50 | 49 | 3/3 | ev.rec | 1036 | fsvar.stub |
+| W0114 (dense/0-99) | 49 | 0 | 49 | 47 | 3/3 | iff.eager | 1181 | memo.off fsvar.stub |
+| W0286 (cross/0-99) | 52 | 1 | 51 | 0 | 1/79 | - |  | (parent not exact) children that become exact: none |
+| W1019 (cross/0-99) | 50 | 1 | 49 | 0 | 0/100 | - |  | (parent not exact) children that become exact: none |
 
 ## 6. Deep lines (W4)
 
 | world | parent | depth | seeds | packer | exact | cells | bytes | ms per 10 | step |
 |---|---|---|---|---|---|---|---|---|---|
-| W4-hand-d1 | W0000 | 1 | dev/0-29 | brotli | not run |  |  |  | hand line, level 1: the first complete hand-written entry (v1: pre-marked cycles, eager helpers), kept from git history as lab/history/entry-v1.ts |
-| W4-hand-d2 | W4-hand-d1 | 2 | dev/0-29 | brotli | not run |  |  |  | hand line, level 2: v2 = memo marker for cycles, memo keyed by cell text, definition lines ordered by a packed-size search, micro changes accepted on packed bytes only |
-| W4-hand-d3 | W4-hand-d2 | 3 | dev/0-29 | brotli-fs | not run |  |  |  | hand line, level 3: the stub binds f=require("fs") itself, so the payload drops its first line |
-| W4-hand-d4 | W4-hand-d3 | 4 | dev/0-29 | brotli-fs-tail | not run |  |  |  | hand line, level 4 (counterfactual: a decoder that ignores trailing bytes): the stub does not cut the closing comment mark; true on this Node 22 build, not guaranteed by the zlib documentation, so not carried into ENTRY |
-| W4-hand-val | W4-hand-d3 | 4 | val/0-99 | brotli-fs | not run |  |  |  | hand line, restoration: the level-3 candidate on validation seeds |
-| W4-hand-dense | W4-hand-d3 | 4 | dense/0-99 | brotli-fs | not run |  |  |  | hand line, counterexample search: the level-3 candidate on dense dependencies (static cycle rule matters there) |
-| W4-hand-cross | W4-hand-d3 | 4 | cross/0-99 | brotli-fs | not run |  |  |  | hand line, counterexample search: the level-3 candidate on cross-feature stress formulas |
+| W4-cycles-d1 | W0000 | 1 | dev/0-29 | brotli | 202/300 | 0.9931 | 1171 | 23 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 1: cyc=marker chosen among 60 single changes; bytes 1161 -> 1171; official cells 99.31% |
+| W4-cycles-d2 | W4-cycles-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1223 | 24 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 2: iff=scan chosen among 60 single changes; bytes 1171 -> 1223; official cells 100.00% |
+| W4-cycles-d3 | W4-cycles-d2 | 3 | dev/0-29 | brotli | 300/300 | 1.0000 | 1218 | 43 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 3: prec15=edge chosen among 60 single changes; bytes 1223 -> 1218; official cells 100.00% |
+| W4-general-d1 | W0000 | 1 | dev/0-29 | brotli | 300/300 | 1.0000 | 1574 | 93 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 1: rng=unit chosen among 61 single changes; bytes 1544 -> 1574; general 0.7959; official cells 100.00% |
+| W4-general-d2 | W4-general-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1659 | 195 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 2: cyc=static chosen among 60 single changes; bytes 1574 -> 1659; general 0.8161; official cells 100.00% |
+| W4-general-d3 | W4-general-d2 | 3 | dev/0-29 | brotli | 300/300 | 1.0000 | 1697 | 127 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 3: cmp=rank chosen among 59 single changes; bytes 1659 -> 1697; general 0.8194; official cells 100.00% |
+| W4-hand-d1 | W0000 | 1 | dev/0-29 | brotli | 300/300 | 1.0000 | 1239 | 31 | hand line, level 1: the first complete hand-written entry (v1: pre-marked cycles, eager helpers), kept from git history as lab/history/entry-v1.ts |
+| W4-hand-d2 | W4-hand-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1201 | 21 | hand line, level 2: v2 = memo marker for cycles, memo keyed by cell text, definition lines ordered by a packed-size search, micro changes accepted on packed bytes only |
+| W4-hand-d3 | W4-hand-d2 | 3 | dev/0-29 | brotli-fs | 300/300 | 1.0000 | 1191 | 21 | hand line, level 3: the stub binds f=require("fs") itself, so the payload drops its first line |
+| W4-hand-d4 | W4-hand-d3 | 4 | dev/0-29 | brotli-fs-tail | 300/300 | 1.0000 | 1188 | 21 | hand line, level 4 (counterfactual: a decoder that ignores trailing bytes): the stub does not cut the closing comment mark; true on this Node 22 build, not guaranteed by the zlib documentation, so not carried into ENTRY |
+| W4-hand-val | W4-hand-d3 | 4 | val/0-99 | brotli-fs | 1000/1000 | 1.0000 | 1191 | 24 | hand line, restoration: the level-3 candidate on validation seeds |
+| W4-hand-dense | W4-hand-d3 | 4 | dense/0-99 | brotli-fs | 13/100 | 0.8124 | 1191 | 88 | hand line, counterexample search: the level-3 candidate on dense dependencies (static cycle rule matters there) |
+| W4-hand-cross | W4-hand-d3 | 4 | cross/0-99 | brotli-fs | 0/100 | 0.1666 | 1191 | 75 | hand line, counterexample search: the level-3 candidate on cross-feature stress formulas |
 | W4-packed-d1 | W0000 | 1 | dev/0-29 | brotli | 300/300 | 1.0000 | 1223 | 24 | smallest self-extracting program that stays exact on the official distribution, from the all-zero world; level 1: cyc=marker chosen among 62 single changes; bytes 1246 -> 1223; official cells 100.00% |
 | W4-packed-d2 | W4-packed-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1218 | 43 | smallest self-extracting program that stays exact on the official distribution, from the all-zero world; level 2: prec15=edge chosen among 61 single changes; bytes 1223 -> 1218; official cells 100.00% |
 | W4-plain-d1 | W0000 | 1 | dev/0-29 | raw | 300/300 | 1.0000 | 2020 | 24 | smallest readable program text (the authorship-safe form) that stays exact on the official distribution; level 1: cyc=marker chosen among 62 single changes; bytes 2063 -> 2020; official cells 100.00% |

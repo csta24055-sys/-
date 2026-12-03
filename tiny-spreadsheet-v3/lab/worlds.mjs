@@ -408,12 +408,16 @@ if (process.argv[1] && process.argv[1].endsWith('worlds.mjs')) {
     const mine = [...jobs.values()].filter((j, n) => n % Number(a2) === Number(a1) && !done.has(j.job));
     const file = new URL(`shard-${a1}.jsonl`, CACHE);
     let n = 0;
+    // a4 (optional): stop after that many jobs and print "more", so a shell loop can restart the process
+    // (the in-process runner keeps memory of every program it ran; a fresh process is the simple cure)
+    const cap = Number(process.argv[5] ?? Infinity);
     for (const j of mine) {
+      if (n >= cap) break;
       const res = j.kind === 'run' ? runJob(j.src, j.corpus) : sizes(j.src, j.packer);
       appendFileSync(file, JSON.stringify({ job: j.job, ...res }) + '\n');
       if (++n % 50 === 0) console.log(`shard ${a1}: ${n}/${mine.length}`);
     }
-    console.log(`shard ${a1}: done ${n}`);
+    console.log(n < mine.length ? `shard ${a1}: more (${mine.length - n} left)` : `shard ${a1}: done ${n}`);
   } else if (cmd === 'assemble') {
     const runs = loadRuns();
     const head = ['world_id', 'parent_id', 'depth', 'stage', 'levels', 'changed_axes', 'switches', 'conditions', 'seed_set', 'packer', 'validity', 'implementation_hash', 'workbooks', 'workbooks_exact', 'cells', 'cells_exact', 'score', 'bytes_raw', 'bytes', 'wall_ms_per_10', 'timeouts', 'crashes', 'packed_runs_same', 'failures', 'transfer_status', 'reason'];
