@@ -4,6 +4,7 @@
 // the two outputs are compared byte for byte; scoring is the kit's own checker.
 // /input and /output are created and removed by this script (it needs to be able to write to /).
 // usage: node lab/proc.mjs <dir with main.ts> <corpus.jsonl> [--max N] [--skip N] [--json]
+// PROC_TZ=<zone> runs the entry under another time zone (the judge uses UTC; this is a robustness check only).
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, rmSync, writeFileSync, readFileSync, existsSync, readdirSync, copyFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -28,7 +29,7 @@ export function runTen(entryDir, group) {
     const t0 = process.hrtime.bigint();
     let error = null;
     try {
-      execFileSync('node', [join(bot, 'main.ts')], { cwd: '/', timeout: 60000, stdio: 'pipe', env: { PATH: process.env.PATH, TZ: 'UTC', NODE_OPTIONS: '--max-old-space-size=512' } });
+      execFileSync('node', [join(bot, 'main.ts')], { cwd: '/', timeout: 60000, stdio: 'pipe', env: { PATH: process.env.PATH, TZ: process.env.PROC_TZ ?? 'UTC', NODE_OPTIONS: '--max-old-space-size=512' } });
     } catch (e) {
       error = String(e.stderr || e.message).slice(0, 300);
     }

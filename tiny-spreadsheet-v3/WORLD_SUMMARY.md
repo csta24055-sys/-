@@ -12,8 +12,8 @@ implemented axes, flagged as such.
 | W1 | 1024 | 124 | 410 | 490 | 490 | 242 | 410 |
 | W2 | 200 | 0 | 12 | 188 | 188 | 93 | 12 |
 | W3 | 599 | 7 | 0 | 592 | 592 | 261 | 0 |
-| W4 | 19 | 0 | 0 | 19 | 19 | 16 | 0 |
-| all | 1842 | 131 | 422 | 1289 | 1289 | 612 | 422 |
+| W4 | 23 | 0 | 0 | 23 | 23 | 20 | 0 |
+| all | 1846 | 131 | 422 | 1293 | 1293 | 616 | 422 |
 
 ## 2. Main effect of every axis level over the W1 worlds
 
@@ -207,19 +207,23 @@ with the same packer as child `…-self`, when present, or taken from the smalle
 
 | world | parent | depth | seeds | packer | exact | cells | bytes | ms per 10 | step |
 |---|---|---|---|---|---|---|---|---|---|
+| W4-crush-d1 | W0000 | 1 | dev/0-29 | crush | 300/300 | 1.0000 | 1625 | 24 | smallest dictionary-packed program that stays exact on the official distribution; level 1: cyc=marker chosen among 62 single changes; bytes 1665 -> 1625; official cells 100.00% |
 | W4-cycles-d1 | W0000 | 1 | dev/0-29 | brotli | 202/300 | 0.9931 | 1171 | 23 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 1: cyc=marker chosen among 60 single changes; bytes 1161 -> 1171; official cells 99.31% |
 | W4-cycles-d2 | W4-cycles-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1223 | 24 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 2: iff=scan chosen among 60 single changes; bytes 1171 -> 1223; official cells 100.00% |
 | W4-cycles-d3 | W4-cycles-d2 | 3 | dev/0-29 | brotli | 300/300 | 1.0000 | 1218 | 43 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 3: prec15=edge chosen among 60 single changes; bytes 1223 -> 1218; official cells 100.00% |
 | W4-general-d1 | W0000 | 1 | dev/0-29 | brotli | 300/300 | 1.0000 | 1574 | 93 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 1: rng=unit chosen among 61 single changes; bytes 1544 -> 1574; general 0.7959; official cells 100.00% |
 | W4-general-d2 | W4-general-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1659 | 195 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 2: cyc=static chosen among 60 single changes; bytes 1574 -> 1659; general 0.8161; official cells 100.00% |
 | W4-general-d3 | W4-general-d2 | 3 | dev/0-29 | brotli | 300/300 | 1.0000 | 1697 | 127 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 3: cmp=rank chosen among 59 single changes; bytes 1659 -> 1697; general 0.8194; official cells 100.00% |
+| W4-general-d4 | W4-general-d3 | 4 | dev/0-29 | brotli | 300/300 | 1.0000 | 1705 | 97 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 4: dates=getters chosen among 58 single changes; bytes 1697 -> 1705; general 0.8207; official cells 100.00% |
 | W4-hand-d1 | W0000 | 1 | dev/0-29 | brotli | 300/300 | 1.0000 | 1239 | 31 | hand line, level 1: the first complete hand-written entry (v1: pre-marked cycles, eager helpers), kept from git history as lab/history/entry-v1.ts |
 | W4-hand-d2 | W4-hand-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1201 | 21 | hand line, level 2: v2 = memo marker for cycles, memo keyed by cell text, definition lines ordered by a packed-size search, micro changes accepted on packed bytes only |
 | W4-hand-d3 | W4-hand-d2 | 3 | dev/0-29 | brotli-fs | 300/300 | 1.0000 | 1191 | 21 | hand line, level 3: the stub binds f=require("fs") itself, so the payload drops its first line |
-| W4-hand-d4 | W4-hand-d3 | 4 | dev/0-29 | brotli-fs-tail | 300/300 | 1.0000 | 1188 | 21 | hand line, level 4 (counterfactual: a decoder that ignores trailing bytes): the stub does not cut the closing comment mark; true on this Node 22 build, not guaranteed by the zlib documentation, so not carried into ENTRY |
-| W4-hand-val | W4-hand-d3 | 4 | val/0-99 | brotli-fs | 1000/1000 | 1.0000 | 1191 | 24 | hand line, restoration: the level-3 candidate on validation seeds |
-| W4-hand-dense | W4-hand-d3 | 4 | dense/0-99 | brotli-fs | 13/100 | 0.8124 | 1191 | 88 | hand line, counterexample search: the level-3 candidate on dense dependencies (static cycle rule matters there) |
-| W4-hand-cross | W4-hand-d3 | 4 | cross/0-99 | brotli-fs | 0/100 | 0.1666 | 1191 | 75 | hand line, counterexample search: the level-3 candidate on cross-feature stress formulas |
+| W4-hand-d4 | W4-hand-d3 | 4 | dev/0-29 | brotli-fs | 300/300 | 1.0000 | 1163 | 27 | hand line, level 4: v3 = v2 after a joint search over line order, textual alternatives and a permutation of the one-letter identifiers (lab/anneal.mjs, seed 4), then rewritten by hand from the recipe; alternatives kept: shorter IF scan, SUM by joined expression, tagged-template tests, key concatenation at output |
+| W4-hand-d5 | W4-hand-d4 | 5 | dev/0-29 | brotli-fs-tail | 300/300 | 1.0000 | 1160 | 27 | hand line, level 5 (counterfactual: a decoder that ignores trailing bytes): the stub does not cut the closing comment mark; true on this Node 22 build, not guaranteed by the zlib documentation, so not carried into ENTRY |
+| W4-hand-d5-val | W4-hand-d4 | 5 | val/0-99 | brotli-fs | 1000/1000 | 1.0000 | 1163 | 27 | hand line, restoration: the level-4 candidate on validation seeds |
+| W4-hand-d5-dense | W4-hand-d4 | 5 | dense/0-99 | brotli-fs | 13/100 | 0.8124 | 1163 | 26 | hand line, counterexample search: the level-4 candidate on dense dependencies (the static cycle rule matters there) |
+| W4-hand-d5-cross | W4-hand-d4 | 5 | cross/0-99 | brotli-fs | 0/100 | 0.1655 | 1163 | 35 | hand line, counterexample search: the level-4 candidate on cross-feature stress formulas |
+| W4-hand-d5-plain | W4-hand-d4 | 5 | dev/0-29 | raw | 300/300 | 1.0000 | 1978 | 27 | hand line, restoration under the strictest reading of the authorship rule: the level-4 candidate as readable text, no packing |
 | W4-packed-d1 | W0000 | 1 | dev/0-29 | brotli | 300/300 | 1.0000 | 1223 | 24 | smallest self-extracting program that stays exact on the official distribution, from the all-zero world; level 1: cyc=marker chosen among 62 single changes; bytes 1246 -> 1223; official cells 100.00% |
 | W4-packed-d2 | W4-packed-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1218 | 43 | smallest self-extracting program that stays exact on the official distribution, from the all-zero world; level 2: prec15=edge chosen among 61 single changes; bytes 1223 -> 1218; official cells 100.00% |
 | W4-plain-d1 | W0000 | 1 | dev/0-29 | raw | 300/300 | 1.0000 | 2020 | 24 | smallest readable program text (the authorship-safe form) that stays exact on the official distribution; level 1: cyc=marker chosen among 62 single changes; bytes 2063 -> 2020; official cells 100.00% |
