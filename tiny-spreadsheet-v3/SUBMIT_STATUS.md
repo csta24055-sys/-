@@ -15,8 +15,8 @@
 | official intake + transcript checks | all pass; skips: repo_public/readme/about (source bundle), sponsor_self_entry, thinking_on_task, thinking_fresh (a note, not a refusal: the anchor line was printed after main.ts was first written) |
 | authorship (thinking_reproduces) | 29 of 36 counted lines authored (80.5%), 0 unwritten |
 | official score (dev phase = practice set) | **1,000,000** (10/10 instances, passed), ranked, prize-eligible (note `partial_usage_lines`) |
-| official size | expected 1,978 B (1,971 + 7; starter LICENSE counts 0); the board had not listed the entry yet when this was written |
-| board position | not yet shown for this entry; on the board read at 11:22Z, 148 entrants have 1,000,000 with fewer than 1,978 B, so the expected position is about 149 of 8,881 |
+| official size | **1,978 B** (board, read 2026-12-03 ~11:31Z) |
+| board position (dev phase) | **150th** (read ~11:31Z); paid places go to 50th (about 1,149 B at that time) |
 | final entry | pinned with `makefun final` at 2026-12-03T11:27:49Z: this entry counts even if later entries are made (pick can change until 22:00Z) |
 | final score | drawn after the deadline (drand round 34510812) |
 
