@@ -21,7 +21,7 @@ export function loadCorpus(file, max = Infinity) {
 }
 
 /** Run entry source over instances; returns {outputs: Map(id -> text), error, ms}. */
-export function runEntry(src, insts) {
+export function runEntry(src, insts, timeoutMs = 600000) {
   const files = new Map();
   const ids = insts.map((_, n) => 'w' + String(n).padStart(6, '0'));
   insts.forEach((inst, n) => files.set(`/input/${ids[n]}/workbook.txt`, inst.w));
@@ -34,7 +34,7 @@ export function runEntry(src, insts) {
     readFileSync: (p, enc) => {
       const t = files.get(String(p));
       if (t === undefined) throw new Error('ENOENT ' + p);
-      return enc ? t : Buffer.from(t);
+      return enc || Buffer.isBuffer(t) ? t : Buffer.from(t);
     },
     mkdirSync: () => undefined,
     writeFileSync: (p, data) => {
@@ -43,11 +43,16 @@ export function runEntry(src, insts) {
       outputs.set(m[1], String(data));
     },
   };
-  const sandbox = { require: (name) => (name === 'fs' || name === 'node:fs' ? fs : name === 'zlib' || name === 'node:zlib' ? zlib : (() => { throw new Error('require ' + name); })()), console, process: { env: {} }, Buffer };
+  // a packed entry reads its own file: a Buffer source is served as /bot/main.ts and run as latin1 text
+  if (Buffer.isBuffer(src)) {
+    files.set('/bot/main.ts', src);
+    src = src.toString('latin1');
+  }
+  const sandbox = { __filename: '/bot/main.ts', require: (name) => (name === 'fs' || name === 'node:fs' ? fs : name === 'zlib' || name === 'node:zlib' ? zlib : (() => { throw new Error('require ' + name); })()), console, process: { env: {} }, Buffer };
   const t0 = process.hrtime.bigint();
   let error = null;
   try {
-    vm.runInNewContext(src, sandbox, { timeout: 600000 });
+    vm.runInNewContext(src, sandbox, { timeout: timeoutMs });
   } catch (e) {
     error = e;
   }
