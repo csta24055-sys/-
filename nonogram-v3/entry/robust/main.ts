@@ -5,7 +5,7 @@
 // Work is budgeted by a deterministic operation count shared by the whole set, never by the clock, so two runs
 // write identical bytes. Plain JavaScript on purpose (Node 22 runs it as main.ts unchanged).
 const fs = require('fs');
-const P = { alpha: 0.5, gamma: 0.75, budget: 6e9, restart: 0, seed: 1 };
+const P = { alpha: 0.5, gamma: 0.75, budget: 6e9, restart: 0, grow: 1, seed: 1 };
 const IN = process.env.MAKEFUN_INPUT_DIR || '/input', OUT = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 
 const MAXL = 128, best = new Float64Array(MAXL * MAXL), from = new Int32Array(MAXL * MAXL), pre = new Float64Array(MAXL + 1);
@@ -53,8 +53,11 @@ function solve(W, H, rows, cols, id) {
   const ka = (P.alpha + P.gamma) / 2, kc = (P.alpha - P.gamma) / 2;
   let s = (P.seed * 2654435761 + id * 40503 + W * 131 + H) >>> 0;
   const rnd = () => { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; };
+  // Restart from a fresh random point after `restart` sweeps; each later attempt lasts `grow` times longer, so a
+  // slow-but-converging puzzle is never cut short for good while a trapped trajectory is abandoned.
+  let span = P.restart, next = 0;
   for (let it = 0; ; it++) {
-    if (!it || (P.restart && it % P.restart === 0)) for (let i = 0; i < N; i++) x[i] = y[i] = rnd();
+    if (it === next) { for (let i = 0; i < N; i++) x[i] = y[i] = rnd(); next = span ? it + span : -1; span *= P.grow; }
     for (let r = 0; r < H; r++) work += project(y, r * W, 1, W, rows[r], a);
     for (let q = 0; q < W; q++) work += project(x, q, W, H, cols[q], c);
     work += 3 * N;
