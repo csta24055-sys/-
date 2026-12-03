@@ -17,10 +17,10 @@
 | official score (dev phase = practice set) | **1,000,000** (10/10 instances, passed), ranked, prize-eligible (note `partial_usage_lines`) |
 | official size | expected 1,978 B (1,971 + 7; starter LICENSE counts 0); the board had not listed the entry yet when this was written |
 | board position | not yet shown for this entry; on the board read at 11:22Z, 148 entrants have 1,000,000 with fewer than 1,978 B, so the expected position is about 149 of 8,881 |
-| final score | drawn after the deadline (drand round 34510812); the most recent entry before the deadline is the final one |
+| final entry | pinned with `makefun final` at 2026-12-03T11:27:49Z: this entry counts even if later entries are made (pick can change until 22:00Z) |
+| final score | drawn after the deadline (drand round 34510812) |
 
-Why not the packed (1,163 B) form: the kit's `compress` refuses Node entries, so a program-written self-extracting
-`main.ts` would not count as authored; the readable form was entered.
+Why not the packed (1,163 B) form: see `PACKED_ENTRY_STATUS.md` (official check fails it; no sanctioned route for Node).
 
 Why a source bundle and not GitHub: the GitHub route needs a public repository created after the opening; this
 cloud session may create only private repositories. The source-bundle route needs no GitHub repository and was
