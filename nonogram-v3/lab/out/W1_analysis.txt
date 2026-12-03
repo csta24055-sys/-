@@ -1,0 +1,85 @@
+564 canonical runs for stage=w1 {'budget': '1e8'} impl=de3f40e4a99d3767
+non-diagnostic official-geometry runs: 128; total cpu 5.47 h
+--- top worlds (official geometry, non-diagnostic): digits solved/n small mid large sets ops/puzzle cpu
+000000300033001 17/30 12 5 0 sets=0 ops=8.89e+07 cpu=25.6
+002000300003003 17/30 12 5 0 sets=0 ops=8.91e+07 cpu=26.2
+002000300023000 17/30 12 5 0 sets=0 ops=8.91e+07 cpu=39.6
+100302300003202 17/30 12 5 0 sets=0 ops=9.41e+07 cpu=23.5
+300100311033102 17/30 12 5 0 sets=0 ops=9.71e+07 cpu=21.7
+323330310022103 16/30 12 4 0 sets=0 ops=7.36e+07 cpu=14.3
+000000300000000 16/30 12 4 0 sets=0 ops=9.03e+07 cpu=27.1
+003000300000000 16/30 12 4 0 sets=0 ops=9.03e+07 cpu=38.6
+003000300030003 16/30 12 4 0 sets=0 ops=9.03e+07 cpu=26.9
+100232300003233 16/30 12 4 0 sets=0 ops=9.77e+07 cpu=35.4
+000010302002001 15/30 12 3 0 sets=0 ops=5.16e+07 cpu=8.7
+003000000002001 15/30 12 3 0 sets=0 ops=5.40e+07 cpu=16.6
+000000000002000 15/30 12 3 0 sets=0 ops=5.40e+07 cpu=16.2
+002000000002003 15/30 12 3 0 sets=0 ops=5.40e+07 cpu=16.5
+001000200022000 15/30 12 3 0 sets=0 ops=5.40e+07 cpu=15.6
+002000201032003 15/30 12 3 0 sets=0 ops=5.69e+07 cpu=17.2
+022201322020302 15/30 12 3 0 sets=0 ops=9.06e+07 cpu=18.2
+033102300030301 15/30 12 3 0 sets=0 ops=9.06e+07 cpu=21.1
+003000302000000 15/30 12 3 0 sets=0 ops=9.06e+07 cpu=25.3
+330113021000001 15/30 12 3 0 sets=0 ops=9.06e+07 cpu=27.9
+--- main effects: mean solved fraction by axis level (official, non-diagnostic) [count]
+variables      0.458[110] 0.480[5] 0.419[7] 0.489[6]
+coupling       0.463[105]   -   0.433[13] 0.450[10]
+line           0.455[81] 0.439[11] 0.469[17] 0.475[19]
+objective      0.476[69] 0.435[21] 0.450[20] 0.430[18]
+relaxation     0.464[87] 0.470[21] 0.403[10] 0.440[10]
+update         0.462[106] 0.453[5] 0.471[7] 0.417[10]
+information    0.452[77]   -   0.436[33] 0.528[18]
+initial        0.463[106] 0.436[13] 0.437[9]   -  
+search         0.478[77] 0.460[15] 0.437[18] 0.396[18]
+constraints    0.463[82]   -   0.451[23] 0.451[23]
+budget         0.453[83]   -   0.449[15] 0.480[30]
+restart        0.463[103] 0.446[8] 0.444[9] 0.425[8]
+precision      0.461[116] 0.400[3] 0.433[2] 0.452[7]
+decomposition  0.453[65] 0.480[18] 0.447[19] 0.465[26]
+--- large-tier solved fraction by axis level
+variables      0.000 0.000 0.000 0.000
+coupling       0.000   -   0.000 0.000
+line           0.000 0.000 0.000 0.000
+objective      0.000 0.000 0.000 0.000
+relaxation     0.000 0.000 0.000 0.000
+update         0.000 0.000 0.000 0.000
+information    0.000   -   0.000 0.000
+initial        0.000 0.000 0.000   -  
+search         0.000 0.000 0.000 0.000
+constraints    0.000   -   0.000 0.000
+budget         0.000   -   0.000 0.000
+restart        0.000 0.000 0.000 0.000
+precision      0.000 0.000 0.000 0.000
+decomposition  0.000 0.000 0.000 0.000
+--- geometry (all non-diagnostic): mean solved fraction
+geo0: 0.459 [128]
+geo1: 1.000 [46]
+geo2: 0.465 [41]
+geo3: 0.696 [35]
+--- diagnostics: mean solved fraction with the diagnostic switch on vs off (official geometry)
+oracle bias INF=1    on=0.675[25] off=0.466[198]
+oracle init INI=3    on=0.484[15] off=0.490[208]
+unlimited BUD=1      on=0.520[33] off=0.484[190]
+rows only CON=1      on=0.457[31] off=0.495[192]
+independent CPL=1    on=0.513[15] off=0.488[208]
+--- strongest pair interactions (official, non-diag): mean solved of pair-state minus additive expectation, n>=4
++0.060 n=4 mean=0.483 initial=1 x restart=1
++0.049 n=4 mean=0.475 coupling=3 x objective=1
++0.040 n=4 mean=0.417 variables=2 x update=3
++0.039 n=4 mean=0.450 coupling=2 x initial=1
++0.039 n=4 mean=0.475 objective=1 x search=1
++0.039 n=6 mean=0.483 objective=2 x decomposition=0
++0.035 n=4 mean=0.483 search=1 x decomposition=2
++0.033 n=5 mean=0.480 relaxation=3 x decomposition=3
++0.033 n=5 mean=0.460 objective=1 x constraints=3
++0.033 n=4 mean=0.450 line=1 x information=2
++0.032 n=4 mean=0.425 objective=1 x update=3
++0.031 n=4 mean=0.475 objective=2 x precision=3
+-0.046 n=4 mean=0.392 budget=2 x decomposition=2
+-0.046 n=4 mean=0.400 variables=0 x restart=1
+-0.042 n=4 mean=0.408 initial=0 x restart=1
+-0.042 n=4 mean=0.417 search=2 x budget=3
+-0.036 n=5 mean=0.393 information=0 x initial=1
+-0.033 n=6 mean=0.411 variables=0 x restart=2
+-0.033 n=5 mean=0.407 restart=2 x decomposition=0
+-0.032 n=4 mean=0.408 update=0 x initial=2
