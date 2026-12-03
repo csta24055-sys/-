@@ -53,7 +53,7 @@ counterexample → new hypothesis → restoration to real rules.
    then rewritten by hand from the recipe. Exact on 30,000 workbooks, practice 1,000,000, real processes identical twice.
 5. *1,160 B, not transferred.* Counterfactual: "the decoder ignores bytes after the stream." True on this Node build; it is
    not documented, so the cut stays. Restoration checks of level 4: validation seeds 1000/1000; dense 13/100; cross 0/100
-   (the known limit); as plain text 1,978 B.
+   (the known limit); as plain text 1,978 B (trimmed; the stored file keeps a final line feed: 1,979).
 
 ### Line "packed" (2 levels) and line "cycles" (3 levels): the mechanical descents
 
@@ -70,20 +70,25 @@ level 3: no cache is slow (98 against 23 ms per ten workbooks; time-outs on dens
 would end near 1,994 B (estimate: 2,000 − 6, not measured); the hand-written v3 is 1,978 B as text although it was optimised for the packed form. A text-optimised
 entry (table-driven rewrite −73 B, split range arguments −17 B, flat ranges −20 B) was not built (`UNTESTED.md`).
 
-### Line "general" (4+ levels): most right off-distribution while exact on official workbooks
+### Line "general" (5 levels, stopped by hand): most right off-distribution while exact on official workbooks
 
 Parser (1,544 B) → unit ranges (1,574; 79.6% of dense+cross cells) → static cycle rule (1,659; 81.6%) → rank comparison
-(1,697; 81.9%) → date getters (1,705; 82.1%, noise level). Counterexample to the line's own hypothesis: the curve flattens
+(1,697; 81.9%) → date getters (1,705; 82.1%) → typed constants (1,729; 82.1%; the last two steps are at noise level).
+Counterexample to the line's own hypothesis: the curve flattens
 at 82% — the cross family fails for reasons no switch addresses (escaped quotes, nested percent/power, text that names
-functions). Restoration: 540 B more than the candidate for no official point: stays in LAB as the documented general variant.
+functions). Restoration: 540–570 B more than the candidate for no official point: stays in LAB as the documented general
+variant. The descent was stopped after level 5 (the sixth level was not finished and is not recorded).
 
-### Line "crush" (dictionary packer, plain JavaScript output)
+### Line "crush" (3 levels, stopped by hand): dictionary packer, plain JavaScript output
 
-See `WORLD_SUMMARY.md` section 6 for its levels. It answers one question: the best form without binary bytes found here is
-about 1,6xx B, 450 B above Brotli.
+1,665 → 1,625 (dynamic cycles) → 1,615 (no cache; 4 times slower) → 1,614 (rounding at the text boundary). It answers one
+question: the best form without binary bytes found here is about 1,614 B, 450 B above the Brotli form of the candidate.
+The descent was stopped after level 3; the fourth level was not finished.
 
 ## Where the remaining gap is (hypothesis, not a result)
 
 The leaders report 954–1,016 B; the candidate is 1,163 B. The axes do not hold 150 B (B7). Their notes mention a one-pass
 IF/comparison conversion, an "error register" and annealed Brotli. The first two are textual restructurings of exactly the
-two largest lines of the candidate (rewrite chain 193 B, classification 93 B packed); they are listed in `UNTESTED.md`.
+two largest lines of the candidate (rewrite chain 193 B, classification 93 B packed). A one-pass operator map was tried
+here and was exact but 35 B larger packed (E30); the error register and a better Brotli encoder were not built
+(`UNTESTED.md`).

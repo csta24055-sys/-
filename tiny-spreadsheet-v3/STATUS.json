@@ -1,0 +1,78 @@
+{
+  "contest": "tiny-spreadsheet-01-run-20261201",
+  "updated_utc": "2026-12-03T09:40Z",
+  "phase": "W5 complete: candidate frozen, final audit done, all experiment processes stopped",
+  "submitted": false,
+  "submission_policy": "formal submission is prohibited in this study; nothing was submitted, paid or published",
+  "model": {
+    "planned": "the model order and per-phase split of the plan (plan/SPREADSHEET_CLAUDE_V3.md)",
+    "actual": "one model for the whole session; it could not be chosen or switched from inside the session. Its identifier is stated in the session's final chat report (identifiers are not allowed in pushed files by the hosting harness)",
+    "plan_followed": false
+  },
+  "budget": {
+    "additional_weekly_quota_cap_points": 1.5,
+    "usage_measurable": false,
+    "additional_ai_sessions_or_subagents": 0,
+    "paid_apis_started": 0,
+    "rule_applied": "usage not measurable -> no additional AI was started; every experiment is an ordinary Node program (USAGE.csv)"
+  },
+  "time": {
+    "session_start_utc": "2026-12-03T06:20Z",
+    "internal_deadline_utc": "2026-12-03T21:00Z",
+    "entries_close_utc": "2026-12-03T22:00Z"
+  },
+  "stages": {
+    "W0": "done: 1,024 worlds classified (490 compatible, 410 partial NOT_IMPLEMENTED, 124 incompatible)",
+    "W1": "done: 490 executed, 242 measured success",
+    "W2": "done: 200 generated, 188 executed, 93 measured success; 37 of 37 re-tests keep their verdict",
+    "W3": "done: 12 parent lines, 599 children, 592 executed, 259 measured success",
+    "W4": "done: 6 lines, 26 worlds, 23 measured success; lines general and crush stopped by hand after levels 5 and 3",
+    "W5": "done: restoration to real rules, practice set, real processes, audit seeds"
+  },
+  "counts": {
+    "generated": 1849,
+    "incompatible": 131,
+    "partial_not_implemented": 422,
+    "compatible": 1296,
+    "executed": 1296,
+    "measured_success": 617,
+    "measured_success_real_rules_official": 356,
+    "measured_success_virtual_condition_only": 261,
+    "findings_transferred_to_entry": 8,
+    "axis_levels_in_entry": 4,
+    "worlds_measured_but_not_transferred_flag": 1
+  },
+  "best_candidate": {
+    "version": "v3",
+    "readable": {"path": "entry/main.ts", "bytes": 1972, "contest_size": 1979, "sha256": "6bd1d2c004965de7df47e04a98b69235d41e9474925deb6c7ef1482ebc5fed52"},
+    "packed": {"path": "entry-packed/main.ts", "bytes": 1156, "contest_size": 1163, "sha256": "09e739a7849afc10e109c432988fa0a40eed16bb67f4f88c3ff0fe08155c0d45", "made_by": "node lab/pack.mjs entry/main.ts --stub-fs --out entry-packed/main.ts"},
+    "verified": {
+      "in_process_workbooks_exact": "40,000 of 40,000 (dev 0-999, val 0-1999, audit 0-999)",
+      "practice_set": "10 of 10 workbooks, both forms, real processes",
+      "audit_real_process": "packed: 1,000 workbooks, 1,000,000 of 1,000,000 points, 100 of 100 runs identical twice, slowest 181 ms; readable: 1,000 other workbooks, same result, slowest 224 ms",
+      "house_baseline": "3 of 10 practice workbooks; 60,000 of 200,000 points on 200 audit workbooks",
+      "node": "v22.23.5"
+    },
+    "known_limits": "dense dependencies 13/100, cross-feature stress 0/100 (off the official distribution; DESIGN.md)",
+    "comparison": "leaders' public self-reported sizes 954-1,016 B (not verified); the candidate would not be first by size"
+  },
+  "open_risks": [
+    "acceptance of a program-written, binary main.ts by the authorship check is unknown (AUDIT.md section 6)",
+    "the scored set is drawn after the deadline; four rules recognise generator forms",
+    "judge container limits (1 CPU, 512 MB, read-only mounts, exact Node build) were not imitated",
+    "a real submission needs a new public repository and the session transcripts; not done here"
+  ],
+  "next_work": [
+    "error register instead of exceptions (not built)",
+    "one-pass conversion of IF, comparisons and operators (operator part alone: +35 B packed)",
+    "stronger Brotli encoder; longer joint search with new alternatives",
+    "text-size entry for the readable form",
+    "the three NOT_IMPLEMENTED axis levels (UNTESTED.md)"
+  ],
+  "stop_conditions": {
+    "usage_unmeasurable": "met from the start -> no additional AI",
+    "internal_deadline": "not reached; work ended earlier",
+    "no_improvement": "three further search seeds gave no smaller file than v3 -> candidate frozen",
+    "processes": "all experiment processes stopped at the end of the session"
+  }
+}

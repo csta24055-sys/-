@@ -11,9 +11,11 @@ implemented axes, flagged as such.
 |---|---|---|---|---|---|---|---|
 | W1 | 1024 | 124 | 410 | 490 | 490 | 242 | 410 |
 | W2 | 200 | 0 | 12 | 188 | 188 | 93 | 12 |
-| W3 | 599 | 7 | 0 | 592 | 592 | 261 | 0 |
-| W4 | 23 | 0 | 0 | 23 | 23 | 20 | 0 |
-| all | 1846 | 131 | 422 | 1293 | 1293 | 616 | 422 |
+| W3 | 599 | 7 | 0 | 592 | 592 | 259 | 0 |
+| W4 | 26 | 0 | 0 | 26 | 26 | 23 | 0 |
+| all | 1849 | 131 | 422 | 1296 | 1296 | 617 | 422 |
+
+Not counted as success although every workbook was exact in-process: W3-W0240-cyc.static, W3-W0114-neg2.off (the real-process check of the packed file did not reproduce the in-process answers; cause not investigated). Later sections use the in-process verdict.
 
 ## 2. Main effect of every axis level over the W1 worlds
 
@@ -208,6 +210,8 @@ with the same packer as child `…-self`, when present, or taken from the smalle
 | world | parent | depth | seeds | packer | exact | cells | bytes | ms per 10 | step |
 |---|---|---|---|---|---|---|---|---|---|
 | W4-crush-d1 | W0000 | 1 | dev/0-29 | crush | 300/300 | 1.0000 | 1625 | 24 | smallest dictionary-packed program that stays exact on the official distribution; level 1: cyc=marker chosen among 62 single changes; bytes 1665 -> 1625; official cells 100.00% |
+| W4-crush-d2 | W4-crush-d1 | 2 | dev/0-29 | crush | 300/300 | 1.0000 | 1615 | 100 | smallest dictionary-packed program that stays exact on the official distribution; level 2: memo=off chosen among 61 single changes; bytes 1625 -> 1615; official cells 100.00% |
+| W4-crush-d3 | W4-crush-d2 | 3 | dev/0-29 | crush | 300/300 | 1.0000 | 1614 | 91 | smallest dictionary-packed program that stays exact on the official distribution; level 3: prec15=edge chosen among 57 single changes; bytes 1615 -> 1614; official cells 100.00% |
 | W4-cycles-d1 | W0000 | 1 | dev/0-29 | brotli | 202/300 | 0.9931 | 1171 | 23 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 1: cyc=marker chosen among 60 single changes; bytes 1161 -> 1171; official cells 99.31% |
 | W4-cycles-d2 | W4-cycles-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1223 | 24 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 2: iff=scan chosen among 60 single changes; bytes 1171 -> 1223; official cells 100.00% |
 | W4-cycles-d3 | W4-cycles-d2 | 3 | dev/0-29 | brotli | 300/300 | 1.0000 | 1218 | 43 | from a program with no cycle handling and eager IF: which single changes buy exactness on the official distribution first; level 3: prec15=edge chosen among 60 single changes; bytes 1223 -> 1218; official cells 100.00% |
@@ -215,6 +219,7 @@ with the same packer as child `…-self`, when present, or taken from the smalle
 | W4-general-d2 | W4-general-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1659 | 195 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 2: cyc=static chosen among 60 single changes; bytes 1574 -> 1659; general 0.8161; official cells 100.00% |
 | W4-general-d3 | W4-general-d2 | 3 | dev/0-29 | brotli | 300/300 | 1.0000 | 1697 | 127 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 3: cmp=rank chosen among 59 single changes; bytes 1659 -> 1697; general 0.8194; official cells 100.00% |
 | W4-general-d4 | W4-general-d3 | 4 | dev/0-29 | brotli | 300/300 | 1.0000 | 1705 | 97 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 4: dates=getters chosen among 58 single changes; bytes 1697 -> 1705; general 0.8207; official cells 100.00% |
+| W4-general-d5 | W4-general-d4 | 5 | dev/0-29 | brotli | 300/300 | 1.0000 | 1729 | 98 | most cells right on dense + cross families while exact on the official distribution, then bytes; level 5: konst=typed chosen among 57 single changes; bytes 1705 -> 1729; general 0.8209; official cells 100.00% |
 | W4-hand-d1 | W0000 | 1 | dev/0-29 | brotli | 300/300 | 1.0000 | 1239 | 31 | hand line, level 1: the first complete hand-written entry (v1: pre-marked cycles, eager helpers), kept from git history as lab/history/entry-v1.ts |
 | W4-hand-d2 | W4-hand-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1201 | 21 | hand line, level 2: v2 = memo marker for cycles, memo keyed by cell text, definition lines ordered by a packed-size search, micro changes accepted on packed bytes only |
 | W4-hand-d3 | W4-hand-d2 | 3 | dev/0-29 | brotli-fs | 300/300 | 1.0000 | 1191 | 21 | hand line, level 3: the stub binds f=require("fs") itself, so the payload drops its first line |

@@ -38,10 +38,13 @@ Start with `HANDOFF.md` (what exists, what is the best candidate, what is open),
 | `try.mjs`, `variant.mjs` | measure builder configurations / textual variants of a source (sizes and exactness; never print source) |
 | `pack.mjs`, `crush.mjs` | self-extracting Brotli packer; dictionary packer with plain JavaScript output |
 | `cost.mjs`, `alt.mjs`, `tune.mjs`, `rename.mjs` | packed cost per line; single alternatives; line-order + alternative search; identifier search |
+| `anneal.mjs` | joint search over line order, equivalent spellings (`notes/alternatives.json`) and identifier letters; prints sizes and the recipe, never source |
 | `worlds.mjs` | the world runner: `plan` (classify), `work <shard> <of>` (measure), `assemble` (write the result files) |
+| `workers.sh` | `sh lab/workers.sh [N]`: N measuring workers, each restarted after 60 jobs (the in-process runner's memory grows) |
 | `stages.mjs` | generates the child worlds of W2 (re-tests, controls), W3 (parent lines) and W4 (deep lines) into `lab/children/` |
 | `report.mjs` | `WORLD_SUMMARY.md` and `TRANSFER_MATRIX.csv` from `WORLD_RESULTS.csv` |
-| `history/entry-v1.ts` | the first complete entry, kept as a measured point of the hand-written line |
+| `history/entry-v1.ts`, `history/entry-v2.ts` | earlier complete entries, kept as measured points of the hand-written line (v2 is also the base text of the joint search) |
+| `children/`, `notes/` | the child worlds of W2–W4 as data; the alternative list and the counterfactual notes used by the tools |
 
 ## Reproduce
 
@@ -65,7 +68,7 @@ node lab/pack.mjs entry/main.ts --stub-fs --out entry-packed/main.ts   # rebuild
 node lab/proc.mjs entry-packed lab/.cache/audit-0-1000.jsonl --max 1000
 
 node lab/worlds.mjs plan                                       # W0: classify the 1,024 worlds (+ children)
-for i in 0 1 2 3; do node lab/worlds.mjs work $i 4 & done; wait # W1..W4: measure every world not yet measured
+sh lab/workers.sh 4                                            # W1..W4: measure every world not yet measured
 node lab/worlds.mjs assemble && node lab/report.mjs            # result files and tables
 node lab/stages.mjs w2 && node lab/stages.mjs w2x && node lab/stages.mjs w3   # regenerate child worlds from W1
 for l in packed plain crush general cycles; do node lab/stages.mjs w4 $l; done

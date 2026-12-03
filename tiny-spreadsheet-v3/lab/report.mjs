@@ -30,6 +30,7 @@ const axes = JSON.parse(readFileSync(at('../plan/WORLD_AXES.json'), 'utf8')).axe
 const measured = (r) => r.workbooks !== '' && r.workbooks !== undefined;
 const full = (r) => r.validity === 'FULL' || r.validity === 'FULL_DIAGNOSTIC_BYTES';
 const exact = (r) => r.score === '1000000';
+const success = (r) => exact(r) && r.packed_runs_same !== 'false';
 const median = (list) => (list.length === 0 ? '' : [...list].sort((a, b) => a - b)[Math.floor((list.length - 1) / 2)]);
 const pct = (a, b) => (b === 0 ? '-' : (100 * a / b).toFixed(1) + '%');
 const out = [];
@@ -49,9 +50,12 @@ p('|---|---|---|---|---|---|---|---|');
 for (const stage of ['W1', 'W2', 'W3', 'W4', 'all']) {
   const rs = rows.filter((r) => stage === 'all' || r.stage === stage);
   const f = rs.filter(full);
-  p(`| ${stage} | ${rs.length} | ${rs.filter((r) => r.validity === 'INCOMPATIBLE').length} | ${rs.filter((r) => r.validity === 'PARTIAL_NOT_IMPLEMENTED').length} | ${f.length} | ${f.filter(measured).length} | ${f.filter((r) => measured(r) && exact(r)).length} | ${rs.filter((r) => r.validity === 'PARTIAL_NOT_IMPLEMENTED' && measured(r)).length} |`);
+  p(`| ${stage} | ${rs.length} | ${rs.filter((r) => r.validity === 'INCOMPATIBLE').length} | ${rs.filter((r) => r.validity === 'PARTIAL_NOT_IMPLEMENTED').length} | ${f.length} | ${f.filter(measured).length} | ${f.filter((r) => measured(r) && success(r)).length} | ${rs.filter((r) => r.validity === 'PARTIAL_NOT_IMPLEMENTED' && measured(r)).length} |`);
 }
 p();
+const odd = rows.filter((r) => full(r) && measured(r) && exact(r) && !success(r)).map((r) => r.world_id);
+if (odd.length) p(`Not counted as success although every workbook was exact in-process: ${odd.join(', ')} (the real-process check of the packed file did not reproduce the in-process answers; cause not investigated). Later sections use the in-process verdict.`);
+if (odd.length) p();
 p('## 2. Main effect of every axis level over the W1 worlds');
 p();
 p('Only compatible, executed W1 worlds. "exact" = worlds whose every qualifying workbook is exact; "cells" = mean share of exact cells;');

@@ -1,6 +1,7 @@
 # DESIGN — the entry (`entry/main.ts`, v3)
 
-One file, no dependencies: 1,971 B as readable source (contest size 1,978); 1,156 B as a self-extracting Brotli file
+One file, no dependencies: 1,972 B as stored readable source (contest size 1,979; the final line feed is not needed, so
+1,978 is reachable by deleting it — the world tables measure the trimmed text); 1,156 B as a self-extracting Brotli file
 (`entry-packed/main.ts`, contest size 1,163). Both forms are the same program and give byte-identical answers.
 
 Earlier versions are kept as measured points in `lab/history/` (v1: 1,239; v2: 1,191 packed).

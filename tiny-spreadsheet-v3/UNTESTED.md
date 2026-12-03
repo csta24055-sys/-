@@ -38,14 +38,16 @@ cycles. They are contradictions of the implementations, not of the ideas; none w
   that is their self-report, not a verified fact.
 - **The leaders' programs.** Only their public self-reported sizes and one-line notes were read (in `plan/`); no code of
   theirs was seen, run or copied. Their sizes (954–1,016 B) were not reproduced here.
-- **Structures that were thought through but not built**: one-pass tokenising rewrite with an operator map; an "error
-  register" (a global first-error slot instead of exceptions); references as global getters; a text-size-optimised
+- **Structures that were thought through but not built**: an "error register" (a global first-error slot instead of
+  exceptions); references as global getters; a one-pass rewrite that also converts IF and comparisons (only the
+  operator part was tried: exact, 49 B shorter as text, 35 B larger packed — E30); a text-size-optimised
   (unpacked) entry built from the findings that shorten text but lengthen the packed form (table-driven rewrite loop
   −73 B text, split range arguments −17 B text, list-style ranges −20 B, fold kernel −6 B).
 - **A better Brotli encoder.** Only Node's own encoder was used (quality 11, every window size, three modes, three block
   sizes). An optimal-parse encoder could shrink the same program further.
 - **Search depth.** The joint order/alternative/identifier search (`lab/anneal.mjs`) ran for minutes, not hours; its
   results are local optima.
-- **Windows/macOS line endings, non-UTC time zones, Node versions other than the one installed here.**
+- **Windows/macOS line endings, Node versions other than the one installed here.** (Two other time zones were run and
+  change nothing — E37 — but the judge's zone is UTC anyway.)
 - **Workbooks outside the generator's forms** beyond the two synthetic families: escaped quotes in text, nested
   percent/power, text that names a JavaScript global, formulas longer than the generator's depth 3.
