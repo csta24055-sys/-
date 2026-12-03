@@ -1,0 +1,18 @@
+beta=0.5 | SUM solved 23/40 q25 773 q50 2932 q75 -1 q90 -1 max -1 cpu 56s
+beta=0.5 gs=1 | SUM solved 23/40 q25 847 q50 3285 q75 -1 q90 -1 max -1 cpu 58s
+beta=0.8 gs=1 | SUM solved 18/40 q25 453 q50 -1 q75 -1 q90 -1 max -1 cpu 60s
+beta=0.5 gs=2 | SUM solved 16/40 q25 1330 q50 -1 q75 -1 q90 -1 max -1 cpu 69s
+alpha=1 gamma=0.5 | SUM solved 0/40 q25 -1 q50 -1 q75 -1 q90 -1 max -1 cpu 94s
+alpha=1 gamma=0.25 | SUM solved 0/40 q25 -1 q50 -1 q75 -1 q90 -1 max -1 cpu 94s
+alpha=0.5 gamma=0.25 | SUM solved 3/40 q25 -1 q50 -1 q75 -1 q90 -1 max -1 cpu 89s
+alpha=0.5 gamma=1 | SUM solved 32/40 q25 329 q50 731 q75 3464 q90 -1 max -1 cpu 33s
+alpha=0.25 gamma=0.5 | SUM solved 34/40 q25 848 q50 1494 q75 3964 q90 -1 max -1 cpu 44s
+alpha=1 gamma=1 gs=1 | SUM solved 12/40 q25 4597 q50 -1 q75 -1 q90 -1 max -1 cpu 78s
+beta=0.3 mom=0.5 | SUM solved 1/40 q25 -1 q50 -1 q75 -1 q90 -1 max -1 cpu 98s
+beta=0.5 leak=0.02 | SUM solved 21/40 q25 1197 q50 5049 q75 -1 q90 -1 max -1 cpu 60s
+beta=0.5 leak=0.1 | SUM solved 0/40 q25 -1 q50 -1 q75 -1 q90 -1 max -1 cpu 99s
+beta=0.5 init=0 | SUM solved 23/40 q25 807 q50 3148 q75 -1 q90 -1 max -1 cpu 58s
+beta=0.5 init=2 | SUM solved 26/40 q25 898 q50 2387 q75 -1 q90 -1 max -1 cpu 52s
+beta=0.5 T=0.3 | SUM solved 4/40 q25 -1 q50 -1 q75 -1 q90 -1 max -1 cpu 395s
+beta=0.5 T=0.1 | SUM solved 0/40 q25 -1 q50 -1 q75 -1 q90 -1 max -1 cpu 443s
+beta=0.5 kick=500 | SUM solved 24/40 q25 773 q50 2941 q75 -1 q90 -1 max -1 cpu 60s
