@@ -3,7 +3,7 @@
 violated columns of the row copy a, cells where a != c, and how many cells of `a` changed since the last print.
 Used to look at puzzles that stay unsolved (trap or slow drift?).  python3 entry/dev/traptrace.py > t.ts"""
 import sys, os
-s = open(os.path.join(os.path.dirname(__file__), '..', 'robust', 'main.ts')).read()
+s = open(os.path.join(os.path.dirname(__file__), '..', 'safe', 'main.ts')).read()
 s = s.replace("    const ok = colsOk(a, W, H, cols);", """    const ok = colsOk(a, W, H, cols);
     if (it % 500 === 0) { let bad = 0, diff = 0, ch = 0;
       for (let q = 0; q < W; q++) bad += !colsOk(a.subarray(0), W, H, cols.map((cl, j) => j === q ? cl : null)) ? 0 : 0;

@@ -5,7 +5,7 @@ Question answered: can the cheap test `a == c` replace the direct column-clue te
   python3 entry/dev/eqtest.py > /tmp/eqtest.ts ; MAKEFUN_TRACE=1 MAKEFUN_INPUT_DIR=.. MAKEFUN_OUTPUT_DIR=.. node /tmp/eqtest.ts
 trace line: id WxH first=<sweep of first colsOk(a)> eq=<sweep of first a==c or -1> end=<colsOk(a) at exit>"""
 import sys, os
-s = open(os.path.join(os.path.dirname(__file__), '..', 'robust', 'main.ts')).read()
+s = open(os.path.join(os.path.dirname(__file__), '..', 'safe', 'main.ts')).read()
 old = s[s.index("    const ok = colsOk(a, W, H, cols);"):s.index("    for (let i = 0; i < N; i++) {\n      const m")]
 new = """    const ok = colsOk(a, W, H, cols); if (ok && first < 0) first = it;
     let diff = 0; for (let i = 0; i < N; i++) diff += a[i] ^ c[i];

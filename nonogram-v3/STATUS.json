@@ -1,0 +1,17 @@
+{
+  "contest": "nonogram-solver-01-run-20261202",
+  "updated_jst": "2026-12-03T20:50",
+  "state": "STOPPED_BY_ROUTER_RULE",
+  "stop_reason": "weekly-limit warning present and remaining allowance not numerically verifiable (CLAUDE.md); agent definitions not loaded in this session",
+  "formal_submission": false,
+  "processes_running": 0,
+  "worlds": {"generated": 1024, "rejected_w0": 41, "compatible": 983, "canonical": 861, "executed_and_verified_w1": 684, "not_executed": 299, "transferred_to_entry": 1},
+  "candidates": {
+    "best": {"file": "entry/best/main.ts", "size_with_path": 4942, "practice": 1000000, "ent101_perfect_sets": 99, "worst_case_idle_s": 50.3},
+    "safe": {"file": "entry/safe/main.ts", "size_with_path": 4942, "practice": 1000000, "ent101_perfect_sets": 92, "worst_case_idle_s": 25},
+    "minimal": {"file": "entry/min/main.ts", "size_with_path": 707, "practice": 1000000, "ent101_perfect_sets": 77, "worst_case_idle_s": 27.7}
+  },
+  "audit_split_used": false,
+  "independent_audit_done": false,
+  "next": "see HANDOFF.md 'Next steps'"
+}
