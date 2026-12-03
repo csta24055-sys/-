@@ -5,7 +5,7 @@
 // Work is budgeted by a deterministic operation count shared by the whole set, never by the clock, so two runs
 // write identical bytes. Plain JavaScript on purpose (Node 22 runs it as main.ts unchanged).
 const fs = require('fs');
-const P = { alpha: 0.5, gamma: 0.75, budget: 6e9, restart: 0, grow: 1, seed: 1 };
+const P = { alpha: 0.5, gamma: 0.75, budget: 3e9, restart: 4000, grow: 2, seed: 1 };
 const IN = process.env.MAKEFUN_INPUT_DIR || '/input', OUT = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 
 const MAXL = 128, best = new Float64Array(MAXL * MAXL), pre = new Float64Array(MAXL + 1);

@@ -1,0 +1,9 @@
+{"what":"single-board (one replica) projection dynamics, clipped state, Hamming objective, soft marginals at low temperature","result":"0/40 large puzzles","where":"lab/out/probe1_engine_devL40_3e8.txt","why":"lose the signed dual memory or the magnitude information (H1,H6,H8,H5)"}
+{"what":"W1: 226 non-diagnostic official-geometry worlds","result":"no world solved any large puzzle at 1e8 ops","where":"AXIS_EFFECTS.md","why":"pairwise-covering plan never hits the 5-way combination that works"}
+{"what":"alpha=1 variants; gamma/alpha >= 3","result":"0/40, 0/80","where":"lab/out/sweep1_devL40_6000.txt, sweep2_devL80_6000.txt","why":"dual step beyond the stable range"}
+{"what":"fixed restart every 3000 sweeps","result":"84/101 perfect sets vs 88 without","where":"entry/out/ent100_a50g75_b3e9_r3000.csv","why":"cuts off slow low-density puzzles (H12)"}
+{"what":"asymmetric dual step on the two copies as a cure for never-equal copies","result":"33/1010 still never equal","where":"entry/out/eqtest_ent100_asym_gx075_gy100.txt","why":"H13; a direct column test is required"}
+{"what":"all-zero start in the golfed entry","result":"never-equal copies on practice i002; with a==c stop test burns the whole budget","where":"session log 2026-12-03","why":"exact ties are never broken"}
+{"what":"direct eval of the unpacked payload inside the module scope","result":"10x slower (75 s on practice)","where":"entry/min/pack.mjs history","why":"variables resolve through the eval scope; indirect eval (eval?.) restores speed"}
+{"what":"faster line projection by a running-maximum table","result":"no speed change","where":"entry/robust/main.ts","why":"Node version already runs at the C++ apparatus speed (~0.25 ms per 65x65 sweep idle)"}
+{"what":"any of 8 update rules on realised density < 48.5%","result":"3-9 of 9 such large puzzles unsolved in 30000 sweeps","where":"lab/out/rules_ent","why":"H11; this is the remaining set-level loss"}
