@@ -8,28 +8,28 @@ const fs = require('fs');
 const P = { alpha: 0.5, gamma: 0.75, budget: 6e9, restart: 0, grow: 1, seed: 1 };
 const IN = process.env.MAKEFUN_INPUT_DIR || '/input', OUT = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 
-const MAXL = 128, best = new Float64Array(MAXL * MAXL), from = new Int32Array(MAXL * MAXL), pre = new Float64Array(MAXL + 1);
+const MAXL = 128, best = new Float64Array(MAXL * MAXL), pre = new Float64Array(MAXL + 1);
 // Best legal placement of `clue` on the line v[off + t*step], t < L, maximising the sum of v over filled cells
 // (every legal placement fills the same number of cells, so this is the nearest legal line in squared distance).
-// State (block j, extra shift g): block j starts at base_j + g; shifts are non-decreasing in j. Writes 0/1 to out.
+// State (block j, extra shift g): block j starts at base_j + g; shifts are non-decreasing in j.
+// best[j][g] = best total of blocks 0..j with block j shifted by at most g (a running maximum over g), so the
+// placement is read back by walking g down while the value does not change. Writes 0/1 to out.
 function project(v, off, step, L, clue, out) {
   const k = clue.length;
   for (let t = 0, i = off; t < L; t++, i += step) { out[i] = 0; pre[t + 1] = pre[t] + v[i]; }
   if (!k) return 0;
   let need = k - 1; for (let j = 0; j < k; j++) need += clue[j];
-  const G = L - need + 1;
-  for (let j = 0, base = 0; j < k; base += clue[j++] + 1) {
-    const b = clue[j], o = j * G, p = o - G; let m = j ? -1e300 : 0, am = 0;
-    for (let g = 0; g < G; g++) {
-      if (j && best[p + g] > m) { m = best[p + g]; am = g; }
-      from[o + g] = am; best[o + g] = m + pre[base + g + b] - pre[base + g];
-    }
+  const G = L - need + 1, b0 = clue[0];
+  let m = -1e300;
+  for (let g = 0; g < G; g++) { const u = pre[g + b0] - pre[g]; if (u > m) m = u; best[g] = m; }
+  for (let j = 1, base = b0 + 1, o = G; j < k; base += clue[j++] + 1, o += G) {
+    const hi = base + clue[j]; m = -1e300;
+    for (let g = 0; g < G; g++) { const u = best[o - G + g] + pre[hi + g] - pre[base + g]; if (u > m) m = u; best[o + g] = m; }
   }
-  let g = 0, m = -1e300;
-  for (let t = 0, o = (k - 1) * G; t < G; t++) if (best[o + t] > m) { m = best[o + t]; g = t; }
-  for (let j = k - 1, base = need - clue[k - 1]; j >= 0; j--) {
-    for (let t = base + g, e = t + clue[j]; t < e; t++) out[off + t * step] = 1;
-    g = from[j * G + g]; if (j) base -= clue[j - 1] + 1;
+  for (let j = k - 1, g = G - 1, base = need - clue[k - 1], o = j * G; j >= 0; j--, o -= G) {
+    while (g && best[o + g] === best[o + g - 1]) g--;
+    for (let t = base + g, e = t + clue[j], i = off + t * step; t < e; t++, i += step) out[i] = 1;
+    if (j) base -= clue[j - 1] + 1;
   }
   return k * G;
 }
