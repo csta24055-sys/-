@@ -1,0 +1,29 @@
+{
+ "updated_utc": "2026-12-03T12:08:13.154Z",
+ "readable_eligible": {
+  "path": "entry-v4/main.ts",
+  "bytes": 1849,
+  "contest_bytes": 1856,
+  "sha256": "b151b80cd287fc7645cf0abb81d280dcbcfba16855c75aeabecb06a5c3ee46b3",
+  "entry_commit": "358a83b66a243dc1b4854c610cc15da687baec52",
+  "submission_id": "01a23bc8-5d72-72e5-8b0f-ea1135d06283",
+  "official_score": 1000000,
+  "prize_eligible": true,
+  "final_pinned": "2026-12-03T12:02:56Z",
+  "tests": {
+   "practice": "10/10 (real process, twice identical)",
+   "dev_0_1000": "10000/10000",
+   "val_0_2000": "20000/20000",
+   "audit3_fresh_0_1000": "10000/10000 (difftest) + real process 10 sets twice identical"
+  }
+ },
+ "research_packed": {
+  "path": "entry-packed/main.ts",
+  "contest_bytes": 1163,
+  "status": "research only, not eligible (PACKED_ENTRY_STATUS.md)"
+ },
+ "research_sidecar": {
+  "contest_bytes": 1150,
+  "status": "research only (SIDECAR_STATUS.md)"
+ }
+}

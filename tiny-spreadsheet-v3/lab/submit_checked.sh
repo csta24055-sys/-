@@ -11,6 +11,7 @@
 #   KEYPAIR  wallet keypair on the account (default $PRIV/wallet.json)
 #   TITLE    public entry title (no handle, no secret)
 #   REDACT_FILE  optional: personal details, one per line (outside every repository)
+#   MCP      optional: space-separated name=url records of MCP servers the sessions used
 # MODE=check (default): bundle + official check + real-process grade, prints commit and bundle sha.
 # MODE=submit: needs GATES_CONFIRMED=yes APPROVED_COMMIT=<sha> APPROVED_BUNDLE=<path> APPROVED_BUNDLE_SHA=<sha>
 #   from a check run whose output was read (not only its exit code).
@@ -40,6 +41,8 @@ if [[ "$MODE" == check ]]; then
   B="$PRIV/bundles/$(date -u +%Y%m%dT%H%M%SZ)-${COMMIT:0:12}.tar.gz"
   R=(); [[ -n "${REDACT_FILE:-}" ]] && R=(--redact-file "$REDACT_FILE")
   [[ -f "$PRIV/redact-secrets.txt" ]] && R+=(--redact-secret-file "$PRIV/redact-secrets.txt")
+  # MCP: the run record must name every MCP server the sessions used (e.g. MCP="TinyFish=https://agent.tinyfish.ai/mcp").
+  for s in ${MCP:-}; do R+=(--mcp "$s"); done
   node cli/makefun.mjs bundle --repo "$BOT" --out "$B" "${R[@]}" ${CONTEXT:+--context "$CONTEXT"}
   node cli/makefun.mjs check --kit . --repo "$BOT" --transcripts "$B"
   # The kit's grade-local needs docker (absent in cloud containers); the process driver passes env paths the

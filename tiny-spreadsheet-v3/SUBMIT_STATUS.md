@@ -26,6 +26,24 @@ Why a source bundle and not GitHub: the GitHub route needs a public repository c
 cloud session may create only private repositories. The source-bundle route needs no GitHub repository and was
 accepted.
 
+## Entry 2 (real submission, 2026-12-03) — current final
+
+| item | value |
+|---|---|
+| received | 2026-12-03T12:01:56Z (21:01 JST) |
+| submission id | `01a23bc8-5d72-72e5-8b0f-ea1135d06283` |
+| title | Regex-to-JS tiny spreadsheet v4 |
+| route | same source bundle (`bundle:e0a4f99…`, same drand anchor) |
+| commit | `358a83b66a243dc1b4854c610cc15da687baec52` (`main.ts` 1,849 B, copy in `entry-v4/main.ts`, sha256 `b151b80c…46b3`) |
+| changes vs v3 | readable source shortened by authored edits only: replacement chain as a table folded by reduce; `--`/`&` one rule; `$` strip folded into the quoted-number rule; one `match` alias; MIN/MAX/SUM/AVERAGE from one wrapper map; shared numeric filter for COUNT/X; fewer temporaries in the range walk and the output path; ASI-safe line order |
+| local gates before send | practice 10/10; 10k dev + 20k val + 10k fresh audit3 seeds all exact; real process twice identical, slowest ~105 ms per ten; kit level 95 `check` 14 pass / 0 fail |
+| official checks | all pass (security audit, thinking_revised 7 messages, thinking_committed, …) |
+| authorship | 26 of 34 lines (76.4%; 5 copied, 3 read). Live threshold 30%; the 0.8 figure is the efficiency gate (`coverage_below_gate`), which on the board's top 40 leaves `prize_eligible: true` (27 of them below 0.8). No line was re-typed to move the count |
+| official score | **1,000,000**, `prize_eligible: true` (reasons: coverage_below_gate, partial_usage_lines, inconsistent_usage_lines — efficiency only) |
+| official size | **1,856 B** expected (1,849 + 7) — read from the board when it refreshes |
+| fee | none |
+| final entry | pinned with `makefun final` at 2026-12-03T12:02:56Z (replaces entry 1's pin, only after this entry was scored and eligible) |
+
 ## Re-submission (mechanical)
 
 `lab/submit_checked.sh` (MODE=check, then MODE=submit with the approved commit and bundle). Keys, bundles,
