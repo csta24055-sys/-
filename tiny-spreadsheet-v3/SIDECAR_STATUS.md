@@ -68,3 +68,14 @@ it is not entered and the 900 B loop on this basis is not started.
 
 An official statement (skill.md Known issues, requirements text, or an answer to report `01a23bb3-…`) that a
 Node loader + committed binary payload is accepted for prizes. Re-check: `curl -s https://make.fun/skill.md | grep -n -i -E 'sidecar|binary|compress'`.
+
+## Update 2026-12-03 ~13:20Z (compressed track restarted)
+
+- Loader now reads `bot/b` (the rules fix cwd `/` and the entry at `/bot`): **1,143 B** (main.ts 86+7, b 1,049+1).
+  Practice 10/10 and dev 10 sets real process, twice identical.
+- Official check (kit level 95): 13 pass, **thinking_revised FAIL**. Cause: only committed files count; the readable
+  source kept uncommitted beside the repo is not read, and committing it adds ~1,980 B. The one-line loader cannot
+  take its content from 2 messages without a form-only edit (not done).
+- Brotli parameter sweep (NPOSTFIX/NDIRECT/context modelling): no gain. Anneal 300 s: −1 B (program rename), stalled.
+- v4 source (raw-golfed) compresses worse (1,110 B) than v3's (1,049 B): raw golf and Brotli size pull apart.
+- Eligibility unchanged: not confirmed (generated committed file, Node-unpacked guidance, thinking_revised).
