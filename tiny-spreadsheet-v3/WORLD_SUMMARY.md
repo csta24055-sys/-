@@ -1,0 +1,172 @@
+# WORLD_SUMMARY (made by lab/report.mjs from WORLD_RESULTS.csv; do not edit by hand)
+
+Counts are kept apart on purpose: *generated* worlds are plans, *compatible* worlds have every axis level implemented and a builder
+configuration that exists, *executed* worlds were run, *measured success* means every qualifying workbook of the world's seed set
+was exact. A world with a NOT_IMPLEMENTED axis level is never counted as executed or measured: its row holds the projection onto the
+implemented axes, flagged as such.
+
+## 1. Counts by stage
+
+| stage | generated | incompatible | partial (NOT_IMPLEMENTED) | compatible | executed | measured success | projections run (not counted) |
+|---|---|---|---|---|---|---|---|
+| W1 | 1024 | 124 | 410 | 490 | 490 | 242 | 410 |
+| W2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| W3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| W4 | 13 | 0 | 0 | 13 | 6 | 6 | 0 |
+| all | 1037 | 124 | 410 | 503 | 496 | 248 | 410 |
+
+## 2. Main effect of every axis level over the W1 worlds
+
+Only compatible, executed W1 worlds. "exact" = worlds whose every qualifying workbook is exact; "cells" = mean share of exact cells;
+"raw bytes" = median program text size + 7 (the size rule) of the executed worlds at that level. The 1,024 worlds are a sample of the
+4^15 grid, so these are averages over whatever the other axes happened to be, not controlled effects (those are in section 3).
+
+| axis | level | planned meaning | realised as | worlds | compatible+executed | exact | cells | raw bytes (median) |
+|---|---|---|---|---|---|---|---|---|
+| value_space | 0 | 公式の異種型 | R: numbers, text, booleans, errors as JavaScript values (baseline) | 475 | 301 | 161 (53.5%) | 89.56% | 2229 |
+| value_space | 1 | 数値のみ | RC: text functions and text coercion removed; only cells with no text anywhere in their dependency closure count | 178 | 73 | 35 (47.9%) | 80.22% | 2453 |
+| value_space | 2 | 共通タグ付きスカラー | R: an error is a string scalar recognised by its '#', not a boxed value | 179 | 39 | 18 (46.2%) | 89.29% | 2620 |
+| value_space | 3 | 型と値の独立チャネル | R: the type of a constant is decided by a classifier beside the value instead of by evaluating it | 192 | 77 | 28 (36.4%) | 81.84% | 2512 |
+| dependency | 0 | 任意グラフ | R: arbitrary graph: a read that closes a cycle unwinds to the cell that was read; every cell on the way is circular | 455 | 260 | 141 (54.2%) | 91.80% | 2189 |
+| dependency | 1 | DAGのみ | RC: no cycle handling at all; only workbooks whose key holds no #CIRC! count | 196 | 79 | 44 (55.7%) | 81.16% | 2419 |
+| dependency | 2 | SCC縮約グラフ | R: membership of a cycle of the static reference graph, computed before evaluation (the SPEC rule) | 193 | 74 | 29 (39.2%) | 79.27% | 2847 |
+| dependency | 3 | 動的な評価依存のみ | R: only what evaluation actually reads: reading a cell in progress is #CIRC! at the reader | 180 | 77 | 28 (36.4%) | 83.77% | 2418 |
+| syntax | 0 | 元の数式 | R: the cell keeps its formula; regular expressions rewrite it each time the cell is evaluated | 445 | 267 | 149 (55.8%) | 90.85% | 2153 |
+| syntax | 1 | 正規化AST | R: tokenizer and precedence parser build a tree; the tree is emitted as JavaScript | 208 | 79 | 29 (36.7%) | 79.25% | 2783 |
+| syntax | 2 | 逆ポーランド命令列 | R: the parser writes a postfix instruction list; a string stack folds it into JavaScript | 194 | 82 | 35 (42.7%) | 82.83% | 2795 |
+| syntax | 3 | 等価JS式 | R: every formula is rewritten to its JavaScript expression when the workbook is read; the cell keeps that | 177 | 62 | 29 (46.8%) | 85.27% | 2204 |
+| evaluation | 0 | 通常の再帰 | R: recursion on demand | 438 | 273 | 154 (56.4%) | 90.92% | 2151 |
+| evaluation | 1 | 全値遅延 | R: every function argument is a thunk | 182 | 84 | 37 (44.0%) | 82.23% | 2770 |
+| evaluation | 2 | 継続・トランポリン | R: explicit stack: a cell that needs an unknown cell throws its name and is retried after it | 201 | 70 | 26 (37.1%) | 79.41% | 2550 |
+| evaluation | 3 | データフロー伝播 | R: passes in file order until nothing changes | 203 | 63 | 25 (39.7%) | 84.27% | 2444 |
+| reference | 0 | セルと範囲を区別 | R: a single cell and a range take different paths | 436 | 257 | 139 (54.1%) | 90.78% | 2193 |
+| reference | 1 | セルを長さ1の列と仮定 | R: every reference is a table; a single cell is its 1x1 case, unwrapped by valueOf | 179 | 69 | 33 (47.8%) | 92.37% | 2530 |
+| reference | 2 | 線形整数アドレス | R: cells are integers row*32+col; a range is a double loop over integers | 187 | 75 | 34 (45.3%) | 78.47% | 2783 |
+| reference | 3 | 仮想疎行列 | R: a sparse matrix of rows; a range is two slices | 222 | 89 | 36 (40.4%) | 78.73% | 2543 |
+| errors | 0 | 公式の全エラー | R: seven codes kept apart | 474 | 293 | 166 (56.7%) | 89.97% | 2200 |
+| errors | 1 | 単一エラー状態 | RC: one error state; any error code matches any error code when scoring | 189 | 70 | 30 (42.9%) | 84.36% | 2563 |
+| errors | 2 | エラーを別チャネル化 | R: errors live in a table of their own; the value slot of an error cell holds NaN | 175 | 50 | 21 (42.0%) | 73.73% | 2565 |
+| errors | 3 | 順序付き結果型 | R: codes are small ordered integers with a name table at output | 186 | 77 | 25 (32.5%) | 86.27% | 2628 |
+| functions | 0 | 個別関数 | R: every function written out | 454 | 285 | 160 (56.1%) | 92.03% | 2216 |
+| functions | 1 | 共通fold核 | R: SUM/AVERAGE/MIN/MAX made by one fold kernel over the number list | 180 | 57 | 21 (36.8%) | 76.78% | 2550 |
+| functions | 2 | 共通map/select核 | R: MIN/MAX and LEFT/RIGHT made by map/select kernels | 199 | 80 | 33 (41.3%) | 81.99% | 2565 |
+| functions | 3 | 小型命令代数 | R: a spec string "NAME=expression over n" expanded at start-up | 191 | 68 | 28 (41.2%) | 79.89% | 2497 |
+| branch | 0 | 公式の分岐 | R: IF becomes a JavaScript conditional expression | 465 | 279 | 156 (55.9%) | 88.30% | 2216 |
+| branch | 1 | 分岐なしの部分集合 | RC: IF does not exist; only cells with no IF in their dependency closure count | 181 | 67 | 33 (49.3%) | 84.34% | 2543 |
+| branch | 2 | 遅延選択 | R: IF(c,_=>a,_=>b): the chosen thunk is called | 186 | 70 | 35 (50.0%) | 88.11% | 2548 |
+| branch | 3 | 条件付き依存グラフ | R: all arms are evaluated (their references are unconditional dependencies); the value is chosen afterwards | 192 | 74 | 18 (24.3%) | 83.02% | 2495 |
+| arithmetic | 0 | 公式の数値 | R: doubles, 15 significant digits wherever a number is shown | 470 | 323 | 191 (59.1%) | 88.85% | 2229 |
+| arithmetic | 1 | 整数のみ | RC: no digit rule; only cells whose dependency closure holds no fractional number count | 189 | 88 | 10 (11.4%) | 81.29% | 2690 |
+| arithmetic | 2 | 有理数理想演算 | NOT_IMPLEMENTED: exact rationals: the operators are JavaScript operators inside an evaluated expression; a rational type needs every operator emitted as a call, which no syntax of the builder does | 185 | 0 | 0 (-) | - |  |
+| arithmetic | 3 | 値域分割と境界補正 | R: raw doubles everywhere; the 15-digit correction only at the boundary where a number becomes text | 180 | 79 | 41 (51.9%) | 85.37% | 2548 |
+| comparison | 0 | 公式比較 | R: case-fold beside = and <>, native comparison, plus the number<text template | 448 | 276 | 184 (66.7%) | 89.23% | 2199 |
+| comparison | 1 | 全値の全順序キー | R: every compared atom becomes one totally ordered string key | 198 | 79 | 14 (17.7%) | 83.40% | 2530 |
+| comparison | 2 | 型別順序と値別順序 | R: two steps: type rank, then value order | 181 | 56 | 26 (46.4%) | 85.56% | 2550 |
+| comparison | 3 | 正規化後の比較 | R: normalise (case-fold), then compare natively; no cross-type rule | 197 | 79 | 18 (22.8%) | 83.41% | 2549 |
+| dates | 0 | 公式シリアル | R: serial -> Date -> ISO text split | 448 | 281 | 155 (55.2%) | 87.80% | 2184 |
+| dates | 1 | 理想的な連続日数 | RC: the day line has no 1900 rule; cells that depend on a DATE before 1900 do not count | 192 | 74 | 33 (44.6%) | 88.94% | 2583 |
+| dates | 2 | 年月日分解 | R: year, month, day read by three getters | 189 | 60 | 27 (45.0%) | 88.28% | 2482 |
+| dates | 3 | 日付を整数演算へ還元 | R: integer civil-from-days arithmetic, no Date object for YEAR/MONTH/DAY | 195 | 75 | 27 (36.0%) | 80.61% | 2716 |
+| text | 0 | 公式文字列 | R: JavaScript strings (baseline) | 475 | 384 | 197 (51.3%) | 88.66% | 2242 |
+| text | 1 | ASCIIのみの仮想部分集合 | S: ASCII-only text: checked on the corpus (cells with non-ASCII text in their closure do not count); the program is unchanged | 159 | 106 | 45 (42.5%) | 80.66% | 2582 |
+| text | 2 | 辞書符号 | NOT_IMPLEMENTED: dictionary codes: LEFT/RIGHT/LEN/CONCAT/& work on characters, so interned codes would be decoded at every use; not written | 174 | 0 | 0 (-) | - |  |
+| text | 3 | 文字列と長さの遅延表現 | NOT_IMPLEMENTED: lazy string/length pairs (ropes): not written | 216 | 0 | 0 (-) | - |  |
+| storage | 0 | 通常のキャッシュ | R: one cache entry per cell | 455 | 285 | 155 (54.4%) | 89.62% | 2214 |
+| storage | 1 | 無限キャッシュ仮定 | R: range tables are cached as well as cells | 198 | 79 | 28 (35.4%) | 80.17% | 2612 |
+| storage | 2 | 完全再計算 | R: no cache: every read recomputes | 190 | 45 | 21 (46.7%) | 84.29% | 2260 |
+| storage | 3 | 同値部分式の共有 | R: cache keyed by formula text: equal formulas share one evaluation | 181 | 81 | 38 (46.9%) | 85.53% | 2563 |
+| compression | 0 | 無圧縮 | R: the program text as it is | 467 | 283 | 152 (53.7%) | 89.34% | 2204 |
+| compression | 1 | 共通辞書 | R: dictionary packer (lab/crush.mjs), plain JavaScript output | 194 | 76 | 34 (44.7%) | 85.05% | 2607 |
+| compression | 2 | 命令符号化 | R: self-extracting Brotli stream in a comment (lab/pack.mjs) | 190 | 65 | 27 (41.5%) | 78.15% | 2497 |
+| compression | 3 | 理想圧縮の診断下界候補 | D: DIAGNOSTIC: the bare Brotli stream without any decoder; a lower-bound candidate, not an entry | 173 | 66 | 29 (43.9%) | 87.44% | 2570 |
+| workbook | 0 | 公式分布 | C: official generator, seed family dev, sets 0-29 (300 workbooks) | 444 | 282 | 195 (69.1%) | 98.99% | 2200 |
+| workbook | 1 | 機能単一の部分集合 | C: official generator; only cells whose closure uses at most one feature family count | 183 | 56 | 32 (57.1%) | 99.88% | 2497 |
+| workbook | 2 | 密な依存の合成問題 | C: synthetic dense dependencies (lab/stress.mjs dense, seeds 0-99); key from the kit evaluator | 180 | 72 | 15 (20.8%) | 91.76% | 2585 |
+| workbook | 3 | 複数機能の交差ストレス | C: synthetic cross-feature stress (lab/stress.mjs cross, seeds 0-99); key from the kit evaluator | 217 | 80 | 0 (0.0%) | 31.00% | 2607 |
+
+## 3. Controlled effects: one axis level moved from the all-zero world (W2 controls)
+
+Bytes are the self-extracting (Brotli) size + 7 unless the compression axis itself is moved. Seeds: dev2 = official generator sets
+dev/100-199 (1,000 workbooks); val = val/0-99 (1,000); dense2, cross2 = the synthetic families, sets 100-199.
+
+| axis level | bytes | diff from base | dev2 | val | dense2 | cross2 | ms per 10 (val) |
+|---|---|---|---|---|---|---|---|
+| all-zero world |  |  | not planned | not planned | not planned | not planned |  |
+| value_space 1 |  |  | not planned | not planned | not planned | not planned |  |
+| value_space 2 |  |  | not planned | not planned | not planned | not planned |  |
+| value_space 3 |  |  | not planned | not planned | not planned | not planned |  |
+| dependency 1 |  |  | not planned | not planned | not planned | not planned |  |
+| dependency 2 |  |  | not planned | not planned | not planned | not planned |  |
+| dependency 3 |  |  | not planned | not planned | not planned | not planned |  |
+| syntax 1 |  |  | not planned | not planned | not planned | not planned |  |
+| syntax 2 |  |  | not planned | not planned | not planned | not planned |  |
+| syntax 3 |  |  | not planned | not planned | not planned | not planned |  |
+| evaluation 1 |  |  | not planned | not planned | not planned | not planned |  |
+| evaluation 2 |  |  | not planned | not planned | not planned | not planned |  |
+| evaluation 3 |  |  | not planned | not planned | not planned | not planned |  |
+| reference 1 |  |  | not planned | not planned | not planned | not planned |  |
+| reference 2 |  |  | not planned | not planned | not planned | not planned |  |
+| reference 3 |  |  | not planned | not planned | not planned | not planned |  |
+| errors 1 |  |  | not planned | not planned | not planned | not planned |  |
+| errors 2 |  |  | not planned | not planned | not planned | not planned |  |
+| errors 3 |  |  | not planned | not planned | not planned | not planned |  |
+| functions 1 |  |  | not planned | not planned | not planned | not planned |  |
+| functions 2 |  |  | not planned | not planned | not planned | not planned |  |
+| functions 3 |  |  | not planned | not planned | not planned | not planned |  |
+| branch 1 |  |  | not planned | not planned | not planned | not planned |  |
+| branch 2 |  |  | not planned | not planned | not planned | not planned |  |
+| branch 3 |  |  | not planned | not planned | not planned | not planned |  |
+| arithmetic 1 |  |  | not planned | not planned | not planned | not planned |  |
+| arithmetic 2 |  |  | not planned | not planned | not planned | not planned |  |
+| arithmetic 3 |  |  | not planned | not planned | not planned | not planned |  |
+| comparison 1 |  |  | not planned | not planned | not planned | not planned |  |
+| comparison 2 |  |  | not planned | not planned | not planned | not planned |  |
+| comparison 3 |  |  | not planned | not planned | not planned | not planned |  |
+| dates 1 |  |  | not planned | not planned | not planned | not planned |  |
+| dates 2 |  |  | not planned | not planned | not planned | not planned |  |
+| dates 3 |  |  | not planned | not planned | not planned | not planned |  |
+| text 1 |  |  | not planned | not planned | not planned | not planned |  |
+| text 2 |  |  | not planned | not planned | not planned | not planned |  |
+| text 3 |  |  | not planned | not planned | not planned | not planned |  |
+| storage 1 |  |  | not planned | not planned | not planned | not planned |  |
+| storage 2 |  |  | not planned | not planned | not planned | not planned |  |
+| storage 3 |  |  | not planned | not planned | not planned | not planned |  |
+| compression 1 |  |  | not planned | not planned | not planned | not planned |  |
+| compression 2 |  |  | not planned | not planned | not planned | not planned |  |
+| compression 3 |  |  | not planned | not planned | not planned | not planned |  |
+
+`T n` = chunks of ten workbooks that hit the 4 s limit. A condition in parentheses means only the workbooks/cells that satisfy the
+virtual condition were scored (the world is then a statement about that subset, not about the contest).
+
+## 4. Re-tests on other seeds (W2)
+
+| re-test | parent | parent seeds | parent exact | re-test seeds | re-test exact | same verdict | why chosen |
+|---|---|---|---|---|---|---|---|
+
+Verdict (all exact / not all exact) unchanged in 0 of 0 executed re-tests.
+
+## 5. Parent lines and their children (W3)
+
+Children change one builder switch of the parent; bytes are Brotli self-extracting sizes + 7 on both sides (the parent is re-measured
+with the same packer as child `…-self`, when present, or taken from the smallest child that keeps the parent's switches).
+
+| parent | children | incompatible | executed | exact | parent exact | smallest exact child | bytes | switches that lose exactness |
+|---|---|---|---|---|---|---|---|---|
+
+## 6. Deep lines (W4)
+
+| world | parent | depth | seeds | packer | exact | cells | bytes | ms per 10 | step |
+|---|---|---|---|---|---|---|---|---|---|
+| W4-hand-d1 | W0000 | 1 | dev/0-29 | brotli | not run |  |  |  | hand line, level 1: the first complete hand-written entry (v1: pre-marked cycles, eager helpers), kept from git history as lab/history/entry-v1.ts |
+| W4-hand-d2 | W4-hand-d1 | 2 | dev/0-29 | brotli | not run |  |  |  | hand line, level 2: v2 = memo marker for cycles, memo keyed by cell text, definition lines ordered by a packed-size search, micro changes accepted on packed bytes only |
+| W4-hand-d3 | W4-hand-d2 | 3 | dev/0-29 | brotli-fs | not run |  |  |  | hand line, level 3: the stub binds f=require("fs") itself, so the payload drops its first line |
+| W4-hand-d4 | W4-hand-d3 | 4 | dev/0-29 | brotli-fs-tail | not run |  |  |  | hand line, level 4 (counterfactual: a decoder that ignores trailing bytes): the stub does not cut the closing comment mark; true on this Node 22 build, not guaranteed by the zlib documentation, so not carried into ENTRY |
+| W4-hand-val | W4-hand-d3 | 4 | val/0-99 | brotli-fs | not run |  |  |  | hand line, restoration: the level-3 candidate on validation seeds |
+| W4-hand-dense | W4-hand-d3 | 4 | dense/0-99 | brotli-fs | not run |  |  |  | hand line, counterexample search: the level-3 candidate on dense dependencies (static cycle rule matters there) |
+| W4-hand-cross | W4-hand-d3 | 4 | cross/0-99 | brotli-fs | not run |  |  |  | hand line, counterexample search: the level-3 candidate on cross-feature stress formulas |
+| W4-packed-d1 | W0000 | 1 | dev/0-29 | brotli | 300/300 | 1.0000 | 1223 | 24 | smallest self-extracting program that stays exact on the official distribution, from the all-zero world; level 1: cyc=marker chosen among 62 single changes; bytes 1246 -> 1223; official cells 100.00% |
+| W4-packed-d2 | W4-packed-d1 | 2 | dev/0-29 | brotli | 300/300 | 1.0000 | 1218 | 43 | smallest self-extracting program that stays exact on the official distribution, from the all-zero world; level 2: prec15=edge chosen among 61 single changes; bytes 1223 -> 1218; official cells 100.00% |
+| W4-plain-d1 | W0000 | 1 | dev/0-29 | raw | 300/300 | 1.0000 | 2020 | 24 | smallest readable program text (the authorship-safe form) that stays exact on the official distribution; level 1: cyc=marker chosen among 62 single changes; bytes 2063 -> 2020; official cells 100.00% |
+| W4-plain-d2 | W4-plain-d1 | 2 | dev/0-29 | raw | 300/300 | 1.0000 | 2000 | 23 | smallest readable program text (the authorship-safe form) that stays exact on the official distribution; level 2: rng=list chosen among 61 single changes; bytes 2020 -> 2000; official cells 100.00% |
+| W4-plain-d3 | W4-plain-d2 | 3 | dev/0-29 | raw | 300/300 | 1.0000 | 1987 | 98 | smallest readable program text (the authorship-safe form) that stays exact on the official distribution; level 3: memo=off chosen among 60 single changes; bytes 2000 -> 1987; official cells 100.00% |
+| W4-plain-d4 | W4-plain-d3 | 4 | dev/0-29 | raw | 300/300 | 1.0000 | 1981 | 103 | smallest readable program text (the authorship-safe form) that stays exact on the official distribution; level 4: agg=kernel chosen among 56 single changes; bytes 1987 -> 1981; official cells 100.00% |

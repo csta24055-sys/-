@@ -123,6 +123,8 @@ export const CORPORA = {
   cross: { file: './.cache/cross-0-300.jsonl', max: 100, seed_set: 'cross/0-99' },
   dev2: { file: './.cache/dev-100-1000.jsonl', max: 1000, seed_set: 'dev/100-199' },
   val: { file: './.cache/val-0-1000.jsonl', max: 1000, seed_set: 'val/0-99' },
+  dense2: { file: './.cache/dense-0-300.jsonl', skip: 100, max: 100, seed_set: 'dense/100-199' },
+  cross2: { file: './.cache/cross-0-300.jsonl', skip: 100, max: 100, seed_set: 'cross/100-199' },
 };
 
 /** A world spec: levels (15 indices), extra switch overrides, optional corpus/pack overrides. */
@@ -152,7 +154,12 @@ export function realise(spec) {
   let src = null;
   let incompatible = null;
   try {
-    src = build(sw);
+    // a world may be realised by a hand-written file instead of the builder (spec.file, relative to the directory)
+    if (spec.file) {
+      for (const k of Object.keys(sw)) delete sw[k];
+      sw.file = spec.file;
+      src = readFileSync(at('../' + spec.file), 'utf8').replace(/\n+$/, '');
+    } else src = build(sw);
   } catch (e) {
     if (!(e instanceof Unsupported)) throw e;
     incompatible = e.message;
@@ -160,14 +167,14 @@ export function realise(spec) {
   return { sw, conds, ni, corpus, packer, diag, src, incompatible };
 }
 
-const sha = (t) => createHash('sha1').update(t).digest('hex').slice(0, 16);
+export const sha = (t) => createHash('sha1').update(t).digest('hex').slice(0, 16);
 
 // ---------------------------------------------------------------- features of a corpus (for the conditions)
 const BIT = { T: 1, I: 2, L: 4, D: 8, A: 16, C: 32, X: 64, Fr: 128, N: 256 };
 const featureCache = new Map();
 function features(name) {
   if (featureCache.has(name)) return featureCache.get(name);
-  const insts = loadCorpus(at(CORPORA[name].file), CORPORA[name].max);
+  const insts = loadCorpus(at(CORPORA[name].file), (CORPORA[name].skip ?? 0) + CORPORA[name].max).slice(CORPORA[name].skip ?? 0);
   const out = insts.map((inst) => {
     const content = new Map(inst.w.split('\n').filter(Boolean).map((l) => [l.slice(0, l.indexOf('\t')), l.slice(l.indexOf('\t') + 1)]));
     const want = new Map(inst.k);
@@ -228,7 +235,7 @@ const COND = {
 };
 
 // ---------------------------------------------------------------- measurement of one (source, corpus)
-function loadRuns() {
+export function loadRuns() {
   const runs = new Map();
   if (!existsSync(CACHE)) return runs;
   for (const name of readdirSync(CACHE)) {
@@ -243,7 +250,7 @@ function loadRuns() {
 }
 
 /** Run a program over a corpus in groups of ten workbooks (one judge run is ten); a failed group is rerun one by one. */
-function runJob(src, corpusName) {
+export function runJob(src, corpusName) {
   const { insts } = features(corpusName);
   const per = [];
   let ms = 0;
@@ -274,13 +281,13 @@ function runJob(src, corpusName) {
   return { per, ms: Math.round(ms), timeouts, crashes };
 }
 
-function sizes(src, packer) {
+export function sizes(src, packer) {
   const raw = Buffer.byteLength(src);
   if (packer === 'raw') return { bytes: raw + 7, packedOk: true };
   const { insts } = features('dev');
   const sample = insts.slice(0, 20);
   if (packer === 'payload') return { bytes: brotliBest(Buffer.from(src)).length + 7, packedOk: null };
-  const out = packer === 'crush' ? crush(src) : pack(src);
+  const out = packer === 'crush' ? crush(src) : pack(src, { fs: packer.startsWith('brotli-fs'), tail: packer.endsWith('-tail') });
   const run = runEntry(out, sample, 20000);
   const plain = runEntry(src, sample, 20000);
   const same = sample.every((_, n) => run.outputs.get(run.ids[n]) === plain.outputs.get(plain.ids[n]));
@@ -320,7 +327,7 @@ function jobsOf(worlds) {
 
 const short = (v) => (v === null || v === undefined ? '-' : v.startsWith('#') ? v : v.startsWith('"') ? 's' : v === 'TRUE' || v === 'FALSE' ? 'b' : 'n');
 
-function scoreWorld(r, run) {
+export function scoreWorld(r, run) {
   const { feats } = features(r.corpus);
   const filters = r.conds.filter((c) => COND[c]).map((c) => COND[c]);
   const onecode = r.conds.includes('onecode');
@@ -355,6 +362,28 @@ function scoreWorld(r, run) {
   });
   const top = [...kinds].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, c]) => `${k}:${c}`).join(' ');
   return { wb, wbOk, cells, cellsOk, top };
+}
+
+/** Measure one spec now (cache first; new results are appended to the cache). Returns null fields when not buildable. */
+let directRuns = null;
+export function measureSpec(spec) {
+  if (directRuns === null) directRuns = loadRuns();
+  const r = realise(spec);
+  if (r.src === null) return { r, validity: 'INCOMPATIBLE' };
+  mkdirSync(CACHE, { recursive: true });
+  const get = (job, make) => {
+    if (!directRuns.has(job)) {
+      const rec = { job, ...make() };
+      appendFileSync(new URL(`direct-${process.pid}.jsonl`, CACHE), JSON.stringify(rec) + '\n');
+      directRuns.set(job, rec);
+    }
+    return directRuns.get(job);
+  };
+  const h = sha(r.src);
+  const run = get(`run:${h}:${r.corpus}`, () => runJob(r.src, r.corpus));
+  const size = get(`size:${h}:${r.packer}`, () => sizes(r.src, r.packer));
+  const s = scoreWorld(r, run);
+  return { r, validity: r.ni.length ? 'PARTIAL_NOT_IMPLEMENTED' : 'FULL', ...s, exact: s.wb > 0 && s.wbOk === s.wb, bytes: size.bytes, raw: Buffer.byteLength(r.src) + 7, ms: run.ms, packedOk: size.packedOk };
 }
 
 const csv = (v) => {
