@@ -1,0 +1,27 @@
+{
+ "task_id": "ITOCHU-general-W1B",
+ "namespace": "ITOCHU-G2",
+ "extra_namespaces": [],
+ "company_id": "ITOCHU",
+ "layer": "general",
+ "role": "gap_filler",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/addendum.md",
+   "dest": "companies/ITOCHU/general/collection_addendum_W1B.md",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "約20年前(2005年3月期)単独の有報・EDINET DOCID未取得",
+  "設備投資額の内訳(財務諸表注記)未読",
+  "JFTC排除措置命令(2018)・NTT東作業服等はJFTC403/日経本文未取得",
+  "社史本文・歴代社長経歴・中堅ベテラン実務データ・証券コード未確認",
+  "統合レポート図表の年度対応は未再確認"
+ ]
+}

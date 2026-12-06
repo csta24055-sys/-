@@ -59,3 +59,9 @@
 - 対象（第3バッチ TOBU_REAL_ESTATE-E/G、第4バッチ OBAYASHI-G/TAKENAKA-G を追加）：MISI-E, KANEMATSU-E, EXEO-G, TAISEI-G, SUMITOMO_CORP-E, KEPCO-E, ITOCHU-G, MEC-E, MJD-E, TAKENAKA-E, MARUBENI-G, SUMITOMO_CORP-G。W5 の限定補充（THIN）は W1B 対象外の薄い単位（CHUBU-G, KANEMATSU-G, SOJITZ-G, SANKI-E, TOYOTA_TSUSHO-E）に限定。
 - W2 の順序：W1B 対象が属するクラスタ層（TRS-E, TRG-E, EIC-G, GCN-G, RED-E）は W1B マージ後に起動。既に起動済みの W2（PWR-E, TRG-G）が参照できなかった補充証拠は W4 横断検証と W5 の起点再検証で扱う。
 - 層独立性の露出（正本台帳の全文grepで他層の表題行が表示された3件）は audit/issues.csv W1-IND-01〜03 に記録。以後は層別証拠パックで正本の全文grepを不要化。
+
+## 5c. 資源見通しの再推計（W1完了時点、2026-12-06）
+- 実測（cost_weighted、`control/usage_proxy.csv`）：W0 0.7M／W1 42.7M（48体）／W1B 4.9M（進行中10体分）／W2 15.1M（進行中10体分、Opus/high は1体あたり約1.5M）。累計 63.4M。
+- 見通し：W2 残り約 13M、W1B 残り約 5M、W4 約 6M、W5–W6 約 38M（48体×約0.8M、証拠パック利用で呼出し数を抑制）、W7 約 34M（監査12体・統合2体・統合監査2体・修正）。合計 ≈ 160M。§5a の 110M は W1 比率（35%）を仮定した推計で、Opus 工程の単価を過小に見ていたため超過する。
+- 判断：週次パーセントポイントとの対応は観測不能であり、110M 自体が仮置きであるため、研究を途中停止して契約（正式報告書50本、独立監査、統合）を欠くよりも、効率化を徹底したうえで完遂を優先する。W7 には約 34M（全体の約21%）を確保し、W5 の超過分は W5 内の呼出し数削減で吸収する。新たな停止条件：累計 cost_weighted が 175M に達した時点で新規起動を止め、checkpoint を保存する（W7 の完了に必要な分を除く）。
+- 利用者への報告：実際の週次利用率は利用者側の画面でのみ確認可能であり、最終報告で本推計と不確実性を明示する。
