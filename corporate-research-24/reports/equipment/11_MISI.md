@@ -548,3 +548,100 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
 11. 利益の長期推移は、本研究（設備層）では7時点（2010・2014・2017・2020・2023・2024・2025年度）しか取得していない。
 
 独立監査：W7で別担当（AUDIT-equipment-B1-W7）が実施し、判定は needs_fix（major 1件、minor 6件。audit/reviews/equipment_MISI.md）。本版はその指摘に対応した修正版で（MISI-equipment-W7FIX、修正記録は audit/findings/equipment_MISI_fixlog.md）、再検証を待つ。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 164 件、解決された資料 36 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-MISI-E2-001 | 会社概要・役員・組織｜伊藤忠丸紅鉄鋼 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/organization/ | full |  |
+| S-MISI-E2-008 | 国税庁法人番号公表サイト 伊藤忠丸紅鉄鋼株式会社の情報 | 国税庁 |  | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001075892 | full |  |
+| S-MISI-E2-009 | gBizINFO 伊藤忠丸紅鉄鋼株式会社（法人番号7010001075892） | 経済産業省 |  | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=7010001075892 | partial |  |
+| S-MISI-G-008 | 2026年度 第2四半期決算報告資料 | 伊藤忠丸紅鉄鋼株式会社 | 2026-11-04 | https://www.benichu.com/wp/images/news/20261104.pdf | full |  |
+| S-MISI-G-017 | 伊藤忠丸紅鉄鋼 グループ採用 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/recruit/group/ | partial |  |
+| S-MISI-E-001 | 伊藤忠商事 統合レポート2025（2024年度・2025年3月期） | 伊藤忠商事株式会社 | 2025 | https://www.itochu.co.jp/ja/files/ar2025J.pdf | partial |  |
+| S-MISI-E-002 | 丸紅 統合報告書2026（全頁版） | 丸紅株式会社 | 2026 | https://www.marubeni.com/jp/ir/reports/integrated_report/pdf/2026_jp_all.pdf | partial |  |
+| S-MARUBENI-E-001 | EDINET 有価証券報告書 第101期（2024年4月〜2025年3月）丸紅株式会社 | 丸紅株式会社（EDINET提出） | 2025-06-17 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYGC.pdf | partial |  |
+| S-ITOCHU-E-002 | 伊藤忠商事 有価証券報告書 第102期 | 伊藤忠商事株式会社 | 2026-06-12 | https://www.itochu.co.jp/ja/files/security_102.pdf | partial |  |
+| S-MISI-E2-010 | EDINETルックアップ E06249 伊藤忠丸紅鉄鋼（EDINET提出者情報の第三者転載） | houjin-lookup（第三者） |  | https://edinet.houjin-lookup.info/code/E06249 | partial |  |
+| S-MISI-E2-007 | 2025年度決算（決算報告資料・非監査・IFRS） | 伊藤忠丸紅鉄鋼株式会社 | 2026-05-01 | https://www.benichu.com/wp/images/news/20260501-rev.pdf | full |  |
+| S-MISI-G-001 | 伊藤忠丸紅鉄鋼 会社概要・役員・組織・沿革 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/corporate/organization/ | full |  |
+| S-MISI-ER-001 | 京葉銀行、伊藤忠丸紅鉄鋼、NTTドコモビジネスが脱炭素化支援サービス「αBANK GX ソリューション」の提供を開始（3社共同発表） | 京葉銀行/伊藤忠丸紅鉄鋼/NTTドコモビジネス | 2026-01-15 | https://www.benichu.com/wp/images/news/260115-1.pdf | full |  |
+| S-MISI-E2-004 | 伊藤忠丸紅鉄鋼 サステナビリティレポート2026（2-260930_itochumarubeni_report_jp.pdf） | 伊藤忠丸紅鉄鋼株式会社 | 2026 | https://www.benichu.com/wp/images/2026/10/2-260930_itochumarubeni_report_jp.pdf | full |  |
+| S-MISI-EF-001 | 伊藤忠丸紅鉄鋼 採用サイト 制度・環境（人材育成方針・OJT・ローテーション・研修体系） | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.misi-recruit.com/career/training.html | full | S-MISI-G-013 |
+| S-MISI-E2-003 | 環境｜伊藤忠丸紅鉄鋼（2025年度GHG排出量） | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/csr/environment/ | full |  |
+| S-MISI-E-003 | gBizINFO 法人検索（伊藤忠丸紅鉄鋼） | 経済産業省 gBizINFO |  | https://info.gbiz.go.jp/hojin/Search | not_retrieved | S-TEPCO-E-024 |
+| S-MISI-E2-006 | 低炭素鉄鋼製品の開発・販売支援サービスを通じた非化石電力鋼材の販売開始（東京ガス・伊藤忠丸紅鉄鋼・ウインファースト共同発表） | 東京ガス/伊藤忠丸紅鉄鋼/ウインファースト | 2026-06-11 | https://www.benichu.com/wp/images/news/260611.pdf | full |  |
+| S-MISI-E2-005 | 事業内容｜伊藤忠丸紅鉄鋼 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/business/ | full | S-MISI-G-004 |
+| S-MISI-E2-002 | サステナビリティ｜伊藤忠丸紅鉄鋼 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/csr/ | full |  |
+| S-MISI-ER-006 | 東京ガス・伊藤忠丸紅鉄鋼が低炭素鉄鋼製品の開発・販売支援サービスを開始（2025年12月9日、12日訂正） | 東京ガス株式会社/伊藤忠丸紅鉄鋼/ウインファースト | 2025-12-09 | https://www.tokyo-gas.co.jp/news/press/20251209-01.html | full |  |
+| S-MISI-ER-004 | ニュース｜プレスリリース一覧（伊藤忠丸紅鉄鋼、2026年掲載分） | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/news/release/ | partial |  |
+| S-MISI-ER-002 | 大日鋼業株式会社の株式譲受について（伊藤忠丸紅鉄鋼ニュースリリース） | 伊藤忠丸紅鉄鋼株式会社 | 2026-11-24 | https://www.benichu.com/wp/images/news/261124.pdf | full |  |
+| S-MISI-ER-003 | 当社10月1日付組織改編及び人事異動（伊藤忠丸紅鉄鋼ニュースリリース） | 伊藤忠丸紅鉄鋼株式会社 | 2026-09-29 | https://www.benichu.com/wp/images/news/260929-2.pdf | full |  |
+| S-MISI-E2-011 | CiNii Research OpenSearch 検索『伊藤忠丸紅鉄鋼』 | 国立情報学研究所 |  | https://cir.nii.ac.jp/opensearch/all?q=%E4%BC%8A%E8%97%A4%E5%BF%A0%E4%B8%B8%E7%B4%85%E9%89%84%E9%8B%BC&format=json | metadata_only | S-MISI-G-018 |
+| S-MISI-E2-012 | 国会会議録検索API 検索『伊藤忠丸紅鉄鋼』 | 国立国会図書館 |  | https://kokkai.ndl.go.jp/api/speech?any=%E4%BC%8A%E8%97%A4%E5%BF%A0%E4%B8%B8%E7%B4%85%E9%89%84%E9%8B%BC&maximumRecords=5&recordPacking=json | metadata_only |  |
+| S-XE-001 | J-STAGE WebAPI 論文検索（service=3）所属・全文語による件数照会（2015〜2025年発行） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial |  |
+| S-MISI-ER-005 | 脱炭素社会に向けて加速する制度改革。伊藤忠丸紅鉄鋼、ネクストフィールドと語る建設業界の変革と未来（OPEN HUB JOURNAL） | NTTドコモビジネス株式会社 | 2026-10-09 | https://openhub.ntt.com/journal/16916.html | full |  |
+| S-KANEMATSU-E2-002 | 兼松 ESGデータ（環境・社会・ガバナンス） | 兼松株式会社 | 2026-08 | https://www.kanematsu.co.jp/sustainability/esg-data | partial |  |
+| S-MISI-ER-007 | 伊藤忠丸紅鉄鋼 採用サイト（トップ・ニュース） | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.misi-recruit.com/ | partial |  |
+| S-MISI-EF-002 | 伊藤忠丸紅鉄鋼 採用サイト 募集要項・採用フロー | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.misi-recruit.com/recruit/requirements.html | full | S-MISI-G-014 |
+| S-MISI-EF-003 | 伊藤忠丸紅鉄鋼 採用サイト CAREER（人を知る・People×Business 一覧） | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.misi-recruit.com/career/index.html | partial |  |
+| S-MISI-EF-004 | 伊藤忠丸紅鉄鋼 採用サイト WORK STYLE（BPグループ社員の一週間） | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.misi-recruit.com/career/workstyle_bp.html | partial |  |
+| S-TRS-E-007 | FRED: Producer Price Index by Commodity: Metals and Metal Products: Steel Mill Products (WPU1017) | U.S. Bureau of Labor Statistics via Federal Reserve Bank of St. Louis | 2026-11（最新値2026-10） | https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU1017 | full |  |
+| S-TRS-E-008 | 日本銀行 時系列統計データ検索サイトAPI 企業物価指数（2020年基準）国内企業物価指数 類別・鉄鋼（PRCG20_2200920001） | 日本銀行 | 2026-11-12最終更新 | https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&code=PRCG20_2200920001&startDate=200901&endDate=202610 | full |  |
+| S-TRS-E-009 | FRED: Japanese Yen to U.S. Dollar Spot Exchange Rate, monthly (EXJPUS) | Board of Governors of the Federal Reserve System via FRED | 2026-12（最新値2026-11） | https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXJPUS | full | S-PWR-G-009 |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-MISI-ER-001 | validations | contradicts | 反例K-TRS-E-007は再確認でも成立する。素材は躯体用鋼材に加え一般配管用鋼管・銅合金管・電磁鋼板・設備向け表面処理鋼板に及び（C-TRS-E-020）、低炭素鋼材は2025年12月の開発・販売支援サービス開始（… |
+| H-MISI-ER-01 | hypotheses | registered | 伊藤忠丸紅鉄鋼の設備・環境工学への接続は、空調・熱源・衛生設備の設計・施工・運転事業ではなく、(a)鋼材・管材・電磁鋼板等の素材供給と建築向け鋼管の在庫・加工機能を通じた建築物（躯体、設備配管、設備機器素材）の上流炭素、(b)低炭素鋼材の市… |
+| K-TRS-E-007 | counterexamples | revalidated | MISIは一般配管用鋼管・銅合金管・電磁鋼板・電機/住宅設備向け表面処理鋼板を扱い、低炭素鋼材ECOBOの販売とWLC制度化アライアンス計画を実働させ、自社加工拠点で太陽光導入等の設備判断を行う。『躯体エンベディドカーボンの潜在リンクに限ら… |
+| V-TRS-E-009 | validations | mixed | 予測1（低炭素化・EPDに言及するなら潜在リンクが強まる）は成立：ECOBO、WLC制度化アライアンス計画、MIeCO2によるCFP/EPD支援。予測2（建築設備事業の開示なし）も成立し、反証条件（空調・熱供給・設備工事の事業・子会社）は不… |
+| H-TRS-E-010 | hypotheses | registered | 【クラスタ・等価構造】専門・中堅商社の設備・環境工学への直接関与は、熱・空気を扱う物理設備の設計施工（導体）ではなく、測定・算定・認証・資金化（省エネ診断、MRV、CFP/EPD、補助金・クレジット申請）の『情報と資金の仲介』として現れ、価… |
+| V-MISI-ER-009 | validations | supports | MISIの新規サービスは、低炭素鉄鋼製品の開発・販売支援（CFP算定・第三者検証支援・非化石電力等の調達、C-MISI-ER-005）、ECOBO（電力属性・クレジット・上流範囲の区分、C-MISI-ER-012）、αBANK GX（見える… |
+| V-MISI-ER-008 | validations | supports | 予測1（設備系職種は採用・組織資料に現れない）は本体について成立：新卒はBP／APの2区分（C-MISI-ER-009）。予測2（環境機能の業務は算定・開示・低炭素製品支援）も概ね成立：MIeCO2は算定・可視化・CFP・情報開示が中心で、… |
+| V-MISI-ER-006 | validations | mixed | 予測1（管工事・熱供給・ビル設備管理を主業とする会社なし）は国内グループ一覧で成立（C-MISI-ER-008）。反証条件（空調・衛生設備工事、DHC、ESCO）も不成立。予測2（ECOBO追加採用とWLCアライアンス設立、期限2027年）… |
+| H-MISI-E-01 | hypotheses | candidate | MISIの設備・環境への接続は直接の設備事業ではなく、鋼材調達を通じた建築躯体エンベディドカーボンの上流という潜在リンクに限られる。 |
+| H-TRS-E-005 | hypotheses | registered | 伊藤忠丸紅鉄鋼の設備・環境工学への接続は、設備の設計・施工・運転事業ではなく、(a)鋼材・管材・電磁鋼板等の素材供給を通じた建築物（躯体に加え設備配管・設備機器素材）の上流炭素、(b)低炭素鋼材の市場形成（非化石電力鋼材ECOBO、WLC制… |
+| V-VAL-E-001 | validations | inconclusive | 予測1〜4はいずれも2027年3月末〜2028年3月末の事象（グループ会社構成、ECOBO追加案件とアライアンス、2027年度サステナビリティ報告）に依存し、窓は未到来。作成者未使用の既公表データで代替検定できる予測はない。 |
+| V-TRS-E-010 | validations | mixed | 兼松も空調・熱供給の設備事業はなく、鋼板・条鋼・鋼管と木材加工（非住宅木造支援）を通じた建築素材の上流接続があり、FY2025からカテゴリー1をグループ全体で算定する点で部分的に成立。ただし兼松にはJCM冷凍設備・省エネ診断という非施工型の… |
+| H-MISI-E-02 | hypotheses | candidate | MISIの収益は市況と需要の変動に連動し、設備投資・環境投資の意思決定よりも在庫・マージン管理が支配的である。 |
+| H-TRS-E-006 | hypotheses | registered | 伊藤忠丸紅鉄鋼の利益水準は、ドル建て鋼材価格（特に北米建材に関わる米国鋼材価格）の前年度水準と円ドル相場の積に連動し、低炭素・設備関連の取組み（オンサイト太陽光、低炭素鋼材）は現時点で利益変動の説明要因にならない。 |
+| V-TRS-E-011 | validations | mixed | 予測1（鋼材価格指数と同符号、遅れ0〜1年）は事前規則上『支持』：米国鋼材PPI遅れ1年 r=0.964、符号一致5/6、FY2023除外でもr=0.981。日本鉄鋼CGPIは r=0.89だが符号一致3/6でFY2010〜2020の変動（… |
+| V-TRS-E-012 | validations | inconclusive | 兼松の鉄鋼・素材・プラント収益はFY2024で連結の約19%（198,408/1,050,936百万円）にとどまり、FY2021〜FY2025の親会社帰属利益は15,986→32,523百万円と鋼材価格が横ばい〜低下したFY2024〜202… |
+| V-MISI-ER-007 | validations | inconclusive | 予測1（FY2026親会社帰属利益>40,433百万円）は通期未到来で判定できない。上期は321億円（前年同期276億円）で、前年下期並みなら通期は約449億円と予測方向だが、下期は未確定（C-MISI-ER-011）。予測2（低炭素製品・… |
+| H-MISI-E-03 | hypotheses | candidate | MISI固有の設備・環境専門人材や組織は公開資料に現れず、技術判断は親会社または顧客・メーカー側に所在する。 |
+| H-TRS-E-007 | hypotheses | registered | 伊藤忠丸紅鉄鋼の環境専門機能は親会社任せではなく自社内（取締役直下サステナビリティ推進室、横断タスクフォース、インキュベーション室、MIeCO2によるCFP/EPD支援）に組織化された『炭素会計・算定支援』型であり、建築設備（空調・熱源）の… |
+| V-TRS-E-013 | validations | contradicts | 予測2『環境関連は親会社のカンパニー・サステナ部門が主導』は反証：MISIは取締役直下のサステナビリティ推進室（2024年4月）、横断タスクフォース、インキュベーション室を自社に置き、自社のScope1〜3をLRQAの限定的保証付きで開示、… |
+| V-MISI-ER-002 | validations | contradicts | 反例は再確認でも成立する。インキュベーション室所属のMIeCO2プロジェクトリーダーが建設業界向け事業を統括し（C-MISI-ER-006）、MISIは京葉銀行・NTTドコモビジネスとの3社サービスで「脱炭素推進の知見」を担う当事者として名… |
+| V-MISI-ER-003 | validations | mixed | K-TRS-E-009は『商社に設備系専門組織が現れない』という一般化への反例であり、MISI固有の陳述への直接反証ではない。MISIで同種機能を探すと、空調・衛生設備工事、省エネ診断機関、熱供給、建築士事務所に当たる会社は国内グループ一覧… |
+| K-TRS-E-008 | counterexamples | revalidated | MISIは取締役直下のサステナビリティ推進室、横断タスクフォース、インキュベーション室を自社に置き、保証付きScope1〜3開示とMIeCO2によるCFP/EPD支援を行う。『環境関連は親会社主導で固有組織は現れない』の反例。 |
+| K-TRS-E-009 | counterexamples | revalidated | 同クラスタの兼松では、省エネ診断機関（兼松ペトロ低炭素化推進室）、JCM冷凍設備方法論の提案、一級建築士事務所登録子会社など、設備・建築系の技術機能がグループ内に公開資料で現れる。商社に設備系専門組織が現れないという一般化への反例。 |
+| H-TRS-E-008 | hypotheses | registered | 【クラスタ】専門・中堅商社では、自社Scope1+2は取扱物のScope3の1%未満であり、本社の空調熱源はビル所有者側（テナントとして購入電力またはScope3カテゴリー8で計上）にあるため、設備・環境工学上の主要な接続は建築設備の運転で… |
+| H-MISI-ER-03 | hypotheses | registered | 【適用範囲限定】連結に大型燃焼資産（発電所・製鉄・化学プラント等）を持たない鉄鋼・専門商社である伊藤忠丸紅鉄鋼では、自社Scope1+2は取扱物のScope3の1%未満で、本社の空調熱源はビル所有者側（テナント）にあり、設備・環境工学上の主… |
+| V-VAL-E-003 | validations | inconclusive | FY2025はScope1+2 58,565tに対しScope3カテゴリ計約5,568万tで約0.105%（1%未満、作成者使用データと同一期間のため検定ではなく整合確認）。予測1・3は今後の年度、予測2は本社の賃借継続で、窓は未到来。 |
+| H-KANEMATSU-ER-002 | hypotheses | registered | 【クラスタ・適用範囲限定】連結に大型燃焼資産（発電所・資源権益等）を持たない商社では、自社Scope1+2は取扱物のScope3（カテゴリー1を算定する場合）の1%未満で、本社の空調熱源はビル所有者側（テナントとして購入電力またはScope… |
+| V-XE-015 | validations | mixed | 双日1.3%、丸紅1.3%、伊藤忠1.1%、豊田通商0.8%は2%未満だが、住友商事はFY2025で6.6%と反証条件（5%以上）を満たす。仮説が予告したとおり、連結に大型燃焼資産を持つ商社は固有モデルとなる。 |
+| V-MISI-ER-005 | validations | mixed | 住友商事（6.6%）の反例は大型燃焼資産を連結する商社に限られ、MISIのScope1+2/Scope3は0.105%（C-TRS-E-023）、Scope1は約2.2万t（C-MISI-E2-004）で大型燃焼資産を持たない。本社は旧本社… |
+| K-XE-009 | counterexamples | revalidated | カテゴリ1を算定する総合商社でScope1+2/Scope3=6.6%となり反証条件（5%以上）が成立。仮説の適用範囲を「連結に大型燃焼資産を持たない商社」に限定する必要。 |
+| H-TRS-E-009 | hypotheses | registered | 【クラスタ】商社の気候目標の型は所有・統治構造に従う：独立上場の専門商社（兼松）は上限キャップ＋削減貢献量型（SBT不採用）、総合商社2社の折半出資会社（MISI）は親会社方針と整合する基準年比削減率型（1.5℃整合を明言）を採る。 |
+| H-MISI-ER-02 | hypotheses | registered | 伊藤忠丸紅鉄鋼の気候目標の型（2020年度比50%削減、1.5℃整合、範囲変動時の基準年再算定）は、総合商社2社の折半出資という所有・統治構造ではなく、(1)業種横断で標準化した基準年比削減率型の様式と、(2)自社排出の約6割がScope2… |
+| H-VAL-E-005 | hypotheses | registered | 【専門商社クラスタ・分岐統合】兼松（上限キャップ＋削減貢献量型）と伊藤忠丸紅鉄鋼（基準年比削減率型）の気候目標の型の違いは、排出構造では説明できない。両社とも大型燃焼資産を連結せず、Scope1+2/Scope3は1%未満、Scope2比率… |
+| V-VAL-E-002 | validations | mixed | FY2025のScope2比率はMISI 0.628（36,768/58,565t）、兼松0.674（18,151/26,917t）でほぼ同じ。両社とも大型燃焼資産を連結せず、Scope1+2/Scope3はMISI約0.105%（Scop… |
+| V-XE-016 | validations | contradicts | 独立系上場（高砂・鹿島・大林組・清水）・電力系持分法会社（関電工は2020年度比）・独立系通信工事（エクシオ）・非上場独立（竹中）のいずれも基準年比削減率型を採り、上限キャップ＋削減貢献量型は兼松のみ。所有・統治構造の違いは目標型の違いを生… |
+| V-MISI-ER-004 | validations | contradicts | MISIの2020年度比50%削減・1.5℃整合という型（C-TRS-E-017）は、他クラスタの独立系上場・非上場独立企業も一様に採る基準年比削減率型（C-XE-016）と同じで、『総合商社2社の折半出資だから削減率型』という所有構造の機… |
+| K-XE-008 | counterexamples | revalidated | 独立系上場・非上場独立のいずれも基準年比削減率型で、上限キャップ＋削減貢献量型は兼松のみ。目標型が所有・統治構造に従うという機構は業種横断で支持されない。 |
+| V-XE-017 | validations | mixed | 総合商社は省エネサービス事業会社（双日：のれん12,513百万円）、DC運営会社（さくらインターネット、2011〜2017）、設計施工会社（伊藤忠：中設エンジ50%）を持ち、物理的な設計・施工・運転を子会社・持分会社で担う。仲介モデルは専門… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-MISI-ER-010 | validations | supports | MISIは本体が設計・施工・運転を担わず（流通・加工・算定支援）、RUN-XE-02で本体名義の空調論文は0件（C-XE-015）、別索引のCiNii検索でもSHASE/AIJ等の技術論文は一致しなかった（C-MISI-E2-017、索引メ… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-MISI-ER-011 | validations | inconclusive | 予測1（年5%超のScope1+2変化には資産イベント・定義変更・調達属性変更が同年度に開示される）は、MISIの観測年（FY2024→FY2025）が+2.7%で5%未満のため適用できない（C-MISI-ER-010）。内訳ではScope… |
+| X-TRS-E-003 | transfers | refuted | MISIは削減貢献量指標を用いず、削減率目標と製品炭素（ECOBO・CFP/EPD）で環境価値を定義。共通点は設備効率改善が中心でないことのみ。 |
+| V-TRS-E-006 | validations | contradicts | MISIのサステナビリティレポート2026（p.10〜12）には削減貢献量の指標・目標は確認できず、環境価値は基準年比削減率目標と低炭素鋼材（ECOBO）・CFP/EPD支援という製品炭素の可視化で定義される。『削減貢献量を排出量の数十倍と… |
+| X-TRS-E-004 | transfers | refuted | MISIは鋼材のカテゴリー1・10を取扱数量ベースで算定・保証。原仮説自体も兼松で棄却（V-TRS-E-007）。 |
+| V-TRS-E-008 | validations | contradicts | MISIは取扱数量ベースでScope3カテゴリー1（47,054,616t）とカテゴリー10（鋼材種別の一次加工原単位、7,240,811t）を算定・限定的保証まで受けており、鋼材埋込炭素は可視化されている。商社では資材埋込炭素が不可視とい… |
+
+<!-- AUTO-SOURCES-END -->
