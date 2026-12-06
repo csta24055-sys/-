@@ -11,3 +11,4 @@
 | C-KANDENKO-G-015 | 東電向け売上比率低下の解釈：FY2021以降の収益認識基準（東電PG支給材の純額表示）による会計要因約5.2ptを含む | C-KANDENKO-GR-006 | XFER-general-EIC-W2 / KANDENKO-general-W5 |
 | M-CHUBU-G-038 | 配当性向61.1%は提出会社（単体）の値で、scope『連結』は誤り（連結配当性向23.2%） | （訂正記録なし：本一覧で訂正） | AUDIT-general-B1-W7 (AUD-GEN-CHUBU-01) |
 | companies/ITOCHU/identity.json | 伊藤忠丸紅鉄鋼を子会社としていたが、有報では持分法適用関連会社／ジョイント・ベンチャー（identity_corrections.json で訂正済み） | C-ITOCHU-G2-012 | ITOCHU-general-W5 |
+| C-TAKENAKA-G2-018 | 事業等のリスク項目数を12としているが原典は14項目 | C-TAKENAKA-GR-009 | TAKENAKA-general-W5 |

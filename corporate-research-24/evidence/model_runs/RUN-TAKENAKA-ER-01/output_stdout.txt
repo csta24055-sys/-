@@ -1,0 +1,47 @@
+== 1. Scope1+2 basis check (group) ==
+2019 S1+loc= 149461.0 S1+mkt= None reported= 149461.0
+2020 S1+loc= 153097.0 S1+mkt= None reported= 153097.0
+2021 S1+loc= 139944.0 S1+mkt= None reported= 139944.0
+2022 S1+loc= 144207.0 S1+mkt= None reported= 144207.0
+2023 S1+loc= 212742.0 S1+mkt= None reported= 212742.0
+2024 S1+loc= 142130.0 S1+mkt= None reported= 142130.0
+2025 S1+loc= 122781.0 S1+mkt= 102485.0 reported= 102485.0
+2025 location-basis total 122781.0 vs2019 -17.9% ; reported basis -31.4%
+== 2. YoY >5% changes and co-moving drivers ==
+2020 scope12 yoy 2.4% scope1 yoy 4.6% diesel yoy 3.8% area yoy -29.0%
+2021 scope12 yoy -8.6% scope1 yoy -8.2% diesel yoy -11.1% area yoy 17.7%
+2022 scope12 yoy 3.0% scope1 yoy 10.9% diesel yoy 25.0% area yoy 17.6%
+2023 scope12 yoy 47.5% scope1 yoy 54.1% diesel yoy 43.3% area yoy -9.2%
+2024 scope12 yoy -33.2% scope1 yoy -43.3% diesel yoy -51.2% area yoy -14.7%
+2025 scope12 yoy -27.9% scope1 yoy -20.4% diesel yoy -38.1% area yoy -20.0%
+2024->2025 change -39645.0 of which basis switch -20296.0 share 51% scope1 part -19176.0
+corr(group scope1, single diesel) = 0.97
+corr(group scope1, single floor area) = 0.44
+2019 construction CO2 per area kg/m2 = 31.1 site green power share of construction electricity = 0%
+2020 construction CO2 per area kg/m2 = 45.7 site green power share of construction electricity = 1%
+2021 construction CO2 per area kg/m2 = 33.4 site green power share of construction electricity = 4%
+2022 construction CO2 per area kg/m2 = 32.3 site green power share of construction electricity = 29%
+2023 construction CO2 per area kg/m2 = 49.1 site green power share of construction electricity = 42%
+2024 construction CO2 per area kg/m2 = 33.4 site green power share of construction electricity = 62%
+2025 construction CO2 per area kg/m2 = 27.8 site green power share of construction electricity = 64%
+== 3. H-GCN-E-04 bounds (adjusted ratio 2025/2019 from C-GCN-E-002) ==
+adjusted ratio 0.394 (decline 60.6%)
+factor ratio needed so remaining decline <40%: < 0.657 (factor fall > 34.3%)
+combined factor*mix ratio needed so remaining decline <20%: < 0.493 (fall > 50.7%)
+if factor fell as electricity sector FY2022->FY2023 (0.437->0.421): remaining decline 59.1%
+if factor fell 28.7% (sector 2013->2023 contribution): remaining decline 44.7%
+== 4. 2025 cohort counts (yoy) ==
+zeb_planned 2024->2025 -32%
+casbee_s_count 2024->2025 -60%
+casbee_sa_count 2024->2025 -22%
+env_cert_projects 2024->2025 -39%
+opco2_delivered_t 2024->2025 -47%
+== 5. R&D vs sales in crisis period 2008-2013 ==
+2008 rd 7200.0 sales 1297836.0 rd/sales 0.55%
+2009 rd 7500.0 sales 1175915.0 rd/sales 0.64%
+2010 rd 7300.0 sales 1055498.0 rd/sales 0.69%
+2011 rd 7100.0 sales 976612.0 rd/sales 0.73%
+2012 rd 6400.0 sales 998381.0 rd/sales 0.64%
+2013 rd 5500.0 sales 1020956.0 rd/sales 0.54%
+2008->2013 rd -23.6%, sales -21.3%
+corr(rd growth, sales growth) 2009-2013 = -0.90
