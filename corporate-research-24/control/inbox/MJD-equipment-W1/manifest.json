@@ -1,0 +1,32 @@
+{
+ "task_id": "MJD-equipment-W1",
+ "namespace": "MJD-E",
+ "extra_namespaces": [],
+ "company_id": "MJD",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "MJD-equipment-hvac_air",
+  "MJD-equipment-thermal",
+  "MJD-equipment-energy",
+  "MJD-equipment-wlc",
+  "MJD-equipment-connections",
+  "MJD-equipment-people_roles",
+  "MJD-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearch枠が上限に達し検索エンジン経由の探索不可（学会誌・特許・親会社開示・ニュース未検索）",
+  "親会社三菱地所の開示における当社の位置付けは未取得",
+  "売上高総額・損益計算書は決算公告に含まれず未確認（親会社向け比率算出不可）",
+  "法人番号・『非上場』明示資料は未取得",
+  "組織図PDFは画像レイアウトのためグループ帰属は部分確認",
+  "みなとみらいDHCのCOP数値は図中のみで未取得",
+  "空気清浄度（電気集塵・クリーンルーム等）に関する自社実績は未確認（不在の証明ではない）",
+  "/projects/・R&D Worksページ・インタビューページ後半は未読"
+ ]
+}

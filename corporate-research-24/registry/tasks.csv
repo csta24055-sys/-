@@ -314,12 +314,12 @@ MJD-general-external,MJD,general,external,reviewed,MJD-ID,companies/MJD/general/
 MJD-general-technology,MJD,general,technology,reviewed,MJD-ID,companies/MJD/general/areas/technology.md,merged:MJD-general-W1
 MJD-general-supplement,MJD,general,supplement,reviewed,MJD-ID,companies/MJD/general/areas/supplement.md,merged:MJD-general-W1
 MJD-general-report,MJD,general,report,planned,MJD-general-history;MJD-general-market;MJD-general-finance;MJD-general-leaders;MJD-general-governance;MJD-general-business;MJD-general-young;MJD-general-mid;MJD-general-senior;MJD-general-employment;MJD-general-culture;MJD-general-external;MJD-general-technology;MJD-general-supplement;MJD-general-model,reports/general/14_MJD.md,
-MJD-equipment-hvac_air,MJD,equipment,hvac_air,planned,MJD-ID,companies/MJD/equipment/areas/hvac_air.md,
-MJD-equipment-thermal,MJD,equipment,thermal,planned,MJD-ID,companies/MJD/equipment/areas/thermal.md,
-MJD-equipment-energy,MJD,equipment,energy,planned,MJD-ID,companies/MJD/equipment/areas/energy.md,
-MJD-equipment-wlc,MJD,equipment,wlc,planned,MJD-ID,companies/MJD/equipment/areas/wlc.md,
-MJD-equipment-connections,MJD,equipment,connections,planned,MJD-ID,companies/MJD/equipment/areas/connections.md,
-MJD-equipment-people_roles,MJD,equipment,people_roles,planned,MJD-ID,companies/MJD/equipment/areas/people_roles.md,
+MJD-equipment-hvac_air,MJD,equipment,hvac_air,reviewed,MJD-ID,companies/MJD/equipment/areas/hvac_air.md,merged:MJD-equipment-W1
+MJD-equipment-thermal,MJD,equipment,thermal,reviewed,MJD-ID,companies/MJD/equipment/areas/thermal.md,merged:MJD-equipment-W1
+MJD-equipment-energy,MJD,equipment,energy,reviewed,MJD-ID,companies/MJD/equipment/areas/energy.md,merged:MJD-equipment-W1
+MJD-equipment-wlc,MJD,equipment,wlc,reviewed,MJD-ID,companies/MJD/equipment/areas/wlc.md,merged:MJD-equipment-W1
+MJD-equipment-connections,MJD,equipment,connections,reviewed,MJD-ID,companies/MJD/equipment/areas/connections.md,merged:MJD-equipment-W1
+MJD-equipment-people_roles,MJD,equipment,people_roles,reviewed,MJD-ID,companies/MJD/equipment/areas/people_roles.md,merged:MJD-equipment-W1
 MJD-equipment-report,MJD,equipment,report,planned,MJD-equipment-hvac_air;MJD-equipment-thermal;MJD-equipment-energy;MJD-equipment-wlc;MJD-equipment-connections;MJD-equipment-people_roles;MJD-equipment-model,reports/equipment/14_MJD.md,
 SHIMIZU-ID,SHIMIZU,identity,identity,planned,,companies/SHIMIZU/identity.json,
 SHIMIZU-general-history,SHIMIZU,general,history,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/history.md,merged:SHIMIZU-general-W1
@@ -686,7 +686,7 @@ TOBU_REAL_ESTATE-equipment-snapshot,TOBU_REAL_ESTATE,equipment,snapshot,planned,
 TOBU_REAL_ESTATE-equipment-hypotheses,TOBU_REAL_ESTATE,equipment,hypotheses,planned,TOBU_REAL_ESTATE-equipment-snapshot,companies/TOBU_REAL_ESTATE/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 MEC-equipment-snapshot,MEC,equipment,snapshot,planned,MEC-equipment-hvac_air;MEC-equipment-thermal;MEC-equipment-energy;MEC-equipment-wlc;MEC-equipment-connections;MEC-equipment-people_roles,companies/MEC/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 MEC-equipment-hypotheses,MEC,equipment,hypotheses,planned,MEC-equipment-snapshot,companies/MEC/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
-MJD-equipment-snapshot,MJD,equipment,snapshot,planned,MJD-equipment-hvac_air;MJD-equipment-thermal;MJD-equipment-energy;MJD-equipment-wlc;MJD-equipment-connections;MJD-equipment-people_roles,companies/MJD/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+MJD-equipment-snapshot,MJD,equipment,snapshot,reviewed,MJD-equipment-hvac_air;MJD-equipment-thermal;MJD-equipment-energy;MJD-equipment-wlc;MJD-equipment-connections;MJD-equipment-people_roles,companies/MJD/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:MJD-equipment-W1
 MJD-equipment-hypotheses,MJD,equipment,hypotheses,planned,MJD-equipment-snapshot,companies/MJD/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 SHIMIZU-equipment-snapshot,SHIMIZU,equipment,snapshot,reviewed,SHIMIZU-equipment-hvac_air;SHIMIZU-equipment-thermal;SHIMIZU-equipment-energy;SHIMIZU-equipment-wlc;SHIMIZU-equipment-connections;SHIMIZU-equipment-people_roles,companies/SHIMIZU/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:SHIMIZU-equipment-W1
 SHIMIZU-equipment-hypotheses,SHIMIZU,equipment,hypotheses,planned,SHIMIZU-equipment-snapshot,companies/SHIMIZU/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
