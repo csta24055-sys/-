@@ -98,3 +98,7 @@
 - 是正 2（状態）：27 件を `returned` に戻した。`tools/update_status.py` を使い、理由は status_history に記録した。対象一覧は `control/k_revalidation_targets.json`。
 - 是正 3（再検証）：独立した担当（W7K、層ごとに Opus/high 1 体、`control/workflows/w7k_revalidate.js`、run wf_4a191d76-c3d）が、反例ごとに真正性の確認と挑戦された仮説の再試験を行い、V 記録を書く。結果は `shared/models/<layer>_k_revalidation.md` に記録する。V 記録がマージされると反例は `revalidated` に遷移する。
 - 位置付け：利用者の明示要件（反例を元の企業研究へ戻して再検証する）の欠落を是正するもので、§5d の停止規則にいう新規の任意作業には当たらないと判断した。見込みは ≈ 3〜4M（W6V 2 体の実測 ≈ 3.1M と同程度）。
+
+## 5h. 統合報告の修正と、依存する個別報告の後継版確認（2026-12-06T19:59Z）
+- 総合の統合監査（AUDIT-ALL-general-W7）は needs_fix（major 6・minor 10）だった。統合報告は正式報告書 50 本のうちの 1 本なので、major を残さない。統合専用の修正担当と独立再検証（`control/workflows/w7_fix_all.js`、Opus/xhigh、run wf_bf1f609c-54a）を起動した。設備の統合監査が終わったら、同じ手順で設備も扱う。
+- `check.py --mode final` で、個別報告 49 本が「後継版のある旧版仮説を、後継版と併記せずに引用」していることが分かった（153 対・旧版 50 件）。主因は二つある。統合タスクが H-XE-01〜05 と H-XG-01/03 などを改訂したこと（H-ALL-*）と、W5 の並行改訂を他社の報告が参照していないことである。docs/02 は、依存する報告を stale として差分を再検証するよう求めている。統合の修正が確定した後、独立担当（W7S）が報告ごとに旧版→後継版の差分と本文の依存箇所を確認する。結果は報告に注記し、記録を `shared/models/<layer>_successor_check.md` に残す。結論を修正する必要のある報告は、資源規則に照らして修正するか、開示にとどめる。
