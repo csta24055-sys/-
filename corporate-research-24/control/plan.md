@@ -44,3 +44,11 @@
 ## 実行中の環境修正（記録）
 - 2026-12-06 W1中：pdftotext が日本語PDFで "Missing language pack for 'Adobe-Japan1'" となり抽出不能だったため、統括が `apt-get install -y poppler-data` を実施し解消（以後のワーカーは pdftotext -layout を利用可能）。それ以前のW1ワーカーは pypdf/pdfminer で代替抽出（表の列崩れの可能性を各 blockers に記録）。
 - 共有スクラッチ領域の `gen/` を複数ワーカーが共用し生成スクリプトが上書きされた事例（TAKASAGO-general-W1 申告、成果物影響なし）。以後のワーカーは自タスクの raw ディレクトリのみを使用するよう指示。
+
+## 5a. 資源配分の再基準化（W1実測後、2026-12-06）
+- **代理指標の定義訂正**：ワークフロー完了通知の `subagent_tokens` は「入力＋出力＋キャッシュ書込」でありキャッシュ読取を含まない（照合：probe 通知 82,487 ／ 記録集計 83,903）。§5 の「約250M（キャッシュ読取含む）」は実測前の仮置きで単位が不整合だったため撤回する。
+- 以後の代理指標は `tools/usage_proxy.py`（サブエージェント記録をAPIメッセージID単位で重複排除して集計）→ `control/usage_proxy.csv`。主指標 `cost_weighted = 入力 + 1.25×キャッシュ書込 + 0.1×キャッシュ読取 + 5×出力`（トークン単価の相対比のみ。モデル間の単価差は適用しないため Opus 工程は相対的に過小評価される点に留意）。週次パーセントポイントへの換算は観測不能のため行わない。
+- W1実測（43/48体時点）：cost_weighted ≈ 34.2M、通知相当 7.6M、キャッシュ読取 179M。完了時見込み ≈ 39M。
+- 改定エンベロープ（cost_weighted、合計 ≈110M）：W1 ≈ 39M（35%）／W2–W4 ≤ 14M（13%）／W5–W6 ≤ 30M（27%）／W7 ≥ 27M（25%、留保）。停止条件：累計が 99M（90%）に達した時点で新規起動を止め checkpoint を保存。
+- 効率化：W5 前に統括が会社×層ごとの証拠パック（`shared/packs/<ID>_<layer>.md`、正本台帳からの機械生成）を作り、執筆者のツール呼出し回数を削減する。
+- 薄い単位（資料数 < 10：MARUBENI-general 6、SUMITOMO_CORP-general 7、SUMITOMO_CORP-equipment 6、KANEMATSU-equipment 4、KEPCO-equipment 7、CHUBU-general 8、KANEMATSU-general 8、SOJITZ-general 9、SANKI-equipment 9、TOYOTA_TSUSHO-equipment 9）：独立した補充収集波は設けず、W2 クラスタ検証者の追加証拠と、W5 執筆時の限定補充（上限 25 呼出し、W1 の blockers を明示）で対応する。初期考察は凍結済みのため、補充証拠は凍結後の別記録として扱う。

@@ -9,7 +9,7 @@ Usage: python3 tools/build_data_pack.py
 from pathlib import Path
 import collections, csv, json, sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, KINDS, read_jsonl, load_json
+from common import ROOT, KINDS, read_jsonl, load_json, layer_of_id
 
 C = collections.Counter
 led = {k: read_jsonl(ROOT / p)[0] for k, (p, _) in KINDS.items()}
@@ -35,7 +35,7 @@ for layer in ('general', 'equipment'):
         xi = [x for x in led['transfers'] if x.get('destination') == cid and x['hypothesis_id'] in {h['id'] for h in led['hypotheses'] if h['layer'] == layer}]
         xo = [x for x in led['transfers'] if x.get('origin') == cid and x['hypothesis_id'] in {h['id'] for h in led['hypotheses'] if h['layer'] == layer}]
         ke = [k for k in led['counterexamples'] if cid in (k.get('affected_companies') or []) and (k.get('hypothesis_id') in hid or not k.get('hypothesis_id'))]
-        me = [m for m in led['metrics'] if m['company_id'] == cid]
+        me = [m for m in led['metrics'] if m['company_id'] == cid and layer_of_id(m['id']) in (layer, 'shared')]
         ident = json.loads((ROOT / f'companies/{cid}/identity.json').read_text(encoding='utf-8'))
         d = {'cluster': cl_of.get(cid), 'identity_status': ident.get('status'), 'legal_name': ident.get('legal_name'),
              'listed': ident.get('listed'), 'sources': len(ss), 'distinct_originals': sum(1 for s in ss if not s.get('duplicate_of')),

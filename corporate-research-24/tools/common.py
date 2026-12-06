@@ -130,3 +130,21 @@ def normalize_locator(loc):
         path = (m.group(3) or '').rstrip('/')
         return host + path
     return re.sub(r'\s+', ' ', s).lower()
+
+
+def layer_of_id(rid):
+    """Research layer implied by a record ID's namespace: 'general', 'equipment', 'shared' or None.
+
+    Namespaces: <CID>-G / <CID>-GR / <CLUSTER>-G / ALL-G / XG -> general; ...-E / -ER / XE -> equipment; CORE -> shared.
+    """
+    m = ID_RE.match(rid or '')
+    if not m:
+        return None
+    seg = m.group(2).split('-')[-1]
+    if seg == 'CORE':
+        return 'shared'
+    if seg in ('XG',) or seg[0] == 'G':
+        return 'general'
+    if seg in ('XE',) or seg[0] == 'E':
+        return 'equipment'
+    return None
