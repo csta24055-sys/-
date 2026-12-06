@@ -1,0 +1,208 @@
+{
+ "unresolved_ids": [],
+ "W7_coding": {
+  "role_rule(body P in design or construction)": {
+   "exceptions": [
+    "EXEO"
+   ],
+   "n_exceptions": 1,
+   "unconfirmed_link_rows": []
+  },
+  "cluster_rule(GCN/HVC/EIC)": {
+   "exceptions": [
+    "MJD",
+    "EXEO"
+   ],
+   "n_exceptions": 2,
+   "unconfirmed_link_rows": []
+  },
+  "industry_rule(construction + design office: GCN/HVC/EIC + MJD)": {
+   "exceptions": [
+    "EXEO"
+   ],
+   "n_exceptions": 1,
+   "unconfirmed_link_rows": []
+  }
+ },
+ "EF_base(EXEO=直接 FY2015-17, ITOCHU=未確認)": {
+  "role_rule(body P in design or construction)": {
+   "exceptions": [],
+   "n_exceptions": 0,
+   "unconfirmed_link_rows": [
+    "ITOCHU"
+   ]
+  },
+  "cluster_rule(GCN/HVC/EIC)": {
+   "exceptions": [
+    "MJD"
+   ],
+   "n_exceptions": 1,
+   "unconfirmed_link_rows": [
+    "ITOCHU"
+   ]
+  },
+  "industry_rule(construction + design office: GCN/HVC/EIC + MJD)": {
+   "exceptions": [],
+   "n_exceptions": 0,
+   "unconfirmed_link_rows": [
+    "ITOCHU"
+   ]
+  }
+ },
+ "EF_EXEO_latest_unconfirmed": {
+  "role_rule(body P in design or construction)": {
+   "exceptions": [
+    "EXEO"
+   ],
+   "n_exceptions": 1,
+   "unconfirmed_link_rows": [
+    "ITOCHU",
+    "EXEO"
+   ]
+  },
+  "cluster_rule(GCN/HVC/EIC)": {
+   "exceptions": [
+    "MJD",
+    "EXEO"
+   ],
+   "n_exceptions": 2,
+   "unconfirmed_link_rows": [
+    "ITOCHU",
+    "EXEO"
+   ]
+  },
+  "industry_rule(construction + design office: GCN/HVC/EIC + MJD)": {
+   "exceptions": [
+    "EXEO"
+   ],
+   "n_exceptions": 1,
+   "unconfirmed_link_rows": [
+    "ITOCHU",
+    "EXEO"
+   ]
+  }
+ },
+ "EF_ITOCHU_Q_as_P_and_direct": {
+  "role_rule(body P in design or construction)": {
+   "exceptions": [],
+   "n_exceptions": 0,
+   "unconfirmed_link_rows": []
+  },
+  "cluster_rule(GCN/HVC/EIC)": {
+   "exceptions": [
+    "ITOCHU",
+    "MJD"
+   ],
+   "n_exceptions": 2,
+   "unconfirmed_link_rows": []
+  },
+  "industry_rule(construction + design office: GCN/HVC/EIC + MJD)": {
+   "exceptions": [
+    "ITOCHU"
+   ],
+   "n_exceptions": 1,
+   "unconfirmed_link_rows": []
+  }
+ },
+ "link_pairs_EF": {
+  "間接->直接": 7,
+  "潜在->非関連": 1,
+  "間接->間接": 1,
+  "未確認->間接": 1,
+  "潜在->間接": 1,
+  "潜在->潜在": 1,
+  "間接->未確認": 1,
+  "直接->直接": 11
+ },
+ "own_facility_operation_or_maintenance_only_W7": [
+  "TEPCO",
+  "JPOWER",
+  "TOYOTA_TSUSHO",
+  "MISI"
+ ],
+ "own_facility_operation_or_maintenance_only_EF": [],
+ "share_unconfirmed_cells_EF": 0.107,
+ "out_of_domain_cells_EF": {
+  "JPOWER": [
+   "所有",
+   "運転",
+   "保守"
+  ],
+  "TOYOTA_TSUSHO": [
+   "運転"
+  ],
+  "KANEMATSU": [
+   "評価"
+  ],
+  "MISI": [
+   "製造",
+   "施工",
+   "所有",
+   "運転",
+   "評価"
+  ]
+ },
+ "M1prime_A_design_construct_operate_or_owner_measurement_W7": {
+  "cells(pred|obs)": {
+   "False|True": 3,
+   "True|False": 5,
+   "False|False": 5,
+   "True|True": 10
+  },
+  "mismatches": [
+   "TEPCO(215)",
+   "KEPCO(126)",
+   "CHUBU(111)",
+   "JPOWER(4)",
+   "TOYOTA_TSUSHO(0)",
+   "SUMITOMO_CORP(1)",
+   "MISI(0)",
+   "EXEO(0)"
+  ]
+ },
+ "M1prime_A_design_construct_operate_or_owner_measurement_EF": {
+  "cells(pred|obs)": {
+   "False|True": 3,
+   "False|False": 8,
+   "True|False": 2,
+   "True|True": 10
+  },
+  "mismatches": [
+   "TEPCO(215)",
+   "KEPCO(126)",
+   "CHUBU(111)",
+   "SUMITOMO_CORP(1)",
+   "EXEO(0)"
+  ]
+ },
+ "M1prime_B_A_plus_evaluation_W7": {
+  "cells(pred|obs)": {
+   "True|True": 13,
+   "True|False": 7,
+   "False|False": 3
+  },
+  "mismatches": [
+   "JPOWER(4)",
+   "MARUBENI(0)",
+   "TOYOTA_TSUSHO(0)",
+   "SUMITOMO_CORP(1)",
+   "ITOCHU(0)",
+   "MISI(0)",
+   "EXEO(0)"
+  ]
+ },
+ "M1prime_B_A_plus_evaluation_EF": {
+  "cells(pred|obs)": {
+   "True|True": 13,
+   "False|False": 6,
+   "True|False": 4
+  },
+  "mismatches": [
+   "MARUBENI(0)",
+   "SUMITOMO_CORP(1)",
+   "ITOCHU(0)",
+   "EXEO(0)"
+  ]
+ },
+ "caution": "In-sample: roles were coded after seeing the ledgers; link_parent=直接 overlaps with design/construction by definition. Consistency checks, not tests."
+}
