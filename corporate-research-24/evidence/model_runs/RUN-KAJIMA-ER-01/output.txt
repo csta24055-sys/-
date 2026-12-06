@@ -1,0 +1,90 @@
+{
+ "parent": {
+  "sd_dlog_cat11": 0.795,
+  "sd_dlog_sales": 0.056,
+  "ratio": 14.1,
+  "r_level": 0.048,
+  "r_dlog": 0.77,
+  "dlog_cat11": [
+   0.288,
+   -0.006,
+   -0.992,
+   0.915
+  ],
+  "dlog_sales": [
+   0.141,
+   0.081,
+   0.005,
+   0.092
+  ],
+  "sign_agree": 2
+ },
+ "group": {
+  "sd_dlog_cat11": 0.539,
+  "sd_dlog_sales": 0.037,
+  "ratio": 14.7,
+  "r_level": -0.004,
+  "r_dlog": -0.006,
+  "dlog_cat11": [
+   0.418,
+   0.01,
+   -0.66,
+   0.532
+  ],
+  "dlog_sales": [
+   0.14,
+   0.108,
+   0.089,
+   0.052
+  ],
+  "sign_agree": 3
+ },
+ "saving_vs_cat11": {
+  "r_diff_parent": 0.817,
+  "r_diff_group": 0.791,
+  "sign_agree_parent": 2,
+  "n": 4,
+  "annualized_saving_share_of_parent_cat11": [
+   0.15,
+   0.232,
+   0.233,
+   0.675,
+   0.456
+  ]
+ },
+ "scope12_group": {
+  "level": [
+   37.4,
+   42.9,
+   41.4,
+   43.2,
+   39.4
+  ],
+  "pct_change": [
+   14.7,
+   -3.5,
+   4.3,
+   -8.8
+  ],
+  "scope1_pct": [
+   18.8,
+   -6.9,
+   4.4,
+   -9.9
+  ],
+  "scope2_pct": [
+   7.0,
+   3.6,
+   4.2,
+   -6.7
+  ],
+  "parent_site_fossil_pct": [
+   26.0,
+   -6.0,
+   5.4,
+   -12.1
+  ],
+  "r_dlog_scope1_vs_site_fossil": 0.996
+ },
+ "parent_cat1_vs_sales_r_dlog": 0.709
+}

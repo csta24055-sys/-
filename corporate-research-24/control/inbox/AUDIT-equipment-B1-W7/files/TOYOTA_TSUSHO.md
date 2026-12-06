@@ -9,7 +9,7 @@
 
 **needs_fix**
 
-主要な数値・決定的主張12件を原典の所在まで解決し、うち11件を原典（第105期・第95期有報のEDINET PDF、統合報告書2026章別PDF、NEDO資料）で再確認した。数値はすべて一致し、研究者算定値も再現した。ただし必須見出し1件が改名されており（「事業価値・都市/施設への接続」）、config/report_sections.json の「改名不可」に反し、tools/check.py の final 検査で missing heading となる（major、AUD-EQU-TOYOTA_TSUSHO-01）。修正は見出しの名称を戻すだけで足りる。そのほか軽微な指摘4件。
+主要な数値・決定的主張12件を原典の所在まで解決し、12件すべてを原典（第105期・第95期有報のEDINET PDF、統合報告書2026章別PDF、NEDO資料）で再確認した。数値はすべて一致し、研究者算定値も再現した。ただし必須見出し1件が改名されており（「事業価値・都市/施設への接続」）、config/report_sections.json の「改名不可」に反し、tools/check.py の final 検査で missing heading となる（major、AUD-EQU-TOYOTA_TSUSHO-01）。修正は見出しの名称を戻すだけで足りる。そのほか軽微な指摘4件。
 
 ## 確認した主張（checked statements）
 
