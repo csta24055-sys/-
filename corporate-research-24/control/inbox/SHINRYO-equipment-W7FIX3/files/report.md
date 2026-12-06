@@ -1,5 +1,5 @@
 # 新菱冷熱工業｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B6-W7：needs_fix／修正 SHINRYO-equipment-W7FIX／再検証 AUDIT-equipment-R4-W7：pass）・未解決の指摘は末尾「独立監査の状況」
+状態：W7修正版（最終監査の指摘対応・再検証待ち）・修正 SHINRYO-equipment-W7FIX3・2026-12-06
 
 ## 企業境界と研究方法
 
@@ -246,7 +246,7 @@
 - 新菱神城ビルの設計・施工・検証には、三菱地所設計・芝浦工業大学とともに関わった（C-SHINRYO-E-024）。
 - イノベーションハブ本館は、三菱地所設計とカーボンニュートラル大賞を共同受賞した（C-SHINRYO-ER-012）。
 - アジアクエストとAI-CFDのデジタルツインを開発した（C-SHINRYO-ER-016）。
-- 新本社ビルでは、総合建設会社（清水建設）が建築を、新菱とグループ会社が設備を担った（C-SHINRYO-ER-013）。
+- 新本社ビルでは、総合建設会社（清水建設）が建築を、新菱とグループ会社（城口研究所との共同企業体が機械設備、大栄電気が電気設備）が設備を担った（C-SHINRYO-ER-013、グループ会社であることは C-SHINRYO-E-019）。
 - 熱供給事業者（名古屋栄四丁目、丸の内熱供給）に対しては、施工者・技術提供者の立場にある（C-SHINRYO-E-018、C-SHINRYO-E-020）。
 
 ### 観測事実：同業との比較
@@ -466,6 +466,7 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
   - SHINRYO Report 2025・2026：S-SHINRYO-E-012、S-SHINRYO-ER-001
   - 建築設備技術者協会の公開応募資料：S-SHINRYO-ER-003
   - 自社ニュース：S-SHINRYO-ER-002、S-SHINRYO-ER-004、S-SHINRYO-ER-005、S-SHINRYO-G-027
+  - 総合層が登録した資料の設備層での査読：新本社ビル竣工ニュース S-SHINRYO-G-027 は総合層（SHINRYO-general-W1）の登録資料で、当初の査読記録は総合層の R-SHINRYO-G-027（本文冒頭〜主要段落、部分）だけだった。これに依拠する設備層の主張 C-SHINRYO-ER-013・C-SHINRYO-ER-014・C-SHINRYO-EF-003 について、設備層で2026-12-06に原本を再取得し本文全文を読み、査読記録 R-SHINRYO-EF3-001 を追加した（範囲：リード文、認証、環境技術、建設工事、新本社ビルの概要の全節。図1〜3は画像のため数値を読んでいない）。3件の記述は原文と一致した。原文には、LCA・WLC・運用エネルギーの数値、新菱ホールディングスと新菱冷熱工業の資本関係、新菱ホールディングスが持株会社であるか、土地・建物の所有・賃貸関係、旧本社の土地の移転元・方式・時期は書かれていない。このため、主張の事実部分（施主名、所在地、認証、制御方式、施工体制）は設備層の査読で裏づけられた。不動産の移転先と資本関係は引き続き推論・未確認である（最終監査の指摘 AUD-FIN-ALL-04 への対応）。
   - 政府データ：S-SHINRYO-E-020
   - J-STAGE索引：S-SHINRYO-ER-006
   - 主要な主張：C-SHINRYO-ER-001〜021、C-SHINRYO-E-001〜055、C-HVC-E-017・019、C-TAKASAGO-ER-007
@@ -479,7 +480,7 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
   - METI認定の原本（S-SHINRYO-E-024）は not_retrieved で未読である。新菱ホールディングスが持株会社であること、不動産の移転先が同社であることは、そのため推論・未確認として扱った。登記・株主構成も未取得で、本修正でも解消できなかった。
   - 第71期の決算は未掲載である。
   - 電気集塵と室内空気質の実測は未確認である。
-- 独立監査：W7で別担当（AUDIT-equipment-B6-W7）が実施し、needs_fix（major 2／minor 3）と判定した（audit/reviews/equipment_SHINRYO.md）。統括の記録訂正照合（COORD-EQU-SHINRYO-01）とあわせ、SHINRYO-equipment-W7FIXが修正した。修正内容は audit/findings/equipment_SHINRYO_fixlog.md に記録した。修正版は再検証待ちである。
+- 独立監査：W7で別担当（AUDIT-equipment-B6-W7）が実施し、needs_fix（major 2／minor 3）と判定した（audit/reviews/equipment_SHINRYO.md）。統括の記録訂正照合（COORD-EQU-SHINRYO-01）とあわせ、SHINRYO-equipment-W7FIXが修正した。修正内容は audit/findings/equipment_SHINRYO_fixlog.md に記録した。修正版は再検証（AUDIT-equipment-R4-W7：pass）を経た。その後、全社統合の最終監査（AUDIT-final、audit/reviews/final_audit.md）が、S-SHINRYO-G-027 に設備層の査読記録がない点を指摘した（AUD-FIN-ALL-04、minor）。SHINRYO-equipment-W7FIX3 が上記の査読記録 R-SHINRYO-EF3-001 を追加して対応した（audit/findings/equipment_SHINRYO_fixlog3.md）。この修正は再検証待ちである。
 
 <!-- AUDIT-STATUS-START -->
 ### 独立監査の状況（統括が監査台帳から自動生成）
@@ -494,143 +495,3 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
 - 反例の独立再検証（発見元以外による）：K-SANKI-ER-001：V-KRV-E-016 mixed（真の反例）；K-SHINRYO-ER-001：V-ALL-E-004 contradicts。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 
 <!-- AUDIT-STATUS-END -->
-
-<!-- AUTO-SOURCES-START -->
-
-### 出典表（自動生成：本文の引用IDから正本台帳で解決）
-
-本文引用ID 165 件、解決された資料 49 件（同一原典は duplicate_of を表示）。
-
-| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
-|---|---|---|---|---|---|---|
-| S-SHINRYO-E-001 | 会社概要（新菱冷熱工業） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/corp/outline.html | full |  |
-| S-SHINRYO-E-020 | gBizINFO 新菱冷熱工業株式会社（法人番号8011101010326） | 経済産業省 gBizINFO |  | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8011101010326 | full |  |
-| S-SHINRYO-E-006 | 財務・業績ページ（決算公告系PDF一覧） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/corp/accounts.html | full |  |
-| S-SHINRYO-E-007 | 第70期 連結貸借対照表・連結損益計算書（2025年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_70_consolidated.pdf | full |  |
-| S-HVC-E-032 | 新菱冷熱工業 第66期 連結貸借対照表・損益計算書（2021年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_66_consolidated.pdf | full | S-SHINRYO-G-009 |
-| S-SHINRYO-E-005 | グループ会社（新菱冷熱工業） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/corp/group.html | full |  |
-| S-SHINRYO-E-002 | 沿革（新菱冷熱工業） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/corp/milestones.html | full |  |
-| S-SHINRYO-G-027 | ニュース：新菱冷熱工業、新本社ビル竣工 | 新菱冷熱工業 | 2026-11-11 | https://www.shinryo.com/news/20261111.html | full |  |
-| S-SHINRYO-E-024 | 経済産業省 事業再編計画認定公表資料（新菱ホールディングス株式会社・2024-09-19） | 経済産業省 | 2024-09-19 | https://www.meti.go.jp/policy/jigyou_saisei/PDF/20240919_2.pdf | not_retrieved |  |
-| S-SHINRYO-E-008 | 第70期 単体貸借対照表・損益計算書（2025年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_70.pdf | full |  |
-| S-SHINRYO-ER-001 | SHINRYO Report 2026（コーポレートレポート・38頁） | 新菱冷熱工業株式会社 | 2026-01-28 | https://www.shinryo.com/sustainability/pdf/shinryo-report-2026.pdf | partial |  |
-| S-SHINRYO-ER-002 | 「新菱冷熱工業イノベーションハブ本館」第14回「カーボンニュートラル賞」最上位賞『大賞』を受賞（ニュース） | 新菱冷熱工業株式会社 | 2026-06-26 | https://www.shinryo.com/news/20260626.html | full |  |
-| S-SHINRYO-ER-003 | 第14回カーボンニュートラル賞 業績概要（応募申請書 様式3、新菱冷熱工業イノベーションハブ本館） | 一般社団法人建築設備技術者協会（応募者：新菱冷熱工業・三菱地所設計） | 2026-04 | https://www.jabmee.or.jp/wp-content/uploads/cn_14_1.pdf | partial |  |
-| S-SHINRYO-ER-004 | 次世代AI最適自動運転システム「S-pAilot™」を開発（ニュース） | 新菱冷熱工業株式会社 | 2026-03-31 | https://www.shinryo.com/news/20260331.html | full |  |
-| S-SHINRYO-ER-005 | AI×CFDで室内環境を可視化・予測するデジタルツインを開発（ニュース） | 新菱冷熱工業株式会社 | 2026-07-29 | https://www.shinryo.com/news/20260729.html | full |  |
-| S-SHINRYO-ER-006 | J-STAGE 検索API 所属機関別件数（新菱冷熱・新菱ホールディングス・城口研究所・新菱テクニカルサービス・新菱工業・大栄電気、全分野／「空調」、2015〜2025年・1990〜2025年） | 科学技術振興機構 J-STAGE | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=<新菱グループ各社名>&pubyearfrom=<1990／2015>&pubyearto=2025 | partial |  |
-| S-SHINRYO-E-015 | 創造性に富んだ人材の育成（教育体系） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/sustainability/education.html | full |  |
-| S-SHINRYO-E-012 | SHINRYO Report 2025（統合報告書・36頁） | 新菱冷熱工業株式会社 | 2025 | https://www.shinryo.com/sustainability/pdf/shinryo-report-2025.pdf | partial |  |
-| S-SHINRYO-E-016 | イノベーションハブ（企業情報） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/corp/innovation_hub.html | full |  |
-| S-HVC-E-038 | 新菱冷熱工業 第69期 単体貸借対照表・損益計算書（2024年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_69.pdf | full | S-SHINRYO-G-012 |
-| S-SHINRYO-E-010 | 第65期 連結貸借対照表・連結損益計算書（2020年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_65_consolidated.pdf | full |  |
-| S-HVC-E-033 | 新菱冷熱工業 第67期 連結貸借対照表・損益計算書（2022年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_67_consolidated.pdf | full | S-SHINRYO-G-008 |
-| S-SHINRYO-E-011 | 第68期 連結貸借対照表・連結損益計算書（2023年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_68_consolidated.pdf | full |  |
-| S-SHINRYO-E-009 | 第69期 連結貸借対照表・連結損益計算書（2024年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_69_consolidated.pdf | full |  |
-| S-SHINRYO-E-013 | 脱炭素社会への貢献（サステナビリティ） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/sustainability/reduction.html | full |  |
-| S-SHINRYO-E-014 | 気候関連の情報開示（TCFD） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/sustainability/tcfd.html | full |  |
-| S-SHINRYO-E-017 | 技術とサービス（一覧） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/tech/ | full |  |
-| S-SHINRYO-E-022 | 日経ビジネス電子版SPECIAL 新菱冷熱工業 ドライルーム省エネ（広告特集） | 日経BP（企業タイアップ特集） |  | https://special.nikkeibp.co.jp/atclh/ONB/26/shinryo0323/ | full |  |
-| S-SHINRYO-E-004 | 事業内容（新菱冷熱工業） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/corp/business.html | full |  |
-| S-TAKASAGO-E-001 | 高砂熱学工業 有価証券報告書 第146期（2025年4月1日〜2026年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full |  |
-| S-HVC-E-027 | 三機工業 有価証券報告書 第102期（2025年4月1日〜2026年3月31日）EDINET書類 S100YH3A | 三機工業株式会社（EDINET提出） | 2026-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH3A.pdf | partial | S-SANKI-G-001 |
-| S-HVC-E-006 | 高砂熱学工業 有価証券報告書 第139期（2018年4月1日〜2019年3月31日）EDINET書類 S100G7UI | 高砂熱学工業株式会社（EDINET提出） | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G7UI.pdf | partial |  |
-| S-HVC-E-007 | 高砂熱学工業 有価証券報告書 第141期（2020年4月1日〜2021年3月31日）EDINET書類 S100LL2N | 高砂熱学工業株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LL2N.pdf | partial | S-HVC-G-002 |
-| S-TAKASAGO-E-002 | 高砂熱学工業 有価証券報告書 第135期（平成26年4月1日〜平成27年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2015 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005790.pdf | partial |  |
-| S-TAKASAGO-E-003 | 高砂熱学工業 有価証券報告書 第140期（2019年4月1日〜2020年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2020 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100JAKV.pdf | partial |  |
-| S-HVC-E-009 | 高砂熱学工業 有価証券報告書 第143期（2022年4月1日〜2023年3月31日）EDINET書類 S100R30N | 高砂熱学工業株式会社（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R30N.pdf | partial | S-TAKASAGO-G-004 |
-| S-HVC-E-016 | 三機工業 有価証券報告書 第89期（2012年4月1日〜2013年3月31日）EDINET書類 S000DPUO | 三機工業株式会社（EDINET提出） | 2013-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000DPUO.pdf | partial |  |
-| S-HVC-E-018 | 三機工業 有価証券報告書 第92期（2015年4月1日〜2016年3月31日）EDINET書類 S10082AL | 三機工業株式会社（EDINET提出） | 2016-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10082AL.pdf | partial |  |
-| S-HVC-E-021 | 三機工業 有価証券報告書 第95期（2018年4月1日〜2019年3月31日）EDINET書類 S100G952 | 三機工業株式会社（EDINET提出） | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G952.pdf | partial |  |
-| S-SANKI-E-001 | 三機工業 有価証券報告書 第100期（2023-04〜2024-03）EDINET書類 S100TP39 | 三機工業株式会社（EDINET提出） | 2024 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP39.pdf | partial |  |
-| S-XE-001 | J-STAGE WebAPI 論文検索（service=3）所属・全文語による件数照会（2015〜2025年発行） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial |  |
-| S-SHINRYO-E-003 | 役員一覧（新菱冷熱工業） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/corp/officers.html | full |  |
-| S-SHINRYO-E-025 | コーポレートガバナンス（サステナビリティ） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/sustainability/governance.html | full |  |
-| S-SHINRYO-E-019 | 採用：キャリアアップ（研修体系） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/saiyo/hr/advance.html | full |  |
-| S-SHINRYO-E-018 | 採用：職種紹介 | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/saiyo/jobs/index.html | full |  |
-| S-MEC-ER-004 | 大手町ビル外装改修における窓熱性能の向上検証（空気調和・衛生工学会大会 2020） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.5/0/2020.5_121/_article/-char/ja/ | full |  |
-| S-HVC-E-031 | 三機工業 脱炭素社会への貢献（2026年版ページ：温室効果ガス排出量データ・CO2削減提案実績） | 三機工業株式会社 |  | https://www.sanki.co.jp/sustainability/environment/decarbonization/2026/ | full |  |
-| S-SANKI-E-004 | EDINET DB 三機工業 サステナビリティ（統合報告書要約・二次集約） | EDINET DB（二次集約・要約） | 2026 | https://edinetdb.jp/company/E00107/sustainability/ | partial |  |
-| S-HVC-E-015 | 国土交通省 建築物のライフサイクルカーボン削減に関する検討会 ページ | 国土交通省 |  | https://www.mlit.go.jp/jutakukentiku/build/jutakukentiku_house_tk4_000302.html | partial |  |
-
-| 研究記録ID | 種別 | 状態・判定 | 要旨 |
-|---|---|---|---|
-| K-HVC-E-005 | counterexamples | revalidated | 三機のCat11比率が94.1%→79.5%へ低下。Cat11比率9割超は同業の構造的定数ではない。 |
-| K-HVC-E-007 | counterexamples | revalidated | 新菱の粗利率上昇と同時期・同規模の上昇が研究拠点戦略の異なる高砂・三機でも生じ、利益率データは技術差別化を識別しない。 |
-| K-XE-007 | counterexamples | revalidated | 関電工では繰越比変化の遅れと利益率変化に正の関係がない（1期0.00、2期−0.43）一方、2022→2025の採算上昇（+5.2pt）は共通。採算上昇を「容量逼迫」に帰す仮説は、需要・価格転嫁一般（受注時再価格設定）との識別が必要。 |
-| V-HVC-E-007 | validations | supports | 第70期に単体有形固定資産が31,744→2,886百万円（-91%）、連結9,307百万円と予測（1万百万円前後）どおり。暗黙の流出63,459百万円は過去4期の最大17,402百万円を大きく上回り、特別利益304・特別損失20百万円から… |
-| H-HVC-E-08 | hypotheses | untestable | （検定不能）運用段階サービス（SEMS・設備診断・長期保全）が新菱冷熱の中長期の収益安定化と資本配分の焦点になっている。 |
-| V-HVC-E-005 | validations | inconclusive | 新菱は運用・保全関連の売上・件数を開示しておらず、予測は観測できない。同業の基準率では、高砂の保守比率は12年横ばい、三機のファシリティシステム比率はFY2011〜FY2023に2.4%→7.1%へ上昇後FY2025に5.7%へ低下しており… |
-| H-SHINRYO-ER-01 | hypotheses | registered | 新菱冷熱のScope3カテゴリ11（引渡し後の建築設備の運用、15年）は、2023年度以降、当該期間の受注量（受注3,000万円以上の案件）にほぼ比例する算定様式で計上されている。そのためCat11とScope3の年次変動は受注量の変動で大… |
-| V-VAL-E-054 | validations | inconclusive | 予測1はSHINRYO Report 2027（2025-04〜2026-03集計）の公表待ちで、窓は未到来。 |
-| X-HVC-E-011 | transfers | not_applicable | 三機は不動産事業を部門として保持（部門表）。分離の証拠なし。 |
-| H-SHINRYO-E-03 | hypotheses | candidate | 同社が算定するGHGの大半は顧客運用段階（Scope3カテゴリ11）にあり、WLC改善への寄与は設計提案の採用率と運用データのフィードバックに律速される。 |
-| V-SHINRYO-ER-001 | validations | mixed | 新菱自身ではCat11比率は2024年度93.6%、2025年度95.5%で、予測1『9割超で推移』は新菱の2点では成立する。しかし反例K-HVC-E-005は再点検でも有効で、同業の三機では5年で79.5%まで下がっており、9割超は業界の… |
-| H-SHINRYO-E-01 | hypotheses | candidate | 予測型の空気・熱環境技術（CFD・PMV予測制御・ダクトレス・ドライルーム制御）を自前の研究拠点と実証建物で磨くことが、同社の施工受注における技術差別化の主要な源泉である。 |
-| V-SHINRYO-ER-002 | validations | inconclusive | 反例は再点検でも有効である。会社自身がFY2025の好業績を『好況な国内市場が追い風』と説明しており（C-SHINRYO-ER-019）、粗利率の同業同期（C-HVC-E-006）と合わせ、利益率の水準・変化を技術差別化に帰属させる根拠はな… |
-| H-HVC-E-01 | hypotheses | registered | 空調設備工事会社の粗利率は、個社の要員数の上限ではなく業界共通の施工容量逼迫（受注が完成工事を上回り繰越高/完成工事高が上昇する局面）に連動し、容量制約は数量の上限より価格・採算（受注選別）として現れる。 |
-| V-SHINRYO-ER-003 | validations | mixed | 受注/売上比は1.066、1.142、1.069、1.163、1.066、1.472（FY2020〜FY2025）、粗利率は16.3、16.5、15.7、16.3、17.5、23.6%。粗利率年差分との相関は、受注/売上比の1期遅れで−0.… |
-| H-HVC-E-06 | hypotheses | rejected | （棄却）新菱冷熱のCat11は総排出の9割超で推移し、WLC改善への寄与は設計提案の採用率に律速される。 |
-| H-HVC-E-07 | hypotheses | untestable | （検定不能）予測型の空気・熱環境技術を自前研究拠点で磨くことが新菱冷熱の受注における技術差別化の主要な源泉である。 |
-| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
-| H-HVC-E-03 | hypotheses | registered | 空調設備工事3社は、自社施工建物の建物LCA/ホールライフカーボン算定結果（算定境界・機能単位を明示した定量値）を、2028年度目途の建築物LCA制度開始より前には開示しない。 |
-| V-SHINRYO-ER-004 | validations | contradicts | 反証条件が成立した。新菱はイノベーションハブ本館（2023竣工、自社研究施設。カーボンニュートラル大賞は新菱冷熱と三菱地所設計の共同受賞で、統合報告書は本館建設工事で全工程にBIMを活用し施工を実証したと記載）について、J-CAT・評価期間… |
-| H-SHINRYO-ER-02 | hypotheses | registered | 空調設備工事会社による建物LCA/ホールライフカーボンの段階別結果の開示は、2028年度目途の建築物LCA制度開始の前には、自社（グループ）保有の研究・実証施設について、外部表彰・認証の審査資料と自社ニュースを経路として行われる形にとどまり… |
-| K-SHINRYO-ER-001 | counterexamples | revalidated | 2028年3月末の期限前に、新菱が自社研究施設（2023竣工）のWLC 61.8kg-CO2e/m²・年をJ-CAT・評価期間60年・A1〜C4段階別内訳とともに、建築設備技術者協会の公開応募資料（2026-04）と自社ニュース（2026-… |
-| V-SHINRYO-ER-005 | validations | supports | 投入物価が上がったFY2021〜FY2023に新菱の粗利率は16.5→15.7→16.3%で、FY2022に−0.85pt下がった後に回復し、FY2020→FY2023の変化は0.0ptだった。同じ2019→2023年の元請総合建設4社の利… |
-| V-XE-009 | validations | supports | 2019→2023年度の連結経常利益率は総合建設4社すべてで低下（−1.7〜−7.7pt）、専門工事会社は−0.1〜+4.0ptで、2024〜25年に専門工事会社の率が大きく上昇（高砂+11.3pt等）。ダイダンはFY2022に資機材高騰で… |
-| K-EXEO-ER-002 | counterexamples | revalidated | H-XE-02の付随命題『利益率の先行指標は電気では受注伸び』に対し、電気・通信系のエクシオでは受注伸びと利益率変化が負相関（−0.51）、繰越代理と正相関（+0.44）で、空調型（繰越比）の挙動を示した（n=3）。会社は過去低利益案件の工… |
-| H-VAL-E-007 | hypotheses | registered | 【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保… |
-| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
-| V-SHINRYO-ER-006 | validations | supports | 技術判断（設計・施工・研究）を担う本体の新菱冷熱は2015〜2025年に283件（空調212件）、1990〜2025年に683件で、資本・不動産保有側の新菱ホールディングスは該当なし。予測『資本保有体では技術成果は設計・施工・運転を担う法人… |
-| V-TOBU_REAL_ESTATE-ER-006 | validations | supports | 予測1は東武グループで支持：資本保有・発注型の東武不動産0件、東武鉄道の空調0件（RUN-XE-02）に対し、熱供給子会社（運転者）計16件。予測3も支持：東武不動産は2020年以降開発を新設し第三弾まで進めたが、設計・施工は外部で本体所属… |
-| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
-| V-SHINRYO-ER-007 | validations | mixed | Scope1+2の年5%超の変化は3回（2022年度+11.7%、2023年度−15.1%、2025年度−16.8%）。2025年度はスコープ2が−24.6%に対し電気使用量−7.3%で、kWh当たり排出が−18.6%と係数・調達属性の項が… |
-| K-OBAYASHI-ER-001 | counterexamples | revalidated | 大林組連結のScope1+2は2021→2022年度に−22.6%（83.7千t減）で、再エネ調達（Scope2）の寄与は38.1千tにとどまり、過半はScope1（建設現場の軽油使用量−9%）の減少であった。総合建設の自社排出は施工量（活… |
-| H-HVC-E-05 | hypotheses | registered | 空調設備工事会社のScope3カテゴリ11（販売した製品の使用）の年次変動は、電力排出係数の変化や機器効率よりも、当該年度に引き渡した設備の構成（大型のエネルギー消費設備の有無）と算定範囲に支配され、Cat11の売上原単位は単調に推移しない… |
-| V-SHINRYO-ER-008 | validations | mixed | 新菱のScope3売上原単位は2020〜2025年度に32.2、45.9、32.2、20.5、18.2、24.7千t/十億円で、2025年度に+35.7%と再び上昇し、『Cat11原単位は単調に推移しない』は新年度でも成立する（予測2の対象… |
-| K-SANKI-ER-001 | counterexamples | revalidated | ［記録訂正あり：下表］三機のカテゴリ11売上原単位は2020〜2025年度の6点すべてで減少（31.7→7.5 t/百万円、年−19〜−28%、2023年度のみ−1%）し、H-HVC-E-05の主命題「原単位は単調に推移しない」は三機では成立しない。滑らかな減少… |
-| H-SHINRYO-E-04 | hypotheses | candidate | 第70期前後に不動産等の資産保有機能を施工本体から分離する再編が行われ、新菱冷熱工業の連結バランスシートは設備エンジニアリング事業へ純化した。 |
-| V-SHINRYO-ER-009 | validations | supports | 新本社ビルは旧本社跡地（2009年に『自社ビル』として改修した旧本社の所在地）に新菱ホールディングスを施主として建設され、2026年11月に竣工した。これは不動産保有機能が施工本体から新菱ホールディングス側へ移ったという仮説と整合する独立の… |
-| V-HVC-E-004 | validations | inconclusive | 案件別の受注・利益率は非公開で元の予測は検定不能。代替として利益率を見ると、新菱の粗利率上昇（FY2022→FY2025 +7.9pt）は高砂（+11.3pt）・三機（+8.7pt）と同時期で、研究拠点戦略の異なる3社に共通しており、利益率… |
-| V-HVC-E-006 | validations | mixed | 新菱のCat11比率は2024年度の1点（93.6%）しか得られない。同業の三機では94.1%（2020）→79.5%（2025）と5年で15pt低下し、Cat11比率9割超は空調工事会社の構造的定数ではない。新菱のScope3原単位も非単… |
-| V-HVC-E-016 | validations | contradicts | 三機のCat11比率は94.1%→90.3%→87.8%→83.2%→79.5%と毎年低下し、「Cat11が9割超で推移」は転用先で成立しない。 |
-| V-XE-007 | validations | supports | ダイダンの連結完成工事総利益率は12.17%（FY2022）→15.74%（FY2024）で+3.6pt（FY2025未取得）、年差分（FY2022〜2024：−0.55,+1.11,+2.46）は高砂と0.94、三機と1.00の相関。繰越… |
-| V-XE-008 | validations | contradicts | 関電工では繰越比変化の1期・2期遅れと利益率変化の相関は0.00・−0.43、繰越比水準(t−1)とは−0.33で、容量逼迫→1〜2期遅れの採算化は観察されない。ただし関電工の利益率もFY2022→2025に+5.2pt上昇しており、「専門… |
-| V-XE-013 | validations | mixed | 総合建設（鹿島・大林組）では最大+70〜105%の年増があり非単調で整合。エクシオは2020→2024年度で単調減少（最大−5%）、三機も2022→2025で単調減少で、予測2（3社のいずれかで+20%以上の年）の型は空調・通信の金額原単位… |
-| X-HVC-E-002 | transfers | not_applicable | 新菱は用途・部門別売上を開示せず検定不能。 |
-| X-HVC-E-007 | transfers | refuted | Cat11比率の恒常性は三機で不成立（K-HVC-E-005）。 |
-| X-HVC-E-006 | transfers | supported | 原単位の非単調性は支持。ただし係数・範囲の分解は未実施。 |
-| X-SHINRYO-ER-001 | transfers | proposed | Scope3またはCat11を受注高・売上高・完成工事高のそれぞれで割った比の安定性を比べ、Cat11の算定様式（受注連動・竣工コホート・売上金額原単位）を識別する。三機はCat11の年次値があり、受注高との比で検定できる。 |
-| V-VAL-E-055 | validations | inconclusive | 予測1〜3の窓は2028年3月末（統合報告書は2027年発行分まで）で未到来。本版は親仮説H-HVC-E-03の反証条件「自社施工（または設計施工）建物」を、反例K-SHINRYO-ER-001（自社研究施設のWLC公表）を見た後に「顧客の… |
-| H-SHINRYO-ER-03 | hypotheses | registered | 新菱冷熱のFY2025の受注急増（受注高502,592百万円、前年度比+52.8%、受注/売上1.47）は受注時点の価格再設定を通じて1〜2期遅れで完成工事の採算に反映され、連結売上総利益率はFY2026〜FY2027にFY2025水準（2… |
-| V-VAL-E-056 | validations | inconclusive | 予測1・2はFY2026（第71期）とFY2027（第72期）の連結決算で、窓は未到来。 |
-| H-SANKI-ER-01 | hypotheses | registered | 空調設備工事会社の完成工事総利益率の変化は、繰越高/完成工事高の変化（逼迫の増分）とは連動せず、受注時点の価格再設定（受注が伸びる局面での選別・単価改定）が1〜2期遅れて完成工事に現れる形で生じる。繰越比の高い水準は再設定を可能にする条件と… |
-| V-VAL-E-052 | validations | inconclusive | 予測1はFY2026通期（2027年6月有報）で窓は未到来（中間期は作成者使用済み）。予測3のFY2000〜FY2010は未使用期間だが、EDINETの公開期間外で、本タスクでは原典を取得できなかった。 |
-| V-SANKI-ER-004 | validations | contradicts | K-XE-007と同型の結果が三機自身でも出た：ΔM(t)とΔ繰越比(t−1)の相関は−0.14（n=12）、(t−2)はほぼ0（RUN-XE-01）。これに対し受注伸び(t−1)とは0.38、繰越比水準(t−1)とは0.34。高砂も受注伸… |
-| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
-| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
-| K-JPOWER-ER-001 | counterexamples | revalidated | 電源開発の本体は技術者・運転者型で全1,140件を本体名義で発表するが、空調は15件（建物主題5件）で、発表はダム・ボイラ・ガス化・揚水・石炭灰・脱硫に集中し、子会社名義でも空調0件。『本体の役割』を領域横断で分類すると技術者・運転者型の例… |
-| K-TEPCO-ER-002 | counterexamples | revalidated | 東京電力グループ内で、DCを運用する持分法会社アット東京の名義の文献は0件、設計会社の東電設計は全187件中空調2件。役割『運転者』『設計者』は対象分野（建築設備か否か）と運転の内製・委託を限定しないと名義の所在を予測できない。 |
-| H-ALL-E-02 | hypotheses | registered | 【層横断・採算の分担 v2】投入物価の上昇局面では、長期の固定価格請負を抱える元請（総合建設）が損失を先に吸収し、受注時に価格を決め直せる専門工事会社は損失が小さく後から採算化する。専門工事会社の利益率の先行指標は業種ではなく繰越の構成と局… |
-| V-ALL-E-001 | validations | mixed | ［記録訂正あり：下表］混合。①中核命題（長期の固定価格請負を抱える元請は投入物価上昇を吸収し、受注時に価格を決め直せる専門工事会社は遅れて採算化する）は、FY2019→2023に総合建設4社が−1.66〜−7.69pt、専門工事3社が−0.09〜+4.01ptと… |
-| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
-| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
-| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
-| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
-| V-KRV-E-016 | validations | mixed | 真の反例（三機に限る）。訂正を適用すると、根拠の一部が弱まる。①再現：カテゴリ11は6,027,209→4,862,448→3,621,085→3,584,779→2,568,384→1,911,064 t-CO2で原典と一致した。売上原単… |
-| V-ALL-E-004 | validations | contradicts | 反証的。新菱冷熱は自社研究施設（イノベーションハブ本館、2023竣工）のホールライフカーボン61.8kg-CO2e/m²・年を、J-CAT・評価期間60年・CO2＋HFCsの算定条件とA1〜C4の段階別値つきで2026年に公表しており（… |
-
-### 記録訂正の注記（自動生成：shared/record_corrections.md）
-
-本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
-
-| 引用ID | 問題 | 訂正記録 |
-|---|---|---|
-| C-HVC-E-023 | 保守比率「12年間7.8〜8.4%」は抜粋年の範囲。FY2013〜FY2025の全13期では7.39%（FY2018）〜8.79%（FY2020）。横ばいという結論は不変 | C-TAKASAGO-ER-007 |
-| K-SANKI-ER-001 | 三機工業Scope3カテゴリ11の「原単位の前年比（−19〜−28%、2023年度のみ−1%）」は絶対量の前年比。原単位の前年比は−20.6／−24.6／−14.9／−37.2／−26.0%（2021〜2025年度）で「滑らか」の根拠にならない（単調減少のみ成立、反例の核心は不変）（AUD-EQU-SANKI-02） | C-SANKI-EF-001, M-SANKI-EF-001, M-SANKI-EF-002, M-SANKI-EF-003, M-SANKI-EF-004, M-SANKI-EF-005 |
-| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
-| V-ALL-E-001 | H-XE-02の判定で利益率比の定義が揃っておらず、競合する機構（V-SHIMIZU-ER-008／V-TAISEI-ER-003）を検討していなかった。同一定義の比0.54とFisher zで再判定（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-001 |
-| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
-
-<!-- AUTO-SOURCES-END -->
