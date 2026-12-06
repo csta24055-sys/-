@@ -1,0 +1,93 @@
+{
+ "company_id": "SUMITOMO_CORP",
+ "role": "proposal",
+ "legal_name": "住友商事株式会社",
+ "legal_name_en": "Sumitomo Corporation",
+ "corporate_number": null,
+ "securities_code": "8053",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場"
+ ],
+ "established": "1919-12-24（大阪北港株式会社として設立。1952年に住友商事へ改称）",
+ "headquarters": "東京都千代田区（2018年9月に中央区から本店移転）",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行（信託口）",
+   "share": "15.83%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "STATE STREET BANK AND TRUST COMPANY 505104",
+   "share": "9.78%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "日本カストディ銀行（信託口）",
+   "share": "5.40%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "住友生命保険",
+   "share": "2.64%",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "大阪北港株式会社",
+   "period": "1919-1944",
+   "relation": "設立時の商号（埋立・不動産）"
+  },
+  {
+   "name": "住友土地工務株式会社",
+   "period": "1944-1945",
+   "relation": "住友ビルデイング合併後の商号"
+  },
+  {
+   "name": "日本建設産業株式会社",
+   "period": "1945-1952",
+   "relation": "商事会社への転換後の商号"
+  },
+  {
+   "name": "相互貿易株式会社",
+   "period": "1950-1970",
+   "relation": "1970年に合併（吸収）"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1919-1952",
+   "entity": "大阪北港→住友土地工務→日本建設産業→住友商事",
+   "relation": "predecessor",
+   "scope_note": "同一法人の商号変更。1950年に設計監理部門を日建設計として分離",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001"
+   ]
+  },
+  {
+   "period": "FY2014-FY2025",
+   "entity": "住友商事株式会社連結",
+   "relation": "self",
+   "scope_note": "IFRS連結。単体（提出会社）は別指標。SCSK・サミット等の子会社と持分法適用会社（JCOM、三井住友ファイナンス＆リース等）を含む／含まない範囲に注意",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001",
+    "S-SUMITOMO_CORP-G-002"
+   ]
+  },
+  {
+   "period": "2026-03",
+   "entity": "SCSK株式会社",
+   "relation": "subsidiary",
+   "scope_note": "公開買付けにより上場廃止、完全子会社化の方向",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結IFRS（FY2014以降確認）。1株指標は2026年7月1日の4分割前基準。法人番号は未取得（国税庁サイト未確認）のためnull。",
+ "source_ids": [
+  "S-SUMITOMO_CORP-G-001",
+  "S-SUMITOMO_CORP-G-002"
+ ]
+}
