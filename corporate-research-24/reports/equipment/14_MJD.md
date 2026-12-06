@@ -410,3 +410,101 @@ W1Bは凍結スナップショットとの矛盾を5点挙げている。本報�
   - DHCへの関与件数の年次系列がない。
   - CiNiiの書誌（C-MJD-E2-027）は内容未確認。
 - 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 178 件、解決された資料 47 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-MJD-E2-002 | 国税庁法人番号公表サイト 株式会社三菱地所設計の情報 | 国税庁 |  | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001081968 | full |  |
+| S-MJD-E-002 | 三菱地所設計 沿革 | 三菱地所設計 |  | https://www.mjd.co.jp/about/history/ | partial | S-MJD-G-002 |
+| S-MJD-E-001 | 三菱地所設計 会社概要 | 三菱地所設計 | 2026-04-01 | https://www.mjd.co.jp/about/company/ | partial | S-MJD-G-001 |
+| S-MJD-E-004 | 決算公告 2025年度（2025-04〜2026-03） | 三菱地所設計 | 2026-06-26 | https://www.mjd.co.jp/about/publicnotice/20260626.pdf | full | S-MJD-G-006 |
+| S-MJD-E-005 | 決算公告 2024年度（2024-04〜2025-03） | 三菱地所設計 | 2025-06-27 | https://www.mjd.co.jp/about/publicnotice/20250627.pdf | full |  |
+| S-MJD-E-006 | 決算公告 2019年度（2019-04〜2020-03） | 三菱地所設計 | 2020-06-26 | https://www.mjd.co.jp/about/publicnotice/20200626.pdf | full |  |
+| S-MJD-E-007 | 決算公告 2016年度（2016-04〜2017-03） | 三菱地所設計 | 2017-06-30 | https://www.mjd.co.jp/about/publicnotice/20170630.pdf | full | S-MJD-G-007 |
+| S-MJD-E2-001 | 三菱地所株式会社 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 三菱地所株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBLA.pdf | partial | S-MEC-G-001 |
+| S-MJD-ER-001 | 特許第6453951号（JP6453951B1）変風量コアンダ空調システム（Google Patents書誌・要約・請求項） | Google Patents（特許庁公報の転載） | 2019-02-21 | https://patents.google.com/patent/JP6453951B1/ja | partial |  |
+| S-MJD-E2-022 | CiNii Research 検索「三菱地所設計」（opensearch json） | 国立情報学研究所 CiNii Research |  | https://cir.nii.ac.jp/opensearch/all?q=%E4%B8%89%E8%8F%B1%E5%9C%B0%E6%89%80%E8%A8%AD%E8%A8%88&format=json | metadata_only |  |
+| S-MJD-E-014 | ソリューション 環境デザイン／カーボンニュートラル／ZEB | 三菱地所設計 |  | https://www.mjd.co.jp/solutions/environmental-design/ | partial |  |
+| S-MJD-E-010 | 設備設計者が語る。環境・設備のアイデアノート Vol.28 北國銀行 富山支店 | 三菱地所設計 | 2026-09-14 | https://www.mjd.co.jp/insights/81516/ | partial |  |
+| S-MJD-E2-009 | データセンタにおける計画・設計の留意点（特集 iDCを取り巻く技術） | 電気設備学会（電気設備学会誌 29巻12号 pp.982-988） | 2009 | https://www.jstage.jst.go.jp/article/ieiej/29/12/29_982/_pdf/-char/ja | full |  |
+| S-MJD-E2-014 | 組織改正および役員幹部異動のお知らせ（2024年4月1日付） | 三菱地所設計 | 2024-03-05 | https://www.mjd.co.jp/files/news_detail/file/948/file.pdf | full |  |
+| S-MJD-E2-015 | 組織改正および役員幹部異動のお知らせ＋組織図（2026年4月1日付） | 三菱地所設計 | 2026-03-06 | https://www.mjd.co.jp/wp-content/uploads/2026/03/20260306_%E4%B8%89%E8%8F%B1%E5%9C%B0%E6%89%80%E8%A8%AD%E8%A8%88_%E7%B5%84%E7%B9%94%E6%94%B9%E6%AD%A3%E3%83%BB%E5%BD%B9%E5%93%A1%E5%B9%B9%E9%83%A8%E7%95%B0%E5%8B%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%8B%E7%B5%84%E7%B9%94%E5%9B%B3.pdf | full |  |
+| S-MJD-E-008 | 三菱地所設計 組織図（2026年4月1日付） | 三菱地所設計 | 2026-04-01 | https://www.mjd.co.jp/wp-content/themes/mjd/lib/pdf/about/organization_20260401.pdf | partial |  |
+| S-MJD-E-009 | 設備設計者が語る。環境・設備のアイデアノート Vol.27 ホールライフカーボン時代の既存建物の価値再生とBCP強化 | 三菱地所設計 | 2026-04-28 | https://www.mjd.co.jp/insights/80506/ | partial |  |
+| S-MJD-E-013 | 設備設計者が語る。環境・設備のアイデアノート Vol.04 Air-Soarer 新菱神城ビル | 三菱地所設計 | 2022-12-28 | https://www.mjd.co.jp/insights/53263/ | partial |  |
+| S-MJD-E2-004 | ZEBを目指した中規模事務所ビルの計画と検証（第30報）ダイナミックレンジ放射空調システムの検証および運用改善 | 空気調和・衛生工学会（令和4年度大会学術講演論文集 第10巻 pp.105-108） | 2023-10-27 | https://www.jstage.jst.go.jp/article/shasetaikai/2022.10/0/2022.10_105/_pdf/-char/ja | full |  |
+| S-MJD-E2-020 | 高砂熱学イノベーションセンターにおける環境・設備計画と実施（高砂熱学イノベーションセンター報 No.37） | 高砂熱学工業（イノベーションセンター報） | 2023 | https://www.tte-net.com/lab/report/pdf/2023_9.pdf | partial |  |
+| S-MJD-E2-008 | 大規模な地域導管を有する熱供給施設におけるシステム効率向上の研究（第1報）新プラント計画と大規模な地域導管における流量解析 | 空気調和・衛生工学会（2025年大会学術講演論文集 第2巻 pp.117-120） | 2025 | https://www.jstage.jst.go.jp/article/shasetaikai/2025.02/0/2025.02_117/_pdf/-char/ja | full |  |
+| S-MJD-E-003 | 三菱地所設計 役員一覧（2026年4月1日付） | 三菱地所設計 | 2026-04-01 | https://www.mjd.co.jp/about/officer/ | partial | S-MJD-G-003 |
+| S-MJD-E2-010 | 特開2026-2514 空調システム（新菱冷熱工業・三菱地所設計；特許7663750と同一出願番号2024-100561） | IP Force（特許庁公報の転載） | 2026-01-08 | https://ipforce.jp/patent-jp-P_A1-2026-2514 | partial |  |
+| S-MJD-E2-013 | 三菱地所設計 YEAR BOOK 2019 p.12 Air-Soarer共同開発 | 三菱地所設計 | 2019 | https://www.mjd.co.jp/library/company/yearbook/2019/pageindices/index12.html | partial |  |
+| S-MJD-E2-006 | 躯体蓄熱併用型輻射空調システムを導入した次世代テナントオフィスビル（第1報）施設・設備概要について | 空気調和・衛生工学会（2013年大会学術講演論文集 第6巻 pp.53-56） | 2013 | https://www.jstage.jst.go.jp/article/shasetaikai/2013.6/0/2013.6_53/_pdf/-char/en | full |  |
+| S-MJD-E2-012 | 特許 JP6415855B2 循環システム（三菱地所設計） | Google Patents | 2018-10-31 | https://patents.google.com/patent/JP6415855B2/ja | partial | S-MEC-E2-021 |
+| S-MJD-E-015 | ソリューション 都市エネルギー（DHC） | 三菱地所設計 |  | https://www.mjd.co.jp/solutions/dhc/ | partial |  |
+| S-MJD-E-011 | 設備設計者が語る。環境・設備のアイデアノート Vol.26 みなとみらい21地区DHC | 三菱地所設計 | 2026-03-31 | https://www.mjd.co.jp/insights/79776/ | partial |  |
+| S-MJD-E2-019 | みなとみらい21熱供給センタープラント ／ PROJECTS | 三菱地所設計 | 2016-06-22 | https://www.mjd.co.jp/projects/29088/ | partial |  |
+| S-MJD-E2-021 | 第171回国会 衆議院 法務委員会 第2号 2009-03-11（三菱地所設計への設計業務発注に関する質疑） | 国立国会図書館 国会会議録検索システム | 2009-03-11 | https://kokkai.ndl.go.jp/txt/117105206X00220090311/252 | partial | S-MJD-G-018 |
+| S-MJD-E2-017 | 社内賞2012（環境賞・技術賞）プレスリリース | 三菱地所設計 | 2013-06-04 | https://www.mjd.co.jp/files/news_detail/file/253/file.pdf | full |  |
+| S-MJD-E2-005 | ZEBを目指した中規模事務所ビルの計画と検証（第14報）高温冷水利用システムの概要および放射空調システムの制御手法の開発 | 空気調和・衛生工学会（2019年大会学術講演論文集 第10巻 pp.197-200） | 2019 | https://www.jstage.jst.go.jp/article/shasetaikai/2019.10/0/2019.10_197/_pdf/-char/en | full |  |
+| S-MJD-E2-011 | 特開2020-159671 放射空調システム及びその制御方法（新菱冷熱工業・三菱地所設計） | Google Patents | 2020-10-01 | https://patents.google.com/patent/JP2020159671A/ja | partial |  |
+| S-MJD-E-012 | 設備設計者が語る。環境・設備のアイデアノート Vol.03 放射空調 新菱神城ビル | 三菱地所設計 | 2022-12-25 | https://www.mjd.co.jp/insights/53049/ | partial |  |
+| S-MJD-E2-016 | ヒートポンプ・蓄熱センター表彰にて奨励賞を受賞（JRE東五反田一丁目ビル ZEB化改修） | 三菱地所設計（ジャパンリアルエステイト投資法人と連名） | 2024-07-23 | https://www.mjd.co.jp/news/54135/ | full |  |
+| S-RED-E-004 | 三菱地所株式会社 有価証券報告書 第113期（平成28年4月1日〜平成29年3月31日） | 三菱地所株式会社 | 2017-06 | https://www.mec.co.jp/ir/library/2017/4Q/mec113y_0.pdf | partial | S-RED-G-014 |
+| S-MEC-E2-007 | 三菱地所株式会社 有価証券報告書 第116期（2019年度） | 三菱地所株式会社 | 2020 | https://www.mec.co.jp/ir/library/2020/4Q/mec116y_0.pdf | partial |  |
+| S-RED-E-003 | 三菱地所株式会社 有価証券報告書 第118期（2021年4月1日〜2022年3月31日） | 三菱地所株式会社 | 2022-06 | https://www.mec.co.jp/ir/library/2022/4Q/mec118y_0.pdf | partial | S-RED-G-018 |
+| S-MJD-E2-003 | Gビズインフォ 株式会社三菱地所設計（法人番号4010001081968） | 経済産業省 gBizINFO |  | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4010001081968 | partial |  |
+| S-RED-E-006 | Gビズインフォ 法人活動情報（特許情報）分類ごとの件数 株式会社三菱地所設計（法人番号4010001081968） | 経済産業省 Gビズインフォ |  | https://info.gbiz.go.jp/hojin/patent?Category=1&hojinBango=4010001081968 | full |  |
+| S-MEC-E2-019 | Gビズインフォ 法人活動情報（特許情報）分類ごとの件数（法人番号2010001008774） | 経済産業省 Gビズインフォ | 2026-12-06 | https://info.gbiz.go.jp/hojin/patent?Category=1&hojinBango=2010001008774 | full |  |
+| S-TOBU_REAL_ESTATE-E2-008 | gBizINFO 法人活動情報（特許情報）東武不動産株式会社 | 経済産業省 gBizINFO（特許庁データ） | 2026-12-06 | https://info.gbiz.go.jp/hojin/patent?Category=1&hojinBango=5010601038334 | full |  |
+| S-MJD-E2-018 | INSIGHTS R&D（R&D推進部・R&D WORKS／DISCUSSION一覧） | 三菱地所設計 |  | https://www.mjd.co.jp/rd/ | partial |  |
+| S-MJD-E2-007 | 空調用冷却水システムの長寿命化に向けた設計・施工・運用・保守方法に関する研究（第1報）研究の背景と目的 | 空気調和・衛生工学会（2023年大会学術講演論文集 第10巻 pp.17-20） | 2023 | https://www.jstage.jst.go.jp/article/shasetaikai/2023.10/0/2023.10_17/_pdf/-char/ja | full |  |
+| S-MJD-E-018 | 持続可能な社会へ（SDGsへの取り組み） | 三菱地所設計 |  | https://www.mjd.co.jp/about/sdgs/ | partial |  |
+| S-MJD-E-016 | 採用情報 キャリアパス | 三菱地所設計 |  | https://www.mjd.co.jp/jobs/career/ | partial | S-MJD-G-015 |
+| S-MJD-E-017 | 採用情報 教育・研修制度 | 三菱地所設計 |  | https://www.mjd.co.jp/jobs/training/ | partial | S-MJD-G-014 |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-RED-E-005 | validations | mixed | 実測公開は継続している：新菱神城ビルの運用検証（自然エネルギー活用68%、COP4.9→5.7）、高砂熱学イノベーションセンター運用BEI0.11、みなとみらい21DHCのシステムCOP17%向上、ZEB実証シリーズ第19報・第30報。原仮… |
+| V-XE-021 | validations | mixed | 三井不動産11・東急不動産5・住友不動産0と本体は少なく、三菱地所本体も三菱地所設計を除くと最大5件で予測と整合。ただし森ビルは本体所属の空調論文65件（蓄熱46件）で、自社に設計・運転機能を持つデベロッパーでは本体に技術成果が現れる。反証… |
+| V-MJD-ER-001 | validations | contradicts | 反例は成立する：新菱神城ビルの運用COP4.9→5.7・自然エネルギー活用68%（C-MJD-E2-012）、高砂熱学イノベーションセンターの運用BEI0.11（C-MJD-E2-025）、みなとみらい21DHCのシステムCOP約10年で1… |
+| K-RED-E-001 | counterexamples | revalidated | 実測運用データは設計値と並んで継続公開されている（新菱神城ビルCOP4.9→5.7・自然エネルギー活用68%、高砂熱学イノベーションセンター運用BEI0.11、みなとみらい21DHCシステムCOP17%向上）。原仮説の反証条件「実測値を継続… |
+| V-RED-E-013 | validations | supports | 三菱地所設計についても、親会社有報の気候変動指標はグループ全体値のみで当社単独のScope1〜3は無い一方、人的資本指標（女性管理職10.7%等）は当社名で親会社有報に個社開示されている。環境は連結吸収・人的資本は個社開示という非対称は東武… |
+| X-RED-E-003 | transfers | supported | 環境データは親会社連結に吸収、人的資本指標は親会社有報に個社記載という非対称が両社で同型。適用条件：非上場100%子会社で親会社が有報提出会社。 |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-MJD-ER-005 | validations | supports | 予測1（収益増減は件数・単価で説明）：FY2025の説明も「売上件数減・1件当たり金額増」で、件数当たり営業収益は+11.2%（C-MJD-ER-006）と標本外年で支持。予測2（運用受託・ESCO・性能保証型契約の公表がない）：当社DHC… |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| V-MJD-ER-010 | validations | mixed | 帰属の主命題は当社で整合する：当社は熱源資産を持たず（有形固定資産213百万円、C-MJD-E-019）、DHCの運転支援も設計監理・コンサルとして提供し（C-MJD-ER-009）、収益は件数×単価で説明される（C-MJD-ER-006）… |
+| H-MJD-E-01 | hypotheses | candidate | 設計フィー型の当社では、環境性能（ZEB・WLC）の価値は建物所有者のリーシング・資産価値を通じて顕在化し、当社収益は性能の実測成果ではなく採択・受注に連動する。 |
+| H-RED-E-03 | hypotheses | registered | 三菱地所設計の収益は設計監理の受注件数×1件当たり金額で決まり、竣工後の実測性能に連動する契約は確認されない。実測運用データは、建築主・施工者・大学との共同研究として学会で公表され、技術的評判と次の受注の材料になるが、当社の収益変数には直接… |
+| H-MJD-E-02 | hypotheses | candidate | 当社の設備技術開発は施工者・大学・メーカーとの共同により分担され、知的所有・責任・コミッショニングは当社単独に集中しない。 |
+| V-RED-E-006 | validations | mixed | 単独の例：JP6415855B2（2014年出願、当社単独）と2013年の躯体蓄熱併用輻射空調（当社3名のみの著者）。共同の例：Air-Soarer（新菱冷熱・芝浦工大・協立エアテック）、放射空調カスケード制御・床放射×床吹出し（新菱冷熱と… |
+| V-MJD-ER-002 | validations | mixed | 反例の2件（JP6415855B2単独出願、2013年の当社3名のみの報告）は事実で、原仮説の反証条件「単独開発の主要技術が複数」に形式上触れる。一方、新たに確認したAir-Soarerの特許第6453951号はGoogle Patents… |
+| K-RED-E-005 | counterexamples | revalidated | 当社単独出願の空調特許JP6415855B2（2014年出願）と、当社所属者のみが著者の2013年の躯体蓄熱併用輻射空調の報告があり、「技術開発は当社単独に集中しない」の反証条件（単独開発の主要技術が複数）に形式上該当する。 |
+| H-RED-E-04 | hypotheses | registered | 三菱地所設計の主要空調技術は、概念・初期発明は当社単独でも行われる（2013年の輻射空調報告、2014年出願の循環システム特許）が、製品化・実建物での検証・コミッショニングは施工者（新菱冷熱工業）・メーカー・大学との共同で行われ、旗艦技術の… |
+| V-MJD-ER-006 | validations | mixed | 予測3（実測検証論文の主要共著者に施工者・大学）は支持（C-MJD-E2-012：新菱冷熱工業・芝浦工大中心、当社3名）。予測2は形式上不成立：Air-Soarerの特許第6453951号はGoogle Patentsで新菱冷熱工業・芝浦工… |
+| K-MJD-ER-001 | counterexamples | revalidated | 当社が設計・全体統括を担ったと自社が記すAir-Soarerの特許第6453951号は、Google Patentsの書誌で新菱冷熱工業・芝浦工業大学・協立エアテックの3者名義で、当社は出願人に表示されない。H-RED-E-04の予測2『受… |
+| H-MJD-ER-01 | hypotheses | registered | 三菱地所設計の空調・熱技術では、概念・初期発明は当社単独でも生じる（2013年の輻射空調報告、2014年出願の循環システム特許）が、実建物への実装・検証・製品化は施工者（新菱冷熱工業）・メーカー・大学との共同で行われ、その知的財産の名義は当… |
+| H-MJD-E-03 | hypotheses | candidate | DHCの更新周期（25〜35年）と更新計画の長期性が、当社の都市エネルギー業務を長期継続需要にしている一方、資産・運転リスクは別法人にある。 |
+| V-RED-E-007 | validations | inconclusive | 更新例：みなとみらい21のセンタープラント（1989年稼働→2014〜2025更新）、第2プラント（1997年稼働→2020〜2024更新）。新設例：大阪エネルギーサービス第2プラント（2012年度受賞）、みなとみらい21第3プラント計画（… |
+| H-MJD-E-04 | hypotheses | candidate | 当社は親会社・グループ向け売上と資金集中（CMS）により事業が親会社の開発パイプラインに強く依存し、技術投資の意思決定はグループ全体の資本配分に制約される。 |
+| V-RED-E-008 | validations | contradicts | 親会社向け比率は29.1%→27.5%→23.8%→23.3%と低下し、親会社以外の収益は+74%（12,429→21,675百万円）で親会社向け（+29%）を上回る。原仮説の予測2「外部比率は低下または横ばい」は不成立で反証条件に該当（K… |
+| V-MJD-ER-003 | validations | contradicts | 反例は分母を替えても方向として成立する：当社単体の売掛金に占める親会社向けは44.3%→38.4%→35.0%→34.7%（C-MJD-ER-002）、開示兄弟会社を加えたグループ向け下限も30.8%→25.2%（C-MJD-ER-005）… |
+| K-RED-E-002 | counterexamples | revalidated | 親会社向け売上の比率は29.1%（FY2016）→23.3%（FY2025）に低下し、親会社以外の収益は+74%で親会社向け（+29%）を上回る。売上依存の予測に反する。 |
+| H-RED-E-05 | hypotheses | rejected | 【棄却記録】三菱地所設計の事業は親会社向け売上により親会社の開発パイプラインに強く依存し、外部クライアント案件の比率は低下または横ばいである（H-MJD-E-04の売上依存部分）。 |
+| H-RED-E-12 | hypotheses | registered | 三菱地所設計の親会社依存は売上比率（親会社向け約23〜29%）よりも、資金（CMS預け金）、役員兼任、親会社有報上の「三菱地所グループ技術支援」という位置付けを通じた統治・資金面で強い。 |
+| V-MJD-ER-007 | validations | supports | 予測2のうちCMSは4期すべてで継続し、FY2025は短期借入金もCMSの対象として注記される（C-MJD-ER-001）。親会社からの出向者の賞与負担も4期継続（C-MJD-ER-003）。予測1は定義どおりの比率（親会社有報の設計監理収… |
+| H-RED-E-09 | hypotheses | registered | 不動産・設計クラスタでは、設備・熱の技術成果（空調特許・設備技術論文・DHC運転データ）は資本を保有するデベロッパー本体ではなく、設計子会社・熱供給子会社など専門子会社の名義に現れ、本体の技術職務は発注・調整・テナント工事・資産技術支援に寄… |
+| V-MJD-ER-004 | validations | mixed | 三菱地所グループ内では原仮説の予測どおり、空調系の論文所属は当社203件・丸の内熱供給12件に対し本体は最大5件（RUN-XE-02、2015〜2025年、部分一致の差による上限）、空調特許は当社24件・本体0件（C-RED-E-012）で… |
+| K-XE-004 | counterexamples | revalidated | 森ビル所属の空調論文65件（蓄熱46件）。設計・運転を内製するデベロッパーでは本体に技術成果が現れ、「デベロッパー本体ではなく専門子会社」という一般化の境界条件（本体の役割）を示す。特許での再検定が必要。 |
+| H-TOBU_REAL_ESTATE-ER-01 | hypotheses | registered | 不動産クラスタで設備・熱の技術成果（空調論文・特許・熱源運転データ）が法人本体の名義に現れるかは、その本体が中央熱源・地域冷暖房等の設計または運転の技術判断を担うかで決まる。資本保有・発注・PM型の本体（東武不動産、三菱地所本体）では成果は… |
+| V-MJD-ER-009 | validations | supports | 三菱地所本体の空調論文は2015〜2025年の11年間で最大5件（当社を部分一致で含む208件と当社203件の差）で、3年5件の閾値に届かず反証条件に当たらない。設計を担う当社203件、運転を担う丸の内熱供給12件と、技術判断の役割を担う法… |
+| H-RED-E-11 | hypotheses | registered | 三菱地所グループの地域冷暖房は、計画・設計（三菱地所設計）—所有・運転（丸の内熱供給、連結65.6%）—需要家（三菱地所本体）の連鎖がグループ内で閉じ、新築超高層（常盤橋タワー）でもビル内に熱供給会社のサブプラントを置く形で接続が選択される… |
+| V-MJD-ER-008 | validations | inconclusive | 当社はFY2016に丸の内熱供給から設計監理業務293,994千円を受託しており（C-MJD-ER-004）、グループ内で設計（当社）と所有・運転（丸の内熱供給）が別法人として接続する構図は当社側の資料でも確認された。当社DHCページは業務… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+
+<!-- AUTO-SOURCES-END -->
