@@ -1,0 +1,33 @@
+# 1. 総合層の検証判定の内訳（全V）
+{'mixed': 161, 'contradicts': 86, 'inconclusive': 85, 'supports': 74} n= 406
+事後(out_of_sample=True)の判定: {'mixed': 149, 'contradicts': 78, 'inconclusive': 38, 'supports': 69}
+仮説の水準別: {'company': {'mixed': 89, 'contradicts': 69, 'inconclusive': 59, 'supports': 24}, 'cluster': {'mixed': 63, 'contradicts': 14, 'supports': 32, 'inconclusive': 19}, 'cross': {'contradicts': 3, 'supports': 18, 'mixed': 9, 'inconclusive': 7}}
+仮説状態（水準別）: {'company': {'candidate': 83, 'registered': 48}, 'cluster': {'registered': 67, 'untestable': 4, 'rejected': 7}, 'cross': {'registered': 5}, 'reconciled': {'registered': 8}}
+
+# 2. Vの証拠到達性（全V）
+一次到達 396 独立原典到達 103 未確認資料のみ 4 資料に解決できない 0 n= 406
+
+# 3. 主要結論群ごとの支持指数（フィルタ別）
+結論 | nV(判定あり) | A | P | I | U除外 | O | W | 独立原典到達のV数 | 原典系統数
+MC1 資本の回復 | 16 {'mixed': 7, 'contradicts': 2, 'supports': 7} | +0.31(混合) | +0.31(混合) | +0.00(混合) | +0.31(混合) | +0.27(混合) [nO=15] | +0.31(混合) | 2 | 15
+MC2 本体人員の非弾性・成長経路 | 25 {'mixed': 8, 'contradicts': 1, 'supports': 16} | +0.60(支持) | +0.60(支持) | +1.00(支持) | +0.60(支持) | +0.71(支持) [nO=17] | +0.58(支持) | 1 | 25
+MC3 コスト局面の層別負担 | 16 {'contradicts': 2, 'mixed': 12, 'supports': 2} | +0.00(混合) | +0.00(混合) | -0.11(混合) | +0.00(混合) | +0.00(混合) [nO=14] | +0.00(混合) | 9 | 20
+MC4 損失年の主導経路 | 9 {'contradicts': 2, 'mixed': 4, 'supports': 3} | +0.11(混合) | +0.11(混合) | -0.33(反する) | +0.11(混合) | +0.11(混合) [nO=9] | +0.11(混合) | 3 | 17
+MC5 成長投資の実行 | 11 {'mixed': 6, 'contradicts': 3, 'supports': 2} | -0.09(混合) | -0.09(混合) | n/a | -0.09(混合) | -0.09(混合) [nO=11] | -0.10(混合) | 0 | 10
+MC6 人員の粘着性 | 4 {'mixed': 3, 'supports': 1} | +0.25(混合) | +0.25(混合) | n/a | +0.25(混合) | +0.25(混合) [nO=4] | +0.25(混合) | 0 | 7
+MC7 処分・制度の経路 | 13 {'mixed': 9, 'supports': 4} | +0.31(混合) | +0.31(混合) | +0.31(混合) | +0.31(混合) | +0.27(混合) [nO=11] | +0.31(混合) | 13 | 18
+MC8 経営者の出自と配分 | 2 {'supports': 2} | +1.00(支持) | +1.00(支持) | n/a | +1.00(支持) | +1.00(支持) [nO=2] | +1.00(支持) | 0 | 2
+MC9 親子境界・顧客比率 | 11 {'supports': 7, 'mixed': 4} | +0.64(支持) | +0.64(支持) | +0.67(支持) | +0.64(支持) | +0.64(支持) [nO=11] | +0.63(支持) | 3 | 21
+MC10 ストックの低変動 | 3 {'contradicts': 2, 'mixed': 1} | -0.67(反する) | -0.67(反する) | -1.00(反する) | -0.67(反する) | -0.50(反する) [nO=2] | -0.65(反する) | 1 | 6
+
+# 4. 独立原典に到達するVの内訳（主要結論群別、資料種別）
+MC1 資本の回復 ['news'] ['S-SOJITZ-G-006']
+MC2 本体人員の非弾性・成長経路 ['statistics'] ['S-XG-001']
+MC3 コスト局面の層別負担 ['statistics'] ['S-XG-001']
+MC4 損失年の主導経路 ['news', 'statistics'] ['S-PWR-G-006', 'S-PWR-G-009', 'S-SUMITOMO_CORP-G2-010', 'S-XG-001']
+MC5 成長投資の実行 [] []
+MC6 人員の粘着性 [] []
+MC7 処分・制度の経路 ['diet_record', 'government', 'news'] ['S-CHUBU-G-003', 'S-CHUBU-GR-003', 'S-KAJIMA-G-008', 'S-OBAYASHI-G2-010', 'S-OBAYASHI-G2-011', 'S-OBAYASHI-G2-013', 'S-PWR-G-010', 'S-PWR-G-012']
+MC8 経営者の出自と配分 ['public_agency_registry'] ['S-XG-004']
+MC9 親子境界・顧客比率 ['government', 'news', 'statistics'] ['S-TOBU_REAL_ESTATE-G2-003', 'S-TOBU_REAL_ESTATE-G2-004', 'S-TOBU_REAL_ESTATE-G2-005', 'S-TOBU_REAL_ESTATE-G2-016', 'S-TRG-G-010']
+MC10 ストックの低変動 ['statistics'] ['S-TOBU_REAL_ESTATE-G2-005']
