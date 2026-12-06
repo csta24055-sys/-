@@ -1,0 +1,42 @@
+[
+ {
+  "k_id": "K-ALL-E-001",
+  "genuine": false,
+  "v_id": "V-KRV2-E-001",
+  "verdict": "inconclusive",
+  "agrees_with_raiser": false,
+  "note": "数値（C-ALL-E-004）は再現するが、部分期間の差は標本誤差と区別できず（並べ替え検定p=0.14〜0.27、2期遅れp=0.053〜0.16、多重比較あり）、前期の信頼区間は正の値を含む。反例はH-VAL-E-007の事前登録の予測・反証条件（関電工・エクシオ、2026〜2030年）に当たらず、繰越の構成も観測していない。探索的な兆候。発見元初版V-ALL-E-009には不同意、発見元系列の訂正V-ALL-EF-006の『識別できない』には同意。"
+ },
+ {
+  "k_id": "K-TAKENAKA-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV2-E-002",
+  "verdict": "contradicts",
+  "agrees_with_raiser": false,
+  "note": "予測1の不成立（効く開示は4件中0〜2件）は燃料の扱いと独立に成り立つ。ただし排出の構成要素でない活動量（連結売上高・建設事業売上高）では、5%超の4件すべてで原単位項が支配し、『施工活動量の項が支配的』という機構は支持されない。欠ける項は施工の燃料原単位。V-KRV-E-009を訂正。発見者V-TAKENAKA-ER-007（mixed）とは機構で不一致。"
+ },
+ {
+  "k_id": "K-KAJIMA-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV2-E-003",
+  "verdict": "contradicts",
+  "agrees_with_raiser": true,
+  "note": "FY2022（+14.7%、開示事象なし）は、排出の構成要素でない連結売上高（+0.140）・単体完成工事高（+0.152）でも活動量項が原単位項より大きく、反例の中心は燃料を使わなくても成り立つ。ただしFY2023〜FY2025は逆符号で、『総合建設は活動量が支配』という一般化は不支持。V-KRV-E-012のFY2024の根拠（燃料との同方向）を訂正。発見者V-KAJIMA-ER-006とはFY2022の実質で一致、一般化と判定の強さで不一致。"
+ },
+ {
+  "k_id": "K-TRG-E-006",
+  "genuine": true,
+  "v_id": "V-KRV2-E-005",
+  "verdict": "contradicts",
+  "agrees_with_raiser": true,
+  "note": "前提『関係内容は不変』は誤り（取引欄は第98期『業務受託』→第99期『－』、K-ITOCHU-ER-001）。ただし変化の向きはH-TRG-E-04（本体の産業不動産開発の施工機能へ移動）と合わず、H-ITOCHU-E-03への反例としての結論と棄却は維持される。V-TRG-E-016は判定維持・根拠一部撤回。"
+ },
+ {
+  "k_id": "K-ITOCHU-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV2-E-005",
+  "verdict": "contradicts",
+  "agrees_with_raiser": true,
+  "note": "第98・99期の中設エンジ行を原典で再確認（C-KRV2-E-006）。K-TRG-E-006・V-TRG-E-016の前提を正しく訂正している。H-TRG-E-04の棄却への影響は根拠の差し替えにとどまる。対象仮説H-TRG-E-12への判定はV-KRV-E-007で既に独立再検証済み。"
+ }
+]
