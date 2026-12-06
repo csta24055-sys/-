@@ -34,7 +34,8 @@ TYPES = ["一問一答", "用語説明", "穴埋め", "選択", "正誤", "理�
 LEVELS = ["初級", "中級", "上級"]
 CITE = re.compile(r"〔([^〔〕]*?[GE]\d{2}-\d{4}[^〔〕]*?)〕")
 UID = re.compile(r"[GE]\d{2}-\d{4}")
-NUM = re.compile(r"(?<![A-Za-z\-])\d[\d,，]*(?:\.\d+)?")
+NUM = re.compile(r"(?<![A-Za-z\-\d.,])\d[\d,，]*(?:\.\d+)?")
+SECREF = re.compile(r"(?<![\d.])\d{1,2}\.\d{1,2}(?=\s*(?:節|で扱|を参照|参照|の表|の図))")
 
 _UNITS: dict | None = None
 
@@ -65,6 +66,7 @@ def norm_num(s: str) -> str:
 def nums_of(text: str) -> set[str]:
     t = re.sub(r"[SRCMHVXK]-[A-Z][A-Z0-9_\-]*-\d{2,4}|[GE]\d{2}-\d{4}|[GE]-X-Q\d+|Q\d+|\b[GE]\d{2}\b", " ", text)
     t = t.translate(str.maketrans("０１２３４５６７８９．，", "0123456789.,"))
+    t = SECREF.sub(" ", t)  # 教材内の節番号の参照（「14.4 で扱う」）は数値の照合から除く
     return {norm_num(m.group(0)) for m in NUM.finditer(t)}
 
 
@@ -244,7 +246,48 @@ def check_questions(rid: str, h3: dict) -> tuple[list[str], dict]:
                    "categories": {c: sum(1 for q in Q if q.get("category") == c) for c in ("暗記", "構造理解")}}
 
 
+def h3_of(rid: str) -> dict:
+    p = textbook_path(rid)
+    return sections_of(p.read_text(encoding="utf-8"))[1] if p else {}
+
+
+def check_cross(xid: str) -> dict:
+    """24 社横断問題（G-X・E-X）：節は「G03:13.1」の形で、その章の教材に実在すること。単位は同じ層の報告書のもの。"""
+    qp, ap = LEARN / "07_questions" / f"{xid}.json", LEARN / "08_answers" / f"{xid}.json"
+    if not qp.is_file() or not ap.is_file():
+        return {"report_id": xid, "ok": False, "problems": ["Q0 問題か解答のファイルが無い"]}
+    Q, A = json.loads(qp.read_text(encoding="utf-8")), json.loads(ap.read_text(encoding="utf-8"))
+    probs, cache, bad_sec, bad_unit, bad_vocab = [], {}, [], [], []
+    if {q["id"] for q in Q} != {a["id"] for a in A}:
+        probs.append("Q1 問題と解答の ID が一対一でない")
+    U = units()
+    ai = {a["id"]: a for a in A}
+    for q in Q:
+        if q.get("type") not in TYPES or q.get("category") not in ("暗記", "構造理解") or q.get("level") not in LEVELS:
+            bad_vocab.append(q["id"])
+        for s in q.get("textbook_sections", []) + ai.get(q["id"], {}).get("textbook_sections", []):
+            m = re.match(r"^([GE]\d{2})[:§](\d+(?:\.\d+)?)$", str(s))
+            if not m or m.group(1)[0] != xid[0]:
+                bad_sec.append(f"{q['id']}:{s}")
+                continue
+            h3 = cache.setdefault(m.group(1), h3_of(m.group(1)))
+            if m.group(2) not in h3:
+                bad_sec.append(f"{q['id']}:{s}")
+        for x in q.get("unit_ids", []):
+            if x not in U or x[0] != xid[0]:
+                bad_unit.append(f"{q['id']}:{x}")
+    if bad_vocab:
+        probs.append(f"Q2 形式・区分・水準の語彙が不正 {bad_vocab[:6]}")
+    if bad_sec:
+        probs.append(f"Q3 教材に無い節（G03:13.1 の形で同じ層の章）{len(bad_sec)}: {bad_sec[:6]}")
+    if bad_unit:
+        probs.append(f"Q3 実在しない・他層の単位 ID {bad_unit[:6]}")
+    return {"report_id": xid, "ok": not probs, "problems": probs, "questions": len(Q)}
+
+
 def check(rid: str, stage: str = "all") -> dict:
+    if rid.endswith("-X"):
+        return check_cross(rid)
     probs, info = check_textbook(rid)
     h3 = info.get("h3", {})
     if stage in ("all", "writer"):
@@ -276,6 +319,7 @@ def main() -> int:
     else:
         for r in res:
             r["num_mismatch"] = r.get("num_mismatch", [])[:15]
+            r["cited_units"] = len(r.get("cited_units", []))
         print(json.dumps(res, ensure_ascii=False, indent=1)[:12000])
     return 0 if all(r["ok"] for r in res) else 1
 
