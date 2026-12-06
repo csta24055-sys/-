@@ -272,3 +272,84 @@ W1は資料が少ない単位だった。本タスクでは不足を補うため
 - 独立監査：AUDIT-general-B1-W7（2026-12-06）。判定はneeds_fix（critical 0／major 1／minor 5）。記録は audit/reviews/general_KANEMATSU.md にある。
 - 修正：KANEMATSU-general-W7FIX（2026-12-06）。対応した指摘は次の6件。AUD-GEN-KANEMATSU-01（判断主体の逆読み、major）、02（実行率の範囲不一致）、03（計画名称変更の理由）、04（危機処理パターンの過度な一般化）、05（二次資料の重み付け）、06（会計基準の区分）。修正記録は audit/findings/general_KANEMATSU_fixlog.md にある。本版は再検証待ちである。
 - W6Vの独立検証（shared/models/general_w6_validation.md）：W6Vが本報告の依拠する仮説をcontradicts・mixedと判定した記録はなく、並行改訂の統合（shared/dependencies/general_hypothesis_branches.md）にも兼松の仮説は含まれない。H-KANEMATSU-GR-01はinconclusiveである（V-VAL-G-021）。記録訂正一覧（shared/record_corrections.md）に、本報告の引用記録に関する項目はない。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 175 件、解決された資料 20 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-KANEMATSU-G-001 | 兼松株式会社 有価証券報告書 第131期（2024年4月〜2025年3月） | 兼松株式会社（EDINET提出） | 2025-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7BP.pdf | partial | S-KANEMATSU-E-001 |
+| S-KANEMATSU-G-003 | 兼松株式会社 有価証券報告書 第121期（2014年4月〜2015年3月） | 兼松株式会社（EDINET提出） | 2015-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100531W.pdf | partial | S-KANEMATSU-E-002 |
+| S-KANEMATSU-G-004 | 兼松株式会社 有価証券報告書 第123期（2016年4月〜2017年3月） | 兼松株式会社（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AKTK.pdf | partial |  |
+| S-KANEMATSU-G-002 | 兼松株式会社 半期報告書 第133期中（2026年4月〜2026年9月） | 兼松株式会社（EDINET提出） | 2026-11-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZF30.pdf | partial |  |
+| S-TRS-G-001 | 兼松株式会社 有価証券報告書 第132期（2025年4月〜2026年3月） | 兼松株式会社（会社IRサイト掲載、EDINET提出書類と同一体裁） | 2026-06-22 | https://www.kanematsu.co.jp/securities_reports/SR_2026_4q | partial |  |
+| S-KANEMATSU-GR-001 | 第145回国会 衆議院 法務委員会 1999-07-09 渡辺喜美委員発言（国会会議録） | 国立国会図書館 国会会議録検索システム | 1999-07-09 | https://kokkai.ndl.go.jp/txt/114505206X02219990709/25 | partial |  |
+| S-KANEMATSU-GR-002 | 第151回国会 参議院 農林水産委員会 2001-06-07 笠井亮委員発言（国会会議録） | 国立国会図書館 国会会議録検索システム | 2001-06-07 | https://kokkai.ndl.go.jp/txt/115115007X01520010607/25 | partial |  |
+| S-KANEMATSU-G-005 | 藤村聡『兼松は語る〜『兼松史料』で読み解く戦前期の歩み〜』（兼松資料叢書 別巻）神戸大学経済経営研究所 2010 | 神戸大学経済経営研究所 | 2010 | https://www.rieb.kobe-u.ac.jp/research/publication/kanematsu_japan-australia/file/historical.bekkan.pdf | partial |  |
+| S-KANEMATSU-G-006 | 総合商社からの撤退｜1999年・兼松の決断（the-shashi.com 解説記事、2026-10-15更新） | the-shashi.com（二次集約・解説サイト） | 2026-10-15 | https://the-shashi.com/tse/8020/decisions/structural-reform-1999/ | full |  |
+| S-TOYOTA_TSUSHO-G-012 | トーメンとの統合（合併）に関する二次整理ページ（the-shashi.com） | the-shashi.com（個人運営と思われる二次集約） |  | https://the-shashi.com/tse/8015/decisions/tomen-merger-2006/ | metadata_only | S-TOYOTA_TSUSHO-E-009 |
+| S-TRS-G-006 | 兼松株式会社 有価証券報告書 第112期（2005年4月〜2006年3月） | 兼松株式会社（会社IRサイト掲載） | 2006-06-28 | https://www.kanematsu.co.jp/securities_reports/SR_2006_4q_1 | partial |  |
+| S-TRS-G-005 | 兼松株式会社 有価証券報告書 第117期（2010年4月〜2011年3月） | 兼松株式会社（会社IRサイト掲載） | 2011-06-23 | https://www.kanematsu.co.jp/securities_reports/SR_2011_4q | partial |  |
+| S-TRS-G-004 | 兼松株式会社 有価証券報告書 第129期（2022年4月〜2023年3月） | 兼松株式会社（会社IRサイト掲載） | 2023-06-27 | https://www.kanematsu.co.jp/securities_reports/SR_2023_4q | partial |  |
+| S-TRS-G-007 | 兼松株式会社 2026年3月期 決算短信〔IFRS〕（連結） | 兼松株式会社（TDnet適時開示、IRサイト経由） | 2026-05-08 | https://ssl4.eir-parts.net/doc/8020/tdnet/2800395/00.pdf | partial |  |
+| S-TRS-G-003 | 兼松株式会社 有価証券報告書 第128期（2021年4月〜2022年3月） | 兼松株式会社（会社IRサイト掲載） | 2022-06-24 | https://www.kanematsu.co.jp/securities_reports/SR_2022_4q | partial |  |
+| S-CORE-007 | Yahoo Finance chart API 月次株価 8020.T (Kanematsu Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8020.T?range=max&interval=1mo&events=div,split | full |  |
+| S-TRS-G-008 | 兼松株式会社 2025年3月期 決算短信〔IFRS〕（連結） | 兼松株式会社（TDnet適時開示、IRサイト経由） | 2025-05-08 | https://ssl4.eir-parts.net/doc/8020/tdnet/2603689/00.pdf | partial |  |
+| S-TRS-G-002 | 兼松株式会社 有価証券報告書 第126期（2019年4月〜2020年3月） | 兼松株式会社（会社IRサイト掲載） | 2020-06-24 | https://www.kanematsu.co.jp/securities_reports/SR_2020_4q | partial |  |
+| S-KANEMATSU-G-008 | 兼松株式会社 採用情報トップページ（会社公式サイト） | 兼松株式会社 | 2026 | https://www.kanematsu.co.jp/recruit/ | partial |  |
+| S-KANEMATSU-G-007 | 第192回国会 環太平洋パートナーシップ協定等に関する特別委員会 2016-10-27 村岡敏英委員発言（国会会議録） | 国立国会図書館 国会会議録検索システム | 2016-10-27 | https://kokkai.ndl.go.jp/txt/119204011X00820161027/279 | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-TRS-G-002 | validations | inconclusive | 取得できた最古のセグメント値はFY2009（電子・IT 48.9%）で、1999年以前の部門別利益は無い。電子・IT系の優位は1999年改革の結果か改革以前からの継続かを区別できず、子会社分権の程度を測る変数も未取得。改革の内容自体（… |
+| V-KANEMATSU-GR-006 | validations | contradicts | 予測1：2.5年累計42,265百万円にIDAJ取得の現金対価34,300百万円を加えると76,565百万円で、取得現金が約166億円を超えない限り600億円以上となり、反証条件（累計600億円以上）が発動する見込みが高い。予測3：GSX売… |
+| V-KANEMATSU-GR-005 | validations | mixed | 予測1：上期構成比55.6%で成立方向（GSX売却益は上期に含まれない）。予測3：鉄鋼・素材・プラント+61.6%の期でも50%を維持し、反する観察はない。予測2：上期の食料の当期利益/収益は2.54%で2.0%を上回り、FY2025は下期… |
+| V-TRS-G-009 | validations | mixed | 兼松FY2020は粗利−8.5%に対し販管費−4.6%（弾性0.55）で、販管費は減少したが粗利と同率以上ではなく、反証条件は不発＝部分的な下方硬直。MISIのように粗利減少期に販管費が増加する現象は兼松では観察されない。増益期の弾性は兼松… |
+| V-TRS-G-001 | validations | mixed | 予測1（FY2020-2025で構成比≥50%）：当期利益ベースで6期中5期成立、FY2022は47.5%で不成立（鉄鋼・素材・プラントが資源高で倍増）。反証条件（連続2期<40%）は全期間で不発。営業利益ベースではFY2009 48.9%… |
+| V-TRS-G-004 | validations | mixed | 内部昇格社長4名（2004三輪：航空機・電子機器・半導体、2010下嶋：IT統括室長・米国・プラント/鉄鋼担当、2017谷川：電子・デバイス、2021宮部：電子機器・車両・航空）はいずれも電子・IT系経歴を持ち、予測「食料・鉄鋼出身の社長は… |
+| V-XG-010 | validations | mixed | 空調設備の経過按分実行率0.29〜0.40に対し、清水0.98、大林0.72と総合建設は計画に近いペースで実行。兼松は3年配分計画約930億円に対し2年で約321億円（経過按分約0.52）で中間。低実行は資産軽量・受け皿のない企業の条件付き… |
+| K-TRS-G-003 | counterexamples | revalidated | 兼松では利益が6期連続で増加する中、運転資本がFY2023ピーク→FY2024に−8.1%（処分グループ調整後−6.0%）と、MISIと同時期に圧縮。運転資本圧縮は利益ピークからの遅れを必要としない。 |
+| H-KANEMATSU-G-01 | hypotheses | candidate | 1999年の債務免除を伴う構造改革で専門商社化し、事業を子会社に分権した結果、連結利益はICT・電子系の少数高収益セグメントに集中し、規模最大の食料は低収益のまま残る構造が持続している。 |
+| H-TRS-G-01 | hypotheses | registered | 兼松の連結利益は、少なくともFY2009以降、電子・IT系（区分名は時期により電子・IT／電子・デバイス／ICT＋電子・デバイス）のセグメントが報告セグメント利益の約半分以上を占め、収益規模最大の食料セグメントの利益率は低位（当期利益ベース… |
+| K-TRS-G-001 | counterexamples | revalidated | FY2022（収益+18.7%の拡大局面）に当期利益ベースの電子・デバイス構成比が47.5%へ低下（鉄鋼・素材・プラントが3,259→6,694百万円）。予測1（≥50%）と予測3（拡大局面でも構成比不変）に対する反例。反証条件（連続2期<… |
+| V-KANEMATSU-GR-001 | validations | mixed | 反例K-TRS-G-001は成立したまま（FY2022は資源高で鉄鋼・素材・プラントが倍増し構成比47.5%）。原仮説の予測3『収益拡大局面でも構成比は大きく変わらない』は不成立。一方、FY2026上期は鉄鋼・素材・プラントが+61.6%増… |
+| H-KANEMATSU-G-02 | hypotheses | candidate | 公式の資本配分方針（ICT・DX重視）は、親会社人員配分ではなく子会社の投資・出資とポートフォリオ入替（売却を含む）として実行される。 |
+| H-TRS-G-02 | hypotheses | registered | 兼松の中期経営計画（integration 1.0/1.1）が掲げた成長投資配分（3年でDX関連約400億円＋強み分野約200億円）は計画ペースで実行されず、営業CFと資産売却による資金は負債削減と株主還元に向かい、ネットDERは目標水準（… |
+| H-KANEMATSU-GR-01 | hypotheses | registered | 兼松の成長投資は中期経営計画の期間に按分して実行されるのではなく、事業子会社（主に兼松エレクトロニクス）による離散的な大型取得と、同じ子会社系統の保有資産の売却（GSX株式等）による入替えとして実行される。計画期間の累計投資規模は大型案件の… |
+| V-VAL-G-021 | validations | inconclusive | 作成者外のデータで判定できる予測はない。中間データとして、FY2026上期の投資的支出10,189百万円と、2026年10月の兼松エレクトロニクスによるIDAJ取得（取得原価39,504百万円）がある。どちらも作成者が使ったデータで、独立証… |
+| K-TRS-G-007 | counterexamples | revalidated | 中計最初の2年で投資的支出約321億円、ネットDERは目標1.0倍程度に対し0.45倍へ低下。資本配分方針が「子会社経由で実行される」以前に、計画規模で実行されていない可能性を示す。 |
+| V-KANEMATSU-GR-002 | validations | mixed | 反例K-TRS-G-007の観察（2年時点の低い実行）は事実として残るが、FY2026には兼松エレクトロニクスがIDAJ等を取得原価39,504百万円で取得し（C-KANEMATSU-GR-009）、同じ兼松エレクトロニクスが持分法適用会社… |
+| H-KANEMATSU-G-03 | hypotheses | candidate | 経営幹部（社長・会長）は電子・ICT系を中心とする営業部門と、財務・経理の管理部門から昇任する傾向がある。 |
+| H-TRS-G-03 | hypotheses | registered | 兼松の内部昇格の社長は、当該期に利益構成比が最大の部門系統（電子・IT系、航空・車両を含む営業部門）の営業経歴者から選ばれ、財務・経理出身者は代表取締役（専務・取締役）までにとどまる。危機後の再建期（1999〜2011年）には主取引銀行出身… |
+| K-TRS-G-006 | counterexamples | revalidated | 2004-2026年の社長・会長に財務・経理出身者はおらず（財務出身は代表取締役専務止まり）、1999〜2011年は東京銀行系出身者が社長・会長・副社長を占めた。「幹部（社長・会長）は管理部門から昇任」部分への反例。 |
+| V-KANEMATSU-GR-003 | validations | contradicts | 財務・経理出身の社長・会長は2004-2026年に不在で、原仮説の管理部門部分は不成立（反例は成立）。電子・IT系営業部門部分は内部昇格4名で整合。1999年の国会会議録は再建策の一部として社長の引責を挙げており（… |
+| H-MISI-G-01 | hypotheses | candidate | 伊藤忠丸紅鉄鋼の連結利益は鋼材市況・為替という外部の駆動差に応じて拡大・縮小し、運転資本（営業債権＋棚卸資産）が緩衝容量として働いて、市況ピーク後に1〜2期遅れて資産圧縮と財務比率改善が進む。 |
+| H-TRS-G-04 | hypotheses | registered | 伊藤忠丸紅鉄鋼の運転資本（営業債権＋棚卸資産）は利益ではなく取扱額（鋼材価格×数量、すなわち収益）に連動して増減し、運転資本/収益比はほぼ一定（0.36〜0.40）で推移する。ネットDERの改善は収益縮小に伴う運転資本の受動的な放出と利益の… |
+| V-KANEMATSU-GR-004 | validations | contradicts | 兼松では利益ピークを経ずにFY2023→FY2024に運転資本が圧縮された（反例は成立）。FY2026上期は収益+11.4%・利益+51.3%の拡大局面で営業債権＋棚卸資産が+4.1%（棚卸資産+15.8%）増え、年換算の運転資本/収益比は… |
+| H-TRS-G-07 | hypotheses | registered | 専門・中堅商社（兼松・伊藤忠丸紅鉄鋼）では、2021〜2023年の価格・供給ショックで膨らんだ運転資本と負債がFY2024以降に縮小・返済され、ネットDERは両社とも過去水準・自社目標を大きく下回る水準まで低下した。放出された資金は成長投資… |
+| H-TRS-G-08 | hypotheses | registered | 専門・中堅商社では、連結利益の大半を少数の高マージン事業（兼松：電子・ICT系、MISI：北米建材・エネルギー鋼管と推定）が稼ぎ、取扱高（収益）が最大の事業は低マージンの基盤として量と顧客接点を担う「並列経路」構造をとる。高マージン経路は外… |
+| H-XG-03 | hypotheses | registered | 中期経営計画の成長投資の実行率は、投資の受け皿（不動産開発・再エネ等の資産パイプライン）を持つか否かで分かれる。受け皿を持つ総合建設は計画を経過按分でおおむね実行し（0.7〜1.0）、資産軽量の専門工事・専門商社は計画の3〜5割にとどまり、… |
+| V-KANEMATSU-GR-008 | validations | mixed | 予測1：上期末0.45倍で成立方向。予測2：上期の投資的支出は営業CFの65.4%で既に50%を超え、下期のIDAJ取得（現金343億円）により通期で営業CFを上回る可能性があり、反証条件『投資的支出が営業CFを上回る』に近づいている。予測… |
+| V-KANEMATSU-GR-007 | validations | contradicts | 中計期間2.5年の累計は配分計画約930億円の45.4%（経過按分0.55）だが、IDAJ取得の現金対価を加えると82.3%、DX関連＋強み分野約600億円に対しては127.6%に達する見込み。兼松は不動産開発・再エネの資産パイプラインを持… |
+| V-XG-025 | validations | mixed | 三機FY2025のセグメント利益は建築設備28,054、機械△918、環境1,146、不動産837百万円で、利益の約96%を建築設備が稼ぐ（少数経路への集中は成立）。しかし建築設備は受注でも全社の約9割を占める最大事業で、「取扱高最大の事業… |
+| K-KANEMATSU-GR-001 | counterexamples | revalidated | 資産軽量の専門商社である兼松で、中計期間2.5年時点の経過按分実行率は0.55だったが、2026年10月に事業子会社がIDAJ等を取得原価約395億円で取得し、3年累計の投資的支出は配分計画約930億円の約82%（DX＋強み分野約600億円… |
+| K-KANEMATSU-GR-002 | counterexamples | returned | 兼松FY2026上期の投資的支出は営業CFの65.4%で、下期に約343億円の現金対価による取得を実行。『低レバレッジ化で放出された資金は成長投資に変換されない』というクラスタ仮説の兼松部分への反例候補（FY2026通期で確定）。 |
+| V-TRS-G-003 | validations | inconclusive | 予測1（親会社ICT人員は小さいまま、連結ICT人員は大きい）はFY2025も単体5名・連結1,652名で成立するが、ICT事業を100%子会社に置く法的構造から必然的に成立し、仮説の真偽を区別しない（反証不能）。予測2（投資CFは事業売却… |
+| V-TRS-G-006 | validations | mixed | 兼松でも運転資本はFY2020→FY2023に+45%膨張しFY2023ピーク、FY2024に−8.1%（処分グループ9,217百万円を調整しても−6.0%）とMISIと同じ時期に圧縮した。しかし兼松の利益はFY2020-2025に連続増加… |
+| X-TRS-G-001 | transfers | partially_supported | 適用条件：価格高騰・供給制約期に取扱額とともに運転資本が膨張する商流型事業。差分：兼松は利益ピークなしに運転資本がFY2023ピーク→FY2024圧縮（利益起点の遅れは不成立）、ネットDERの急変は公開買付け（資本取引）由来。改訂版 … |
+| X-TRS-G-002 | transfers | partially_supported | 兼松FY2020（粗利−8.5%、販管費−4.6%）で比例未満の減少＝部分的硬直。MISIのような減益下の販管費増加は兼松では未観察。兼松は店舗網（携帯販売）等の変動費的人員を含み、構造が異なる。 |
+| V-TRS-G-010 | validations | inconclusive | MISIはセグメント・事業別の損益を開示せず、兼松型の構成比計算は不可能。会社説明（北米建材の利幅縮小が売上総利益減少の主因とされたFY2025など）は少数事業への利益依存と整合的だが定量化できない。転用は検定中（データ待ち）。 |
+| X-TRS-G-003 | transfers | testing | MISIは単一商品（鉄鋼）で区分は地域・用途（北米建材、エネルギー鋼管、国内加工）。事業別損益が非開示のため、親会社開示等の代理変数取得まで検定中。クラスタ仮説 H-TRS-G-08 として登録。 |
+| X-TRS-G-004 | transfers | proposed | MISIは伊藤忠商事・丸紅の50:50合弁で、社長の選任は親会社間の人事慣行（出身親会社の交互など）という別メカニズムが働く可能性がある（未確認、公開検索では社長の出身母体を確認できず）。部門別利益も非開示。検定には歴代社長の出身親会社・出… |
+| X-TRS-G-005 | transfers | not_applicable | 兼松の利益集中は地域ではなく商品・サービス（電子・ICT）単位で、海外現地法人は独立区分として小さい。地域集中仮説の直接移植は不適。対応する構造は H-TRS-G-01／H-TRS-G-08 で扱う。 |
+| X-TRS-G-006 | transfers | not_applicable | MISIは中計（第七次等）の金額配分を公表しておらず、親会社の資本政策の下にある非上場合弁のため「公表方針と実行の乖離」の比較対象が無い。運転資本・負債削減側面はクラスタ仮説 H-TRS-G-07 で扱う。 |
+| V-XG-024 | validations | mixed | 伊藤忠のネットDERはFY2020 0.78→FY2021 0.54→FY2025 0.46と低下し、豊田通商もFY2025 0.3で、低レバレッジ化は専門・中堅商社に固有ではない。ただし伊藤忠の低下は株主資本の倍増（FY2020→FY20… |
+| X-XG-043 | transfers | partially_supported | 低DERは共通、機構（運転資本放出・投資抑制）は未確認で分母（資本増）主導。 |
+| X-XG-044 | transfers | partially_supported | 集中は成立、最大事業＝高利益で構造は逆。 |
+| X-XG-005 | transfers | refuted | MISIは2022→2026年4月で連結+7.5%、単体+13.6%（約1.8）。兼松は連結がほぼ横ばいで判定不能。 |
+| X-XG-023 | transfers | partially_supported | 兼松約0.52（計画ペース未満だが3割よりは高い）。 |
+
+<!-- AUTO-SOURCES-END -->
