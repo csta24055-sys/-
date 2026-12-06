@@ -39,6 +39,14 @@ for k in range(0,4):
     pts=[(f(r['segment_op']),cap[int(r['fy'])+k]) for r in A if r['segment_op'] and int(r['fy'])+k in cap]
     xs,ys=zip(*pts); ll[f'design_op(t)_vs_capex(t+{k})']={'n':len(xs),'rho':round(spearman(xs,ys),3),'perm_p':round(perm_p(list(xs),list(ys)),3)}
 out['lead_lag']=ll
+
+# robustness: first differences (removes common upward trend)
+fd={}
+iv={int(s['fy']):s['internal_rev'] for s in shares}
+for k in range(0,4):
+    pts=[(iv[y]-iv[y-1],cap[y+k]-cap[y+k-1]) for y in iv if y-1 in iv and y+k in cap and y+k-1 in cap]
+    xs,ys=zip(*pts); fd[f'd_internal_rev(t)_vs_d_capex(t+{k})']={'n':len(xs),'rho':round(spearman(xs,ys),3),'perm_p':round(perm_p(list(xs),list(ys)),3)}
+out['lead_lag_first_diff']=fd
 mj=load('mjd_notices.csv'); rows=[]
 for i,r in enumerate(mj):
     d={'fy':r['fy']}
