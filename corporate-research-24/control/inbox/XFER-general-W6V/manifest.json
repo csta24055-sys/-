@@ -1,0 +1,31 @@
+{
+ "task_id": "XFER-general-W6V",
+ "namespace": "VAL-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cross_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/w6v.md",
+   "dest": "shared/models/general_w6_validation.md",
+   "replace": false
+  },
+  {
+   "src": "files/branches.md",
+   "dest": "shared/dependencies/general_hypothesis_branches.md",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "新菱FY2026（2026-09期）の決算書が会社サイト未掲載（2026-12-07照会でHTTP 404）のため、H-SHINRYO-GR-01/02は判定不能",
+  "予測窓未到来の33件はFY2026通期以降（2027-01〜2029-06）に再検証が必要",
+  "伊藤忠・J-POWERの比率回復期の資本取引、住友商事FY2021〜FY2022の為替幅・配当総額は原本未照合（V-VAL-G-001・005の限界）",
+  "k_routing.json はマージ先の定義がないため、統括が反例の状態更新に用いる"
+ ]
+}
