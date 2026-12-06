@@ -6,34 +6,36 @@
 
 ## 企業別の監査・修正・再検証
 
-| 企業 | 独立監査 | 判定 | 指摘（重大度） | 修正 | 再検証：判定 | 後継版確認の修正 → 再検証：判定 | 未解決の指摘 |
-|---|---|---|---|---|---|---|---|
-| TEPCO | AUDIT-equipment-B2-W7 | needs_fix | critical 0・major 1・minor 5 | TEPCO-equipment-W7FIX | AUDIT-equipment-R1-W7：pass | — | なし |
-| KEPCO | AUDIT-equipment-B3-W7 | pass_with_minor | critical 0・major 1・minor 6 | （起動せず） | — | KEPCO-equipment-W7FIX2 → AUDIT-equipment-RSA-W7：pass | AUD-EQU-KEPCO-01（minor）、AUD-EQU-KEPCO-02（minor）、AUD-EQU-KEPCO-03（minor）、AUD-EQU-KEPCO-04（minor）、AUD-EQU-KEPCO-05（minor）、AUD-EQU-KEPCO-06（minor） |
-| CHUBU | AUDIT-equipment-B2-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | AUD-EQU-CHUBU-01（minor）、AUD-EQU-CHUBU-02（minor）、AUD-EQU-CHUBU-03（minor）、AUD-EQU-CHUBU-04（minor） |
-| JPOWER | AUDIT-equipment-B2-W7 | needs_fix | critical 0・major 1・minor 3 | JPOWER-equipment-W7FIX | AUDIT-equipment-R1-W7：pass | — | なし |
-| SOJITZ | AUDIT-equipment-B3-W7 | pass_with_minor | critical 0・major 0・minor 5 | （起動せず） | — | — | AUD-EQU-SOJITZ-01（minor）、AUD-EQU-SOJITZ-02（minor）、AUD-EQU-SOJITZ-03（minor）、AUD-EQU-SOJITZ-04（minor）、AUD-EQU-SOJITZ-05（minor） |
-| MARUBENI | AUDIT-equipment-B1-W7 | pass_with_minor | critical 0・major 0・minor 8 | （起動せず） | — | — | AUD-EQU-MARUBENI-01（minor）、AUD-EQU-MARUBENI-02（minor）、AUD-EQU-MARUBENI-03（minor）、AUD-EQU-MARUBENI-04（minor）、AUD-EQU-MARUBENI-05（minor）、AUD-EQU-MARUBENI-06（minor）、AUD-EQU-MARUBENI-07（minor）、AUD-EQU-MARUBENI-08（minor） |
-| KANEMATSU | AUDIT-equipment-B2-W7 | needs_fix | critical 0・major 3・minor 5 | KANEMATSU-equipment-W7FIX | AUDIT-equipment-R1-W7：pass_with_minor | — | AUD-EQU-KANEMATSU-R-01（minor） |
-| TOYOTA_TSUSHO | AUDIT-equipment-B1-W7 | needs_fix | critical 0・major 1・minor 5 | TOYOTA_TSUSHO-equipment-W7FIX | AUDIT-equipment-R1-W7：pass_with_minor | — | AUD-EQU-TOYOTA_TSUSHO-R-01（minor） |
-| SUMITOMO_CORP | AUDIT-equipment-B1-W7 | needs_fix | critical 0・major 1・minor 3 | SUMITOMO_CORP-equipment-W7FIX | AUDIT-equipment-R1-W7：pass | — | なし |
-| ITOCHU | AUDIT-equipment-B3-W7 | needs_fix | critical 0・major 1・minor 4 | ITOCHU-equipment-W7FIX | AUDIT-equipment-R2-W7：pass_with_minor | — | AUD-EQU-ITOCHU-R-01（minor）、AUD-EQU-ITOCHU-R-02（minor） |
-| MISI | AUDIT-equipment-B1-W7 | needs_fix | critical 0・major 1・minor 6 | MISI-equipment-W7FIX | AUDIT-equipment-R2-W7：pass | — | なし |
-| TOBU_REAL_ESTATE | AUDIT-equipment-B3-W7 | needs_fix | critical 0・major 1・minor 4 | TOBU_REAL_ESTATE-equipment-W7FIX | AUDIT-equipment-R2-W7：pass | — | なし |
-| MEC | AUDIT-equipment-B5-W7 | needs_fix | critical 0・major 1・minor 3 | MEC-equipment-W7FIX | AUDIT-equipment-R2-W7：pass | — | なし |
-| MJD | AUDIT-equipment-B4-W7 | needs_fix | critical 0・major 2・minor 3 | MJD-equipment-W7FIX | AUDIT-equipment-R2-W7：pass | — | なし |
-| SHIMIZU | AUDIT-equipment-B4-W7 | needs_fix | critical 0・major 2・minor 2 | SHIMIZU-equipment-W7FIX | AUDIT-equipment-R3-W7：pass | — | なし |
-| KAJIMA | AUDIT-equipment-B5-W7 | needs_fix | critical 0・major 1・minor 4 | KAJIMA-equipment-W7FIX | AUDIT-equipment-R3-W7：pass_with_minor | — | AUD-EQU-KAJIMA-R-01（minor） |
-| TAISEI | AUDIT-equipment-B4-W7 | needs_fix | critical 0・major 1・minor 4 | TAISEI-equipment-W7FIX | AUDIT-equipment-R3-W7：pass | — | なし |
-| OBAYASHI | AUDIT-equipment-B4-W7 | needs_fix | critical 0・major 2・minor 2 | OBAYASHI-equipment-W7FIX | AUDIT-equipment-R3-W7：pass | — | なし |
-| TAKENAKA | AUDIT-equipment-B5-W7 | needs_fix | critical 0・major 1・minor 3 | TAKENAKA-equipment-W7FIX | AUDIT-equipment-R3-W7：pass | — | なし |
-| TAKASAGO | AUDIT-equipment-B5-W7 | needs_fix | critical 0・major 2・minor 3 | TAKASAGO-equipment-W7FIX | AUDIT-equipment-R4-W7：pass | TAKASAGO-equipment-W7FIX2 → AUDIT-equipment-RSA-W7：pass | なし |
-| SHINRYO | AUDIT-equipment-B6-W7 | needs_fix | critical 0・major 3・minor 3 | SHINRYO-equipment-W7FIX | AUDIT-equipment-R4-W7：pass | — | なし |
-| SANKI | AUDIT-equipment-B6-W7 | needs_fix | critical 0・major 2・minor 4 | SANKI-equipment-W7FIX | AUDIT-equipment-R4-W7：pass_with_minor | — | AUD-EQU-SANKI-R-01（minor） |
-| KANDENKO | AUDIT-equipment-B6-W7 | needs_fix | critical 0・major 1・minor 3 | KANDENKO-equipment-W7FIX | AUDIT-equipment-R4-W7：pass | — | なし |
-| EXEO | AUDIT-equipment-B6-W7 | needs_fix | critical 0・major 2・minor 3 | EXEO-equipment-W7FIX | AUDIT-equipment-R4-W7：pass | — | なし |
+| 企業 | 独立監査 | 判定 | 指摘（重大度） | 修正 | 再検証：判定 | 後継版確認の修正 → 再検証：判定 | 最終監査の修正 → 再検証：判定 | 未解決の指摘 |
+|---|---|---|---|---|---|---|---|---|
+| TEPCO | AUDIT-equipment-B2-W7 | needs_fix | critical 0・major 1・minor 5 | TEPCO-equipment-W7FIX | AUDIT-equipment-R1-W7：pass | — | — | なし |
+| KEPCO | AUDIT-equipment-B3-W7 | pass_with_minor | critical 0・major 1・minor 6 | （起動せず） | — | KEPCO-equipment-W7FIX2 → AUDIT-equipment-RSA-W7：pass | — | AUD-EQU-KEPCO-01（minor）、AUD-EQU-KEPCO-02（minor）、AUD-EQU-KEPCO-03（minor）、AUD-EQU-KEPCO-04（minor）、AUD-EQU-KEPCO-05（minor）、AUD-EQU-KEPCO-06（minor） |
+| CHUBU | AUDIT-equipment-B2-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | — | AUD-EQU-CHUBU-01（minor）、AUD-EQU-CHUBU-02（minor）、AUD-EQU-CHUBU-03（minor）、AUD-EQU-CHUBU-04（minor） |
+| JPOWER | AUDIT-equipment-B2-W7 | needs_fix | critical 0・major 1・minor 4 | JPOWER-equipment-W7FIX | AUDIT-equipment-R1-W7：pass | — | — | AUD-FIN-EQU-08（minor） |
+| SOJITZ | AUDIT-equipment-B3-W7 | pass_with_minor | critical 0・major 0・minor 6 | （起動せず） | — | — | — | AUD-EQU-SOJITZ-01（minor）、AUD-EQU-SOJITZ-02（minor）、AUD-EQU-SOJITZ-03（minor）、AUD-EQU-SOJITZ-04（minor）、AUD-EQU-SOJITZ-05（minor）、AUD-FIN-EQU-05（minor） |
+| MARUBENI | AUDIT-equipment-B1-W7 | pass_with_minor | critical 0・major 0・minor 9 | （起動せず） | — | — | — | AUD-EQU-MARUBENI-01（minor）、AUD-EQU-MARUBENI-02（minor）、AUD-EQU-MARUBENI-03（minor）、AUD-EQU-MARUBENI-04（minor）、AUD-EQU-MARUBENI-05（minor）、AUD-EQU-MARUBENI-06（minor）、AUD-EQU-MARUBENI-07（minor）、AUD-EQU-MARUBENI-08（minor）、AUD-FIN-EQU-07（minor） |
+| KANEMATSU | AUDIT-equipment-B2-W7 | needs_fix | critical 0・major 3・minor 5 | KANEMATSU-equipment-W7FIX | AUDIT-equipment-R1-W7：pass_with_minor | — | — | AUD-EQU-KANEMATSU-R-01（minor） |
+| TOYOTA_TSUSHO | AUDIT-equipment-B1-W7 | needs_fix | critical 0・major 1・minor 5 | TOYOTA_TSUSHO-equipment-W7FIX | AUDIT-equipment-R1-W7：pass_with_minor | — | — | AUD-EQU-TOYOTA_TSUSHO-R-01（minor） |
+| SUMITOMO_CORP | AUDIT-equipment-B1-W7 | needs_fix | critical 0・major 1・minor 3 | SUMITOMO_CORP-equipment-W7FIX | AUDIT-equipment-R1-W7：pass | — | — | なし |
+| ITOCHU | AUDIT-equipment-B3-W7 | needs_fix | critical 0・major 1・minor 4 | ITOCHU-equipment-W7FIX | AUDIT-equipment-R2-W7：pass_with_minor | — | — | AUD-EQU-ITOCHU-R-01（minor）、AUD-EQU-ITOCHU-R-02（minor） |
+| MISI | AUDIT-equipment-B1-W7 | needs_fix | critical 0・major 1・minor 6 | MISI-equipment-W7FIX | AUDIT-equipment-R2-W7：pass | — | — | なし |
+| TOBU_REAL_ESTATE | AUDIT-equipment-B3-W7 | needs_fix | critical 0・major 1・minor 4 | TOBU_REAL_ESTATE-equipment-W7FIX | AUDIT-equipment-R2-W7：pass | — | — | なし |
+| MEC | AUDIT-equipment-B5-W7 | needs_fix | critical 0・major 1・minor 3 | MEC-equipment-W7FIX | AUDIT-equipment-R2-W7：pass | — | — | なし |
+| MJD | AUDIT-equipment-B4-W7 | needs_fix | critical 0・major 2・minor 3 | MJD-equipment-W7FIX | AUDIT-equipment-R2-W7：pass | — | — | なし |
+| SHIMIZU | AUDIT-equipment-B4-W7 | needs_fix | critical 0・major 2・minor 2 | SHIMIZU-equipment-W7FIX | AUDIT-equipment-R3-W7：pass | — | — | なし |
+| KAJIMA | AUDIT-equipment-B5-W7 | needs_fix | critical 0・major 1・minor 4 | KAJIMA-equipment-W7FIX | AUDIT-equipment-R3-W7：pass_with_minor | — | — | AUD-EQU-KAJIMA-R-01（minor） |
+| TAISEI | AUDIT-equipment-B4-W7 | needs_fix | critical 0・major 1・minor 4 | TAISEI-equipment-W7FIX | AUDIT-equipment-R3-W7：pass | — | — | なし |
+| OBAYASHI | AUDIT-equipment-B4-W7 | needs_fix | critical 0・major 2・minor 2 | OBAYASHI-equipment-W7FIX | AUDIT-equipment-R3-W7：pass | — | — | なし |
+| TAKENAKA | AUDIT-equipment-B5-W7 | needs_fix | critical 0・major 1・minor 4 | TAKENAKA-equipment-W7FIX | AUDIT-equipment-R3-W7：pass | — | — | AUD-FIN-EQU-06（minor） |
+| TAKASAGO | AUDIT-equipment-B5-W7 | needs_fix | critical 0・major 2・minor 3 | TAKASAGO-equipment-W7FIX | AUDIT-equipment-R4-W7：pass | TAKASAGO-equipment-W7FIX2 → AUDIT-equipment-RSA-W7：pass | — | なし |
+| SHINRYO | AUDIT-equipment-B6-W7 | needs_fix | critical 0・major 3・minor 3 | SHINRYO-equipment-W7FIX | AUDIT-equipment-R4-W7：pass | — | — | なし |
+| SANKI | AUDIT-equipment-B6-W7 | needs_fix | critical 0・major 2・minor 4 | SANKI-equipment-W7FIX | AUDIT-equipment-R4-W7：pass_with_minor | — | — | AUD-EQU-SANKI-R-01（minor） |
+| KANDENKO | AUDIT-equipment-B6-W7 | needs_fix | critical 0・major 1・minor 3 | KANDENKO-equipment-W7FIX | AUDIT-equipment-R4-W7：pass | — | — | なし |
+| EXEO | AUDIT-equipment-B6-W7 | needs_fix | critical 0・major 2・minor 3 | EXEO-equipment-W7FIX | AUDIT-equipment-R4-W7：pass | — | — | なし |
 
 後継版確認（W7S）：報告の執筆後に改訂された仮説の旧版を引用している箇所を、独立担当が報告ごとに確認した。集約は `shared/models/equipment_successor_check.md`、各報告への注記は「仮説・検証・反例」節の末尾にある。結論に影響する対は修正し（W7FIX2）、その修正を別担当が再検証した（上表の後継版確認の列）。
+
+最終独立監査（FINAL-equipment-W7、判定 pass_with_minor、記録 `audit/reviews/final_equipment.md`）：48＋2 本の整合、原資料の再照合、記録、修正履歴、開示、倫理を層ごとに監査した。指摘（AUD-FIN-*）のうち修正したものは、別担当が再検証した（W7FIX3、上表の最終監査の列）。
 
 ## 指摘の集計（重大度×状態）
 
@@ -41,9 +43,9 @@
 |---|---|---|
 | critical | 0 | 0 |
 | major | 0 | 31 |
-| minor | 29 | 66 |
+| minor | 33 | 66 |
 
-## 未解決の指摘（29件）
+## 未解決の指摘（33件）
 
 - KEPCO｜AUD-EQU-KEPCO-01（minor）：「KenesのCOP向上はScope1ではなくカテゴリ13を減らす」は限定が足りない。GHG表は5社境界（Kenesを含む）なので、Kenesが熱供給事業者として自ら燃料・電力を調達・運転する設備（中之島DHC等）の効率改善は、Scope1に現れるか、グループ内の電力として発電のScope1に吸収される。カテゴリ13に
 - KEPCO｜AUD-EQU-KEPCO-02（minor）：火力1MWh当たりScope1の比較（「原単位の変化は年4%以内」）は、FY2024の算定対象ガス追加をまたいでいる。分子は5社のScope1、分母は本体の火力電力量で、境界も一致しない。どちらも注記されていないので、本文とモデルのパラメータに定義の不連続を明記すること。
@@ -55,11 +57,13 @@
 - CHUBU｜AUD-EQU-CHUBU-02（minor）：最新年度の主要資料が二次掲載コピーで台帳登録されている。値の誤りはないが、原典系統を明確にするためlocatorをEDINET原本（S100YDH0）へ差し替えること。
 - CHUBU｜AUD-EQU-CHUBU-03（minor）：本文は両反例を「open」と記すが、台帳の状態はrevalidated。状態表記を台帳と一致させること。
 - CHUBU｜AUD-EQU-CHUBU-04（minor）：「資本関係の強さ」の比較に、所有株式数割合と議決権比率、異なる時点の値が混在している。単調関係がないという結論は変わりにくいが、指標と時点をそろえて表示すること。
+- JPOWER｜AUD-FIN-EQU-08（minor）：「全期間を通じ…建物設備が本体の技術判断の中心に現れたことはない」は全期間についての否定文で、根拠は索引の件数・題名（metadata_only）だけである。UNVERIFIED規則に照らし「J-STAGE索引と有報の範囲では」等の限定を付けること。
 - SOJITZ｜AUD-EQU-SOJITZ-01（minor）：FY2025末ののれん（13,213百万円）と割引率（8.5〜15.9%）は、引用済みでfull取得の有報にある。それなのに報告書は「FY2025末残高は未確認」とし、FY2024の割引率8.8〜15.2%を「（当期）」と表記し、モデル回路Aにはのれん約124億円を使っている。最新年度の値に更新すること。
 - SOJITZ｜AUD-EQU-SOJITZ-02（minor）：「熱量」は電力を含む総エネルギー使用量である（単体の値が電力の換算値とほぼ一致する）。報告書は「電力使用量+48.8%・熱量−17.5%」と燃料側の系列のように対置しており、範囲の読み違いである。総エネルギーに占める電力の比率（約6.5%→約11.8%）と、総量から電力を差し引いた燃料側の値で示し直すこと。電化の方向と
 - SOJITZ｜AUD-EQU-SOJITZ-03（minor）：連結従業員をFY2024の25,118名（M-SOJITZ-E-017）で示している。最新年度FY2025の26,789名は引用済みの有報にある。セグメント別の就業人員もFY2024値である。最新年度に揃えるか、年度を明記すること。
 - SOJITZ｜AUD-EQU-SOJITZ-04（minor）：Scope1の2021→2025年度−23.8%（722→550千t）は、2024年度の算定定義の拡大（報告書自身の推計で約+9万t）をまたぐ比較である。その段落に注記がない。定義変更を明記し、可能なら同一定義での比較を併記すること。
 - SOJITZ｜AUD-EQU-SOJITZ-05（minor）：「性能指標が開示に現れるかは法人の役割で決まる」と断定しているが、双日に固有の根拠は単一の対比である。比べているのは2011年のDC運転子会社（PUEが商品仕様）と2023〜25年の請負会社で、時期・業種・法人の違いで交絡している。さらに、少数頁で性能値が見つからなかったという不在の観察と、未検証の改訂仮説に依拠してい
+- SOJITZ｜AUD-FIN-EQU-05（minor）：l.198は「請負型の事業会社にとってLCCの改善は顧客の便益で、事業会社には工事・保守の売上として戻る」と双日の事業会社全体に一般化し、l.458はK-SOJITZ-ER-001を「別担当による検証を待つ」としたままである。独立再検証V-KRV-E-008は真の反例と判定しつつ、McClureが保証された省エネ量の計
 - MARUBENI｜AUD-EQU-MARUBENI-01（minor）：数値は再現したが、本文は「Scope2の減少は…係数基準の改定と国別係数の更新によるものである」と断定し、台帳の限界欄が明記する国別構成（購入電力の地域ミックス）変化の交絡を落としている。暗黙係数fの低下は係数改定・IEA係数更新・地域構成変化の合成であり、因果の帰属を限定すべき。
 - MARUBENI｜AUD-EQU-MARUBENI-02（minor）：FY2024→FY2025（Scope1+2 −9.9%）を「定義変更なし・燃料活動量の減少」と分類し、改訂仮説H-MARUBENI-ER-002の第5項（保持資産の活動量）の根拠にしているが、同年度に連結範囲規則（清算・売却方針決定済み子会社の扱い）が変わった可能性を会社注記が示し、本文自身も最新年度の限界でそれを認
 - MARUBENI｜AUD-EQU-MARUBENI-03（minor）：小見出しが列挙値すべてを保証付きと読ませるが、購入電力量と再エネ比率は保証対象外。保証範囲（☆★）を値ごとに区別すべき。
@@ -68,9 +72,11 @@
 - MARUBENI｜AUD-EQU-MARUBENI-06（minor）：(a)「約25年間…一貫して」「どの時期にも確認できない」は有報2時点と未確認の索引に基づく一般化で、中間年度は未読。観測時点を明示すべき。(b)「燃焼設備の大半は建築設備ではなく、生石灰製造などのプロセスや発電、食品・資源の各設備」は事業別配分が未開示のまま断定しており、生石灰製造は燃料燃焼（エネルギー起源）ではなく
 - MARUBENI｜AUD-EQU-MARUBENI-07（minor）：(a) YondrのPUE基準はグループ全体の資金調達適格基準で、丸紅との西東京案件に固有の開示ではない（本文限界2で認識済み）。知見4「丸紅の提携先でも成立した」とV-MARUBENI-ER-004のcontradicts判定は「提携先組織の一般基準」の範囲に限定して記述すべき。「空冷N+1冗長構成」は冗長方式で性能
 - MARUBENI｜AUD-EQU-MARUBENI-08（minor）：設備層契約の重点項目（職務・配属・育成の公開実例）が未収集。本体に設備技術職がない構造でも、子会社（三峰川電力、丸紅プロテックス、丸紅新電力等）の技術系職務や本体の職種別採用ページは収集可能なまま残っている。補うか、収集不能の理由を記すべき。
+- MARUBENI｜AUD-FIN-EQU-07（minor）：見出しは有報で確認できる最新をFY2024とするが、監査日（2026-12-06）時点でFY2025（2026年3月期）の有報は提出期限を過ぎており、存在すると考えられる（本監査では書類番号を特定していない）。本層が未読であることはl.91に明記されているので事実の捏造ではないが、見出しは「本層で読んだ有報の最新はFY
 - KANEMATSU｜AUD-EQU-KANEMATSU-R-01（minor）：W7で追加した考察4は、グループ全体の全固定資産（機械・車両・ソフトウェア等を含む）の購入額按分値であるカテゴリー2を、そのまま『自社施設』のWLC段階（A1〜A5・B4〜B5）に対応させ、Scope1+2との比から『自社施設のWLCで見ると運用より内包が大きい側にある』と事実として述べている。これは同じ節の限界（37
 - TOYOTA_TSUSHO｜AUD-EQU-TOYOTA_TSUSHO-R-01（minor）：有形固定資産合計の減少（−23,438百万円）のうちFY2025分は約57%で、約43%（土地では約61%）はFY2016〜FY2024の9年間に生じている。したがって『10年をかけた漸進的な移行ではない』は単体BSの3時点値と整合しない（両方の成分がある）。またFY2025の減少額を9棟売却に帰す記述は、有形固定資産
 - ITOCHU｜AUD-EQU-ITOCHU-R-01（minor）：W7修正で『幅を考慮しても』を加えて再掲された文が、カテゴリ11を含む大小関係を『5年度を通じて』成り立つとしているが、カテゴリ11はFY2021〜FY2023に開示がなく、この3年度については比較できない。本社＜カテゴリ14は5年度（表示桁の幅でも）成り立ち、カテゴリ14＜カテゴリ11は開示のあるFY2024・FY2
 - ITOCHU｜AUD-EQU-ITOCHU-R-02（minor）：新規記録 C-ITOCHU-EF-002 が FY2023・FY2024 のグループScope1+2を開示合計（1,690・1,726）ではなく内訳の和（1,689・1,727）で記載し、『グループScope1+2』と称している。比の幅（0.23〜0.87倍、FY2025 0.27〜0.81倍）の表示桁には影響しないが
 - KAJIMA｜AUD-EQU-KAJIMA-R-01（minor）：W7で追加した記述は、燃料と逆方向だった年数を完成工事高と売上の両方について『4年中3年』（FY2023・FY2024・FY2025）としている。完成工事高（FY2024 −0.7%）では正しいが、単体売上高はFY2024に+0.45%で燃料（+5.4%）と同方向で、逆方向はFY2023・FY2025の2年（4年中2年
+- TAKENAKA｜AUD-FIN-EQU-06（minor）：「顧客建物の複数年の実測対設計値は公表されていない（X-GCN-E-016）」は経路を限定しない不在主張で、根拠の移転記録は自社開示の運用時CO2についての観察にとどまり、学会経路の探索記録がない。結論には使われていないためminorとする。「有報・統合報告・ESGデータの経路では」と限定し、学会経路は未探索（H-AL
 - SANKI｜AUD-EQU-SANKI-R-01（minor）：2024年度のカテゴリ11売上原単位を『10.2』と表示しているが、正しくは約10.1 t/百万円（10.146）。前年比（−37.2%・−26.0%）と単調減少の結論は変わらないが、W7で新規登録した訂正記録 C-SANKI-EF-001 の statement にも同じ丸め誤りが入っており、統括への訂正回付に使われ

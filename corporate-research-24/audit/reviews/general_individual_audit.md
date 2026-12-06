@@ -6,34 +6,36 @@
 
 ## 企業別の監査・修正・再検証
 
-| 企業 | 独立監査 | 判定 | 指摘（重大度） | 修正 | 再検証：判定 | 後継版確認の修正 → 再検証：判定 | 未解決の指摘 |
-|---|---|---|---|---|---|---|---|
-| TEPCO | AUDIT-general-B3-W7 | pass_with_minor | critical 0・major 0・minor 7 | （起動せず） | — | — | AUD-GEN-TEPCO-01（minor）、AUD-GEN-TEPCO-02（minor）、AUD-GEN-TEPCO-03（minor）、AUD-GEN-TEPCO-04（minor）、AUD-GEN-TEPCO-05（minor）、AUD-GEN-TEPCO-06（minor）、AUD-GEN-TEPCO-07（minor） |
-| KEPCO | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 4 | KEPCO-general-W7FIX | AUDIT-general-R1-W7：pass | — | なし |
-| CHUBU | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 1 | CHUBU-general-W7FIX | AUDIT-general-R1-W7：pass | — | なし |
-| JPOWER | AUDIT-general-B2-W7 | needs_fix | critical 0・major 2・minor 4 | JPOWER-general-W7FIX | AUDIT-general-R1-W7：pass_with_minor | — | AUD-GEN-JPOWER-R-01（minor） |
-| SOJITZ | AUDIT-general-B3-W7 | needs_fix | critical 0・major 2・minor 4 | SOJITZ-general-W7FIX | AUDIT-general-R1-W7：pass_with_minor | — | AUD-GEN-SOJITZ-R-01（minor） |
-| MARUBENI | AUDIT-general-B2-W7 | needs_fix | critical 0・major 1・minor 3 | MARUBENI-general-W7FIX | AUDIT-general-R1-W7：pass | — | なし |
-| KANEMATSU | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 5 | KANEMATSU-general-W7FIX | AUDIT-general-R2-W7：pass | — | なし |
-| TOYOTA_TSUSHO | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 2 | TOYOTA_TSUSHO-general-W7FIX | AUDIT-general-R2-W7：pass | — | なし |
-| SUMITOMO_CORP | AUDIT-general-B3-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | AUD-GEN-SUMITOMO_CORP-01（minor）、AUD-GEN-SUMITOMO_CORP-02（minor）、AUD-GEN-SUMITOMO_CORP-03（minor）、AUD-GEN-SUMITOMO_CORP-04（minor） |
-| ITOCHU | AUDIT-general-B2-W7 | needs_fix | critical 0・major 1・minor 4 | ITOCHU-general-W7FIX | AUDIT-general-R2-W7：pass | — | なし |
-| MISI | AUDIT-general-B3-W7 | needs_fix | critical 0・major 2・minor 4 | MISI-general-W7FIX | AUDIT-general-R2-W7：pass | — | なし |
-| TOBU_REAL_ESTATE | AUDIT-general-B2-W7 | pass_with_minor | critical 0・major 0・minor 5 | （起動せず） | — | — | AUD-GEN-TOBU_REAL_ESTATE-01（minor）、AUD-GEN-TOBU_REAL_ESTATE-02（minor）、AUD-GEN-TOBU_REAL_ESTATE-03（minor）、AUD-GEN-TOBU_REAL_ESTATE-04（minor）、AUD-GEN-TOBU_REAL_ESTATE-05（minor） |
-| MEC | AUDIT-general-B4-W7 | needs_fix | critical 0・major 2・minor 5 | MEC-general-W7FIX | AUDIT-general-R2-W7：pass | — | なし |
-| MJD | AUDIT-general-B5-W7 | needs_fix | critical 0・major 1・minor 4 | MJD-general-W7FIX | AUDIT-general-R4-W7：pass_with_minor | — | AUD-GEN-MJD-R-01（minor） |
-| SHIMIZU | AUDIT-general-B6-W7 | needs_fix | critical 0・major 1・minor 8 | SHIMIZU-general-W7FIX | AUDIT-general-R3-W7：pass_with_minor | — | AUD-GEN-SHIMIZU-R-01（minor）、AUD-GEN-SHIMIZU-R-02（minor） |
-| KAJIMA | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 2 | （起動せず） | — | — | AUD-GEN-KAJIMA-01（minor）、AUD-GEN-KAJIMA-02（minor） |
-| TAISEI | AUDIT-general-B4-W7 | pass_with_minor | critical 0・major 0・minor 3 | （起動せず） | — | — | AUD-GEN-TAISEI-01（minor）、AUD-GEN-TAISEI-02（minor）、AUD-GEN-TAISEI-03（minor） |
-| OBAYASHI | AUDIT-general-B4-W7 | needs_fix | critical 0・major 1・minor 3 | OBAYASHI-general-W7FIX | AUDIT-general-R3-W7：pass | — | なし |
-| TAKENAKA | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 5 | （起動せず） | — | — | AUD-GEN-TAKENAKA-01（minor）、AUD-GEN-TAKENAKA-02（minor）、AUD-GEN-TAKENAKA-03（minor）、AUD-GEN-TAKENAKA-04（minor）、AUD-GEN-TAKENAKA-05（minor） |
-| TAKASAGO | AUDIT-general-B6-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | AUD-GEN-TAKASAGO-01（minor）、AUD-GEN-TAKASAGO-02（minor）、AUD-GEN-TAKASAGO-03（minor）、AUD-GEN-TAKASAGO-04（minor） |
-| SHINRYO | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 3 | （起動せず） | — | — | W2-ACC-03（minor）、AUD-GEN-SHINRYO-01（minor）、AUD-GEN-SHINRYO-02（minor） |
-| SANKI | AUDIT-general-B6-W7 | pass_with_minor | critical 0・major 0・minor 3 | （起動せず） | — | — | AUD-GEN-SANKI-01（minor）、AUD-GEN-SANKI-02（minor）、AUD-GEN-SANKI-03（minor） |
-| KANDENKO | AUDIT-general-B4-W7 | needs_fix | critical 0・major 1・minor 1 | KANDENKO-general-W7FIX | AUDIT-general-R3-W7：pass | — | なし |
-| EXEO | AUDIT-general-B6-W7 | needs_fix | critical 0・major 2・minor 6 | EXEO-general-W7FIX | AUDIT-general-R3-W7：pass_with_minor | EXEO-general-W7FIX2 → AUDIT-general-RS-W7：pass | なし |
+| 企業 | 独立監査 | 判定 | 指摘（重大度） | 修正 | 再検証：判定 | 後継版確認の修正 → 再検証：判定 | 最終監査の修正 → 再検証：判定 | 未解決の指摘 |
+|---|---|---|---|---|---|---|---|---|
+| TEPCO | AUDIT-general-B3-W7 | pass_with_minor | critical 0・major 0・minor 7 | （起動せず） | — | — | — | AUD-GEN-TEPCO-01（minor）、AUD-GEN-TEPCO-02（minor）、AUD-GEN-TEPCO-03（minor）、AUD-GEN-TEPCO-04（minor）、AUD-GEN-TEPCO-05（minor）、AUD-GEN-TEPCO-06（minor）、AUD-GEN-TEPCO-07（minor） |
+| KEPCO | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 4 | KEPCO-general-W7FIX | AUDIT-general-R1-W7：pass | — | — | なし |
+| CHUBU | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 2 | CHUBU-general-W7FIX | AUDIT-general-R1-W7：pass | — | — | AUD-FIN-GEN-05（minor） |
+| JPOWER | AUDIT-general-B2-W7 | needs_fix | critical 0・major 2・minor 4 | JPOWER-general-W7FIX | AUDIT-general-R1-W7：pass_with_minor | — | — | AUD-GEN-JPOWER-R-01（minor） |
+| SOJITZ | AUDIT-general-B3-W7 | needs_fix | critical 0・major 2・minor 4 | SOJITZ-general-W7FIX | AUDIT-general-R1-W7：pass_with_minor | — | — | AUD-GEN-SOJITZ-R-01（minor） |
+| MARUBENI | AUDIT-general-B2-W7 | needs_fix | critical 0・major 1・minor 3 | MARUBENI-general-W7FIX | AUDIT-general-R1-W7：pass | — | — | なし |
+| KANEMATSU | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 5 | KANEMATSU-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | なし |
+| TOYOTA_TSUSHO | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 3 | TOYOTA_TSUSHO-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | AUD-FIN-GEN-07（minor） |
+| SUMITOMO_CORP | AUDIT-general-B3-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | — | AUD-GEN-SUMITOMO_CORP-01（minor）、AUD-GEN-SUMITOMO_CORP-02（minor）、AUD-GEN-SUMITOMO_CORP-03（minor）、AUD-GEN-SUMITOMO_CORP-04（minor） |
+| ITOCHU | AUDIT-general-B2-W7 | needs_fix | critical 0・major 1・minor 4 | ITOCHU-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | なし |
+| MISI | AUDIT-general-B3-W7 | needs_fix | critical 0・major 2・minor 4 | MISI-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | なし |
+| TOBU_REAL_ESTATE | AUDIT-general-B2-W7 | pass_with_minor | critical 0・major 0・minor 5 | （起動せず） | — | — | — | AUD-GEN-TOBU_REAL_ESTATE-01（minor）、AUD-GEN-TOBU_REAL_ESTATE-02（minor）、AUD-GEN-TOBU_REAL_ESTATE-03（minor）、AUD-GEN-TOBU_REAL_ESTATE-04（minor）、AUD-GEN-TOBU_REAL_ESTATE-05（minor） |
+| MEC | AUDIT-general-B4-W7 | needs_fix | critical 0・major 2・minor 5 | MEC-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | なし |
+| MJD | AUDIT-general-B5-W7 | needs_fix | critical 0・major 1・minor 4 | MJD-general-W7FIX | AUDIT-general-R4-W7：pass_with_minor | — | — | AUD-GEN-MJD-R-01（minor） |
+| SHIMIZU | AUDIT-general-B6-W7 | needs_fix | critical 0・major 1・minor 8 | SHIMIZU-general-W7FIX | AUDIT-general-R3-W7：pass_with_minor | — | — | AUD-GEN-SHIMIZU-R-01（minor）、AUD-GEN-SHIMIZU-R-02（minor） |
+| KAJIMA | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 2 | （起動せず） | — | — | — | AUD-GEN-KAJIMA-01（minor）、AUD-GEN-KAJIMA-02（minor） |
+| TAISEI | AUDIT-general-B4-W7 | pass_with_minor | critical 0・major 0・minor 3 | （起動せず） | — | — | — | AUD-GEN-TAISEI-01（minor）、AUD-GEN-TAISEI-02（minor）、AUD-GEN-TAISEI-03（minor） |
+| OBAYASHI | AUDIT-general-B4-W7 | needs_fix | critical 0・major 1・minor 3 | OBAYASHI-general-W7FIX | AUDIT-general-R3-W7：pass | — | — | なし |
+| TAKENAKA | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 5 | （起動せず） | — | — | — | AUD-GEN-TAKENAKA-01（minor）、AUD-GEN-TAKENAKA-02（minor）、AUD-GEN-TAKENAKA-03（minor）、AUD-GEN-TAKENAKA-04（minor）、AUD-GEN-TAKENAKA-05（minor） |
+| TAKASAGO | AUDIT-general-B6-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | — | AUD-GEN-TAKASAGO-01（minor）、AUD-GEN-TAKASAGO-02（minor）、AUD-GEN-TAKASAGO-03（minor）、AUD-GEN-TAKASAGO-04（minor） |
+| SHINRYO | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 3 | （起動せず） | — | — | — | W2-ACC-03（minor）、AUD-GEN-SHINRYO-01（minor）、AUD-GEN-SHINRYO-02（minor） |
+| SANKI | AUDIT-general-B6-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | — | AUD-GEN-SANKI-01（minor）、AUD-GEN-SANKI-02（minor）、AUD-GEN-SANKI-03（minor）、AUD-FIN-GEN-06（minor） |
+| KANDENKO | AUDIT-general-B4-W7 | needs_fix | critical 0・major 1・minor 1 | KANDENKO-general-W7FIX | AUDIT-general-R3-W7：pass | — | — | なし |
+| EXEO | AUDIT-general-B6-W7 | needs_fix | critical 0・major 2・minor 6 | EXEO-general-W7FIX | AUDIT-general-R3-W7：pass_with_minor | EXEO-general-W7FIX2 → AUDIT-general-RS-W7：pass | — | なし |
 
 後継版確認（W7S）：報告の執筆後に改訂された仮説の旧版を引用している箇所を、独立担当が報告ごとに確認した。集約は `shared/models/general_successor_check.md`、各報告への注記は「仮説・検証・反例」節の末尾にある。結論に影響する対は修正し（W7FIX2）、その修正を別担当が再検証した（上表の後継版確認の列）。
+
+最終独立監査（FINAL-general-W7、判定 needs_fix、記録 `audit/reviews/final_general.md`）：48＋2 本の整合、原資料の再照合、記録、修正履歴、開示、倫理を層ごとに監査した。指摘（AUD-FIN-*）のうち修正したものは、別担当が再検証した（W7FIX3、上表の最終監査の列）。
 
 ## 指摘の集計（重大度×状態）
 
@@ -41,9 +43,9 @@
 |---|---|---|
 | critical | 0 | 0 |
 | major | 0 | 20 |
-| minor | 41 | 53 |
+| minor | 44 | 53 |
 
-## 未解決の指摘（41件）
+## 未解決の指摘（44件）
 
 - TEPCO｜AUD-GEN-TEPCO-01（minor）：結論・知見2の「年次損益を外部価格が支配すること」を検証済みの構造として記すが、根拠の検証はmixed／交絡分離不能であり、検証状態より強い断定になっている。
 - TEPCO｜AUD-GEN-TEPCO-02（minor）：「境界の内外で人員の挙動が異なる」の支持として2件の検証を並べるが、同一の2事象に基づく二重計上で、独立した支持は事象2件分にとどまる。
@@ -52,8 +54,10 @@
 - TEPCO｜AUD-GEN-TEPCO-05（minor）：C-TEPCO-G-006の50.08%の所在がp.72とされているがp.73。媒体の自己申告人数との比較に使う38,074名がFY2024末の値であることが本文に示されず、同節のFY2025値38,341名と混同しうる。
 - TEPCO｜AUD-GEN-TEPCO-06（minor）：契約項目の長期歴史・歴代社長が薄い（1951〜2010年の財務・人事、2012年以前の社長が未収集）。限界として明記はあるが、既存有報の5年表・役員欄で補える範囲の補充か、結論の限界欄への欠測明記が必要。
 - TEPCO｜AUD-GEN-TEPCO-07（minor）：H-TEPCO-GR-01は「機構が過半を持つ間は単独の大型取得は起きない」と予測するが、報告書自身が記すFY2022の海外企業取得（子会社化）の扱い（「大型」の定義・取得額）が登録に無い。
+- CHUBU｜AUD-FIN-GEN-05（minor）：本文は『反例としての向きは変わらない』と発見者の判定のまま記し、独立再検証の『真の反例とは認めず』は自動生成の状況欄にしかない。本文で独立判定を併記すること。台帳のstatus=revalidatedは『偽』の判定を表さないため、統括が状態の扱い（§5hのK-MEC-ER-003と同様の判断記録）を示すことも望ましい。
 - JPOWER｜AUD-GEN-JPOWER-R-01（minor）：再検証中に見つけた既存の範囲表記漏れ（W7修正で生じたものではない）。本文の配当性向32.9%は提出会社（単体）の値だが範囲が書かれておらず、連結の値と誤読されうる。同じ有報が連結配当性向30.7%を併記し、会社の還元方針は総還元性向30%目安で示されている。姉妹報告で同型の指摘（AUD-GEN-KEPCO-03、AU
 - SOJITZ｜AUD-GEN-SOJITZ-R-01（minor）：再検証中に見つけた既存の範囲表記漏れ（W7修正で生じたものではない）。本文の配当性向106.4%・34.9%はいずれも提出会社（単体）の値だが範囲が書かれていない。連結EPSに対する比は約33.3%（165÷494.95、本再検証の算術）で、単体値と異なる。会社方針は配当性向ではなくDOE・還元率で示されるため論証への
+- TOYOTA_TSUSHO｜AUD-FIN-GEN-07（minor）：本文は『統合報告（ALL-general-W7）へ還元した（status returned）』と書くが、台帳の現在の状態は revalidated で、統合の独立判定（mixed／inconclusive）がある。時点を明記するか、現在の状態と独立判定を併記すること。
 - SUMITOMO_CORP｜AUD-GEN-SUMITOMO_CORP-01（minor）：見出しはFY2003〜FY2009だが、本文の33,799人→68,633人はFY2003→FY2007の値で、期間ラベルが合っていない（FY2007値は後年に遡及修正）。
 - SUMITOMO_CORP｜AUD-GEN-SUMITOMO_CORP-02（minor）：「持分額E 0.73兆円（FY2003）→約4.6兆円（FY2025、推計）」は米国基準の株主資本とIFRSの持分を一つの系列として並べ、開示値を「推計」と表記している。限界欄の「FY2016以降の持分額は推計値」も開示状況と合わない。
 - SUMITOMO_CORP｜AUD-GEN-SUMITOMO_CORP-03（minor）：「最も頑健な構造」の根拠として並べる2件の検証は同じデータ・同じ観測に基づき、独立した2件の支持ではない。「約3分の1の出向」の持続はmixedの判定（山型）を併記していない。
@@ -86,3 +90,4 @@
 - SANKI｜AUD-GEN-SANKI-01（minor）：知見5は「還元目標は達成・超過している」、知見8は「会社が単独で決められる分配の目標は達成され、外部依存の目標は未達になりやすい」とするが、会社が単独で決められる自己株式取得はPhase3で計画の58%、MTP2027初年度も24%（経過按分33%）にとどまる。自社データ内の反例が記載されておらず、非対称の考察と「還元
 - SANKI｜AUD-GEN-SANKI-02（minor）：結論の検証結果で「受注残を介した1〜2年の遅れは、受注/売上比で検出された」と断定するが、指標は同一データ上で複数の仕様を試した後に選ばれ、需要循環の共通要因・逆因果を排除していない（本文の点検節で自認）。H-SANKI-GR-01は未検証。結論には「探索的な標本内相関」である旨を併記すべき。
 - SANKI｜AUD-GEN-SANKI-03（minor）：「三井系の資本接続は不成立（三井生命9.45%から大樹生命5.70%へ）」と判定するが、同一法人の持株比率低下は「弱化」を示すにとどまり、「不成立」には大樹生命の現在の系列（三井系でないこと）の確認が前提となる。その前提を報告書自身が未確認としており、判定語が根拠を超える。「弱化（系列帰属は未確認）」とすべき。
+- SANKI｜AUD-FIN-GEN-06（minor）：本文は『新しい反例K-SANKI-GR-001（open）として…返却した』と書くが、台帳の現在の状態は revalidated である。執筆時点の状態であることを明記するか、現在の状態に改めること。

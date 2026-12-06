@@ -3,8 +3,8 @@
 A row is promoted to `done` only on a stated basis, which is written into its notes; rows that do not meet it are
 left as they are and printed with the reason (check.py --mode final then reports them honestly).
 
-- reports (registry/reports.csv): reviewer = the latest independent re-check task (audit/reviews/<layer>_<CID>_recheck2.md for
-  fixes of successor-check issues, else _recheck.md), else the independent audit task (audit/reviews/<layer>_<CID>.md). done iff an audit record exists, the reviewer differs
+- reports (registry/reports.csv): reviewer = the latest independent re-check task (audit/reviews/<layer>_<CID>_recheck3.md for
+  fixes of final-audit issues, else _recheck2.md for fixes of successor-check issues, else _recheck.md), else the independent audit task (audit/reviews/<layer>_<CID>.md). done iff an audit record exists, the reviewer differs
   from the author (last writer), and no critical/major issue owned by the report's writer/fixer is unresolved.
   Applied through tools/update_report_registry.py (--set-reviewer/--done), which also moves the <CID>-<layer>-report task.
 - company-layer tasks (areas, snapshot, hypotheses, validation, model): done iff the company-layer report is done.
@@ -37,8 +37,9 @@ for r in reports:
     if not a_p.is_file():
         blocked[r['report_id']] = 'no independent audit record'
         continue
-    r2_p = ROOT / f'audit/reviews/{rid}_recheck2.md'
-    reviewer = writer_of(f'audit/reviews/{rid}_recheck2.md') if r2_p.is_file() else None
+    r2_p, r3_p = ROOT / f'audit/reviews/{rid}_recheck2.md', ROOT / f'audit/reviews/{rid}_recheck3.md'
+    reviewer = writer_of(f'audit/reviews/{rid}_recheck3.md') if r3_p.is_file() else None
+    reviewer = reviewer or (writer_of(f'audit/reviews/{rid}_recheck2.md') if r2_p.is_file() else None)
     reviewer = reviewer or (writer_of(f'audit/reviews/{rid}_recheck.md') if r_p.is_file() else None)
     reviewer = reviewer or writer_of(f'audit/reviews/{rid}.md')
     if not reviewer:
@@ -47,7 +48,7 @@ for r in reports:
     if reviewer == r['author']:
         blocked[r['report_id']] = f'reviewer equals author ({reviewer})'
         continue
-    owners = {f'ALL-{layer}-W7', f'ALL-{layer}-W7FIX'} if cid == 'ALL' else {f'{cid}-{layer}-W5', f'{cid}-{layer}-W7FIX', f'{cid}-{layer}-W7FIX2'}
+    owners = {f'ALL-{layer}-W7', f'ALL-{layer}-W7FIX'} if cid == 'ALL' else {f'{cid}-{layer}-W5', f'{cid}-{layer}-W7FIX', f'{cid}-{layer}-W7FIX2', f'{cid}-{layer}-W7FIX3'}
     open_major = [i['id'] for i in issues if i['owner'] in owners and i['severity'].lower() in ('critical', 'major')
                   and i['status'] != 'resolved']
     rev_args.append(f'{r["report_id"]}={reviewer}')
@@ -55,7 +56,7 @@ for r in reports:
         blocked[r['report_id']] = 'unresolved critical/major: ' + ', '.join(open_major)
         continue
     done_args.append(r['report_id'])
-    rep_basis[(cid, layer)] = f'{reviewer}; audit {verdict(a_p)}' + (f', recheck {verdict(r_p)}' if r_p.is_file() else '') + (f', recheck2 {verdict(r2_p)}' if r2_p.is_file() else '')
+    rep_basis[(cid, layer)] = f'{reviewer}; audit {verdict(a_p)}' + (f', recheck {verdict(r_p)}' if r_p.is_file() else '') + (f', recheck2 {verdict(r2_p)}' if r2_p.is_file() else '') + (f', recheck3 {verdict(r3_p)}' if r3_p.is_file() else '')
 
 done_reports = {(r['company_id'], r['layer']) for r in reports if r['report_id'] in done_args}
 tasks = csvrows('registry/tasks.csv')
@@ -93,7 +94,10 @@ for t in tasks:
             blocked[tid] = 'summary missing or not all individual reports done'
     elif tid == 'AUDIT-final':
         p = ROOT / t['artifact']
-        if p.is_file() and verdict(p) not in (None, '（判定の記載なし）'):
+        coord = [i['id'] for i in issues if i['owner'] == 'coordinator' and i['severity'].lower() in ('critical', 'major') and i['status'] != 'resolved']
+        if coord:
+            blocked[tid] = 'unresolved coordinator critical/major: ' + ', '.join(coord)
+        elif p.is_file() and verdict(p) not in (None, '（判定の記載なし）'):
             promote[tid] = f'final independent audit {writer_of(t["artifact"]) or ""} verdict {verdict(p)}'
         else:
             blocked[tid] = 'final audit record missing or without verdict'
