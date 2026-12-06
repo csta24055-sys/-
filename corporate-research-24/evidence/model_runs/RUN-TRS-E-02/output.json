@@ -1,0 +1,114 @@
+{
+ "years": [
+  2010,
+  2014,
+  2017,
+  2020,
+  2023,
+  2024,
+  2025
+ ],
+ "profit_100m_jpy": [
+  68.0,
+  128.0,
+  92.0,
+  87.0,
+  401.0,
+  257.0,
+  202.2
+ ],
+ "jp_steel_cgpi_fy": {
+  "2010": 94.73,
+  "2014": 94.48,
+  "2017": 95.12,
+  "2020": 100.37,
+  "2023": 153.32,
+  "2024": 152.19,
+  "2025": 142.78
+ },
+ "us_steel_ppi_fy": {
+  "2010": 198.33,
+  "2014": 198.43,
+  "2017": 189.6,
+  "2020": 196.11,
+  "2023": 321.12,
+  "2024": 279.57,
+  "2025": 311.26
+ },
+ "tests": {
+  "JP_BOJ_CGPI_steel_lag0": {
+   "n": 7,
+   "pearson_r": 0.892,
+   "spearman_rho": 0.75,
+   "sign_agreement": "3/6",
+   "loglog_elasticity": 2.52,
+   "pearson_r_without_FY2023": 0.95
+  },
+  "JP_BOJ_CGPI_steel_lag1": {
+   "n": 7,
+   "pearson_r": 0.845,
+   "spearman_rho": 0.714,
+   "sign_agreement": "4/6",
+   "loglog_elasticity": 2.12,
+   "pearson_r_without_FY2023": 0.927
+  },
+  "US_PPI_WPU1017_lag0": {
+   "n": 7,
+   "pearson_r": 0.886,
+   "spearman_rho": 0.821,
+   "sign_agreement": "4/6",
+   "loglog_elasticity": 2.48,
+   "pearson_r_without_FY2023": 0.876
+  },
+  "US_PPI_WPU1017_lag1": {
+   "n": 7,
+   "pearson_r": 0.964,
+   "spearman_rho": 0.893,
+   "sign_agreement": "5/6",
+   "loglog_elasticity": 2.04,
+   "pearson_r_without_FY2023": 0.981
+  },
+  "USDJPY_only_lag0": {
+   "n": 7,
+   "pearson_r": 0.803,
+   "spearman_rho": 0.857,
+   "sign_agreement": "4/6",
+   "loglog_elasticity": 2.68,
+   "pearson_r_without_FY2023": 0.95
+  },
+  "USDJPY_only_lag1": {
+   "n": 7,
+   "pearson_r": 0.722,
+   "spearman_rho": 0.714,
+   "sign_agreement": "2/6",
+   "loglog_elasticity": 2.79,
+   "pearson_r_without_FY2023": 0.895
+  },
+  "US_PPI_in_JPY_lag0": {
+   "n": 7,
+   "pearson_r": 0.869,
+   "spearman_rho": 0.893,
+   "sign_agreement": "5/6",
+   "loglog_elasticity": 1.37,
+   "pearson_r_without_FY2023": 0.927
+  },
+  "US_PPI_in_JPY_lag1": {
+   "n": 7,
+   "pearson_r": 0.908,
+   "spearman_rho": 0.893,
+   "sign_agreement": "5/6",
+   "loglog_elasticity": 1.25,
+   "pearson_r_without_FY2023": 0.964
+  }
+ },
+ "usdjpy_fy": {
+  "2010": 85.65,
+  "2014": 109.95,
+  "2017": 110.82,
+  "2020": 106.01,
+  "2023": 144.54,
+  "2024": 152.41,
+  "2025": 150.74
+ },
+ "decision": "supports"
+}
