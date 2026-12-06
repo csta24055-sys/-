@@ -43,9 +43,7 @@
   }
  ],
  "consolidation_notes": "連結IFRS（FY2014以降確認）。1株指標は2026年7月1日の4分割前基準。法人番号は未取得（国税庁サイト未確認）のためnull。",
- "single_source_fields": [
-  "corporate_number (SUMITOMO_CORP-equipment-W1B)"
- ],
+ "single_source_fields": [],
  "verification_issues": [],
  "source_ids": [
   "S-SUMITOMO_CORP-G-001",

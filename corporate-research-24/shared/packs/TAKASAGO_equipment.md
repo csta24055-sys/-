@@ -68,7 +68,7 @@
 }
 ```
 
-## 資料（24）
+## 資料（26）
 
 | ID | 種別 | 発行者 | 発行日 | 対象期 | アクセス | 重複元 | 表題 | 所在 |
 |---|---|---|---|---|---|---|---|---|
@@ -96,8 +96,10 @@
 | S-TAKASAGO-E-008 | academic_paper | 国立情報学研究所 CiNii Research | None | 1979〜2024の書誌 | metadata_only |  | CiNii Research 検索結果（高砂熱学工業関連の論文・資料書誌：成層空調クリーンルーム、イノベーションセンター実証評価シリーズ等） | https://cir.nii.ac.jp/opensearch/all?q=%E9%AB%98%E7%A0%82%E7%86%B1%E5%AD%A6%E5%B7%A5%E6%A5%AD&format=json |
 | S-TAKASAGO-E-009 | recruitment | doda（求人媒体） | None | 掲載時点不明 | metadata_only |  | 高砂熱学工業 求人情報（転職サイト掲載：doda） | https://doda.jp/DodaFront/View/CompanyJobs/j_id__00001223505/ |
 | S-TAKASAGO-E-010 | other | data-max（国税庁法人番号公表データの二次集約） | None | 法人番号指定日2015-10-05 | metadata_only |  | 高砂熱学工業 法人番号情報（民間集約サイト data-max） | https://data-max.co.jp/corpo_database/corpo/detail/3010001008749/ |
+| S-XE-004 | securities_report | ダイダン株式会社（EDINET） | 2023-06 | FY2021〜FY2022 | partial |  | ダイダン株式会社 有価証券報告書 第94期（2022年4月〜2023年3月）（EDINET S100R7D4） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7D4.pdf |
+| S-XE-005 | securities_report | ダイダン株式会社（EDINET） | 2025-06 | FY2023〜FY2024 | partial |  | ダイダン株式会社 有価証券報告書 第96期（2024年4月〜2025年3月）（EDINET S100W6MU） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W6MU.pdf |
 
-## 査読記録の範囲と限界（26）
+## 査読記録の範囲と限界（28）
 
 | ID | 資料 | 範囲 | 限界 |
 |---|---|---|---|
@@ -127,6 +129,8 @@
 | R-HVC-E-036 | S-TAKASAGO-E-001 | partial | 該当箇所のみ。 |
 | R-HVC-E-037 | S-TAKASAGO-E-002 | partial | 該当箇所のみ。 |
 | R-HVC-E-038 | S-TAKASAGO-E-003 | partial | 該当箇所のみ。 |
+| R-XE-023 | S-XE-004 | partial | 提出会社の数量と連結の利益率を組み合わせている。 |
+| R-XE-024 | S-XE-005 | partial | FY2025（第97期）未取得のため、H-HVC-E-01予測1（FY2022→FY2025）はFY2024までの部分検証。 |
 
 ## 主張（57）
 
@@ -382,7 +386,7 @@
 | M-HVC-E-276 | maintenance_sales_consolidated | FY2024 (2024-04-01〜2025-03-31) | 30818 | 百万円 | 連結（うち保守・メンテナンス 売上高） | S-HVC-E-011@【生産、受注及び販売の実績】売上高（うち保守・メンテナンス） | 有報原本から抽出 |
 | M-HVC-E-277 | maintenance_sales_consolidated | FY2025 (2025-04-01〜2026-03-31) | 33299 | 百万円 | 連結（うち保守・メンテナンス 売上高） | S-TAKASAGO-E-001@【生産、受注及び販売の実績】売上高（うち保守・メンテナンス） | 有報原本から抽出 |
 
-## 仮説（全版・全状態 8）
+## 仮説（全版・全状態 12）
 
 - **H-TAKASAGO-E-01** v1 状態=candidate 置換元=- 作成=TAKASAGO-equipment-W1 企業=TAKASAGO
   - 主張：高砂熱学の利益水準は、半導体・産業クリーンルーム案件（産業設備）の比率と、省エネ型の高付加価値空調（SWIT系）の採用に連動しており、産業設備比率の上昇が採算改善を牽引してきたが、少数顧客への集中が同時に受注変動リスクを生んでいる。
@@ -413,8 +417,20 @@
   - 主張：空調設備工事会社のScope3カテゴリ11（販売した製品の使用）の年次変動は、電力排出係数の変化や機器効率よりも、当該年度に引き渡した設備の構成（大型のエネルギー消費設備の有無）と算定範囲に支配され、Cat11の売上原単位は単調に推移しない。
   - 予測：三機が算定注記を開示した場合、排出係数を2020年度値に固定した再計算でもCat11削減（2020→2025年度、-68%）の75%以上が残る; FY2026〜FY2028に3社のうち少なくとも1社でCat11（またはScope3）原単位が前年比+20%以上となる年がある; カテゴリ1の売上原単位は±20%の範囲で推移する（金額ベース算定） ／ 反証条件：算定注記で2020→2025年度のCat11減少の50%超が排出係数・使用年数等の前提変更によると示される場合、または3社のCat11原単位がFY2026〜FY2028に全社とも単調減少し、それが納入設備の効率実績で説明される場合は棄却。
   - 改訂理由：H-SANKI-E-03の「排出係数依存」は感度評価で否定的（係数30%低下でも原単位低下の約25%、C-HVC-E-014）。一方、Cat1が売上と同率で動きCat11だけが急減すること、新菱でも原単位が非単調であること（C-HVC-E-016）から、構成・算定範囲の主因仮説に絞って転用可能な形に修正。
+- **H-XE-01** v1 状態=registered 置換元=- 作成=XFER-equipment-CROSS-W4 企業=TEPCO,KEPCO,CHUBU,JPOWER,SOJITZ,MARUBENI,KANEMATSU,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,MISI,TOBU_REAL_ESTATE,MEC,MJD,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SHINRYO,SANKI,KANDENKO,EXEO
+  - 主張：【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果は設計・施工・運転子会社の名義に現れる。
+  - 予測：クラスタ外の資本保有型デベロッパー・商社の本体所属の空調論文は、同グループの設計・熱供給・設備子会社より少ない; 本体が設計・運転を内製するデベロッパー（森ビル型）では本体所属の論文・特許が専門子会社と同等以上; 需要側事業を新設しても本体の役割が資本保有にとどまる場合、本体所属の設備研究は増えない ／ 反証条件：資本保有型の本体が設計・運転子会社を持ちながら自ら設備研究を継続的に発表する例が複数、または技術者・運転者型の本体（電力・ガス・総合建設）で設備研究が途絶し子会社のみに移る例が複数見つかる場合。
+- **H-XE-02** v1 状態=registered 置換元=- 作成=XFER-equipment-CROSS-W4 企業=SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SHINRYO,SANKI,KANDENKO,EXEO
+  - 主張：【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期遅れで採算を改善する。利益率の先行指標は業種により繰越比（空調）または受注伸び（電気）として現れ、共通の駆動差は「受注時点の需給逼迫×価格転嫁可能性」である。
+  - 予測：次の投入物価上昇局面で、総合建設の利益率低下が専門工事会社より先行し大きい; 専門工事会社の採算改善は受注時点の逼迫から1〜2期遅れる; 未使用の空調・電気同業（ダイダン、新日本空調、きんでん等）でもFY2023〜2025の採算上昇は同期する ／ 反証条件：総合建設と専門工事会社の利益率が同一局面で同方向・同程度に動く局面が2回以上、または専門工事会社の採算改善が受注逼迫より先行する場合。
+- **H-XE-03** v1 状態=registered 置換元=- 作成=XFER-equipment-CROSS-W4 企業=TEPCO,KEPCO,CHUBU,JPOWER,SOJITZ,MARUBENI,KANEMATSU,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,MISI,TOBU_REAL_ESTATE,MEC,MJD,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SHINRYO,SANKI,KANDENKO,EXEO
+  - 主張：【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率項は年数%以下にとどまる。カテゴリ11の変動様式は業種ではなく算定アルゴリズム（竣工コホート×供用年数／金額原単位／自社原単位連動）で決まる。
+  - 予測：どのクラスタでも年5%超のScope1+2変化の大半に、資産イベント・定義変更・調達属性変更のいずれかが同年度に開示される; 竣工コホート型のカテゴリ11は売上の5倍以上変動し、金額原単位型は売上並み以下; 建築物LCA制度化後、カテゴリ11の算定アルゴリズムが収斂すると社間の変動様式差が縮小する ／ 反証条件：同一境界・同一係数で運用効率のみによる年5%超の削減が複数社で定量開示される、または同じアルゴリズムのカテゴリ11で変動様式が大きく異なる場合。
+- **H-XE-05** v1 状態=registered 置換元=- 作成=XFER-equipment-CROSS-W4 企業=KAJIMA,KEPCO,MEC,MJD,TAKASAGO,SANKI,KANDENKO,EXEO,SOJITZ,ITOCHU
+  - 主張：【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工者・専門工事会社には設計料・工事・保守（売上の数%）として変換されて戻る。
+  - 予測：施工・設計側の保守・運用系売上比は買収なしでは10%未満にとどまる; 所有型のエネルギーサービスを開示する会社では、その収益が契約期間（10〜15年）にわたる定額・使用料として記載される; 運転責任を持つ法人の開示にのみ性能指標（COP・PUE・供給熱量）が現れる ／ 反証条件：施工・設計会社が所有を伴わずに運用成果連動の収益を主要収益として開示する、または所有型主体が性能指標を一切持たない場合。
 
-## 検証（5）
+## 検証（8）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
@@ -423,8 +439,11 @@
 | V-HVC-E-003 | H-TAKASAGO-E-03 | contradicts | True | FY2013〜FY2025 | XFER-equipment-HVC-W2 (opus/high) | 未使用期間FY2013〜FY2024の保守・メンテナンス売上比の時系列（有報13期分）と反証条件の照合 | 保守・メンテナンス売上比は12年間7.8〜8.4%で横ばい（FY2014 8.4%→FY2025 7.9%）。2014年の保守会社合併後も上昇がない。仮説の反証条件「保守売上比が3期以上横ばい」は過去の全期間で既に成立しており、「運用期の収益を取りに行っている」という現在形の主張は売上構成に現れていない。10%接近の予測はFY2026〜FY2028の将来事象。 |  |
 | V-HVC-E-012 | H-TAKASAGO-E-01 | contradicts | True | FY2011〜FY2025 | XFER-equipment-HVC-W2 (opus/high) | 転用検定：三機工業（産業空調比率と単体完成工事総利益率、FY2011〜FY2025）に同じ手順を適用（RUN-HVC-E-01） | 三機でも水準相関0.83はトレンド除去で0.30。差分相関は1期遅れ+0.57（n=13、境界的）だが2期遅れ-0.14。FY2023→25は比率横ばい（+0.4pt）で粗利率+7.3pt、FY2015→17も比率低下で粗利率上昇。ミックス効果の上限は上昇の23%以下。転用先でも「産業比率が採算を牽引」は支持されない。 |  |
 | V-HVC-E-014 | H-TAKASAGO-E-03 | mixed | True | FY2011〜FY2025 | XFER-equipment-HVC-W2 (opus/high) | 転用検定：三機工業のファシリティシステム部門売上比（FY2011〜FY2025） | 三機では比率が2.4%→7.1%（FY2011→FY2023）へ上昇後5.7%（FY2025）へ低下。運用期側部門の拡大局面は存在したが持続せず、施工ブーム期には相対的に低下した。 |  |
+| V-XE-007 | H-HVC-E-01 | supports | True | FY2021〜FY2024 | XFER-equipment-CROSS-W4 (opus/high) | 予測1（未使用の同業でFY2022→FY2025に粗利率+5pt以上、年差分が高砂・三機と正相関）をダイダンの有報で検定（FY2024まで） | ダイダンの連結完成工事総利益率は12.17%（FY2022）→15.74%（FY2024）で+3.6pt（FY2025未取得）、年差分（FY2022〜2024：−0.55,+1.11,+2.46）は高砂と0.94、三機と1.00の相関。繰越/完成比はFY2023に1.24へ上昇し翌FY2024に率が大きく上がり、会社は「採算性が改善した手持ち工事」の進捗を理由に挙げる。容量逼迫→受注選別→1期遅れの採算化と整合。 |  |
+| V-XE-008 | H-HVC-E-01 | contradicts | True | FY2015〜FY2025 | XFER-equipment-CROSS-W4 (opus/high) | 容量逼迫→価格の機構を電気設備工事（関電工）に転用（RUN-XE-01） | 関電工では繰越比変化の1期・2期遅れと利益率変化の相関は0.00・−0.43、繰越比水準(t−1)とは−0.33で、容量逼迫→1〜2期遅れの採算化は観察されない。ただし関電工の利益率もFY2022→2025に+5.2pt上昇しており、「専門工事の採算が2023〜25年に同時に上がった」こと自体は共通。 | K-XE-007 |
+| V-XE-013 | H-HVC-E-05 | mixed | True | FY2020〜FY2025 | XFER-equipment-CROSS-W4 (opus/high) | カテゴリ11の構成支配を通信工事（エクシオ）・総合建設に転用（RUN-XE-03） | 総合建設（鹿島・大林組）では最大+70〜105%の年増があり非単調で整合。エクシオは2020→2024年度で単調減少（最大−5%）、三機も2022→2025で単調減少で、予測2（3社のいずれかで+20%以上の年）の型は空調・通信の金額原単位型では現れにくい。 |  |
 
-## 転用（8）
+## 転用（11）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
@@ -436,13 +455,17 @@
 | X-HVC-E-009 | H-SANKI-E-04 | SANKI | TAKASAGO | not_applicable |  | 三井系に固有の命題。高砂は親会社なし・生保＋共栄会＋従業員持株会という類似の株主構造（C-HVC-E-021）を持つが、旧財閥グループとの関係という命題自体は移転しない。 |
 | X-HVC-E-010 | H-SHINRYO-E-04 | SHINRYO | TAKASAGO | not_applicable |  | 上場会社で持株会社への不動産分離の証拠なし。高砂は不動産賃貸の縮小（C-TAKASAGO-E-022）を別経路で進めた。 |
 | X-HVC-E-012 | H-SHINRYO-E-01 | SHINRYO | TAKASAGO | not_applicable |  | 元仮説が検定不能（H-HVC-E-07）のため転用不能。 |
+| X-XE-007 | H-HVC-E-01 | HVC | HVC外の同業（ダイダン） | supported | V-XE-007 | FY2022→FY2024で+3.6pt、年差分は高砂・三機と同期。FY2025の値で+5pt条件を再判定する必要。 |
+| X-XE-008 | H-HVC-E-01 | HVC | EIC（関電工） | refuted | V-XE-008 | 関電工では繰越比と利益率変化に正の遅れ関係なし。採算の同時上昇自体は共通。 |
+| X-XE-013 | H-HVC-E-05 | HVC | EIC（エクシオ）・GCN | partially_supported | V-XE-013 | GCNは非単調で整合、エクシオは単調減少。 |
 
-## 反例（5）
+## 反例（6）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
-| K-HVC-E-001 | H-TAKASAGO-E-01 | TAKASAGO | TAKASAGO | open | TAKASAGO-equipment-validation | 未使用期間FY2012→FY2014・FY2015→FY2017で産業設備比率が低下しながら完成工事総利益率が持続的に上昇（反証条件に該当）。 |
-| K-HVC-E-002 | H-TAKASAGO-E-01 | SANKI | TAKASAGO,SANKI | open | TAKASAGO-equipment-validation,SANKI-equipment-validation | 三機でFY2023→FY2025に産業空調比率が横ばいのまま粗利率が+7.3pt上昇。 |
-| K-HVC-E-003 | H-SANKI-E-01 | SANKI | SANKI,TAKASAGO | open | SANKI-equipment-validation,TAKASAGO-equipment-validation | FY2016→FY2018に従業員+1.8%で完成工事高+27.6%・粗利+44%（受注+25.5%）。人的容量が硬直的上限という形の反例。 |
-| K-HVC-E-006 | H-TAKASAGO-E-03 | TAKASAGO | TAKASAGO | open | TAKASAGO-equipment-validation | 保守・メンテナンス売上比がFY2014〜FY2025の12年間7.8〜8.4%で横ばい（反証条件「3期以上横ばい」が過去期間で成立）。 |
-| K-HVC-E-007 | H-SHINRYO-E-01 | TAKASAGO | SHINRYO | open | SHINRYO-equipment-validation | 新菱の粗利率上昇と同時期・同規模の上昇が研究拠点戦略の異なる高砂・三機でも生じ、利益率データは技術差別化を識別しない。 |
+| K-HVC-E-001 | H-TAKASAGO-E-01 | TAKASAGO | TAKASAGO | returned | TAKASAGO-equipment-validation | 未使用期間FY2012→FY2014・FY2015→FY2017で産業設備比率が低下しながら完成工事総利益率が持続的に上昇（反証条件に該当）。 |
+| K-HVC-E-002 | H-TAKASAGO-E-01 | SANKI | TAKASAGO,SANKI | returned | TAKASAGO-equipment-validation,SANKI-equipment-validation | 三機でFY2023→FY2025に産業空調比率が横ばいのまま粗利率が+7.3pt上昇。 |
+| K-HVC-E-003 | H-SANKI-E-01 | SANKI | SANKI,TAKASAGO | returned | SANKI-equipment-validation,TAKASAGO-equipment-validation | FY2016→FY2018に従業員+1.8%で完成工事高+27.6%・粗利+44%（受注+25.5%）。人的容量が硬直的上限という形の反例。 |
+| K-HVC-E-006 | H-TAKASAGO-E-03 | TAKASAGO | TAKASAGO | returned | TAKASAGO-equipment-validation | 保守・メンテナンス売上比がFY2014〜FY2025の12年間7.8〜8.4%で横ばい（反証条件「3期以上横ばい」が過去期間で成立）。 |
+| K-HVC-E-007 | H-SHINRYO-E-01 | TAKASAGO | SHINRYO | returned | SHINRYO-equipment-validation | 新菱の粗利率上昇と同時期・同規模の上昇が研究拠点戦略の異なる高砂・三機でも生じ、利益率データは技術差別化を識別しない。 |
+| K-XE-007 | H-HVC-E-01 | 関電工FY2015〜2025の系列（RUN-XE-01） | TAKASAGO,SANKI,SHINRYO | returned | TAKASAGO-equipment-validation,SANKI-equipment-validation,SHINRYO-equipment-validation | 関電工では繰越比変化の遅れと利益率変化に正の関係がない（1期0.00、2期−0.43）一方、2022→2025の採算上昇（+5.2pt）は共通。採算上昇を「容量逼迫」に帰す仮説は、需要・価格転嫁一般（受注時再価格設定）との識別が必要。 |

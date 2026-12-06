@@ -43,9 +43,7 @@
   }
  ],
  "consolidation_notes": "連結IFRS（FY2014以降確認）。1株指標は2026年7月1日の4分割前基準。法人番号は未取得（国税庁サイト未確認）のためnull。",
- "single_source_fields": [
-  "corporate_number (SUMITOMO_CORP-equipment-W1B)"
- ],
+ "single_source_fields": [],
  "verification_issues": [],
  "source_ids": [
   "S-SUMITOMO_CORP-G-001",
@@ -259,7 +257,7 @@
 | M-TRG-E-024 | scope1_2_total | FY2019 (2019-04〜2020-03) | 1500000 | t-CO2e | 連結 | S-SUMITOMO_CORP-E-004@p.7 Scope1・2注記 | 百万t表記（1.5） |
 | M-TRG-E-033 | daikin_shares_held_book_value | 2023-03-31 | 6732 | 百万円 | 単体（284,600株） | S-SUMITOMO_CORP-E-001@p.136 特定投資株式 | 前期末値 |
 
-## 仮説（全版・全状態 7）
+## 仮説（全版・全状態 9）
 
 - **H-SUMITOMO_CORP-E-01** v1 状態=candidate 置換元=- 作成=SUMITOMO_CORP-equipment-W1 企業=SUMITOMO_CORP
   - 主張：住友商事において建築設備・空調性能の価値は、自社設計・製造ではなく、不動産資産の所有・投資(資本配分)を通じて収益・減損リスクとして現れ、設備技術の判断は外部の設計者・施工者・PM会社・テナントに委ねられる。
@@ -283,8 +281,14 @@
 - **H-TRG-E-11** v1 状態=registered 置換元=- 作成=XFER-equipment-TRG-W2 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU
   - 主張：【クラスタ仮説：建物設備排出の境界外化】総合商社グループでは、建物設備（空調・冷凍冷蔵・照明）を起源とする運用排出の所在が算定境界の選択で決まる：直営・連結施設はScope2（住友商事の店舗・倉庫、伊藤忠の国内グループ会社）、加盟店舗はScope3カテゴリ14（伊藤忠）、賃貸先のテナント消費はカテゴリ13または算定外となり、本社建物（0.1%台）だけを見ると建物設備の比重を2桁過小評価する。
   - 予測：小売・店舗網を連結する商社では建物設備起因の電力がScope2の主要部分になる（住友商事・伊藤忠）; 加盟店モデルを持つ商社ではカテゴリ14が本社建物の100倍以上になる; 小売・店舗網を持たない商社（丸紅はCat14該当なし、双日はCat14該当なし）ではこの構造は現れない ／ 反証条件：店舗網を持つ社でScope2の主因が店舗・倉庫以外（例：製造の動力）と開示される、または加盟店の建物設備エネルギーがScope1+2に含まれると開示される場合に棄却。
+- **H-XE-01** v1 状態=registered 置換元=- 作成=XFER-equipment-CROSS-W4 企業=TEPCO,KEPCO,CHUBU,JPOWER,SOJITZ,MARUBENI,KANEMATSU,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,MISI,TOBU_REAL_ESTATE,MEC,MJD,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SHINRYO,SANKI,KANDENKO,EXEO
+  - 主張：【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果は設計・施工・運転子会社の名義に現れる。
+  - 予測：クラスタ外の資本保有型デベロッパー・商社の本体所属の空調論文は、同グループの設計・熱供給・設備子会社より少ない; 本体が設計・運転を内製するデベロッパー（森ビル型）では本体所属の論文・特許が専門子会社と同等以上; 需要側事業を新設しても本体の役割が資本保有にとどまる場合、本体所属の設備研究は増えない ／ 反証条件：資本保有型の本体が設計・運転子会社を持ちながら自ら設備研究を継続的に発表する例が複数、または技術者・運転者型の本体（電力・ガス・総合建設）で設備研究が途絶し子会社のみに移る例が複数見つかる場合。
+- **H-XE-03** v1 状態=registered 置換元=- 作成=XFER-equipment-CROSS-W4 企業=TEPCO,KEPCO,CHUBU,JPOWER,SOJITZ,MARUBENI,KANEMATSU,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,MISI,TOBU_REAL_ESTATE,MEC,MJD,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SHINRYO,SANKI,KANDENKO,EXEO
+  - 主張：【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率項は年数%以下にとどまる。カテゴリ11の変動様式は業種ではなく算定アルゴリズム（竣工コホート×供用年数／金額原単位／自社原単位連動）で決まる。
+  - 予測：どのクラスタでも年5%超のScope1+2変化の大半に、資産イベント・定義変更・調達属性変更のいずれかが同年度に開示される; 竣工コホート型のカテゴリ11は売上の5倍以上変動し、金額原単位型は売上並み以下; 建築物LCA制度化後、カテゴリ11の算定アルゴリズムが収斂すると社間の変動様式差が縮小する ／ 反証条件：同一境界・同一係数で運用効率のみによる年5%超の削減が複数社で定量開示される、または同じアルゴリズムのカテゴリ11で変動様式が大きく異なる場合。
 
-## 検証（7）
+## 検証（10）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
@@ -295,8 +299,11 @@
 | V-TRG-E-021 | H-MARUBENI-E-03 | supports | True | FY2019〜FY2024 | XFER-equipment-TRG-W2 (opus/high) | 転用（丸紅→住友商事）：Scope1+2の変化がポートフォリオ（資産の出入り）に駆動されるか。 | 住友商事のScope1+2は2019年度1.5→2024年度7.2百万tで、増加約6百万tはVan Phong火力（100%）の稼働開始という単一資産で説明され、50%譲渡後はCat15へ移る予定。2023年度の経営支配力基準適用で2,081→5,102千tの境界変更もあった。ポートフォリオ（と境界）駆動は強く支持されるが、丸紅版の「石炭容量」の機構ではなく「連結燃焼資産の出入り」の機構である。 |  |
 | V-TRG-E-029 | H-ITOCHU-E-02 | mixed | False | FY2024 | XFER-equipment-TRG-W2 (opus/high) | 転用（伊藤忠→住友商事）：建物設備の運用が炭素上小さいか。 | 住友商事ではScope2が「主に連結子会社の製造・保管設備および店舗の電力」と明示され、建物（店舗・倉庫）の運用エネルギーはScope1・2の内側にある。Scope2の絶対値は未取得のため比率は判定できないが、「建物運用は本社だけ」という見方は成り立たない。 |  |
 | V-TRG-E-031 | H-SUMITOMO_CORP-E-01 | supports | False | 2026年時点 | XFER-equipment-TRG-W2 (opus/high) | 転用（住友商事→伊藤忠）：不動産の設備性能指標が投資評価資料（REIT等）に限られるか。 | 伊藤忠ではグループ運営REITがCASBEE・BELS・DBJ認証の取得比率（床面積33.4%等）を示し、本体の有報には建物性能の実測値はない。施設管理はアーバンコミュニティ（100%子会社）。投資家向け資料に限られるという予測と整合。 |  |
+| V-XE-018 | H-TRG-E-09 | supports | True | 2015〜2025 | XFER-equipment-CROSS-W4 (opus/high) | 運転責任＝性能指標の開示所在を、J-STAGE所属（本体と運転法人）で別媒体検定し、不動産・電力に転用 | 総合商社5社本体の空調研究は0〜1件（有報以外の媒体でも本体に技術成果なし）。不動産では運転法人の丸の内熱供給12件に対し三菱地所本体は最大5件、電力では熱源の保有・運転を担うKenes等の事業実装層と本体研究層が併存。運転責任を持つ法人に性能の記録が現れるという型は不動産・電力でも整合。 |  |
+| V-XE-019 | H-TRG-E-10 | mixed | True | FY2019〜FY2025 | XFER-equipment-CROSS-W4 (opus/high) | ΔE≒資産イベント＋定義変更＋運用効率 を不動産・専門商社に転用（RUN-XE-03） | 三菱地所のFY2025のScope2−79%は資産イベント・定義変更ではなく電力調達属性（再エネ証書・契約）の切替で生じ、丸紅でもScope2減少の68%が属性要因。分解式には「調達属性項」が別に必要で、それを欠くと前2項が支配的とはいえない。兼松は数%規模の変動で3項いずれとも識別困難。 | K-XE-010 |
+| V-XE-020 | H-TRG-E-11 | supports | True | FY2023〜FY2025 | XFER-equipment-CROSS-W4 (opus/high) | 建物設備排出の境界外化を不動産・総合建設・通信工事に転用 | 三菱地所FY2025はカテゴリ11 405,802t がScope1+2 124,635t の3.3倍、鹿島カテゴリ11 8.3百万t がScope1+2 0.43百万t の約19倍、エクシオはScope3の72%がカテゴリ11、関電工単体はScope3が97%。建物の空調・設備の運用排出が自社Scope1+2の外（カテゴリ11/13/14）に置かれる構造は建物に関わる全クラスタで成立。 |  |
 
-## 転用（6）
+## 転用（9）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
@@ -306,9 +313,13 @@
 | X-TRG-E-011 | H-TOYOTA_TSUSHO-E-02 | TOYOTA_TSUSHO | SUMITOMO_CORP | not_applicable | V-TRG-E-027 | 大型火力の連結で比が1桁小さく、目標からCat1・11を除外しており適用条件を満たさない。 |
 | X-TRG-E-013 | H-ITOCHU-E-02 | ITOCHU | SUMITOMO_CORP | partially_supported | V-TRG-E-029 | 本社部分は推定上成立するが、店舗・倉庫の建物設備エネルギーはScope2内にあり、「建物運用＝本社」という見方は成り立たない。 |
 | X-TRG-E-015 | H-SUMITOMO_CORP-E-01 | SUMITOMO_CORP | ITOCHU | supported | V-TRG-E-031 | 建物性能はREITの認証比率として投資家向けに現れ、本体開示には実測値がない。 |
+| X-XE-018 | H-TRG-E-09 | TRG | RED・PWR | supported | V-XE-018 | 運転法人に性能記録、本体には資本・調達指標。 |
+| X-XE-019 | H-TRG-E-10 | TRG | RED（三菱地所）・TRS（兼松） | partially_supported | V-XE-019 | 調達属性項の追加が必要。 |
+| X-XE-020 | H-TRG-E-11 | TRG | RED・GCN・EIC | supported | V-XE-020 | 建物設備の運用排出は全クラスタでScope3側に置かれる。 |
 
-## 反例（1）
+## 反例（2）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
-| K-TRG-E-007 | H-SUMITOMO_CORP-E-02 | SUMITOMO_CORP（気候資料2026 S-SUMITOMO_CORP-E-004） | SUMITOMO_CORP | open | SUMITOMO_CORP-equipment-validation | Scope2は主に連結子会社の店舗・製造・保管設備の電力と定義され、建物運用エネルギーは算定されている（区分されないだけ）。また台帳 M-SUMITOMO_CORP-E-013 はScope3全体ではなくCat13+15の目標基準値（誤ラベル）。 |
+| K-TRG-E-007 | H-SUMITOMO_CORP-E-02 | SUMITOMO_CORP（気候資料2026 S-SUMITOMO_CORP-E-004） | SUMITOMO_CORP | returned | SUMITOMO_CORP-equipment-validation | Scope2は主に連結子会社の店舗・製造・保管設備の電力と定義され、建物運用エネルギーは算定されている（区分されないだけ）。また台帳 M-SUMITOMO_CORP-E-013 はScope3全体ではなくCat13+15の目標基準値（誤ラベル）。 |
+| K-XE-010 | H-TRG-E-10 | 三菱地所FY2019〜2025のScope1・2（RED）、丸紅のScope2（既存C-TRG-E-015） | SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU | returned | SOJITZ-equipment-validation,MARUBENI-equipment-validation,TOYOTA_TSUSHO-equipment-validation,SUMITOMO_CORP-equipment-validation,ITOCHU-equipment-validation | Scope1+2の大きな段差（三菱地所FY2025のScope2−79%）が資産イベント・定義変更なしに電力調達属性の切替で生じる。分解式に調達属性項を追加しない限り「前2項が支配的」は成立しない。 |

@@ -43,9 +43,7 @@
   }
  ],
  "consolidation_notes": "本層は連結（IFRS）を主とし、人事は提出会社（単体）を区別する。法人番号は取得できず未記入。FY2025よりセグメント再編のため過年度と非連続。",
- "single_source_fields": [
-  "corporate_number (MARUBENI-general-W1B)"
- ],
+ "single_source_fields": [],
  "verification_issues": [],
  "source_ids": [
   "S-MARUBENI-G-001",

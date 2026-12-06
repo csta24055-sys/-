@@ -43,9 +43,7 @@
   }
  ],
  "consolidation_notes": "本層は連結（IFRS）を主とし、人事は提出会社（単体）を区別する。法人番号は取得できず未記入。FY2025よりセグメント再編のため過年度と非連続。",
- "single_source_fields": [
-  "corporate_number (MARUBENI-general-W1B)"
- ],
+ "single_source_fields": [],
  "verification_issues": [],
  "source_ids": [
   "S-MARUBENI-G-001",
@@ -187,7 +185,7 @@
 | M-TRG-E-027 | purchased_electricity_renewable_share | FY2021 (2021-04〜2022-03) | 23 | % | 丸紅単体および連結子会社 | S-MARUBENI-E-004@エネルギー・電力消費量表 | — |
 | M-TRG-E-028 | purchased_electricity_renewable_share | FY2025 (2025-04〜2026-03) | 20 | % | 丸紅単体および連結子会社 | S-MARUBENI-E-004@エネルギー・電力消費量表 | — |
 
-## 仮説（全版・全状態 8）
+## 仮説（全版・全状態 10）
 
 - **H-MARUBENI-E-01** v1 状態=candidate 置換元=- 作成=MARUBENI-equipment-W1 企業=MARUBENI
   - 主張：丸紅における設備・環境工学上の価値は、建築設備の自社設計・運用ではなく、海外ユーティリティ（地域冷房等）や発電・データセンターへの出資・事業開発とエネルギー属性（再エネ・証書）調達を通じて実現され、技術判断は提携先・EPC・運営会社に所在する。
@@ -215,8 +213,14 @@
 - **H-TRG-E-11** v1 状態=registered 置換元=- 作成=XFER-equipment-TRG-W2 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU
   - 主張：【クラスタ仮説：建物設備排出の境界外化】総合商社グループでは、建物設備（空調・冷凍冷蔵・照明）を起源とする運用排出の所在が算定境界の選択で決まる：直営・連結施設はScope2（住友商事の店舗・倉庫、伊藤忠の国内グループ会社）、加盟店舗はScope3カテゴリ14（伊藤忠）、賃貸先のテナント消費はカテゴリ13または算定外となり、本社建物（0.1%台）だけを見ると建物設備の比重を2桁過小評価する。
   - 予測：小売・店舗網を連結する商社では建物設備起因の電力がScope2の主要部分になる（住友商事・伊藤忠）; 加盟店モデルを持つ商社ではカテゴリ14が本社建物の100倍以上になる; 小売・店舗網を持たない商社（丸紅はCat14該当なし、双日はCat14該当なし）ではこの構造は現れない ／ 反証条件：店舗網を持つ社でScope2の主因が店舗・倉庫以外（例：製造の動力）と開示される、または加盟店の建物設備エネルギーがScope1+2に含まれると開示される場合に棄却。
+- **H-XE-01** v1 状態=registered 置換元=- 作成=XFER-equipment-CROSS-W4 企業=TEPCO,KEPCO,CHUBU,JPOWER,SOJITZ,MARUBENI,KANEMATSU,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,MISI,TOBU_REAL_ESTATE,MEC,MJD,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SHINRYO,SANKI,KANDENKO,EXEO
+  - 主張：【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果は設計・施工・運転子会社の名義に現れる。
+  - 予測：クラスタ外の資本保有型デベロッパー・商社の本体所属の空調論文は、同グループの設計・熱供給・設備子会社より少ない; 本体が設計・運転を内製するデベロッパー（森ビル型）では本体所属の論文・特許が専門子会社と同等以上; 需要側事業を新設しても本体の役割が資本保有にとどまる場合、本体所属の設備研究は増えない ／ 反証条件：資本保有型の本体が設計・運転子会社を持ちながら自ら設備研究を継続的に発表する例が複数、または技術者・運転者型の本体（電力・ガス・総合建設）で設備研究が途絶し子会社のみに移る例が複数見つかる場合。
+- **H-XE-03** v1 状態=registered 置換元=- 作成=XFER-equipment-CROSS-W4 企業=TEPCO,KEPCO,CHUBU,JPOWER,SOJITZ,MARUBENI,KANEMATSU,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,MISI,TOBU_REAL_ESTATE,MEC,MJD,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SHINRYO,SANKI,KANDENKO,EXEO
+  - 主張：【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率項は年数%以下にとどまる。カテゴリ11の変動様式は業種ではなく算定アルゴリズム（竣工コホート×供用年数／金額原単位／自社原単位連動）で決まる。
+  - 予測：どのクラスタでも年5%超のScope1+2変化の大半に、資産イベント・定義変更・調達属性変更のいずれかが同年度に開示される; 竣工コホート型のカテゴリ11は売上の5倍以上変動し、金額原単位型は売上並み以下; 建築物LCA制度化後、カテゴリ11の算定アルゴリズムが収斂すると社間の変動様式差が縮小する ／ 反証条件：同一境界・同一係数で運用効率のみによる年5%超の削減が複数社で定量開示される、または同じアルゴリズムのカテゴリ11で変動様式が大きく異なる場合。
 
-## 検証（8）
+## 検証（11）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
@@ -228,8 +232,11 @@
 | V-TRG-E-022 | H-MARUBENI-E-03 | mixed | True | FY2019〜FY2025 | XFER-equipment-TRG-W2 (opus/high) | 転用（丸紅→双日）：排出の段差と資産売却の対応。 | 双日の最大段差（2022→2023年度−173kt）は米国ガス火力売却の年度と一致するが、同一年度値の改訂は算定定義に起因した。入替駆動は段差について部分的に成立。 |  |
 | V-TRG-E-023 | H-MARUBENI-E-03 | inconclusive | True | FY2021〜FY2025 | XFER-equipment-TRG-W2 (opus/high) | 転用（丸紅→伊藤忠）：伊藤忠のScope1+2の変化（2024→2025年度1,726→1,861千t）の駆動因。 | 伊藤忠の増加135ktは海外グループ会社（587→726千t）が主で、海外電力使用量の増加（C-ITOCHU-E-037）と同方向だが、新規連結・資産事象は特定できていない。2025年度は一部子会社で推計値を使用している。 |  |
 | V-TRG-E-026 | H-TOYOTA_TSUSHO-E-03 | supports | False | 2022〜2024 | XFER-equipment-TRG-W2 (opus/high) | 転用（豊田通商→丸紅）：DC案件の公表変数が電力中心か。 | 丸紅のDC関連公表（丸の内DA 2022、Yondr 2024）は再エネ電力・証書が主題で、冷却・PUEの記載はない。転用は支持されるが、丸紅は両案件で運転主体ではない。 |  |
+| V-XE-018 | H-TRG-E-09 | supports | True | 2015〜2025 | XFER-equipment-CROSS-W4 (opus/high) | 運転責任＝性能指標の開示所在を、J-STAGE所属（本体と運転法人）で別媒体検定し、不動産・電力に転用 | 総合商社5社本体の空調研究は0〜1件（有報以外の媒体でも本体に技術成果なし）。不動産では運転法人の丸の内熱供給12件に対し三菱地所本体は最大5件、電力では熱源の保有・運転を担うKenes等の事業実装層と本体研究層が併存。運転責任を持つ法人に性能の記録が現れるという型は不動産・電力でも整合。 |  |
+| V-XE-019 | H-TRG-E-10 | mixed | True | FY2019〜FY2025 | XFER-equipment-CROSS-W4 (opus/high) | ΔE≒資産イベント＋定義変更＋運用効率 を不動産・専門商社に転用（RUN-XE-03） | 三菱地所のFY2025のScope2−79%は資産イベント・定義変更ではなく電力調達属性（再エネ証書・契約）の切替で生じ、丸紅でもScope2減少の68%が属性要因。分解式には「調達属性項」が別に必要で、それを欠くと前2項が支配的とはいえない。兼松は数%規模の変動で3項いずれとも識別困難。 | K-XE-010 |
+| V-XE-020 | H-TRG-E-11 | supports | True | FY2023〜FY2025 | XFER-equipment-CROSS-W4 (opus/high) | 建物設備排出の境界外化を不動産・総合建設・通信工事に転用 | 三菱地所FY2025はカテゴリ11 405,802t がScope1+2 124,635t の3.3倍、鹿島カテゴリ11 8.3百万t がScope1+2 0.43百万t の約19倍、エクシオはScope3の72%がカテゴリ11、関電工単体はScope3が97%。建物の空調・設備の運用排出が自社Scope1+2の外（カテゴリ11/13/14）に置かれる構造は建物に関わる全クラスタで成立。 |  |
 
-## 転用（5）
+## 転用（8）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
@@ -238,11 +245,15 @@
 | X-TRG-E-005 | H-MARUBENI-E-03 | MARUBENI | SOJITZ | partially_supported | V-TRG-E-022 | 段差は売却年度と一致、改訂は定義変更。 |
 | X-TRG-E-006 | H-MARUBENI-E-03 | MARUBENI | ITOCHU | testing | V-TRG-E-023 | 2025年度の増加は海外グループ会社が主だが事象未特定。次年度の関係会社異動で判定。 |
 | X-TRG-E-009 | H-TOYOTA_TSUSHO-E-03 | TOYOTA_TSUSHO | MARUBENI | supported | V-TRG-E-026 | 丸紅は運転主体でなく、公表は電力中心。転用元と同じ条件（開発・電力供給側の役割）で成立。独立証拠ではない。 |
+| X-XE-018 | H-TRG-E-09 | TRG | RED・PWR | supported | V-XE-018 | 運転法人に性能記録、本体には資本・調達指標。 |
+| X-XE-019 | H-TRG-E-10 | TRG | RED（三菱地所）・TRS（兼松） | partially_supported | V-XE-019 | 調達属性項の追加が必要。 |
+| X-XE-020 | H-TRG-E-11 | TRG | RED・GCN・EIC | supported | V-XE-020 | 建物設備の運用排出は全クラスタでScope3側に置かれる。 |
 
-## 反例（3）
+## 反例（4）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
-| K-TRG-E-002 | H-MARUBENI-E-03 | MARUBENI（環境データ5か年表・Cat15内訳 S-MARUBENI-E-004） | MARUBENI | open | MARUBENI-equipment-validation | 石炭ネット容量が2019→2025年度で−53%でもScope1エネルギー起源CO2は−6%、Cat15発電は−9%で、Scope1+2減少の68%はScope2。石炭容量はScope1+2の駆動因ではない。 |
-| K-TRG-E-004 | H-SOJITZ-E-03 | SOJITZ（さくらインターネット石狩DC、2011） | SOJITZ,TOYOTA_TSUSHO,MARUBENI | open | SOJITZ-equipment-validation,TOYOTA_TSUSHO-equipment-validation,MARUBENI-equipment-validation | 双日が親会社だった施設運営子会社が、外気冷房・PUE1.11を開所時の事業価値の中心として公表。双日の施設事業で性能指標が開示されないという一般化、および豊田通商・丸紅のDC仮説（熱環境は電力に従属・稼働後まで出ない）に対する反例。 |
-| K-TRG-E-005 | H-TOYOTA_TSUSHO-E-03 | SUMITOMO_CORP（SCSK netXDC千葉第2、2014） | TOYOTA_TSUSHO,MARUBENI | open | TOYOTA_TSUSHO-equipment-validation,MARUBENI-equipment-validation | 総合商社の連結子会社が開設前に外気冷却・PUE目標1.3を公表。「熱環境の公表は稼働段階以降」「DC価値は電力・環境属性で代替される」の一般性に反する。 |
+| K-TRG-E-002 | H-MARUBENI-E-03 | MARUBENI（環境データ5か年表・Cat15内訳 S-MARUBENI-E-004） | MARUBENI | returned | MARUBENI-equipment-validation | 石炭ネット容量が2019→2025年度で−53%でもScope1エネルギー起源CO2は−6%、Cat15発電は−9%で、Scope1+2減少の68%はScope2。石炭容量はScope1+2の駆動因ではない。 |
+| K-TRG-E-004 | H-SOJITZ-E-03 | SOJITZ（さくらインターネット石狩DC、2011） | SOJITZ,TOYOTA_TSUSHO,MARUBENI | returned | SOJITZ-equipment-validation,TOYOTA_TSUSHO-equipment-validation,MARUBENI-equipment-validation | 双日が親会社だった施設運営子会社が、外気冷房・PUE1.11を開所時の事業価値の中心として公表。双日の施設事業で性能指標が開示されないという一般化、および豊田通商・丸紅のDC仮説（熱環境は電力に従属・稼働後まで出ない）に対する反例。 |
+| K-TRG-E-005 | H-TOYOTA_TSUSHO-E-03 | SUMITOMO_CORP（SCSK netXDC千葉第2、2014） | TOYOTA_TSUSHO,MARUBENI | returned | TOYOTA_TSUSHO-equipment-validation,MARUBENI-equipment-validation | 総合商社の連結子会社が開設前に外気冷却・PUE目標1.3を公表。「熱環境の公表は稼働段階以降」「DC価値は電力・環境属性で代替される」の一般性に反する。 |
+| K-XE-010 | H-TRG-E-10 | 三菱地所FY2019〜2025のScope1・2（RED）、丸紅のScope2（既存C-TRG-E-015） | SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU | returned | SOJITZ-equipment-validation,MARUBENI-equipment-validation,TOYOTA_TSUSHO-equipment-validation,SUMITOMO_CORP-equipment-validation,ITOCHU-equipment-validation | Scope1+2の大きな段差（三菱地所FY2025のScope2−79%）が資産イベント・定義変更なしに電力調達属性の切替で生じる。分解式に調達属性項を追加しない限り「前2項が支配的」は成立しない。 |

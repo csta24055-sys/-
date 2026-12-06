@@ -54,9 +54,7 @@
   }
  ],
  "consolidation_notes": "非上場・100%子会社。単体の損益計算書は未公表（決算公告は貸借対照表と注記）。親会社有報のセグメント（旧：設計監理事業、現：設計監理・不動産サービス事業）にはMEC Design International等・不動産サービス事業が含まれ、三菱地所設計単独値ではない。2025年3月期以降のセグメント再編で系列に断絶。法人番号は未取得（国税庁サイト未確認）。",
- "single_source_fields": [
-  "corporate_number (MJD-equipment-W1B)"
- ],
+ "single_source_fields": [],
  "verification_issues": [],
  "source_ids": [
   "S-MJD-G-001",
