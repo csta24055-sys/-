@@ -1,0 +1,123 @@
+# 変数の被覆（24社中、最新値のある社数）
+margin_direct	5
+equity_ratio	20
+roe	16
+revenue	22
+profit	15
+op_profit	7
+net_income	21
+total_assets	17
+emp_cons	20
+emp_parent	20
+avg_salary	18
+avg_age	18
+avg_tenure	17
+female_mgr	18
+male_leave	14
+rd	11
+opcf	16
+invcf	8
+mdd	19
+px_cagr	19
+margin	15
+rev_per_emp	20
+parent_share	20
+
+# 履歴の被覆（5年以上の系列を持つ社数）
+margin_direct	5
+equity_ratio	12
+roe	4
+revenue	21
+profit	13
+op_profit	6
+net_income	18
+total_assets	7
+emp_cons	16
+emp_parent	9
+avg_salary	4
+avg_age	2
+avg_tenure	1
+female_mgr	0
+male_leave	0
+rd	5
+opcf	6
+invcf	2
+mdd	0
+px_cagr	0
+
+# クラスタ別中央値（最新年度、値のある社のみ。n=社数）
+PWR {'equity_ratio': (36.35, 4), 'roe': (6.0, 2), 'margin': (10.5, 4), 'rev_per_emp': (160.2, 4), 'parent_share': (0.22, 4), 'avg_salary': (9452.98, 3), 'avg_age': (42.4, 3), 'avg_tenure': (19.0, 3), 'female_mgr': (4.8, 3)}
+TRG {'equity_ratio': (37.04, 5), 'roe': (13.33, 3), 'margin': ('', 0), 'rev_per_emp': (129.4, 5), 'parent_share': (0.06, 5), 'avg_salary': (14213.84, 5), 'avg_age': (42.5, 5), 'avg_tenure': (17.23, 4), 'female_mgr': (10.25, 4)}
+TRS {'equity_ratio': (28.2, 2), 'roe': (16.5, 1), 'margin': ('', 0), 'rev_per_emp': (124.1, 1), 'parent_share': (0.1, 1), 'avg_salary': (12015.89, 1), 'avg_age': (38.2, 1), 'avg_tenure': (12.7, 1), 'female_mgr': (10.6, 1)}
+RED {'equity_ratio': (31.4, 1), 'roe': (8.5, 1), 'margin': (15.64, 1), 'rev_per_emp': (149.8, 1), 'parent_share': (0.1, 1), 'avg_salary': (17593.3, 1), 'avg_age': (42.5, 1), 'avg_tenure': (16.33, 1), 'female_mgr': (8.3, 2)}
+GCN {'equity_ratio': (39.0, 5), 'roe': (13.8, 5), 'margin': (7.84, 5), 'rev_per_emp': (115.3, 5), 'parent_share': (0.51, 5), 'avg_salary': (11910.13, 5), 'avg_age': (42.3, 5), 'avg_tenure': (16.1, 5), 'female_mgr': (5.7, 5)}
+HVC {'equity_ratio': (55.3, 1), 'roe': (20.0, 2), 'margin': (11.95, 3), 'rev_per_emp': (76.15, 2), 'parent_share': (0.56, 2), 'avg_salary': (12280.99, 1), 'avg_age': (44.6, 1), 'avg_tenure': (18.7, 1), 'female_mgr': (3.5, 1)}
+EIC {'equity_ratio': (59.75, 2), 'roe': (13.1, 2), 'margin': (7.78, 2), 'rev_per_emp': (54.0, 2), 'parent_share': (0.5, 2), 'avg_salary': (9276.15, 2), 'avg_age': (43.75, 2), 'avg_tenure': (19.3, 2), 'female_mgr': (2.5, 2)}
+
+# 会社別：自己資本比率の最大低下と回復（台帳の観測年のみ）
+TEPCO 2010-2025 (n=16) drop -5.4 peak 2010 trough 2011 recovered 2013 yrs 2
+KEPCO 2009-2025 (n=14) drop -11.6 peak 2009 trough 2014 recovered 2023 yrs 9
+CHUBU 2011-2025 (n=4) drop -2.6 peak 2011 trough 2013 recovered 2015 yrs 2
+JPOWER 2010-2025 (n=16) drop -1.2 peak 2017 trough 2020 recovered 2021 yrs 1
+SOJITZ 2003-2025 (n=5) drop -3.56 peak 2006 trough 2011 recovered 2015 yrs 4
+MARUBENI 2014-2025 (n=6) drop -1.29 peak 2014 trough 2015 recovered 2016 yrs 1
+SUMITOMO_CORP 2011-2025 (n=7) drop -6.4 peak 2023 trough 2025 recovered None yrs None
+ITOCHU 2004-2025 (n=20) drop -3.4 peak 2017 trough 2019 recovered 2021 yrs 2
+MISI 2020-2025 (n=6) drop -2.8 peak 2020 trough 2021 recovered 2023 yrs 2
+KAJIMA 2012-2025 (n=14) drop -4.1 peak 2021 trough 2024 recovered None yrs None
+TAISEI 2021-2025 (n=5) drop -9.5 peak 2021 trough 2025 recovered None yrs None
+OBAYASHI 2008-2025 (n=9) drop -0.6 peak 2010 trough 2011 recovered 2012 yrs 1
+TAKENAKA 2008-2025 (n=8) drop -0.1 peak 2020 trough 2021 recovered 2025 yrs 4
+EXEO 2016-2020 (n=4) drop -9.1 peak 2017 trough 2020 recovered None yrs None
+
+# 会社別：長期弾性（本体/連結人員の対数差比）と本体人員比率（最新）
+TEPCO parent_share 0.189 2020 elasticity 12.25 2015-2020 revCAGR 0.0044
+KEPCO parent_share 0.257 2025 elasticity None None revCAGR None
+CHUBU parent_share 0.148 2025 elasticity 5.35 2015-2025 revCAGR 0.0268
+JPOWER parent_share 0.277 2025 elasticity -2.32 2010-2025 revCAGR 0.0422
+SOJITZ parent_share 0.094 2025 elasticity 1.01 2006-2025 revCAGR 0.0522
+MARUBENI parent_share 0.08 2025 elasticity 0.26 2005-2025 revCAGR 0.0496
+KANEMATSU parent_share 0.1 2025 elasticity None None revCAGR 0.0386
+TOYOTA_TSUSHO parent_share 0.033 2025 elasticity -0.43 2014-2025 revCAGR 0.0954
+SUMITOMO_CORP parent_share 0.061 2024 elasticity 0.09 2003-2024 revCAGR 0.0392
+ITOCHU parent_share 0.036 2025 elasticity None None revCAGR 0.0927
+MISI parent_share None None elasticity None None revCAGR 0.1353
+TOBU_REAL_ESTATE parent_share None None elasticity None None revCAGR None
+MEC parent_share 0.102 2022 elasticity 1.3 1999-2022 revCAGR 0.0387
+MJD parent_share None None elasticity None None revCAGR None
+SHIMIZU parent_share 0.513 2025 elasticity None None revCAGR None
+KAJIMA parent_share 0.423 2025 elasticity 0.64 2016-2025 revCAGR 0.0574
+TAISEI parent_share 0.514 2025 elasticity None None revCAGR 0.0331
+OBAYASHI parent_share 0.525 2025 elasticity 0.43 2015-2025 revCAGR 0.0256
+TAKENAKA parent_share 0.565 2025 elasticity 0.74 2015-2025 revCAGR 0.0129
+TAKASAGO parent_share 0.339 2025 elasticity 0.58 2014-2025 revCAGR 0.0469
+SHINRYO parent_share None None elasticity None None revCAGR 0.0833
+SANKI parent_share 0.787 2025 elasticity None None revCAGR 0.0351
+KANDENKO parent_share 0.78 2006 elasticity None None revCAGR 0.0262
+EXEO parent_share 0.213 2025 elasticity 0.07 2013-2025 revCAGR 0.0689
+
+# 会社別：最新年度の主要値
+TEPCO PWR {'equity_ratio': (21.8, 2025), 'roe': (None, None), 'margin': (6.59, 2025), 'rev_per_emp': (165.1, 2025), 'avg_salary': (None, None), 'avg_age': (None, None), 'female_mgr': (6.8, 2025), 'mdd': (-0.969, 0), 'px_cagr': (-0.063, 0)}
+KEPCO PWR {'equity_ratio': (35.1, 2025), 'roe': (None, None), 'margin': (12.78, 2025), 'rev_per_emp': (124.9, 2025), 'avg_salary': (9389.646, 2025), 'avg_age': (42.4, 2025), 'female_mgr': (4.8, 2025), 'mdd': (-0.834, 0), 'px_cagr': (0.02, 0)}
+CHUBU PWR {'equity_ratio': (41.0, 2025), 'roe': (7.7, 2025), 'margin': (8.21, 2025), 'rev_per_emp': (156.2, 2025), 'avg_salary': (9452.983, 2025), 'avg_age': (42.5, 2025), 'female_mgr': (None, None), 'mdd': (-0.797, 0), 'px_cagr': (0.018, 0)}
+JPOWER PWR {'equity_ratio': (37.6, 2025), 'roe': (4.3, 2025), 'margin': (13.41, 2025), 'rev_per_emp': (164.2, 2025), 'avg_salary': (11883.541, 2025), 'avg_age': (41.6, 2025), 'female_mgr': (2.2, 2025), 'mdd': (-0.765, 0), 'px_cagr': (0.034, 0)}
+SOJITZ TRG {'equity_ratio': (29.9, 2025), 'roe': (10.1, 2025), 'margin': (None, None), 'rev_per_emp': (102.9, 2025), 'avg_salary': (12571.801, 2025), 'avg_age': (40.5, 2025), 'female_mgr': (7.4, 2025), 'mdd': (-0.95, 0), 'px_cagr': (0.011, 0)}
+MARUBENI TRG {'equity_ratio': (41.43, 2025), 'roe': (13.33, 2005), 'margin': (None, None), 'rev_per_emp': (157.0, 2025), 'avg_salary': (17843.699, 2025), 'avg_age': (42.5, 2025), 'female_mgr': (10.4, 2025), 'mdd': (-0.823, 0), 'px_cagr': (0.092, 0)}
+KANEMATSU TRS {'equity_ratio': (19.6, 2014), 'roe': (16.5, 2024), 'margin': (None, None), 'rev_per_emp': (124.1, 2025), 'avg_salary': (12015.894, 2025), 'avg_age': (38.2, 2024), 'female_mgr': (10.6, 2025), 'mdd': (-0.851, 0), 'px_cagr': (0.076, 0)}
+TOYOTA_TSUSHO TRG {'equity_ratio': (37.04, 2025), 'roe': (None, None), 'margin': (None, None), 'rev_per_emp': (154.3, 2025), 'avg_salary': (14213.845, 2025), 'avg_age': (43.0, 2025), 'female_mgr': (None, None), 'mdd': (-0.766, 0), 'px_cagr': (0.164, 0)}
+SUMITOMO_CORP TRG {'equity_ratio': (33.9, 2025), 'roe': (None, None), 'margin': (None, None), 'rev_per_emp': (88.9, 2025), 'avg_salary': (12556.251, 2015), 'avg_age': (42.9, 2015), 'female_mgr': (11.2, 2025), 'mdd': (-0.665, 0), 'px_cagr': (0.065, 0)}
+ITOCHU TRG {'equity_ratio': (39.4, 2025), 'roe': (14.6, 2025), 'margin': (None, None), 'rev_per_emp': (129.4, 2025), 'avg_salary': (19911.534, 2025), 'avg_age': (42.0, 2025), 'female_mgr': (10.1, 2025), 'mdd': (-0.705, 0), 'px_cagr': (0.117, 0)}
+MISI TRS {'equity_ratio': (36.8, 2025), 'roe': (None, None), 'margin': (None, None), 'rev_per_emp': (None, None), 'avg_salary': (None, None), 'avg_age': (None, None), 'female_mgr': (None, None), 'mdd': (None, None), 'px_cagr': (None, None)}
+TOBU_REAL_ESTATE RED {'equity_ratio': (None, None), 'roe': (None, None), 'margin': (None, None), 'rev_per_emp': (None, None), 'avg_salary': (None, None), 'avg_age': (None, None), 'female_mgr': (5.9, 2025), 'mdd': (None, None), 'px_cagr': (None, None)}
+MEC RED {'equity_ratio': (31.4, 2025), 'roe': (8.5, 2025), 'margin': (15.64, 2025), 'rev_per_emp': (149.8, 2025), 'avg_salary': (17593.3, 2025), 'avg_age': (42.5, 2025), 'female_mgr': (None, None), 'mdd': (-0.74, 0), 'px_cagr': (0.054, 0)}
+MJD RED {'equity_ratio': (None, None), 'roe': (None, None), 'margin': (None, None), 'rev_per_emp': (None, None), 'avg_salary': (None, None), 'avg_age': (None, None), 'female_mgr': (10.7, 2025), 'mdd': (None, None), 'px_cagr': (None, None)}
+SHIMIZU GCN {'equity_ratio': (36.8, 2025), 'roe': (13.8, 2025), 'margin': (5.94, 2025), 'rev_per_emp': (92.4, 2025), 'avg_salary': (10431.0, 2025), 'avg_age': (43.7, 2025), 'female_mgr': (5.7, 2025), 'mdd': (-0.735, 0), 'px_cagr': (0.082, 0)}
+KAJIMA GCN {'equity_ratio': (39.0, 2025), 'roe': (13.3, 2025), 'margin': (7.84, 2025), 'rev_per_emp': (144.9, 2025), 'avg_salary': (12454.406, 2025), 'avg_age': (41.2, 2025), 'female_mgr': (3.5, 2025), 'mdd': (-0.783, 0), 'px_cagr': (0.083, 0)}
+TAISEI GCN {'equity_ratio': (34.9, 2025), 'roe': (18.7, 2025), 'margin': (9.37, 2025), 'rev_per_emp': (112.9, 2025), 'avg_salary': (11910.134, 2025), 'avg_age': (42.3, 2025), 'female_mgr': (2.1, 2025), 'mdd': (-0.748, 0), 'px_cagr': (0.104, 0)}
+OBAYASHI GCN {'equity_ratio': (40.0, 2025), 'roe': (14.4, 2025), 'margin': (7.9, 2025), 'rev_per_emp': (143.4, 2025), 'avg_salary': (12393.648, 2025), 'avg_age': (42.0, 2025), 'female_mgr': (6.9, 2025), 'mdd': (-0.699, 0), 'px_cagr': (0.094, 0)}
+TAKENAKA GCN {'equity_ratio': (56.4, 2025), 'roe': (8.8, 2025), 'margin': (6.71, 2025), 'rev_per_emp': (115.3, 2025), 'avg_salary': (11527.044, 2025), 'avg_age': (44.6, 2025), 'female_mgr': (5.7, 2025), 'mdd': (None, None), 'px_cagr': (None, None)}
+TAKASAGO HVC {'equity_ratio': (None, None), 'roe': (19.2, 2025), 'margin': (11.95, 2025), 'rev_per_emp': (58.2, 2025), 'avg_salary': (None, None), 'avg_age': (None, None), 'female_mgr': (3.5, 2025), 'mdd': (-0.571, 0), 'px_cagr': (0.104, 0)}
+SHINRYO HVC {'equity_ratio': (None, None), 'roe': (None, None), 'margin': (14.5, 2025), 'rev_per_emp': (None, None), 'avg_salary': (None, None), 'avg_age': (44.6, 2024), 'female_mgr': (None, None), 'mdd': (None, None), 'px_cagr': (None, None)}
+SANKI HVC {'equity_ratio': (55.3, 2025), 'roe': (20.8, 2025), 'margin': (11.5, 2025), 'rev_per_emp': (94.1, 2025), 'avg_salary': (12280.992, 2025), 'avg_age': (None, None), 'female_mgr': (None, None), 'mdd': (-0.66, 0), 'px_cagr': (0.111, 0)}
+KANDENKO EIC {'equity_ratio': (61.4, 2025), 'roe': (16.8, 2025), 'margin': (8.86, 2024), 'rev_per_emp': (63.6, 2024), 'avg_salary': (10123.3, 2025), 'avg_age': (42.4, 2025), 'female_mgr': (1.9, 2024), 'mdd': (-0.646, 0), 'px_cagr': (0.081, 0)}
+EXEO EIC {'equity_ratio': (58.1, 2020), 'roe': (9.4, 2025), 'margin': (6.69, 2025), 'rev_per_emp': (44.4, 2025), 'avg_salary': (8429.0, 2025), 'avg_age': (45.1, 2025), 'female_mgr': (3.1, 2025), 'mdd': (-0.79, 0), 'px_cagr': (0.065, 0)}

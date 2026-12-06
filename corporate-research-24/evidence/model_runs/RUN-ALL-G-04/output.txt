@@ -1,0 +1,58 @@
+# [A] 自己資本比率のショック（前年比−1pt以上を含む低下局面）と回復（連続年のみ）
+('EXEO', 2019, 2020, -1.8, None, None, None, None, None, True, '', 'M-EXEO-G2-019', 'M-EXEO-G2-020')
+('ITOCHU', 2007, 2008, -2.14, 2009, 1, 1.55, 1.38, 0.72, True, '', 'M-ITOCHU-GR-033', 'M-ITOCHU-G2-109')
+('ITOCHU', 2014, 2015, -1.1, 2016, 1, 0.6, 1.83, 0.55, True, '', 'M-ITOCHU-GR-037', 'M-ITOCHU-G-133')
+('ITOCHU', 2017, 2019, -3.4, 2021, 2, 3.13, 1.09, 1.84, True, '', 'M-ITOCHU-G-135', 'M-ITOCHU-G-137')
+('KAJIMA', 2021, 2022, -2.5, None, None, 0.33, 7.5, None, True, '', 'M-KAJIMA-G-040', 'M-KAJIMA-G-044')
+('KAJIMA', 2023, 2024, -2.2, 2025, 1, 2.6, 0.85, 1.18, True, '', 'M-KAJIMA-G-048', 'M-KAJIMA-G-052')
+('KEPCO', 2010, 2014, -11.4, '2023(欠測あり)', 9, 2.47, 4.62, 1.95, False, '', 'M-KEPCO-GR-005', 'M-KEPCO-GR-009')
+('MARUBENI', 2014, 2015, -1.29, 2016, 1, 5.91, 0.22, 4.58, True, 'equity_instrument:2016', 'M-MARUBENI-G-014', 'M-MARUBENI-G2-005')
+('MISI', 2020, 2021, -2.8, 2023, 2, 2.63, 1.06, 1.88, True, '', 'M-MISI-G-031', 'M-MISI-G-032')
+('SUMITOMO_CORP', 2005, 2006, -1.9, 2007, 1, 1.57, 1.21, 0.82, True, '', 'M-SUMITOMO_CORP-GR-003', 'M-SUMITOMO_CORP-GR-004')
+('SUMITOMO_CORP', 2024, 2025, -6.1, None, None, None, None, None, True, 'asset_expansion:2025', 'M-SUMITOMO_CORP-G-024', 'M-SUMITOMO_CORP-G-032')
+('TAISEI', 2021, 2025, -9.5, None, None, None, None, None, True, 'policy_leverage:2022', 'M-TAISEI-G-046', 'M-TAISEI-G-050')
+('TEPCO', 2010, 2011, -5.4, 2013, 2, 3.17, 1.71, 1.17, False, 'external_capital:2012', 'M-XG-010', 'M-XG-011')
+('TEPCO', 2020, 2022, -3.0, None, None, -0.33, None, None, False, '', 'M-PWR-G-033', 'M-PWR-G-035')
+('TEPCO', 2024, 2025, -3.3, None, None, None, None, None, False, '', 'M-PWR-G-037', 'M-PWR-G-038')
+列: 会社, ピーク年, 底年, 低下pt, 回復年, 実回復年数, 底から3年平均上昇pt/年, 予測年数, 実/予測, 回復期の当期利益>0, 期間内の資本事象, ピークID, 底ID
+増資・資本性調達・政策要因のない回復事例: 7  0.5〜2倍に入る: 7 [('ITOCHU', 2007, 0.72), ('ITOCHU', 2014, 0.55), ('ITOCHU', 2017, 1.84), ('KAJIMA', 2023, 1.18), ('KEPCO', 2010, 1.95), ('MISI', 2020, 1.88), ('SUMITOMO_CORP', 2005, 0.82)]
+未回復の低下局面（観測終端まで）: [('EXEO', 2019, 2020, -1.8, ''), ('KAJIMA', 2021, 2022, -2.5, ''), ('SUMITOMO_CORP', 2024, 2025, -6.1, 'asset_expansion:2025'), ('TAISEI', 2021, 2025, -9.5, 'policy_leverage:2022'), ('TEPCO', 2020, 2022, -3.0, ''), ('TEPCO', 2024, 2025, -3.3, '')]
+注：KAJIMA FY2021→FY2022の低下の要因（自己株式取得・総資産の増加等）は台帳で未確認のため事象を符号化していない。
+
+# [B] 中計成長投資の実行率（定義別）
+TAKASAGO 中計2026(FY2023-26) [会社定義（事業投資+人的投資）] 実行580.0/900.0億円 率=0.644 経過0.75 経過按分=0.86 根拠=C-TAKASAGO-GR-001;C-TAKASAGO-GR-002
+TAKASAGO 中計2026(FY2023-26) [CF基準（設備投資+研究開発費+連結範囲変更を伴う子会社取得）] 実行248.0/900.0億円 率=0.276 経過0.75 経過按分=0.37 根拠=C-TAKASAGO-GR-002
+TAKASAGO 中計2026(FY2023-26) [M&A枠のみ（会社定義の内訳）] 実行75.0/None億円 率=None 経過0.75 経過按分=None 根拠=C-TAKASAGO-GR-001
+KANEMATSU 中計(FY2024-26) [投資的支出（CF計算書の合計）] 実行422.65/930.0億円 率=0.454 経過0.833 経過按分=0.55 根拠=C-KANEMATSU-GR-008
+KANEMATSU 中計(FY2024-26) [同上+IDAJ現金対価343億円（2026-10取得）] 実行765.65/930.0億円 率=0.823 経過0.833 経過按分=0.99 根拠=C-KANEMATSU-GR-008;C-KANEMATSU-GR-009
+SHIMIZU 中計2024-2026 [会社の投資計画（不動産開発・再エネ等）] 実行2350.0/3600.0億円 率=0.653 経過0.667 経過按分=0.98 根拠=C-XG-012
+OBAYASHI 中計2022(FY2022-26) [投資計画全体（開発・工事機械・再エネ等）] 実行6566.0/7500.0億円 率=0.875 経過0.8 経過按分=1.09 根拠=C-XG-012
+OBAYASHI 中計2022(FY2022-26) [再エネ枠のみ] 実行346.0/600.0億円 率=0.577 経過0.8 経過按分=0.72 根拠=C-XG-012
+SANKI MTP2027(FY2025-27) [成長投資（M&A・人的投資等を含む会社定義）] 実行66.0/500.0億円 率=0.132 経過0.333 経過按分=0.4 根拠=C-SANKI-GR-010
+
+# [C] 空調設備：受注残局面の売上/人と利益率（連結）
+SANKI
+  FY2015: 売上/人=77.5百万円 経常利益率=4.55% (IDs M-SANKI-G-032,M-HVC-G-080,M-SANKI-G-033)
+  FY2016: 売上/人=72.0百万円 経常利益率=4.08% (IDs M-SANKI-G-034,M-HVC-G-081,M-SANKI-G-035)  Δ売上/人=-5.4 Δ利益率=-0.46pt
+  FY2021: 売上/人=74.1百万円 経常利益率=5.08% (IDs M-SANKI-G-001,M-HVC-G-083,M-SANKI-G-002)
+  FY2022: 売上/人=72.7百万円 経常利益率=3.27% (IDs M-SANKI-G-005,M-HVC-G-084,M-SANKI-G-006)  Δ売上/人=-1.4 Δ利益率=-1.81pt
+  FY2025: 売上/人=94.1百万円 経常利益率=11.50% (IDs M-SANKI-G-017,M-SANKI-G-066,M-SANKI-G-018)
+TAKASAGO
+  FY2014: 売上/人=54.5百万円 経常利益率=3.52% (IDs M-TAKASAGO-G-017,M-TAKASAGO-G-070,M-TAKASAGO-G-018)
+  FY2021: 売上/人=50.3百万円 経常利益率=5.17% (IDs M-TAKASAGO-G-041,M-TAKASAGO-GR-005,M-TAKASAGO-G-042)
+  FY2022: 売上/人=57.6百万円 経常利益率=4.92% (IDs M-TAKASAGO-G-045,M-TAKASAGO-GR-006,M-TAKASAGO-G-046)  Δ売上/人=+7.3 Δ利益率=-0.24pt
+  FY2023: 売上/人=64.8百万円 経常利益率=7.20% (IDs M-TAKASAGO-G-049,M-TAKASAGO-GR-007,M-TAKASAGO-G-050)  Δ売上/人=+7.2 Δ利益率=+2.27pt
+  FY2024: 売上/人=65.2百万円 経常利益率=9.16% (IDs M-TAKASAGO-G-053,M-TAKASAGO-G-068,M-TAKASAGO-G-054)  Δ売上/人=+0.3 Δ利益率=+1.97pt
+  FY2025: 売上/人=58.2百万円 経常利益率=11.95% (IDs M-TAKASAGO-G-057,M-TAKASAGO-G-069,M-TAKASAGO-G-058)  Δ売上/人=-7.0 Δ利益率=+2.78pt
+
+# [D] 専門工事層 FY2020→FY2022 の利益率変化（範囲別、台帳から再計算できる社）
+EXEO FY2020 連結営業利益率 6.39% (M-EXEO-G2-004,M-EIC-G-276)
+EXEO FY2021 連結営業利益率 7.12% (M-EXEO-G-001,M-EIC-G-284)
+EXEO FY2022 連結営業利益率 5.19% (M-EXEO-G-006,M-EIC-G-294)
+KANDENKO FY2019 連結営業利益率 5.63% (M-KANDENKO-G-012,M-EIC-G-143)
+KANDENKO FY2021 連結営業利益率 6.18% (M-EIC-G-155,M-EIC-G-154)
+KANDENKO FY2022 連結営業利益率 6.05% (M-EIC-G-166,M-EIC-G-165)
+TAKASAGO FY2019 連結経常利益率 6.01% (M-TAKASAGO-G-037,M-TAKASAGO-G-038)
+TAKASAGO FY2021 連結経常利益率 5.17% (M-TAKASAGO-G-041,M-TAKASAGO-G-042)
+TAKASAGO FY2022 連結経常利益率 4.92% (M-TAKASAGO-G-045,M-TAKASAGO-G-046)
+TAKASAGO FY2023 連結経常利益率 7.20% (M-TAKASAGO-G-049,M-TAKASAGO-G-050)
