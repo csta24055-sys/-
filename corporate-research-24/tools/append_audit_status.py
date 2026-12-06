@@ -57,6 +57,12 @@ def block(layer, cid):
     r_p = ROOT / f'audit/reviews/{rid}_recheck.md'
     if r_p.is_file():
         L.append(f'- 修正の独立再検証：{writer_of(f"audit/reviews/{rid}_recheck.md") or "（不明）"}／判定 **{verdict(r_p)}**／記録 `audit/reviews/{rid}_recheck.md`')
+    f2_p = ROOT / f'audit/findings/{rid}_fixlog2.md'
+    if f2_p.is_file():
+        L.append(f'- 後継版確認（W7S）の指摘への修正：{writer_of(f"audit/findings/{rid}_fixlog2.md") or "（不明）"}／修正記録 `audit/findings/{rid}_fixlog2.md`')
+    r2_p = ROOT / f'audit/reviews/{rid}_recheck2.md'
+    if r2_p.is_file():
+        L.append(f'- その修正の独立再検証：{writer_of(f"audit/reviews/{rid}_recheck2.md") or "（不明）"}／判定 **{verdict(r2_p)}**／記録 `audit/reviews/{rid}_recheck2.md`')
     open_ = [r for r in iss if r['status'] == 'open']
     if open_:
         L.append(f'- 未解決の指摘（{len(open_)}件）：' + '、'.join(f'{r["id"]}（{r["severity"]}）' for r in open_)
@@ -121,6 +127,12 @@ def status_line(layer, cid):
     a_p, f_p, r_p = (ROOT / f'audit/reviews/{rid}.md', ROOT / f'audit/findings/{rid}_fixlog.md',
                      ROOT / f'audit/reviews/{rid}_recheck.md')
     a = f'監査 {writer_of(f"audit/reviews/{rid}.md") or "（不明）"}：{verdict(a_p)}'
+    r2_p = ROOT / f'audit/reviews/{rid}_recheck2.md'
+    if r2_p.is_file():
+        first = (f'／修正 {writer_of(f"audit/findings/{rid}_fixlog.md")}／再検証 {writer_of(f"audit/reviews/{rid}_recheck.md")}：{verdict(r_p)}'
+                 if r_p.is_file() else '')
+        return (f'状態：W7修正版・独立再検証済み（{a}{first}／後継版確認の修正 {writer_of(f"audit/findings/{rid}_fixlog2.md") or "（不明）"}'
+                f'／再検証 {writer_of(f"audit/reviews/{rid}_recheck2.md") or "（不明）"}：{verdict(r2_p)}）・未解決の指摘は末尾「独立監査の状況」')
     if r_p.is_file():
         return (f'状態：W7修正版・独立再検証済み（{a}／修正 {writer_of(f"audit/findings/{rid}_fixlog.md") or "（不明）"}'
                 f'／再検証 {writer_of(f"audit/reviews/{rid}_recheck.md") or "（不明）"}：{verdict(r_p)}）・未解決の指摘は末尾「独立監査の状況」')
