@@ -79,6 +79,11 @@ for v in led['validations'].values():
         # independence: a V record by the task that raised the counterexample does not count as the origin's re-validation
         if kr and kr.get('provenance_task') == prov:
             continue
+        # lineage: the integration revision (ALL-<layer>-W7FIX*) re-testing a counterexample raised by the integration
+        # (ALL-<layer>-W7) is the same lineage, not an independent re-validation (AUD-ALL-EQU-R-02, plan §5i)
+        kp = str((kr or {}).get('provenance_task') or '')
+        if kp.startswith('ALL-') and prov.startswith(kp):
+            continue
         if kr and kr['status'] in ('open', 'returned'):
             if kr['status'] == 'open':
                 subprocess.run([sys.executable, str(ROOT / 'tools/update_status.py'), k, 'returned', '--by', 'coordinator'], check=True,
