@@ -1,0 +1,30 @@
+conclusion,hypothesis_id,company,direction,source_id,note
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,SHIMIZU,-1,S-SHIMIZU-G-001,ε0.53
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,KAJIMA,-1,S-KAJIMA-G-001,ε0.64
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,TAISEI,-1,S-TAISEI-G2-001,ε0.55
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,OBAYASHI,-1,S-OBAYASHI-G2-001,ε0.43
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,TAKENAKA,-1,S-TAKENAKA-G2-001,ε0.74
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,SANKI,-1,S-SANKI-G-001,ε0.56
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,TAKASAGO,-1,S-TAKASAGO-G-001,ε0.58
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,KANDENKO,-1,S-EIC-G-001,ε1.03
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,MEC,-1,S-RED-G-001,ε1.16
+T1 本体人員非弾性は商社外に転用不可,H-TRG-G-10,EXEO,1,S-EXEO-G2-003,ε0.07
+T2 固定価格残高→採算崩落は専門工事層に転用不可,H-GCN-G-009,TAKASAGO,-1,S-TAKASAGO-G-001,+4.1pt
+T2 固定価格残高→採算崩落は専門工事層に転用不可,H-GCN-G-009,SANKI,-1,S-SANKI-G-001,+0.5pt
+T2 固定価格残高→採算崩落は専門工事層に転用不可,H-GCN-G-009,KANDENKO,-1,S-EIC-G-001,+1.4pt
+T2 固定価格残高→採算崩落は専門工事層に転用不可,H-GCN-G-009,EXEO,1,S-EXEO-G2-003,-0.8pt
+T2 固定価格残高→採算崩落は専門工事層に転用不可,H-GCN-G-009,ALL,0,S-XG-001,局面変数（方向は判定に寄与しない、局面の存在のみ）
+T3 グループ内境界変更で連結保存,H-PWR-G-10,MEC,1,S-RED-G-001,-0.5%
+T3 グループ内境界変更で連結保存,H-PWR-G-10,EXEO,1,S-EXEO-G-002,外部取り込みで段差
+T3 グループ内境界変更で連結保存,H-PWR-G-10,TAKASAGO,1,S-TAKASAGO-G-001,外部取り込みで段差
+T3 グループ内境界変更で連結保存,H-PWR-G-10,KEPCO,1,S-KEPCO-G-002,電力（元データ）
+T3 グループ内境界変更で連結保存,H-PWR-G-10,CHUBU,1,S-PWR-G-001,電力（元データ）
+T4 資本回復は利益蓄積による(電力へ),H-TRG-G-04,TEPCO,-1,S-XG-002,公的出資
+T4 資本回復は利益蓄積による(電力へ),H-TRG-G-04,CHUBU,1,S-CHUBU-G-002,2年で利益回復
+T5 中計成長投資の低実行(HVC→他),H-HVC-G-009,SHIMIZU,-1,S-SHIMIZU-G-001,0.98
+T5 中計成長投資の低実行(HVC→他),H-HVC-G-009,OBAYASHI,-1,S-OBAYASHI-G-006,0.72
+T5 中計成長投資の低実行(HVC→他),H-HVC-G-009,KANEMATSU,1,S-KANEMATSU-G-001,約0.52
+T6 処分時期は事後対応で分岐(電力へ),H-GCN-G-006,CHUBU,-1,S-XG-003,同日命令
+T7 人員の粘着性(HVC→EIC/GCN),H-HVC-G-002,KANDENKO,1,S-EIC-G-001,比0.15
+T7 人員の粘着性(HVC→EIC/GCN),H-HVC-G-002,TAISEI,1,S-TAISEI-G2-001,比0.20
+T7 人員の粘着性(HVC→EIC/GCN),H-HVC-G-002,EXEO,-1,S-EXEO-G-002,FY2022 -8.2%

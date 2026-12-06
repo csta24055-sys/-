@@ -1,1 +1,59 @@
-{"task_id":"XFER-general-CROSS-W4","namespace":"XG","extra_namespaces":[],"company_id":null,"layer":"general","role":"cross_validator","model_requested":"opus/high","completes_tasks":["XFER-general-CROSS"],"task_status_after_merge":"verified","outputs":[],"read_shared":true,"complete":true,"blockers":[]}
+{
+ "task_id": "XFER-general-CROSS-W4",
+ "namespace": "XG",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cross_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "XFER-general-CROSS"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/cross.md",
+   "dest": "shared/models/general_cross_industry.md",
+   "replace": false
+  },
+  {
+   "src": "files/returns.md",
+   "dest": "shared/counterexamples/general_returns.md",
+   "replace": false
+  },
+  {
+   "src": "files/dependencies.md",
+   "dest": "shared/dependencies/general_report_dependencies.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-XG-01",
+   "dest": "evidence/model_runs/RUN-XG-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-XG-02",
+   "dest": "evidence/model_runs/RUN-XG-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-XG-03",
+   "dest": "evidence/model_runs/RUN-XG-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-XG-04",
+   "dest": "evidence/model_runs/RUN-XG-04",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "EDINET API v2 はサブスクリプションキーが必要（401）のため、書類IDは検索で発見した原本PDFのみ取得",
+  "東京電力の震災前（2010年3月期以前）の自己資本比率は未取得",
+  "公取委サイトはアクセス不能のため、電力カルテルは当事者の適時開示（S-XG-003）で代替。九州電力・中国電力の命令日・訴訟は原本未確認",
+  "総合建設の建築繰越高系列が無く H-GCN-G-009 の5社内予測は未検定（W5へ）",
+  "元請→専門工事の価格転嫁の直接データ（発注単価）は未取得"
+ ]
+}
