@@ -393,3 +393,88 @@ P は O の名義に現れ、本体には A と B に変換されて現れる
 ### 独立監査
 - 独立監査：AUDIT-equipment-B1-W7（2026-12-06、判定 needs_fix）。主要な数値・決定的主張12件は原典で一致を確認された。指摘は major 1件（必須見出しの改名）、minor 4件（GHGの丸め値の無条件使用、単体／連結の混同、研究者算定の区分、3時点観測の一般化）である。
 - 修正：TOYOTA_TSUSHO-equipment-W7FIX（2026-12-06）。5件すべてに対応した。対応では、第95期・第105期有報の原本PDFを再取得し、単体貸借対照表・注記8・GHG表を読み直した（R-TOYOTA_TSUSHO-EF-001、R-TOYOTA_TSUSHO-EF-002）。新規記録はC-TOYOTA_TSUSHO-EF-001〜002、M-TOYOTA_TSUSHO-EF-001〜006である。修正記録は audit/findings/equipment_TOYOTA_TSUSHO_fixlog.md にある。W6Vの独立検証（V-VAL-E-006、V-VAL-E-007）と統合仮説H-VAL-E-004も反映した。再検証待ち。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 152 件、解決された資料 23 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TOYOTA_TSUSHO-E-001 | 豊田通商 有価証券報告書 第105期 | 豊田通商株式会社（EDINET） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD8J.pdf | partial |  |
+| S-TOYOTA_TSUSHO-ER-001 | 豊田通商 有価証券報告書 第95期（2016年3月期） | 豊田通商株式会社（EDINET） | 2016-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007UEV.pdf | partial |  |
+| S-TOYOTA_TSUSHO-E-004 | 豊田通商 統合報告書 2026（Integrated Report 2026） | 豊田通商株式会社 | 2026 | https://www.toyota-tsusho.com/ir/library/integrated-report/pdf/ar2026_all.pdf | partial |  |
+| S-TOYOTA_TSUSHO-E-005 | 豊田通商グループ 求人：【エネ・ビジョン】プラントエンジニア（名古屋／千種区） | 豊田通商グループ（HRMOS掲載） |  | https://hrmos.co/pages/toyota-tsusho-grp/jobs/ENV_001 | full |  |
+| S-TOYOTA_TSUSHO-ER-006 | 豊田通商 統合報告書2026 章別PDF「09 サステナビリティ情報／コーポレートデータ」 | 豊田通商株式会社 | 2026 | https://www.toyota-tsusho.com/ir/library/integrated-report/pdf/ar2026_09.pdf | partial |  |
+| S-TOYOTA_TSUSHO-E-008 | Tomen's History (Toyota Tsusho English site) | 豊田通商株式会社 |  | https://www.toyota-tsusho.com/english/company/history_tomen.html | full |  |
+| S-TOYOTA_TSUSHO-ER-004 | 豊田通商・IIJ・三菱UFJモルガン・スタンレー証券 プレスリリース「ラオス 省エネデータセンタープロジェクト」JCM登録（2017-09-20） | 豊田通商株式会社（3社連名） | 2017-09-20 | https://www.toyota-tsusho.com/press/detail/170920_004026.html | full |  |
+| S-TOYOTA_TSUSHO-ER-005 | NEDO「Profile of NEDO in Asian Region (Thailand)」（アジア事業一覧、2020年4月作成PDF） | 国立研究開発法人 新エネルギー・産業技術総合開発機構（NEDO） | 2020-04 | https://www.nedo.go.jp/content/100920700.pdf | partial |  |
+| S-TRG-E-004 | 宗谷グリーンデータセンターⅠ（仮称）概要（豊田通商・ユーラスエナジーHD、2026-01-14、PDF 11頁） | 豊田通商株式会社／株式会社ユーラスエナジーホールディングス | 2026-01-14 | https://www.toyota-tsusho.com/press/upload_files/202601141400_03.pdf | full |  |
+| S-TOYOTA_TSUSHO-E-002 | 豊田通商 有価証券報告書 第100期 | 豊田通商株式会社（EDINET） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJ65.pdf | partial |  |
+| S-CORE-008 | Yahoo Finance chart API 月次株価 8015.T (Toyota Tsusho Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8015.T?range=max&interval=1mo&events=div,split | full |  |
+| S-TOYOTA_TSUSHO-ER-002 | 豊田通商 プレスリリース「温室効果ガス排出削減目標が『ネットゼロ目標』においてSBT認定を取得」（2025-08-08） | 豊田通商株式会社 | 2025-08-08 | https://www.toyota-tsusho.com/press/detail/250808_006665.html | full |  |
+| S-TOYOTA_TSUSHO-ER-003 | 豊田通商 プレスリリース「RE100に加盟」（2026-05-14） | 豊田通商株式会社 | 2026-05-14 | https://www.toyota-tsusho.com/press/detail/260514_006842.html | full |  |
+| S-TOYOTA_TSUSHO-E-003 | 豊田通商 半期報告書 第106期中 | 豊田通商株式会社（EDINET） | 2026-11-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZFDD.pdf | partial |  |
+| S-TRG-E-003 | 豊田通商 プレスリリース「国内初の風力発電所直結型グリーンデータセンター事業開始」（2026-01-14） | 豊田通商株式会社 | 2026-01-14 | https://www.toyota-tsusho.com/press/detail/260114_006755.html | full |  |
+| S-TOYOTA_TSUSHO-E-007 | 愛媛県初の木質バイオマス発電所を竣工（プレスリリース） | 豊田通商株式会社 | 2017-11-06 | https://www.toyota-tsusho.com/press/detail/171106_004049.html | full |  |
+| S-TOYOTA_TSUSHO-E-006 | 豊田通商 求人：グリーンインフラ本部 ボデー機械部 接合・工場営業グループ | 豊田通商株式会社（HRMOS掲載） |  | https://hrmos.co/pages/toyota-tsusho/jobs/4025 | full |  |
+| S-TOYOTA_TSUSHO-ER-007 | J-STAGE 検索API 所属機関検索（affil=豊田通商／ユーラスエナジー／エネ・ビジョン／豊通、2026-12-06実行） | 科学技術振興機構（J-STAGE） |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=%E8%B1%8A%E7%94%B0%E9%80%9A%E5%95%86&count=100 | full |  |
+| S-TRG-E-002 | 双日 環境データサマリ2025年度（esg-data.pdf、Scope1・2・3、第三者保証★付） | 双日株式会社 |  | https://www.sojitz.com/pdf/jp/sustainability/sojitz_esg/e/data/esg-data.pdf | full |  |
+| S-MARUBENI-E-004 | 丸紅 環境データ（GHG排出量・エネルギー消費量ほか） | 丸紅株式会社 | 2026 | https://www.marubeni.com/jp/sustainability/environment/env_data/ | partial |  |
+| S-ITOCHU-E-001 | 伊藤忠商事 サステナビリティレポート2026（全編・276頁） | 伊藤忠商事株式会社 | 2026 | https://www.itochu.co.jp/ja/csr/pdf/26fullj-all.pdf | partial |  |
+| S-SUMITOMO_CORP-E-004 | 住友商事グループのカーボンニュートラル化（気候関連資料・2026年2月目標更新） | 住友商事株式会社 |  | https://www.sumitomocorp.com/-/media/Files/hq/sustainability/climate/climate_ja | full |  |
+| S-TOYOTA_TSUSHO-E-009 | 経営再建中のトーメンとの統合——資本提携から吸収合併への総合商社化（解説記事） | the-shashi.com |  | https://the-shashi.com/tse/8015/decisions/tomen-merger-2006/ | metadata_only |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-TOYOTA_TSUSHO-ER-001 | validations | contradicts | 判定：改訂（H-TOYOTA_TSUSHO-ER-01へ）。宗谷DC単体では予測どおり電力・サービス形態のみ（V-TRG-E-009）。しかし豊田通商自身が2015〜2018年にラオスで実施した省エネDC実証では、連名リリースが間接外気冷却… |
+| V-TOYOTA_TSUSHO-ER-005 | validations | inconclusive | 判定：未決（期限前）。目標は「Scope3排出量を27.5%削減」とされ対象カテゴリの限定記載はなく、境界は未確認（FY2025ではカテゴリ1と11が計93.7%を占めるため、両者を除外した目標は総量目標として記述しえないという推論にとどま… |
+| K-TRG-E-004 | counterexamples | revalidated | 双日が親会社だった施設運営子会社が、外気冷房・PUE1.11を開所時の事業価値の中心として公表。双日の施設事業で性能指標が開示されないという一般化、および豊田通商・丸紅のDC仮説（熱環境は電力に従属・稼働後まで出ない）に対する反例。 |
+| K-TRG-E-005 | counterexamples | revalidated | 総合商社の連結子会社が開設前に外気冷却・PUE目標1.3を公表。「熱環境の公表は稼働段階以降」「DC価値は電力・環境属性で代替される」の一般性に反する。 |
+| H-TOYOTA_TSUSHO-ER-02 | hypotheses | registered | 【H-TRG-E-10の豊田通商適用版】豊田通商のScope1+2の変化は ΔE ≒ 連結燃焼資産の出入り＋算定定義の変更＋電力調達属性（再エネメニュー・証書・自家発）＋運用効率 で表され、2030年の半減計画（2025年の約78万t→約4… |
+| V-XE-018 | validations | supports | 総合商社5社本体の空調研究は0〜1件（有報以外の媒体でも本体に技術成果なし）。不動産では運転法人の丸の内熱供給12件に対し三菱地所本体は最大5件、電力では熱源の保有・運転を担うKenes等の事業実装層と本体研究層が併存。運転責任を持つ法人に… |
+| K-TRG-E-008 | counterexamples | revalidated | Scope3/Scope1+2比は双日76・丸紅79・伊藤忠92・豊田通商128倍で同じ桁、住友商事は大型火力の連結で約5倍（下限）。比は会計境界の産物で、豊田通商固有の構造の証拠にならず、旧版の反証条件は機構を検定しない。 |
+| V-TRG-E-019 | validations | supports | 豊田通商でもコージェネ・省エネ設備の設計施工はエネ・ビジョン（56.5%、2017年時点）、DCの空調設備工事はユーラス（子会社）に置かれ、本体R&Dは特記事項なし。のれんとしての取込ではなく設立・出資による。 |
+| X-TRG-E-002 | transfers | partially_supported | 適用条件は成立（エネ・ビジョン、ユーラス）。差分：設立・出資型で、のれんでは観測できない。 |
+| V-TRG-E-030 | validations | supports | 伊藤忠では設備・建築工事の設計施工職能が50%持分会社の中設エンジ（320人、元請9割）に置かれ、本体の設備資格は開示されない。構造は類似。差分：豊田通商のエネ・ビジョンは過半出資子会社（32人規模、2017年）、中設エンジは名鉄との50%… |
+| H-TOYOTA_TSUSHO-E-01 | hypotheses | candidate | 豊田通商では設備・環境工学的価値は建築設備（空調・熱環境）ではなく、電力供給側（再エネ発電・蓄電・EMS）と製造設備調達に配置され、建築設備に近い技能（施工管理・コージェネ・省エネ設備）は小規模子会社に局在する。本体は資金・調達・仲介が主機… |
+| V-TRG-E-007 | validations | supports | 判定：登録（原文のまま）。宗谷DCでは空調設備工事・建屋・電力設備がユーラスエナジー（連結子会社）、豊田通商本体は営業とコンテナ型DC/IT設備の運営と明記され、建築設備に近い工事責任は子会社に置かれた。本体が空調・熱供給を継続事業として開… |
+| V-TOYOTA_TSUSHO-ER-009 | validations | supports | 判定：支持。FY2015の設備投資1,050億円は主に太陽光発電施設で、国内子会社の主要設備上位はユーラス各社の発電設備。提出会社は共同住宅5棟・賃貸倉庫を保有していたが、空調・熱供給を事業として掲げる記載はなく、研究開発は特記事項なし。省… |
+| H-TOYOTA_TSUSHO-E-02 | hypotheses | candidate | 豊田通商のGHGはScope3が自社運用（Scope1+2）の約128倍で、ホールライフカーボン／LCA的な意思決定の実効経路は自社設備の運用ではなく、取扱商品の調達・販売（鋼材・資材等）と投融資審査・社内カーボンプライシングにある。 |
+| V-TRG-E-008 | validations | mixed | 判定：改訂（H-TRG-E-07へ）。比は双日76、丸紅79、伊藤忠92、豊田通商128（マーケット基準151）で同じ桁、住友商事は大型火力の連結で約5倍（下限）。比の大きさは会計境界の産物で、豊田通商固有の構造を示さない（競合仮説を支持）… |
+| H-TRG-E-07 | hypotheses | registered | 豊田通商のScope3/Scope1+2比（約128倍、ロケーション基準）は同業4社（双日約76、丸紅約79、伊藤忠約92）と同じ桁で、固有構造ではなく総合商社の会計境界（大型燃焼資産を持分法で持つかどうか、取扱商品カテゴリ1・11の計上）… |
+| V-TOYOTA_TSUSHO-ER-003 | validations | contradicts | 判定：旧版は棄却側（比の大きさは機構の証拠にならない）。改訂版H-TRG-E-07（比と経路の分離）で足り、追加改訂は行わない。新データ：Scope3は約1.5億t（2019）→約1.1億t（2025）と約27%減で、2030年目標（約1.… |
+| H-TOYOTA_TSUSHO-E-03 | hypotheses | candidate | 宗谷グリーンデータセンターIでは、事業価値の中心変数は電力（風力直結による再エネ供給・立地・稼働）であり、空調・冷却・排熱（熱環境）は公表変数として現れにくい。熱環境の公表が始まるのは顧客誘致・稼働段階以降である。 |
+| V-TRG-E-009 | validations | supports | 判定：登録（原文のまま、豊田通商について）。着工前の公表資料は電力（自営線・生グリーン電力・3MW）とサービス形態を記載し、冷却方式・PUE・排熱は0件で、工程表の「空調設備工事」はユーラス担当として現れるのみ。豊田通商については予測どおり… |
+| V-TRG-E-024 | validations | contradicts | 双日が親会社だった施設運営子会社の石狩DC（2011年）は、外気冷房・PUE1.11・空調コスト約4割減を開所時の中心メッセージとした。熱環境は電力より前面に出ており、転用は反証された。差分：運営主体が自らDC設備を運転する事業会社であり、… |
+| V-TRG-E-025 | validations | contradicts | 住友商事の連結子会社SCSKはnetXDC千葉第2の開設前（2014年12月）に外気冷却とPUE目標1.3を公表しており、「熱環境の公表は稼働段階以降」は成り立たない。 |
+| X-TRG-E-007 | transfers | refuted | 双日が親会社の石狩DC（2011）は冷却・PUEが中心メッセージ。差分：施設運営子会社が自ら設備を運転。運転責任仮説（H-TRG-E-09）で統合。 |
+| X-TRG-E-008 | transfers | refuted | SCSKは開設前にPUE目標を公表。差分：DC運営が本業のIT子会社。 |
+| H-TOYOTA_TSUSHO-ER-01 | hypotheses | registered | 豊田通商のデータセンター案件で公表される主変数は、時期（着工前か稼働後か）ではなく、案件の価値源泉（電力供給・電源属性か、省エネ技術か）と、技術・運転を担う法人（宗谷DCのユーラス、ラオスDCのIIJ）で決まる。豊田通商名義の資料に空調・熱… |
+| H-TOYOTA_TSUSHO-E-04 | hypotheses | candidate | 豊田通商グループ内の設備工学系の職務（施工管理・省エネプラント）は小規模子会社に集約され、新入社員の初期配置は営業・調達中心の本体と分離している。専門資格（管工事施工管理技士等）の要求は子会社求人に現れ、本体の採用・人事評価はCN/CE指標… |
+| V-TRG-E-010 | validations | inconclusive | 判定：登録（原文のまま）。豊田通商自身の新データはなく、予測は未判定。転用先の伊藤忠では、設備・建築工事の設計施工職能が50%持分会社（従業員320人、元請9割）に置かれ、本体の設備資格開示はない。構造の類似は仮説の適用範囲を示すが、豊田通… |
+| X-TRG-E-014 | transfers | partially_supported | 設備施工職能の本体外局在は類似。差分：持分50%合弁で規模が大きい。人材の行き来は未確認。 |
+| H-TRG-E-09 | hypotheses | registered | 【クラスタ仮説：運転責任所在＝性能指標の開示所在】総合商社グループでは、施設の物理性能指標（冷却方式・PUE・エネルギー原単位・冷媒）は、その施設の設備運転責任を持つ法人の開示にのみ現れ、商社本体の開示では資本（のれん・投資額）、電力量・電… |
+| V-TOYOTA_TSUSHO-ER-008 | validations | mixed | 判定：混合。豊田通商名義（3社連名）のリリースに冷却方式と省エネ率が現れ、予測3（本体開示に性能指標は数値として現れない）の文言に対する部分的な例外となる。ただし性能は技術保有者IIJの製品・技術に帰属して記述され、PUE値は豊田通商・NE… |
+| H-TRG-E-10 | hypotheses | registered | 【クラスタ等価構造モデル：排出の段差】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 運用効率項 で表され、前2項が支配的で、建物設備を含む運用効率項は年1〜2%程度以… |
+| V-XE-019 | validations | mixed | 三菱地所のFY2025のScope2−79%は資産イベント・定義変更ではなく電力調達属性（再エネ証書・契約）の切替で生じ、丸紅でもScope2減少の68%が属性要因。分解式には「調達属性項」が別に必要で、それを欠くと前2項が支配的とはいえな… |
+| K-XE-010 | counterexamples | revalidated | Scope1+2の大きな段差（三菱地所FY2025のScope2−79%）が資産イベント・定義変更なしに電力調達属性の切替で生じる。分解式に調達属性項を追加しない限り「前2項が支配的」は成立しない。 |
+| V-TOYOTA_TSUSHO-ER-004 | validations | contradicts | 判定：改訂（豊田通商適用版H-TOYOTA_TSUSHO-ER-02へ）。FY2025でマーケット基準とロケーション基準のScope2差は135千tでScope1+2の15.3%に達し、属性項は単年でも資産イベントに匹敵しうる大きさを持つ。… |
+| H-TRG-E-11 | hypotheses | registered | 【クラスタ仮説：建物設備排出の境界外化】総合商社グループでは、建物設備（空調・冷凍冷蔵・照明）を起源とする運用排出の所在が算定境界の選択で決まる：直営・連結施設はScope2（住友商事の店舗・倉庫、伊藤忠の国内グループ会社）、加盟店舗はSc… |
+| V-XE-020 | validations | supports | 三菱地所FY2025はカテゴリ11 405,802t がScope1+2 124,635t の3.3倍、鹿島カテゴリ11 8.3百万t がScope1+2 0.43百万t の約19倍、エクシオはScope3の72%がカテゴリ11、関電工単体… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-TOYOTA_TSUSHO-ER-006 | validations | supports | 判定：支持（弱）。空調・建築環境系は本体・子会社とも0件で、この分野では識別力がない。運転子会社ユーラスは自らの運転対象である風力で17件を法人名義で発表し、全額出資の親会社である本体には風力の論文がない。本体47件は燃料（DME・BDF）… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-TOYOTA_TSUSHO-ER-007 | validations | inconclusive | 判定：未決。端点比較では2019→2025年のScope1+2は約−2.5%（6年）で、LED化・太陽光設置等の運用施策を続けても効率項が年数%以下にとどまるという主張と矛盾しない。属性項がFY2025に15.3%の大きさを持つことは分解式… |
+| V-VAL-E-006 | validations | inconclusive | 宗谷グリーンデータセンターIの稼働（2027年度予定）前で、予測1〜2の窓は未到来。ラオスDCの実証報告（NEDO）の公表主体確認は本タスクでは未実施。 |
+| V-VAL-E-007 | validations | inconclusive | FY2025のScope2マーケット/ロケーション比は0.65（250/385千t）で作成者の起点と同じ。予測1はFY2028まで、予測2〜3は今後の年度で、窓は未到来。 |
+| H-VAL-E-004 | hypotheses | registered | 【総合商社クラスタ・分岐統合：排出の段差 v3】総合商社のScope1+2の年度変化は ΔE ≒ 資産・境界イベント（連結燃焼資産の出入り・稼働開始/停止、連結範囲規則）＋算定定義の変更（係数基準・GWP・集計閾値・エネルギー管理権原による… |
+| V-TRG-E-026 | validations | supports | 丸紅のDC関連公表（丸の内DA 2022、Yondr 2024）は再エネ電力・証書が主題で、冷却・PUEの記載はない。転用は支持されるが、丸紅は両案件で運転主体ではない。 |
+| X-TRG-E-009 | transfers | supported | 丸紅は運転主体でなく、公表は電力中心。転用元と同じ条件（開発・電力供給側の役割）で成立。独立証拠ではない。 |
+| V-VAL-E-005 | validations | inconclusive | 予測1〜2は5社の今後の年5%超の変化を要し、窓は未到来。分岐整理（H-VAL-E-004）のため台帳値でScope2比率s2を算出した：住友商事0.067、丸紅0.20、双日0.32（マーケット）、豊田通商0.33、伊藤忠0.38（基準未… |
+| V-VAL-E-010 | validations | inconclusive | 予測は今後3年の年度変化を要し、窓は未到来。作成者未使用の他社データでs2を算出すると、s2<0.2の「燃焼資産型」に入るのは住友商事（0.067）だけで、丸紅は0.20で境界、双日0.32・豊田通商0.33・伊藤忠0.38は対象外となる。… |
+| V-VAL-E-022 | validations | inconclusive | 予測1〜3は今後3年間の年度変化を要し、窓は未到来。台帳の伊藤忠Scope1+2系列（FY2021〜FY2025）は作成者使用済み。s2は約0.38で、H-SUMITOMO_CORP-ER-003のs2<0.2の区分には入らない（分岐整理H… |
+| V-VAL-E-024 | validations | inconclusive | 予測は今後3年間の年度変化を要し、窓は未到来。台帳値では双日のs2（マーケット）はFY2024 0.25、FY2025 0.32で、予測2の閾値30%をFY2025に超える。予測3（双日の属性項は3%未満）と予測2の区分（s2≥30%の社で… |
+
+<!-- AUTO-SOURCES-END -->
