@@ -9,7 +9,7 @@
 | V-HVC-G-003 | H-TAKASAGO-G-03 | 反証条件をFY2013–2020に適用、三機・新菱へ転用（RUN-HVC-G-03） | 有 | contradicts | FY2019–FY2020に反証条件が2期連続成立（売上/人119.5→100.1百万円、C-HVC-G-019）。人員増加率は平均2.4%・標準偏差1.7ptと平滑。→局面依存のH-HVC-G-002へ改訂 |
 
 ## 2. 転用（入出）
-- 出：X-HVC-G-001（→三機、partially_supported）、X-HVC-G-002（→新菱、testing：FY2026未公表）、X-HVC-G-003（→三機、refuted）、X-HVC-G-004（→新菱、partially_supported）、X-HVC-G-012（H-TAKASAGO-G-02→三機、partially_supported）。
+- 出：X-HVC-G-001（→三機、partially_supported）、X-HVC-G-002（→新菱、testing：FY2026未公表）、X-HVC-G-003（→三機、refuted）、X-HVC-G-004（→新菱、testing：人員時系列なし）、X-HVC-G-012（H-TAKASAGO-G-02→三機、partially_supported）。
 - 入：X-HVC-G-005（H-SANKI-G-02→高砂、partially_supported：成長投資枠の低実行は再現、還元優先は年により逆転、V-HVC-G-011）、X-HVC-G-007（H-SANKI-G-01の二層構造→高砂、supported：設備機器の利益寄与約1.9%、V-HVC-G-012）、X-HVC-G-008（H-SHINRYO-G-01の粗利主導→高砂、supported、V-HVC-G-013）。
 
 ## 3. 反例

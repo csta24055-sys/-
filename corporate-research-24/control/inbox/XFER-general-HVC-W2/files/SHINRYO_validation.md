@@ -11,7 +11,7 @@
 
 ## 2. 転用（入出）
 - 出：X-HVC-G-008（H-SHINRYO-G-01→高砂、supported）、X-HVC-G-009（→三機、supported）、X-HVC-G-010（H-SHINRYO-G-03→三機、partially_supported：育成型は共通、最上位人事は外部出身）、X-HVC-G-011（H-SHINRYO-G-02→三機、not_applicable：三機は不動産を利益セグメントとして保有）。
-- 入：X-HVC-G-002（H-TAKASAGO-G-01→新菱、testing：FY2026未公表）、X-HVC-G-004（H-TAKASAGO-G-03→新菱、partially_supported：FY2025は売上+12.5%・人員+1.6%）、X-HVC-G-006（H-SANKI-G-02→新菱、not_applicable：資本配分の数値計画が非公開）。
+- 入：X-HVC-G-002（H-TAKASAGO-G-01→新菱、testing：FY2026未公表）、X-HVC-G-004（H-TAKASAGO-G-03→新菱、testing：総合層の証拠に人員の時系列がなく判定不能）、X-HVC-G-006（H-SANKI-G-02→新菱、not_applicable：資本配分の数値計画が非公開）。
 
 ## 3. 反例
 - K-HVC-G-005：FY2021–FY2024の推算分配率約47%（C-HVC-G-021）。H-SHINRYO-G-02へ返却。

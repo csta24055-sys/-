@@ -1,0 +1,38 @@
+{
+ "task_id": "TAKENAKA-general-W1",
+ "namespace": "TAKENAKA-G",
+ "extra_namespaces": [],
+ "company_id": "TAKENAKA",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "TAKENAKA-general-history",
+  "TAKENAKA-general-market",
+  "TAKENAKA-general-finance",
+  "TAKENAKA-general-leaders",
+  "TAKENAKA-general-governance",
+  "TAKENAKA-general-business",
+  "TAKENAKA-general-young",
+  "TAKENAKA-general-mid",
+  "TAKENAKA-general-senior",
+  "TAKENAKA-general-employment",
+  "TAKENAKA-general-culture",
+  "TAKENAKA-general-external",
+  "TAKENAKA-general-technology",
+  "TAKENAKA-general-supplement",
+  "TAKENAKA-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "www.takenaka.co.jp（会社概要・沿革・IR・採用・人材育成）はImperva(Incapsula)のbot防止応答のみで本文取得不能。回避は試みず、WebFetchも同様に空応答。",
+  "WebSearchは検索回数上限に達して実行不能。書類IDはIRBANKとgBizINFOのリンクから特定。",
+  "有価証券報告書はFY2025・FY2015・FY2012のみ取得し、2016〜2020年は未取得。20年前（FY2005頃）はEDINET開示範囲外で未取得。",
+  "若手・中堅・ベテランの職務・育成・離職の定量データ（採用ページ・口コミ・公式人材育成ページ）は未取得。",
+  "行政処分・裁判・学術論文・独立報道の一次資料は未取得（労働委員会命令・労災隠し報道・所得隠しは二次情報のみ）。",
+  "決算公告（官報）は未取得。有報で代替。株価・時価総額は非上場のため構造的に欠測。"
+ ]
+}

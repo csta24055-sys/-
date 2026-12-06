@@ -1,0 +1,85 @@
+{
+ "task_id": "XFER-general-PWR-W2",
+ "namespace": "PWR-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "TEPCO-general-hypotheses",
+  "KEPCO-general-hypotheses",
+  "CHUBU-general-hypotheses",
+  "JPOWER-general-hypotheses",
+  "XFER-general-PWR"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/TEPCO_hypotheses.md",
+   "dest": "companies/TEPCO/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TEPCO_validation.md",
+   "dest": "companies/TEPCO/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KEPCO_hypotheses.md",
+   "dest": "companies/KEPCO/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KEPCO_validation.md",
+   "dest": "companies/KEPCO/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/CHUBU_hypotheses.md",
+   "dest": "companies/CHUBU/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/CHUBU_validation.md",
+   "dest": "companies/CHUBU/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/JPOWER_hypotheses.md",
+   "dest": "companies/JPOWER/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/JPOWER_validation.md",
+   "dest": "companies/JPOWER/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/general_PWR.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-PWR-G-01",
+   "dest": "evidence/model_runs/RUN-PWR-G-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-PWR-G-02",
+   "dest": "evidence/model_runs/RUN-PWR-G-02",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "公正取引委員会サイト・各社公式サイト（tepco/kepco/chuden）は取得不能のため不使用。公取委資料は内閣府消費者委員会配布の写し（S-CHUBU-G-003）で代替。",
+  "改訂版・代替仮説（H-PWR-G-01〜10）は独立性規則により本タスクでは検証していない（横断段階で別タスクが検証）。",
+  "登録維持（変更なし）としたH-TEPCO-G-03・H-KEPCO-G-03・H-CHUBU-G-04は新レコードを作らず検証記録のみ。台帳上のstatus更新（candidate→registered/supported）は統括判断に委ねる。",
+  "未取得：規制当局の処分一覧（2016〜2026）、関電2024〜2026年処分、総特改定年月の独立資料、TEPCOの売却・取得金額、関電FY2016/17/20原子力発電量、中部FY2016〜18セグメント別設備投資、J-POWER欠測年度、財務省貿易統計の輸入燃料価格。",
+  "燃料価格はIMF指標（FRED経由）で日本の輸入CIF価格と乖離する。中部FY2019・FY2022のセグメント値は前年比記述からの逆算。",
+  "燃料価格の派生メトリクス（M-PWR-G-101〜107）は全社共通の外生変数だがmetricsのcompany_id制約のためTEPCOに付番（scopeに明記）。",
+  "W1未解明点の解消：中部FY2024の連結従業員5,808人減はトーエネック株式一部売却による連結除外（C-PWR-G-015）。"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "task_id": "XFER-general-HVC-W2",
+ "namespace": "HVC-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "TAKASAGO-general-hypotheses",
+  "SHINRYO-general-hypotheses",
+  "SANKI-general-hypotheses",
+  "XFER-general-HVC"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/TAKASAGO_hypotheses.md",
+   "dest": "companies/TAKASAGO/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAKASAGO_validation.md",
+   "dest": "companies/TAKASAGO/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SHINRYO_hypotheses.md",
+   "dest": "companies/SHINRYO/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SHINRYO_validation.md",
+   "dest": "companies/SHINRYO/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SANKI_hypotheses.md",
+   "dest": "companies/SANKI/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SANKI_validation.md",
+   "dest": "companies/SANKI/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/general_HVC.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-HVC-G-01",
+   "dest": "evidence/model_runs/RUN-HVC-G-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-HVC-G-02",
+   "dest": "evidence/model_runs/RUN-HVC-G-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-HVC-G-03",
+   "dest": "evidence/model_runs/RUN-HVC-G-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-HVC-G-04",
+   "dest": "evidence/model_runs/RUN-HVC-G-04",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "新菱冷熱のFY2026（2026年9月期）決算が2026-12-06時点で未公表（bspl_71 404）：H-SHINRYO-G-01・H-HVC-G-003・H-HVC-G-008の新菱部分は判定保留",
+  "経産省 事業再編計画認定PDF（meti.go.jp）は403で原典未読。索引要約（S-HVC-G-016、metadata_only）のみ使用し、C-HVC-G-022はinference扱い",
+  "EDINET API（要キー）・edinetdb API（要キー）は不使用。同業比較はTDnet（31日保存）の2026年11月開示に限定、同業の長期系列は未取得",
+  "高砂FY2017（第138期）・三機FY2017/FY2018/FY2024の一部、外注比率、工事損失引当金時系列、業界局面を表す外部統計は未取得",
+  "新菱の単体人員の時系列は総合層の証拠に無く（他層の値は不使用）、H-TAKASAGO-G-03の新菱への転用はtesting",
+  "有報原本テキストはW1（TAKASAGO-general-W1, SANKI-general-W1）の取得物を読み取り専用で再利用し、本タスクのrawへ複写（S-HVC-G-001,002,005〜009として登録）"
+ ]
+}
