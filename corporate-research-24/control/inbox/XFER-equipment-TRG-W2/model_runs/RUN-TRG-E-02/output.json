@@ -1,0 +1,81 @@
+{
+ "SOJITZ": {
+  "revisions": [
+   {
+    "year": "FY2020",
+    "from": "FY2022yuho",
+    "to": "FY2024yuho",
+    "old_kt": 910.0,
+    "new_kt": 930.0,
+    "delta_kt": 20.0,
+    "delta_pct": 2.2
+   },
+   {
+    "year": "FY2021",
+    "from": "FY2022yuho",
+    "to": "FY2024yuho",
+    "old_kt": 920.0,
+    "new_kt": 940.0,
+    "delta_kt": 20.0,
+    "delta_pct": 2.2
+   },
+   {
+    "year": "FY2022",
+    "from": "FY2022yuho",
+    "to": "FY2024yuho",
+    "old_kt": 940.0,
+    "new_kt": 960.0,
+    "delta_kt": 20.0,
+    "delta_pct": 2.1
+   },
+   {
+    "year": "FY2023",
+    "from": "FY2023yuho",
+    "to": "FY2024yuho",
+    "old_kt": 780.0,
+    "new_kt": 780.0,
+    "delta_kt": 0.0,
+    "delta_pct": 0.0
+   },
+   {
+    "year": "FY2024",
+    "from": "FY2024yuho(速報)",
+    "to": "ESG2025(保証)",
+    "old_kt": 710.0,
+    "new_kt": 799.0,
+    "delta_kt": 89.0,
+    "delta_pct": 12.5
+   }
+  ],
+  "FY2024_revision_decomposition": {
+   "total_delta_kt": 89.0,
+   "nonenergy_ghg_added_kt": 54.5,
+   "scope2_energy_co2_basis_or_finalisation_kt": 30.0,
+   "scope1_energy_co2_change_kt": 0.0,
+   "residual_kt_rounding": 4.5,
+   "definitional_share_pct": 94.9
+  },
+  "yoy_steps_kt_location": {
+   "FY2021->FY2022": 17.0,
+   "FY2022->FY2023": -173.0,
+   "FY2023->FY2024": 14.0,
+   "FY2024->FY2025": 21.0
+  },
+  "note": "FY2022->FY2023 の -173kt は米国ガス火力発電事業売却の年度と一致（C-TRG-E-008）。因果は未証明（連結/持分区分未確認）。FY2019->FY2020 の -210kt は事象未特定。"
+ },
+ "MARUBENI": {
+  "coal_capacity_change_pct": -53.3,
+  "cat15_power_change_pct": -9.1,
+  "scope1_energy_co2_change_pct": -6.1,
+  "scope2_market_change_pct": -32.5,
+  "scope12_actionplan_delta_kt": -148.4,
+  "share_of_delta_from_scope2_pct": 68.0,
+  "elasticity_cat15_power_vs_coal_capacity": 0.17,
+  "s1_total_FY2021_to_FY2025_kt": -186.3
+ },
+ "SUMITOMO_CORP": {
+  "delta_kt": 5700.0,
+  "van_phong_attributed_kt": 6000.0,
+  "single_asset_share_pct": 105.3
+ }
+}
