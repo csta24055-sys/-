@@ -1,0 +1,1 @@
+独立考察凍結後に利用。transfers.jsonl は仮説転用・検証・影響報告書を管理。industry/ に業界別構造、models/ に共通モデル、counterexamples/ に反例、dependencies/ に報告書依存関係を保存。

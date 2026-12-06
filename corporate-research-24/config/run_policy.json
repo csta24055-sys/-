@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "resource_budget_percentage_points": {
+    "target_min": 10,
+    "ceiling": 15,
+    "scope": "weekly total only when observable"
+  },
+  "reserve_fraction_for_final_audit": 0.25,
+  "parallelism": "environment-dependent; start bounded and adapt",
+  "model_intents": {
+    "planning": "Opus 5.5 Ultra High equivalent",
+    "collect_review": "research-capable/Medium equivalent",
+    "reason_validate": "Opus 5.5 High equivalent",
+    "final": "Opus 5.5 Ultra High equivalent"
+  },
+  "unknown_usage": "record unknown; avoid unbounded spawning; checkpoint and use observable proxy only if documented",
+  "publication": "no automatic external upload; commit checkpoints; push only to authorized repo"
+}

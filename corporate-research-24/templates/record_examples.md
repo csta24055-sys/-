@@ -1,0 +1,2 @@
+# 記録仕様例（架空の内容を正本に投入しない）
+必須キーは `config/record_contracts.json`。`claims.evidence` は `[ {"source_id":"S-実在ID", "location":"p.実在頁", "relation":"support または contradict", "weights":{"reliability":null,"independence":null,"directness":null,"temporal_fit":null,"quantitative_support":null}, "rationale":"評価理由"} ]`。`hypotheses.claim_ids` と `transfers.validation_ids` はID配列。`sources.company_ids` は対象ID配列。`reports.csv` の evidence_ids はセミコロン区切り。未知値はnull。出典URLと書誌の少なくとも片方を `locator` に記録。全期間の正本は追記・版管理し、訂正理由を記録する。

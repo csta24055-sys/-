@@ -1,0 +1,75 @@
+{
+  "sources": [
+    "id",
+    "title",
+    "locator",
+    "publisher",
+    "published_at",
+    "period",
+    "retrieved_at",
+    "company_ids",
+    "kind",
+    "origin_family",
+    "access_status"
+  ],
+  "reviews": [
+    "id",
+    "source_id",
+    "task_id",
+    "coverage",
+    "locations",
+    "summary",
+    "limitations"
+  ],
+  "claims": [
+    "id",
+    "company_id",
+    "layer",
+    "statement",
+    "kind",
+    "evidence",
+    "limitations"
+  ],
+  "metrics": [
+    "id",
+    "company_id",
+    "metric",
+    "period",
+    "value",
+    "unit",
+    "scope",
+    "source_id",
+    "location",
+    "basis"
+  ],
+  "hypotheses": [
+    "id",
+    "company_ids",
+    "layer",
+    "statement",
+    "variables",
+    "predictions",
+    "falsifier",
+    "claim_ids",
+    "version",
+    "status"
+  ],
+  "validations": [
+    "id",
+    "hypothesis_id",
+    "method",
+    "data_refs",
+    "result",
+    "limitations",
+    "independent_reviewer"
+  ],
+  "transfers": [
+    "id",
+    "hypothesis_id",
+    "origin",
+    "destination",
+    "status",
+    "validation_ids",
+    "affected_reports"
+  ]
+}
