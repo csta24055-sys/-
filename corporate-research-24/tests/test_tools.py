@@ -35,6 +35,18 @@ class Copy(unittest.TestCase):
             shutil.rmtree(cand)
         for area in self.root.glob('companies/*/*/areas/*.md'):
             area.write_text('# area\n状態：未開始\n', encoding='utf-8')
+        # identities and formal reports back to scaffold state
+        comps = json.loads((self.root / 'config/companies.json').read_text(encoding='utf-8'))
+        for c in comps:
+            (self.root / f'companies/{c["id"]}/identity.json').write_text(json.dumps(
+                {'company_id': c['id'], 'display_name': c.get('display_name'), 'status': 'unverified', 'legal_name': None,
+                 'entity_identifiers': [], 'boundaries': [], 'source_ids': []}, ensure_ascii=False), encoding='utf-8')
+            c['identity_status'] = 'unverified'
+        (self.root / 'config/companies.json').write_text(json.dumps(comps, ensure_ascii=False, indent=1), encoding='utf-8')
+        secs = json.loads((self.root / 'config/report_sections.json').read_text(encoding='utf-8'))['sections']
+        for r in csv.DictReader(open(self.root / 'registry/reports.csv', encoding='utf-8')):
+            key = f'{r["layer"]}_{"ALL" if r["company_id"] == "ALL" else "individual"}'
+            (self.root / r['path']).write_text('# scaffold\n\n状態：未開始（ひな型）\n\n' + ''.join(f'## {h}\n\n' for h in secs[key]), encoding='utf-8')
         inbox = self.root / 'control/inbox'
         for p in inbox.iterdir():
             if p.is_dir():

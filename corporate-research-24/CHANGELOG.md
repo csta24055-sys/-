@@ -9,3 +9,10 @@
 - 規約：docs/01・docs/04 に v1.1 追補（書込み権限、ID名前空間、受け箱manifest、凍結、版管理、個人情報最小化、プロンプト注入、原本非コミット）。CLAUDE.md に2行追加。`config/report_sections.json` に必須見出し。
 - テスト：`tests/test_tools.py` 6件追加（計12件）。
 - データ：RUN-CORE-MARKET-001（上場19社＋親会社文脈1社の2000年以降月次株価の派生指標）を CORE 名前空間で登録。
+
+## 1.2（2026-12-06）実行中の統括ツール修正
+- `tools/check.py`：final 検査の「旧版仮説の引用」判定を、後継版（supersedes 先）を同じ報告書で併記していない場合に限定（棄却・改訂の経緯を正直に記述する報告書を誤って不合格にしないため）。未査読の受理資料を警告。
+- `tools/common.py` `layer_of_id`、`tools/build_data_pack.py`・`tools/build_company_pack.py`：層の判定を ID 規則で行い他層の記録を除外（層独立性）。
+- `tools/reconcile_identity.py`：注記付き名称・番号の正規化、単一資料項目と補充候補（W1B）の取込み。
+- `tools/usage_proxy.py`：サブエージェント記録からの代理指標集計（`control/usage_proxy.csv`）。
+- `tests/test_tools.py`：研究進行（台帳・凍結・同定・報告書）に依存しないよう一時複製をひな型状態へ戻す。

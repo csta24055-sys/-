@@ -1,0 +1,62 @@
+{
+ "task_id": "XFER-equipment-CROSS-W4",
+ "namespace": "XE",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "cross_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "XFER-equipment-CROSS"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/cross.md",
+   "dest": "shared/models/equipment_cross_industry.md",
+   "replace": false
+  },
+  {
+   "src": "files/returns.md",
+   "dest": "shared/counterexamples/equipment_returns.md",
+   "replace": false
+  },
+  {
+   "src": "files/dependencies.md",
+   "dest": "shared/dependencies/equipment_report_dependencies.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-XE-01",
+   "dest": "evidence/model_runs/RUN-XE-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-XE-02",
+   "dest": "evidence/model_runs/RUN-XE-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-XE-03",
+   "dest": "evidence/model_runs/RUN-XE-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-XE-04",
+   "dest": "evidence/model_runs/RUN-XE-04",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "ダイダン第97期（FY2025）有報は未取得：H-HVC-E-01予測1（+5pt）の最終検定が未了",
+  "新日本空調・大気社・朝日工業社など他の空調設備同業は未取得（M2の同業同期検定は高砂・三機・ダイダンの3社のみ）",
+  "関西電力グループ別名義（オプテージ等）のJ-STAGE所属検索は未実施（K-XE-003のKEPCO 0件の解釈が未確定）",
+  "H-RED-E-09/H-XE-01の特許（F24）法人別件数は未検索（J-STAGE論文件数のみ）",
+  "北海電気工事・中電工・四電工など他の電力系設備工事会社の工種別顧客比率は未取得（H-XE-04予測）",
+  "H-PWR-E-09ほか44件の登録仮説は本タスクで検証していない（dependencies.mdに企業別一覧）",
+  "2026〜2028年の予測は未到来で検定不能",
+  "tepco.co.jp・kepco.co.jp・chuden.co.jp・takasago.co.jpは指示によりアクセスせず"
+ ]
+}
