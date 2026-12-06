@@ -1,0 +1,95 @@
+{
+ "s12_location_changes": [
+  {
+   "from": "FY2019",
+   "to": "FY2020",
+   "delta_kt": -210.0,
+   "pct": -18.8,
+   "delta_s1_kt": -260.0,
+   "delta_s2_kt": 60.0,
+   "gt5pct": true,
+   "note": "FY2019-2020 from FY2022 yuho vintage (CO2, pre-restatement); FY2021+ from ESG2025 assured series"
+  },
+  {
+   "from": "FY2020",
+   "to": "FY2021",
+   "delta_kt": 31.0,
+   "pct": 3.4,
+   "delta_s1_kt": 12.0,
+   "delta_s2_kt": 9.0,
+   "gt5pct": false,
+   "note": "FY2019-2020 from FY2022 yuho vintage (CO2, pre-restatement); FY2021+ from ESG2025 assured series"
+  },
+  {
+   "from": "FY2021",
+   "to": "FY2022",
+   "delta_kt": 17.0,
+   "pct": 1.8,
+   "delta_s1_kt": 29.0,
+   "delta_s2_kt": -12.0,
+   "gt5pct": false,
+   "note": ""
+  },
+  {
+   "from": "FY2022",
+   "to": "FY2023",
+   "delta_kt": -173.0,
+   "pct": -18.1,
+   "delta_s1_kt": -174.0,
+   "delta_s2_kt": 0.0,
+   "gt5pct": true,
+   "note": ""
+  },
+  {
+   "from": "FY2023",
+   "to": "FY2024",
+   "delta_kt": 14.0,
+   "pct": 1.8,
+   "delta_s1_kt": 4.0,
+   "delta_s2_kt": 12.0,
+   "gt5pct": false,
+   "note": ""
+  },
+  {
+   "from": "FY2024",
+   "to": "FY2025",
+   "delta_kt": 21.0,
+   "pct": 2.6,
+   "delta_s1_kt": -31.0,
+   "delta_s2_kt": 50.0,
+   "gt5pct": false,
+   "note": ""
+  }
+ ],
+ "attribute_term": {
+  "FY2023": {
+   "location_minus_market_kt": 3.0,
+   "share_of_location_pct": 0.38
+  },
+  "FY2024": {
+   "location_minus_market_kt": 22.0,
+   "share_of_location_pct": 2.75
+  },
+  "FY2025": {
+   "location_minus_market_kt": 13.0,
+   "share_of_location_pct": 1.59
+  },
+  "parent_market_FY2023_to_FY2024_pct": -96.8
+ },
+ "electrification": {
+  "elec_change_FY2021_25_pct": 48.8,
+  "elec_change_FY2024_25_pct": 16.2,
+  "energy_change_FY2021_25_pct": -17.5,
+  "s1_change_FY2021_25_pct": -23.8,
+  "s2loc_change_FY2024_25_pct": 22.8,
+  "s2mkt_change_FY2024_25_pct": 31.1,
+  "implied_s2loc_per_mwh_FY2025_kg": 679.0,
+  "caveat": "electricity includes self-generated; implied factor is a rough ratio, not an emission factor"
+ },
+ "hfc_share": {
+  "FY2024": 0.6,
+  "FY2025": 0.5
+ },
+ "nox_change_FY2022_25_pct": -64.5,
+ "sox_change_FY2022_25_pct": -90.4
+}
