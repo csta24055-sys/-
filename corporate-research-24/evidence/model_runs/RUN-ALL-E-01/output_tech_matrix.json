@@ -1,0 +1,1900 @@
+{
+ "TEPCO": {
+  "heat_storage": {
+   "n": 9,
+   "examples": [
+    "C-PWR-E-002",
+    "C-PWR-E-007",
+    "C-TEPCO-E-015"
+   ]
+  },
+  "dhc": {
+   "n": 10,
+   "examples": [
+    "C-TEPCO-E-014",
+    "C-TEPCO-E-015",
+    "C-TEPCO-E-016"
+   ]
+  },
+  "energy_service": {
+   "n": 3,
+   "examples": [
+    "C-TEPCO-E-024",
+    "C-TEPCO-ER-004",
+    "C-TEPCO-ER-007"
+   ]
+  },
+  "heat_pump": {
+   "n": 6,
+   "examples": [
+    "C-PWR-E-001",
+    "C-TEPCO-E-015",
+    "C-TEPCO-E-017"
+   ]
+  },
+  "bems_ems": {
+   "n": 2,
+   "examples": [
+    "C-TEPCO-E-026",
+    "C-TEPCO-E-034"
+   ]
+  },
+  "zeb": {
+   "n": 6,
+   "examples": [
+    "C-PWR-E-002",
+    "C-TEPCO-E-028",
+    "C-TEPCO-E-034"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 6,
+   "examples": [
+    "C-PWR-E-001",
+    "C-TEPCO-E-030",
+    "C-TEPCO-E-031"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 3,
+   "examples": [
+    "C-TEPCO-E-034",
+    "C-TEPCO-E-037",
+    "C-TEPCO-ER-006"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 1,
+   "examples": [
+    "C-TEPCO-E-007"
+   ]
+  },
+  "maintenance": {
+   "n": 8,
+   "examples": [
+    "C-TEPCO-E-007",
+    "C-TEPCO-E-024",
+    "C-TEPCO-E-025"
+   ]
+  }
+ },
+ "KEPCO": {
+  "heat_storage": {
+   "n": 11,
+   "examples": [
+    "C-KEPCO-E-025",
+    "C-KEPCO-E-027",
+    "C-KEPCO-E-028"
+   ]
+  },
+  "dhc": {
+   "n": 12,
+   "examples": [
+    "C-KEPCO-E-022",
+    "C-KEPCO-E-024",
+    "C-KEPCO-E-025"
+   ]
+  },
+  "energy_service": {
+   "n": 6,
+   "examples": [
+    "C-KEPCO-E-007",
+    "C-KEPCO-E-008",
+    "C-KEPCO-E2-006"
+   ]
+  },
+  "heat_pump": {
+   "n": 15,
+   "examples": [
+    "C-KEPCO-E-007",
+    "C-KEPCO-E-028",
+    "C-KEPCO-E-030"
+   ]
+  },
+  "bems_ems": {
+   "n": 3,
+   "examples": [
+    "C-KEPCO-E-039",
+    "C-KEPCO-E2-017",
+    "C-KEPCO-ER-010"
+   ]
+  },
+  "zeb": {
+   "n": 1,
+   "examples": [
+    "C-KEPCO-E-024"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 5,
+   "examples": [
+    "C-KEPCO-E-008",
+    "C-KEPCO-E-013",
+    "C-KEPCO-E-014"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 4,
+   "examples": [
+    "C-KEPCO-E-015",
+    "C-KEPCO-E-024",
+    "C-KEPCO-E2-003"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 2,
+   "examples": [
+    "C-KEPCO-E-019",
+    "C-KEPCO-E2-003"
+   ]
+  },
+  "maintenance": {
+   "n": 5,
+   "examples": [
+    "C-KEPCO-E-007",
+    "C-KEPCO-E-009",
+    "C-KEPCO-E-012"
+   ]
+  }
+ },
+ "CHUBU": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 1,
+   "examples": [
+    "C-CHUBU-E-019"
+   ]
+  },
+  "energy_service": {
+   "n": 3,
+   "examples": [
+    "C-CHUBU-E-014",
+    "C-CHUBU-E-020",
+    "C-CHUBU-ER-007"
+   ]
+  },
+  "heat_pump": {
+   "n": 6,
+   "examples": [
+    "C-CHUBU-E-019",
+    "C-CHUBU-E-025",
+    "C-CHUBU-E-026"
+   ]
+  },
+  "bems_ems": {
+   "n": 2,
+   "examples": [
+    "C-CHUBU-ER-014",
+    "C-PWR-E-004"
+   ]
+  },
+  "zeb": {
+   "n": 2,
+   "examples": [
+    "C-CHUBU-E-016",
+    "C-CHUBU-E-019"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 2,
+   "examples": [
+    "C-CHUBU-E-024",
+    "C-CHUBU-ER-014"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 3,
+   "examples": [
+    "C-CHUBU-E-019",
+    "C-CHUBU-E-030",
+    "C-CHUBU-E-033"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 3,
+   "examples": [
+    "C-CHUBU-E-015",
+    "C-CHUBU-E-020",
+    "C-CHUBU-E-032"
+   ]
+  },
+  "maintenance": {
+   "n": 2,
+   "examples": [
+    "C-CHUBU-E-023",
+    "C-CHUBU-ER-007"
+   ]
+  }
+ },
+ "JPOWER": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 1,
+   "examples": [
+    "C-JPOWER-E-039"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 0,
+   "examples": []
+  },
+  "bems_ems": {
+   "n": 0,
+   "examples": []
+  },
+  "zeb": {
+   "n": 0,
+   "examples": []
+  },
+  "datacenter_cooling": {
+   "n": 0,
+   "examples": []
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 3,
+   "examples": [
+    "C-JPOWER-E-021",
+    "C-JPOWER-E-023",
+    "C-JPOWER-ER-006"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 2,
+   "examples": [
+    "C-JPOWER-E-020",
+    "C-JPOWER-E-039"
+   ]
+  },
+  "maintenance": {
+   "n": 8,
+   "examples": [
+    "C-JPOWER-E-003",
+    "C-JPOWER-E-007",
+    "C-JPOWER-E-014"
+   ]
+  }
+ },
+ "SOJITZ": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 2,
+   "examples": [
+    "C-SOJITZ-E-024",
+    "C-SOJITZ-E-036"
+   ]
+  },
+  "energy_service": {
+   "n": 8,
+   "examples": [
+    "C-SOJITZ-E-012",
+    "C-SOJITZ-E-013",
+    "C-SOJITZ-E-020"
+   ]
+  },
+  "heat_pump": {
+   "n": 2,
+   "examples": [
+    "C-SOJITZ-E-024",
+    "C-SOJITZ-ER-014"
+   ]
+  },
+  "bems_ems": {
+   "n": 2,
+   "examples": [
+    "C-SOJITZ-E-024",
+    "C-SOJITZ-E-029"
+   ]
+  },
+  "zeb": {
+   "n": 4,
+   "examples": [
+    "C-SOJITZ-E-010",
+    "C-SOJITZ-E-024",
+    "C-SOJITZ-E-030"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 10,
+   "examples": [
+    "C-SOJITZ-E-006",
+    "C-SOJITZ-E-008",
+    "C-SOJITZ-E-011"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 1,
+   "examples": [
+    "C-SOJITZ-E-024"
+   ]
+  },
+  "wlc_lca": {
+   "n": 0,
+   "examples": []
+  },
+  "refrigerant": {
+   "n": 1,
+   "examples": [
+    "C-SOJITZ-ER-008"
+   ]
+  },
+  "procurement_attr": {
+   "n": 7,
+   "examples": [
+    "C-SOJITZ-E-020",
+    "C-SOJITZ-ER-001",
+    "C-SOJITZ-ER-006"
+   ]
+  },
+  "maintenance": {
+   "n": 8,
+   "examples": [
+    "C-SOJITZ-E-013",
+    "C-SOJITZ-E-036",
+    "C-SOJITZ-ER-013"
+   ]
+  }
+ },
+ "MARUBENI": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 0,
+   "examples": []
+  },
+  "energy_service": {
+   "n": 1,
+   "examples": [
+    "C-MARUBENI-E-018"
+   ]
+  },
+  "heat_pump": {
+   "n": 0,
+   "examples": []
+  },
+  "bems_ems": {
+   "n": 1,
+   "examples": [
+    "C-MARUBENI-E-037"
+   ]
+  },
+  "zeb": {
+   "n": 0,
+   "examples": []
+  },
+  "datacenter_cooling": {
+   "n": 5,
+   "examples": [
+    "C-MARUBENI-E-019",
+    "C-MARUBENI-E-020",
+    "C-MARUBENI-E-021"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 1,
+   "examples": [
+    "C-MARUBENI-E-013"
+   ]
+  },
+  "refrigerant": {
+   "n": 1,
+   "examples": [
+    "C-MARUBENI-ER-001"
+   ]
+  },
+  "procurement_attr": {
+   "n": 11,
+   "examples": [
+    "C-MARUBENI-E-008",
+    "C-MARUBENI-E-014",
+    "C-MARUBENI-E-015"
+   ]
+  },
+  "maintenance": {
+   "n": 2,
+   "examples": [
+    "C-MARUBENI-E-007",
+    "C-TRG-E-023"
+   ]
+  }
+ },
+ "TOYOTA_TSUSHO": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 1,
+   "examples": [
+    "C-TOYOTA_TSUSHO-E-007"
+   ]
+  },
+  "energy_service": {
+   "n": 1,
+   "examples": [
+    "C-TOYOTA_TSUSHO-E-040"
+   ]
+  },
+  "heat_pump": {
+   "n": 0,
+   "examples": []
+  },
+  "bems_ems": {
+   "n": 1,
+   "examples": [
+    "C-TOYOTA_TSUSHO-E-036"
+   ]
+  },
+  "zeb": {
+   "n": 2,
+   "examples": [
+    "C-TOYOTA_TSUSHO-E-007",
+    "C-TOYOTA_TSUSHO-E-040"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 7,
+   "examples": [
+    "C-TOYOTA_TSUSHO-E-023",
+    "C-TOYOTA_TSUSHO-E-024",
+    "C-TOYOTA_TSUSHO-E-025"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 3,
+   "examples": [
+    "C-TOYOTA_TSUSHO-E-007",
+    "C-TOYOTA_TSUSHO-ER-013",
+    "C-TOYOTA_TSUSHO-ER-014"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 6,
+   "examples": [
+    "C-TOYOTA_TSUSHO-E-007",
+    "C-TOYOTA_TSUSHO-E-008",
+    "C-TOYOTA_TSUSHO-E-026"
+   ]
+  },
+  "maintenance": {
+   "n": 1,
+   "examples": [
+    "C-TOYOTA_TSUSHO-E-028"
+   ]
+  }
+ },
+ "SUMITOMO_CORP": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 5,
+   "examples": [
+    "C-SUMITOMO_CORP-E-033",
+    "C-SUMITOMO_CORP-E2-009",
+    "C-SUMITOMO_CORP-E2-010"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 1,
+   "examples": [
+    "C-SUMITOMO_CORP-E2-010"
+   ]
+  },
+  "bems_ems": {
+   "n": 3,
+   "examples": [
+    "C-SUMITOMO_CORP-E-038",
+    "C-SUMITOMO_CORP-E2-008",
+    "C-SUMITOMO_CORP-ER-002"
+   ]
+  },
+  "zeb": {
+   "n": 4,
+   "examples": [
+    "C-SUMITOMO_CORP-E-033",
+    "C-SUMITOMO_CORP-E2-016",
+    "C-SUMITOMO_CORP-E2-017"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 3,
+   "examples": [
+    "C-SUMITOMO_CORP-ER-002",
+    "C-SUMITOMO_CORP-ER-007",
+    "C-TRG-E-018"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 3,
+   "examples": [
+    "C-SUMITOMO_CORP-E-036",
+    "C-SUMITOMO_CORP-E2-019",
+    "C-SUMITOMO_CORP-E2-020"
+   ]
+  },
+  "refrigerant": {
+   "n": 1,
+   "examples": [
+    "C-SUMITOMO_CORP-E2-007"
+   ]
+  },
+  "procurement_attr": {
+   "n": 3,
+   "examples": [
+    "C-SUMITOMO_CORP-E-008",
+    "C-SUMITOMO_CORP-ER-002",
+    "C-SUMITOMO_CORP-ER-003"
+   ]
+  },
+  "maintenance": {
+   "n": 1,
+   "examples": [
+    "C-SUMITOMO_CORP-E-015"
+   ]
+  }
+ },
+ "ITOCHU": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 4,
+   "examples": [
+    "C-ITOCHU-E-013",
+    "C-ITOCHU-E-014",
+    "C-ITOCHU-ER-010"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 1,
+   "examples": [
+    "C-ITOCHU-ER-012"
+   ]
+  },
+  "bems_ems": {
+   "n": 1,
+   "examples": [
+    "C-ITOCHU-E-033"
+   ]
+  },
+  "zeb": {
+   "n": 0,
+   "examples": []
+  },
+  "datacenter_cooling": {
+   "n": 1,
+   "examples": [
+    "C-ITOCHU-E-021"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 2,
+   "examples": [
+    "C-ITOCHU-E-010",
+    "C-ITOCHU-E-035"
+   ]
+  },
+  "refrigerant": {
+   "n": 4,
+   "examples": [
+    "C-ITOCHU-E-009",
+    "C-ITOCHU-ER-007",
+    "C-ITOCHU-ER-012"
+   ]
+  },
+  "procurement_attr": {
+   "n": 3,
+   "examples": [
+    "C-ITOCHU-E-005",
+    "C-ITOCHU-E-028",
+    "C-ITOCHU-E-029"
+   ]
+  },
+  "maintenance": {
+   "n": 2,
+   "examples": [
+    "C-ITOCHU-E-028",
+    "C-TRG-E-005"
+   ]
+  }
+ },
+ "KANEMATSU": {
+  "heat_storage": {
+   "n": 1,
+   "examples": [
+    "C-KANEMATSU-E2-020"
+   ]
+  },
+  "dhc": {
+   "n": 0,
+   "examples": []
+  },
+  "energy_service": {
+   "n": 1,
+   "examples": [
+    "C-KANEMATSU-E2-017"
+   ]
+  },
+  "heat_pump": {
+   "n": 4,
+   "examples": [
+    "C-KANEMATSU-E2-017",
+    "C-KANEMATSU-E2-025",
+    "C-KANEMATSU-ER-008"
+   ]
+  },
+  "bems_ems": {
+   "n": 1,
+   "examples": [
+    "C-TRS-E-015"
+   ]
+  },
+  "zeb": {
+   "n": 4,
+   "examples": [
+    "C-KANEMATSU-E-023",
+    "C-KANEMATSU-E2-011",
+    "C-KANEMATSU-E2-020"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 3,
+   "examples": [
+    "C-KANEMATSU-E-023",
+    "C-KANEMATSU-E2-011",
+    "C-KANEMATSU-ER-006"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 4,
+   "examples": [
+    "C-KANEMATSU-E-023",
+    "C-KANEMATSU-E-030",
+    "C-KANEMATSU-E2-011"
+   ]
+  },
+  "wlc_lca": {
+   "n": 3,
+   "examples": [
+    "C-KANEMATSU-E-023",
+    "C-KANEMATSU-E2-011",
+    "C-KANEMATSU-ER-006"
+   ]
+  },
+  "refrigerant": {
+   "n": 1,
+   "examples": [
+    "C-TRS-E-010"
+   ]
+  },
+  "procurement_attr": {
+   "n": 6,
+   "examples": [
+    "C-KANEMATSU-E2-004",
+    "C-KANEMATSU-E2-015",
+    "C-KANEMATSU-ER-005"
+   ]
+  },
+  "maintenance": {
+   "n": 3,
+   "examples": [
+    "C-KANEMATSU-E-030",
+    "C-KANEMATSU-E2-016",
+    "C-TRS-E-005"
+   ]
+  }
+ },
+ "MISI": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 1,
+   "examples": [
+    "C-MISI-ER-008"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 2,
+   "examples": [
+    "C-MISI-E2-018",
+    "C-TRS-E-019"
+   ]
+  },
+  "bems_ems": {
+   "n": 0,
+   "examples": []
+  },
+  "zeb": {
+   "n": 2,
+   "examples": [
+    "C-MISI-E-006",
+    "C-MISI-E2-007"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 0,
+   "examples": []
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 4,
+   "examples": [
+    "C-MISI-E-007",
+    "C-MISI-E2-005",
+    "C-MISI-E2-010"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 5,
+   "examples": [
+    "C-MISI-E2-007",
+    "C-MISI-E2-009",
+    "C-MISI-ER-005"
+   ]
+  },
+  "maintenance": {
+   "n": 0,
+   "examples": []
+  }
+ },
+ "TOBU_REAL_ESTATE": {
+  "heat_storage": {
+   "n": 2,
+   "examples": [
+    "C-TOBU_REAL_ESTATE-E2-010",
+    "C-TOBU_REAL_ESTATE-ER-004"
+   ]
+  },
+  "dhc": {
+   "n": 5,
+   "examples": [
+    "C-TOBU_REAL_ESTATE-E-008",
+    "C-TOBU_REAL_ESTATE-E2-008",
+    "C-TOBU_REAL_ESTATE-E2-010"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 3,
+   "examples": [
+    "C-TOBU_REAL_ESTATE-E2-010",
+    "C-TOBU_REAL_ESTATE-E2-015",
+    "C-TOBU_REAL_ESTATE-ER-004"
+   ]
+  },
+  "bems_ems": {
+   "n": 1,
+   "examples": [
+    "C-TOBU_REAL_ESTATE-E-034"
+   ]
+  },
+  "zeb": {
+   "n": 1,
+   "examples": [
+    "C-TOBU_REAL_ESTATE-E2-008"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 0,
+   "examples": []
+  },
+  "cleanroom_process": {
+   "n": 0,
+   "examples": []
+  },
+  "wlc_lca": {
+   "n": 1,
+   "examples": [
+    "C-TOBU_REAL_ESTATE-E-019"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 3,
+   "examples": [
+    "C-TOBU_REAL_ESTATE-E-025",
+    "C-TOBU_REAL_ESTATE-E-027",
+    "C-TOBU_REAL_ESTATE-ER-005"
+   ]
+  },
+  "maintenance": {
+   "n": 2,
+   "examples": [
+    "C-TOBU_REAL_ESTATE-E-012",
+    "C-TOBU_REAL_ESTATE-E-041"
+   ]
+  }
+ },
+ "MEC": {
+  "heat_storage": {
+   "n": 3,
+   "examples": [
+    "C-MEC-E2-016",
+    "C-MEC-ER-002",
+    "C-MEC-ER-006"
+   ]
+  },
+  "dhc": {
+   "n": 35,
+   "examples": [
+    "C-MEC-E-006",
+    "C-MEC-E-007",
+    "C-MEC-E-011"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 10,
+   "examples": [
+    "C-MEC-E-032",
+    "C-MEC-E-036",
+    "C-MEC-E-043"
+   ]
+  },
+  "bems_ems": {
+   "n": 5,
+   "examples": [
+    "C-MEC-E2-024",
+    "C-MEC-ER-002",
+    "C-MEC-ER-003"
+   ]
+  },
+  "zeb": {
+   "n": 9,
+   "examples": [
+    "C-MEC-E-006",
+    "C-MEC-E-025",
+    "C-MEC-E-029"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 1,
+   "examples": [
+    "C-MEC-E-041"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 1,
+   "examples": [
+    "C-MEC-E-040"
+   ]
+  },
+  "wlc_lca": {
+   "n": 3,
+   "examples": [
+    "C-MEC-E2-017",
+    "C-MEC-E2-018",
+    "C-MEC-E2-019"
+   ]
+  },
+  "refrigerant": {
+   "n": 1,
+   "examples": [
+    "C-MEC-E2-018"
+   ]
+  },
+  "procurement_attr": {
+   "n": 14,
+   "examples": [
+    "C-MEC-E-022",
+    "C-MEC-E-028",
+    "C-MEC-E-045"
+   ]
+  },
+  "maintenance": {
+   "n": 0,
+   "examples": []
+  }
+ },
+ "MJD": {
+  "heat_storage": {
+   "n": 2,
+   "examples": [
+    "C-MJD-E2-014",
+    "C-MJD-E2-021"
+   ]
+  },
+  "dhc": {
+   "n": 11,
+   "examples": [
+    "C-MJD-E-016",
+    "C-MJD-E-017",
+    "C-MJD-E-018"
+   ]
+  },
+  "energy_service": {
+   "n": 1,
+   "examples": [
+    "C-MJD-E2-022"
+   ]
+  },
+  "heat_pump": {
+   "n": 10,
+   "examples": [
+    "C-MJD-E-017",
+    "C-MJD-E-018",
+    "C-MJD-E-021"
+   ]
+  },
+  "bems_ems": {
+   "n": 0,
+   "examples": []
+  },
+  "zeb": {
+   "n": 10,
+   "examples": [
+    "C-MJD-E-024",
+    "C-MJD-E-025",
+    "C-MJD-E-026"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 5,
+   "examples": [
+    "C-MJD-E-037",
+    "C-MJD-E2-017",
+    "C-MJD-E2-018"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 2,
+   "examples": [
+    "C-MJD-E-037",
+    "C-MJD-E2-028"
+   ]
+  },
+  "wlc_lca": {
+   "n": 1,
+   "examples": [
+    "C-MJD-E-024"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 0,
+   "examples": []
+  },
+  "maintenance": {
+   "n": 0,
+   "examples": []
+  }
+ },
+ "SHIMIZU": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 2,
+   "examples": [
+    "C-SHIMIZU-E-011",
+    "C-SHIMIZU-E-029"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 2,
+   "examples": [
+    "C-SHIMIZU-E-029",
+    "C-SHIMIZU-E-030"
+   ]
+  },
+  "bems_ems": {
+   "n": 1,
+   "examples": [
+    "C-SHIMIZU-E-029"
+   ]
+  },
+  "zeb": {
+   "n": 6,
+   "examples": [
+    "C-SHIMIZU-E-017",
+    "C-SHIMIZU-E-024",
+    "C-SHIMIZU-E-028"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 0,
+   "examples": []
+  },
+  "cleanroom_process": {
+   "n": 2,
+   "examples": [
+    "C-SHIMIZU-E-031",
+    "C-SHIMIZU-ER-005"
+   ]
+  },
+  "wlc_lca": {
+   "n": 1,
+   "examples": [
+    "C-SHIMIZU-E-040"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 3,
+   "examples": [
+    "C-SHIMIZU-E-012",
+    "C-SHIMIZU-E-025",
+    "C-SHIMIZU-E-030"
+   ]
+  },
+  "maintenance": {
+   "n": 1,
+   "examples": [
+    "C-SHIMIZU-E-035"
+   ]
+  }
+ },
+ "KAJIMA": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 1,
+   "examples": [
+    "C-KAJIMA-E-045"
+   ]
+  },
+  "energy_service": {
+   "n": 1,
+   "examples": [
+    "C-KAJIMA-E-025"
+   ]
+  },
+  "heat_pump": {
+   "n": 2,
+   "examples": [
+    "C-KAJIMA-E-025",
+    "C-KAJIMA-E-044"
+   ]
+  },
+  "bems_ems": {
+   "n": 4,
+   "examples": [
+    "C-KAJIMA-E-020",
+    "C-KAJIMA-E-024",
+    "C-KAJIMA-E-034"
+   ]
+  },
+  "zeb": {
+   "n": 8,
+   "examples": [
+    "C-GCN-E-017",
+    "C-KAJIMA-E-018",
+    "C-KAJIMA-E-021"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 1,
+   "examples": [
+    "C-KAJIMA-E-046"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 1,
+   "examples": [
+    "C-KAJIMA-E-027"
+   ]
+  },
+  "wlc_lca": {
+   "n": 6,
+   "examples": [
+    "C-GCN-E-003",
+    "C-GCN-E-004",
+    "C-KAJIMA-E-042"
+   ]
+  },
+  "refrigerant": {
+   "n": 1,
+   "examples": [
+    "C-KAJIMA-E-026"
+   ]
+  },
+  "procurement_attr": {
+   "n": 4,
+   "examples": [
+    "C-KAJIMA-E-018",
+    "C-KAJIMA-E-025",
+    "C-KAJIMA-E-026"
+   ]
+  },
+  "maintenance": {
+   "n": 3,
+   "examples": [
+    "C-KAJIMA-E-024",
+    "C-KAJIMA-E-025",
+    "C-KAJIMA-ER-013"
+   ]
+  }
+ },
+ "TAISEI": {
+  "heat_storage": {
+   "n": 1,
+   "examples": [
+    "C-TAISEI-E-022"
+   ]
+  },
+  "dhc": {
+   "n": 1,
+   "examples": [
+    "C-TAISEI-E-049"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 3,
+   "examples": [
+    "C-TAISEI-E-020",
+    "C-TAISEI-E-034",
+    "C-TAISEI-ER-006"
+   ]
+  },
+  "bems_ems": {
+   "n": 5,
+   "examples": [
+    "C-TAISEI-E-026",
+    "C-TAISEI-E-029",
+    "C-TAISEI-E-035"
+   ]
+  },
+  "zeb": {
+   "n": 21,
+   "examples": [
+    "C-TAISEI-E-019",
+    "C-TAISEI-E-020",
+    "C-TAISEI-E-021"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 2,
+   "examples": [
+    "C-TAISEI-E-048",
+    "C-TAISEI-E-049"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 5,
+   "examples": [
+    "C-TAISEI-E-019",
+    "C-TAISEI-E-049",
+    "C-TAISEI-ER-006"
+   ]
+  },
+  "wlc_lca": {
+   "n": 3,
+   "examples": [
+    "C-TAISEI-E-030",
+    "C-TAISEI-E-031",
+    "C-TAISEI-E-036"
+   ]
+  },
+  "refrigerant": {
+   "n": 2,
+   "examples": [
+    "C-TAISEI-E-017",
+    "C-TAISEI-ER-006"
+   ]
+  },
+  "procurement_attr": {
+   "n": 7,
+   "examples": [
+    "C-TAISEI-E-026",
+    "C-TAISEI-E-037",
+    "C-TAISEI-E-038"
+   ]
+  },
+  "maintenance": {
+   "n": 0,
+   "examples": []
+  }
+ },
+ "OBAYASHI": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 1,
+   "examples": [
+    "C-OBAYASHI-E-016"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 0,
+   "examples": []
+  },
+  "bems_ems": {
+   "n": 1,
+   "examples": [
+    "C-OBAYASHI-E-052"
+   ]
+  },
+  "zeb": {
+   "n": 6,
+   "examples": [
+    "C-GCN-E-016",
+    "C-OBAYASHI-E-030",
+    "C-OBAYASHI-E-031"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 3,
+   "examples": [
+    "C-OBAYASHI-E-013",
+    "C-OBAYASHI-E-014",
+    "C-OBAYASHI-ER-012"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 3,
+   "examples": [
+    "C-OBAYASHI-E-015",
+    "C-OBAYASHI-E-023",
+    "C-OBAYASHI-ER-011"
+   ]
+  },
+  "wlc_lca": {
+   "n": 9,
+   "examples": [
+    "C-GCN-E-006",
+    "C-GCN-E-007",
+    "C-OBAYASHI-E-040"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 10,
+   "examples": [
+    "C-OBAYASHI-E-002",
+    "C-OBAYASHI-E-007",
+    "C-OBAYASHI-E-008"
+   ]
+  },
+  "maintenance": {
+   "n": 0,
+   "examples": []
+  }
+ },
+ "TAKENAKA": {
+  "heat_storage": {
+   "n": 1,
+   "examples": [
+    "C-TAKENAKA-E2-006"
+   ]
+  },
+  "dhc": {
+   "n": 6,
+   "examples": [
+    "C-TAKENAKA-E-043",
+    "C-TAKENAKA-E2-008",
+    "C-TAKENAKA-E2-009"
+   ]
+  },
+  "energy_service": {
+   "n": 1,
+   "examples": [
+    "C-TAKENAKA-E-043"
+   ]
+  },
+  "heat_pump": {
+   "n": 6,
+   "examples": [
+    "C-TAKENAKA-E-031",
+    "C-TAKENAKA-E-044",
+    "C-TAKENAKA-E2-010"
+   ]
+  },
+  "bems_ems": {
+   "n": 1,
+   "examples": [
+    "C-TAKENAKA-E-043"
+   ]
+  },
+  "zeb": {
+   "n": 16,
+   "examples": [
+    "C-GCN-E-001",
+    "C-GCN-E-002",
+    "C-TAKENAKA-E-021"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 5,
+   "examples": [
+    "C-TAKENAKA-E-043",
+    "C-TAKENAKA-E2-007",
+    "C-TAKENAKA-E2-008"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 5,
+   "examples": [
+    "C-TAKENAKA-E-035",
+    "C-TAKENAKA-E-043",
+    "C-TAKENAKA-E2-005"
+   ]
+  },
+  "wlc_lca": {
+   "n": 5,
+   "examples": [
+    "C-GCN-E-001",
+    "C-TAKENAKA-E-020",
+    "C-TAKENAKA-E-024"
+   ]
+  },
+  "refrigerant": {
+   "n": 2,
+   "examples": [
+    "C-TAKENAKA-E-025",
+    "C-TAKENAKA-E2-014"
+   ]
+  },
+  "procurement_attr": {
+   "n": 1,
+   "examples": [
+    "C-TAKENAKA-E-033"
+   ]
+  },
+  "maintenance": {
+   "n": 1,
+   "examples": [
+    "C-TAKENAKA-E-025"
+   ]
+  }
+ },
+ "TAKASAGO": {
+  "heat_storage": {
+   "n": 1,
+   "examples": [
+    "C-TAKASAGO-E-029"
+   ]
+  },
+  "dhc": {
+   "n": 2,
+   "examples": [
+    "C-TAKASAGO-E-020",
+    "C-TAKASAGO-E-021"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 5,
+   "examples": [
+    "C-TAKASAGO-E-014",
+    "C-TAKASAGO-E-028",
+    "C-TAKASAGO-E-029"
+   ]
+  },
+  "bems_ems": {
+   "n": 2,
+   "examples": [
+    "C-TAKASAGO-E-008",
+    "C-TAKASAGO-E-009"
+   ]
+  },
+  "zeb": {
+   "n": 1,
+   "examples": [
+    "C-TAKASAGO-E-010"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 3,
+   "examples": [
+    "C-TAKASAGO-E-045",
+    "C-TAKASAGO-ER-010",
+    "C-TAKASAGO-ER-011"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 4,
+   "examples": [
+    "C-TAKASAGO-E-008",
+    "C-TAKASAGO-E-012",
+    "C-TAKASAGO-E-014"
+   ]
+  },
+  "wlc_lca": {
+   "n": 2,
+   "examples": [
+    "C-TAKASAGO-E-032",
+    "C-TAKASAGO-E-033"
+   ]
+  },
+  "refrigerant": {
+   "n": 1,
+   "examples": [
+    "C-TAKASAGO-E-028"
+   ]
+  },
+  "procurement_attr": {
+   "n": 2,
+   "examples": [
+    "C-TAKASAGO-E-008",
+    "C-TAKASAGO-ER-013"
+   ]
+  },
+  "maintenance": {
+   "n": 10,
+   "examples": [
+    "C-HVC-E-023",
+    "C-TAKASAGO-E-003",
+    "C-TAKASAGO-E-004"
+   ]
+  }
+ },
+ "SHINRYO": {
+  "heat_storage": {
+   "n": 1,
+   "examples": [
+    "C-SHINRYO-E-032"
+   ]
+  },
+  "dhc": {
+   "n": 7,
+   "examples": [
+    "C-SHINRYO-E-015",
+    "C-SHINRYO-E-016",
+    "C-SHINRYO-E-017"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 8,
+   "examples": [
+    "C-SHINRYO-E-020",
+    "C-SHINRYO-E-030",
+    "C-SHINRYO-E-031"
+   ]
+  },
+  "bems_ems": {
+   "n": 4,
+   "examples": [
+    "C-SHINRYO-E-032",
+    "C-SHINRYO-E-040",
+    "C-SHINRYO-E-043"
+   ]
+  },
+  "zeb": {
+   "n": 2,
+   "examples": [
+    "C-SHINRYO-E-029",
+    "C-SHINRYO-ER-013"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 0,
+   "examples": []
+  },
+  "cleanroom_process": {
+   "n": 4,
+   "examples": [
+    "C-SHINRYO-E-027",
+    "C-SHINRYO-E-052",
+    "C-SHINRYO-ER-008"
+   ]
+  },
+  "wlc_lca": {
+   "n": 5,
+   "examples": [
+    "C-SHINRYO-E-036",
+    "C-SHINRYO-E-037",
+    "C-SHINRYO-ER-010"
+   ]
+  },
+  "refrigerant": {
+   "n": 2,
+   "examples": [
+    "C-SHINRYO-ER-010",
+    "C-SHINRYO-ER-012"
+   ]
+  },
+  "procurement_attr": {
+   "n": 1,
+   "examples": [
+    "C-SHINRYO-ER-009"
+   ]
+  },
+  "maintenance": {
+   "n": 6,
+   "examples": [
+    "C-SHINRYO-E-015",
+    "C-SHINRYO-E-019",
+    "C-SHINRYO-E-032"
+   ]
+  }
+ },
+ "SANKI": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 2,
+   "examples": [
+    "C-SANKI-E-009",
+    "C-SANKI-E-037"
+   ]
+  },
+  "energy_service": {
+   "n": 1,
+   "examples": [
+    "C-SANKI-E-039"
+   ]
+  },
+  "heat_pump": {
+   "n": 2,
+   "examples": [
+    "C-SANKI-E-035",
+    "C-SANKI-ER-023"
+   ]
+  },
+  "bems_ems": {
+   "n": 0,
+   "examples": []
+  },
+  "zeb": {
+   "n": 3,
+   "examples": [
+    "C-SANKI-E-037",
+    "C-SANKI-ER-022",
+    "C-SANKI-ER-023"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 2,
+   "examples": [
+    "C-HVC-E-011",
+    "C-SANKI-ER-010"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 8,
+   "examples": [
+    "C-HVC-E-005",
+    "C-SANKI-E-007",
+    "C-SANKI-E-013"
+   ]
+  },
+  "wlc_lca": {
+   "n": 7,
+   "examples": [
+    "C-HVC-E-012",
+    "C-SANKI-E-037",
+    "C-SANKI-ER-004"
+   ]
+  },
+  "refrigerant": {
+   "n": 2,
+   "examples": [
+    "C-SANKI-E-011",
+    "C-SANKI-ER-010"
+   ]
+  },
+  "procurement_attr": {
+   "n": 3,
+   "examples": [
+    "C-SANKI-E-024",
+    "C-SANKI-ER-002",
+    "C-SANKI-ER-023"
+   ]
+  },
+  "maintenance": {
+   "n": 6,
+   "examples": [
+    "C-SANKI-E-025",
+    "C-SANKI-E-026",
+    "C-SANKI-ER-008"
+   ]
+  }
+ },
+ "KANDENKO": {
+  "heat_storage": {
+   "n": 1,
+   "examples": [
+    "C-EIC-E-010"
+   ]
+  },
+  "dhc": {
+   "n": 3,
+   "examples": [
+    "C-KANDENKO-E-008",
+    "C-KANDENKO-ER-005",
+    "C-KANDENKO-ER-007"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 3,
+   "examples": [
+    "C-EIC-E-011",
+    "C-KANDENKO-E-009",
+    "C-KANDENKO-E-014"
+   ]
+  },
+  "bems_ems": {
+   "n": 6,
+   "examples": [
+    "C-EIC-E-007",
+    "C-KANDENKO-E-017",
+    "C-KANDENKO-E-018"
+   ]
+  },
+  "zeb": {
+   "n": 2,
+   "examples": [
+    "C-EIC-E-010",
+    "C-KANDENKO-ER-006"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 4,
+   "examples": [
+    "C-KANDENKO-E-011",
+    "C-KANDENKO-E-029",
+    "C-KANDENKO-E-045"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 4,
+   "examples": [
+    "C-KANDENKO-E-009",
+    "C-KANDENKO-E-010",
+    "C-KANDENKO-ER-007"
+   ]
+  },
+  "wlc_lca": {
+   "n": 2,
+   "examples": [
+    "C-KANDENKO-E-024",
+    "C-KANDENKO-ER-013"
+   ]
+  },
+  "refrigerant": {
+   "n": 0,
+   "examples": []
+  },
+  "procurement_attr": {
+   "n": 5,
+   "examples": [
+    "C-KANDENKO-E-016",
+    "C-KANDENKO-E-019",
+    "C-KANDENKO-E-020"
+   ]
+  },
+  "maintenance": {
+   "n": 2,
+   "examples": [
+    "C-KANDENKO-E-027",
+    "C-KANDENKO-E-036"
+   ]
+  }
+ },
+ "EXEO": {
+  "heat_storage": {
+   "n": 0,
+   "examples": []
+  },
+  "dhc": {
+   "n": 1,
+   "examples": [
+    "C-EXEO-E-039"
+   ]
+  },
+  "energy_service": {
+   "n": 0,
+   "examples": []
+  },
+  "heat_pump": {
+   "n": 0,
+   "examples": []
+  },
+  "bems_ems": {
+   "n": 3,
+   "examples": [
+    "C-EXEO-E-021",
+    "C-EXEO-E-022",
+    "C-EXEO-E-030"
+   ]
+  },
+  "zeb": {
+   "n": 2,
+   "examples": [
+    "C-EXEO-E-020",
+    "C-EXEO-E-022"
+   ]
+  },
+  "datacenter_cooling": {
+   "n": 10,
+   "examples": [
+    "C-EXEO-E-005",
+    "C-EXEO-E-010",
+    "C-EXEO-E-024"
+   ]
+  },
+  "cleanroom_process": {
+   "n": 1,
+   "examples": [
+    "C-EXEO-E-039"
+   ]
+  },
+  "wlc_lca": {
+   "n": 2,
+   "examples": [
+    "C-EXEO-E-032",
+    "C-EXEO-E-039"
+   ]
+  },
+  "refrigerant": {
+   "n": 1,
+   "examples": [
+    "C-EXEO-ER-009"
+   ]
+  },
+  "procurement_attr": {
+   "n": 6,
+   "examples": [
+    "C-EIC-E-014",
+    "C-EIC-E-022",
+    "C-EXEO-E-018"
+   ]
+  },
+  "maintenance": {
+   "n": 4,
+   "examples": [
+    "C-EXEO-E-002",
+    "C-EXEO-E-005",
+    "C-EXEO-E-033"
+   ]
+  }
+ }
+}

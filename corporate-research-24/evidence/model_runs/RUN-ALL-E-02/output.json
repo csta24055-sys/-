@@ -1,0 +1,278 @@
+{
+ "SANKI": {
+  "full": {
+   "corr_dm_og_t": [
+    0.188,
+    13
+   ],
+   "corr_dm_og_t-1": [
+    0.374,
+    12
+   ],
+   "corr_dm_br_t-1": [
+    0.335,
+    13
+   ]
+  },
+  "early_le2019": {
+   "corr_dm_og_t": [
+    0.1,
+    8
+   ],
+   "corr_dm_og_t-1": [
+    0.234,
+    7
+   ],
+   "corr_dm_br_t-1": [
+    -0.341,
+    8
+   ]
+  },
+  "late_ge2020": {
+   "corr_dm_og_t": [
+    0.102,
+    5
+   ],
+   "corr_dm_og_t-1": [
+    0.432,
+    5
+   ],
+   "corr_dm_br_t-1": [
+    0.572,
+    5
+   ]
+  },
+  "excl_latest2_le2023": {
+   "corr_dm_og_t": [
+    -0.244,
+    11
+   ],
+   "corr_dm_og_t-1": [
+    0.438,
+    10
+   ],
+   "corr_dm_br_t-1": [
+    0.006,
+    11
+   ]
+  }
+ },
+ "TAKASAGO": {
+  "full": {
+   "corr_dm_og_t": [
+    0.148,
+    13
+   ],
+   "corr_dm_og_t-1": [
+    0.167,
+    12
+   ],
+   "corr_dm_br_t-1": [
+    0.417,
+    13
+   ]
+  },
+  "early_le2019": {
+   "corr_dm_og_t": [
+    -0.237,
+    8
+   ],
+   "corr_dm_og_t-1": [
+    -0.289,
+    7
+   ],
+   "corr_dm_br_t-1": [
+    -0.038,
+    8
+   ]
+  },
+  "late_ge2020": {
+   "corr_dm_og_t": [
+    0.398,
+    5
+   ],
+   "corr_dm_og_t-1": [
+    0.451,
+    5
+   ],
+   "corr_dm_br_t-1": [
+    0.73,
+    5
+   ]
+  },
+  "excl_latest2_le2023": {
+   "corr_dm_og_t": [
+    0.031,
+    11
+   ],
+   "corr_dm_og_t-1": [
+    0.066,
+    10
+   ],
+   "corr_dm_br_t-1": [
+    0.098,
+    11
+   ]
+  }
+ },
+ "KANDENKO": {
+  "full": {
+   "corr_dm_og_t": [
+    0.672,
+    10
+   ],
+   "corr_dm_og_t-1": [
+    0.473,
+    9
+   ],
+   "corr_dm_br_t-1": [
+    -0.327,
+    10
+   ]
+  },
+  "early_le2019": {
+   "corr_dm_og_t": [
+    0.749,
+    5
+   ],
+   "corr_dm_og_t-1": [
+    -0.283,
+    4
+   ],
+   "corr_dm_br_t-1": [
+    -0.758,
+    5
+   ]
+  },
+  "late_ge2020": {
+   "corr_dm_og_t": [
+    0.689,
+    5
+   ],
+   "corr_dm_og_t-1": [
+    0.746,
+    5
+   ],
+   "corr_dm_br_t-1": [
+    0.029,
+    5
+   ]
+  },
+  "excl_latest2_le2023": {
+   "corr_dm_og_t": [
+    0.496,
+    8
+   ],
+   "corr_dm_og_t-1": [
+    0.064,
+    7
+   ],
+   "corr_dm_br_t-1": [
+    -0.291,
+    8
+   ]
+  }
+ },
+ "EXEO_urban": {
+  "table": [
+   {
+    "fy": 2021,
+    "margin": 0.0847,
+    "orders": null,
+    "sales": 150839.0,
+    "backlog_proxy_ratio": null
+   },
+   {
+    "fy": 2022,
+    "margin": 0.0623,
+    "orders": 177822.0,
+    "sales": 165382.0,
+    "backlog_proxy_ratio": 0.075
+   },
+   {
+    "fy": 2023,
+    "margin": 0.0623,
+    "orders": 230679.0,
+    "sales": 177239.0,
+    "backlog_proxy_ratio": 0.372
+   },
+   {
+    "fy": 2024,
+    "margin": 0.0593,
+    "orders": 252035.0,
+    "sales": 217674.0,
+    "backlog_proxy_ratio": 0.461
+   },
+   {
+    "fy": 2025,
+    "margin": 0.0663,
+    "orders": 253233.0,
+    "sales": 248455.0,
+    "backlog_proxy_ratio": 0.423
+   }
+  ],
+  "corr_dm_og_t": [
+   -0.5,
+   3
+  ],
+  "corr_dm_backlogproxy_t-1": [
+   0.434,
+   3
+  ],
+  "note": "n=3; not statistically informative"
+ },
+ "phases": {
+  "2019->2023": {
+   "gc_pt": {
+    "KAJIMA": -1.66,
+    "TAISEI": -7.69,
+    "OBAYASHI": -3.73,
+    "TAKENAKA": -2.94
+   },
+   "specialist_pt": {
+    "TAKASAGO": 4.01,
+    "SANKI": -0.09,
+    "KANDENKO": 1.35,
+    "DAIDAN": null
+   },
+   "all_same_direction": false,
+   "median_ratio_gc_over_sp": -2.18,
+   "same_direction_and_similar_size(0.5<=ratio<=2)": false
+  },
+  "2022->2025": {
+   "gc_pt": {
+    "KAJIMA": 1.29,
+    "TAISEI": 5.53,
+    "OBAYASHI": 2.81,
+    "TAKENAKA": null
+   },
+   "specialist_pt": {
+    "TAKASAGO": 11.33,
+    "SANKI": 8.68,
+    "KANDENKO": 5.16,
+    "DAIDAN": null
+   },
+   "all_same_direction": true,
+   "median_ratio_gc_over_sp": 0.32,
+   "same_direction_and_similar_size(0.5<=ratio<=2)": false
+  },
+  "2022->2024": {
+   "gc_pt": {
+    "KAJIMA": -1.04,
+    "TAISEI": 2.4,
+    "OBAYASHI": 0.79,
+    "TAKENAKA": 1.57
+   },
+   "specialist_pt": {
+    "TAKASAGO": 6.73,
+    "SANKI": 5.04,
+    "KANDENKO": 2.57,
+    "DAIDAN": 3.57
+   },
+   "all_same_direction": false,
+   "median_ratio_gc_over_sp": 0.31,
+   "same_direction_and_similar_size(0.5<=ratio<=2)": false
+  }
+ },
+ "margin_definition_warning": "TAKASAGO/SANKI: parent gross margin on completed works; KANDENKO and GCs: consolidated ordinary margin; DAIDAN: consolidated gross margin. Levels not comparable; only changes are compared."
+}
