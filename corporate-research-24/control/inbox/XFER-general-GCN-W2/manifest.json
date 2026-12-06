@@ -1,0 +1,106 @@
+{
+ "task_id": "XFER-general-GCN-W2",
+ "namespace": "GCN-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "SHIMIZU-general-hypotheses",
+  "KAJIMA-general-hypotheses",
+  "TAISEI-general-hypotheses",
+  "OBAYASHI-general-hypotheses",
+  "TAKENAKA-general-hypotheses",
+  "XFER-general-GCN"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/SHIMIZU_hypotheses.md",
+   "dest": "companies/SHIMIZU/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SHIMIZU_validation.md",
+   "dest": "companies/SHIMIZU/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KAJIMA_hypotheses.md",
+   "dest": "companies/KAJIMA/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KAJIMA_validation.md",
+   "dest": "companies/KAJIMA/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAISEI_hypotheses.md",
+   "dest": "companies/TAISEI/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAISEI_validation.md",
+   "dest": "companies/TAISEI/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/OBAYASHI_hypotheses.md",
+   "dest": "companies/OBAYASHI/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/OBAYASHI_validation.md",
+   "dest": "companies/OBAYASHI/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAKENAKA_hypotheses.md",
+   "dest": "companies/TAKENAKA/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAKENAKA_validation.md",
+   "dest": "companies/TAKENAKA/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/general_GCN.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-GCN-G-01",
+   "dest": "evidence/model_runs/RUN-GCN-G-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-GCN-G-02",
+   "dest": "evidence/model_runs/RUN-GCN-G-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-GCN-G-03",
+   "dest": "evidence/model_runs/RUN-GCN-G-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-GCN-G-04",
+   "dest": "evidence/model_runs/RUN-GCN-G-04",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "建築・土木別の粗利率の長期系列は大成FY2021–25のみ。利益率は有報5期表の経常利益率で代用。",
+  "公正取引委員会の2018・2020年報道発表はAccess Deniedで未読（回避せず）。清水の2019年営業停止の一次資料未確認。国交省ネガティブ情報の独立検索は未実施。",
+  "年度別の政策保有株式売却額・自己株式取得額の系列未取得（H-SHIMIZU-G-03の予測1は未検定）。",
+  "FY2026以降の判定対象（H-TAISEI-G-03、H-OBAYASHI-G-02、H-GCN-G-006等）は未到来。",
+  "FY2010以前のパネル延長、歴代社長の系列、大林社長の経歴、竹中の特別配当内訳は未取得。",
+  "EDINET書類IDの特定にIRBANK（第三者索引、S-GCN-G-022）を使用。数値は原本PDFからのみ採取。",
+  "原本PDF・抽出テキストはスクラッチ（非コミット）に保存。"
+ ]
+}
