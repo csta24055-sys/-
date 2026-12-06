@@ -309,3 +309,121 @@ W1が「未取得」とした第112期有報と約20年分の長期系列は、E
 6. 2026年2月の代表取締役の異動に関する臨時報告書の本文は未読。下期（2026年10月以降）の資本政策は未調査。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 225 件、解決された資料 44 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-KANDENKO-G-001 | 株式会社関電工 有価証券報告書 第111期（2024年4月〜2025年3月） | 株式会社関電工（EDINET提出） | 2025-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0RO.pdf | partial | S-KANDENKO-E-001 |
+| S-KANDENKO-G-006 | 2026年3月期 決算短信〔日本基準〕（連結）関電工 | 株式会社関電工（JPX/TDnet） | 2026-04-28 | https://www2.jpx.co.jp/disc/19420/081220260601556468_tse-acedjpsm-19420-20260601319420-ixbrl.htm | partial | S-KANDENKO-E-009 |
+| S-KANDENKO-G-003 | 株式会社関電工 有価証券報告書 第102期（平成27年4月〜平成28年3月） | 株式会社関電工（EDINET提出） | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZR3.pdf | partial | S-KANDENKO-E-008 |
+| S-EIC-G-017 | 株式会社関電工 有価証券報告書 第112期（2025年4月〜2026年3月） | 株式会社関電工 | 2026-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/1ae156d299d975e3cc7c46053e558d9f921bd0a6.pdf | partial |  |
+| S-EIC-G-018 | 株式会社関電工 半期報告書 第113期中（2026年4月〜2026年9月） | 株式会社関電工 | 2026-11 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/c8b5cb12ed51c6b159c85dfd76c6324cd05b680b.pdf | partial |  |
+| S-EIC-G-001 | 株式会社関電工 有価証券報告書 第91期（2004年4月〜2005年3月） | 株式会社関電工 | 2005-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/91_yukasyoken.pdf | partial |  |
+| S-KANDENKO-G-005 | 株式会社関電工 有価証券報告書 第107期（2020年4月〜2021年3月） | 株式会社関電工（EDINET提出） | 2021-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJ2W.pdf | partial | S-KANDENKO-E-006 |
+| S-KANDENKO-G-002 | 株式会社関電工 有価証券報告書の訂正報告書 第111期 | 株式会社関電工（EDINET提出） | 2025-07-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WEYP.pdf | full |  |
+| S-KANDENKO-G-007 | 第208回国会 参議院 国土交通委員会 会議録（2022-03-08）浜野喜史議員発言（API抽出） | 国立国会図書館 国会会議録検索システム | 2022-03-08 | https://kokkai.ndl.go.jp/txt/120814319X00220220308/91 | partial |  |
+| S-KANDENKO-G-009 | 第193回国会 衆議院 環境委員会 会議録（2017-03-24）福田昭夫議員発言（API抽出） | 国立国会図書館 国会会議録検索システム | 2017-03-24 | https://kokkai.ndl.go.jp/txt/119304006X00620170324/121 | partial |  |
+| S-KANDENKO-G-010 | 関電工 採用Webサイト 制度を知る | 株式会社関電工 | 2026 | https://www.kandenko.co.jp/saiyou/institutions/ | partial |  |
+| S-KANDENKO-G-012 | 関電工 人材育成特設サイト 事務職 職種別研修詳細 | 株式会社関電工 | 2026 | https://www.kandenko.co.jp/human_resources_dev/program/office.html | full |  |
+| S-KANDENKO-G-013 | 関電工 東京電力発注工事で営業停止：独占禁止法違反の命令確定を受け…（the-shashi.com） | the-shashi.com（第三者による企業分析サイト） | 2026 | https://the-shashi.com/tse/1942/decisions/tepco-antitrust-suspension-2013/ | partial |  |
+| S-CORE-018 | Yahoo Finance chart API 月次株価 1942.T (Kandenko Co.,Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1942.T?range=max&interval=1mo&events=div,split | full |  |
+| S-XG-001 | 建設工事費デフレーター（2020年度基準）年度次 | 国土交通省 総合政策局 情報政策課 建設経済統計調査室 | 2026-11-13 | https://www.mlit.go.jp/statistics/details/content/defnendo_261113.xlsx | full |  |
+| S-EIC-G-014 | 株式会社関電工 有価証券報告書 第108期（2021年4月〜2022年3月） | 株式会社関電工 | 2022-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OAUS.pdf | partial | S-KANDENKO-E-003 |
+| S-EIC-G-015 | 株式会社関電工 有価証券報告書 第109期（2022年4月〜2023年3月） | 株式会社関電工 | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QZP5.pdf | partial | S-KANDENKO-E-002 |
+| S-EIC-G-016 | 株式会社関電工 有価証券報告書 第110期（2023年4月〜2024年3月） | 株式会社関電工 | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TPUR.pdf | partial | S-KANDENKO-E-004 |
+| S-EIC-G-004 | 株式会社関電工 有価証券報告書 第95期（2008年4月〜2009年3月） | 株式会社関電工 | 2009-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/95_yukasyoken.pdf | partial |  |
+| S-KANDENKO-G-015 | 関電工50年史 : 1944-1994（書誌） | CiNii Research（書誌）／発行：関電工 | 1996 | https://cir.nii.ac.jp/crid/1970586434866044174 | metadata_only |  |
+| S-EIC-G-002 | 株式会社関電工 有価証券報告書 第92期（2005年4月〜2006年3月） | 株式会社関電工 | 2006-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/92_yukasyoken.pdf | partial |  |
+| S-EIC-G-003 | 株式会社関電工 有価証券報告書 第93期（2006年4月〜2007年3月） | 株式会社関電工 | 2007-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/93_yukasyoken.pdf | partial |  |
+| S-EIC-G-005 | 株式会社関電工 有価証券報告書 第96期（2009年4月〜2010年3月） | 株式会社関電工 | 2010-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/96_yukasyoken.pdf | partial |  |
+| S-EIC-G-006 | 株式会社関電工 有価証券報告書 第97期（2010年4月〜2011年3月） | 株式会社関電工 | 2011-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/97_yukasyoken.pdf | partial |  |
+| S-EIC-G-007 | 株式会社関電工 有価証券報告書 第98期（2011年4月〜2012年3月） | 株式会社関電工 | 2012-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/98_yukasyoken.pdf | partial |  |
+| S-EIC-G-008 | 株式会社関電工 有価証券報告書 第99期（2012年4月〜2013年3月） | 株式会社関電工 | 2013-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/99_yukasyoken.pdf | partial |  |
+| S-EIC-G-009 | 株式会社関電工 有価証券報告書 第100期（2013年4月〜2014年3月） | 株式会社関電工 | 2014-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/100_yukasyoken.pdf | partial |  |
+| S-EIC-G-010 | 株式会社関電工 有価証券報告書 第101期（2014年4月〜2015年3月） | 株式会社関電工 | 2015-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/101_yukasyoken.pdf | partial |  |
+| S-KANDENKO-G-008 | 第186回国会 衆議院 経済産業委員会 会議録（2014-04-16）塩川鉄也議員・廣瀬直己参考人発言（API抽出） | 国立国会図書館 国会会議録検索システム | 2014-04-16 | https://kokkai.ndl.go.jp/txt/118604080X01020140416/267 | partial |  |
+| S-KANDENKO-G-014 | 公正取引委員会 平成25年度年次報告 第2部第2章（関電工関連記載を確認する目的） | 公正取引委員会 | 2014 | https://www.jftc.go.jp/info/nenpou/h25/div02/div_02_02.html | not_retrieved |  |
+| S-EIC-G-011 | 株式会社関電工 有価証券報告書 第103期（2016年4月〜2017年3月） | 株式会社関電工 | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ANLF.pdf | partial | S-EIC-E-001 |
+| S-EIC-G-012 | 株式会社関電工 有価証券報告書 第105期（2018年4月〜2019年3月） | 株式会社関電工 | 2019-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/105_yukasyokeni86xvafyfkkv67p3a0wj.pdf | partial |  |
+| S-EIC-G-013 | 株式会社関電工 有価証券報告書 第106期（2019年4月〜2020年3月） | 株式会社関電工 | 2020-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IWCB.pdf | partial | S-KANDENKO-E-005 |
+| S-KANDENKO-G-004 | 株式会社関電工 有価証券報告書 第104期（平成29年4月〜平成30年3月） | 株式会社関電工（EDINET提出） | 2018-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100D58V.pdf | partial | S-KANDENKO-E-007 |
+| S-KANDENKO-G-011 | 関電工 人材育成特設サイト 技術職 職種別研修詳細 | 株式会社関電工 | 2026 | https://www.kandenko.co.jp/human_resources_dev/program/technical.html | full |  |
+| S-EXEO-G2-003 | 株式会社協和エクシオ 有価証券報告書 第66期（2019年4月〜2020年3月） | 株式会社協和エクシオ | 2020 | https://www.exeo.co.jp/wp-content/uploads/2020/06/yuuhou202003.pdf | partial |  |
+| S-TAISEI-G2-001 | 有価証券報告書－第166期(2025/04/01－2026/03/31)（EDINET書類ID S100YBGF） | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | full | S-TAISEI-E-001 |
+| S-EXEO-G-002 | 株式会社協和エクシオ 有価証券報告書 第60期（平成25年4月〜平成26年3月） | 株式会社協和エクシオ | 2014 | https://www.exeo.co.jp/wp-content/uploads/2020/03/yuuhou2603.pdf | partial |  |
+| S-SHIMIZU-G-001 | 清水建設 有価証券報告書 第124期（EDINET S100YDXD） | 関東財務局長提出（EDINET） | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf | partial |  |
+| S-KAJIMA-G-001 | 鹿島建設 有価証券報告書 第129期（2025年4月〜2026年3月） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial | S-KAJIMA-E-001 |
+| S-OBAYASHI-G2-001 | 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | full | S-OBAYASHI-E-001 |
+| S-TAKENAKA-G2-001 | 有価証券報告書 第88期(2025年12月期) 株式会社竹中工務店 (EDINET S100XU22) | 株式会社竹中工務店 / 金融庁EDINET | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | full | S-TAKENAKA-G-001 |
+| S-TAKASAGO-G-001 | 高砂熱学工業 有価証券報告書 第146期 | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full | S-TAKASAGO-E-001 |
+| S-SANKI-G-001 | 有価証券報告書 第102期（三機工業株式会社） | 三機工業株式会社（EDINET提出） | 2026-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH3A.pdf | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-KANDENKO-G-01 | hypotheses | candidate | 関電工の収益性は、電力会社（東京電力グループ）発注の価格・数量上の抵抗から、民間設備工事（屋内線・環境設備）という需要チャネルへ受注を配分する度合いで決まる。東電向け売上の金額が横ばいでも比率が低下する局面で、営業利益率が上昇する。 |
+| H-EIC-G-001 | hypotheses | rejected | （棄却版）関電工の収益性は東京電力グループ向けから民間設備工事へ受注を配分する度合いで決まり、東電向け比率が低下する局面で営業利益率が上昇する。 |
+| K-EIC-G-001 | counterexamples | revalidated | 東電向け比率が上昇（35.7→37.0%）した年に営業利益率が2.15→3.67%へ急上昇。事前登録の反証条件が成立。 |
+| K-EIC-G-010 | counterexamples | revalidated | 主要顧客比率の低下と営業利益率の低下が同方向（ρ=+0.49）。主要顧客向け工事が高利益率である構造では「顧客分散→利益率上昇」は成り立たない。 |
+| H-XG-01 | hypotheses | registered | 建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化に… |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
+| V-KANDENKO-GR-001 | validations | contradicts | 反例を確認。FY2015は比率35.7→37.0%（+1.3pt）で営業利益率2.15→3.67%、FY2016は比率37.0→36.7%（−0.3pt、ほぼ不変）で営業利益率3.67→5.61%（+1.9pt）。利益率の段差は2年連続で比… |
+| V-KANDENKO-GR-008 | validations | supports | 中間時点で予測と整合。自己株式取得はゼロ（<100億円）、有形固定資産取得/売上は1.94%（帯内）、FY2026予想配当130円×期中株数で配当総額約259億円、予想純利益650億円に対し約39.8%（帯内）。反証条件（持分変動なしの年度… |
+| H-EIC-G-004 | hypotheses | registered | 関電工の「東電出身の会長＋社内昇進の社長」という分業は、2012年の東電経営危機（国の資本注入）を境に成立した局面依存の構造であり、それ以前（少なくとも1999–2012）は社長も東電出身であった。東電出身役員の存続は持分比率よりも東電との… |
+| V-EIC-G-004 | validations | mixed | 判定：改訂（H-EIC-G-004）。2012年以降の予測は2026年6月総会議案まで成立（田母神社長は社内昇進、文挾会長〔元東電HD〕は再任対象）。ただし東電出身の副社長職は失われ（上田取締役は再任されず）、形成外の1999–2012年は… |
+| V-EIC-G-015 | validations | mixed | 部分的に成立：関電工でも人材確保は課題だが、平均年齢は41.5→42.4歳（FY2015→25）と上昇が小さく、単体人員を増やしている。外注費比率が拡大期に上がらない点は共通。「人材が容量制約」は拡大期について両社共通、「外部調達で吸収」は… |
+| V-EIC-G-014 | validations | contradicts | 転用不成立：関電工はFY2015→FY2025で単体人員+21.8%（6,660→8,110）、連結人員+21.7%（8,915→10,850）と同率で、成長の主体は提出会社。大型買収はなく、EXEO型の「子会社層での成長」は当てはまらない… |
+| V-EIC-G-016 | validations | supports | 記述部分は成立：関電工の研究開発費は0.22%（FY2004）→0.18%（FY2010）→0.45%（FY2025）と低水準で、成長投資・技術を掲げる発信に比べ配分が小さい点はEXEOと共通（クラスタ共通の低研究開発強度）。ただし原仮説の… |
+| X-XG-036 | transfers | refuted | 0.5%未満。 |
+| V-EIC-G-001 | validations | contradicts | 判定：棄却（H-EIC-G-001）。反証条件はFY2015（比率+1.24pt、営業利益率+1.52pt）と2026年4–9月（+1.15pt、+1.37pt）で成立。未使用期間FY2005–14の順位相関はρ=−0.31（同年）/−0.… |
+| V-KANDENKO-GR-002 | validations | contradicts | 反例を確認。本文値（942億3千8百万円）でもセグメント表値（94,204百万円）でも東電向け比率は26.8%で前年同期25.6%より上昇し、営業利益率は11.13→12.49%に上昇した。表示差34百万円は判定に影響しない。原仮説の棄却を… |
+| H-EIC-G-009 | hypotheses | registered | 電気・情報通信工事の2社では、主要顧客（親会社系インフラ事業者：東京電力グループ／NTTグループ）向け比率の推移は「顧客の設備投資局面による分子」と「非顧客需要・買収による分母」の二経路に分解でき、顧客の危機・投資抑制期は分子主導（関電工F… |
+| V-EIC-G-002 | validations | contradicts | 判定：改訂（H-EIC-G-002）。中心命題「低収益期以降の利益増は投資より還元へ多く配分」はFY2015–24累計で設備投資95,620＞配当55,771百万円（還元/設備投資0.58）、自己株式取得なしで不成立（FY2004–14も0… |
+| V-KANDENKO-GR-004 | validations | contradicts | 反例の解釈を支持。東電PGからの取得（2026年2月、29,999百万円）の後、2026年4–9月に自己株式取得はなく、自己株式数は6,274,418→6,269,500株とわずかに減少した。FY2004–FY2024に自己株式取得はない（… |
+| V-EIC-G-003 | validations | mixed | 判定：改訂（H-EIC-G-003）。予測1（受注/人の上昇に給与が0〜3年遅れ）は支持：給与変化は1人当たり売上と同年ρ=0.71、1年遅れρ=0.66（ΔOPMとはρ=0.37）。予測2の前半（拡大期に単体人員の伸び＜売上の伸び）はFY… |
+| V-KANDENKO-GR-005 | validations | mixed | 部分的に反例を確認。FY2004→FY2007は売上+8.7%に対し提出会社人員+4.2%で、拡大局面で人員が売上より遅い点は原仮説と整合する。一方FY2007→FY2014は売上−6.8%に対し人員+7.1%で人員が先行し、外注費比率もF… |
+| V-KANDENKO-GR-011 | validations | supports | 関電工について予測と整合。内部成長期FY2004→FY2007の弾性は0.93（連結+4.5%、提出会社+4.2%）で「内部成長が主の企業で0.3以上」を満たす。川崎設備工業を連結したFY2008は連結+7.9%（条件の+10%未満）・提出… |
+| V-KANDENKO-GR-003 | validations | contradicts | 反例を確認し、前提を修正する。比率低下12.0ptのうち約5.2ptは会計要因で、東電向け取引は総額近似で+31%増えた。さらにリスク欄の「約3割」は総額近似30.1%と整合し、W1の「高めの表現」という読みは撤回が妥当（… |
+| H-KANDENKO-G-02 | hypotheses | candidate | 2012〜2015年の低収益期以降、増加した営業キャッシュフロー・利益は設備投資・R&D・人員の増強よりも配当・自己株式取得などの株主還元に多く配分されており、成長投資は売上成長に対して控えめである。 |
+| V-EIC-G-009 | validations | contradicts | 転用不成立：EXEOではρ=+0.49（n=13、仮説と逆符号）、比率43.4→16.1%（FY2017→25）の間に営業利益率は8.19→6.60%へ低下。FY2025のセグメント利益率は通信キャリア9.1%＞都市インフラ6.6%＞システ… |
+| H-EIC-G-002 | hypotheses | registered | 関電工はFY2004–FY2024を通じて営業CFの増分を主に内部留保（自己資本比率の上昇）と設備投資に回し、株主還元は配当のみ（配当/有形固定資産取得≈0.5–0.6、自己株式取得なし）であった。FY2025の還元急増（自己株式300億円… |
+| V-EIC-G-010 | validations | mixed | 部分的に成立：EXEOは親会社なしで還元/設備投資=1.18（FY2012–17）・1.29（FY2018–25）、自己株式取得を毎年継続しており、「還元＞設備投資」は関電工より明瞭。ただし最大の成長投資（2018年の3社子会社化）は株式交… |
+| H-KANDENKO-G-03 | hypotheses | candidate | 受注・売上の拡大に対して、現場代理人級人材の育成（約10年）とその供給（容量）が制約となり、単体の売上/従業員の上昇、給与の上昇、グループ会社・外部への発注と生産性向上施策（DX・プレハブ化）が時間遅れを伴って組み合わされて対応している。 |
+| H-EIC-G-003 | hypotheses | registered | 関電工の人員容量制約は局面依存である。需要停滞期（FY2004–FY2014）には単体人員が売上より速く増え（余剰）、需要拡大期（FY2015〜）に制約が顕在化する。制約下の調整は外注費比率の上昇ではなく、単体人員の漸増、1人当たり売上の上… |
+| V-EIC-G-011 | validations | mixed | 部分的に成立：EXEOでも人員容量の兆候（単体平均年齢の上昇、単体人員の減少）はあるが、調整は単体の給与・採用ではなく買収による人員取り込みで、連結1人当たり売上はFY2009–24に32〜42百万円で横ばい（FY2025に44.4）。関電… |
+| V-XG-023 | validations | supports | 高砂FY2023（売上+10.0%、人員+3.0%）、FY2025（+7.4%、+4.4%）、三機FY2023（+16.3%、+1.2%）、FY2024（+14.1%、−0.2%）で人員の伸びは売上を下回り、予測の人員部分は成立。平均給与の… |
+| H-KANDENKO-G-04 | hypotheses | candidate | 経営の最上位の人事（会長・副社長）は筆頭株主・主要顧客である東京電力側から供給され、社長・執行の中核は営業本部長・地域統括を経た社内昇進者から選ばれるという分業が、2012年以降安定している。 |
+| V-EIC-G-012 | validations | contradicts | 転用不成立（機構が異なる）：EXEOではNTT系法人が上位株主にいないまま、社長4代がNTTグループ副社長経験者で、他の取締役にもNTT出身者がいる。顧客出身者は「会長」でなく「社長」を占め、関電工の「顧客出身の会長＋社内昇進の社長」という… |
+| V-KANDENKO-GR-006 | validations | mixed | 東電PG持分が46.35→34.46%に下がった後も、2026年9月末まで役員の異動はなく、東電出身の会長（C-EIC-G-009）と社内昇進の社長が続いた。ただし持分34%・東電向け比率26.8%はどちらも高く、関電工の内部データだけでは… |
+| V-KANDENKO-GR-009 | validations | inconclusive | 中間点検では反証条件は発生していない：2026年9月末まで役員の異動なし（社長は社内昇進者、会長は東電出身）、東電PG持分34.46%で追加売却なし、東電向け比率26.8%（中間）。主要予測の対象は2027年6月総会であり、現時点では判定で… |
+| V-XG-018 | validations | supports | 豊田通商のトヨタグループ向け比率はトヨタの生産−2.9%の2024年度に17.4→18.6%へ上昇（K-TRG-G-02）し、比率が顧客の数量と別の経路（価格・取引範囲・連結範囲）で動く。三菱地所設計のグループ内売上比率24.6〜40.3%… |
+| H-EIC-G-010 | hypotheses | registered | 主要顧客（インフラ事業者）からの経営トップ人材の供給は、持分関係ではなく取引依存で維持される：EXEOはNTT系法人が上位株主にいないまま社長4代がNTTグループ副社長経験者、関電工は東電PG持分が46%→34%に低下しても東電出身の会長が… |
+| V-XG-017 | validations | inconclusive | 三機の社長は三井物産出身だが、三井物産は大株主上位になく（旧三井生命は2019年に大樹生命へ商号変更、C-XG-011）、三井物産が三機の主要顧客かは未確認で、「取引依存」を判定できない。豊田通商はトヨタとの持分と取引の両方があり識別できな… |
+| V-KANDENKO-GR-012 | validations | inconclusive | 持分低下（46.35→34.46%）後も2026年9月末まで東電出身の会長が在任し、方向は整合する。ただし持分34%と東電向け比率26.8%がともに高く、取引依存と持分のどちらが供給を支えるかは関電工の観察だけでは識別できない（… |
+| V-KANDENKO-GR-010 | validations | inconclusive | 判定不能（閾値未達）。FY2005–FY2010のデフレーター上昇率は最大+2.8%で、予測1の条件（年+5%以上が2年連続）に達しない。2年遅れ相関はr=−0.65（n=4）と予測2と逆符号だが標本が極小。FY2006（+2.0%）に関電… |
+| K-EIC-G-002 | counterexamples | revalidated | 未使用期間で東電向け比率25.6→26.8%と利益率11.1→12.5%が同時に上昇。 |
+| K-EIC-G-003 | counterexamples | revalidated | FY2015→24の東電向け比率低下12ptのうち約5ptは収益認識基準による有償支給の純額化（会計要因）。C-KANDENKO-G-015の「金額横ばい・比率低下は非東電売上の増加」は総額近似で東電向け+31%となり再検討を要する。 |
+| K-EIC-G-004 | counterexamples | revalidated | FY2025の自己株式取得30,001百万円は東電PGの株式売出しに伴うToSTNeT-3取得（関連当事者取引）で、自律的な還元方針の表れとする読み（C-KANDENKO-G-025/028の文脈）への反例。FY2015–24は設備投資＞配… |
+| K-EIC-G-005 | counterexamples | revalidated | 形成外の10年間は単体人員+11.6%・売上+1.3%で人員は制約でなく余剰。拡大期にも外注費比率は上昇せず（39.9%@FY2019–20）、外注による吸収の予測に反する。 |
+| K-EIC-G-006 | counterexamples | revalidated | 主要顧客（NTT）が上位株主にいないまま社長4代を供給。経営トップ人材の供給を持分（筆頭株主）で説明する読みへの反例で、供給職位も会長でなく社長。 |
+| V-KANDENKO-GR-007 | validations | contradicts | FY2004→FY2014は比率42.7→35.7%（分子主導の低下）で営業利益率は2.35→2.15%とほぼ不変、FY2015→FY2025は比率37.0→24.4%（分母主導）で利益率3.67→11.20%と上昇した。同じ比率低下でも利… |
+| H-TRG-G-10 | hypotheses | registered | 総合商社5社では、提出会社（本体）人員は連結人員の変化とM&Aに対して非弾性（年次対数変化の弾性値<0.2）であり、本体人員の長期変化は連結規模ではなく各社固有の人事方針（採用・出向定義・再雇用）で決まる。 |
+| X-XG-003 | transfers | partially_supported | エクシオ0.07（M&A・子会社層成長）は成立、関電工1.03（本体主導の内部成長）は不成立。 |
+| H-RED-G-010 | hypotheses | registered | 不動産・設計クラスタの企業集団では、資本（土地・建物）は親会社本体に、労働（設計・管理・運営の人員）は子会社に置かれる。子会社は親のセグメント内で「人員シェア＞売上シェア＞固定資産シェア」となり、親会社本体は連結内でその逆順（固定資産＞売上… |
+| X-XG-011 | transfers | partially_supported | エクシオ21%（成立）、関電工75%（不成立）。 |
+| H-GCN-G-009 | hypotheses | registered | 建築採算の急落（2021〜2024年の5社のトラフ）は、資材・労務費の急騰局面で、固定価格の手持ち工事残高（とくに競争受注で取った大型建築）が厚い企業ほど深く、手持ち工事の消化に応じて1〜3年の時期差で現れる。受注量の増減そのものは原因では… |
+| X-XG-014 | transfers | refuted | 関電工+1.4pt、エクシオ−0.8pt（FY2022の一時低下はFY2021の高水準からの反落）。 |
+| H-HVC-G-008 | hypotheses | registered | 2023年以降の空調設備工事会社の粗利率上昇は、受注残の厚さではなく業界共通の需給逼迫局面（施工能力制約下で新規受注の採算・価格水準が切り替わり、旧採算案件の完成とともに売上に置き換わる）によるもので、各社固有の施策は水準差と時期差を説明す… |
+| X-XG-017 | transfers | partially_supported | 関電工は同期して上昇、エクシオは小幅（+1.0pt）。 |
+| X-EIC-G-001 | transfers | refuted | EXEOでは主要顧客比率の低下と利益率の低下が同方向。顧客向け工事の利益率が高い構造では機構が逆転する。 |
+| X-EIC-G-005 | transfers | partially_supported | 分母主導は関電工FY2015–24にも当てはまるが、買収でなく内部成長。顧客危機期（FY2004–14）は分子主導。FY2021の会計基準変更の調整が必要。 |
+| H-EXEO-G-02 | hypotheses | candidate | グループ成長は単体の事業拡張ではなく子会社群の買収・統合により段階的に起きており、提出会社の人員・売上は横ばいに近い。 |
+| X-EIC-G-006 | transfers | refuted | 関電工は単体が成長の主体で、単体・連結人員が同率で増加。 |
+| X-EIC-G-007 | transfers | partially_supported | 拡大期の人員制約は共通、外部調達（買収）による吸収と高齢化はEXEO固有。 |
+| X-EIC-G-008 | transfers | partially_supported | 研究開発の低強度（売上比0.2〜0.5%）はクラスタ共通の記述的事実。発信と配分の乖離の判定部分は将来期間で検証。 |
+
+<!-- AUTO-SOURCES-END -->
