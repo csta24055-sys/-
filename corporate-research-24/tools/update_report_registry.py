@@ -76,6 +76,9 @@ for v in led['validations'].values():
         continue
     for k in v.get('counterexample_ids') or []:
         kr = led['counterexamples'].get(k)
+        # independence: a V record by the task that raised the counterexample does not count as the origin's re-validation
+        if kr and kr.get('provenance_task') == prov:
+            continue
         if kr and kr['status'] in ('open', 'returned'):
             if kr['status'] == 'open':
                 subprocess.run([sys.executable, str(ROOT / 'tools/update_status.py'), k, 'returned', '--by', 'coordinator'], check=True,
