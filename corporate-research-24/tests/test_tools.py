@@ -28,6 +28,13 @@ class Copy(unittest.TestCase):
                   'shared/counterexamples.jsonl', 'control/merge_log.jsonl']:
             (self.root / p).write_text('', encoding='utf-8')
         (self.root / 'control/freeze_log.csv').write_text('task_id,path,sha256,frozen_at\n', encoding='utf-8')
+        # reset per-company outputs written by research waves back to scaffold state
+        for snap in self.root.glob('companies/*/*/independent_snapshot/snapshot_v*.md'):
+            snap.unlink()
+        for cand in self.root.glob('companies/*/identity_candidates'):
+            shutil.rmtree(cand)
+        for area in self.root.glob('companies/*/*/areas/*.md'):
+            area.write_text('# area\n状態：未開始\n', encoding='utf-8')
         inbox = self.root / 'control/inbox'
         for p in inbox.iterdir():
             if p.is_dir():
