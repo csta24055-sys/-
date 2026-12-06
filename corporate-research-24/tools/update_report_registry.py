@@ -5,7 +5,7 @@ and advance counterexample status after origin re-validation.
 - evidence_ids= up to 25 most-cited S-/C-/M- IDs of the report body that resolve in the ledgers
 - status      = 'reviewed' once a non-placeholder report is merged (W7 sets reviewer/done separately)
 - K records   : 'returned' -> 'revalidated' when a merged V record lists the K in counterexample_ids
-               and was written by a report-writer/fix task (origin re-validation)
+               and was written by a report-writer/fix/integration task (origin or routed re-validation)
 Usage: python3 tools/update_report_registry.py [--set-reviewer report_id=TASK ...] [--done report_id ...]
 """
 from pathlib import Path
@@ -70,7 +70,9 @@ write_csv('registry/tasks.csv', tasks, tfields)
 reval = []
 for v in led['validations'].values():
     prov = v.get('provenance_task') or ''
-    if not (prov.endswith('-W5') or 'W7FIX' in prov):
+    # origin re-validation: report writers (W5), fixers (W7FIX) and integration writers (ALL-<layer>-W7),
+    # the routed destinations of counterexamples (control/k_routing_<layer>.json)
+    if not (prov.endswith('-W5') or 'W7FIX' in prov or (prov.startswith('ALL-') and prov.endswith('-W7'))):
         continue
     for k in v.get('counterexample_ids') or []:
         kr = led['counterexamples'].get(k)
