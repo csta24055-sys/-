@@ -1,0 +1,27 @@
+== MISI
+period  WC(AR+Inv)  WC/rev  netWC(AR+Inv-AP)  dRev%   dWC%   dProfit%  sign(dWC)=sign(dRev)  sign(dWC)=sign(dProfit)  netDER  BSfx
+FY2020       800649   0.491      510351                                                                          1.10  110.71
+FY2021      1192082   0.428      812576    70.8   48.9    259.5                  True                    True    1.51  122.39
+FY2022      1338774   0.363      884614    32.6   12.3     52.7                  True                    True    1.28  133.53
+FY2023      1413694   0.378      973116     1.4    5.6    -16.0                  True                   False    1.14  151.41
+FY2024      1245382   0.388      867556   -14.2  -11.9    -36.0                  True                    True    0.95  149.52
+FY2025      1213362   0.395      850711    -4.2   -2.6    -21.3                  True                    True    0.79  159.88
+FY2026H1    1192633   0.358      811946    (H1)   -1.7     (H1)                   n/a                     n/a    0.68  157.35
+sign match WC~revenue: 5/5; WC~profit: 4/5
+== KANEMATSU
+period  WC(AR+Inv)  WC/rev  netWC(AR+Inv-AP)  dRev%   dWC%   dProfit%  sign(dWC)=sign(dRev)  sign(dWC)=sign(dProfit)  netDER  BSfx
+FY2020       306996   0.473      124016                                                                          0.30  -
+FY2021       357471   0.465      142649    18.3   16.4     20.1                  True                    True    0.32  -
+FY2022       401961   0.441      195352    18.7   12.4     16.2                  True                    True    1.15  -
+FY2023       445903   0.452      206340     8.2   10.9     25.0                  True                    True      NA  -
+FY2024       409724   0.390      201029     6.6   -8.1     18.3                 False                   False    0.69  -
+FY2025       419214   0.393      186999     1.6    2.3     18.4                  True                    True    0.45  -
+sign match WC~revenue: 4/5; WC~profit: 4/5
+== MISI FX check (period-end rate change vs WC change)
+FY2021   dFX%=  10.6  dWC%=  48.9
+FY2022   dFX%=   9.1  dWC%=  12.3
+FY2023   dFX%=  13.4  dWC%=   5.6
+FY2024   dFX%=  -1.2  dWC%= -11.9
+FY2025   dFX%=   6.9  dWC%=  -2.6
+FY2026H1 dFX%=  -1.6  dWC%=  -1.7
+== KANEMATSU FY2024 WC change adjusted for disposal group receivables: -6.0% (unadjusted -8.1%)
