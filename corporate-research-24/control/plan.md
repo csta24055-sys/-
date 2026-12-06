@@ -56,6 +56,6 @@
 ## 5b. W1B 補充収集波（2026-12-06 追加）
 - 原因：W1 後半で WebSearch の共有利用枠が枯渇し（ワーカー申告「200回/ターン」）、12単位で最新/約10年前の有報または外部独立資料が欠落（audit/issues.csv W1-ACC-01）。
 - 対応：W1B（Sonnet/medium、`<ID>-<layer>-W1B`、名前空間 `<ID>-G2`/`<ID>-E2`）。凍結済み初期考察は変更せず、凍結後の証拠追加のみ。WebSearch は1体12回まで、Exa 検索を代替手段とし、検索要約は出典にしない（原本を開いて登録）。第三者の EDINET 索引（yuhodb 等）は書類ID探索にのみ使い、引用は EDINET 原本 PDF。
-- 対象：MISI-E, KANEMATSU-E, EXEO-G, TAISEI-G, SUMITOMO_CORP-E, KEPCO-E, ITOCHU-G, MEC-E, MJD-E, TAKENAKA-E, MARUBENI-G, SUMITOMO_CORP-G。W5 の限定補充（THIN）は W1B 対象外の薄い単位（CHUBU-G, KANEMATSU-G, SOJITZ-G, SANKI-E, TOYOTA_TSUSHO-E）に限定。
+- 対象（第3バッチで TOBU_REAL_ESTATE-E, TOBU_REAL_ESTATE-G を追加）：MISI-E, KANEMATSU-E, EXEO-G, TAISEI-G, SUMITOMO_CORP-E, KEPCO-E, ITOCHU-G, MEC-E, MJD-E, TAKENAKA-E, MARUBENI-G, SUMITOMO_CORP-G。W5 の限定補充（THIN）は W1B 対象外の薄い単位（CHUBU-G, KANEMATSU-G, SOJITZ-G, SANKI-E, TOYOTA_TSUSHO-E）に限定。
 - W2 の順序：W1B 対象が属するクラスタ層（TRS-E, TRG-E, EIC-G, GCN-G, RED-E）は W1B マージ後に起動。既に起動済みの W2（PWR-E, TRG-G）が参照できなかった補充証拠は W4 横断検証と W5 の起点再検証で扱う。
 - 層独立性の露出（正本台帳の全文grepで他層の表題行が表示された3件）は audit/issues.csv W1-IND-01〜03 に記録。以後は層別証拠パックで正本の全文grepを不要化。
