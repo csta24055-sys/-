@@ -6,7 +6,7 @@
 統合報告書の非財務データ、ZEB/BELS記載、SEMS/sc-brain、省エネ法Sクラス。
 
 ## 資料ID・全文査読範囲・取得不能資料
-S-SHINRYO-E-012,013,14,16,17（012は部分読）。 取得不能：METI公表PDF(S-024)はHTTP403。
+S-SHINRYO-E-012,013,014,016,017（012は部分読）。 取得不能：METI公表PDF(S-024)はHTTP403。
 
 ## 確認した事実（C-ID）
 C-SHINRYO-E-029、C-SHINRYO-E-030、C-SHINRYO-E-031、C-SHINRYO-E-032、C-SHINRYO-E-033、C-SHINRYO-E-020、C-SHINRYO-E-025、C-SHINRYO-E-055 に基づく（個別内容はclaims.jsonl参照）。主要事項は以下。

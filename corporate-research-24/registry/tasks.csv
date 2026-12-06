@@ -475,12 +475,12 @@ SHINRYO-general-external,SHINRYO,general,external,planned,SHINRYO-ID,companies/S
 SHINRYO-general-technology,SHINRYO,general,technology,planned,SHINRYO-ID,companies/SHINRYO/general/areas/technology.md,
 SHINRYO-general-supplement,SHINRYO,general,supplement,planned,SHINRYO-ID,companies/SHINRYO/general/areas/supplement.md,
 SHINRYO-general-report,SHINRYO,general,report,planned,SHINRYO-general-history;SHINRYO-general-market;SHINRYO-general-finance;SHINRYO-general-leaders;SHINRYO-general-governance;SHINRYO-general-business;SHINRYO-general-young;SHINRYO-general-mid;SHINRYO-general-senior;SHINRYO-general-employment;SHINRYO-general-culture;SHINRYO-general-external;SHINRYO-general-technology;SHINRYO-general-supplement;SHINRYO-general-model,reports/general/21_SHINRYO.md,
-SHINRYO-equipment-hvac_air,SHINRYO,equipment,hvac_air,planned,SHINRYO-ID,companies/SHINRYO/equipment/areas/hvac_air.md,
-SHINRYO-equipment-thermal,SHINRYO,equipment,thermal,planned,SHINRYO-ID,companies/SHINRYO/equipment/areas/thermal.md,
-SHINRYO-equipment-energy,SHINRYO,equipment,energy,planned,SHINRYO-ID,companies/SHINRYO/equipment/areas/energy.md,
-SHINRYO-equipment-wlc,SHINRYO,equipment,wlc,planned,SHINRYO-ID,companies/SHINRYO/equipment/areas/wlc.md,
-SHINRYO-equipment-connections,SHINRYO,equipment,connections,planned,SHINRYO-ID,companies/SHINRYO/equipment/areas/connections.md,
-SHINRYO-equipment-people_roles,SHINRYO,equipment,people_roles,planned,SHINRYO-ID,companies/SHINRYO/equipment/areas/people_roles.md,
+SHINRYO-equipment-hvac_air,SHINRYO,equipment,hvac_air,reviewed,SHINRYO-ID,companies/SHINRYO/equipment/areas/hvac_air.md,merged:SHINRYO-equipment-W1
+SHINRYO-equipment-thermal,SHINRYO,equipment,thermal,reviewed,SHINRYO-ID,companies/SHINRYO/equipment/areas/thermal.md,merged:SHINRYO-equipment-W1
+SHINRYO-equipment-energy,SHINRYO,equipment,energy,reviewed,SHINRYO-ID,companies/SHINRYO/equipment/areas/energy.md,merged:SHINRYO-equipment-W1
+SHINRYO-equipment-wlc,SHINRYO,equipment,wlc,reviewed,SHINRYO-ID,companies/SHINRYO/equipment/areas/wlc.md,merged:SHINRYO-equipment-W1
+SHINRYO-equipment-connections,SHINRYO,equipment,connections,reviewed,SHINRYO-ID,companies/SHINRYO/equipment/areas/connections.md,merged:SHINRYO-equipment-W1
+SHINRYO-equipment-people_roles,SHINRYO,equipment,people_roles,reviewed,SHINRYO-ID,companies/SHINRYO/equipment/areas/people_roles.md,merged:SHINRYO-equipment-W1
 SHINRYO-equipment-report,SHINRYO,equipment,report,planned,SHINRYO-equipment-hvac_air;SHINRYO-equipment-thermal;SHINRYO-equipment-energy;SHINRYO-equipment-wlc;SHINRYO-equipment-connections;SHINRYO-equipment-people_roles;SHINRYO-equipment-model,reports/equipment/21_SHINRYO.md,
 SANKI-ID,SANKI,identity,identity,planned,,companies/SANKI/identity.json,
 SANKI-general-history,SANKI,general,history,planned,SANKI-ID,companies/SANKI/general/areas/history.md,
@@ -700,7 +700,7 @@ TAKENAKA-equipment-snapshot,TAKENAKA,equipment,snapshot,planned,TAKENAKA-equipme
 TAKENAKA-equipment-hypotheses,TAKENAKA,equipment,hypotheses,planned,TAKENAKA-equipment-snapshot,companies/TAKENAKA/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 TAKASAGO-equipment-snapshot,TAKASAGO,equipment,snapshot,reviewed,TAKASAGO-equipment-hvac_air;TAKASAGO-equipment-thermal;TAKASAGO-equipment-energy;TAKASAGO-equipment-wlc;TAKASAGO-equipment-connections;TAKASAGO-equipment-people_roles,companies/TAKASAGO/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:TAKASAGO-equipment-W1
 TAKASAGO-equipment-hypotheses,TAKASAGO,equipment,hypotheses,planned,TAKASAGO-equipment-snapshot,companies/TAKASAGO/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
-SHINRYO-equipment-snapshot,SHINRYO,equipment,snapshot,planned,SHINRYO-equipment-hvac_air;SHINRYO-equipment-thermal;SHINRYO-equipment-energy;SHINRYO-equipment-wlc;SHINRYO-equipment-connections;SHINRYO-equipment-people_roles,companies/SHINRYO/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+SHINRYO-equipment-snapshot,SHINRYO,equipment,snapshot,reviewed,SHINRYO-equipment-hvac_air;SHINRYO-equipment-thermal;SHINRYO-equipment-energy;SHINRYO-equipment-wlc;SHINRYO-equipment-connections;SHINRYO-equipment-people_roles,companies/SHINRYO/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:SHINRYO-equipment-W1
 SHINRYO-equipment-hypotheses,SHINRYO,equipment,hypotheses,planned,SHINRYO-equipment-snapshot,companies/SHINRYO/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 SANKI-equipment-snapshot,SANKI,equipment,snapshot,planned,SANKI-equipment-hvac_air;SANKI-equipment-thermal;SANKI-equipment-energy;SANKI-equipment-wlc;SANKI-equipment-connections;SANKI-equipment-people_roles,companies/SANKI/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 SANKI-equipment-hypotheses,SANKI,equipment,hypotheses,planned,SANKI-equipment-snapshot,companies/SANKI/equipment/hypotheses/README.md,pre-registered predictions and falsifiers

@@ -1,0 +1,30 @@
+{
+ "task_id": "SHINRYO-equipment-W1",
+ "namespace": "SHINRYO-E",
+ "extra_namespaces": [],
+ "company_id": "SHINRYO",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "SHINRYO-equipment-hvac_air",
+  "SHINRYO-equipment-thermal",
+  "SHINRYO-equipment-energy",
+  "SHINRYO-equipment-wlc",
+  "SHINRYO-equipment-connections",
+  "SHINRYO-equipment-people_roles",
+  "SHINRYO-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "METI事業再編計画認定資料(www.meti.go.jp)はHTTP403で取得不能（新菱ホールディングスとの関係は未確認）",
+  "EDINET上の新菱冷熱工業の有価証券報告書は検索で発見できず（非提出の可能性、断定せず）",
+  "株主構成・三菱系関係は公開資料で確認できず",
+  "統合報告書は見開きレイアウトで全文通読不能（部分読）、一部数値抽出不能",
+  "官報決算公告原本・特許本文・学会論文本文・熱供給事業者記録・SHASE賞は未探索",
+  "電気集塵・粒子除去の公開情報は未確認"
+ ]
+}
