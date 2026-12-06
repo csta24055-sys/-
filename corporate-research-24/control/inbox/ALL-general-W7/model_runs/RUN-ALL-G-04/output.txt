@@ -3,20 +3,21 @@
 ('ITOCHU', 2007, 2008, -2.14, 2009, 1, 1.55, 1.38, 0.72, True, '', 'M-ITOCHU-GR-033', 'M-ITOCHU-G2-109')
 ('ITOCHU', 2014, 2015, -1.1, 2016, 1, 0.6, 1.83, 0.55, True, '', 'M-ITOCHU-GR-037', 'M-ITOCHU-G-133')
 ('ITOCHU', 2017, 2019, -3.4, 2021, 2, 3.13, 1.09, 1.84, True, '', 'M-ITOCHU-G-135', 'M-ITOCHU-G-137')
-('KAJIMA', 2021, 2022, -2.5, None, None, 0.33, 7.5, None, True, 'policy_return:2022', 'M-KAJIMA-G-040', 'M-KAJIMA-G-044')
+('KAJIMA', 2021, 2022, -2.5, None, None, 0.33, 7.5, None, True, '', 'M-KAJIMA-G-040', 'M-KAJIMA-G-044')
 ('KAJIMA', 2023, 2024, -2.2, 2025, 1, 2.6, 0.85, 1.18, True, '', 'M-KAJIMA-G-048', 'M-KAJIMA-G-052')
-('KEPCO', 2010, 2014, -15.4, None, None, 3.8, 4.05, None, False, '', 'M-KEPCO-GR-005', 'M-KEPCO-G-029')
-('MARUBENI', 2014, 2015, -1.29, 2016, 1, 5.91, 0.22, 4.58, True, '589百万円:2016', 'M-MARUBENI-G-014', 'M-MARUBENI-G2-005')
+('KEPCO', 2010, 2014, -11.4, '2023(欠測あり)', 9, 2.47, 4.62, 1.95, False, '', 'M-KEPCO-GR-005', 'M-KEPCO-GR-009')
+('MARUBENI', 2014, 2015, -1.29, 2016, 1, 5.91, 0.22, 4.58, True, 'equity_instrument:2016', 'M-MARUBENI-G-014', 'M-MARUBENI-G2-005')
 ('MISI', 2020, 2021, -2.8, 2023, 2, 2.63, 1.06, 1.88, True, '', 'M-MISI-G-031', 'M-MISI-G-032')
 ('SUMITOMO_CORP', 2005, 2006, -1.9, 2007, 1, 1.57, 1.21, 0.82, True, '', 'M-SUMITOMO_CORP-GR-003', 'M-SUMITOMO_CORP-GR-004')
 ('SUMITOMO_CORP', 2024, 2025, -6.1, None, None, None, None, None, True, 'asset_expansion:2025', 'M-SUMITOMO_CORP-G-024', 'M-SUMITOMO_CORP-G-032')
-('TAISEI', 2021, 2025, -9.5, None, None, None, None, None, True, '243→4:2022', 'M-TAISEI-G-046', 'M-TAISEI-G-050')
+('TAISEI', 2021, 2025, -9.5, None, None, None, None, None, True, 'policy_leverage:2022', 'M-TAISEI-G-046', 'M-TAISEI-G-050')
 ('TEPCO', 2010, 2011, -5.4, 2013, 2, 3.17, 1.71, 1.17, False, 'external_capital:2012', 'M-XG-010', 'M-XG-011')
 ('TEPCO', 2020, 2022, -3.0, None, None, -0.33, None, None, False, '', 'M-PWR-G-033', 'M-PWR-G-035')
 ('TEPCO', 2024, 2025, -3.3, None, None, None, None, None, False, '', 'M-PWR-G-037', 'M-PWR-G-038')
 列: 会社, ピーク年, 底年, 低下pt, 回復年, 実回復年数, 底から3年平均上昇pt/年, 予測年数, 実/予測, 回復期の当期利益>0, 期間内の資本事象, ピークID, 底ID
-増資・資本性調達・政策要因のない回復事例: 6  0.5〜2倍に入る: 6 [('ITOCHU', 2007, 0.72), ('ITOCHU', 2014, 0.55), ('ITOCHU', 2017, 1.84), ('KAJIMA', 2023, 1.18), ('MISI', 2020, 1.88), ('SUMITOMO_CORP', 2005, 0.82)]
-未回復の低下局面（観測終端まで）: [('EXEO', 2019, 2020, -1.8, ''), ('KAJIMA', 2021, 2022, -2.5, 'policy_return:2022'), ('KEPCO', 2010, 2014, -15.4, ''), ('SUMITOMO_CORP', 2024, 2025, -6.1, 'asset_expansion:2025'), ('TAISEI', 2021, 2025, -9.5, '243→4:2022'), ('TEPCO', 2020, 2022, -3.0, ''), ('TEPCO', 2024, 2025, -3.3, '')]
+増資・資本性調達・政策要因のない回復事例: 7  0.5〜2倍に入る: 7 [('ITOCHU', 2007, 0.72), ('ITOCHU', 2014, 0.55), ('ITOCHU', 2017, 1.84), ('KAJIMA', 2023, 1.18), ('KEPCO', 2010, 1.95), ('MISI', 2020, 1.88), ('SUMITOMO_CORP', 2005, 0.82)]
+未回復の低下局面（観測終端まで）: [('EXEO', 2019, 2020, -1.8, ''), ('KAJIMA', 2021, 2022, -2.5, ''), ('SUMITOMO_CORP', 2024, 2025, -6.1, 'asset_expansion:2025'), ('TAISEI', 2021, 2025, -9.5, 'policy_leverage:2022'), ('TEPCO', 2020, 2022, -3.0, ''), ('TEPCO', 2024, 2025, -3.3, '')]
+注：KAJIMA FY2021→FY2022の低下の要因（自己株式取得・総資産の増加等）は台帳で未確認のため事象を符号化していない。
 
 # [B] 中計成長投資の実行率（定義別）
 TAKASAGO 中計2026(FY2023-26) [会社定義（事業投資+人的投資）] 実行580.0/900.0億円 率=0.644 経過0.75 経過按分=0.86 根拠=C-TAKASAGO-GR-001;C-TAKASAGO-GR-002

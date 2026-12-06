@@ -26,6 +26,7 @@ def series(cid, var, scope_req=None, metric=None):
         if r['company_id'] != cid or r['var'] != var or HALF.search(r['period']): continue
         if metric and r['metric'] != metric: continue
         if scope_req and scope_req not in (r['scope'] or ''): continue
+        if var == 'equity_ratio' and '単体' in (r['scope'] or ''): continue
         y = fy(r['period']); v = num(r['value'])
         if y is None or v is None or y >= 2026: continue
         out.setdefault(y, (v, r['id']))
@@ -45,10 +46,9 @@ for cid in sorted({r['company_id'] for r in rows if r['var'] == 'equity_ratio'})
             peak_y = y0; j = i
             while j + 1 < len(ys) and ys[j+1] - ys[j] == 1 and er[ys[j+1]][0] < er[ys[j]][0]: j += 1
             tr_y = ys[j]; drop = er[tr_y][0] - er[peak_y][0]
-            rec = None; k = j
-            while k + 1 < len(ys) and ys[k+1] - ys[k] == 1:
-                k += 1
-                if er[ys[k]][0] >= er[peak_y][0] - 1e-9: rec = ys[k]; break
+            # 回復年：底より後の観測年で初めてピーク以上となった年（欠測年をまたぐ場合は gap=True、実回復年数は上限値）
+            rec = next((t for t in ys if t > tr_y and er[t][0] >= er[peak_y][0] - 1e-9), None)
+            gap = bool(rec) and any(u not in er for u in range(tr_y, rec + 1))
             after = [er[t][0] for t in ys if tr_y < t <= tr_y + 3 and all(u in er for u in range(tr_y, t+1))]
             speed = (after[-1] - er[tr_y][0]) / len(after) if after else None
             pred = (-drop / speed) if speed and speed > 0 else None
@@ -57,7 +57,7 @@ for cid in sorted({r['company_id'] for r in rows if r['var'] == 'equity_ratio'})
             gpos = all(x > 0 for x in nis) if nis else None
             ext = [e['type'] + ':' + e['fy'] for e in evs[cid] if peak_y <= int(e['fy']) <= (rec or tr_y + 3)]
             ratio = (actual / pred) if actual and pred else None
-            resA.append((cid, peak_y, tr_y, round(drop, 2), rec, actual, None if speed is None else round(speed, 2), None if pred is None else round(pred, 2), None if ratio is None else round(ratio, 2), gpos, ';'.join(ext), er[peak_y][1], er[tr_y][1]))
+            resA.append((cid, peak_y, tr_y, round(drop, 2), rec if not gap else f'{rec}(欠測あり)', actual, None if speed is None else round(speed, 2), None if pred is None else round(pred, 2), None if ratio is None else round(ratio, 2), gpos, ';'.join(ext), er[peak_y][1], er[tr_y][1]))
             i = j + 1
         else:
             i += 1
@@ -66,6 +66,7 @@ print('列: 会社, ピーク年, 底年, 低下pt, 回復年, 実回復年数, 
 ok = [r for r in resA if r[8] is not None and not r[10]]
 print('増資・資本性調達・政策要因のない回復事例:', len(ok), ' 0.5〜2倍に入る:', sum(1 for r in ok if 0.5 <= r[8] <= 2.0), [(r[0], r[1], r[8]) for r in ok])
 print('未回復の低下局面（観測終端まで）:', [(r[0], r[1], r[2], r[3], r[10]) for r in resA if r[4] is None])
+print('注：KAJIMA FY2021→FY2022の低下の要因（自己株式取得・総資産の増加等）は台帳で未確認のため事象を符号化していない。')
 print('\n# [B] 中計成長投資の実行率（定義別）')
 for p in PL:
     pa, ex, el = num(p['plan_amount_oku']), num(p['executed_oku']), num(p['elapsed_fraction'])
