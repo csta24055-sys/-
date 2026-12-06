@@ -1,0 +1,56 @@
+# 1. 連関行列（Spearman、会社横断。|ρ|≥0.5かつp<0.05のみ表示。n=両変数が揃う社数）
+roe × px_cagr: n=15 ρ=+0.78 p=0.0011 | クラスタ中央値を除いた残差 ρ=0.66 p=0.0099
+female_mgr × parent_share: n=16 ρ=-0.69 p=0.0041 | クラスタ中央値を除いた残差 ρ=-0.3 p=0.2606
+avg_salary × female_mgr: n=14 ρ=+0.66 p=0.0120 | クラスタ中央値を除いた残差 ρ=-0.21 p=0.4543
+equity_ratio × avg_tenure: n=16 ρ=+0.65 p=0.0062 | クラスタ中央値を除いた残差 ρ=0.34 p=0.1947
+parent_share × revenue_cagr: n=18 ρ=-0.59 p=0.0112 | クラスタ中央値を除いた残差 ρ=-0.43 p=0.0747
+px_cagr × mdd: n=19 ρ=+0.58 p=0.0108 | クラスタ中央値を除いた残差 ρ=0.39 p=0.1013
+avg_salary × avg_tenure: n=16 ρ=-0.58 p=0.0203 | クラスタ中央値を除いた残差 ρ=0.15 p=0.5733
+roe × mdd: n=15 ρ=+0.57 p=0.0263 | クラスタ中央値を除いた残差 ρ=0.4 p=0.1433
+avg_salary × parent_share: n=18 ρ=-0.56 p=0.0187 | クラスタ中央値を除いた残差 ρ=0.11 p=0.6617
+avg_age × avg_tenure: n=17 ρ=+0.55 p=0.0242 | クラスタ中央値を除いた残差 ρ=0.29 p=0.2535
+roe × rev_per_emp: n=16 ρ=-0.54 p=0.0291 | クラスタ中央値を除いた残差 ρ=0.23 p=0.3919
+avg_salary × revenue_cagr: n=16 ρ=+0.51 p=0.0496 | クラスタ中央値を除いた残差 ρ=0.22 p=0.4111
+
+# 2. 業種構成で説明される連関（全体で|ρ|≥0.5・p<0.05だが、残差で|ρ|<0.3）
+roe × rev_per_emp: 全体ρ=-0.54 → 残差ρ=0.23
+avg_salary × avg_tenure: 全体ρ=-0.58 → 残差ρ=0.15
+avg_salary × female_mgr: 全体ρ=+0.66 → 残差ρ=-0.21
+avg_salary × parent_share: 全体ρ=-0.56 → 残差ρ=0.11
+avg_salary × revenue_cagr: 全体ρ=+0.51 → 残差ρ=0.22
+avg_age × avg_tenure: 全体ρ=+0.55 → 残差ρ=0.29
+female_mgr × parent_share: 全体ρ=-0.69 → 残差ρ=-0.3
+
+# 3. 会社内で残る連関（残差で|ρ|≥0.4・p<0.10）
+equity_ratio × avg_salary: 残差ρ=+0.58 p=0.0119（全体ρ=-0.32）
+equity_ratio × px_cagr: 残差ρ=+0.49 p=0.0412（全体ρ=+0.39）
+equity_ratio × mdd: 残差ρ=+0.42 p=0.0851（全体ρ=+0.45）
+roe × px_cagr: 残差ρ=+0.66 p=0.0099（全体ρ=+0.78）
+margin × avg_salary: 残差ρ=+0.59 p=0.0495（全体ρ=+0.31）
+margin × avg_age: 残差ρ=-0.62 p=0.0386（全体ρ=-0.23）
+margin × female_mgr: 残差ρ=-0.62 p=0.0436（全体ρ=-0.48）
+margin × px_cagr: 残差ρ=+0.80 p=0.0016（全体ρ=+0.04）
+avg_salary × avg_age: 残差ρ=-0.53 p=0.0338（全体ρ=-0.27）
+avg_salary × rev_per_emp: 残差ρ=+0.75 p=0.0004（全体ρ=+0.37）
+avg_salary × px_cagr: 残差ρ=+0.64 p=0.0064（全体ρ=+0.41）
+avg_age × female_mgr: 残差ρ=+0.56 p=0.0413（全体ρ=-0.12）
+parent_share × revenue_cagr: 残差ρ=-0.43 p=0.0747（全体ρ=-0.59）
+rev_per_emp × px_cagr: 残差ρ=+0.41 p=0.0733（全体ρ=-0.20）
+
+# 4. 経営者の出自 × 資本配分・構造（クラスタ内置換、10,000回）
+符号化 21 社: {'L1': 12, 'L2': 7, 'L3': 2} 未確認: ['TOBU_REAL_ESTATE', 'MJD', 'SHINRYO']
+equity_ratio: n=20 中央値差(L1−他)=-0.800 クラスタ残差の差=-1.250 p(クラスタ内置換)=0.449
+roe: n=16 中央値差(L1−他)=+4.500 クラスタ残差の差=+0.000 p(クラスタ内置換)=1.000
+parent_share: n=20 中央値差(L1−他)=+0.141 クラスタ残差の差=-0.016 p(クラスタ内置換)=0.409
+px_cagr: n=19 中央値差(L1−他)=+0.003 クラスタ残差の差=-0.003 p(クラスタ内置換)=0.513
+revenue_cagr: n=19 中央値差(L1−他)=-0.014 クラスタ残差の差=-0.007 p(クラスタ内置換)=0.315
+margin: n=14 中央値差(L1−他)=-3.290 クラスタ残差の差=+0.000 p(クラスタ内置換)=1.000
+
+# 5. 取引・親会社関係の強い相手方からの経営層（counterparty_top）とクラスタ
+EIC [('KANDENKO', 'yes'), ('EXEO', 'yes')]
+GCN [('SHIMIZU', 'no'), ('KAJIMA', 'no'), ('TAISEI', 'no'), ('OBAYASHI', 'no'), ('TAKENAKA', 'no')]
+HVC [('TAKASAGO', 'no'), ('SHINRYO', 'no'), ('SANKI', 'no')]
+PWR [('TEPCO', 'yes'), ('KEPCO', 'no'), ('CHUBU', 'no'), ('JPOWER', 'no')]
+RED [('TOBU_REAL_ESTATE', 'yes'), ('MEC', 'no'), ('MJD', 'yes')]
+TRG [('SOJITZ', 'no'), ('MARUBENI', 'no'), ('TOYOTA_TSUSHO', 'yes'), ('SUMITOMO_CORP', 'no'), ('ITOCHU', 'no')]
+TRS [('KANEMATSU', 'no'), ('MISI', 'yes')]
