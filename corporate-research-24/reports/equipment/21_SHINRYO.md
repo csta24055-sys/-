@@ -1,5 +1,5 @@
 # 新菱冷熱工業｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 SHINRYO-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B6-W7：needs_fix／修正 SHINRYO-equipment-W7FIX／再検証 AUDIT-equipment-R4-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -481,11 +481,24 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
   - 電気集塵と室内空気質の実測は未確認である。
 - 独立監査：W7で別担当（AUDIT-equipment-B6-W7）が実施し、needs_fix（major 2／minor 3）と判定した（audit/reviews/equipment_SHINRYO.md）。統括の記録訂正照合（COORD-EQU-SHINRYO-01）とあわせ、SHINRYO-equipment-W7FIXが修正した。修正内容は audit/findings/equipment_SHINRYO_fixlog.md に記録した。修正版は再検証待ちである。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B6-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_SHINRYO.md`
+- 指摘件数（重大度×状態）：major resolved 3、minor resolved 3
+- 修正：SHINRYO-equipment-W7FIX／修正記録 `audit/findings/equipment_SHINRYO_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R4-W7／判定 **pass**／記録 `audit/reviews/equipment_SHINRYO_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-HVC-E-005（revalidated）、K-HVC-E-007（revalidated）、K-XE-007（revalidated）、K-SANKI-ER-001（revalidated）、K-SHINRYO-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-SANKI-ER-001：V-KRV-E-016 mixed（真の反例）；K-SHINRYO-ER-001：V-ALL-E-004 contradicts。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 149 件、解決された資料 48 件（同一原典は duplicate_of を表示）。
+本文引用ID 165 件、解決された資料 49 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -534,6 +547,7 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
 | S-SHINRYO-E-025 | コーポレートガバナンス（サステナビリティ） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/sustainability/governance.html | full |  |
 | S-SHINRYO-E-019 | 採用：キャリアアップ（研修体系） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/saiyo/hr/advance.html | full |  |
 | S-SHINRYO-E-018 | 採用：職種紹介 | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/saiyo/jobs/index.html | full |  |
+| S-MEC-ER-004 | 大手町ビル外装改修における窓熱性能の向上検証（空気調和・衛生工学会大会 2020） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.5/0/2020.5_121/_article/-char/ja/ | full |  |
 | S-HVC-E-031 | 三機工業 脱炭素社会への貢献（2026年版ページ：温室効果ガス排出量データ・CO2削減提案実績） | 三機工業株式会社 |  | https://www.sanki.co.jp/sustainability/environment/decarbonization/2026/ | full |  |
 | S-SANKI-E-004 | EDINET DB 三機工業 サステナビリティ（統合報告書要約・二次集約） | EDINET DB（二次集約・要約） | 2026 | https://edinetdb.jp/company/E00107/sustainability/ | partial |  |
 | S-HVC-E-015 | 国土交通省 建築物のライフサイクルカーボン削減に関する検討会 ページ | 国土交通省 |  | https://www.mlit.go.jp/jutakukentiku/build/jutakukentiku_house_tk4_000302.html | partial |  |
@@ -590,6 +604,21 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
 | V-VAL-E-055 | validations | inconclusive | 予測1〜3の窓は2028年3月末（統合報告書は2027年発行分まで）で未到来。本版は親仮説H-HVC-E-03の反証条件「自社施工（または設計施工）建物」を、反例K-SHINRYO-ER-001（自社研究施設のWLC公表）を見た後に「顧客の… |
 | H-SHINRYO-ER-03 | hypotheses | registered | 新菱冷熱のFY2025の受注急増（受注高502,592百万円、前年度比+52.8%、受注/売上1.47）は受注時点の価格再設定を通じて1〜2期遅れで完成工事の採算に反映され、連結売上総利益率はFY2026〜FY2027にFY2025水準（2… |
 | V-VAL-E-056 | validations | inconclusive | 予測1・2はFY2026（第71期）とFY2027（第72期）の連結決算で、窓は未到来。 |
+| H-SANKI-ER-01 | hypotheses | registered | 空調設備工事会社の完成工事総利益率の変化は、繰越高/完成工事高の変化（逼迫の増分）とは連動せず、受注時点の価格再設定（受注が伸びる局面での選別・単価改定）が1〜2期遅れて完成工事に現れる形で生じる。繰越比の高い水準は再設定を可能にする条件と… |
+| V-VAL-E-052 | validations | inconclusive | 予測1はFY2026通期（2027年6月有報）で窓は未到来（中間期は作成者使用済み）。予測3のFY2000〜FY2010は未使用期間だが、EDINETの公開期間外で、本タスクでは原典を取得できなかった。 |
+| V-SANKI-ER-004 | validations | contradicts | K-XE-007と同型の結果が三機自身でも出た：ΔM(t)とΔ繰越比(t−1)の相関は−0.14（n=12）、(t−2)はほぼ0（RUN-XE-01）。これに対し受注伸び(t−1)とは0.38、繰越比水準(t−1)とは0.34。高砂も受注伸… |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| K-JPOWER-ER-001 | counterexamples | revalidated | 電源開発の本体は技術者・運転者型で全1,140件を本体名義で発表するが、空調は15件（建物主題5件）で、発表はダム・ボイラ・ガス化・揚水・石炭灰・脱硫に集中し、子会社名義でも空調0件。『本体の役割』を領域横断で分類すると技術者・運転者型の例… |
+| K-TEPCO-ER-002 | counterexamples | revalidated | 東京電力グループ内で、DCを運用する持分法会社アット東京の名義の文献は0件、設計会社の東電設計は全187件中空調2件。役割『運転者』『設計者』は対象分野（建築設備か否か）と運転の内製・委託を限定しないと名義の所在を予測できない。 |
+| H-ALL-E-02 | hypotheses | registered | 【層横断・採算の分担 v2】投入物価の上昇局面では、長期の固定価格請負を抱える元請（総合建設）が損失を先に吸収し、受注時に価格を決め直せる専門工事会社は損失が小さく後から採算化する。専門工事会社の利益率の先行指標は業種ではなく繰越の構成と局… |
+| V-ALL-E-001 | validations | mixed | ［記録訂正あり：下表］混合。①中核命題（長期の固定価格請負を抱える元請は投入物価上昇を吸収し、受注時に価格を決め直せる専門工事会社は遅れて採算化する）は、FY2019→2023に総合建設4社が−1.66〜−7.69pt、専門工事3社が−0.09〜+4.01ptと… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| V-KRV-E-016 | validations | mixed | 真の反例（三機に限る）。訂正を適用すると、根拠の一部が弱まる。①再現：カテゴリ11は6,027,209→4,862,448→3,621,085→3,584,779→2,568,384→1,911,064 t-CO2で原典と一致した。売上原単… |
+| V-ALL-E-004 | validations | contradicts | 反証的。新菱冷熱は自社研究施設（イノベーションハブ本館、2023竣工）のホールライフカーボン61.8kg-CO2e/m²・年を、J-CAT・評価期間60年・CO2＋HFCsの算定条件とA1〜C4の段階別値つきで2026年に公表しており（… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -599,5 +628,8 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
 |---|---|---|
 | C-HVC-E-023 | 保守比率「12年間7.8〜8.4%」は抜粋年の範囲。FY2013〜FY2025の全13期では7.39%（FY2018）〜8.79%（FY2020）。横ばいという結論は不変 | C-TAKASAGO-ER-007 |
 | K-SANKI-ER-001 | 三機工業Scope3カテゴリ11の「原単位の前年比（−19〜−28%、2023年度のみ−1%）」は絶対量の前年比。原単位の前年比は−20.6／−24.6／−14.9／−37.2／−26.0%（2021〜2025年度）で「滑らか」の根拠にならない（単調減少のみ成立、反例の核心は不変）（AUD-EQU-SANKI-02） | C-SANKI-EF-001, M-SANKI-EF-001, M-SANKI-EF-002, M-SANKI-EF-003, M-SANKI-EF-004, M-SANKI-EF-005 |
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-001 | H-XE-02の判定で利益率比の定義が揃っておらず、競合する機構（V-SHIMIZU-ER-008／V-TAISEI-ER-003）を検討していなかった。同一定義の比0.54とFisher zで再判定（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-001 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
 
 <!-- AUTO-SOURCES-END -->

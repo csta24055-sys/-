@@ -1,5 +1,5 @@
 # 東武不動産株式会社｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 TOBU_REAL_ESTATE-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B3-W7：needs_fix／修正 TOBU_REAL_ESTATE-equipment-W7FIX／再検証 AUDIT-equipment-R2-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -484,11 +484,23 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
   - 05：τ_eに仮定値、R_bに推論を明記した。
   - 詳細はaudit/findings/equipment_TOBU_REAL_ESTATE_fixlog.mdにある。修正後の再検証は未実施である。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B3-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_TOBU_REAL_ESTATE.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 4
+- 修正：TOBU_REAL_ESTATE-equipment-W7FIX／修正記録 `audit/findings/equipment_TOBU_REAL_ESTATE_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R2-W7／判定 **pass**／記録 `audit/reviews/equipment_TOBU_REAL_ESTATE_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-RED-E-003（revalidated）、K-RED-E-007（revalidated）、K-XE-004（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 197 件、解決された資料 49 件（同一原典は duplicate_of を表示）。
+本文引用ID 203 件、解決された資料 49 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -586,6 +598,12 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 | X-RED-E-004 | transfers | not_applicable | 三菱地所は連結の開示主体であり、吸収される側ではない。 |
 | X-RED-E-005 | transfers | refuted | 三菱地所レジデンスは販売・賃貸の回転型でもZEH-M Orientedを標準化。差分：売主グループがScope3カテゴリー11（販売物件の使用段階）を目標対象として算定。改訂版H-RED-E-07で分岐変数として採用。 |
 | X-RED-E-008 | transfers | proposed | 事前登録（H-RED-E-10）：東武グループの2026年4月からの再エネ電力置換で、FY2026のScope2が電力使用量と無関係に30%以上減ると予測。判定は2027年公表の東武鉄道環境データで行う。親会社値であり東武不動産の個社値では… |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -594,5 +612,7 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 | 引用ID | 問題 | 訂正記録 |
 |---|---|---|
 | C-XE-011 | 東武グループのScope2寄与72%は有報の保証前集計値による。保証付き系列（環境データ頁）では98.8%で結論が変わる。Scope1も有報104千tと環境データ頁122,358tで不一致。V-XE-011 の結果文（東武72%、80%基準は三菱地所のみ）も同じ入力に依拠（保証付き系列では東武も80%基準を満たす） | C-TOBU_REAL_ESTATE-ER-006 |
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
 
 <!-- AUTO-SOURCES-END -->

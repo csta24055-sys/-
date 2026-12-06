@@ -1,5 +1,5 @@
 # 兼松株式会社｜総合企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 KANEMATSU-general-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-general-B1-W7：needs_fix／修正 KANEMATSU-general-W7FIX／再検証 AUDIT-general-R2-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -286,11 +286,24 @@ W1は資料が少ない単位だった。本タスクでは不足を補うため
 - 修正：KANEMATSU-general-W7FIX（2026-12-06）。対応した指摘は次の6件。AUD-GEN-KANEMATSU-01（判断主体の逆読み、major）、02（実行率の範囲不一致）、03（計画名称変更の理由）、04（危機処理パターンの過度な一般化）、05（二次資料の重み付け）、06（会計基準の区分）。修正記録は audit/findings/general_KANEMATSU_fixlog.md にある。本版は再検証待ちである。
 - W6Vの独立検証（shared/models/general_w6_validation.md）：W6Vが本報告の依拠する仮説をcontradicts・mixedと判定した記録はなく、並行改訂の統合（shared/dependencies/general_hypothesis_branches.md）にも兼松の仮説は含まれない。H-KANEMATSU-GR-01はinconclusiveである（V-VAL-G-021）。記録訂正一覧（shared/record_corrections.md）に、本報告の引用記録に関する項目はない。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B1-W7／判定 **needs_fix**／記録 `audit/reviews/general_KANEMATSU.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 5
+- 修正：KANEMATSU-general-W7FIX／修正記録 `audit/findings/general_KANEMATSU_fixlog.md`
+- 修正の独立再検証：AUDIT-general-R2-W7／判定 **pass**／記録 `audit/reviews/general_KANEMATSU_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRS-G-001（revalidated）、K-TRS-G-003（revalidated）、K-TRS-G-006（revalidated）、K-TRS-G-007（revalidated）、K-KANEMATSU-GR-001（revalidated）、K-KANEMATSU-GR-002（revalidated）、K-TAKASAGO-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-KANEMATSU-GR-002：V-ALL-G-001 contradicts；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 175 件、解決された資料 20 件（同一原典は duplicate_of を表示）。
+本文引用ID 181 件、解決された資料 20 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -364,5 +377,19 @@ W1は資料が少ない単位だった。本タスクでは不足を補うため
 | X-XG-044 | transfers | partially_supported | 集中は成立、最大事業＝高利益で構造は逆。 |
 | X-XG-005 | transfers | refuted | MISIは2022→2026年4月で連結+7.5%、単体+13.6%（約1.8）。兼松は連結がほぼ横ばいで判定不能。 |
 | X-XG-023 | transfers | partially_supported | 兼松約0.52（計画ペース未満だが3割よりは高い）。 |
+| H-ALL-G-04 | hypotheses | registered | 専門・中堅商社（兼松・伊藤忠丸紅鉄鋼）では、2021〜2023年の価格・供給ショック後の運転資本の縮小と負債返済で生じた資本の余力は、連続的にではなく離散的に成長投資へ変換される。変換は大型取得の機会が生じた時点で一挙に起き（兼松は事業子会… |
+| V-ALL-G-001 | validations | contradicts | 反例は成立する（暫定）。兼松のFY2026上期の投資的支出10,189百万円は営業CF15,587百万円の65.4%で、予測2（50%未満）は上期で既に外れている。下期の現金対価34,300百万円（IDAJ）を加えると、上期営業CFの2.8… |
+| H-ALL-G-02 | hypotheses | registered | 中期経営計画の成長投資の実行率は、計画（分母）と実績（分子）の定義を揃えれば、投資の受け皿（実物資産パイプライン）の有無で系統的には分かれない。企業間で異なるのは成長投資の構成である。総合建設は開発・工事機械などの有形資産、高砂は人的投資・… |
+| V-ALL-GF-006 | validations | mixed | 一部成立（V-ALL-G-013のcontradictsを訂正）。H-XG-03の元の比較がCF基準と会社集計の混在に依存していた点は確認される。しかし各社の会社定義の値（高砂0.86、兼松0.99、清水0.98、大林1.09）は、人的投資… |
+| K-TAKASAGO-GR-002 | counterexamples | revalidated | 資産パイプラインもM&A案件パイプラインも乏しい資産軽量の専門工事会社（高砂）が、会社定義では成長投資を3年で計画の64%（経過按分0.86）実行していた。実行を支えたのは人的投資210億円とBIM・T-Base・研究開発200億円で、M&… |
+| V-ALL-G-013 | validations | contradicts | ［記録訂正あり：下表］反例は成立し、仮説の比較の前提が崩れる。H-XG-03は、空調設備にCF基準の狭義の分子（0.29〜0.40）、総合建設に会社集計（清水0.98、大林は再エネ枠のみで0.72）を当てて比べていた。会社定義に揃えると、資産軽量の高砂は0.86… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-G-013 | 会社定義は揃っておらず値は暫定。contradicts→mixed（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-006 |
 
 <!-- AUTO-SOURCES-END -->

@@ -1,5 +1,5 @@
 # 豊田通商株式会社｜総合企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 TOYOTA_TSUSHO-general-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-general-B1-W7：needs_fix／修正 TOYOTA_TSUSHO-general-W7FIX／再検証 AUDIT-general-R2-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -326,11 +326,24 @@
   - AUD-GEN-TOYOTA_TSUSHO-03（minor）：「4期連続」を「3期連続（4時点）」に改めた。
   - 本修正版は再検証待ちである。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B1-W7／判定 **needs_fix**／記録 `audit/reviews/general_TOYOTA_TSUSHO.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 2
+- 修正：TOYOTA_TSUSHO-general-W7FIX／修正記録 `audit/findings/general_TOYOTA_TSUSHO_fixlog.md`
+- 修正の独立再検証：AUDIT-general-R2-W7／判定 **pass**／記録 `audit/reviews/general_TOYOTA_TSUSHO_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-G-02（revalidated）、K-TRG-G-10（revalidated）、K-XG-003（revalidated）、K-XG-004（revalidated）、K-XG-005（revalidated）、K-TOYOTA_TSUSHO-GR-01（revalidated）、K-KEPCO-GR-001（revalidated）、K-MARUBENI-GR-01（revalidated）、K-MARUBENI-GR-02（revalidated）、K-SUMITOMO_CORP-GR-001（revalidated）、K-SOJITZ-GR-01（revalidated）、K-SOJITZ-GR-02（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-TOYOTA_TSUSHO-GR-01：V-ALL-G-003 mixed（訂正済→V-ALL-GF-001）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-001 mixed・V-ALL-GF-002 inconclusive；K-KEPCO-GR-001：V-ALL-G-002 contradicts（訂正済→V-ALL-GF-003）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-002 inconclusive・V-ALL-GF-003 contradicts；K-MARUBENI-GR-01：V-ALL-G-005 mixed（訂正済→V-ALL-GF-009）・V-ALL-G-015 supports（訂正済→V-ALL-GF-008）・V-ALL-GF-008 inconclusive・V-ALL-GF-009 mixed；K-MARUBENI-GR-02：V-ALL-G-007 contradicts・V-ALL-G-014 supports（訂正済→V-ALL-GF-007）・V-ALL-GF-007 inconclusive；K-SUMITOMO_CORP-GR-001：V-ALL-G-009 contradicts・V-ALL-G-014 supports（訂正済→V-ALL-GF-007）・V-ALL-GF-007 inconclusive；K-SOJITZ-GR-01：V-ALL-G-006 mixed（訂正済→V-ALL-GF-004）・V-ALL-G-015 supports（訂正済→V-ALL-GF-008）・V-ALL-GF-004 inconclusive・V-ALL-GF-008 inconclusive・V-ALL-GF-009 mixed；K-SOJITZ-GR-02：V-ALL-G-008 contradicts・V-ALL-G-014 supports（訂正済→V-ALL-GF-007）・V-ALL-GF-007 inconclusive。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 169 件、解決された資料 26 件（同一原典は duplicate_of を表示）。
+本文引用ID 195 件、解決された資料 26 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -408,6 +421,32 @@
 | X-TRG-G-004 | transfers | supported | CFAO取得年（FY2012）は投資CF/前期総資産−11.4%で低下−1.4pt、翌年回復。原仮説の投資起因の形に最も近い唯一の例（日本基準期）。 |
 | X-TRG-G-008 | transfers | partially_supported | 非弾性は成立。本体は−10.2%で「固定」より減少寄り。人員が出向者除く就業人員で定義が異なる。 |
 | X-TRG-G-014 | transfers | partially_supported | 豊田通商の現社長はCFAO副社長・トヨタ出向・CDTO経由で、海外事業会社・全社横断機能の経路は共通。会長はトヨタ出身で系列固有。 |
+| H-KEPCO-GR-02 | hypotheses | registered | 自己資本比率のショック後の回復時間は、業種ではなく『低下幅 ÷ 黒字期の内部留保による年間上昇速度』でおおむね決まり、外部資本の注入は分母を一時的に跳ね上げる。総資産が大きく利益率の低い規制業種では、黒字が続いても低下幅が大きいと回復（低下… |
+| V-ALL-GF-002 | validations | inconclusive | 判定不能。予測1：資本事象のない回復7件はすべて比0.5〜2に入るが、H-KEPCO-GR-02の作成に使われていない6件のうち伊藤忠3件はV-VAL-G-001で既に検定済みで、新たに加わる作成者外の事例は鹿島FY2023・伊藤忠丸紅鉄鋼… |
+| V-VAL-G-001 | validations | mixed | 予測1：増資のない回復4事例はすべて0.5〜2倍に入った。伊藤忠FY2008（−2.14pt、実1年／予測1.38年、比0.73）、FY2015（−1.1pt、1年／1.83年、0.55）、FY2019（−3.4pt、2年／1.09年、1.… |
+| V-ALL-G-004 | validations | mixed | ［記録訂正あり：下表］一部成立。予測1は作成者外の3事例すべてで成立した。比は鹿島FY2023→FY2025が1.18、伊藤忠丸紅鉄鋼FY2020→FY2023が1.88、住友商事FY2005→FY2007が0.82である。W6Vの4事例（… |
+| H-ALL-G-01 | hypotheses | registered | 自己資本比率ERの変化は ΔlnER＝ΔlnE−ΔlnA に分解できる。損失・OCI・資産膨張による非自発的なショックの後、増資・資本性調達がなく当期利益が黒字であれば、低下前水準への回復年数は業種によらず「低下幅÷底から3年の平均上昇速度… |
+| K-KEPCO-GR-001 | counterexamples | revalidated | 関電は震災後に自己資本比率が11.4pt低下し、FY2015〜FY2021の7期連続経常黒字・FY2015〜FY2019は増資なしでも、震災前水準（24.8%）への復帰に底から9年（FY2023）を要した。H-XG-04 v1の反証条件『黒… |
+| K-MARUBENI-GR-01 | counterexamples | revalidated | 丸紅FY2015の大幅減益（−41%）は、会社説明では「減損損失が主因」だが、前年差では一過性と識別できる項目が+332〜+913億円の改善、経常的項目が約−672億円の悪化で、実態の悪化が主導した。v2の予測（−30%以下の年は一過性の悪… |
+| K-MARUBENI-GR-02 | counterexamples | revalidated | 丸紅の持分比率はFY2015の−1.29ptのショックから1年で回復したが、持分増加366,671百万円の約66%は2016年8月の永久劣後特約付ローン（IFRS上その他資本性金融商品243,589百万円）で、包括利益は約42%にとどまった… |
+| K-SUMITOMO_CORP-GR-001 | counterexamples | revalidated | 住友商事のFY2006比率ショック（19.4→17.5%）からの1年での回復は、その91%が総資産の縮小（8.43→7.57兆円）によるもので、株主資本はほぼ横ばい（+1.3%）だった。FY2015には持分額が9.2%減ったのに総資産の縮小… |
+| K-SOJITZ-GR-01 | counterexamples | revalidated | ［記録訂正あり：下表］双日2021年3月期（親会社帰属当期純利益−56%）は、連結純損益計算書の分解で実態（売上総利益＋販管費）△202億円が明示的一過性項目△111億円を上回り、持分法△101億円を全額一過性とみなしても同程度にとどまる。「損失・大幅減益年は一… |
+| K-SOJITZ-GR-02 | counterexamples | revalidated | 双日2004年3月期〜2005年3月期は2期連続損失（△336億円、△4,125億円）で、自己資本比率の維持（10.28→11.45%）は2,660億円・3,600億円の優先株と総資産約20%の圧縮によるもので、利益蓄積による回復ではない。… |
+| V-ALL-G-003 | validations | mixed | ［記録訂正あり：下表］一部成立。時定数の予測は成立する（総合商社で3年を超える回復は、2期以上の損失の場合に限られる）。豊田通商のFY2011〜FY2012の低下は3期後に回復し、2016年3月期のショック（−1.71pt）は2期以内に回復した。いずれも利益は黒… |
+| V-ALL-GF-001 | validations | mixed | 一部成立（判定は不変）。FY2012末→FY2014末の自己資本増加365,336百万円（約3,653億円）のうち、当期純利益は140,605百万円、親会社帰属のその他の包括利益は267,182百万円（約2,672億円、増加の約73%）であ… |
+| V-ALL-G-002 | validations | contradicts | ［記録訂正あり：下表］反例は成立する。関電の比率はFY2010の24.8%からFY2014の13.4%へ11.4pt低下した。FY2015〜FY2021は経常黒字が続き、FY2015〜FY2019は資本金も不変（増資なし）だったが、24.8%以上に戻ったのはFY… |
+| V-ALL-GF-003 | validations | contradicts | 反例は成立する（判定は不変）。関電の比率はFY2010の24.8%からFY2014の13.4%へ下がり、欠測なしの連続系列でFY2023（25.2%）に初めて24.8%以上へ戻った（底から9年）。FY2024の外部資本（… |
+| V-ALL-G-005 | validations | mixed | ［記録訂正あり：下表］反例は算術上成立する。原本p.27の前年差を利益への影響で合算すると、経常的項目（売上総利益−372、販管費の増加−192、受取配当金−164、利息+56）は−672億円、一過性と識別できる項目（固定資産+416、その他−239、有価証券+… |
+| V-ALL-G-015 | validations | supports | ［記録訂正あり：下表］整合する。丸紅FY2015は資源下落局面の2年目で、前年差では実態の悪化（−672億円）が主導した。一過性の水準は高いまま（固定資産損益1,033億円の損失）である。統合仮説の予測2の型に当たる。双日FY2020は需要ショック型で、実態△2… |
+| V-ALL-GF-008 | validations | inconclusive | 判定不能（標本内）。丸紅FY2015（前年差で経常的項目−672億円が主導）は統合仮説の予測2の型に当てはまるが、統合仮説の形成に使われたデータである。双日FY2020は、持分法△101億円の内訳次第で実態主導とも一過性主導ともなり（… |
+| V-ALL-GF-009 | validations | mixed | 一部成立（判定は不変、件数を訂正）。−30%以下の減益年は、一過性主導5件（住友商事FY2014・FY2023、丸紅FY2014・FY2019、豊田通商2016年3月期）、実態主導1件（丸紅FY2015）、条件付き1件（双日FY2020、持… |
+| V-ALL-G-007 | validations | contradicts | 反例は成立する。持分増加366,671百万円のうち、永久劣後ローンの資本計上243,589百万円が66.4%、当期包括利益153,449百万円が41.8%、残差は△30,367百万円（配当等）である。比率の回復（1年）は時定数の予測と整合す… |
+| V-ALL-G-014 | validations | supports | ［記録訂正あり：下表］整合する。丸紅FY2016は、ショック年の包括損益が△1,446億円で、資本性調達が持分増加の66%を占めた（予測2の型、経路iv）。双日2004〜2005年3月期は、当期損失の下で優先株と資産圧縮によって比率を維持した（経路iv・iii）… |
+| V-ALL-GF-007 | validations | inconclusive | 判定不能（標本内）。丸紅FY2016・双日2004〜2005年3月期・住友商事FY2007とFY2015は、統合仮説の4経路のいずれかに当てはまるが、いずれも統合仮説の形成に使われたデータで、独立の検定ではない。H-VAL-G-01を支持す… |
+| V-ALL-G-009 | validations | contradicts | 反例は成立する。FY2006→FY2007の比率回復（ln(19.7/17.5)=+0.118）のうち、総資産の縮小（8兆4,305億円→7兆5,714億円、ln=−0.107）の寄与は約91%、株主資本（1兆4,731億円→1兆4,927… |
+| V-ALL-G-006 | validations | mixed | ［記録訂正あり：下表］反例は成立する。税引前利益の前年差は△381億円である。実態（売上総利益△324、販管費の減少+122）は△202億円、明示的な一過性は△111億円、持分法は△101億円（内訳は未確認）で、合計△414億円との差+33億円は金融収支等である… |
+| V-ALL-GF-004 | validations | inconclusive | 判定不能（条件付き）。実態は△202億円（売上総利益△324＋販管費の減少+122）、明示的な一過性は△111億円、持分法は△101億円である。持分法を全額一過性とみなすと一過性は△212億円で実態△202億円を上回る。… |
+| V-ALL-G-008 | validations | contradicts | 反例は成立する。2期連続の損失（△336億円、△4,125億円）の下で、比率は10.28%から11.45%に上がった。これは優先株2,660億円・3,600億円の割当と、総資産の約20.4%の圧縮（3兆770億円→2兆4,485億円）による… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -417,5 +456,13 @@
 |---|---|---|
 | C-TOYOTA_TSUSHO-GR-006 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 |
 | K-TOYOTA_TSUSHO-GR-01 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 |
+| V-ALL-G-004 | 「作成者外で7件中7件」は集合が違い、予測1の比は判別力が低く、予測2は交絡。mixed→inconclusive（標本内）（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-002 |
+| K-SOJITZ-GR-01 | FY2020の「実態主導」判定は条件付き：持分法△101億円のうち92億円以上が一過性なら判定は逆転する。反例K-SOJITZ-GR-01は確定扱いしない（AUD-GEN-SOJITZ-01） | V-SOJITZ-GF-001 |
+| V-ALL-G-003 | 豊田通商のOCI約3,343億円は少数株主分を含む値（C-TOYOTA_TSUSHO-GF-001）。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-001 |
+| V-ALL-G-002 | 補足『回復時間を決めるのは比』は判別力のない比較による。判定contradictsは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-003 |
+| V-ALL-G-005 | 双日FY2020を実態主導に数えた。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-009 |
+| V-ALL-G-015 | 標本内の整合確認をsupportsとした。双日FY2020の分類は条件付き。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-008 |
+| V-ALL-G-014 | 標本内の整合確認をsupportsとした。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-007 |
+| V-ALL-G-006 | 不等式の向きが逆（持分法を全額一過性とすると一過性が実態を上回る）。mixed→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-004 |
 
 <!-- AUTO-SOURCES-END -->

@@ -1,5 +1,5 @@
 # エクシオグループ株式会社｜総合企業構造研究
-状態：W7修正版（後継版確認の指摘対応・再検証待ち）・修正 EXEO-general-W7FIX2・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-general-B6-W7：needs_fix／修正 EXEO-general-W7FIX／再検証 AUDIT-general-R3-W7：pass_with_minor／後継版確認の修正 EXEO-general-W7FIX2／再検証 AUDIT-general-RS-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -498,11 +498,26 @@ W1B（collection_addendum_W1B.md）が挙げた6点の矛盾に、本報告で�
   - K-EXEO-GR-001の状態の差し戻し（AUD-GEN-EXEO-05）：完了。統括がreturnedへ差し戻した後、独立再検証V-KRV-G-008（XFER-general-W7K）によりrevalidatedとなった（W7修正2、AUD-GEN-EXEO-R-01）
 - **後継版確認への対応（EXEO-general-W7FIX2）**：後継版確認（audit/findings/general_EXEO_successor.md、XFER-general-W7S1）の指摘AUD-GEN-EXEO-S-01・R-01に対応し、H-XG-01に依存する記述を後継版H-ALL-G-05と独立再検証V-KRV-G-008・C-KRV-G-011に合わせて改めた。新規の資料・主張・検証記録はない。修正記録はaudit/findings/general_EXEO_fixlog2.mdに記す。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B6-W7／判定 **needs_fix**／記録 `audit/reviews/general_EXEO.md`
+- 指摘件数（重大度×状態）：major resolved 2、minor resolved 6
+- 修正：EXEO-general-W7FIX／修正記録 `audit/findings/general_EXEO_fixlog.md`
+- 修正の独立再検証：AUDIT-general-R3-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_EXEO_recheck.md`
+- 後継版確認（W7S）の指摘への修正：EXEO-general-W7FIX2／修正記録 `audit/findings/general_EXEO_fixlog2.md`
+- その修正の独立再検証：AUDIT-general-RS-W7／判定 **pass**／記録 `audit/reviews/general_EXEO_recheck2.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-EIC-G-007（revalidated）、K-EIC-G-008（revalidated）、K-EIC-G-009（revalidated）、K-EIC-G-010（revalidated）、K-EXEO-GR-001（revalidated）、K-EXEO-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-EXEO-GR-001：V-KRV-G-008 contradicts（真の反例）・発見者の判定と不一致；K-EXEO-GR-002：V-KRV-G-009 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 216 件、解決された資料 41 件（同一原典は duplicate_of を表示）。
+本文引用ID 221 件、解決された資料 41 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -615,5 +630,18 @@ W1B（collection_addendum_W1B.md）が挙げた6点の矛盾に、本報告で�
 | X-XG-020 | transfers | partially_supported | 関電工は成立、エクシオFY2022は例外（境界変更の疑い）。 |
 | K-XG-010 | counterexamples | revalidated | エクシオは単体売上−5.1%の年に単体人員を−8.2%（4,194→3,851人）減らした（理由未開示）。グループ内の配置換え・分社があれば本体人員は粘着的でなくなり、反証条件「売上減少年に人員を3%以上削減」が境界変更で満たされうる。人員… |
 | H-ALL-G-06 | hypotheses | registered | 空調設備工事会社の従業員は、需要と無関係に年1〜3%で積み上がる粘着的なストックであり、売上減少年にも削減されない。受注残が厚く施工能力が制約となる局面の調整は、1人当たりの施工量（売上/人）ではなく価格（利益率）で起きる。高砂はFY202… |
+| V-ALL-G-010 | validations | mixed | ［記録訂正あり：下表］一部成立。粘着性の部分は支持される。三機の売上減少年FY2022の人員は、連結+0.8%、提出会社−1.1%で、3%以上の削減はない。高砂の売上減少年（FY2014・FY2019・FY2020）にも削減はない。施工能力の制約の部分は支持され… |
+| H-EIC-G-004 | hypotheses | registered | 関電工の「東電出身の会長＋社内昇進の社長」という分業は、2012年の東電経営危機（国の資本注入）を境に成立した局面依存の構造であり、それ以前（少なくとも1999–2012）は社長も東電出身であった。東電出身役員の存続は持分比率よりも東電との… |
+| V-KANDENKO-GR-009 | validations | inconclusive | 中間点検では反証条件は発生していない：2026年9月末まで役員の異動なし（社長は社内昇進者、会長は東電出身）、東電PG持分34.46%で追加売却なし、東電向け比率26.8%（中間）。主要予測の対象は2027年6月総会であり、現時点では判定で… |
+| K-EIC-G-010 | counterexamples | revalidated | 主要顧客比率の低下と営業利益率の低下が同方向（ρ=+0.49）。主要顧客向け工事が高利益率である構造では「顧客分散→利益率上昇」は成り立たない。 |
+| V-KRV-G-009 | validations | mixed | Kは真の反例である。原本で、FY2025のNTT3社向け195,709→223,914百万円（+14.4%）に対し、比率は29.2%→28.4%に低下したことを確認した。非NTT売上は+18.7%で、企業結合等関係の注記は『重要性が乏しい』… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-G-010 | 三機FY2023・FY2024の欠落。受注残の厚い局面の売上/人は混在。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-005 |
 
 <!-- AUTO-SOURCES-END -->

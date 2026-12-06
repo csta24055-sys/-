@@ -1,5 +1,5 @@
 # 大林組｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 OBAYASHI-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B4-W7：needs_fix／修正 OBAYASHI-equipment-W7FIX／再検証 AUDIT-equipment-R3-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 本報告は株式会社大林組（以下「当社」）を、空調・換気・空気清浄度、熱環境・エネルギー・制御、ホールライフカーボン（WLC）・LCA・LCCという建築設備・環境工学の視点から研究した設備層の個別報告である。総合層の資料・報告は参照していない。数値と重要な主張には証拠ID（C-：主張、M-：数値、S-：資料、H-：仮説、V-：検証、X-：転用、K-：反例、RUN-：再現計算）を付し、頁・節は各IDの記録から解決できる。各節では【観測事実】【考察】【仮説】【検証結果】【限界】【結論】を区別して記す。
 
@@ -360,11 +360,24 @@
 - 独立監査（AUD-EQU-OBAYASHI、監査記録 audit/reviews/equipment_OBAYASHI.md）の判定はneeds_fixだった。重要な数値・主張12件を原典で再確認し、数値はすべて一致した。架空の数値・出典は見つからなかった。一方で、帰属（施工量要因）と不在の主張（運用実測）の2件が支持されず、major指摘となった。指摘はmajor 2件・minor 2件である。
 - 本版（W7修正）の対応：①運用実測の不在主張を法定開示・ESGデータの経路に限定し、学会経路の運用実績を追加した（AUD-EQU-OBAYASHI-01）。②2021→22年度の自社排出の「施工量要因が過半」を撤回し、分解値と仮説の扱いに改めた（AUD-EQU-OBAYASHI-02）。③H-GCN-E-02の否定範囲を「グループ・海外規模」に限定し、単体以外の3.3倍の増加を併記した（AUD-EQU-OBAYASHI-03）。④「研究は規制に先行する」を確認事例に限った推論に改めた（AUD-EQU-OBAYASHI-04）。修正記録は audit/findings/equipment_OBAYASHI_fixlog.md にある。本版は再検証待ちである。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B4-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_OBAYASHI.md`
+- 指摘件数（重大度×状態）：major resolved 2、minor resolved 2
+- 修正：OBAYASHI-equipment-W7FIX／修正記録 `audit/findings/equipment_OBAYASHI_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R3-W7／判定 **pass**／記録 `audit/reviews/equipment_OBAYASHI_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-GCN-E-001（revalidated）、K-GCN-E-006（revalidated）、K-GCN-E-010（revalidated）、K-OBAYASHI-ER-001（revalidated）、K-OBAYASHI-ER-002（revalidated）、K-TAKENAKA-ER-001（revalidated）、K-TAISEI-ER-001（revalidated）、K-KAJIMA-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-OBAYASHI-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-ALL-EF-002 mixed；K-OBAYASHI-ER-002：V-ALL-E-003 contradicts；K-TAKENAKA-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-009 contradicts（訂正済→V-KRV2-E-002）・V-ALL-EF-002 mixed・V-KRV2-E-002 contradicts・V-KRV2-E-004 inconclusive（真の反例）；K-TAISEI-ER-001：V-ALL-E-005 contradicts；K-KAJIMA-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-012 contradicts（訂正済→V-KRV2-E-003）・V-ALL-EF-002 mixed・V-KRV2-E-003 contradicts・V-KRV2-E-004 inconclusive（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 218 件、解決された資料 41 件（同一原典は duplicate_of を表示）。
+本文引用ID 236 件、解決された資料 41 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -481,6 +494,24 @@
 | H-SHIMIZU-E-03 | hypotheses | candidate | 温室効果ガス目標の基準・範囲が定期的に再定義され、目標値の連続比較ができないことが、運用段階を含む建物のWLC管理が会社内で未だ発展途上であることの指標になる。 |
 | X-GCN-E-013 | transfers | partially_supported | 範囲・方法変更は面積当たりの不連続からの推定で、注記による確認は未了。 |
 | H-TAISEI-E-03 | hypotheses | candidate | ゼロカーボンビルの「ゼロ」は、低炭素材料・設備調達による物理的削減と、クレジット・証書・PV相殺の組合せで構成され、高効率設備・PV導入によるエンボディドカーボン増加との間にトレードオフがある。 |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| H-GCN-E-04 | hypotheses | registered | 竹中工務店の設計建物の運用時CO2（カテゴリ11の主因）は、算定割合と延べ床面積を補正しても2019〜2025年に面積当たり約6割低下しており（年率約−13.5%のトレンド）、設計段階の省エネ性能向上（ZEB・CASBEE高ランク化）と電源… |
+| V-TAKENAKA-ER-004 | validations | inconclusive | 予測1（係数固定後も40%以上の低下）は、係数が2019→2025年に34.3%超低下していない限り成立する。業界の係数変化は10年間（2013→2023年度）で寄与−28.7%、直近1年−3.7%であり、−28.7%を仮定しても低下は約4… |
+| V-GCN-E-016 | validations | contradicts | 補正後の面積当たり運用時CO2は−60.7%（端点）、トレンド換算−58%で、事前登録の反証閾値（−55%）を超えた（K-GCN-E-002）。電源係数が12.7%以上低下していない限り反証が成立する。用途構成は未補正。予測1（補正で減少率… |
+| K-GCN-E-002 | counterexamples | revalidated | 算定割合・面積補正後も面積当たり運用時CO2は−60.7%（トレンド換算−58%）で、事前登録の反証閾値−55%を超える。 |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| H-ALL-E-02 | hypotheses | registered | 【層横断・採算の分担 v2】投入物価の上昇局面では、長期の固定価格請負を抱える元請（総合建設）が損失を先に吸収し、受注時に価格を決め直せる専門工事会社は損失が小さく後から採算化する。専門工事会社の利益率の先行指標は業種ではなく繰越の構成と局… |
+| V-ALL-E-001 | validations | mixed | ［記録訂正あり：下表］混合。①中核命題（長期の固定価格請負を抱える元請は投入物価上昇を吸収し、受注時に価格を決め直せる専門工事会社は遅れて採算化する）は、FY2019→2023に総合建設4社が−1.66〜−7.69pt、専門工事3社が−0.09〜+4.01ptと… |
+| K-TAKENAKA-ER-001 | counterexamples | revalidated | ［記録訂正あり：下表］竹中グループのScope1+2の前年比5%超の変化4年のうち、資産イベント・定義変更・調達属性の開示を伴うのは2025年（マーケット基準への切替が減少の約51%）と2023年（第三者検証開始、影響不明）のみで、2021年・2024年はグルー… |
+| K-KAJIMA-ER-001 | counterexamples | revalidated | ［記録訂正あり：下表］鹿島グループのScope1+2のFY2022の+14.7%は、資産イベント・算定定義変更・調達属性変更の開示を伴わず、単体の建設現場化石燃料+26%と同時に起きた（Scope1と現場燃料の対数変化r=0.996）。総合建設のScope1+2… |
+| V-ALL-E-003 | validations | contradicts | 反証的。単体比率は90.1・87.8・88.1・86.7・86.7%で、2021→2025年度の連結増加1,961.7千tのうち単体分は1,653.8千t（84.3%）であり、K-OBAYASHI-ER-002の数値を再現した（… |
+| V-KRV-E-009 | validations | contradicts | ［記録訂正あり：下表］真の反例。①再現：Scope1・Scope2（マーケット・ロケーション）・合計・基準年比、軽油・延べ床面積の系列は原典と一致した。2025年の合計102,485tがマーケット基準との和である点（C-TAKENAKA-ER-001、記録訂正C… |
+| V-KRV2-E-002 | validations | contradicts | 真の反例（機構は訂正が必要）。判定はcontradictsを維持するが、理由を改める。①予測1『年5%超のScope1+2変化の大半に資産・定義・調達属性の開示』は、竹中の4件（2021・2023・2024・2025年）で、効く開示があるの… |
+| V-KRV2-E-004 | validations | inconclusive | 未決（予測の対象期間のデータがない。在標本では結果が活動量代理の選び方で変わる）。①竹中・鹿島の5%超6件で、活動量項がScope1と同符号なのは(a) 3件（鹿島FY2022、竹中2024・2025）、(b) 3件（鹿島FY2022、竹中… |
+| V-KRV-E-012 | validations | contradicts | ［記録訂正あり：下表］真の反例。①再現：グループScope1+2の前年比+14.7%・−3.5%・+4.3%・−8.8%、単体の現場化石燃料59.7→75.2万MWh（+26%）は原典と一致した。2021・2022年度の※2はカテゴリ13のダブルカウント見直しで… |
+| V-KRV2-E-003 | validations | contradicts | 真の反例（FY2022の1年に限る。一般化は支持されない）。判定はcontradictsを維持し、理由を改める。①予測1は鹿島で2件中1件（FY2025の調達属性）で不成立。FY2022（+14.7%）に資産・定義・属性の開示がないことは原… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -489,5 +520,11 @@
 | 引用ID | 問題 | 訂正記録 |
 |---|---|---|
 | V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-001 | H-XE-02の判定で利益率比の定義が揃っておらず、競合する機構（V-SHIMIZU-ER-008／V-TAISEI-ER-003）を検討していなかった。同一定義の比0.54とFisher zで再判定（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-001 |
+| K-TAKENAKA-ER-001 | 「元請の自社排出には施工活動量の項が支配的」の施工活動量は現場燃料投入（施工量×燃料原単位）を指す。施工量（延べ床面積）との相関はr=0.44と弱く、2023年は逆方向（反例の核心である活動量項の存在は不変） | C-TAKENAKA-EF-007 |
+| K-KAJIMA-ER-001 | 「総合建設のScope1+2は施工の活動量が支配する」の根拠はScope1と現場燃料（構成要素どうし）の連動で、燃料と完成工事高・売上はFY2023〜FY2025で逆方向の年がある。欠ける項は現場燃料消費＝活動量×燃料原単位（AUD-EQU-KAJIMA-01） | C-KAJIMA-EF-002 |
+| V-KRV-E-009 | H-XE-03の再検証で現場燃料を活動量として扱った。排出の構成要素でない活動量（連結売上・単体建設事業売上）で再試験すると、4年とも原単位項が優勢である。反例K-TAKENAKA-ER-001は真の反例として残るが、欠けている項は活動量ではなく建設の現場燃料原単位（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-002 |
+| V-KRV-E-012 | H-XE-03の再検証で現場燃料を活動量として扱った。FY2024の論拠（Scope1が現場燃料と同方向）は撤回。反例K-KAJIMA-ER-001が真の反例として成り立つのはFY2022に限られ、FY2023〜FY2025はScope1と活動量が逆方向（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-003 |
 
 <!-- AUTO-SOURCES-END -->

@@ -59,7 +59,8 @@ def block(layer, cid):
         L.append(f'- 修正の独立再検証：{writer_of(f"audit/reviews/{rid}_recheck.md") or "（不明）"}／判定 **{verdict(r_p)}**／記録 `audit/reviews/{rid}_recheck.md`')
     f2_p = ROOT / f'audit/findings/{rid}_fixlog2.md'
     if f2_p.is_file():
-        L.append(f'- 後継版確認（W7S）の指摘への修正：{writer_of(f"audit/findings/{rid}_fixlog2.md") or "（不明）"}／修正記録 `audit/findings/{rid}_fixlog2.md`')
+        lab2 = '統合の再検証で見つかった指摘への第2次修正' if cid == 'ALL' else '後継版確認（W7S）の指摘への修正'
+        L.append(f'- {lab2}：{writer_of(f"audit/findings/{rid}_fixlog2.md") or "（不明）"}／修正記録 `audit/findings/{rid}_fixlog2.md`')
     r2_p = ROOT / f'audit/reviews/{rid}_recheck2.md'
     if r2_p.is_file():
         L.append(f'- その修正の独立再検証：{writer_of(f"audit/reviews/{rid}_recheck2.md") or "（不明）"}／判定 **{verdict(r2_p)}**／記録 `audit/reviews/{rid}_recheck2.md`')
@@ -94,7 +95,11 @@ def independent_k_results(kids):
               (str(v.get('provenance_task', '')).endswith('-W7K') or str(v.get('provenance_task', '')).startswith('ALL-'))]
         if not vs:
             continue
-        s = f'{k}：' + '・'.join(f'{v["id"]} {v.get("verdict")}' for v in vs)
+        corr = {}
+        for c in json.loads((ROOT / 'control/record_corrections.json').read_text(encoding='utf-8')):
+            for i in c.get('ids') or []:
+                corr[i] = c.get('correct_ids') or []
+        s = f'{k}：' + '・'.join(f'{v["id"]} {v.get("verdict")}' + (f'（訂正済→{"・".join(corr[v["id"]])}）' if v['id'] in corr else '') for v in vs)
         fl = flags.get(k)
         if fl is not None:
             s += ('（真の反例）' if fl.get('genuine') else '（真の反例とは認めず）') + ('' if fl.get('agrees_with_raiser') else '・発見者の判定と不一致')
@@ -131,7 +136,8 @@ def status_line(layer, cid):
     if r2_p.is_file():
         first = (f'／修正 {writer_of(f"audit/findings/{rid}_fixlog.md")}／再検証 {writer_of(f"audit/reviews/{rid}_recheck.md")}：{verdict(r_p)}'
                  if r_p.is_file() else '')
-        return (f'状態：W7修正版・独立再検証済み（{a}{first}／後継版確認の修正 {writer_of(f"audit/findings/{rid}_fixlog2.md") or "（不明）"}'
+        lab2 = '第2次修正' if cid == 'ALL' else '後継版確認の修正'
+        return (f'状態：W7修正版・独立再検証済み（{a}{first}／{lab2} {writer_of(f"audit/findings/{rid}_fixlog2.md") or "（不明）"}'
                 f'／再検証 {writer_of(f"audit/reviews/{rid}_recheck2.md") or "（不明）"}：{verdict(r2_p)}）・未解決の指摘は末尾「独立監査の状況」')
     if r_p.is_file():
         return (f'状態：W7修正版・独立再検証済み（{a}／修正 {writer_of(f"audit/findings/{rid}_fixlog.md") or "（不明）"}'

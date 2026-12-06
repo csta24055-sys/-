@@ -1,5 +1,5 @@
 # 清水建設｜総合企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 SHIMIZU-general-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-general-B6-W7：needs_fix／修正 SHIMIZU-general-W7FIX／再検証 AUDIT-general-R3-W7：pass_with_minor）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -542,11 +542,24 @@
   - FY2026上期の決算短信を追加した。
 - 再検証は未了である。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B6-W7／判定 **needs_fix**／記録 `audit/reviews/general_SHIMIZU.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor open 2・resolved 6
+- 修正：SHIMIZU-general-W7FIX／修正記録 `audit/findings/general_SHIMIZU_fixlog.md`
+- 修正の独立再検証：AUDIT-general-R3-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_SHIMIZU_recheck.md`
+- 未解決の指摘（2件）：AUD-GEN-SHIMIZU-R-01（minor）、AUD-GEN-SHIMIZU-R-02（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-GCN-G-008（revalidated）、K-GCN-G-014（revalidated）、K-XG-001（revalidated）、K-XG-007（revalidated）、K-KANEMATSU-GR-001（revalidated）、K-KAJIMA-GR-001（revalidated）、K-TAKASAGO-GR-002（revalidated）、K-SHIMIZU-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-KAJIMA-GR-001：V-KRV-G-006 mixed（真の反例）；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed；K-SHIMIZU-GR-001：V-KRV-G-007 contradicts（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 213 件、解決された資料 39 件（同一原典は duplicate_of を表示）。
+本文引用ID 222 件、解決された資料 39 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -667,5 +680,22 @@
 | X-XG-028 | transfers | partially_supported | 同符号だが弱い（r=−0.21）。遅れは手持ち工事の消化で長い。 |
 | X-XG-031 | transfers | partially_supported | 同時性は成立、制度変更点は不要。 |
 | K-XG-006 | counterexamples | revalidated | 受注産業でも、総合建設は成長投資を経過按分0.72〜0.98で実行している。低実行の反復は「受注産業」「上場設備工事」一般ではなく、投資の受け皿（不動産開発・再エネ）を持たない資産軽量企業の条件付きの現象である可能性がある（H-XG-03）… |
+| H-ALL-G-05 | hypotheses | registered | 建設サプライチェーンのコスト急騰期の採算圧縮の深さは、会社が属する層（元請か専門工事か）だけでなく、契約単位で固定価格の残余リスクを負う比率（発注者と直接結ぶ固定価格契約、スライド条項のない手持ち工事）で決まる。層の差は平均としては現れる（… |
+| V-ALL-G-011 | validations | mixed | 一部成立。新菱の粗利率は、連結が16.32%→15.67%（−0.65pt）、単体が18.05%→15.39%（−2.66pt）で、反例の数値を再現した。予測1の「専門工事層は−1pt以内」は、予測自身の窓（2年累計）で測ると形成局面でも安… |
+| H-ALL-G-02 | hypotheses | registered | 中期経営計画の成長投資の実行率は、計画（分母）と実績（分子）の定義を揃えれば、投資の受け皿（実物資産パイプライン）の有無で系統的には分かれない。企業間で異なるのは成長投資の構成である。総合建設は開発・工事機械などの有形資産、高砂は人的投資・… |
+| V-ALL-G-013 | validations | contradicts | ［記録訂正あり：下表］反例は成立し、仮説の比較の前提が崩れる。H-XG-03は、空調設備にCF基準の狭義の分子（0.29〜0.40）、総合建設に会社集計（清水0.98、大林は再エネ枠のみで0.72）を当てて比べていた。会社定義に揃えると、資産軽量の高砂は0.86… |
+| K-KAJIMA-GR-001 | counterexamples | revalidated | H-GCN-G-016の反証条件「企業固有の特命比率変化が企業固有の利益率変化を1〜2期先行（年次効果除去後r≥0.4）」を企業ごとに計算すると、鹿島の翌期相関はr=+0.69（n=12、FY2014除外で+0.54）で閾値を超える。他4社… |
+| K-TAKASAGO-GR-002 | counterexamples | revalidated | 資産パイプラインもM&A案件パイプラインも乏しい資産軽量の専門工事会社（高砂）が、会社定義では成長投資を3年で計画の64%（経過按分0.86）実行していた。実行を支えたのは人的投資210億円とBIM・T-Base・研究開発200億円で、M&… |
+| V-KRV-G-006 | validations | mixed | Kの数値は再現した（鹿島の翌期r=+0.70、n=12、FY2014除外で+0.55、順位相関+0.68）。この意味で真であり、反証条件を企業別に読めば閾値0.4を超える。ただし年集合を広げると+0.65（FY2014除外で+0.49）と閾… |
+| V-ALL-GF-006 | validations | mixed | 一部成立（V-ALL-G-013のcontradictsを訂正）。H-XG-03の元の比較がCF基準と会社集計の混在に依存していた点は確認される。しかし各社の会社定義の値（高砂0.86、兼松0.99、清水0.98、大林1.09）は、人的投資… |
+| V-KRV-G-007 | validations | contradicts | Kは真の反例である。原本で、FY2023に当社建設事業48,600→20,795（−57.2%）、当社投資開発事業38,141→27,581（−27.7%）を確認した。建設が−30%以上減少した年に投資開発も20%以上減少しており、反証条件… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-G-013 | 会社定義は揃っておらず値は暫定。contradicts→mixed（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-006 |
 
 <!-- AUTO-SOURCES-END -->

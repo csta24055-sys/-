@@ -1,5 +1,5 @@
 # 伊藤忠丸紅鉄鋼｜総合企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 MISI-general-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-general-B3-W7：needs_fix／修正 MISI-general-W7FIX／再検証 AUDIT-general-R2-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -583,11 +583,24 @@ B（親会社）：商権→F、人員→R・リスク管理、承認→投資�
   - AUD-GEN-MISI-03〜06（minor）：副社長の出身母体の手掛かりと確認手順の追記、販管費と単体人員の代理の限界、現況の増益要因の併記、法人番号の公的DB照合を行った。
 - W6Vの独立検証（shared/models/general_w6_validation.md）を反映した：H-MISI-GR-01はV-VAL-G-030 inconclusive。H-TRG-G-10の並行改訂はH-VAL-G-02に統合された（MISIは対象外）。本報告に還元された反例は無い。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B3-W7／判定 **needs_fix**／記録 `audit/reviews/general_MISI.md`
+- 指摘件数（重大度×状態）：major resolved 2、minor resolved 4
+- 修正：MISI-general-W7FIX／修正記録 `audit/findings/general_MISI_fixlog.md`
+- 修正の独立再検証：AUDIT-general-R2-W7／判定 **pass**／記録 `audit/reviews/general_MISI_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRS-G-002（revalidated）、K-TRS-G-003（revalidated）、K-TRS-G-004（revalidated）、K-TRS-G-005（revalidated）、K-KANEMATSU-GR-002（revalidated）、K-MISI-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-KANEMATSU-GR-002：V-ALL-G-001 contradicts；K-MISI-GR-001：V-KRV-G-004 contradicts（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 189 件、解決された資料 31 件（同一原典は duplicate_of を表示）。
+本文引用ID 193 件、解決された資料 31 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -662,5 +675,9 @@ B（親会社）：商権→F、人員→R・リスク管理、承認→投資�
 | K-TRS-G-005 | counterexamples | revalidated | 販管費の伸び（FY2022→2025 +28.8%）が単体人員の伸び（+14.6%）の約2倍で、同期間に期中平均円安+11.3%と海外買収が重なる。単体人材モデル・単体人員増を主因とするメカニズムへの反例（下方硬直そのものは支持）。 |
 | K-MISI-GR-001 | counterexamples | revalidated | FY2025は期中平均レートが前年比−1.2%の円高で大型の連結買収も無かったが、販管費は+3.4%と単体人員の年率+3.5%と同率程度で増え、会社は人件費増加を要因に挙げた。主因を為替・買収（連結固定費構造）に限定し単体人員要因を従とした… |
 | X-TRS-G-003 | transfers | testing | MISIは単一商品（鉄鋼）で区分は地域・用途（北米建材、エネルギー鋼管、国内加工）。事業別損益が非開示のため、親会社開示等の代理変数取得まで検定中。クラスタ仮説 H-TRS-G-08 として登録。 |
+| H-ALL-G-04 | hypotheses | registered | 専門・中堅商社（兼松・伊藤忠丸紅鉄鋼）では、2021〜2023年の価格・供給ショック後の運転資本の縮小と負債返済で生じた資本の余力は、連続的にではなく離散的に成長投資へ変換される。変換は大型取得の機会が生じた時点で一挙に起き（兼松は事業子会… |
+| K-KANEMATSU-GR-002 | counterexamples | revalidated | 兼松FY2026上期の投資的支出は営業CFの65.4%で、下期に約343億円の現金対価による取得を実行。『低レバレッジ化で放出された資金は成長投資に変換されない』というクラスタ仮説の兼松部分への反例候補（FY2026通期で確定）。 |
+| V-ALL-G-001 | validations | contradicts | 反例は成立する（暫定）。兼松のFY2026上期の投資的支出10,189百万円は営業CF15,587百万円の65.4%で、予測2（50%未満）は上期で既に外れている。下期の現金対価34,300百万円（IDAJ）を加えると、上期営業CFの2.8… |
+| V-KRV-G-004 | validations | contradicts | Kは真の反例である。原本で、FY2025の粗利230,579→227,802（−1.2%）、販管費140,859→145,713（+3.4%）、PLレート152.58→150.77（円高）、要因『人件費増加等』を確認した。予測2（円高期は販… |
 
 <!-- AUTO-SOURCES-END -->

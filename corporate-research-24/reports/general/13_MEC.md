@@ -1,5 +1,5 @@
 # 三菱地所｜総合企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 MEC-general-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-general-B4-W7：needs_fix／修正 MEC-general-W7FIX／再検証 AUDIT-general-R2-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -443,11 +443,23 @@ C_s（本体）─賃料改定 τ─→ 安定利益 ─→ 配当（累進）�
 - **記録訂正**：C-MEC-G-018（社長就任年）は訂正記録C-RED-G-006で読む。C-MEC-G-033（「設備全体の帳簿価額合計3,098,383百万円」）は土地の値の誤記で、C-MEC-GF-001で読む（shared/record_corrections.mdへの登録を統括に依頼）。
 - **独立監査**：W7で別担当（AUDIT-general-B4-W7）が実施し、判定はneeds_fix（critical 0／major 2／minor 5、audit/reviews/general_MEC.md）だった。指摘はAUD-GEN-MEC-01〜07である。本版（MEC-general-W7FIX）は7件すべてに対応した。主な修正は次の4点である。(1)COVID年度の住宅の例外を明記し、ショック年の順位の支持範囲を限定した。(2)海外調整の遅れを0〜3年とし、未検証であることを明示した。(3)支払利息の増加の交絡と、FY2001の1事例であることを付記した。(4)帳簿価額、レバレッジ上限、社長期の判断、人員比の記述を訂正した。対応表はaudit/findings/general_MEC_fixlog.mdにある。再検証は未実施である。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B4-W7／判定 **needs_fix**／記録 `audit/reviews/general_MEC.md`
+- 指摘件数（重大度×状態）：major resolved 2、minor resolved 5
+- 修正：MEC-general-W7FIX／修正記録 `audit/findings/general_MEC_fixlog.md`
+- 修正の独立再検証：AUDIT-general-R2-W7／判定 **pass**／記録 `audit/reviews/general_MEC_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-RED-G-001（revalidated）、K-RED-G-002（revalidated）、K-RED-G-004（revalidated）、K-XG-008（revalidated）、K-XG-009（revalidated）、K-TOBU_REAL_ESTATE-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 185 件、解決された資料 27 件（同一原典は duplicate_of を表示）。
+本文引用ID 193 件、解決された資料 27 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -537,6 +549,14 @@ C_s（本体）─賃料改定 τ─→ 安定利益 ─→ 配当（累進）�
 | X-XG-038 | transfers | refuted | 送配電のFY2021損失。 |
 | H-TRG-G-10 | hypotheses | registered | 総合商社5社では、提出会社（本体）人員は連結人員の変化とM&Aに対して非弾性（年次対数変化の弾性値<0.2）であり、本体人員の長期変化は連結規模ではなく各社固有の人事方針（採用・出向定義・再雇用）で決まる。 |
 | X-XG-039 | transfers | supported | 配分の仕組みが経歴より持続。 |
+| H-MARUBENI-GR-04 | hypotheses | registered | 総合商社5社の提出会社（本体）人員は、年次の対数変化（境界変更年を除く連続年の対の回帰）で連結人員に非弾性（傾き<0.2）であり、連結+10%以上の年でも本体は±3%以内にとどまる。長期差分の弾性は窓に含まれる人事方針の局面（採用拡大期・抑… |
+| V-VAL-G-003 | validations | supports | 年次OLS傾きは、全14対で−0.010、連結／Δ／≥10%の年を除く11対で−0.040、+10%以上の年だけを除く13対で−0.063であり、いずれも0.2未満だった。連結+10%以上の年の本体変化は、FY2018→FY2019（連結+… |
+| H-SOJITZ-GR-01 | hypotheses | registered | 総合商社5社の提出会社（本体）人員は連結人員の年次変化に非弾性である。検定量は「境界変更（グループ内合併・分社・人員定義の変更）の年を除く年次対数変化のOLS傾き（10年以上の窓）」に固定し、連結+10%以上の年（主にM&A）は別に判定する… |
+| V-VAL-G-004 | validations | supports | 年次OLS傾きは、全14対で−0.010、連結／Δ／≥10%の年を除く11対で−0.040、+10%以上の年だけを除く13対で−0.063であり、いずれも0.2未満だった。連結+10%以上の年の本体変化は、FY2018→FY2019（連結+… |
+| H-TOYOTA_TSUSHO-GR-02 | hypotheses | registered | 総合商社5社の提出会社人員は、グループ外からの取り込み（M&A・連結範囲の拡大）による連結人員の増加に対して非弾性である。判定は推定法を固定して行う：(a)連結が前年比+10%以上増えた年（境界変更年）の本体人員変化、(b)境界変更年を除い… |
+| V-VAL-G-002 | validations | supports | 年次OLS傾きは、全14対で−0.010、連結／Δ／≥10%の年を除く11対で−0.040、+10%以上の年だけを除く13対で−0.063であり、いずれも0.2未満だった。連結+10%以上の年の本体変化は、FY2018→FY2019（連結+… |
+| H-VAL-G-02 | hypotheses | registered | 総合商社5社の提出会社人員は、連結人員の年次変化に非弾性である（傾き<0.2）。推定法は次のように固定する。人員は有報の「提出会社の従業員数」（統合報告書の非財務指標は用いない）とする。10対以上の連続年の年次対数差のOLS傾きを用い、連結… |
+| V-XG-002 | validations | contradicts | 非弾性（<0.2）が成り立ったのはエクシオ（0.07、年次0.11）のみ。総合建設0.43〜0.74、空調設備0.56・0.58、関電工1.03（年次0.68）、三菱地所1.16、MISI（2022→2026年4月）約1.8。ただしM&A年… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 

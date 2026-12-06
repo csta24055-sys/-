@@ -1,5 +1,5 @@
 # 竹中工務店｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 TAKENAKA-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B5-W7：needs_fix／修正 TAKENAKA-equipment-W7FIX／再検証 AUDIT-equipment-R3-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 本報告は、株式会社竹中工務店を建築設備・環境工学の視点から研究した設備層の正式報告である。総合層の資料・報告は読んでいない。本文では、観測事実・考察・仮説・検証結果・限界・結論を見出しまたはラベルで分ける。数値と重要な主張には証拠ID（C-／M-／S-、関係するものはH-／V-／X-／K-／RUN-）を付けた。出典の所在（頁・節）は各IDの記録で解決できる。「未確認」は未確認のまま扱う。
 
@@ -501,11 +501,24 @@ WLCの算定条件（評価年数、電源係数、フロンの扱い、更新�
 
 独立監査：AUDIT-equipment-B5-W7（audit/reviews/equipment_TAKENAKA.md、判定needs_fix：major 1・minor 3）。指摘への対応は audit/findings/equipment_TAKENAKA_fixlog.md に記録した。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B5-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_TAKENAKA.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 3
+- 修正：TAKENAKA-equipment-W7FIX／修正記録 `audit/findings/equipment_TAKENAKA_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R3-W7／判定 **pass**／記録 `audit/reviews/equipment_TAKENAKA_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-GCN-E-002（revalidated）、K-GCN-E-004（revalidated）、K-GCN-E-012（revalidated）、K-TAKENAKA-ER-001（revalidated）、K-TAISEI-ER-001（revalidated）、K-KAJIMA-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-TAKENAKA-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-009 contradicts（訂正済→V-KRV2-E-002）・V-ALL-EF-002 mixed・V-KRV2-E-002 contradicts・V-KRV2-E-004 inconclusive（真の反例）；K-TAISEI-ER-001：V-ALL-E-005 contradicts；K-KAJIMA-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-012 contradicts（訂正済→V-KRV2-E-003）・V-ALL-EF-002 mixed・V-KRV2-E-003 contradicts・V-KRV2-E-004 inconclusive（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 229 件、解決された資料 51 件（同一原典は duplicate_of を表示）。
+本文引用ID 243 件、解決された資料 51 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -611,6 +624,20 @@ WLCの算定条件（評価年数、電源係数、フロンの扱い、更新�
 | X-GCN-E-005 | transfers | supported | TAKイーヴァックは約1.2%。設計・積算の周辺機能も子会社化（C-TAKENAKA-E-007）。 |
 | X-GCN-E-012 | transfers | supported | 遡及修正注記と2022年の目標再設定（2018年基準→2019年基準、範囲変更）。 |
 | X-GCN-E-023 | transfers | refuted | 竹中はScope3（カテゴリ11含む）目標を持つが研究開発費は横ばい。目標の存在は研究開発費増を説明しない。 |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| H-ALL-E-02 | hypotheses | registered | 【層横断・採算の分担 v2】投入物価の上昇局面では、長期の固定価格請負を抱える元請（総合建設）が損失を先に吸収し、受注時に価格を決め直せる専門工事会社は損失が小さく後から採算化する。専門工事会社の利益率の先行指標は業種ではなく繰越の構成と局… |
+| V-ALL-E-001 | validations | mixed | ［記録訂正あり：下表］混合。①中核命題（長期の固定価格請負を抱える元請は投入物価上昇を吸収し、受注時に価格を決め直せる専門工事会社は遅れて採算化する）は、FY2019→2023に総合建設4社が−1.66〜−7.69pt、専門工事3社が−0.09〜+4.01ptと… |
+| K-TAISEI-ER-001 | counterexamples | revalidated | 大成建設所属の学会講演論文で、顧客建物（公共研究施設FY2019の太陽光抜き実績/計画0.74、大規模生産施設の運用1〜3年目で3年目は計画比+11%）の複数年の計画対実績が公表されている。H-TAISEI-E-02の反証条件が成立し、… |
+| K-KAJIMA-ER-001 | counterexamples | revalidated | ［記録訂正あり：下表］鹿島グループのScope1+2のFY2022の+14.7%は、資産イベント・算定定義変更・調達属性変更の開示を伴わず、単体の建設現場化石燃料+26%と同時に起きた（Scope1と現場燃料の対数変化r=0.996）。総合建設のScope1+2… |
+| V-KRV-E-009 | validations | contradicts | ［記録訂正あり：下表］真の反例。①再現：Scope1・Scope2（マーケット・ロケーション）・合計・基準年比、軽油・延べ床面積の系列は原典と一致した。2025年の合計102,485tがマーケット基準との和である点（C-TAKENAKA-ER-001、記録訂正C… |
+| V-KRV2-E-002 | validations | contradicts | 真の反例（機構は訂正が必要）。判定はcontradictsを維持するが、理由を改める。①予測1『年5%超のScope1+2変化の大半に資産・定義・調達属性の開示』は、竹中の4件（2021・2023・2024・2025年）で、効く開示があるの… |
+| V-KRV2-E-004 | validations | inconclusive | 未決（予測の対象期間のデータがない。在標本では結果が活動量代理の選び方で変わる）。①竹中・鹿島の5%超6件で、活動量項がScope1と同符号なのは(a) 3件（鹿島FY2022、竹中2024・2025）、(b) 3件（鹿島FY2022、竹中… |
+| V-ALL-E-005 | validations | contradicts | 反証的。大成建設については、顧客の大規模生産施設の運用3年目の計画比+11%（太陽光を除く一次エネルギー）を含む複数年の計画対実績が学会経路で公表されており（C-TAISEI-ER-010）、反証条件「顧客建物を含む複数年の実測対設計」を満… |
+| V-KRV-E-012 | validations | contradicts | ［記録訂正あり：下表］真の反例。①再現：グループScope1+2の前年比+14.7%・−3.5%・+4.3%・−8.8%、単体の現場化石燃料59.7→75.2万MWh（+26%）は原典と一致した。2021・2022年度の※2はカテゴリ13のダブルカウント見直しで… |
+| V-KRV2-E-003 | validations | contradicts | 真の反例（FY2022の1年に限る。一般化は支持されない）。判定はcontradictsを維持し、理由を改める。①予測1は鹿島で2件中1件（FY2025の調達属性）で不成立。FY2022（+14.7%）に資産・定義・属性の開示がないことは原… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -622,5 +649,10 @@ WLCの算定条件（評価年数、電源係数、フロンの扱い、更新�
 | M-TAKENAKA-E-014 | 2025年のScope1+2合計102,485tはScope2マーケット基準との和（2019〜2024年はロケーション基準との和）。基準年比−31.4%は異なる算定基準の比較で、ロケーション基準でそろえると−17.9%（122,781t） | C-TAKENAKA-ER-001, C-TAKENAKA-ER-002 |
 | K-TAKENAKA-ER-001 | 「元請の自社排出には施工活動量の項が支配的」の施工活動量は現場燃料投入（施工量×燃料原単位）を指す。施工量（延べ床面積）との相関はr=0.44と弱く、2023年は逆方向（反例の核心である活動量項の存在は不変） | C-TAKENAKA-EF-007 |
 | V-TAKENAKA-ER-007 | 「元請の自社排出には施工活動量の項が支配的」の施工活動量は現場燃料投入（施工量×燃料原単位）を指す。施工量（延べ床面積）との相関はr=0.44と弱く、2023年は逆方向（反例の核心である活動量項の存在は不変） | C-TAKENAKA-EF-007 |
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-001 | H-XE-02の判定で利益率比の定義が揃っておらず、競合する機構（V-SHIMIZU-ER-008／V-TAISEI-ER-003）を検討していなかった。同一定義の比0.54とFisher zで再判定（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-001 |
+| K-KAJIMA-ER-001 | 「総合建設のScope1+2は施工の活動量が支配する」の根拠はScope1と現場燃料（構成要素どうし）の連動で、燃料と完成工事高・売上はFY2023〜FY2025で逆方向の年がある。欠ける項は現場燃料消費＝活動量×燃料原単位（AUD-EQU-KAJIMA-01） | C-KAJIMA-EF-002 |
+| V-KRV-E-009 | H-XE-03の再検証で現場燃料を活動量として扱った。排出の構成要素でない活動量（連結売上・単体建設事業売上）で再試験すると、4年とも原単位項が優勢である。反例K-TAKENAKA-ER-001は真の反例として残るが、欠けている項は活動量ではなく建設の現場燃料原単位（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-002 |
+| V-KRV-E-012 | H-XE-03の再検証で現場燃料を活動量として扱った。FY2024の論拠（Scope1が現場燃料と同方向）は撤回。反例K-KAJIMA-ER-001が真の反例として成り立つのはFY2022に限られ、FY2023〜FY2025はScope1と活動量が逆方向（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-003 |
 
 <!-- AUTO-SOURCES-END -->

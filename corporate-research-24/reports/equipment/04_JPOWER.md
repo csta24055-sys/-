@@ -1,5 +1,5 @@
 # 電源開発株式会社（J-POWER）｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 JPOWER-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B2-W7：needs_fix／修正 JPOWER-equipment-W7FIX／再検証 AUDIT-equipment-R1-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -418,11 +418,24 @@ reports/equipment/04_JPOWER.md の本文は、下表の仮説が他社の報告�
 - 監査所見（知見3の見出しの水準）にもあわせて対応し、「通読範囲で確認できない」水準に改めた。
 - 本修正版は再検証待ちである。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B2-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_JPOWER.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 3
+- 修正：JPOWER-equipment-W7FIX／修正記録 `audit/findings/equipment_JPOWER_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R1-W7／判定 **pass**／記録 `audit/reviews/equipment_JPOWER_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-PWR-E-008（revalidated）、K-XE-002（revalidated）、K-JPOWER-ER-001（revalidated）、K-JPOWER-ER-002（revalidated）、K-CHUBU-ER-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-JPOWER-ER-001：V-ALL-E-006 mixed（訂正済→V-ALL-EF-003）・V-KRV-E-001 mixed・V-ALL-EF-003 mixed（真の反例）；K-JPOWER-ER-002：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-002 mixed（真の反例）；K-CHUBU-ER-002：V-KRV-E-005 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 162 件、解決された資料 34 件（同一原典は duplicate_of を表示）。
+本文引用ID 175 件、解決された資料 35 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -459,6 +472,7 @@ reports/equipment/04_JPOWER.md の本文は、下表の仮説が他社の報告�
 | S-JPOWER-E-013 | J-POWER エンジニアリングテクノロジー | 電源開発株式会社 |  | https://www.jpower.co.jp/bs/tec10000.html | full |  |
 | S-JPOWER-E-011 | J-POWER 新卒採用 人財育成（CDP・研修制度） | 電源開発株式会社 |  | https://www.jpower.co.jp/recruit/new/environment/development/ | partial |  |
 | S-VAL-E-006 | J-STAGE WebAPI（service=3）照会表 VAL-E：所属＝電力7社・JERA・日本原子力発電・ガス7社・電力系通信子会社・電気工事会社14社・デベロッパー10社 × 本文語（空調・蓄熱・需給調整・デマンドレスポンス・負荷平準化・データセンター・冷却・ガス化・ダム・ボイラ）× 発行年 | 科学技術振興機構（J-STAGE） | 2026-12-07（照会時点の索引） | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=<所属>&text=<語>&pubyearfrom=<年>&pubyearto=<年>&count=1 | full |  |
+| S-MEC-ER-004 | 大手町ビル外装改修における窓熱性能の向上検証（空気調和・衛生工学会大会 2020） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.5/0/2020.5_121/_article/-char/ja/ | full |  |
 | S-PWR-E-001 | J-STAGE 検索API（service=3）所属機関=東京電力／関西電力／中部電力／電源開発、全文語=空調／全件 の検索結果集合 | 科学技術振興機構 J-STAGE |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=<社名>&text=空調 | metadata_only |  |
 
 | 研究記録ID | 種別 | 状態・判定 | 要旨 |
@@ -502,5 +516,26 @@ reports/equipment/04_JPOWER.md の本文は、下表の仮説が他社の報告�
 | H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
 | V-JPOWER-ER-004 | validations | mixed | 部分的に支持、部分的に不適合。①定義変更項：FY2025のScope2は揚水動力の全量計上で14→107万tとなり、定義変更が同年度に開示されている（C-JPOWER-E-019）点は予測1と整合。②運用効率項は小さい：石炭1t当たりCO2… |
 | K-JPOWER-ER-002 | counterexamples | revalidated | 発電事業者の国内Scope1のFY2024 +6.4%は石炭使用+5.6%・発電+4.2%の活動量（稼働）が主項で、分解式『資産イベント＋定義変更＋調達属性＋運用効率』のいずれにも当たらない。またFY2025はScope1 -5.7%（海外… |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| K-TEPCO-ER-002 | counterexamples | revalidated | 東京電力グループ内で、DCを運用する持分法会社アット東京の名義の文献は0件、設計会社の東電設計は全187件中空調2件。役割『運転者』『設計者』は対象分野（建築設備か否か）と運転の内製・委託を限定しないと名義の所在を予測できない。 |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| K-CHUBU-ER-002 | counterexamples | revalidated | 中部電力は2019年4月に既存火力をJERAへ承継した直後のFY2019に、設備投資の送配電（電力ネットワーク）比率が48.8%（消去前47.5%）で、『JERA移管済は50%以上』を下回った。60%台への上昇は送配電投資額の増加（FY20… |
+| V-KRV-E-001 | validations | mixed | 真の反例（弱）。①原主張の再現：電源開発の所属件数1,140件、本文語=空調15件、ダム286件は再照会で一致した（C-KRV-E-006）。②発見元が使っていない電力本体3社でも、技術者・運転者型の本体の空調比率は東北4.5%、北海道8.… |
+| V-ALL-EF-003 | validations | mixed | 混合（V-ALL-E-006の件数と方式数を訂正）。①H-XE-01の検証23件のうち20件（W7時点の20件すべて）は当該社の設備層W5担当による自社への当てはめで、V-ALL-E-006の「20件中18件」は誤り。当該社以外の検証は3件… |
+| V-KRV-E-002 | validations | mixed | 真の反例（ただし予測1への直接の反証ではない）。①数値の再現：Scope1 4,439・4,594・4,332万t（国内3,368・3,584・3,578、海外1,027・978・726）、Scope2ロケーション14・14・107（マーケ… |
+| V-KRV-E-005 | validations | mixed | 2件とも真の反例。①再現：中部電力FY2019のネットワーク比率は48.8%（消去前47.5%）、東京電力FY2020のパワーグリッド比率は46.45%で、原典と一致した。②発見元が使っていない年度でも、東京電力はFY2021 54.4%、… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
 
 <!-- AUTO-SOURCES-END -->

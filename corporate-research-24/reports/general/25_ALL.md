@@ -1,5 +1,5 @@
 # 24社横断統合｜第一層：総合企業構造研究
-状態：W7修正版（後継版確認の指摘対応・再検証待ち）・修正 ALL-general-W7FIX2・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-ALL-general-W7：needs_fix／修正 ALL-general-W7FIX／再検証 AUDIT-ALL-general-R-W7：pass_with_minor／第2次修正 ALL-general-W7FIX2／再検証 AUDIT-general-RS-W7：pass_with_minor）・未解決の指摘は末尾「独立監査の状況」
 
 ## 研究範囲と方法
 
@@ -639,11 +639,26 @@ FY2025には、資本について次の事象があった。
 - **再検証（R-W7）**：AUDIT-ALL-general-R-W7（opus/xhigh、2026-12-06）が修正版を再検証し、16件すべてをconfirmedとした（判定pass_with_minor。記録はaudit/reviews/general_ALL_recheck.md）。同時に起票したminor 6件（AUD-ALL-GEN-R-01〜06）に、第2修正版ALL-general-W7FIX2（opus/high、2026-12-06）が対応した。対応の内容はaudit/findings/general_ALL_fixlog2.mdに記す。第2修正版の修正も、修正者以外の担当の再確認を待つ。
 - **独立性**：旧版の作成者（ALL-general-W7）も本修正版も、H-ALL-G-01〜H-ALL-G-06を検証していない。本修正版の検証記録は、すべて旧版の検証記録の訂正である。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-ALL-general-W7／判定 **needs_fix**／記録 `audit/reviews/general_ALL.md`
+- 指摘件数（重大度×状態）：major resolved 6、minor open 1・resolved 16
+- 修正：ALL-general-W7FIX／修正記録 `audit/findings/general_ALL_fixlog.md`
+- 修正の独立再検証：AUDIT-ALL-general-R-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_ALL_recheck.md`
+- 統合の再検証で見つかった指摘への第2次修正：ALL-general-W7FIX2／修正記録 `audit/findings/general_ALL_fixlog2.md`
+- その修正の独立再検証：AUDIT-general-RS-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_ALL_recheck2.md`
+- 未解決の指摘（1件）：AUD-GEN-ALL-RS-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-KANEMATSU-GR-001（revalidated）、K-TOYOTA_TSUSHO-GR-01（revalidated）、K-KEPCO-GR-001（revalidated）、K-SANKI-GR-001（revalidated）、K-TAKASAGO-GR-001（revalidated）、K-TAKASAGO-GR-002（revalidated）、K-EXEO-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-TOYOTA_TSUSHO-GR-01：V-ALL-G-003 mixed（訂正済→V-ALL-GF-001）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-001 mixed・V-ALL-GF-002 inconclusive；K-KEPCO-GR-001：V-ALL-G-002 contradicts（訂正済→V-ALL-GF-003）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-002 inconclusive・V-ALL-GF-003 contradicts；K-SANKI-GR-001：V-ALL-G-010 mixed（訂正済→V-ALL-GF-005）・V-ALL-GF-005 mixed（訂正済→V-ALL-GF2-001）・V-ALL-GF2-001 mixed；K-TAKASAGO-GR-001：V-ALL-G-012 mixed；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed；K-EXEO-GR-001：V-KRV-G-008 contradicts（真の反例）・発見者の判定と不一致。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 265 件、解決された資料 124 件（同一原典は duplicate_of を表示）。
+本文引用ID 268 件、解決された資料 124 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -835,7 +850,7 @@ FY2025には、資本について次の事象があった。
 | V-ALL-GF-007 | validations | inconclusive | 判定不能（標本内）。丸紅FY2016・双日2004〜2005年3月期・住友商事FY2007とFY2015は、統合仮説の4経路のいずれかに当てはまるが、いずれも統合仮説の形成に使われたデータで、独立の検定ではない。H-VAL-G-01を支持す… |
 | K-SANKI-GR-001 | counterexamples | revalidated | 三機はFY2021（期首受注残/売上0.73）とFY2022（0.79）に過去平均（FY2011–FY2024で0.69）を上回る受注残を持ち、売上/人は2年連続で低下した（74.6→74.1→72.7百万円）。施工体制の制約はFY2022… |
 | V-ALL-G-010 | validations | mixed | ［記録訂正あり：下表］一部成立。粘着性の部分は支持される。三機の売上減少年FY2022の人員は、連結+0.8%、提出会社−1.1%で、3%以上の削減はない。高砂の売上減少年（FY2014・FY2019・FY2020）にも削減はない。施工能力の制約の部分は支持され… |
-| V-ALL-GF-005 | validations | mixed | 一部成立（判定は不変、理由を訂正）。粘着性の部分は支持される（売上減少年FY2022に連結+0.8%）。施工能力の制約の部分は、V-ALL-G-010の『支持されない』ではなく混在である。期首受注残/売上が過去平均0.69を上回る年のうち、… |
+| V-ALL-GF-005 | validations | mixed | ［記録訂正あり：下表］一部成立（判定は不変、理由を訂正）。粘着性の部分は支持される（売上減少年FY2022に連結+0.8%）。施工能力の制約の部分は、V-ALL-G-010の『支持されない』ではなく混在である。期首受注残/売上が過去平均0.69を上回る年のうち、… |
 | K-SHINRYO-GR-001 | counterexamples | revalidated | 専門工事層の新菱は、建築コスト急騰期（整列デフレーター FY2020→FY2022 +9.7%）に単体粗利率が18.1→15.4%（−2.7pt）と、総合建設並みの採算圧縮を負担した（連結では−0.7pt）。『専門工事層は急騰期に圧縮を負担… |
 | V-ALL-G-011 | validations | mixed | 一部成立。新菱の粗利率は、連結が16.32%→15.67%（−0.65pt）、単体が18.05%→15.39%（−2.66pt）で、反例の数値を再現した。予測1の「専門工事層は−1pt以内」は、予測自身の窓（2年累計）で測ると形成局面でも安… |
 | K-TAKASAGO-GR-001 | counterexamples | revalidated | 高砂の中計2026成長投資枠900億円は人的投資・BIM/T-Base/研究開発・CN事業投資・M&Aを含む会社定義で、FY2023〜2025の会社集計は580億円（64%、経過按分0.86）。CF基準の狭義集計（28%）で導いた「実行率約… |
@@ -849,6 +864,9 @@ FY2025には、資本について次の事象があった。
 | H-ALL-G-02 | hypotheses | registered | 中期経営計画の成長投資の実行率は、計画（分母）と実績（分子）の定義を揃えれば、投資の受け皿（実物資産パイプライン）の有無で系統的には分かれない。企業間で異なるのは成長投資の構成である。総合建設は開発・工事機械などの有形資産、高砂は人的投資・… |
 | V-SOJITZ-GR-006 | validations | contradicts | ［記録訂正あり：下表］税引前△381億円のうち実態△202億円、明示的一過性△111億円、持分法△101億円（内訳未確認）。持分法の全額を一過性とみなしても212億円で実態と同程度にとどまり、明示項目では実態主導。総合商社でも大幅減益年が一過性主導とならない例で… |
 | V-SOJITZ-GF-001 | validations | inconclusive | 明示項目の範囲では実態の悪化（△202億円）が一過性の悪化（△111億円）を上回り、旧判定と同じである。しかし持分法△101億円のうち92億円以上（約9割）が投資先段階の一過性なら一過性主導に逆転する。投資者段階の持分法投資の減損は当期ゼロ… |
+| K-KANEMATSU-GR-001 | counterexamples | revalidated | 資産軽量の専門商社である兼松で、中計期間2.5年時点の経過按分実行率は0.55だったが、2026年10月に事業子会社がIDAJ等を取得原価約395億円で取得し、3年累計の投資的支出は配分計画約930億円の約82%（DX＋強み分野約600億円… |
+| K-EXEO-GR-001 | counterexamples | revalidated | 電気通信工事の上場大手EXEOは、建築コスト急騰期のFY2022に営業利益率が7.12%→5.19%（▲1.94pt）と同年で低下し、会社は要因に資材価格の高騰と不採算案件を挙げた。『専門工事層は逼迫期に約2年で価格を改定し同期間に採算を落… |
+| V-KRV-G-008 | validations | contradicts | Kは真の反例であり、発見者の記述より強い。FY2022の連結営業利益率▲1.94ptのうち▲1.77ptはセグメント内の採算悪化で、低採算事業（Procurri等）の構成増による分は▲0.17ptにとどまる。キャリア投資抑制が効く通信キャリ… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -860,7 +878,9 @@ FY2025には、資本について次の事象があった。
 | C-TOYOTA_TSUSHO-GR-006 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 |
 | V-ALL-G-003 | 豊田通商のOCI約3,343億円は少数株主分を含む値（C-TOYOTA_TSUSHO-GF-001）。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-001 |
 | C-ALL-G-002 | 鹿島FY2022の要因を『未確認』（実際は総資産+18.5%の分母膨張）、大成の低下を『自発的』とした（分母膨張と自己株式取得の混在）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-002, C-ALL-GF-003 |
+| C-ALL-GF-005 | 三機FY2024の期首受注残/売上を「台帳になし」とした（正本RUN-SANKI-GR-01に0.79）。受注残の厚い年はFY2021〜FY2025の5年で、量と価格がともに上がったのは2年（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-001 |
 | C-KANDENKO-G-015 | 東電向け売上比率低下の解釈：FY2021以降の収益認識基準（東電PG支給材の純額表示）による会計要因約5.2ptを含む | C-KANDENKO-GR-006 |
+| C-ALL-GF-007 | 三機の女性管理職比率M-SANKI-G-077を年度の規則で落としていた。女性管理職比率×本体人員シェアは−0.71（n=20）、HVC中央値2.9（2社）（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-003 |
 | V-ALL-G-002 | 補足『回復時間を決めるのは比』は判別力のない比較による。判定contradictsは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-003 |
 | K-TOYOTA_TSUSHO-GR-01 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 |
 | V-ALL-G-004 | 「作成者外で7件中7件」は集合が違い、予測1の比は判別力が低く、予測2は交絡。mixed→inconclusive（標本内）（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-002 |
@@ -869,10 +889,12 @@ FY2025には、資本について次の事象があった。
 | V-ALL-G-006 | 不等式の向きが逆（持分法を全額一過性とすると一過性が実態を上回る）。mixed→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-004 |
 | V-ALL-G-014 | 標本内の整合確認をsupportsとした。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-007 |
 | V-ALL-G-010 | 三機FY2023・FY2024の欠落。受注残の厚い局面の売上/人は混在。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-005 |
+| V-ALL-GF-005 | 予測2の成立を「3局面中1つ」としたが、正しくは5年中2年（FY2023・FY2024）。判定mixedは不変（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | V-ALL-GF2-001 |
 | V-ALL-G-013 | 会社定義は揃っておらず値は暫定。contradicts→mixed（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-006 |
 | C-ALL-G-001 | 推論を観測事実として扱い、事例の集合と判別力を誤った（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-001 |
 | C-ALL-G-003 | 『定義を揃えると』は誤り（会社定義は不揃いで値は暫定）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-004 |
 | C-ALL-G-004 | 三機FY2023・FY2024を使わず『売上/人は上がらず』とした（FY2023 +14.9%、FY2024 +14.3%）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-005 |
+| C-ALL-GF-008 | 「支持指数の変化は最大約0.13」は出力で裏付けがない（最大約0.10）。訂正記録の二重計上を防ぐ規則をRUN-ALL-GF2-03に実装（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-002 |
 | V-SOJITZ-GR-006 | FY2020の「実態主導」判定は条件付き：持分法△101億円のうち92億円以上が一過性なら判定は逆転する。反例K-SOJITZ-GR-01は確定扱いしない（AUD-GEN-SOJITZ-01） | V-SOJITZ-GF-001 |
 | M-CHUBU-G-038 | 配当性向61.1%は提出会社（単体）の値で、scope『連結』は誤り（連結配当性向23.2%） | （本一覧で訂正） |
 | C-MEC-G-018 | 社長就任年が誤り（正しくは2011年） | C-RED-G-006 |

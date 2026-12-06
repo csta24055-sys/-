@@ -1,5 +1,5 @@
 # 住友商事株式会社｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 SUMITOMO_CORP-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B1-W7：needs_fix／修正 SUMITOMO_CORP-equipment-W7FIX／再検証 AUDIT-equipment-R1-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -398,11 +398,24 @@ T：機器メーカー・設備商社 ──取引──> 本体（技術の書�
 
 独立監査：AUDIT-equipment-B1-W7（audit/reviews/equipment_SUMITOMO_CORP.md）の判定は needs_fix で、指摘はmajor 1件（AUD-EQU-SUMITOMO_CORP-01）とminor 3件（AUD-EQU-SUMITOMO_CORP-02〜04）だった。本版（W7FIX）は4件すべてに対応した。対応の内容は audit/findings/equipment_SUMITOMO_CORP_fixlog.md に記録した。再検証待ち。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B1-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_SUMITOMO_CORP.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 3
+- 修正：SUMITOMO_CORP-equipment-W7FIX／修正記録 `audit/findings/equipment_SUMITOMO_CORP_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R1-W7／判定 **pass**／記録 `audit/reviews/equipment_SUMITOMO_CORP_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-E-007（revalidated）、K-XE-010（revalidated）、K-JPOWER-ER-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-JPOWER-ER-002：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-002 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 175 件、解決された資料 26 件（同一原典は duplicate_of を表示）。
+本文引用ID 190 件、解決された資料 26 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -483,6 +496,21 @@ T：機器メーカー・設備商社 ──取引──> 本体（技術の書�
 | V-SUMITOMO_CORP-ER-004 | validations | supports | 本体（資本保有体）の空調関連書誌は誤一致2件を除くと0件。設備の運用・熱供給を担う会社には書誌がある（住商ビルマネージメント2013年1件のエネルギーマネジメント実践、北海道地域暖房1990〜91年3件の廃熱利用・温熱生理）。取引先の東テク… |
 | V-SUMITOMO_CORP-ER-005 | validations | supports | 予測1：±5%超の3回のうち2回（2023・2024年度）に定義変更・資産イベントが同年度開示、2022年度は未分類で、『大半』（3分の2）は成立。主命題：2025年度にデータセンター利用者が管理権原を持つ機器の電力（DC冷却・空調を含む建… |
 | K-OBAYASHI-ER-001 | counterexamples | revalidated | 大林組連結のScope1+2は2021→2022年度に−22.6%（83.7千t減）で、再エネ調達（Scope2）の寄与は38.1千tにとどまり、過半はScope1（建設現場の軽油使用量−9%）の減少であった。総合建設の自社排出は施工量（活… |
+| H-KANEMATSU-ER-002 | hypotheses | registered | 【クラスタ・適用範囲限定】連結に大型燃焼資産（発電所・資源権益等）を持たない商社では、自社Scope1+2は取扱物のScope3（カテゴリー1を算定する場合）の1%未満で、本社の空調熱源はビル所有者側（テナントとして購入電力またはScope… |
+| V-VAL-E-015 | validations | inconclusive | FY2024 0.66%（26,928/4,109,773t）・FY2025 0.44%で1%未満。予測3の他商社（MISI約0.105%）も2%未満だが、MISIは本仮説のcompany_idsに含まれ、作成者使用の可能性が高い。予測1・… |
+| H-MISI-ER-03 | hypotheses | registered | 【適用範囲限定】連結に大型燃焼資産（発電所・製鉄・化学プラント等）を持たない鉄鋼・専門商社である伊藤忠丸紅鉄鋼では、自社Scope1+2は取扱物のScope3の1%未満で、本社の空調熱源はビル所有者側（テナント）にあり、設備・環境工学上の主… |
+| V-VAL-E-003 | validations | inconclusive | FY2025はScope1+2 58,565tに対しScope3カテゴリ計約5,568万tで約0.105%（1%未満、作成者使用データと同一期間のため検定ではなく整合確認）。予測1・3は今後の年度、予測2は本社の賃借継続で、窓は未到来。 |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| V-ALL-EF-003 | validations | mixed | 混合（V-ALL-E-006の件数と方式数を訂正）。①H-XE-01の検証23件のうち20件（W7時点の20件すべて）は当該社の設備層W5担当による自社への当てはめで、V-ALL-E-006の「20件中18件」は誤り。当該社以外の検証は3件… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| V-KRV-E-009 | validations | contradicts | ［記録訂正あり：下表］真の反例。①再現：Scope1・Scope2（マーケット・ロケーション）・合計・基準年比、軽油・延べ床面積の系列は原典と一致した。2025年の合計102,485tがマーケット基準との和である点（C-TAKENAKA-ER-001、記録訂正C… |
+| V-KRV-E-012 | validations | contradicts | ［記録訂正あり：下表］真の反例。①再現：グループScope1+2の前年比+14.7%・−3.5%・+4.3%・−8.8%、単体の現場化石燃料59.7→75.2万MWh（+26%）は原典と一致した。2021・2022年度の※2はカテゴリ13のダブルカウント見直しで… |
+| K-JPOWER-ER-002 | counterexamples | revalidated | 発電事業者の国内Scope1のFY2024 +6.4%は石炭使用+5.6%・発電+4.2%の活動量（稼働）が主項で、分解式『資産イベント＋定義変更＋調達属性＋運用効率』のいずれにも当たらない。またFY2025はScope1 -5.7%（海外… |
+| V-KRV-E-002 | validations | mixed | 真の反例（ただし予測1への直接の反証ではない）。①数値の再現：Scope1 4,439・4,594・4,332万t（国内3,368・3,584・3,578、海外1,027・978・726）、Scope2ロケーション14・14・107（マーケ… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -491,5 +519,9 @@ T：機器メーカー・設備商社 ──取引──> 本体（技術の書�
 | 引用ID | 問題 | 訂正記録 |
 |---|---|---|
 | M-SUMITOMO_CORP-E-013 | 38Mtは Scope3 全体ではなくカテゴリ13+15の目標基準値 | C-TRG-E-017 |
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
+| V-KRV-E-009 | H-XE-03の再検証で現場燃料を活動量として扱った。排出の構成要素でない活動量（連結売上・単体建設事業売上）で再試験すると、4年とも原単位項が優勢である。反例K-TAKENAKA-ER-001は真の反例として残るが、欠けている項は活動量ではなく建設の現場燃料原単位（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-002 |
+| V-KRV-E-012 | H-XE-03の再検証で現場燃料を活動量として扱った。FY2024の論拠（Scope1が現場燃料と同方向）は撤回。反例K-KAJIMA-ER-001が真の反例として成り立つのはFY2022に限られ、FY2023〜FY2025はScope1と活動量が逆方向（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-003 |
 
 <!-- AUTO-SOURCES-END -->

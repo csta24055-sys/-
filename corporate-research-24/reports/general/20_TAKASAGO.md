@@ -1,5 +1,5 @@
 # 高砂熱学工業｜総合企業構造研究
-状態：W5草稿（独立監査前）・作成 TAKASAGO-general-W5・2026-12-06
+状態：独立監査済み（監査 AUDIT-general-B6-W7：pass_with_minor；修正担当は起動せず）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -414,13 +414,22 @@
   - 会社定義の成長投資は、内訳の算定方法が未開示。有報の「３年間で900億円超」と「2023‒2026年度で900億円以上」の表記揺れも未解消（R-TAKASAGO-GR-003）。
   - 株価は二次データ。
   - 同業比較は単体と連結が混在。
-- 独立監査：W7で別担当が実施（結果は追記）
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B6-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_TAKASAGO.md`
+- 指摘件数（重大度×状態）：minor open 4
+- 未解決の指摘（4件）：AUD-GEN-TAKASAGO-01（minor）、AUD-GEN-TAKASAGO-02（minor）、AUD-GEN-TAKASAGO-03（minor）、AUD-GEN-TAKASAGO-04（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-HVC-G-001（revalidated）、K-HVC-G-002（revalidated）、K-HVC-G-003（revalidated）、K-HVC-G-004（revalidated）、K-XG-002（revalidated）、K-XG-006（revalidated）、K-XG-010（revalidated）、K-KANEMATSU-GR-001（revalidated）、K-SHINRYO-GR-001（revalidated）、K-SANKI-GR-001（revalidated）、K-TAKASAGO-GR-001（revalidated）、K-TAKASAGO-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-SHINRYO-GR-001：V-ALL-G-011 mixed；K-SANKI-GR-001：V-ALL-G-010 mixed（訂正済→V-ALL-GF-005）・V-ALL-GF-005 mixed（訂正済→V-ALL-GF2-001）・V-ALL-GF2-001 mixed；K-TAKASAGO-GR-001：V-ALL-G-012 mixed；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
 
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 160 件、解決された資料 34 件（同一原典は duplicate_of を表示）。
+本文引用ID 179 件、解決された資料 45 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -458,6 +467,17 @@
 | S-HVC-G-010 | 三機工業 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕(連結) | 三機工業株式会社（TDnet） | 2026-11-13 | https://www.release.tdnet.info/inbs/140120261112577106.pdf | full |  |
 | S-SHINRYO-G-005 | 2025年9月期（第70期）連結貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_70_consolidated.pdf | full | S-SHINRYO-E-007 |
 | S-TAKASAGO-G-005 | 高砂熱学工業 有価証券報告書 第142期 | 高砂熱学工業株式会社（EDINET提出） | 2022-06-21 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OAYB.pdf | partial |  |
+| S-SHINRYO-G-010 | 2020年9月期（第65期）連結貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_65_consolidated.pdf | full | S-SHINRYO-E-010 |
+| S-SHINRYO-G-008 | 2022年9月期（第67期）連結貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_67_consolidated.pdf | full |  |
+| S-SHINRYO-G-013 | 2020年9月期（第65期）単体貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_65.pdf | full |  |
+| S-SHINRYO-GR-002 | 2022年9月期（第67期）単体貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_67.pdf | full | S-HVC-E-036 |
+| S-EXEO-G2-004 | 株式会社協和エクシオ 有価証券報告書 第67期（2020年4月〜2021年3月） | 株式会社協和エクシオ | 2021 | https://www.exeo.co.jp/wp-content/uploads/2021/06/yuuhou202103-1.pdf | partial |  |
+| S-EIC-G-020 | エクシオグループ株式会社 有価証券報告書 第69期（2022年4月〜2023年3月） | エクシオグループ株式会社（旧 協和エクシオ） | 2023-06 | https://www.exeo.co.jp/wp-content/uploads/2023/06/yuuhou202303.pdf | partial |  |
+| S-EXEO-G-001 | エクシオグループ 有価証券報告書 第72期（2025年4月〜2026年3月） | エクシオグループ株式会社 | 2026-06-24 | https://www.exeo.co.jp/wp-content/uploads/2026/06/yuuhou202603.pdf | partial |  |
+| S-KANDENKO-G-005 | 株式会社関電工 有価証券報告書 第107期（2020年4月〜2021年3月） | 株式会社関電工（EDINET提出） | 2021-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJ2W.pdf | partial | S-KANDENKO-E-006 |
+| S-EIC-G-013 | 株式会社関電工 有価証券報告書 第106期（2019年4月〜2020年3月） | 株式会社関電工 | 2020-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IWCB.pdf | partial | S-KANDENKO-E-005 |
+| S-EIC-G-015 | 株式会社関電工 有価証券報告書 第109期（2022年4月〜2023年3月） | 株式会社関電工 | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QZP5.pdf | partial | S-KANDENKO-E-002 |
+| S-EIC-G-021 | エクシオグループ株式会社 有価証券報告書 第70期（2023年4月〜2024年3月） | エクシオグループ株式会社（旧 協和エクシオ） | 2024-06 | https://www.exeo.co.jp/wp-content/uploads/2024/06/yuuhou202403.pdf | partial |  |
 
 | 研究記録ID | 種別 | 状態・判定 | 要旨 |
 |---|---|---|---|
@@ -508,6 +528,33 @@
 | K-TAKASAGO-GR-002 | counterexamples | revalidated | 資産パイプラインもM&A案件パイプラインも乏しい資産軽量の専門工事会社（高砂）が、会社定義では成長投資を3年で計画の64%（経過按分0.86）実行していた。実行を支えたのは人的投資210億円とBIM・T-Base・研究開発200億円で、M&… |
 | K-XG-010 | counterexamples | revalidated | エクシオは単体売上−5.1%の年に単体人員を−8.2%（4,194→3,851人）減らした（理由未開示）。グループ内の配置換え・分社があれば本体人員は粘着的でなくなり、反証条件「売上減少年に人員を3%以上削減」が境界変更で満たされうる。人員… |
 | X-HVC-G-002 | transfers | testing | 新菱FY2026（2026年9月期）決算が未公表。非上場で中間開示がなく、受注残も未開示のため条件部分（受注残高水準）は検証できない可能性。 |
+| H-ALL-G-06 | hypotheses | registered | 空調設備工事会社の従業員は、需要と無関係に年1〜3%で積み上がる粘着的なストックであり、売上減少年にも削減されない。受注残が厚く施工能力が制約となる局面の調整は、1人当たりの施工量（売上/人）ではなく価格（利益率）で起きる。高砂はFY202… |
+| V-ALL-G-010 | validations | mixed | ［記録訂正あり：下表］一部成立。粘着性の部分は支持される。三機の売上減少年FY2022の人員は、連結+0.8%、提出会社−1.1%で、3%以上の削減はない。高砂の売上減少年（FY2014・FY2019・FY2020）にも削減はない。施工能力の制約の部分は支持され… |
+| K-SANKI-GR-001 | counterexamples | revalidated | 三機はFY2021（期首受注残/売上0.73）とFY2022（0.79）に過去平均（FY2011–FY2024で0.69）を上回る受注残を持ち、売上/人は2年連続で低下した（74.6→74.1→72.7百万円）。施工体制の制約はFY2022… |
+| H-SHINRYO-GR-01 | hypotheses | registered | 2023年以降の空調設備工事会社の粗利率上昇は、建設業全体ではなく専門工事層（空調・電気設備工事の大手）に共通する局面による。コスト急騰期に元請（総合建設）が固定価格の手持ち工事で採算圧縮を負担し、施工能力が逼迫する専門工事層が約2年遅れで… |
+| V-VAL-G-038 | validations | inconclusive | 作成者外のデータで判定できる予測はない。新菱の会社サイトで2026-12-07にFY2026の決算書（bspl_71.pdf、bspl_71_consolidated.pdf）を照会したが未掲載（HTTP 404）だった。判定期日は2027… |
+| V-SHINRYO-GR-004 | validations | mixed | 新菱（標本外）は専門工事層の位相に従った。連結粗利率はコスト急騰期FY2020→FY2022に−0.7pt、FY2020→FY2023に±0.0ptで、総合建設（−0.1〜−8.2pt）のような圧縮は小さく、FY2023→FY2025に+7… |
+| H-ALL-G-03 | hypotheses | registered | 上場空調設備工事2社（高砂・三機）の中計成長投資で、両社に共通して低実行なのは枠全体ではなく、M&A枠と有形資産の形成である。会社定義の枠全体では、高砂は計画並み（経過按分0.86）、三機は低実行（MTP2027初年度0.40、前中計Pha… |
+| V-ALL-G-012 | validations | mixed | 一部成立。高砂では、会社定義の分母900億円に会社定義の分子580億円を合わせると64.4%（経過按分0.86）である。予測1（50%未満）は既に外れており、反証条件（期間終了時70%以上）もFY2026に約50億円の追加で発動する見込みが… |
+| H-ALL-G-05 | hypotheses | registered | 建設サプライチェーンのコスト急騰期の採算圧縮の深さは、会社が属する層（元請か専門工事か）だけでなく、契約単位で固定価格の残余リスクを負う比率（発注者と直接結ぶ固定価格契約、スライド条項のない手持ち工事）で決まる。層の差は平均としては現れる（… |
+| V-KRV-G-008 | validations | contradicts | Kは真の反例であり、発見者の記述より強い。FY2022の連結営業利益率▲1.94ptのうち▲1.77ptはセグメント内の採算悪化で、低採算事業（Procurri等）の構成増による分は▲0.17ptにとどまる。キャリア投資抑制が効く通信キャリ… |
+| V-ALL-G-011 | validations | mixed | 一部成立。新菱の粗利率は、連結が16.32%→15.67%（−0.65pt）、単体が18.05%→15.39%（−2.66pt）で、反例の数値を再現した。予測1の「専門工事層は−1pt以内」は、予測自身の窓（2年累計）で測ると形成局面でも安… |
+| H-ALL-G-02 | hypotheses | registered | 中期経営計画の成長投資の実行率は、計画（分母）と実績（分子）の定義を揃えれば、投資の受け皿（実物資産パイプライン）の有無で系統的には分かれない。企業間で異なるのは成長投資の構成である。総合建設は開発・工事機械などの有形資産、高砂は人的投資・… |
+| V-ALL-G-013 | validations | contradicts | ［記録訂正あり：下表］反例は成立し、仮説の比較の前提が崩れる。H-XG-03は、空調設備にCF基準の狭義の分子（0.29〜0.40）、総合建設に会社集計（清水0.98、大林は再エネ枠のみで0.72）を当てて比べていた。会社定義に揃えると、資産軽量の高砂は0.86… |
 | X-TAKASAGO-GR-001 | transfers | proposed | 成長投資実行率の定義依存（会社定義とCF基準の乖離）を三機のPhase3・MTP2027に適用する提案。三機は還元目標をDOEで明示しており、還元規則の部分は機構が異なる。 |
+| K-SHINRYO-GR-001 | counterexamples | revalidated | 専門工事層の新菱は、建築コスト急騰期（整列デフレーター FY2020→FY2022 +9.7%）に単体粗利率が18.1→15.4%（−2.7pt）と、総合建設並みの採算圧縮を負担した（連結では−0.7pt）。『専門工事層は急騰期に圧縮を負担… |
+| V-ALL-GF-005 | validations | mixed | ［記録訂正あり：下表］一部成立（判定は不変、理由を訂正）。粘着性の部分は支持される（売上減少年FY2022に連結+0.8%）。施工能力の制約の部分は、V-ALL-G-010の『支持されない』ではなく混在である。期首受注残/売上が過去平均0.69を上回る年のうち、… |
+| V-ALL-GF2-001 | validations | mixed | 一部成立（判定mixedは不変、件数を訂正）。粘着性の部分は支持される（売上減少年FY2022に連結人員+0.8%）。施工能力の制約の部分（予測2：受注残の厚い局面で売上/人が上がる）は、期首受注残/売上が過去平均0.69を上回る5年（FY… |
+| V-ALL-GF-006 | validations | mixed | 一部成立（V-ALL-G-013のcontradictsを訂正）。H-XG-03の元の比較がCF基準と会社集計の混在に依存していた点は確認される。しかし各社の会社定義の値（高砂0.86、兼松0.99、清水0.98、大林1.09）は、人的投資… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-G-010 | 三機FY2023・FY2024の欠落。受注残の厚い局面の売上/人は混在。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-005 |
+| V-ALL-G-013 | 会社定義は揃っておらず値は暫定。contradicts→mixed（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-006 |
+| V-ALL-GF-005 | 予測2の成立を「3局面中1つ」としたが、正しくは5年中2年（FY2023・FY2024）。判定mixedは不変（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | V-ALL-GF2-001 |
 
 <!-- AUTO-SOURCES-END -->

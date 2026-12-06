@@ -1,5 +1,5 @@
 # 三菱地所設計｜総合企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 MJD-general-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-general-B5-W7：needs_fix／修正 MJD-general-W7FIX／再検証 AUDIT-general-R4-W7：pass_with_minor）・未解決の指摘は末尾「独立監査の状況」
 
 本報告は株式会社三菱地所設計（以下「当社」）の企業構造を、公開資料と証拠台帳に基づいて記述する。各段落で【観測事実】【考察】【仮説】【検証結果】【限界】【結論】を分けて示す。数値と重要な主張には証拠ID（C-/M-/S-、必要に応じH-/V-/X-/K-/RUN-）を付ける。資料の頁・節は各IDの記録から引ける。株価の予測、個人への助言、企業の順位付けは行わない。
 
@@ -621,11 +621,23 @@
 
 独立監査：AUDIT-general-B5-W7が実施（audit/reviews/general_MJD.md、判定 needs_fix：major 1・minor 2）。指摘AUD-GEN-MJD-01〜03とCOORD-GEN-MJD-01への対応は修正記録（audit/findings/general_MJD_fixlog.md）に記す。本修正版は再検証待ちである。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B5-W7／判定 **needs_fix**／記録 `audit/reviews/general_MJD.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor open 1・resolved 3
+- 修正：MJD-general-W7FIX／修正記録 `audit/findings/general_MJD_fixlog.md`
+- 修正の独立再検証：AUDIT-general-R4-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_MJD_recheck.md`
+- 未解決の指摘（1件）：AUD-GEN-MJD-R-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-RED-G-003（revalidated）、K-RED-G-004（revalidated）、K-RED-G-006（revalidated）、K-XG-008（revalidated）、K-TOBU_REAL_ESTATE-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 192 件、解決された資料 40 件（同一原典は duplicate_of を表示）。
+本文引用ID 194 件、解決された資料 40 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -715,5 +727,7 @@
 | X-RED-G-006 | transfers | partially_supported | 東武不動産では、街づくり・宿泊・団地再生は親会社の沿線資産・沿線価値向上と連動する。一方、回転型開発は沿線外の首都圏で自ら取得・売却しており、親会社の開発パイプラインに依存しない。親会社向け売上のような依存の量的指標は東武不動産には得られて… |
 | X-RED-G-007 | transfers | proposed | 東武鉄道の有報は東武不動産について「資金援助：無」と記すが、CMSの有無と東武不動産の決算公告は未取得で、資金の親会社近接管理は検定できない。決算公告（官報・電子公告）の取得が次の作業。 |
 | X-XG-009 | transfers | refuted | 総合建設の本体人員シェア42〜57%。 |
+| H-MEC-GR-001 | hypotheses | registered | 資産保有型の不動産企業集団（三菱地所・東武グループの不動産部門）に限り、資本（土地・建物）は親会社本体に、設計・管理・運営の労働は子会社に置かれ、親会社本体は連結内で「固定資産シェア＞売上シェア＞人員シェア」となる。施工を担う業種や本体が施… |
+| V-VAL-G-035 | validations | inconclusive | 作成者外のデータで判定できる予測はない。予測3の他社検定には、作成者外の不動産集団の有報（子会社の単体財務）の取得が必要で、本検証では未取得である。 |
 
 <!-- AUTO-SOURCES-END -->

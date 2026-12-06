@@ -1,5 +1,5 @@
 # 豊田通商｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 TOYOTA_TSUSHO-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B1-W7：needs_fix／修正 TOYOTA_TSUSHO-equipment-W7FIX／再検証 AUDIT-equipment-R1-W7：pass_with_minor）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -407,11 +407,23 @@ P は O の名義に現れ、本体には A と B に変換されて現れる
 - 独立監査：AUDIT-equipment-B1-W7（2026-12-06、判定 needs_fix）。主要な数値・決定的主張12件は原典で一致を確認された。指摘は major 1件（必須見出しの改名）、minor 4件（GHGの丸め値の無条件使用、単体／連結の混同、研究者算定の区分、3時点観測の一般化）である。
 - 修正：TOYOTA_TSUSHO-equipment-W7FIX（2026-12-06）。5件すべてに対応した。対応では、第95期・第105期有報の原本PDFを再取得し、単体貸借対照表・注記8・GHG表を読み直した（R-TOYOTA_TSUSHO-EF-001、R-TOYOTA_TSUSHO-EF-002）。新規記録はC-TOYOTA_TSUSHO-EF-001〜002、M-TOYOTA_TSUSHO-EF-001〜006である。修正記録は audit/findings/equipment_TOYOTA_TSUSHO_fixlog.md にある。W6Vの独立検証（V-VAL-E-006、V-VAL-E-007）と統合仮説H-VAL-E-004も反映した。再検証待ち。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B1-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_TOYOTA_TSUSHO.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor open 1・resolved 4
+- 修正：TOYOTA_TSUSHO-equipment-W7FIX／修正記録 `audit/findings/equipment_TOYOTA_TSUSHO_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R1-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_TOYOTA_TSUSHO_recheck.md`
+- 未解決の指摘（1件）：AUD-EQU-TOYOTA_TSUSHO-R-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-E-004（revalidated）、K-TRG-E-005（revalidated）、K-TRG-E-008（revalidated）、K-XE-010（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 152 件、解決された資料 23 件（同一原典は duplicate_of を表示）。
+本文引用ID 160 件、解決された資料 23 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -489,5 +501,22 @@ P は O の名義に現れ、本体には A と B に変換されて現れる
 | V-VAL-E-010 | validations | inconclusive | 予測は今後3年の年度変化を要し、窓は未到来。作成者未使用の他社データでs2を算出すると、s2<0.2の「燃焼資産型」に入るのは住友商事（0.067）だけで、丸紅は0.20で境界、双日0.32・豊田通商0.33・伊藤忠0.38は対象外となる。… |
 | V-VAL-E-022 | validations | inconclusive | 予測1〜3は今後3年間の年度変化を要し、窓は未到来。台帳の伊藤忠Scope1+2系列（FY2021〜FY2025）は作成者使用済み。s2は約0.38で、H-SUMITOMO_CORP-ER-003のs2<0.2の区分には入らない（分岐整理H… |
 | V-VAL-E-024 | validations | inconclusive | 予測は今後3年間の年度変化を要し、窓は未到来。台帳値では双日のs2（マーケット）はFY2024 0.25、FY2025 0.32で、予測2の閾値30%をFY2025に超える。予測3（双日の属性項は3%未満）と予測2の区分（s2≥30%の社で… |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| V-ALL-EF-003 | validations | mixed | 混合（V-ALL-E-006の件数と方式数を訂正）。①H-XE-01の検証23件のうち20件（W7時点の20件すべて）は当該社の設備層W5担当による自社への当てはめで、V-ALL-E-006の「20件中18件」は誤り。当該社以外の検証は3件… |
+| K-JPOWER-ER-001 | counterexamples | revalidated | 電源開発の本体は技術者・運転者型で全1,140件を本体名義で発表するが、空調は15件（建物主題5件）で、発表はダム・ボイラ・ガス化・揚水・石炭灰・脱硫に集中し、子会社名義でも空調0件。『本体の役割』を領域横断で分類すると技術者・運転者型の例… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
 
 <!-- AUTO-SOURCES-END -->

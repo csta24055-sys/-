@@ -1,0 +1,24 @@
+{
+ "task_id": "ALL-equipment-W7FIX2",
+ "namespace": "ALL-EF2",
+ "extra_namespaces": [],
+ "company_id": "ALL",
+ "layer": "equipment",
+ "role": "report_fixer",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {"src": "files/report.md", "dest": "reports/equipment/25_ALL.md", "replace": true},
+  {"src": "files/fixlog.md", "dest": "audit/findings/equipment_ALL_fixlog2.md", "replace": true}
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "no new records: all fixes are text corrections against existing ledger records (C-TAKENAKA-E-037, C-MJD-EF-001/002, V-MJD-EF-001, V-OBAYASHI-EF-001, V-KRV2-E-001..005, C-KEPCO-ER-011, C-TEPCO-E-024, V-CHUBU-ER-008, H-VAL-E-001)",
+  "note for coordinator: H-RED-E-05 rejection rests on a decline (29.1%->23.3%) that C-MJD-EF-001/002 and V-MJD-EF-001 show to be endpoint-dependent; only the level argument remains; rejection validity needs re-check by the RED/MJD owner (not adjudicated here)",
+  "open counterexample candidates reported, not adjudicated: H-ALL-E-01 (CHUBU parent research V-CHUBU-ER-008; role-scope mismatch with H-VAL-E-001; KEPCO parent and SUMITOMO_CORP under V-ALL-EF-003) and H-ALL-EF-05 (TEPCO JFS performance-guarantee ESCO C-TEPCO-E-024; fee linkage unconfirmed)",
+  "H-ALL-EF-03: per V-KRV2-E-004, the per-company activity proxy and the 'change' threshold must be fixed before the 2026-2028 test (hypothesis owner action; not changed here)",
+  "Takenaka FY2025 consolidated ordinary margin is not in the equipment ledger; only operating income (C-TAKENAKA-E-037) is shown, outside the same-definition comparison"
+ ]
+}

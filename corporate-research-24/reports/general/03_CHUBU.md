@@ -1,5 +1,5 @@
 # 中部電力｜総合企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 CHUBU-general-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-general-B1-W7：needs_fix／修正 CHUBU-general-W7FIX／再検証 AUDIT-general-R1-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -447,11 +447,24 @@ H-CHUBU-GR-03の本文は、境界成分を約11pt、増加成分を約23ptと�
 - 共有検証：W6Vの判定（V-VAL-G-018・020・025、統合版H-VAL-G-06）を反映した。本報告書に回付された反例はない。
 - 状態：W7修正版。統括による再検証待ち。修正記録はaudit/findings/general_CHUBU_fixlog.mdにある。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B1-W7／判定 **needs_fix**／記録 `audit/reviews/general_CHUBU.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 1
+- 修正：CHUBU-general-W7FIX／修正記録 `audit/findings/general_CHUBU_fixlog.md`
+- 修正の独立再検証：AUDIT-general-R1-W7／判定 **pass**／記録 `audit/reviews/general_CHUBU_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-PWR-G-001（revalidated）、K-PWR-G-005（revalidated）、K-PWR-G-007（revalidated）、K-PWR-G-008（revalidated）、K-PWR-G-010（revalidated）、K-XG-011（revalidated）、K-TOYOTA_TSUSHO-GR-01（revalidated）、K-KEPCO-GR-001（revalidated）、K-CHUBU-GR-001（revalidated）、K-CHUBU-GR-002（revalidated）、K-CHUBU-GR-003（revalidated）、K-TEPCO-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-TOYOTA_TSUSHO-GR-01：V-ALL-G-003 mixed（訂正済→V-ALL-GF-001）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-001 mixed・V-ALL-GF-002 inconclusive；K-KEPCO-GR-001：V-ALL-G-002 contradicts（訂正済→V-ALL-GF-003）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-002 inconclusive・V-ALL-GF-003 contradicts；K-CHUBU-GR-001：V-KRV-G-001 mixed（真の反例）；K-CHUBU-GR-002：V-KRV-G-002 supports（真の反例とは認めず）・発見者の判定と不一致；K-CHUBU-GR-003：V-KRV-G-003 mixed（真の反例）；K-TEPCO-GR-001：V-KRV-G-001 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 216 件、解決された資料 24 件（同一原典は duplicate_of を表示）。
+本文引用ID 238 件、解決された資料 24 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -547,6 +560,28 @@ H-CHUBU-GR-03の本文は、境界成分を約11pt、増加成分を約23ptと�
 | X-PWR-G-015 | transfers | supported | 順位相関−0.56。 |
 | X-PWR-G-002 | transfers | refuted | 浜岡全停止中のFY2015増益は燃料費減少で説明。原子力依存度が低く停止期損失の深さは比較対象外。 |
 | X-PWR-G-017 | transfers | refuted | 販売系社長の下で浜岡の長期コミットメントを維持。 |
+| H-PWR-G-09 | hypotheses | registered | 大間原子力のような10年超のコミットメント事業は、国の制度支援（基本協定・補助金・長期脱炭素電源オークション）が維持される限り継続し、運転開始見通しは規制審査の節目ごとに繰り延べられる。社長の出身部門（企画系）はこの継続の説明変数ではない。 |
+| V-XG-021 | validations | supports | 三菱地所は海外子会社経験のない社長の下で海外資産比率を7.5%→23.8%に広げ、危機時に海外を先に絞る配分の仕組みが持続した（K-RED-G-002）。総合建設5社は社長経歴が均質で、資本配分（不動産・開発重心）の企業差を経歴で説明できな… |
+| V-PWR-G-011 | validations | mixed | J-POWER内では社長4代すべて企画系で説明変数に変動がなく、社内比較では検定不能。同業では中部（林社長：販売カンパニー社長・東京支社長）、東電（社長：法人営業・小売系、C-TEPCO-G-036）と企画系以外の社長の下でも、浜岡の審査継… |
+| H-KEPCO-GR-01 | hypotheses | registered | 旧一般電気事業者の競争・中立性規制違反のうち、違反行為の単位が旧供給区域（区域外営業の相互抑制）またはグループ内情報系統（送配電情報・システムの小売共用）であるものは、地域独占期の制度遺産として複数社で同時に成立・発覚する。複数社同時性その… |
+| V-VAL-G-024 | validations | inconclusive | 作成者外のデータで判定できる予測はない。既知の事案（カルテル、情報漏洩）は作成者が使った。作成者外の新しい事案は、2026-12-07時点の台帳にない。 |
+| V-KEPCO-GR-004 | validations | mixed | 関電のカルテルは相手方区域での見積り提示の抑制など旧供給区域を単位とする合意（V-PWR-G-017）、顧客情報は送配電系システムの小売閲覧で、いずれも個別案件ではなく区域・情報系統を単位とする違反で、v2の機構と整合する。他方… |
+| H-KEPCO-GR-02 | hypotheses | registered | 自己資本比率のショック後の回復時間は、業種ではなく『低下幅 ÷ 黒字期の内部留保による年間上昇速度』でおおむね決まり、外部資本の注入は分母を一時的に跳ね上げる。総資産が大きく利益率の低い規制業種では、黒字が続いても低下幅が大きいと回復（低下… |
+| H-ALL-G-01 | hypotheses | registered | 自己資本比率ERの変化は ΔlnER＝ΔlnE−ΔlnA に分解できる。損失・OCI・資産膨張による非自発的なショックの後、増資・資本性調達がなく当期利益が黒字であれば、低下前水準への回復年数は業種によらず「低下幅÷底から3年の平均上昇速度… |
+| V-VAL-G-001 | validations | mixed | 予測1：増資のない回復4事例はすべて0.5〜2倍に入った。伊藤忠FY2008（−2.14pt、実1年／予測1.38年、比0.73）、FY2015（−1.1pt、1年／1.83年、0.55）、FY2019（−3.4pt、2年／1.09年、1.… |
+| V-ALL-G-004 | validations | mixed | ［記録訂正あり：下表］一部成立。予測1は作成者外の3事例すべてで成立した。比は鹿島FY2023→FY2025が1.18、伊藤忠丸紅鉄鋼FY2020→FY2023が1.88、住友商事FY2005→FY2007が0.82である。W6Vの4事例（… |
+| V-ALL-GF-002 | validations | inconclusive | 判定不能。予測1：資本事象のない回復7件はすべて比0.5〜2に入るが、H-KEPCO-GR-02の作成に使われていない6件のうち伊藤忠3件はV-VAL-G-001で既に検定済みで、新たに加わる作成者外の事例は鹿島FY2023・伊藤忠丸紅鉄鋼… |
+| K-KEPCO-GR-001 | counterexamples | revalidated | 関電は震災後に自己資本比率が11.4pt低下し、FY2015〜FY2021の7期連続経常黒字・FY2015〜FY2019は増資なしでも、震災前水準（24.8%）への復帰に底から9年（FY2023）を要した。H-XG-04 v1の反証条件『黒… |
+| V-KEPCO-GR-007 | validations | contradicts | 関電は震災後に24.8%→13.4%（−11.4pt）と低下し、FY2015〜FY2021は7期連続の経常黒字、FY2015〜FY2019は資本金不変（増資なし）であったが、震災前水準への復帰はFY2023で、底から9年、黒字転換から8年を… |
+| K-TOYOTA_TSUSHO-GR-01 | counterexamples | revalidated | ［記録訂正あり：下表］豊田通商ではFY2012→FY2014の自己資本増加約3,656億円のうち当期純利益は1,406億円で、大半がその他の包括利益（為替換算・有価証券評価、約3,343億円）だった。FY2015のショックも当期損失（△193億円）ではなくOCI… |
+| K-TEPCO-GR-001 | counterexamples | revalidated | 燃料急騰期のFY2026上期（円建てLNG指標+83.6%）に、東電のF&P（JERA持分）は+602億円の増益、EPは−1,787億円の減益で逆符号となり、F&PがEP減益の約34%を相殺した（PGは−1,185億円）。「急変年度にJER… |
+| V-ALL-G-003 | validations | mixed | ［記録訂正あり：下表］一部成立。時定数の予測は成立する（総合商社で3年を超える回復は、2期以上の損失の場合に限られる）。豊田通商のFY2011〜FY2012の低下は3期後に回復し、2016年3月期のショック（−1.71pt）は2期以内に回復した。いずれも利益は黒… |
+| V-ALL-GF-001 | validations | mixed | 一部成立（判定は不変）。FY2012末→FY2014末の自己資本増加365,336百万円（約3,653億円）のうち、当期純利益は140,605百万円、親会社帰属のその他の包括利益は267,182百万円（約2,672億円、増加の約73%）であ… |
+| V-ALL-G-002 | validations | contradicts | ［記録訂正あり：下表］反例は成立する。関電の比率はFY2010の24.8%からFY2014の13.4%へ11.4pt低下した。FY2015〜FY2021は経常黒字が続き、FY2015〜FY2019は資本金も不変（増資なし）だったが、24.8%以上に戻ったのはFY… |
+| V-ALL-GF-003 | validations | contradicts | 反例は成立する（判定は不変）。関電の比率はFY2010の24.8%からFY2014の13.4%へ下がり、欠測なしの連続系列でFY2023（25.2%）に初めて24.8%以上へ戻った（底から9年）。FY2024の外部資本（… |
+| V-KRV-G-001 | validations | mixed | 両Kは真の反例である。原本の表で、中部JERA 78,613→134,809・ミライズ95,682→△103,839、東電F&P 72,724→132,885・EP 107,897→△70,831（百万円）を確認し、F&P増益はEP減益の3… |
+| V-KRV-G-002 | validations | supports | Kの事実（FY2018 35.1%、FY2025 69.0%、送配電投資約2.0倍）は正しいが、『比率は主に境界で決まる、は中部の現水準に当てはまらない』という推論は分解法に依存し、真の反例とは言えない。FY2019の段差を境界成分とみなす… |
+| V-KRV-G-003 | validations | mixed | 事実は原本で確認できた（p.5：算定誤りを把握しながら重大性が認識されず是正されなかった、対策は算定・審査体制の強化と報告・判断ルールの整備。p.9：『独自の正当化理論』の指摘）。ただし『同型』は牽制・是正遅れの要素に限られる。料金算定誤り… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -555,5 +590,9 @@ H-CHUBU-GR-03の本文は、境界成分を約11pt、増加成分を約23ptと�
 | 引用ID | 問題 | 訂正記録 |
 |---|---|---|
 | M-CHUBU-G-038 | 配当性向61.1%は提出会社（単体）の値で、scope『連結』は誤り（連結配当性向23.2%） | （本一覧で訂正） |
+| V-ALL-G-004 | 「作成者外で7件中7件」は集合が違い、予測1の比は判別力が低く、予測2は交絡。mixed→inconclusive（標本内）（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-002 |
+| K-TOYOTA_TSUSHO-GR-01 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 |
+| V-ALL-G-003 | 豊田通商のOCI約3,343億円は少数株主分を含む値（C-TOYOTA_TSUSHO-GF-001）。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-001 |
+| V-ALL-G-002 | 補足『回復時間を決めるのは比』は判別力のない比較による。判定contradictsは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-003 |
 
 <!-- AUTO-SOURCES-END -->

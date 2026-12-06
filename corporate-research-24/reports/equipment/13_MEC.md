@@ -1,5 +1,5 @@
 # 三菱地所｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 MEC-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B5-W7：needs_fix／修正 MEC-equipment-W7FIX／再検証 AUDIT-equipment-R2-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -297,11 +297,24 @@
 - 独立監査AUDIT-equipment-B5-W7（2026-12-06）の判定はneeds_fix（critical 0・major 1・minor 3）で、照合した数値はすべて原本と一致した（audit/reviews/equipment_MEC.md）。
 - 指摘AUD-EQU-MEC-01（Torch TowerのDHC接続の見落とし）、AUD-EQU-MEC-02（88.4%の連動の範囲）、AUD-EQU-MEC-03（推定・不在確認の限定語）、AUD-EQU-MEC-04（丸の内熱供給の公式サイトの取得記録）は、W7修正（MEC-equipment-W7FIX）で本文・限界・仮説表を改めた。修正の内容は audit/findings/equipment_MEC_fixlog.md に記録する。修正後の再検証は未了である。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B5-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_MEC.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 3
+- 修正：MEC-equipment-W7FIX／修正記録 `audit/findings/equipment_MEC_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R2-W7／判定 **pass**／記録 `audit/reviews/equipment_MEC_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-RED-E-003（revalidated）、K-RED-E-004（revalidated）、K-RED-E-006（revalidated）、K-XE-004（revalidated）、K-MEC-ER-001（revalidated）、K-MEC-ER-002（revalidated）、K-MEC-ER-003（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-MEC-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-013 mixed（真の反例）；K-MEC-ER-002：V-KRV-E-014 mixed（真の反例）；K-MEC-ER-003：V-ALL-E-008 mixed（訂正済→V-ALL-EF-005）・V-KRV-E-015 inconclusive・V-ALL-EF-005 mixed（真の反例とは認めず）・発見者の判定と不一致。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 241 件、解決された資料 63 件（同一原典は duplicate_of を表示）。
+本文引用ID 255 件、解決された資料 63 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -424,5 +437,29 @@
 | K-MEC-ER-003 | counterexamples | revalidated | 建物側の性能指標（窓の熱貫流率実測、改修後BEI）は熱源の運転主体ではない建物所有者（三菱地所本体）と設計者（三菱地所設計）が公表しており、予測3『運転責任を持つ法人の開示にのみ性能指標が現れる』は熱源設備の指標（COP等）に限定しない限り… |
 | K-MEC-ER-001 | counterexamples | revalidated | 三菱地所のFY2020のScope1+2 −13.3%は、テナント込み境界の電力使用量−17.5%がScope2 −17.3%とほぼ同率で動いたもので、再エネ比率は+2ポイント、総延床面積は+2.8%であり、分解式『資産イベント＋定義変更＋… |
 | K-OBAYASHI-ER-001 | counterexamples | revalidated | 大林組連結のScope1+2は2021→2022年度に−22.6%（83.7千t減）で、再エネ調達（Scope2）の寄与は38.1千tにとどまり、過半はScope1（建設現場の軽油使用量−9%）の減少であった。総合建設の自社排出は施工量（活… |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| V-ALL-EF-003 | validations | mixed | 混合（V-ALL-E-006の件数と方式数を訂正）。①H-XE-01の検証23件のうち20件（W7時点の20件すべて）は当該社の設備層W5担当による自社への当てはめで、V-ALL-E-006の「20件中18件」は誤り。当該社以外の検証は3件… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| H-ALL-E-05 | hypotheses | registered | 【層横断・運用価値の帰属 v2】空調・熱設備の運用段階の便益は、業種名ではなく契約形態で帰属が決まる：熱源設備を所有し運転責任を負う契約（ユーティリティサービス・ES・地域冷暖房）の主体には長期の定額・使用料として帰属し、設計・施工・保守の… |
+| V-ALL-E-008 | validations | mixed | ［記録訂正あり：下表］混合。中核（熱源設備の運用便益は所有・運転主体に収益として帰属し、施工・設計側には工事・保守として戻る）は維持：Kenes（関西電力）や鹿島ESは熱源を所有し15年・定額で収益化し（C-KEPCO-ER-010、… |
+| H-ALL-EF-05 | hypotheses | registered | 【層横断・運用価値の帰属 v3】空調・熱設備の運用段階の価値の帰属は契約形態で分かれる。(a) 顧客がエネルギーを調達・支払うユーティリティサービス・エネルギーサービス（Kenes、鹿島ES型）では、省エネ・最適運用による水光熱費の削減（運… |
+| V-ALL-EF-005 | validations | mixed | 混合（V-ALL-E-008の「中核の帰属は維持」を訂正）。引用したKenesと鹿島ESの契約では、電気・ガス等の契約・支払いは顧客が行い、省エネ・最適運用による水光熱費の削減（運用便益）は顧客に帰属する。所有・運転主体は資本・保守・運転管… |
+| V-KRV-E-013 | validations | mixed | 真の反例（弱）。①再現：Scope1+2 −13.3%、Scope2 −17.3%、電力使用量−17.5%、再エネ比率1.1→3.1%、延床面積+2.8%は原典と一致した。電力1MWh当たりのScope2は0.288→0.289tで同水準で… |
+| V-KRV-E-014 | validations | mixed | 真の反例。①記事ページで、大手町ビル窓熱性能の論文（2020年）の著者7名は、三菱地所株式会社3名が第1〜3著者、三菱地所設計2名、大成建設2名の順で、本体所属者が筆頭である（C-KRV-E-008）。抄録は『窓改修前後の熱性能の実測値と設… |
+| V-KRV-E-015 | validations | inconclusive | 事実は真だが、登録済みの予測に対する反例としては成立しない（定義の問題）。①本体（建物所有者）が窓の実測熱性能を、設計子会社が改修後BEIを公表していることは確認できる（C-KRV-E-008、C-MEC-E-032）。②予測3は性能指標を… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
+| V-ALL-E-008 | H-XE-05で便益の帰属を契約形態で分けていなかった（ケネス／鹿島ESではエネルギーを顧客が調達）（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-005 |
 
 <!-- AUTO-SOURCES-END -->

@@ -1,5 +1,5 @@
 # 東武不動産株式会社｜総合企業構造研究
-状態：W5草稿（独立監査前）・作成 TOBU_REAL_ESTATE-general-W5・2026-12-06
+状態：独立監査済み（監査 AUDIT-general-B2-W7：pass_with_minor；修正担当は起動せず）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -243,13 +243,21 @@ W1B補充記録は、凍結スナップショット（snapshot_v1）との矛盾
 ## 出典・証拠ID・独立監査
 - 主な証拠：親会社有報（S-TOBU_REAL_ESTATE-G-012〜S-TOBU_REAL_ESTATE-G-016、S-TOBU_REAL_ESTATE-G2-001、S-TOBU_REAL_ESTATE-G2-002、S-RED-G-027〜S-RED-G-031）、決算公告（S-TOBU_REAL_ESTATE-G2-003、S-TOBU_REAL_ESTATE-G2-004、S-TOBU_REAL_ESTATE-G2-005、S-TOBU_REAL_ESTATE-G2-006）、自社発信（S-TOBU_REAL_ESTATE-G-001〜S-TOBU_REAL_ESTATE-G-011、S-TOBU_REAL_ESTATE-G2-011〜S-TOBU_REAL_ESTATE-G2-015、S-TOBU_REAL_ESTATE-GR-001）、統合報告書（S-TOBU_REAL_ESTATE-G-017）、公的情報（S-TOBU_REAL_ESTATE-G2-007、S-TOBU_REAL_ESTATE-G2-016、S-TOBU_REAL_ESTATE-G2-017）、親会社株価（S-CORE-020、RUN-CORE-MARKET-001）、モデル実行（RUN-RED-G-03）。本タスクで新たに登録した記録：S-TOBU_REAL_ESTATE-GR-001、R-TOBU_REAL_ESTATE-GR-001〜R-TOBU_REAL_ESTATE-GR-002、C-TOBU_REAL_ESTATE-GR-001〜C-TOBU_REAL_ESTATE-GR-009、M-TOBU_REAL_ESTATE-GR-001〜M-TOBU_REAL_ESTATE-GR-018、H-TOBU_REAL_ESTATE-GR-001〜H-TOBU_REAL_ESTATE-GR-002、V-TOBU_REAL_ESTATE-GR-001〜V-TOBU_REAL_ESTATE-GR-008、K-TOBU_REAL_ESTATE-GR-001〜K-TOBU_REAL_ESTATE-GR-002。
 - 主な限界：(1) 単体の売上・営業損益・配当は公告になく、7期分は官報の二次集約による。(2) 人員の値が三つの資料で一致しない。(3) 証拠が自社とグループの発信に偏り、報道・行政・司法の独立資料が少ない。(4) 2009〜2015年と歴代経営者は欠測である。(5) 2024年1月の墨田区2棟取得の報道（C-TOBU_REAL_ESTATE-G2-016）は見出しのみで未確認である。(6) 法人番号の指定日（2015年）は設立日の証拠ではない。(7) 親会社の数値は文脈であり、当社の代わりには使っていない。
-- 独立監査：W7で別担当が実施（結果は追記）
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-general-B2-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_TOBU_REAL_ESTATE.md`
+- 指摘件数（重大度×状態）：minor open 5
+- 未解決の指摘（5件）：AUD-GEN-TOBU_REAL_ESTATE-01（minor）、AUD-GEN-TOBU_REAL_ESTATE-02（minor）、AUD-GEN-TOBU_REAL_ESTATE-03（minor）、AUD-GEN-TOBU_REAL_ESTATE-04（minor）、AUD-GEN-TOBU_REAL_ESTATE-05（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-RED-G-005（revalidated）、K-RED-G-006（revalidated）、K-RED-G-007（revalidated）、K-XG-008（revalidated）、K-XG-009（revalidated）、K-TOBU_REAL_ESTATE-GR-001（revalidated）、K-TOBU_REAL_ESTATE-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+
+<!-- AUDIT-STATUS-END -->
 
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 201 件、解決された資料 41 件（同一原典は duplicate_of を表示）。
+本文引用ID 204 件、解決された資料 41 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -341,5 +349,8 @@ W1B補充記録は、凍結スナップショット（snapshot_v1）との矛盾
 | X-XG-009 | transfers | refuted | 総合建設の本体人員シェア42〜57%。 |
 | X-XG-012 | transfers | partially_supported | 人員側は3〜8%で成立。資本（投資・固定資産）側のシェアは未検定。 |
 | X-XG-038 | transfers | refuted | 送配電のFY2021損失。 |
+| H-MEC-GR-001 | hypotheses | registered | 資産保有型の不動産企業集団（三菱地所・東武グループの不動産部門）に限り、資本（土地・建物）は親会社本体に、設計・管理・運営の労働は子会社に置かれ、親会社本体は連結内で「固定資産シェア＞売上シェア＞人員シェア」となる。施工を担う業種や本体が施… |
+| V-VAL-G-035 | validations | inconclusive | 作成者外のデータで判定できる予測はない。予測3の他社検定には、作成者外の不動産集団の有報（子会社の単体財務）の取得が必要で、本検証では未取得である。 |
+| V-MEC-GR-004 | validations | mixed | 三菱地所では作成者未使用の各年度でも本体の固定資産シェア（72.8〜77.0%、FY2024 61.1%）＞営業収益シェア（37.4〜42.8%）＞人員シェア（6.0〜11.0%）の順序が成立し、予測（本体人員15%未満・固定資産50%超）… |
 
 <!-- AUTO-SOURCES-END -->

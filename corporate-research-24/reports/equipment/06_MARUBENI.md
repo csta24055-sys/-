@@ -1,5 +1,5 @@
 # 丸紅株式会社｜建築設備・環境工学視点の企業構造研究
-状態：W5草稿（独立監査前）・作成 MARUBENI-equipment-W5・2026-12-06
+状態：独立監査済み（監査 AUDIT-equipment-B1-W7：pass_with_minor；修正担当は起動せず）・未解決の指摘は末尾「独立監査の状況」
 
 本報告は、丸紅グループを空調・換気・熱・エネルギー・ホールライフカーボン（WLC）の視点から研究する設備層の個別報告である。総合層の資料と報告は参照していない。各段落の冒頭に【観測事実】【考察】【仮説】【検証結果】【限界】【結論】の区分を付けた。数値と重要な主張には証拠ID（S-資料、C-主張、M-数値、H-仮説、V-検証、X-転用、K-反例、RUN-計算）を付記した。頁・節は各IDの記録から引ける。年度は丸紅の決算期に合わせ、FY2025は2026年3月期を指す。
 
@@ -457,13 +457,21 @@ reports/equipment/06_MARUBENI.md の本文は、下表の仮説が他社の報�
 6. 燃料活動量が減った原因の事象は特定していない。
 7. 若手・中堅・ベテランの実務と配属の公開例は取得していない。
 
-独立監査：W7で別担当が実施（結果は追記）
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B1-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_MARUBENI.md`
+- 指摘件数（重大度×状態）：minor open 8
+- 未解決の指摘（8件）：AUD-EQU-MARUBENI-01（minor）、AUD-EQU-MARUBENI-02（minor）、AUD-EQU-MARUBENI-03（minor）、AUD-EQU-MARUBENI-04（minor）、AUD-EQU-MARUBENI-05（minor）、AUD-EQU-MARUBENI-06（minor）、AUD-EQU-MARUBENI-07（minor）、AUD-EQU-MARUBENI-08（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-E-002（revalidated）、K-TRG-E-004（revalidated）、K-TRG-E-005（revalidated）、K-XE-010（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+
+<!-- AUDIT-STATUS-END -->
 
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 140 件、解決された資料 22 件（同一原典は duplicate_of を表示）。
+本文引用ID 149 件、解決された資料 23 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -488,6 +496,7 @@ reports/equipment/06_MARUBENI.md の本文は、下表の仮説が他社の報�
 | S-TRG-E-003 | 豊田通商 プレスリリース「国内初の風力発電所直結型グリーンデータセンター事業開始」（2026-01-14） | 豊田通商株式会社 | 2026-01-14 | https://www.toyota-tsusho.com/press/detail/260114_006755.html | full |  |
 | S-TRG-E-004 | 宗谷グリーンデータセンターⅠ（仮称）概要（豊田通商・ユーラスエナジーHD、2026-01-14、PDF 11頁） | 豊田通商株式会社／株式会社ユーラスエナジーホールディングス | 2026-01-14 | https://www.toyota-tsusho.com/press/upload_files/202601141400_03.pdf | full |  |
 | S-MARUBENI-E-011 | 丸紅 採用情報トップページ | 丸紅株式会社 | 2026 | https://www.marubeni.com/jp/recruit/ | partial |  |
+| S-MEC-ER-004 | 大手町ビル外装改修における窓熱性能の向上検証（空気調和・衛生工学会大会 2020） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.5/0/2020.5_121/_article/-char/ja/ | full |  |
 | S-MARUBENI-E-010 | 丸紅 統合報告書2025 SECTION4 事業ポートフォリオ | 丸紅株式会社 | 2025 | https://www.marubeni.com/jp/ir/reports/integrated_report/pdf/2025_jp_04.pdf | partial |  |
 
 | 研究記録ID | 種別 | 状態・判定 | 要旨 |
@@ -527,5 +536,22 @@ reports/equipment/06_MARUBENI.md の本文は、下表の仮説が他社の報�
 | X-TRG-E-006 | transfers | testing | 2025年度の増加は海外グループ会社が主だが事象未特定。次年度の関係会社異動で判定。 |
 | X-TRG-E-009 | transfers | supported | 丸紅は運転主体でなく、公表は電力中心。転用元と同じ条件（開発・電力供給側の役割）で成立。独立証拠ではない。 |
 | X-TRS-E-010 | transfers | proposed | 同上（もう一方の50%株主）。両親会社の方針差がMISIの目標型にどう反映されるか。 |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| K-JPOWER-ER-001 | counterexamples | revalidated | 電源開発の本体は技術者・運転者型で全1,140件を本体名義で発表するが、空調は15件（建物主題5件）で、発表はダム・ボイラ・ガス化・揚水・石炭灰・脱硫に集中し、子会社名義でも空調0件。『本体の役割』を領域横断で分類すると技術者・運転者型の例… |
+| K-TEPCO-ER-002 | counterexamples | revalidated | 東京電力グループ内で、DCを運用する持分法会社アット東京の名義の文献は0件、設計会社の東電設計は全187件中空調2件。役割『運転者』『設計者』は対象分野（建築設備か否か）と運転の内製・委託を限定しないと名義の所在を予測できない。 |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
 
 <!-- AUTO-SOURCES-END -->

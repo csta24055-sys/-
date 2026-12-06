@@ -1,5 +1,5 @@
 # 東京電力ホールディングス｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 TEPCO-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B2-W7：needs_fix／修正 TEPCO-equipment-W7FIX／再検証 AUDIT-equipment-R1-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -255,11 +255,24 @@ reports/equipment/01_TEPCO.md の本文は、下表の仮説が他社の報告�
 
 独立監査：AUDIT-equipment-B2-W7（独立監査者、opus/xhigh、2026-12-06）が実施し、判定はneeds_fix（critical 0／major 1／minor 5）だった（audit/reviews/equipment_TEPCO.md）。主要数値（設備投資、研究開発費、GHG、関係会社表、関電工の工種別比率）は原本と一致し、W1の行ずれ訂正も正しいと確認された。指摘6件（AUD-EQU-TEPCO-01〜06）には本W7修正版（TEPCO-equipment-W7FIX）で対応した。内容は修正記録（audit/findings/equipment_TEPCO_fixlog.md）のとおりで、再検証待ちである。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B2-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_TEPCO.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 5
+- 修正：TEPCO-equipment-W7FIX／修正記録 `audit/findings/equipment_TEPCO_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R1-W7／判定 **pass**／記録 `audit/reviews/equipment_TEPCO_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-PWR-E-001（revalidated）、K-PWR-E-002（revalidated）、K-PWR-E-003（revalidated）、K-PWR-E-004（revalidated）、K-XE-001（revalidated）、K-XE-002（revalidated）、K-XE-003（revalidated）、K-JPOWER-ER-001（revalidated）、K-CHUBU-ER-001（revalidated）、K-CHUBU-ER-002（revalidated）、K-TEPCO-ER-001（revalidated）、K-TEPCO-ER-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-JPOWER-ER-001：V-ALL-E-006 mixed（訂正済→V-ALL-EF-003）・V-KRV-E-001 mixed・V-ALL-EF-003 mixed（真の反例）；K-CHUBU-ER-001：V-ALL-E-007 mixed（訂正済→V-ALL-EF-004）・V-KRV-E-004 mixed・V-ALL-EF-004 mixed（真の反例）；K-CHUBU-ER-002：V-KRV-E-005 mixed（真の反例）；K-TEPCO-ER-001：V-KRV-E-005 mixed（真の反例）；K-TEPCO-ER-002：V-ALL-E-006 mixed（訂正済→V-ALL-EF-003）・V-KRV-E-006 mixed・V-ALL-EF-003 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 181 件、解決された資料 34 件（同一原典は duplicate_of を表示）。
+本文引用ID 206 件、解決された資料 35 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -296,6 +309,7 @@ reports/equipment/01_TEPCO.md の本文は、下表の仮説が他社の報告�
 | S-CHUBU-E-002 | 中部電力 有価証券報告書 第101期（2024年4月〜2025年3月） | 中部電力株式会社（EDINET） | 2025-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZ3E.pdf | partial |  |
 | S-JPOWER-E-001 | 電源開発 有価証券報告書 第73期（2024年4月〜2025年3月） | 電源開発株式会社（EDINET提出） | 2025-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4NR.pdf | partial | S-JPOWER-G-001 |
 | S-PWR-E-010 | 電源開発 有価証券報告書 第74期（2025年4月〜2026年3月） | 電源開発株式会社（会社IR掲載PDF、EDINET提出書類の印刷版） | 2026-06 | https://www.jpower.co.jp/ir/pdf/houkoku74q4.pdf | partial |  |
+| S-MEC-ER-004 | 大手町ビル外装改修における窓熱性能の向上検証（空気調和・衛生工学会大会 2020） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.5/0/2020.5_121/_article/-char/ja/ | full |  |
 | S-PWR-E-004 | 既存蓄熱式空調システムの省エネルギー改修と性能評価（第1報）改修計画及びエネルギー性能評価（空気調和・衛生工学会大会学術講演論文集） | 空気調和・衛生工学会ほか（J-STAGE） | 2021 | https://www.jstage.jst.go.jp/article/shasetaikai/2021.8/0/2021.8_29/_article/-char/ja | metadata_only |  |
 
 | 研究記録ID | 種別 | 状態・判定 | 要旨 |
@@ -365,6 +379,30 @@ reports/equipment/01_TEPCO.md の本文は、下表の仮説が他社の報告�
 | X-PWR-E-014 | transfers | testing | 東京電力の有報には資本財の記載が無く、ESGデータ集はtepco.co.jp 403で未取得。 |
 | X-PWR-E-017 | transfers | partially_supported | パワーグリッド比率52.7%（>=50%）だが60%未満。HDの原子力・廃炉投資が大きい点が差分。 |
 | X-PWR-E-019 | transfers | partially_supported | 需要側（EP）研究開発費4.8%で『需要側は小さい』は同型、送配電比率50.4%で『60%超集中』は不成立。 |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| K-JPOWER-ER-001 | counterexamples | revalidated | 電源開発の本体は技術者・運転者型で全1,140件を本体名義で発表するが、空調は15件（建物主題5件）で、発表はダム・ボイラ・ガス化・揚水・石炭灰・脱硫に集中し、子会社名義でも空調0件。『本体の役割』を領域横断で分類すると技術者・運転者型の例… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| H-ALL-E-04 | hypotheses | registered | 【層横断・アンカー顧客の二重構造 v2】電力・通信の旧独占事業者系の設備工事会社では、アンカー向け比率は工種で分かれ（配電・通信設備は約90%前後以上、空調・建築設備は20%未満で観測0.6〜12.5%）、空調工種の比率の会社差は資本関係の… |
+| V-ALL-E-007 | validations | mixed | ［記録訂正あり：下表］混合。配電線工事のアンカー比率は九電工97.9〜98.0%、ユアテック95.9〜96.3%、関電工87.9〜98.2%で90%前後以上（C-XE-001、C-XE-002、C-PWR-E-008）。空調・屋内工種は九電工0.58〜0.62%… |
+| H-ALL-EF-04 | hypotheses | registered | 【層横断・アンカー顧客の二重構造 v3】電力・通信の旧独占事業者系の設備工事会社では、アンカー向け比率は工種で分かれる：配電・通信設備は約90%前後以上、空調・建築設備は20%未満である。ここでアンカーは広義（電力会社本体・送配電・小売と、… |
+| V-ALL-EF-004 | validations | mixed | 混合（判定は維持し、定義と時点を訂正）。空調・屋内工種のアンカー比率0.6〜12.5%は、各社有報の注記による狭い「電力グループ」（トーエネック・九電工とも親会社・送配電・小売などの3社）への元請直接発注の比率で、グループのエネルギーサービ… |
+| K-CHUBU-ER-001 | counterexamples | revalidated | トーエネック（中部電力の持分法関連会社、2007〜2024年は連結子会社）の空調管工事の中部電力グループ向け比率はFY2024 8.4%、FY2025 12.5%で、H-XE-04予測2の『空調・建築設備のアンカー比率は≈5%未満』を超える… |
+| H-ALL-E-05 | hypotheses | registered | 【層横断・運用価値の帰属 v2】空調・熱設備の運用段階の便益は、業種名ではなく契約形態で帰属が決まる：熱源設備を所有し運転責任を負う契約（ユーティリティサービス・ES・地域冷暖房）の主体には長期の定額・使用料として帰属し、設計・施工・保守の… |
+| V-ALL-E-008 | validations | mixed | ［記録訂正あり：下表］混合。中核（熱源設備の運用便益は所有・運転主体に収益として帰属し、施工・設計側には工事・保守として戻る）は維持：Kenes（関西電力）や鹿島ESは熱源を所有し15年・定額で収益化し（C-KEPCO-ER-010、… |
+| H-ALL-EF-05 | hypotheses | registered | 【層横断・運用価値の帰属 v3】空調・熱設備の運用段階の価値の帰属は契約形態で分かれる。(a) 顧客がエネルギーを調達・支払うユーティリティサービス・エネルギーサービス（Kenes、鹿島ES型）では、省エネ・最適運用による水光熱費の削減（運… |
+| V-ALL-EF-005 | validations | mixed | 混合（V-ALL-E-008の「中核の帰属は維持」を訂正）。引用したKenesと鹿島ESの契約では、電気・ガス等の契約・支払いは顧客が行い、省エネ・最適運用による水光熱費の削減（運用便益）は顧客に帰属する。所有・運転主体は資本・保守・運転管… |
+| K-SOJITZ-ER-001 | counterexamples | revalidated | H-XE-05は「商社の省エネ事業会社」を熱源設備を所有・運転し運用便益を収益として受ける主体に分類するが、双日の省エネ・空調事業会社（McClure、Ellis Air、Climatech、Freestate）は顧客設備の設計・施工・保守… |
+| K-MEC-ER-003 | counterexamples | revalidated | 建物側の性能指標（窓の熱貫流率実測、改修後BEI）は熱源の運転主体ではない建物所有者（三菱地所本体）と設計者（三菱地所設計）が公表しており、予測3『運転責任を持つ法人の開示にのみ性能指標が現れる』は熱源設備の指標（COP等）に限定しない限り… |
+| K-CHUBU-ER-002 | counterexamples | revalidated | 中部電力は2019年4月に既存火力をJERAへ承継した直後のFY2019に、設備投資の送配電（電力ネットワーク）比率が48.8%（消去前47.5%）で、『JERA移管済は50%以上』を下回った。60%台への上昇は送配電投資額の増加（FY20… |
+| V-KRV-E-001 | validations | mixed | 真の反例（弱）。①原主張の再現：電源開発の所属件数1,140件、本文語=空調15件、ダム286件は再照会で一致した（C-KRV-E-006）。②発見元が使っていない電力本体3社でも、技術者・運転者型の本体の空調比率は東北4.5%、北海道8.… |
+| V-ALL-EF-003 | validations | mixed | 混合（V-ALL-E-006の件数と方式数を訂正）。①H-XE-01の検証23件のうち20件（W7時点の20件すべて）は当該社の設備層W5担当による自社への当てはめで、V-ALL-E-006の「20件中18件」は誤り。当該社以外の検証は3件… |
+| V-KRV-E-004 | validations | mixed | 真の反例。①空調管工事の中部電力グループ向けは前事業年度1,872／22,242百万円（8.4%）、当事業年度2,466／19,762（12.5%）で、原典と一致した。予測2『空調・建築設備のアンカー比率は≈5%未満』に反する。②発見元が使… |
+| V-KRV-E-005 | validations | mixed | 2件とも真の反例。①再現：中部電力FY2019のネットワーク比率は48.8%（消去前47.5%）、東京電力FY2020のパワーグリッド比率は46.45%で、原典と一致した。②発見元が使っていない年度でも、東京電力はFY2021 54.4%、… |
+| V-KRV-E-006 | validations | mixed | 真の反例（部分的）。①再現：2015〜2025年のアット東京は該当なし、東電設計は187件中空調2件で、発見元の値と一致した。②発見元が使っていない全期間では、アット東京は4件あり、いずれも2010年の空気調和・衛生工学会大会のデシカント空… |
 
 ### 記録訂正の注記（自動生成：shared/record_corrections.md）
 
@@ -377,5 +415,9 @@ reports/equipment/01_TEPCO.md の本文は、下表の仮説が他社の報告�
 | V-TEPCO-ER-002 | 「2007〜2010年の沿革に同種の株式譲渡の記載がない」は誤り（2007年8月に通信系2社を全数譲渡、2015〜2024年にも4件）。資本面の論拠に使った V-TEPCO-ER-002・009 の判定は予測2に限定して読む（AUD-EQU-TEPCO-01） | C-TEPCO-EF-001, V-TEPCO-EF-001 |
 | C-TEPCO-E-023 | 関係会社表の抽出順序の崩れにより、日本ファシリティ・ソリューション（JFS）に別会社（東京電力ホームテック等）の事業内容「省エネルギー化に関する企画…設計及び施工」と議決権51.0%を対応させていた。第101・102期有報ではJFSは議決権100.0%（間接）・事業内容「エネルギーサービス」 | C-TEPCO-ER-004 |
 | V-TEPCO-ER-009 | 「2007〜2010年の沿革に同種の株式譲渡の記載がない」は誤り（2007年8月に通信系2社を全数譲渡、2015〜2024年にも4件）。資本面の論拠に使った V-TEPCO-ER-002・009 の判定は予測2に限定して読む（AUD-EQU-TEPCO-01） | C-TEPCO-EF-001, V-TEPCO-EF-001 |
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
+| V-ALL-E-007 | H-XE-04で狭義定義のアンカー比を点推定として扱っていた（実際は下限）。資本比率に時点を付していなかった（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-004 |
+| V-ALL-E-008 | H-XE-05で便益の帰属を契約形態で分けていなかった（ケネス／鹿島ESではエネルギーを顧客が調達）（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-005 |
 
 <!-- AUTO-SOURCES-END -->

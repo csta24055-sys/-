@@ -1,5 +1,5 @@
 # 双日｜建築設備・環境工学視点の企業構造研究
-状態：W5草稿（独立監査前）・作成 SOJITZ-equipment-W5・2026-12-06
+状態：独立監査済み（監査 AUDIT-equipment-B3-W7：pass_with_minor；修正担当は起動せず）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -456,13 +456,22 @@
   - 一般炭権益の連結区分は未確認である。
   - 採用・配属の一次資料は未取得である。
   - 本タスクが作成した改訂仮説（H-SOJITZ-ER-01・02）と反例（K-SOJITZ-ER-001）は、別担当による検証を待つ。
-- 独立監査：W7で別担当が実施（結果は追記）
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B3-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_SOJITZ.md`
+- 指摘件数（重大度×状態）：minor open 5
+- 未解決の指摘（5件）：AUD-EQU-SOJITZ-01（minor）、AUD-EQU-SOJITZ-02（minor）、AUD-EQU-SOJITZ-03（minor）、AUD-EQU-SOJITZ-04（minor）、AUD-EQU-SOJITZ-05（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-E-003（revalidated）、K-TRG-E-004（revalidated）、K-XE-010（revalidated）、K-SOJITZ-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-SOJITZ-ER-001：V-ALL-E-008 mixed（訂正済→V-ALL-EF-005）・V-KRV-E-008 mixed・V-ALL-EF-005 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
 
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 149 件、解決された資料 19 件（同一原典は duplicate_of を表示）。
+本文引用ID 162 件、解決された資料 20 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -485,6 +494,7 @@
 | S-SOJITZ-ER-004 | Sojitz News Release "Sojitz Acquires Electricity Retail Business in Australia"（Next Green Group、2025-11-26） | 双日株式会社 | 2025-11-26 | https://www.sojitz.com/en/news/article/20251126.html | full |  |
 | S-SOJITZ-E-007 | 双日株式会社 有価証券報告書 FY2023 第21期 (2023-04〜2024-03) | 双日株式会社 | 2024-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TMUB.pdf | partial |  |
 | S-SOJITZ-ER-006 | Freestate Electric Companies 公式ウェブサイト（トップ頁） | Freestate Electric |  | https://www.freestateelectric.com/ | partial |  |
+| S-KRV-E-002 | McClure Company 公式ウェブサイト（トップページ：サービス区分・Engineered Services・Energy の記述） | McClure Company |  | https://www.mcclureco.com/ | partial | S-SOJITZ-ER-007 |
 
 | 研究記録ID | 種別 | 状態・判定 | 要旨 |
 |---|---|---|---|
@@ -525,5 +535,27 @@
 | X-TRG-E-007 | transfers | refuted | 双日が親会社の石狩DC（2011）は冷却・PUEが中心メッセージ。差分：施設運営子会社が自ら設備を運転。運転責任仮説（H-TRG-E-09）で統合。 |
 | V-TRG-E-024 | validations | contradicts | 双日が親会社だった施設運営子会社の石狩DC（2011年）は、外気冷房・PUE1.11・空調コスト約4割減を開所時の中心メッセージとした。熱環境は電力より前面に出ており、転用は反証された。差分：運営主体が自らDC設備を運転する事業会社であり、… |
 | X-SOJITZ-ER-001 | transfers | proposed | 請負型（設計・施工・保守）と所有・運転型で開示指標が分かれるか。豊田通商のエネ・ビジョン（コージェネ・省エネ設備の設計施工）とユーラス（DC空調設備工事）を請負型として、性能値の有無を確認する。 |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| V-ALL-EF-003 | validations | mixed | 混合（V-ALL-E-006の件数と方式数を訂正）。①H-XE-01の検証23件のうち20件（W7時点の20件すべて）は当該社の設備層W5担当による自社への当てはめで、V-ALL-E-006の「20件中18件」は誤り。当該社以外の検証は3件… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| H-ALL-E-05 | hypotheses | registered | 【層横断・運用価値の帰属 v2】空調・熱設備の運用段階の便益は、業種名ではなく契約形態で帰属が決まる：熱源設備を所有し運転責任を負う契約（ユーティリティサービス・ES・地域冷暖房）の主体には長期の定額・使用料として帰属し、設計・施工・保守の… |
+| V-ALL-E-008 | validations | mixed | ［記録訂正あり：下表］混合。中核（熱源設備の運用便益は所有・運転主体に収益として帰属し、施工・設計側には工事・保守として戻る）は維持：Kenes（関西電力）や鹿島ESは熱源を所有し15年・定額で収益化し（C-KEPCO-ER-010、… |
+| H-ALL-EF-05 | hypotheses | registered | 【層横断・運用価値の帰属 v3】空調・熱設備の運用段階の価値の帰属は契約形態で分かれる。(a) 顧客がエネルギーを調達・支払うユーティリティサービス・エネルギーサービス（Kenes、鹿島ES型）では、省エネ・最適運用による水光熱費の削減（運… |
+| V-ALL-EF-005 | validations | mixed | 混合（V-ALL-E-008の「中核の帰属は維持」を訂正）。引用したKenesと鹿島ESの契約では、電気・ガス等の契約・支払いは顧客が行い、省エネ・最適運用による水光熱費の削減（運用便益）は顧客に帰属する。所有・運転主体は資本・保守・運転管… |
+| V-KRV-E-008 | validations | mixed | 真の反例（分類の誤り）だが、新しいデータで内容を補正する。①再現：記事はEllis Airを『HVAC design, installation, and energy-conservation services』、McClureを省エネ事… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
+| V-ALL-E-008 | H-XE-05で便益の帰属を契約形態で分けていなかった（ケネス／鹿島ESではエネルギーを顧客が調達）（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-005 |
 
 <!-- AUTO-SOURCES-END -->

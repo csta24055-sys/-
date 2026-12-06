@@ -1,5 +1,5 @@
 # 伊藤忠丸紅鉄鋼｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 MISI-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B1-W7：needs_fix／修正 MISI-equipment-W7FIX／再検証 AUDIT-equipment-R2-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -562,11 +562,24 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
 
 独立監査：W7で別担当（AUDIT-equipment-B1-W7）が実施し、判定は needs_fix（major 1件、minor 6件。audit/reviews/equipment_MISI.md）。本版はその指摘に対応した修正版で（MISI-equipment-W7FIX、修正記録は audit/findings/equipment_MISI_fixlog.md）、再検証を待つ。
 
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B1-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_MISI.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 6
+- 修正：MISI-equipment-W7FIX／修正記録 `audit/findings/equipment_MISI_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R2-W7／判定 **pass**／記録 `audit/reviews/equipment_MISI_recheck.md`
+- 未解決の指摘：なし
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRS-E-007（revalidated）、K-TRS-E-008（revalidated）、K-TRS-E-009（revalidated）、K-XE-008（revalidated）、K-XE-009（revalidated）、K-KANEMATSU-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-KANEMATSU-ER-001：V-KRV-E-003 inconclusive（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+
+<!-- AUDIT-STATUS-END -->
+
 <!-- AUTO-SOURCES-START -->
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 164 件、解決された資料 36 件（同一原典は duplicate_of を表示）。
+本文引用ID 175 件、解決された資料 36 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
@@ -656,5 +669,27 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
 | V-TRS-E-006 | validations | contradicts | MISIのサステナビリティレポート2026（p.10〜12）には削減貢献量の指標・目標は確認できず、環境価値は基準年比削減率目標と低炭素鋼材（ECOBO）・CFP/EPD支援という製品炭素の可視化で定義される。『削減貢献量を排出量の数十倍と… |
 | X-TRS-E-004 | transfers | refuted | MISIは鋼材のカテゴリー1・10を取扱数量ベースで算定・保証。原仮説自体も兼松で棄却（V-TRS-E-007）。 |
 | V-TRS-E-008 | validations | contradicts | MISIは取扱数量ベースでScope3カテゴリー1（47,054,616t）とカテゴリー10（鋼材種別の一次加工原単位、7,240,811t）を算定・限定的保証まで受けており、鋼材埋込炭素は可視化されている。商社では資材埋込炭素が不可視とい… |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| V-ALL-E-006 | validations | mixed | ［記録訂正あり：下表］混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| V-ALL-EF-003 | validations | mixed | 混合（V-ALL-E-006の件数と方式数を訂正）。①H-XE-01の検証23件のうち20件（W7時点の20件すべて）は当該社の設備層W5担当による自社への当てはめで、V-ALL-E-006の「20件中18件」は誤り。当該社以外の検証は3件… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| H-ALL-EF-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v3】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量×原単位 で表され、どの項が支配するかは主体の価値連鎖上の役割で決まる：燃焼資産の保有主… |
+| V-ALL-E-002 | validations | mixed | ［記録訂正あり：下表］混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| V-ALL-EF-002 | validations | mixed | 混合（V-ALL-E-002の結論「関係式に活動量項を加える」を撤回）。①Scope1と現場燃料の連動（9件中8件同符号、鹿島0.996・竹中0.964）は、燃料がScope1の算定入力であることによるほぼ定義上の関係で、活動量の寄与の証拠… |
+| V-KRV-E-009 | validations | contradicts | ［記録訂正あり：下表］真の反例。①再現：Scope1・Scope2（マーケット・ロケーション）・合計・基準年比、軽油・延べ床面積の系列は原典と一致した。2025年の合計102,485tがマーケット基準との和である点（C-TAKENAKA-ER-001、記録訂正C… |
+| V-KRV-E-012 | validations | contradicts | ［記録訂正あり：下表］真の反例。①再現：グループScope1+2の前年比+14.7%・−3.5%・+4.3%・−8.8%、単体の現場化石燃料59.7→75.2万MWh（+26%）は原典と一致した。2021・2022年度の※2はカテゴリ13のダブルカウント見直しで… |
+| K-KANEMATSU-ER-001 | counterexamples | revalidated | 兼松は2025年9月にインドネシアで屋根置き太陽光のレンタル事業を営むPT Alam Energy Indonesiaへ出資し、事業拡大と脱炭素ソリューション提供を推進すると述べる。性能（発電量）に依存する物理的エネルギーサービスを資本で取… |
+| V-KRV-E-003 | validations | inconclusive | 事実としては真、反例としては未成立（潜在的）。①有報では PT Alam Energy Renewables は『関連会社の子会社』で、兼松は同社に1,069百万円の債務保証を負う（C-KRV-E-005）。出資先は持分法の関連会社側で、兼… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 |
+| V-KRV-E-009 | H-XE-03の再検証で現場燃料を活動量として扱った。排出の構成要素でない活動量（連結売上・単体建設事業売上）で再試験すると、4年とも原単位項が優勢である。反例K-TAKENAKA-ER-001は真の反例として残るが、欠けている項は活動量ではなく建設の現場燃料原単位（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-002 |
+| V-KRV-E-012 | H-XE-03の再検証で現場燃料を活動量として扱った。FY2024の論拠（Scope1が現場燃料と同方向）は撤回。反例K-KAJIMA-ER-001が真の反例として成り立つのはFY2022に限られ、FY2023〜FY2025はScope1と活動量が逆方向（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-003 |
 
 <!-- AUTO-SOURCES-END -->
