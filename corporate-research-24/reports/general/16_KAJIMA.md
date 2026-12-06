@@ -301,6 +301,7 @@ m(t)＋開発利益 ──▶ 純利益 ──▶ [K：資本容量] ──▶ �
 
 - 独立監査：AUDIT-general-B5-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_KAJIMA.md`
 - 指摘件数（重大度×状態）：minor open 2
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘なし
 - 未解決の指摘（2件）：AUD-GEN-KAJIMA-01（minor）、AUD-GEN-KAJIMA-02（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-GCN-G-005（revalidated）、K-GCN-G-006（revalidated）、K-GCN-G-009（revalidated）、K-XG-001（revalidated）、K-XG-007（revalidated）、K-KAJIMA-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-KAJIMA-GR-001：V-KRV-G-006 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

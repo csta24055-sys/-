@@ -450,6 +450,7 @@ C_s（本体）─賃料改定 τ─→ 安定利益 ─→ 配当（累進）�
 - 指摘件数（重大度×状態）：major resolved 2、minor resolved 5
 - 修正：MEC-general-W7FIX／修正記録 `audit/findings/general_MEC_fixlog.md`
 - 修正の独立再検証：AUDIT-general-R2-W7／判定 **pass**／記録 `audit/reviews/general_MEC_recheck.md`
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘なし
 - 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-RED-G-001（revalidated）、K-RED-G-002（revalidated）、K-RED-G-004（revalidated）、K-XG-008（revalidated）、K-XG-009（revalidated）、K-TOBU_REAL_ESTATE-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 

@@ -451,10 +451,11 @@ H-CHUBU-GR-03の本文は、境界成分を約11pt、増加成分を約23ptと�
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-general-B1-W7／判定 **needs_fix**／記録 `audit/reviews/general_CHUBU.md`
-- 指摘件数（重大度×状態）：major resolved 1、minor resolved 1
+- 指摘件数（重大度×状態）：major resolved 1、minor open 1・resolved 1
 - 修正：CHUBU-general-W7FIX／修正記録 `audit/findings/general_CHUBU_fixlog.md`
 - 修正の独立再検証：AUDIT-general-R1-W7／判定 **pass**／記録 `audit/reviews/general_CHUBU_recheck.md`
-- 未解決の指摘：なし
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘 1 件
+- 未解決の指摘（1件）：AUD-FIN-GEN-05（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-PWR-G-001（revalidated）、K-PWR-G-005（revalidated）、K-PWR-G-007（revalidated）、K-PWR-G-008（revalidated）、K-PWR-G-010（revalidated）、K-XG-011（revalidated）、K-TOYOTA_TSUSHO-GR-01（revalidated）、K-KEPCO-GR-001（revalidated）、K-CHUBU-GR-001（revalidated）、K-CHUBU-GR-002（revalidated）、K-CHUBU-GR-003（revalidated）、K-TEPCO-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-TOYOTA_TSUSHO-GR-01：V-ALL-G-003 mixed（訂正済→V-ALL-GF-001）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-001 mixed・V-ALL-GF-002 inconclusive；K-KEPCO-GR-001：V-ALL-G-002 contradicts（訂正済→V-ALL-GF-003）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-002 inconclusive・V-ALL-GF-003 contradicts；K-CHUBU-GR-001：V-KRV-G-001 mixed（真の反例）；K-CHUBU-GR-002：V-KRV-G-002 supports（真の反例とは認めず）・発見者の判定と不一致；K-CHUBU-GR-003：V-KRV-G-003 mixed（真の反例）；K-TEPCO-GR-001：V-KRV-G-001 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 

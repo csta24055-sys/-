@@ -278,6 +278,7 @@
 
 - 独立監査：AUDIT-general-B3-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_TEPCO.md`
 - 指摘件数（重大度×状態）：minor open 7
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘なし
 - 未解決の指摘（7件）：AUD-GEN-TEPCO-01（minor）、AUD-GEN-TEPCO-02（minor）、AUD-GEN-TEPCO-03（minor）、AUD-GEN-TEPCO-04（minor）、AUD-GEN-TEPCO-05（minor）、AUD-GEN-TEPCO-06（minor）、AUD-GEN-TEPCO-07（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-PWR-G-001（revalidated）、K-PWR-G-003（revalidated）、K-PWR-G-004（revalidated）、K-PWR-G-005（revalidated）、K-PWR-G-008（revalidated）、K-XG-011（revalidated）、K-TOYOTA_TSUSHO-GR-01（revalidated）、K-KEPCO-GR-001（revalidated）、K-CHUBU-GR-001（revalidated）、K-CHUBU-GR-002（revalidated）、K-CHUBU-GR-003（revalidated）、K-TEPCO-GR-001（revalidated）、K-TEPCO-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-TOYOTA_TSUSHO-GR-01：V-ALL-G-003 mixed（訂正済→V-ALL-GF-001）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-001 mixed・V-ALL-GF-002 inconclusive；K-KEPCO-GR-001：V-ALL-G-002 contradicts（訂正済→V-ALL-GF-003）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-002 inconclusive・V-ALL-GF-003 contradicts；K-CHUBU-GR-001：V-KRV-G-001 mixed（真の反例）；K-CHUBU-GR-002：V-KRV-G-002 supports（真の反例とは認めず）・発見者の判定と不一致；K-CHUBU-GR-003：V-KRV-G-003 mixed（真の反例）；K-TEPCO-GR-001：V-KRV-G-001 mixed（真の反例）；K-TEPCO-GR-002：V-KRV-G-005 contradicts（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

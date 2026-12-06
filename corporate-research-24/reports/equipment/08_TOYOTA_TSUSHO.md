@@ -414,6 +414,7 @@ P は O の名義に現れ、本体には A と B に変換されて現れる
 - 指摘件数（重大度×状態）：major resolved 1、minor open 1・resolved 4
 - 修正：TOYOTA_TSUSHO-equipment-W7FIX／修正記録 `audit/findings/equipment_TOYOTA_TSUSHO_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R1-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_TOYOTA_TSUSHO_recheck.md`
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
 - 未解決の指摘（1件）：AUD-EQU-TOYOTA_TSUSHO-R-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-E-004（revalidated）、K-TRG-E-005（revalidated）、K-TRG-E-008（revalidated）、K-XE-010（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 

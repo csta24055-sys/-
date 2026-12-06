@@ -507,6 +507,7 @@ W1B（collection_addendum_W1B.md）が挙げた6点の矛盾に、本報告で�
 - 修正の独立再検証：AUDIT-general-R3-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_EXEO_recheck.md`
 - 後継版確認（W7S）の指摘への修正：EXEO-general-W7FIX2／修正記録 `audit/findings/general_EXEO_fixlog2.md`
 - その修正の独立再検証：AUDIT-general-RS-W7／判定 **pass**／記録 `audit/reviews/general_EXEO_recheck2.md`
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘なし
 - 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-EIC-G-007（revalidated）、K-EIC-G-008（revalidated）、K-EIC-G-009（revalidated）、K-EIC-G-010（revalidated）、K-EXEO-GR-001（revalidated）、K-EXEO-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-EXEO-GR-001：V-KRV-G-008 contradicts（真の反例）・発見者の判定と不一致；K-EXEO-GR-002：V-KRV-G-009 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

@@ -474,6 +474,7 @@
 - 指摘件数（重大度×状態）：major resolved 1、minor resolved 4
 - 修正：KEPCO-general-W7FIX／修正記録 `audit/findings/general_KEPCO_fixlog.md`
 - 修正の独立再検証：AUDIT-general-R1-W7／判定 **pass**／記録 `audit/reviews/general_KEPCO_recheck.md`
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘なし
 - 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-PWR-G-001（revalidated）、K-PWR-G-002（revalidated）、K-PWR-G-008（revalidated）、K-XG-011（revalidated）、K-TOYOTA_TSUSHO-GR-01（revalidated）、K-KEPCO-GR-001（revalidated）、K-CHUBU-GR-002（revalidated）、K-CHUBU-GR-003（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-TOYOTA_TSUSHO-GR-01：V-ALL-G-003 mixed（訂正済→V-ALL-GF-001）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-001 mixed・V-ALL-GF-002 inconclusive；K-KEPCO-GR-001：V-ALL-G-002 contradicts（訂正済→V-ALL-GF-003）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-002 inconclusive・V-ALL-GF-003 contradicts；K-CHUBU-GR-002：V-KRV-G-002 supports（真の反例とは認めず）・発見者の判定と不一致；K-CHUBU-GR-003：V-KRV-G-003 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

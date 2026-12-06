@@ -724,6 +724,7 @@
 - 指摘件数（重大度×状態）：major resolved 3、minor open 1・resolved 4
 - 修正：KANEMATSU-equipment-W7FIX／修正記録 `audit/findings/equipment_KANEMATSU_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R1-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_KANEMATSU_recheck.md`
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
 - 未解決の指摘（1件）：AUD-EQU-KANEMATSU-R-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRS-E-001（revalidated）、K-TRS-E-002（revalidated）、K-TRS-E-003（revalidated）、K-TRS-E-004（revalidated）、K-TRS-E-005（revalidated）、K-TRS-E-006（revalidated）、K-XE-008（revalidated）、K-XE-009（revalidated）、K-KANEMATSU-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-KANEMATSU-ER-001：V-KRV-E-003 inconclusive（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

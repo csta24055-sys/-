@@ -395,6 +395,7 @@
 
 - 独立監査：AUDIT-general-B5-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_SHINRYO.md`
 - 指摘件数（重大度×状態）：minor open 3
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘なし
 - 未解決の指摘（3件）：W2-ACC-03（minor）、AUD-GEN-SHINRYO-01（minor）、AUD-GEN-SHINRYO-02（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-HVC-G-001（revalidated）、K-HVC-G-005（revalidated）、K-HVC-G-008（revalidated）、K-XG-002（revalidated）、K-XG-010（revalidated）、K-SHINRYO-GR-001（revalidated）、K-SANKI-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-SHINRYO-GR-001：V-ALL-G-011 mixed；K-SANKI-GR-001：V-ALL-G-010 mixed（訂正済→V-ALL-GF-005）・V-ALL-GF-005 mixed（訂正済→V-ALL-GF2-001）・V-ALL-GF2-001 mixed。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

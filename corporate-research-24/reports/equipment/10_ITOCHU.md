@@ -469,6 +469,7 @@
 - 指摘件数（重大度×状態）：major resolved 1、minor open 2・resolved 2
 - 修正：ITOCHU-equipment-W7FIX／修正記録 `audit/findings/equipment_ITOCHU_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R2-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_ITOCHU_recheck.md`
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
 - 未解決の指摘（2件）：AUD-EQU-ITOCHU-R-01（minor）、AUD-EQU-ITOCHU-R-02（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-E-001（revalidated）、K-TRG-E-006（revalidated）、K-XE-010（revalidated）、K-ITOCHU-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-TRG-E-006：V-KRV2-E-005 contradicts（真の反例）；K-ITOCHU-ER-001：V-KRV-E-007 contradicts・V-KRV2-E-005 contradicts（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

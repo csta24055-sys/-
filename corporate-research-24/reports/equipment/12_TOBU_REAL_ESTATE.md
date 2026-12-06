@@ -491,6 +491,7 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 - 指摘件数（重大度×状態）：major resolved 1、minor resolved 4
 - 修正：TOBU_REAL_ESTATE-equipment-W7FIX／修正記録 `audit/findings/equipment_TOBU_REAL_ESTATE_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R2-W7／判定 **pass**／記録 `audit/reviews/equipment_TOBU_REAL_ESTATE_recheck.md`
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
 - 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-RED-E-003（revalidated）、K-RED-E-007（revalidated）、K-XE-004（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 

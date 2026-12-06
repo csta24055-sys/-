@@ -564,6 +564,7 @@ FY2025は、業績・排出・設計指標が同じ方向に動いていない�
 - 指摘件数（重大度×状態）：major resolved 1、minor open 1・resolved 3
 - 修正：KAJIMA-equipment-W7FIX／修正記録 `audit/findings/equipment_KAJIMA_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R3-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_KAJIMA_recheck.md`
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
 - 未解決の指摘（1件）：AUD-EQU-KAJIMA-R-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-GCN-E-003（revalidated）、K-TAKENAKA-ER-001（revalidated）、K-TAISEI-ER-001（revalidated）、K-KAJIMA-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-TAKENAKA-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-009 contradicts（訂正済→V-KRV2-E-002）・V-ALL-EF-002 mixed・V-KRV2-E-002 contradicts・V-KRV2-E-004 inconclusive（真の反例）；K-TAISEI-ER-001：V-ALL-E-005 contradicts；K-KAJIMA-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-012 contradicts（訂正済→V-KRV2-E-003）・V-ALL-EF-002 mixed・V-KRV2-E-003 contradicts・V-KRV2-E-004 inconclusive（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

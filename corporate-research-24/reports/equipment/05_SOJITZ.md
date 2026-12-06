@@ -460,8 +460,9 @@
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-equipment-B3-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_SOJITZ.md`
-- 指摘件数（重大度×状態）：minor open 5
-- 未解決の指摘（5件）：AUD-EQU-SOJITZ-01（minor）、AUD-EQU-SOJITZ-02（minor）、AUD-EQU-SOJITZ-03（minor）、AUD-EQU-SOJITZ-04（minor）、AUD-EQU-SOJITZ-05（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 指摘件数（重大度×状態）：minor open 6
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘 1 件
+- 未解決の指摘（6件）：AUD-EQU-SOJITZ-01（minor）、AUD-EQU-SOJITZ-02（minor）、AUD-EQU-SOJITZ-03（minor）、AUD-EQU-SOJITZ-04（minor）、AUD-EQU-SOJITZ-05（minor）、AUD-FIN-EQU-05（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-E-003（revalidated）、K-TRG-E-004（revalidated）、K-XE-010（revalidated）、K-SOJITZ-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-SOJITZ-ER-001：V-ALL-E-008 mixed（訂正済→V-ALL-EF-005）・V-KRV-E-008 mixed・V-ALL-EF-005 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 

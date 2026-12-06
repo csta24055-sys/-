@@ -643,12 +643,13 @@ FY2025には、資本について次の事象があった。
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-ALL-general-W7／判定 **needs_fix**／記録 `audit/reviews/general_ALL.md`
-- 指摘件数（重大度×状態）：major resolved 6、minor open 1・resolved 16
+- 指摘件数（重大度×状態）：major open 1・resolved 6、minor open 3・resolved 16
 - 修正：ALL-general-W7FIX／修正記録 `audit/findings/general_ALL_fixlog.md`
 - 修正の独立再検証：AUDIT-ALL-general-R-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_ALL_recheck.md`
 - 統合の再検証で見つかった指摘への第2次修正：ALL-general-W7FIX2／修正記録 `audit/findings/general_ALL_fixlog2.md`
 - その修正の独立再検証：AUDIT-general-RS-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_ALL_recheck2.md`
-- 未解決の指摘（1件）：AUD-GEN-ALL-RS-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘 3 件
+- 未解決の指摘（4件）：AUD-GEN-ALL-RS-01（minor）、AUD-FIN-GEN-02（major）、AUD-FIN-GEN-03（minor）、AUD-FIN-GEN-04（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-KANEMATSU-GR-001（revalidated）、K-TOYOTA_TSUSHO-GR-01（revalidated）、K-KEPCO-GR-001（revalidated）、K-SANKI-GR-001（revalidated）、K-TAKASAGO-GR-001（revalidated）、K-TAKASAGO-GR-002（revalidated）、K-EXEO-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-TOYOTA_TSUSHO-GR-01：V-ALL-G-003 mixed（訂正済→V-ALL-GF-001）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-001 mixed・V-ALL-GF-002 inconclusive；K-KEPCO-GR-001：V-ALL-G-002 contradicts（訂正済→V-ALL-GF-003）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-002 inconclusive・V-ALL-GF-003 contradicts；K-SANKI-GR-001：V-ALL-G-010 mixed（訂正済→V-ALL-GF-005）・V-ALL-GF-005 mixed（訂正済→V-ALL-GF2-001）・V-ALL-GF2-001 mixed；K-TAKASAGO-GR-001：V-ALL-G-012 mixed；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed；K-EXEO-GR-001：V-KRV-G-008 contradicts（真の反例）・発見者の判定と不一致。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 

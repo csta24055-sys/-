@@ -304,6 +304,7 @@
 - 指摘件数（重大度×状態）：major resolved 1、minor resolved 3
 - 修正：MEC-equipment-W7FIX／修正記録 `audit/findings/equipment_MEC_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R2-W7／判定 **pass**／記録 `audit/reviews/equipment_MEC_recheck.md`
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
 - 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-RED-E-003（revalidated）、K-RED-E-004（revalidated）、K-RED-E-006（revalidated）、K-XE-004（revalidated）、K-MEC-ER-001（revalidated）、K-MEC-ER-002（revalidated）、K-MEC-ER-003（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-MEC-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-013 mixed（真の反例）；K-MEC-ER-002：V-KRV-E-014 mixed（真の反例）；K-MEC-ER-003：V-ALL-E-008 mixed（訂正済→V-ALL-EF-005）・V-KRV-E-015 inconclusive・V-ALL-EF-005 mixed（真の反例とは認めず）・発見者の判定と不一致。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

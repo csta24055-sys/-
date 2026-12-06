@@ -71,43 +71,43 @@
   "statute": 1,
   "academic_proceedings": 8
  },
- "reviews_total": 1603,
+ "reviews_total": 1613,
  "reviews_by_coverage": {
-  "partial": 803,
+  "partial": 813,
   "full": 399,
   "metadata": 159,
   "excerpt": 242
  },
- "claims_total": 3970,
+ "claims_total": 3982,
  "claims_by_layer": {
-  "equipment": 1814,
-  "general": 2156
+  "equipment": 1823,
+  "general": 2159
  },
  "claims_by_kind": {
-  "fact": 3303,
-  "estimate": 116,
-  "inference": 481,
+  "fact": 3306,
+  "estimate": 122,
+  "inference": 484,
   "interpretation": 70
  },
  "claims_with_contradicting_evidence": 20,
  "metrics_total": 7060,
  "metrics_null_values": 0,
- "hypotheses_total": 469,
+ "hypotheses_total": 473,
  "hypotheses_by_status": {
   "candidate": 171,
-  "registered": 278,
+  "registered": 282,
   "untestable": 7,
   "rejected": 13
  },
- "hypotheses_superseded": 200,
- "validations_total": 931,
+ "hypotheses_superseded": 203,
+ "validations_total": 943,
  "validations_by_verdict": {
-  "mixed": 357,
-  "contradicts": 195,
-  "inconclusive": 192,
+  "mixed": 364,
+  "contradicts": 198,
+  "inconclusive": 194,
   "supports": 187
  },
- "validations_out_of_sample": 774,
+ "validations_out_of_sample": 775,
  "transfers_by_status": {
   "partially_supported": 95,
   "testing": 12,
@@ -117,8 +117,8 @@
   "proposed": 13
  },
  "counterexamples_by_status": {
-  "revalidated": 195,
-  "returned": 1
+  "revalidated": 194,
+  "returned": 2
  },
  "claims_per_company_layer": {
   "SHIMIZU/equipment": 65,
@@ -136,14 +136,14 @@
   "KEPCO/equipment": 82,
   "SHINRYO/general": 86,
   "KEPCO/general": 81,
-  "KAJIMA/equipment": 78,
+  "KAJIMA/equipment": 80,
   "KANEMATSU/equipment": 87,
   "SANKI/equipment": 75,
   "CHUBU/general": 76,
   "SHIMIZU/general": 89,
   "KANEMATSU/general": 84,
   "TAISEI/equipment": 73,
-  "SANKI/general": 87,
+  "SANKI/general": 88,
   "CHUBU/equipment": 61,
   "KANDENKO/equipment": 72,
   "JPOWER/general": 82,
@@ -156,7 +156,7 @@
   "SUMITOMO_CORP/general": 96,
   "EXEO/equipment": 74,
   "SUMITOMO_CORP/equipment": 84,
-  "TAKENAKA/equipment": 104,
+  "TAKENAKA/equipment": 106,
   "ITOCHU/general": 111,
   "MJD/equipment": 83,
   "MEC/equipment": 114,
@@ -164,13 +164,13 @@
   "TAISEI/general": 103,
   "EXEO/general": 123,
   "MISI/general": 79,
-  "ITOCHU/equipment": 59,
+  "ITOCHU/equipment": 60,
   "TOBU_REAL_ESTATE/general": 82,
   "TOBU_REAL_ESTATE/equipment": 79,
   "OBAYASHI/general": 101,
   "TAKENAKA/general": 91,
-  "ALL/general": 36,
-  "ALL/equipment": 30
+  "ALL/general": 38,
+  "ALL/equipment": 34
  },
  "tasks_by_status": {
   "planned": 27,
@@ -183,16 +183,20 @@
  },
  "audit_issues_by_severity_status": {
   "critical/resolved": 4,
-  "major/resolved": 68,
-  "minor/resolved": 136,
-  "minor/open": 89,
-  "major/open": 14
+  "major/resolved": 85,
+  "minor/resolved": 165,
+  "minor/open": 85,
+  "major/open": 2
  },
  "model_runs": [
   "RUN-ALL-E-01",
   "RUN-ALL-E-02",
   "RUN-ALL-E-03",
   "RUN-ALL-E-04",
+  "RUN-ALL-EF-01",
+  "RUN-ALL-EF-02",
+  "RUN-ALL-EF-03",
+  "RUN-ALL-EF-04",
   "RUN-ALL-G-01",
   "RUN-ALL-G-02",
   "RUN-ALL-G-03",
@@ -200,6 +204,9 @@
   "RUN-ALL-GF-01",
   "RUN-ALL-GF-02",
   "RUN-ALL-GF-03",
+  "RUN-ALL-GF2-01",
+  "RUN-ALL-GF2-02",
+  "RUN-ALL-GF2-03",
   "RUN-CHUBU-ER-01",
   "RUN-CORE-MARKET-001",
   "RUN-EIC-E-01",

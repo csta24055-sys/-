@@ -262,6 +262,7 @@ reports/equipment/01_TEPCO.md の本文は、下表の仮説が他社の報告�
 - 指摘件数（重大度×状態）：major resolved 1、minor resolved 5
 - 修正：TEPCO-equipment-W7FIX／修正記録 `audit/findings/equipment_TEPCO_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R1-W7／判定 **pass**／記録 `audit/reviews/equipment_TEPCO_recheck.md`
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
 - 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-PWR-E-001（revalidated）、K-PWR-E-002（revalidated）、K-PWR-E-003（revalidated）、K-PWR-E-004（revalidated）、K-XE-001（revalidated）、K-XE-002（revalidated）、K-XE-003（revalidated）、K-JPOWER-ER-001（revalidated）、K-CHUBU-ER-001（revalidated）、K-CHUBU-ER-002（revalidated）、K-TEPCO-ER-001（revalidated）、K-TEPCO-ER-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-JPOWER-ER-001：V-ALL-E-006 mixed（訂正済→V-ALL-EF-003）・V-KRV-E-001 mixed・V-ALL-EF-003 mixed（真の反例）；K-CHUBU-ER-001：V-ALL-E-007 mixed（訂正済→V-ALL-EF-004）・V-KRV-E-004 mixed・V-ALL-EF-004 mixed（真の反例）；K-CHUBU-ER-002：V-KRV-E-005 mixed（真の反例）；K-TEPCO-ER-001：V-KRV-E-005 mixed（真の反例）；K-TEPCO-ER-002：V-ALL-E-006 mixed（訂正済→V-ALL-EF-003）・V-KRV-E-006 mixed・V-ALL-EF-003 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

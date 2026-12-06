@@ -461,8 +461,9 @@ reports/equipment/06_MARUBENI.md の本文は、下表の仮説が他社の報�
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-equipment-B1-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_MARUBENI.md`
-- 指摘件数（重大度×状態）：minor open 8
-- 未解決の指摘（8件）：AUD-EQU-MARUBENI-01（minor）、AUD-EQU-MARUBENI-02（minor）、AUD-EQU-MARUBENI-03（minor）、AUD-EQU-MARUBENI-04（minor）、AUD-EQU-MARUBENI-05（minor）、AUD-EQU-MARUBENI-06（minor）、AUD-EQU-MARUBENI-07（minor）、AUD-EQU-MARUBENI-08（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 指摘件数（重大度×状態）：minor open 9
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘 1 件
+- 未解決の指摘（9件）：AUD-EQU-MARUBENI-01（minor）、AUD-EQU-MARUBENI-02（minor）、AUD-EQU-MARUBENI-03（minor）、AUD-EQU-MARUBENI-04（minor）、AUD-EQU-MARUBENI-05（minor）、AUD-EQU-MARUBENI-06（minor）、AUD-EQU-MARUBENI-07（minor）、AUD-EQU-MARUBENI-08（minor）、AUD-FIN-EQU-07（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRG-E-002（revalidated）、K-TRG-E-004（revalidated）、K-TRG-E-005（revalidated）、K-XE-010（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 
 <!-- AUDIT-STATUS-END -->

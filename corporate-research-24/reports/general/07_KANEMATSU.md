@@ -293,6 +293,7 @@ W1は資料が少ない単位だった。本タスクでは不足を補うため
 - 指摘件数（重大度×状態）：major resolved 1、minor resolved 5
 - 修正：KANEMATSU-general-W7FIX／修正記録 `audit/findings/general_KANEMATSU_fixlog.md`
 - 修正の独立再検証：AUDIT-general-R2-W7／判定 **pass**／記録 `audit/reviews/general_KANEMATSU_recheck.md`
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘なし
 - 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRS-G-001（revalidated）、K-TRS-G-003（revalidated）、K-TRS-G-006（revalidated）、K-TRS-G-007（revalidated）、K-KANEMATSU-GR-001（revalidated）、K-KANEMATSU-GR-002（revalidated）、K-TAKASAGO-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-KANEMATSU-GR-002：V-ALL-G-001 contradicts；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。

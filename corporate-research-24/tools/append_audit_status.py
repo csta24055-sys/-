@@ -49,7 +49,7 @@ def block(layer, cid):
     a_p = ROOT / f'audit/reviews/{rid}.md'
     if not a_p.is_file():
         return None
-    owners = {f'{cid}-{layer}-W5', f'{cid}-{layer}-W7FIX', f'{cid}-{layer}-W7FIX2'} if cid != 'ALL' else {f'ALL-{layer}-W7', f'ALL-{layer}-W7FIX'}
+    owners = {f'{cid}-{layer}-W5', f'{cid}-{layer}-W7FIX', f'{cid}-{layer}-W7FIX2', f'{cid}-{layer}-W7FIX3'} if cid != 'ALL' else {f'ALL-{layer}-W7', f'ALL-{layer}-W7FIX'}
     iss = [r for r in csvrows('audit/issues.csv') if r['owner'] in owners and (cid == 'ALL' or not r['owner'].startswith('ALL-'))]
     cnt = collections.Counter((r['severity'], r['status']) for r in iss)
     sev = ['critical', 'major', 'minor']
@@ -70,6 +70,17 @@ def block(layer, cid):
     r2_p = ROOT / f'audit/reviews/{rid}_recheck2.md'
     if r2_p.is_file():
         L.append(f'- その修正の独立再検証：{writer_of(f"audit/reviews/{rid}_recheck2.md") or "（不明）"}／判定 **{verdict(r2_p)}**／記録 `audit/reviews/{rid}_recheck2.md`')
+    fin_p = ROOT / f'audit/reviews/final_{layer}.md'
+    if fin_p.is_file():
+        fin = [r for r in iss if r['id'].startswith('AUD-FIN-')]
+        L.append(f'- 層の最終独立監査：{writer_of(f"audit/reviews/final_{layer}.md") or "（不明）"}／層の判定 **{verdict(fin_p)}**／記録 `audit/reviews/final_{layer}.md`'
+                 + (f'／本報告への指摘 {len(fin)} 件' if fin else '／本報告への指摘なし'))
+    f3_p = ROOT / f'audit/findings/{rid}_fixlog3.md'
+    if f3_p.is_file():
+        L.append(f'- 最終独立監査の指摘への修正：{writer_of(f"audit/findings/{rid}_fixlog3.md") or "（不明）"}／修正記録 `audit/findings/{rid}_fixlog3.md`')
+    r3_p = ROOT / f'audit/reviews/{rid}_recheck3.md'
+    if r3_p.is_file():
+        L.append(f'- その修正の独立再検証：{writer_of(f"audit/reviews/{rid}_recheck3.md") or "（不明）"}／判定 **{verdict(r3_p)}**／記録 `audit/reviews/{rid}_recheck3.md`')
     open_ = [r for r in iss if r['status'] == 'open']
     if open_:
         L.append(f'- 未解決の指摘（{len(open_)}件）：' + '、'.join(f'{r["id"]}（{r["severity"]}）' for r in open_)
@@ -138,22 +149,24 @@ def returned_ks(layer, cid):
 def status_line(layer, cid):
     """second line of the report, derived from the audit ledger (replaces the writer's provisional status)"""
     rid = f'{layer}_{cid}'
-    a_p, f_p, r_p = (ROOT / f'audit/reviews/{rid}.md', ROOT / f'audit/findings/{rid}_fixlog.md',
-                     ROOT / f'audit/reviews/{rid}_recheck.md')
-    a = f'監査 {writer_of(f"audit/reviews/{rid}.md") or "（不明）"}：{verdict(a_p)}'
-    r2_p = ROOT / f'audit/reviews/{rid}_recheck2.md'
-    if r2_p.is_file():
-        first = (f'／修正 {writer_of(f"audit/findings/{rid}_fixlog.md")}／再検証 {writer_of(f"audit/reviews/{rid}_recheck.md")}：{verdict(r_p)}'
-                 if r_p.is_file() else '')
-        lab2 = '第2次修正' if cid == 'ALL' else '後継版確認の修正'
-        return (f'状態：W7修正版・独立再検証済み（{a}{first}／{lab2} {writer_of(f"audit/findings/{rid}_fixlog2.md") or "（不明）"}'
-                f'／再検証 {writer_of(f"audit/reviews/{rid}_recheck2.md") or "（不明）"}：{verdict(r2_p)}）・未解決の指摘は末尾「独立監査の状況」')
-    if r_p.is_file():
-        return (f'状態：W7修正版・独立再検証済み（{a}／修正 {writer_of(f"audit/findings/{rid}_fixlog.md") or "（不明）"}'
-                f'／再検証 {writer_of(f"audit/reviews/{rid}_recheck.md") or "（不明）"}：{verdict(r_p)}）・未解決の指摘は末尾「独立監査の状況」')
-    if f_p.is_file():
-        return f'状態：W7修正版・修正の独立再検証は未了（{a}／修正 {writer_of(f"audit/findings/{rid}_fixlog.md") or "（不明）"}）・末尾「独立監査の状況」参照'
-    return f'状態：独立監査済み（{a}；修正担当は起動せず）・未解決の指摘は末尾「独立監査の状況」'
+    a = f'監査 {writer_of(f"audit/reviews/{rid}.md") or "（不明）"}：{verdict(ROOT / f"audit/reviews/{rid}.md")}'
+    rounds = [('', '修正'), ('2', '第2次修正' if cid == 'ALL' else '後継版確認の修正'), ('3', '最終監査の修正')]
+    segs, fixed, pending = [a], False, False
+    for n, lab in rounds:
+        f_p, r_p = ROOT / f'audit/findings/{rid}_fixlog{n}.md', ROOT / f'audit/reviews/{rid}_recheck{n}.md'
+        if r_p.is_file():
+            if f_p.is_file():
+                segs.append(f'{lab} {writer_of(f"audit/findings/{rid}_fixlog{n}.md") or "（不明）"}')
+            segs.append(f'再検証 {writer_of(f"audit/reviews/{rid}_recheck{n}.md") or "（不明）"}：{verdict(r_p)}')
+            fixed, pending = True, False
+        elif f_p.is_file():
+            segs.append(f'{lab} {writer_of(f"audit/findings/{rid}_fixlog{n}.md") or "（不明）"}')
+            fixed, pending = True, True
+    if not fixed:
+        return f'状態：独立監査済み（{a}；修正担当は起動せず）・未解決の指摘は末尾「独立監査の状況」'
+    if pending:
+        return f'状態：W7修正版・修正の独立再検証は未了（{"／".join(segs)}）・末尾「独立監査の状況」参照'
+    return f'状態：W7修正版・独立再検証済み（{"／".join(segs)}）・未解決の指摘は末尾「独立監査の状況」'
 
 
 def apply(path):

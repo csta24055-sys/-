@@ -549,6 +549,7 @@
 - 指摘件数（重大度×状態）：major resolved 1、minor open 2・resolved 6
 - 修正：SHIMIZU-general-W7FIX／修正記録 `audit/findings/general_SHIMIZU_fixlog.md`
 - 修正の独立再検証：AUDIT-general-R3-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_SHIMIZU_recheck.md`
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘なし
 - 未解決の指摘（2件）：AUD-GEN-SHIMIZU-R-01（minor）、AUD-GEN-SHIMIZU-R-02（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-GCN-G-008（revalidated）、K-GCN-G-014（revalidated）、K-XG-001（revalidated）、K-XG-007（revalidated）、K-KANEMATSU-GR-001（revalidated）、K-KAJIMA-GR-001（revalidated）、K-TAKASAGO-GR-002（revalidated）、K-SHIMIZU-GR-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-KAJIMA-GR-001：V-KRV-G-006 mixed（真の反例）；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed；K-SHIMIZU-GR-001：V-KRV-G-007 contradicts（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
