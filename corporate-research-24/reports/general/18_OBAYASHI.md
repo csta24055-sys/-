@@ -404,3 +404,122 @@ c(t)↑ → [R：固定価格の手持ち工事B] → 引当金の計上（即�
   - AUD-GEN-OBAYASHI-04：白石・蓮輪両氏の略歴と在任期を補った（C-OBAYASHI-GF-006）。
 - W6Vの独立検証（H-OBAYASHI-GR-01〜03）の判定と統合仮説を、「仮説・検証・反例」に反映した。
 - 本修正版は、再検証を待っている。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 198 件、解決された資料 44 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-OBAYASHI-G2-009 | 法人番号公表サイト 株式会社大林組の情報 | 国税庁 |  | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010401088742 | full | S-OBAYASHI-E-024 |
+| S-OBAYASHI-G2-010 | 国土交通省ネガティブ情報等検索サイト 株式会社大林組（2026年7月24日処分） | 国土交通省 | 2026-07-24 | https://www.mlit.go.jp/nega-inf/cgi-bin/search.cgi?EID=search&jigyoubunya=kensetugyousya&no=1949 | full |  |
+| S-OBAYASHI-G-001 | 株式会社大林組 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（関東財務局提出） | 2026-06-24 | https://data.swcms.net/file/obayashi-ir/dam/jcr:f180e467-5834-4ba0-ab54-c456f6181cc6/S100YITC.pdf（大林組IR掲載、EDINET書類番号S100YITC） | partial |  |
+| S-OBAYASHI-G2-002 | 有価証券報告書 第112期（2015年4月1日〜2016年3月31日） | 株式会社大林組（EDINET提出） | 2016-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZDM.pdf | full | S-OBAYASHI-E-009 |
+| S-OBAYASHI-G2-001 | 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | full | S-OBAYASHI-E-001 |
+| S-OBAYASHI-G2-006 | 半期報告書 第123期中（2026年4月1日〜2026年9月30日） | 株式会社大林組（EDINET提出） | 2026-11-13 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZGCH.pdf | full | S-OBAYASHI-G-002 |
+| S-OBAYASHI-GR-001 | 株式会社大林組 有価証券報告書 第118期（2021年4月1日〜2022年3月31日） | 株式会社大林組（関東財務局提出、大林組IRサイト掲載） | 2022-06-24 | https://ir.obayashi.co.jp/ja/ir/data/fsa/main/03/teaserItems3/0/linkList/0/link/118_20220331.pdf | partial |  |
+| S-OBAYASHI-G2-005 | 有価証券報告書 第117期（2020年4月1日〜2021年3月31日） | 株式会社大林組（EDINET提出） | 2021-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LORK.pdf | partial | S-OBAYASHI-E-007 |
+| S-GCN-G-017 | 大林組 有価証券報告書 第119期（EDINET S100R95O） | 大林組（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R95O.pdf | partial |  |
+| S-GCN-G-018 | 大林組 有価証券報告書 第121期（EDINET S100W0FJ） | 大林組（EDINET提出） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0FJ.pdf | partial | S-OBAYASHI-E-002 |
+| S-OBAYASHI-G-006 | OBAYASHI CORPORATE REPORT 2026（統合報告書） | 株式会社大林組 | 2026 | https://ir.obayashi.co.jp/ja/ir/data/report/main/011112/teaserItems2/02/linkList/0/link/CR2026_all.pdf | partial |  |
+| S-OBAYASHI-G2-011 | JR東海が発注する中央新幹線建設工事の受注調整に係る刑事告発に対する指名停止措置等について | 国土交通省 | 2018-03-29 | https://www.mlit.go.jp/common/001228567.pdf | full | S-SHIMIZU-E-004 |
+| S-OBAYASHI-G-005 | 大林組 アニュアルレポート2008（和文） | 株式会社大林組 | 2008 | https://ir.obayashi.co.jp/ja/ir/data/report/main/00/teaserItems3/0/linkList/0111/link/ar08_J.pdf | partial |  |
+| S-OBAYASHI-GF-001 | 大林組 アニュアルレポート2010（和文） | 株式会社大林組 | 2010 | https://ir.obayashi.co.jp/ja/ir/data/report/main/00/teaserItems3/0/linkList/015/link/ar10_J.pdf | partial |  |
+| S-OBAYASHI-G-003 | 株式会社大林組 有価証券報告書 第112期（平成27年4月1日〜平成28年3月31日） | 株式会社大林組（関東財務局提出） | 2016-06 | https://ir.obayashi.co.jp/ja/ir/data/fsa/main/08/teaserItems3/0/linkList/0/link/112_20160331.pdf | partial |  |
+| S-OBAYASHI-G2-004 | 有価証券報告書 第109期（2012年4月1日〜2013年3月31日） | 株式会社大林組（EDINET提出） | 2013-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000DRN9.pdf | full |  |
+| S-OBAYASHI-G2-003 | 有価証券報告書 第110期（2013年4月1日〜2014年3月31日） | 株式会社大林組（EDINET提出） | 2014-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100251J.pdf | full |  |
+| S-CORE-015 | Yahoo Finance chart API 月次株価 1802.T (Obayashi Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1802.T?range=max&interval=1mo&events=div,split | full |  |
+| S-OBAYASHI-G2-012 | 建設業に基づく営業停止処分のお知らせ | 株式会社大林組 | 2019-01-29 | https://ir.obayashi.co.jp/ja/ir/ir-news/news20190129103072.html | full |  |
+| S-OBAYASHI-G2-014 | 公正取引委員会からの排除措置命令及び課徴金納付命令について | 株式会社大林組 | 2020-12-22 | https://ir.obayashi.co.jp/ja/ir/ir-news/news20201222103024/main/0/link/File70907560.pdf | full |  |
+| S-OBAYASHI-G-004 | 株式会社大林組 有価証券報告書 第115期（2018年4月1日〜2019年3月31日） | 株式会社大林組（関東財務局提出） | 2019-06 | https://ir.obayashi.co.jp/ja/ir/data/fsa/main/06/teaserItems3/0/linkList/0/link/115_20190331.pdf | partial |  |
+| S-OBAYASHI-G2-013 | リニア談合で罰金判決　大林2億円、清水1.8億円 | 日本経済新聞 | 2018-10-22 | https://www.nikkei.com/article/DGXMZO36759630S8A021C1CC1000/ | full |  |
+| S-SHIMIZU-G-001 | 清水建設 有価証券報告書 第124期（EDINET S100YDXD） | 関東財務局長提出（EDINET） | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf | partial |  |
+| S-KAJIMA-G-001 | 鹿島建設 有価証券報告書 第129期（2025年4月〜2026年3月） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial | S-KAJIMA-E-001 |
+| S-TAISEI-G2-001 | 有価証券報告書－第166期(2025/04/01－2026/03/31)（EDINET書類ID S100YBGF） | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | full | S-TAISEI-E-001 |
+| S-TAKENAKA-G2-001 | 有価証券報告書 第88期(2025年12月期) 株式会社竹中工務店 (EDINET S100XU22) | 株式会社竹中工務店 / 金融庁EDINET | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | full | S-TAKENAKA-G-001 |
+| S-OBAYASHI-G2-007 | ESGデータブック（人材・社会） | 株式会社大林組 | 2026 | https://www.obayashi.co.jp/sustainability/esg_data.html | full | S-OBAYASHI-E-010 |
+| S-OBAYASHI-G2-008 | 募集要項｜新卒採用情報（採用人数実績） | 株式会社大林組 |  | https://www.obayashi.co.jp/recruit/graduate/recruit/guideline.html | full |  |
+| S-OBAYASHI-G-008 | 大林組 新卒採用情報（トップページ・職種案内） | 株式会社大林組 | 2026 | https://www.obayashi.co.jp/recruit/graduate/ | full |  |
+| S-OBAYASHI-G-009 | 大林組 新卒採用情報 福利厚生 | 株式会社大林組 | 2026 | https://www.obayashi.co.jp/recruit/graduate/welfare/ | full |  |
+| S-SHIMIZU-G-002 | 清水建設 有価証券報告書 第122期（EDINET S100TSMP） | 関東財務局長提出（EDINET） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSMP.pdf | partial | S-SHIMIZU-E-002 |
+| S-KAJIMA-G-005 | 鹿島建設 有価証券報告書 第127期（2023年4月〜2024年3月） | 鹿島建設株式会社（EDINET提出） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP3I.pdf | partial | S-KAJIMA-E-008 |
+| S-GCN-G-014 | 大成建設 有価証券報告書 第164期（EDINET S100TL7V） | 大成建設（EDINET提出） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TL7V.pdf | partial | S-TAISEI-E-003 |
+| S-GCN-G-021 | 竹中工務店 有価証券報告書 第86期（EDINET S100T4OE） | 竹中工務店（EDINET提出） | 2024-03 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T4OE.pdf | partial | S-GCN-E-009 |
+| S-OBAYASHI-G2-017 | 参議院 内閣委員会（2026-11-05）小西洋之委員発言 | 国会（国立国会図書館 国会会議録検索システム） | 2026-11-05 | https://kokkai.ndl.go.jp/txt/122214889X00320261105/5 | full |  |
+| S-KANDENKO-G-003 | 株式会社関電工 有価証券報告書 第102期（平成27年4月〜平成28年3月） | 株式会社関電工（EDINET提出） | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZR3.pdf | partial | S-KANDENKO-E-008 |
+| S-KANDENKO-G-001 | 株式会社関電工 有価証券報告書 第111期（2024年4月〜2025年3月） | 株式会社関電工（EDINET提出） | 2025-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0RO.pdf | partial | S-KANDENKO-E-001 |
+| S-KANDENKO-G-005 | 株式会社関電工 有価証券報告書 第107期（2020年4月〜2021年3月） | 株式会社関電工（EDINET提出） | 2021-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJ2W.pdf | partial | S-KANDENKO-E-006 |
+| S-EIC-G-014 | 株式会社関電工 有価証券報告書 第108期（2021年4月〜2022年3月） | 株式会社関電工 | 2022-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OAUS.pdf | partial | S-KANDENKO-E-003 |
+| S-GCN-G-015 | 大林組 有価証券報告書 第114期（EDINET S100DD1L） | 大林組（EDINET提出） | 2018-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100DD1L.pdf | partial |  |
+| S-GCN-G-016 | 大林組 有価証券報告書 第116期（EDINET S100IYP5） | 大林組（EDINET提出） | 2020-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IYP5.pdf | partial | S-OBAYASHI-E-006 |
+| S-OBAYASHI-G-007 | 第196回国会 衆議院予算委員会 会議録（2018-02-08、リニア中央新幹線関連工事の入札談合疑惑に関する質疑） | 国立国会図書館 国会会議録検索システム | 2018-02-08 | https://kokkai.ndl.go.jp/txt/119605261X00820180208/398 | partial | S-SHIMIZU-G-006 |
+| S-OBAYASHI-G2-016 | 第204回国会 衆議院 総務委員会（2021-06-08）本村伸子委員発言 | 国会（国立国会図書館 国会会議録検索システム） | 2021-06-08 | https://kokkai.ndl.go.jp/txt/120404601X01920210608/188 | full |  |
+| S-OBAYASHI-G2-015 | リニア中央新幹線に係る品川駅及び名古屋駅新設工事の指名競争見積の参加業者に対する排除措置命令及び課徴金納付命令について | 公正取引委員会 | 2020-12-22 | https://www.jftc.go.jp/houdou/pressrelease/2020/dec/201222.html | not_retrieved | S-SHIMIZU-E-017 |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-OBAYASHI-GR-001 | validations | contradicts | 反例は成立したまま。FY2021の連結営業利益−66.7%は、受注の時間遅れではなく国内建築の大規模工事複数件での工事損失引当金（繰入額46,176百万円、前期3,114百万円）による（C-OBAYASHI-GR-001）。同年の単体建築受… |
+| V-OBAYASHI-GR-006 | validations | supports | 大林FY2021の連結経常利益率は2.6%で5社年平均を2.3pt下回った（C-GCN-G-014）。同年の有報は国内建築の大規模工事複数件の工事損失引当金計上を主因と明記し、残高は3.9倍（13,551→53,146百万円）、繰入額は約1… |
+| V-GCN-G-007 | validations | mixed | 予測3（他社＝大成で同様の処分）は成立（2026-10-23に大成も同一処分）。予測2（約9年）は鹿島・大成で成立。しかし大林・清水は同じ事件で約1年で処分を終えており、時間遅れは事件の性質でなく係争選択で決まる（K-GCN-G-006）。… |
+| H-OBAYASHI-GR-03 | hypotheses | registered | FY2024以降の大林組の国内建築の利益は、受注量ではなく施工キャパシティ（会社の目安で年1兆2,000億円程度）を上限とした案件選別（受注時採算）と、手持ち工事の追加変更工事の獲得で決まる。容量制約下では受注の増減は繰越高（待ち行列）を変… |
+| X-GCN-G-018 | transfers | supported | 大林FY2025の研究開発費/売上0.68%、不動産設備投資801億円が研究開発費177億円を大きく上回る。 |
+| V-OBAYASHI-GR-009 | validations | supports | FY2015→FY2025の長期弾性（対数差の比）は単体+12.7%/連結+31.7%で約0.43（≥0.3、予測と整合）。GCON社を取得したFY2025は連結+4.2%・単体+0.9%で、M&A年の閾値（連結+10%以上）に達しないため… |
+| H-GCN-G-007 | hypotheses | registered | 総合建設5社の研究開発費は売上高の0.5〜1.5%に収まり、年次の不動産・開発投資額を下回る。技術重視の公式発信は研究開発費の絶対額の増加とは一致するが、年次資本配分の比重は不動産・開発に置かれる。 |
+| V-XG-019 | validations | mixed | 電気通信工事は関電工0.18〜0.45%、エクシオ0.02〜0.16%（定義変更前）と帯の下限を下回る。空調設備の高砂は研究開発1,133〜2,971百万円で単体売上比0.5〜1.1%と帯内、設備投資が研究開発を上回る（FY2021〜FY2… |
+| H-OBAYASHI-GR-02 | hypotheses | registered | 元請の総合建設では、資材・労務費の急騰局面の採算トラフは、固定価格で抱えた大型建築の手持ち工事に対する工事損失引当金の集中計上として現れ、その後は追加請負金（追加変更工事）の獲得と引当金の取崩しにより2〜4年かけて回復する。トラフの深さは手… |
+| V-GCN-G-012 | validations | mixed | 「同期の受注減は同期の利益減を意味しない」は清水2019・2024で成立、鹿島2019は−1.1pt（平均−0.5）で弱い反例。翌期売上減は2/3。しかし「受注額の変化が1〜2期遅れて利益に反映」は分布ラグ相関／r／≤0.18で支持されず、… |
+| V-GCN-G-013 | validations | inconclusive | FY2025の非建設（非当社建設）セグメント比率は清水（投資開発・道路・その他）で約39%、大成（開発）で約12%と、定義により大きく異なる。大林の予測（30%未満）は観測可能で反証条件も明確だが、比較には定義の統一が必要。仮説は原文のまま… |
+| H-OBAYASHI-G-01 | hypotheses | candidate | 大林組の営業利益は、国内建築の採算（追加変更工事・案件ミックス）と手持ち工事の進捗に対する時間遅れを持つ関数であり、受注額の変化は1〜2期遅れて利益に反映され、同期の受注減少は同期の利益減を意味しない。 |
+| H-OBAYASHI-G-02 | hypotheses | candidate | 大林組の多角化・非国内建設拡大の公式目標（Evolution 2015の約45%、中計2022の『国内建設と同等以上』）は実際の利益構造に十分反映されておらず、国内建築・土木が利益の7〜8割超を占め続けるため、資本配分も国内建設の生産性・人… |
+| H-OBAYASHI-G-03 | hypotheses | candidate | 制度整備（遵守プログラム・企業倫理委員会）は存在しても、官公庁大型案件や重大事故下の現場・JV組織で生じる利益・工期・評価圧力が、法令違反や虚偽説明のような行動逸脱を生む閾値を決める。逸脱の発生は制度の有無よりも案件構造（共同企業体、官公庁… |
+| H-GCN-G-011 | hypotheses | registered | 総合建設の単体利益率の変化は、同期および1〜3期前の建築受注量の変化ではほとんど予測できず（業界共通成分を除いた相関／r／<0.25）、受注の急減年にも同期の利益率は低下しない。利益率は手持ち工事の採算と業界共通局面で決まる。 |
+| V-GCN-G-014 | validations | mixed | 予測1（同業のJV大型案件で類似処分）は成立（リニア事件は4社同時）。しかし同時発生は業界共通慣行説とも同等に整合し識別力がない。リニアに参加しない竹中で民間建築現場の労災隠し（2007）があり、逸脱は官公庁大型JVに限らない（… |
+| H-GCN-G-012 | hypotheses | registered | 総合建設5社で公表される法令違反（談合・虚偽報告・安全関係）の事案は、官公庁・準公共発注の大型土木（JV代表を含む）に偏って発生する。 |
+| H-TAKENAKA-G-01 | hypotheses | candidate | 建築受注に占める特命比率の上昇（設計段階からの先行関与）は、受注残の積み上がりと工事採算の改善に1〜2年先行して現れる。需要の強さ（価格転嫁余地）と競争入札からの離脱が同時に作用する。 |
+| X-GCN-G-004 | transfers | refuted | 大林FY2020特命51.6%の翌期に利益率急落（K-GCN-G-002）。単独r=+0.15と弱い。 |
+| K-GCN-G-002 | counterexamples | revalidated | 大林FY2020は建築特命比率51.6%だったが、翌FY2021の単体経常利益率は8.44%→1.42%へ急落した。 |
+| H-KAJIMA-G-03 | hypotheses | candidate | 法令違反事件は、発覚から行政処分までに約8〜9年の時間遅れを持つ抵抗として作用し、公式の無罪主張・コンプライアンス方針と最終結果の乖離が業績ではなく受注制約（営業停止）として現れる。 |
+| X-GCN-G-012 | transfers | refuted | 大林は減免申請・有罪受入れで2019年に営業停止を終え、8〜9年の遅れは生じなかった（K-GCN-G-006）。営業停止期の利益率残差は小さく、業績影響が限定的という部分は整合。 |
+| K-GCN-G-006 | counterexamples | revalidated | 同じリニア事件で大林・清水は起訴から約1年で刑事・営業停止処分を終えた。8〜9年の時間遅れは法令違反事件に内在する性質ではなく、係争を選択した鹿島・大成に固有の経路である。 |
+| H-KAJIMA-G-01 | hypotheses | candidate | FY2014からFY2016の経常利益の急増は、売上量の増加ではなく受注採算（選別受注・価格転嫁）の構造的改善による。 |
+| H-KAJIMA-G-04 | hypotheses | candidate | 「技術立社」「R&D強化」の公式発信は研究費の絶対額の増加と整合するが、資本配分上のR&D比重は小さく、成長投資の主力は不動産開発である。 |
+| X-GCN-G-024 | transfers | supported | 大林もFY2015に国内建築の工事利益率改善で営業利益+119.8%（C-OBAYASHI-G-028）。共通局面。 |
+| K-GCN-G-013 | counterexamples | revalidated | 大林FY2021は単体建築受注+2.0%と直前に受注の急変がない中で連結経常利益率が7.3%→2.6%へ急落した。利益の大変動が受注変化の時間遅れで生じたのではない事例。 |
+| V-OBAYASHI-GR-002 | validations | mixed | 反例により、JV・官公庁大型案件は逸脱の必要条件でないことが確定する（民間建築の単独現場でも虚偽報告が起こる）。一方、大林自身の公表事案は、2018年のリニア談合（JR東海発注の駅工事）、2026年の労安法違反（JR東海発注の中央新幹線トン… |
+| K-GCN-G-007 | counterexamples | revalidated | リニアJVに参加していない竹中では、2007年に民間の高層マンション現場で労災隠し（作業所長が虚偽報告を指示、略式起訴、近畿地整が指名停止）が生じた。逸脱は官公庁大型JVに限らず民間建築の単独現場でも生じる。 |
+| V-OBAYASHI-GR-003 | validations | mixed | 大林は5社で最も早いFY2021にトラフ（ピーク比−5.4pt、C-GCN-G-026）を迎え、その直前のFY2020末に建築繰越高が売上の1.18年分→1.67年分に厚くなっていた（C-OBAYASHI-GR-003）。トラフは大規模国内… |
+| H-GCN-G-009 | hypotheses | registered | 建築採算の急落（2021〜2024年の5社のトラフ）は、資材・労務費の急騰局面で、固定価格の手持ち工事残高（とくに競争受注で取った大型建築）が厚い企業ほど深く、手持ち工事の消化に応じて1〜3年の時期差で現れる。受注量の増減そのものは原因では… |
+| K-XG-001 | counterexamples | revalidated | 手持ち工事残高が売上の0.7〜1.6年分ある空調設備工事会社でも、建築工事費+14.1%（FY2020→FY2023）の局面で粗利率は低下せず（三機+0.5pt、高砂単体+4.1pt）、関電工も営業利益率+1.4pt。固定価格の手持ち工事の… |
+| V-OBAYASHI-GR-004 | validations | mixed | 告発・起訴段階の措置（4か月の指名停止、建設業法第41条第1項の勧告）は、後に係争を選んだ鹿島・大成を含む4社に2018年3月29日に同日付で課された（C-OBAYASHI-GR-004）。分岐が生じたのは刑事確定を要件とする監督処分（営業… |
+| H-GCN-G-006 | hypotheses | registered | リニア中央新幹線事件では、処分の内容（民間土木の営業停止120日等）は4社でほぼ同じで、処分までの時間遅れは事件の性質でなく事後対応（減免申請・有罪受入れ vs 無罪主張・係争）で決まり、係争企業は約8年遅れて同じ処分を受ける。民間土木の営… |
+| K-XG-007 | counterexamples | revalidated | 係争（取消訴訟）を選んだ中部電力・同ミライズも、命令は減免を受けなかった他社と同じ2023年3月30日に受けた。処分時期が事後対応で分岐するという機構は、処分が刑事確定を要件とする経路（建設業法の営業停止）に固有である。… |
+| H-OBAYASHI-GR-01 | hypotheses | registered | 建設談合・法令違反事件に対する公的措置は二段階に分かれる。告発・起訴（または行政処分の命令）段階の措置（発注者の指名停止、建設業法第41条の勧告、公取委の命令）は、その後の係争の有無にかかわらず関係企業へ同日に課される。処分時期が企業の事後… |
+| V-OBAYASHI-GR-005 | validations | inconclusive | 大林の確認できた公表事案（リニア談合2014–2018、名古屋市地下鉄談合の前歴、2024年労災に係る2026年の略式命令と国交省処分）は、すべて官公庁・準公共発注の大型土木（JV代表を含む）で、仮説の偏りと整合する。民間建築案件の公表事案… |
+| H-GCN-G-004 | hypotheses | registered | 総合建設5社の利益率は業界共通の需給・コスト局面で大半（分散の約8割）が決まり、企業固有成分は大型工事の損失計上（工事損失引当の急増）が集中する年に限られる。鹿島のFY2014→FY2016の利益急増は共通局面とFY2014損失計上の反動の… |
+| V-OBAYASHI-GR-007 | validations | supports | 告発・起訴段階で建設業法に基づく措置（第41条第1項の勧告）は係争企業を含む4社に同日で行われたが、これは営業停止・指示（第28条）ではなく、反証条件には該当しない。営業停止は受入れ企業（大林）で刑事判決後に行われ、2026年事案でも略式命… |
+| H-XG-05 | hypotheses | registered | 違反事件の処分時期が企業の事後対応（係争か受入れか）で分岐するのは、処分が刑事判決の確定を要件とする経路（建設業法の営業停止など）に限られ、公取委の行政処分が先行する経路では係争企業も他社と同日に命令を受け、係争は命令後の取消訴訟として進む… |
+| V-OBAYASHI-GR-008 | validations | supports | 計画全体では2022〜2025年度に6,566億円（計画比87.5%、4/5年経過で経過按分1.09）を実行し、2026年度見通しを含めた期間計は9,306億円（計画比124%）で、反証条件（0.5未満）は発動しない。受け皿は開発事業（2,… |
+| H-XG-03 | hypotheses | registered | 中期経営計画の成長投資の実行率は、投資の受け皿（不動産開発・再エネ等の資産パイプライン）を持つか否かで分かれる。受け皿を持つ総合建設は計画を経過按分でおおむね実行し（0.7〜1.0）、資産軽量の専門工事・専門商社は計画の3〜5割にとどまり、… |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
+| V-OBAYASHI-GR-010 | validations | inconclusive | FY2026上期の国内建築・国内土木以外の営業利益比率は約26.2%（FY2025通期の単純比約25.5%）で30%未満。グリーンエネルギー投資は2026年度見通しを含めても446億円/600億円（74%）で未達の見通し。いずれも予測と整合… |
+| H-GCN-G-016 | hypotheses | registered | 建築の特命比率は企業固有の採算先行指標ではなく、需給逼迫局面に5社で同時に上昇する共通指標である（2020–23年の38〜41%から2025年55%へ）。 |
+| H-XG-01 | hypotheses | registered | 建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化に… |
+| V-VAL-G-012 | validations | mixed | 5社の連結工事損失引当金残高を、有報の連結貸借対照表（前期・当期の2列）から再取得した。大林は台帳値を使った。鹿島はFY2020 14,119、FY2021 13,836、FY2022 14,748、FY2023 28,089、FY2024… |
+| H-VAL-G-04 | hypotheses | registered | 元請の総合建設の建築採算のトラフの深さは、局面前に抱えた未改定の固定価格残高の比率と、追加変更による転嫁の速さの差で決まる。未改定の固定価格残高の比率の代理は、競争受注比率（高いほど大）とスライド条項の付帯率（高いほど小）である。工事損失引… |
+| V-VAL-G-015 | validations | supports | 大成は2018年の告発から刑の確定（2026年9月19日）まで係争した。営業停止処分は確定から34日後の2026年10月23日に出され、内容は大林と同じ民間土木120日だった。告発段階の措置（2018年3月29日の指名停止・第41条勧告）と… |
+| H-VAL-G-05 | hypotheses | registered | 刑事告発を伴う建設談合への公的措置のうち、告発・起訴段階の措置（指名停止、建設業法第41条の勧告）と公取委の行政処分は、係争の有無にかかわらず関係企業に同日に課される。刑事確定を要件とする建設業法第28条の監督処分だけが事後対応で分岐し、確… |
+| V-VAL-G-034 | validations | inconclusive | 作成者外のデータで判定できる予測はない。 |
+| V-XG-008 | validations | supports | 高砂FY2013〜FY2020でカバレッジと粗利率の相関r=0.45（n=7）と弱く、FY2021〜FY2025の+11ptはカバレッジ変化（0.90→1.05年）に不釣り合い。三機はカバレッジ0.72〜0.85年でほぼ一定のまま+6.4p… |
+| K-EIC-G-003 | counterexamples | revalidated | FY2015→24の東電向け比率低下12ptのうち約5ptは収益認識基準による有償支給の純額化（会計要因）。C-KANDENKO-G-015の「金額横ばい・比率低下は非東電売上の増加」は総額近似で東電向け+31%となり再検討を要する。 |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| C-KANDENKO-G-015 | 東電向け売上比率低下の解釈：FY2021以降の収益認識基準（東電PG支給材の純額表示）による会計要因約5.2ptを含む | C-KANDENKO-GR-006 |
+
+<!-- AUTO-SOURCES-END -->
