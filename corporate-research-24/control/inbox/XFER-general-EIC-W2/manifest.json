@@ -1,0 +1,73 @@
+{
+ "task_id": "XFER-general-EIC-W2",
+ "namespace": "EIC-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "KANDENKO-general-hypotheses",
+  "EXEO-general-hypotheses",
+  "XFER-general-EIC"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/KANDENKO_hypotheses.md",
+   "dest": "companies/KANDENKO/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KANDENKO_validation.md",
+   "dest": "companies/KANDENKO/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/EXEO_hypotheses.md",
+   "dest": "companies/EXEO/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/EXEO_validation.md",
+   "dest": "companies/EXEO/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/general_EIC.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-EIC-G-01",
+   "dest": "evidence/model_runs/RUN-EIC-G-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-EIC-G-02",
+   "dest": "evidence/model_runs/RUN-EIC-G-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-EIC-G-03",
+   "dest": "evidence/model_runs/RUN-EIC-G-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-EIC-G-04",
+   "dest": "evidence/model_runs/RUN-EIC-G-04",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "東京電力・NTT側の設備投資額の系列は未取得（tepco.co.jpはアクセス対象外、NTT資料は未取得）。分子と顧客投資の照合は社内記述による定性的過程追跡に留まる",
+  "関電工 第94期（FY2007）有報はPDFのテキスト抽出が不能でFY2007の単体値は欠測（連結値は第95期の前期欄で補完）",
+  "関電工 2026年2月10日提出の代表取締役異動の臨時報告書本文、東電PGの株式売出しの理由（東電側開示）は未読",
+  "EXEOの被買収会社の取得時売上・NTT向け売上、FY2022単体人員減の理由、収益認識基準の影響は未確認",
+  "受注高・受注残の長期系列、協力会社人数、採用数・離職率は両社とも未収集",
+  "改訂版H-EIC-G-002〜008とクラスタ仮説H-EIC-G-009・010は独立性規則により本タスクでは検証していない（横断段階で検証要）",
+  "原本PDFは scratchpad/raw/XFER-general-EIC-W2/ に保存（非コミット）。関電工の過去有報は会社IRサイト過去資料ページから取得し、W1ブロッカー（第112期・約20年前の有報）を解消"
+ ]
+}
