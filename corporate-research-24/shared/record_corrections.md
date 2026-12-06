@@ -19,3 +19,9 @@
 | K-TRG-E-006 | 「資本・持分・兼任・関係内容は不変」は誤り。中設エンジの営業上の取引欄は第98期「業務受託」→第99期以降「－」に変わっている（V-TRG-E-016 も同じ前提に依拠） | K-ITOCHU-ER-001 | ITOCHU-equipment-W5 |
 | M-TAKENAKA-E-014, C-TAKENAKA-E-019 | 2025年のScope1+2合計102,485tはScope2マーケット基準との和（2019〜2024年はロケーション基準との和）。基準年比−31.4%は異なる算定基準の比較で、ロケーション基準でそろえると−17.9%（122,781t） | C-TAKENAKA-ER-001, C-TAKENAKA-ER-002 | TAKENAKA-equipment-W5 |
 | M-HVC-E-293, M-HVC-E-296, M-HVC-E-299, M-HVC-E-302, M-HVC-E-305 | 指標名 scope3_emissions だが値は表の「合計」（Scope1,2を含む）で、Scope3単独より0.1〜0.2%大きい。ESGデータ2026の2020年度Scope3「9,395,143」は誤植で6,395,143が整合。カテゴリ11比率の結論は不変 | C-SANKI-ER-005 | SANKI-equipment-W5 |
+| C-HVC-E-015 | 高砂熱学のScope3原単位「連結売上1億円当たり約12.7t」は単位が100倍誤り。正しくは連結売上百万円当たり約12.7t-CO2e（1億円当たり約1,274t-CO2e）（AUD-EQU-TAKASAGO-01） | C-TAKASAGO-EF-001 | TAKASAGO-equipment-W7FIX |
+| C-SANKI-ER-004, C-SANKI-ER-021, K-SANKI-ER-001 | 三機工業Scope3カテゴリ11の「原単位の前年比（−19〜−28%、2023年度のみ−1%）」は絶対量の前年比。原単位の前年比は−20.6／−24.6／−14.9／−37.2／−26.0%（2021〜2025年度）で「滑らか」の根拠にならない（単調減少のみ成立、反例の核心は不変）（AUD-EQU-SANKI-02） | C-SANKI-EF-001, M-SANKI-EF-001, M-SANKI-EF-002, M-SANKI-EF-003, M-SANKI-EF-004, M-SANKI-EF-005 | SANKI-equipment-W7FIX |
+| C-MEC-G-033 | 三菱地所の「設備全体の帳簿価額合計3,098,383百万円」は土地のみの値。主要な設備の帳簿価額合計は5,193,574百万円（AUD-GEN-MEC-04） | C-MEC-GF-001 | MEC-general-W7FIX |
+| C-TOYOTA_TSUSHO-GR-006, K-TOYOTA_TSUSHO-GR-01 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 | TOYOTA_TSUSHO-general-W7FIX |
+| S-KANEMATSU-E-002 | 資料表題の「第117期」は誤記。EDINET S100531W は第121期（2015年3月期）有価証券報告書（数値の誤りはない）（AUD-EQU-KANEMATSU-04） | C-KANEMATSU-EF-005 | KANEMATSU-equipment-W7FIX |
+| C-OBAYASHI-G-051 | 大林組の月次株価系列を「分割・配当調整後」としたのは誤り。系列は分割調整済み・配当調整なしの月末終値（AUD-GEN-OBAYASHI-02） | C-OBAYASHI-GF-007 | OBAYASHI-general-W7FIX |

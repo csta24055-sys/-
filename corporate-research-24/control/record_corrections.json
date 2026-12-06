@@ -157,5 +157,73 @@
    "C-SANKI-ER-005"
   ],
   "found_by": "SANKI-equipment-W5"
+ },
+ {
+  "ids": [
+   "C-HVC-E-015"
+  ],
+  "problem": "高砂熱学のScope3原単位「連結売上1億円当たり約12.7t」は単位が100倍誤り。正しくは連結売上百万円当たり約12.7t-CO2e（1億円当たり約1,274t-CO2e）（AUD-EQU-TAKASAGO-01）",
+  "correct_ids": [
+   "C-TAKASAGO-EF-001"
+  ],
+  "found_by": "TAKASAGO-equipment-W7FIX"
+ },
+ {
+  "ids": [
+   "C-SANKI-ER-004",
+   "C-SANKI-ER-021",
+   "K-SANKI-ER-001"
+  ],
+  "problem": "三機工業Scope3カテゴリ11の「原単位の前年比（−19〜−28%、2023年度のみ−1%）」は絶対量の前年比。原単位の前年比は−20.6／−24.6／−14.9／−37.2／−26.0%（2021〜2025年度）で「滑らか」の根拠にならない（単調減少のみ成立、反例の核心は不変）（AUD-EQU-SANKI-02）",
+  "correct_ids": [
+   "C-SANKI-EF-001",
+   "M-SANKI-EF-001",
+   "M-SANKI-EF-002",
+   "M-SANKI-EF-003",
+   "M-SANKI-EF-004",
+   "M-SANKI-EF-005"
+  ],
+  "found_by": "SANKI-equipment-W7FIX"
+ },
+ {
+  "ids": [
+   "C-MEC-G-033"
+  ],
+  "problem": "三菱地所の「設備全体の帳簿価額合計3,098,383百万円」は土地のみの値。主要な設備の帳簿価額合計は5,193,574百万円（AUD-GEN-MEC-04）",
+  "correct_ids": [
+   "C-MEC-GF-001"
+  ],
+  "found_by": "MEC-general-W7FIX"
+ },
+ {
+  "ids": [
+   "C-TOYOTA_TSUSHO-GR-006",
+   "K-TOYOTA_TSUSHO-GR-01"
+  ],
+  "problem": "豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01）",
+  "correct_ids": [
+   "C-TOYOTA_TSUSHO-GF-001"
+  ],
+  "found_by": "TOYOTA_TSUSHO-general-W7FIX"
+ },
+ {
+  "ids": [
+   "S-KANEMATSU-E-002"
+  ],
+  "problem": "資料表題の「第117期」は誤記。EDINET S100531W は第121期（2015年3月期）有価証券報告書（数値の誤りはない）（AUD-EQU-KANEMATSU-04）",
+  "correct_ids": [
+   "C-KANEMATSU-EF-005"
+  ],
+  "found_by": "KANEMATSU-equipment-W7FIX"
+ },
+ {
+  "ids": [
+   "C-OBAYASHI-G-051"
+  ],
+  "problem": "大林組の月次株価系列を「分割・配当調整後」としたのは誤り。系列は分割調整済み・配当調整なしの月末終値（AUD-GEN-OBAYASHI-02）",
+  "correct_ids": [
+   "C-OBAYASHI-GF-007"
+  ],
+  "found_by": "OBAYASHI-general-W7FIX"
  }
 ]
