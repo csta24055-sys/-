@@ -570,3 +570,85 @@ B（親会社）：商権→F、人員→R・リスク管理、承認→投資�
   - AUD-GEN-MISI-02（major）：書誌だけを根拠とする2003年・2010年のトップを歴代トップ表から外し、未確認の手掛かりとして別記した。
   - AUD-GEN-MISI-03〜06（minor）：副社長の出身母体の手掛かりと確認手順の追記、販管費と単体人員の代理の限界、現況の増益要因の併記、法人番号の公的DB照合を行った。
 - W6Vの独立検証（shared/models/general_w6_validation.md）を反映した：H-MISI-GR-01はV-VAL-G-030 inconclusive。H-TRG-G-10の並行改訂はH-VAL-G-02に統合された（MISIは対象外）。本報告に還元された反例は無い。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 189 件、解決された資料 31 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-MISI-G-001 | 伊藤忠丸紅鉄鋼 会社概要・役員・組織・沿革 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/corporate/organization/ | full |  |
+| S-MISI-G-002 | 伊藤忠丸紅鉄鋼 ご挨拶（社長） | 伊藤忠丸紅鉄鋼株式会社 | 2026-04 | https://www.benichu.com/corporate/message/ | full |  |
+| S-MISI-G-015 | 伊藤忠丸紅鉄鋼 採用サイト 企業概要（旧版） | 伊藤忠丸紅鉄鋼株式会社 |  | http://www.misi-recruit.com/company/profile.html | full |  |
+| S-MISI-G-012 | 2021年度 決算報告資料（FY2021通期） | 伊藤忠丸紅鉄鋼株式会社 | 2022 | https://www.benichu.com/wp/images/news/20220510-1.pdf | full |  |
+| S-MISI-G-011 | 2022年度 決算報告資料（FY2022通期） | 伊藤忠丸紅鉄鋼株式会社 | 2023 | https://www.benichu.com/wp/images/news/230509.pdf | full |  |
+| S-MISI-G-010 | 2023年度 決算報告資料（FY2023通期） | 伊藤忠丸紅鉄鋼株式会社 | 2024 | https://www.benichu.com/wp/images/news/20240508.pdf | full |  |
+| S-MISI-G-009 | 2024年度 決算報告資料（FY2024通期） | 伊藤忠丸紅鉄鋼株式会社 | 2025 | https://www.benichu.com/wp/images/news/20250502financial.pdf | full |  |
+| S-MISI-G-007 | 2025年度 決算報告資料（FY2025通期） | 伊藤忠丸紅鉄鋼株式会社 | 2026 | https://www.benichu.com/wp/images/news/20260501-ppt-final.pdf | full |  |
+| S-MISI-G-008 | 2026年度 第2四半期決算報告資料 | 伊藤忠丸紅鉄鋼株式会社 | 2026-11-04 | https://www.benichu.com/wp/images/news/20261104.pdf | full |  |
+| S-MISI-G-017 | 伊藤忠丸紅鉄鋼 グループ採用 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/recruit/group/ | partial |  |
+| S-ITOCHU-G-003 | 統合レポート2015（アニュアルレポート2015、2014年度＝2015年3月期） | 伊藤忠商事株式会社 | 2015 | https://www.itochu.co.jp/ja/files/ar2015j.pdf | partial |  |
+| S-MISI-GR-004 | 伊藤忠商事 統合レポート2019 金属カンパニー（セクション） | 伊藤忠商事株式会社 | 2019 | https://www.itochu.co.jp/ja/files/ar2019J_23.pdf | partial |  |
+| S-MISI-GR-005 | 伊藤忠商事 統合レポート2024 金属カンパニー（セクション） | 伊藤忠商事株式会社 | 2024 | https://www.itochu.co.jp/ja/files/ar2024J_23.pdf | partial |  |
+| S-MISI-GR-003 | 伊藤忠商事 統合レポート2017 金属カンパニー（セクション） | 伊藤忠商事株式会社 | 2017 | https://www.itochu.co.jp/ja/files/ar2017J_23.pdf | partial |  |
+| S-MISI-G-019 | 国会会議録検索システム API 検索「伊藤忠丸紅鉄鋼」（0件） | 国立国会図書館 |  | https://kokkai.ndl.go.jp/api/speech?any=%E4%BC%8A%E8%97%A4%E5%BF%A0%E4%B8%B8%E7%B4%85%E9%89%84%E9%8B%BC&maximumRecords=10&recordPacking=json | full |  |
+| S-MISI-G-018 | CiNii Research 検索「伊藤忠丸紅鉄鋼」（書誌12件） | 国立情報学研究所 |  | https://cir.nii.ac.jp/opensearch/all?q=%E4%BC%8A%E8%97%A4%E5%BF%A0%E4%B8%B8%E7%B4%85%E9%89%84%E9%8B%BC&format=json | metadata_only |  |
+| S-MISI-GR-001 | JCR ニュースリリース 26-D-0602 伊藤忠丸紅鉄鋼株式会社 【見通し変更】長期発行体格付A+ 見通しポジティブ | 株式会社日本格付研究所（JCR） | 2026-09-07 | https://jcr.co.jp/download/b6fb3658c57d4665dd463a824a246ba746a45f745196165b7d/26d0602.pdf | full |  |
+| S-MISI-GR-002 | JCR News Release 24-D-0781 Marubeni-Itochu Steel Inc. <Affirmation> A+ Stable | Japan Credit Rating Agency, Ltd. (JCR) | 2024-09-24 | https://jcr.co.jp/download/55552d9396b598b8dfd545604f55e1028d69db13316b42f14d/24d0781_f.pdf | full |  |
+| S-MISI-GR-006 | 丸紅 ニュースリリース（丸紅グループ）役員人事及び組織改編【伊藤忠丸紅鉄鋼】 | 丸紅株式会社 | 2014-01-30 | https://www.marubeni.com/jp/news/2014/group/00006.html | full |  |
+| S-MISI-GR-007 | 丸紅 ニュースリリース（丸紅グループ）伊藤忠丸紅鉄鋼株式会社4月1日付組織改編と主要人事異動 | 丸紅株式会社 | 2014-03-06 | https://www.marubeni.com/jp/news/2014/group/00011.html | partial |  |
+| S-MISI-GF-001 | 国税庁法人番号公表サイト「伊藤忠丸紅鉄鋼株式会社の情報」（法人番号7010001075892、変更履歴を含む） | 国税庁 | 2025-06-23 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001075892 | full | S-MISI-E2-008 |
+| S-MISI-G-020 | 伊藤忠丸紅鉄鋼（Wikipedia日本語版） | Wikipedia | 2026 | https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E5%BF%A0%E4%B8%B8%E7%B4%85%E9%89%84%E9%8B%BC | partial |  |
+| S-MISI-G-021 | gBizINFO 法人プロフィール（法人番号照会） | 経済産業省 | 2026 | https://info.gbiz.go.jp/hojin/ichiran?hojin_bango=7010001075892 | not_retrieved |  |
+| S-MISI-G-003 | 伊藤忠丸紅鉄鋼 企業理念 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/corporate/philosophy/ | full |  |
+| S-MISI-G-005 | 伊藤忠丸紅鉄鋼 サステナビリティ 社会（人材マネジメント） | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/csr/society/ | partial |  |
+| S-MISI-G-022 | 伊藤忠丸紅鉄鋼 決算情報一覧ページ | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/news/financial/ | partial |  |
+| S-MISI-G-016 | 伊藤忠丸紅鉄鋼 採用サイト 事業部門紹介/CAREER | 伊藤忠丸紅鉄鋼株式会社 |  | http://www.misi-recruit.com/business/department/index.html | partial |  |
+| S-MISI-G-004 | 伊藤忠丸紅鉄鋼 事業内容 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/business/ | partial |  |
+| S-MISI-G-006 | 伊藤忠丸紅鉄鋼 国内事業会社 | 伊藤忠丸紅鉄鋼株式会社 |  | https://www.benichu.com/network/group_domestic/ | partial |  |
+| S-MISI-G-013 | 伊藤忠丸紅鉄鋼 採用サイト 制度・環境（人材育成） | 伊藤忠丸紅鉄鋼株式会社 |  | http://www.misi-recruit.com/career/training.html | partial |  |
+| S-MISI-G-014 | 伊藤忠丸紅鉄鋼 採用サイト 募集要項・採用フロー | 伊藤忠丸紅鉄鋼株式会社 |  | http://www.misi-recruit.com/recruit/requirements.html | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-TRS-G-005 | validations | mixed | 予測1（悪化期の翌期に運転資本減少）：利益減少初年度FY2023に運転資本は+5.6%（期末円安+13.4%を含む）、翌FY2024に−11.9%で、1期遅れは観察と整合。予測2（ピーク後2期以内にネットDER<1.0）はFY2024 0.… |
+| V-MISI-GR-001 | validations | contradicts | FY2026上期は期中平均レート+9.1%の円安で収益が前年同期比+12.7%、純利益+16.6%と増えたが、運転資本は期首比−1.7%、有利子負債は−10.3%（−550億円）、ネットDERは0.79→0.68倍で、原仮説の予測3（駆動差… |
+| V-MISI-GR-003 | validations | inconclusive | JCRはFY2023の減益を北米エネルギー鋼管市況の下落の影響とし、北米建材は良好な収益性で利益を支えたとする。原仮説の「少数の海外事業（北米建材・エネルギー鋼管）の寄与低下が減益の主因」は、鋼管を含めて読めばFY2023と整合し、… |
+| V-TRS-G-008 | validations | mixed | 粗利減少期FY2024（粗利−13.9%、販管費+8.1%）とFY2025（−1.2%、+3.4%）の両方で販管費は減らず、反証条件（粗利と同率以上の減少）は不発＝下方硬直は支持（FY2024は未使用期間）。予測3（販管費/粗利がFY202… |
+| X-TRS-G-004 | transfers | proposed | MISIは伊藤忠商事・丸紅の50:50合弁で、社長の選任は親会社間の人事慣行（出身親会社の交互など）という別メカニズムが働く可能性がある（未確認、公開検索では社長の出身母体を確認できず）。部門別利益も非開示。検定には歴代社長の出身親会社・出… |
+| V-XG-002 | validations | contradicts | 非弾性（<0.2）が成り立ったのはエクシオ（0.07、年次0.11）のみ。総合建設0.43〜0.74、空調設備0.56・0.58、関電工1.03（年次0.68）、三菱地所1.16、MISI（2022→2026年4月）約1.8。ただしM&A年… |
+| H-MISI-GR-01 | hypotheses | registered | 伊藤忠丸紅鉄鋼の連結販管費は粗利の減少に追随しない（下方硬直）。販管費の増分は、①人件費の基底成分（単体・連結の人員増と賃金上昇、年3〜4%程度）、②期中平均為替による海外販管費の換算、③買収による連結範囲の拡大、の和として現れ、FY202… |
+| V-VAL-G-030 | validations | inconclusive | 作成者外のデータで判定できる予測はない。 |
+| V-MISI-GR-008 | validations | inconclusive | JCRはエネルギー鋼管の強みと北米建材の「大きな収益源」化を記し、FY2023には北米鋼管の下落を北米建材と国内が支えたとする。MISI内部で経路が逆方向に動く非同期性は定性的に観察される。予測2（北米関連の利益構成比50%以上）と反証条件… |
+| V-MISI-GR-005 | validations | mixed | 予測1（FY2026・FY2027通期の運転資本と収益の符号一致）：通期資料が未公表で未検定。中間では収益が前年同期比+12.7%、運転資本は期首比−1.7%で符号が逆だが、収益増の多くは期中平均レート+9.1%の換算で、運転資本を測る期末… |
+| H-MISI-G-01 | hypotheses | candidate | 伊藤忠丸紅鉄鋼の連結利益は鋼材市況・為替という外部の駆動差に応じて拡大・縮小し、運転資本（営業債権＋棚卸資産）が緩衝容量として働いて、市況ピーク後に1〜2期遅れて資産圧縮と財務比率改善が進む。 |
+| V-TRS-G-006 | validations | mixed | 兼松でも運転資本はFY2020→FY2023に+45%膨張しFY2023ピーク、FY2024に−8.1%（処分グループ9,217百万円を調整しても−6.0%）とMISIと同じ時期に圧縮した。しかし兼松の利益はFY2020-2025に連続増加… |
+| V-MISI-GR-002 | validations | contradicts | JCRはFY2023時点で有利子負債の大きさを「運転資金需要の増加」に、FY2025末の改善を「鋼材市況の下落を受けた運転資金減」に帰し、いずれも価格を起点とする説明で、利益ピークからの遅れには言及しない。MISIでもFY2023は減益（−… |
+| H-TRS-G-04 | hypotheses | registered | 伊藤忠丸紅鉄鋼の運転資本（営業債権＋棚卸資産）は利益ではなく取扱額（鋼材価格×数量、すなわち収益）に連動して増減し、運転資本/収益比はほぼ一定（0.36〜0.40）で推移する。ネットDERの改善は収益縮小に伴う運転資本の受動的な放出と利益の… |
+| H-MISI-G-02 | hypotheses | candidate | 利益変動の大きな部分は少数の海外事業（北米建材・海外エネルギー向け鋼管）に集中しており、国内加工・販売網は安定基盤として機能する。海外事業の寄与の低下が連結減益の主因である。 |
+| V-TRS-G-007 | validations | inconclusive | 反証条件に必要な「北米建材を除いた利益の変動幅」はセグメント・地域別損益が非開示のため算出できない。会社説明では北米はFY2021-2025の毎年言及されるが、国内販価・海外市況・為替と並列で寄与度は不明。予測1（連結利益の符号と北米建材・… |
+| H-TRS-G-05 | hypotheses | untestable | 利益変動の大きな部分は少数の海外事業（北米建材・海外エネルギー向け鋼管）に集中し、国内加工・販売網は安定基盤として機能する。 |
+| H-MISI-G-03 | hypotheses | candidate | 設立後入社が約8割となった人材構成と単体人員増は、粗利減少期にも固定費（販管費）を押し上げ、利益率の下方硬直性を生む。育成方針（4年指導・10年ローテーション・海外勤務）が人員の厚みを前提としている。 |
+| V-TRS-G-009 | validations | mixed | 兼松FY2020は粗利−8.5%に対し販管費−4.6%（弾性0.55）で、販管費は減少したが粗利と同率以上ではなく、反証条件は不発＝部分的な下方硬直。MISIのように粗利減少期に販管費が増加する現象は兼松では観察されない。増益期の弾性は兼松… |
+| V-MISI-GR-004 | validations | mixed | FY2022→FY2025の累計では販管費+28.8%が単体人員+14.6%の約2倍で、K-TRS-G-005の規模の議論は累計について成立する（為替・買収が交絡）。しかし年別にみると、為替・買収の寄与が小さいFY2025の販管費+3.4%… |
+| H-TRS-G-06 | hypotheses | registered | 伊藤忠丸紅鉄鋼の販管費は粗利の減少に追随して減少しない（下方硬直的で、むしろ増加しうる）。その主因は単体の人材育成モデル・単体人員増ではなく、海外事業会社を含む連結固定費の構造（円安による換算増、インフレ、買収による連結範囲拡大）である。 |
+| V-MISI-GR-006 | validations | contradicts | FY2025は期中平均レート152.58→150.77円（−1.2%）の円高で、公開沿革上の大型連結買収も無い。この年の販管費は+3.4%で粗利（−1.2%）を上回り、予測2（円高期には販管費の伸び率が粗利の伸び率を下回る）は不成立。販管費… |
+| H-TRS-G-07 | hypotheses | registered | 専門・中堅商社（兼松・伊藤忠丸紅鉄鋼）では、2021〜2023年の価格・供給ショックで膨らんだ運転資本と負債がFY2024以降に縮小・返済され、ネットDERは両社とも過去水準・自社目標を大きく下回る水準まで低下した。放出された資金は成長投資… |
+| V-XG-024 | validations | mixed | 伊藤忠のネットDERはFY2020 0.78→FY2021 0.54→FY2025 0.46と低下し、豊田通商もFY2025 0.3で、低レバレッジ化は専門・中堅商社に固有ではない。ただし伊藤忠の低下は株主資本の倍増（FY2020→FY20… |
+| V-MISI-GR-007 | validations | supports | 予測1（FY2026通期のMISIネットDER<0.95倍）：上期末0.68倍で中間では成立。予測2（投資的支出<営業CFの50%）：MISIはキャッシュフロー計算書を説明資料に載せず検定不能。機構（放出資金は成長投資より負債削減へ）：上期… |
+| H-TRS-G-08 | hypotheses | registered | 専門・中堅商社では、連結利益の大半を少数の高マージン事業（兼松：電子・ICT系、MISI：北米建材・エネルギー鋼管と推定）が稼ぎ、取扱高（収益）が最大の事業は低マージンの基盤として量と顧客接点を担う「並列経路」構造をとる。高マージン経路は外… |
+| V-XG-025 | validations | mixed | 三機FY2025のセグメント利益は建築設備28,054、機械△918、環境1,146、不動産837百万円で、利益の約96%を建築設備が稼ぐ（少数経路への集中は成立）。しかし建築設備は受注でも全社の約9割を占める最大事業で、「取扱高最大の事業… |
+| H-TRG-G-10 | hypotheses | registered | 総合商社5社では、提出会社（本体）人員は連結人員の変化とM&Aに対して非弾性（年次対数変化の弾性値<0.2）であり、本体人員の長期変化は連結規模ではなく各社固有の人事方針（採用・出向定義・再雇用）で決まる。 |
+| X-XG-005 | transfers | refuted | MISIは2022→2026年4月で連結+7.5%、単体+13.6%（約1.8）。兼松は連結がほぼ横ばいで判定不能。 |
+| H-VAL-G-02 | hypotheses | registered | 総合商社5社の提出会社人員は、連結人員の年次変化に非弾性である（傾き<0.2）。推定法は次のように固定する。人員は有報の「提出会社の従業員数」（統合報告書の非財務指標は用いない）とする。10対以上の連続年の年次対数差のOLS傾きを用い、連結… |
+| V-VAL-G-002 | validations | supports | 年次OLS傾きは、全14対で−0.010、連結／Δ／≥10%の年を除く11対で−0.040、+10%以上の年だけを除く13対で−0.063であり、いずれも0.2未満だった。連結+10%以上の年の本体変化は、FY2018→FY2019（連結+… |
+| K-TRS-G-002 | counterexamples | revalidated | FY2026上期：円安（PLレート146.04→159.37）と増益（321億円）の中で営業債権＋棚卸資産は期首比−213億円、ネットDERは0.79→0.68へ改善。「駆動差（為替）上昇局面で運転資本が先行増加しネットDERが一時悪化する… |
+| K-TRS-G-003 | counterexamples | revalidated | 兼松では利益が6期連続で増加する中、運転資本がFY2023ピーク→FY2024に−8.1%（処分グループ調整後−6.0%）と、MISIと同時期に圧縮。運転資本圧縮は利益ピークからの遅れを必要としない。 |
+| K-TRS-G-004 | counterexamples | revalidated | FY2023は「北米建材事業を中心に持ち堪え」ながら連結は16%減益で、北米建材の増減と連結利益の符号が一致しない（予測1の部分的反例）。 |
+| K-TRS-G-005 | counterexamples | revalidated | 販管費の伸び（FY2022→2025 +28.8%）が単体人員の伸び（+14.6%）の約2倍で、同期間に期中平均円安+11.3%と海外買収が重なる。単体人材モデル・単体人員増を主因とするメカニズムへの反例（下方硬直そのものは支持）。 |
+| K-MISI-GR-001 | counterexamples | revalidated | FY2025は期中平均レートが前年比−1.2%の円高で大型の連結買収も無かったが、販管費は+3.4%と単体人員の年率+3.5%と同率程度で増え、会社は人件費増加を要因に挙げた。主因を為替・買収（連結固定費構造）に限定し単体人員要因を従とした… |
+| X-TRS-G-003 | transfers | testing | MISIは単一商品（鉄鋼）で区分は地域・用途（北米建材、エネルギー鋼管、国内加工）。事業別損益が非開示のため、親会社開示等の代理変数取得まで検定中。クラスタ仮説 H-TRS-G-08 として登録。 |
+
+<!-- AUTO-SOURCES-END -->

@@ -429,3 +429,111 @@
 ### 独立監査と修正
 - 独立監査：AUDIT-equipment-B6-W7（opus/xhigh、2026-12-06）。判定 needs_fix（critical 0／major 2／minor 3）。記録は audit/reviews/equipment_SANKI.md。
 - 修正：SANKI-equipment-W7FIX（2026-12-06）。AUD-EQU-SANKI-01〜05に対応した。必須見出しの復元、カテゴリ11原単位の前年比の訂正と知見4の修正、採算機構の記述を候補（未検証）に弱めて代替説明を併記、H-HVC-E-03を反証済とし改訂版H-SHINRYO-ER-02に対する三機の中間判定を記録、2013年の筆頭株主・受注高の区分・株式分割の典拠を追記。対応の詳細は audit/findings/equipment_SANKI_fixlog.md。修正後の再検証は未実施である。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 170 件、解決された資料 38 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-SANKI-E-001 | 三機工業 有価証券報告書 第100期（2023-04〜2024-03）EDINET書類 S100TP39 | 三機工業株式会社（EDINET提出） | 2024 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP39.pdf | partial |  |
+| S-SANKI-E-005 | 三機工業（1961）沿革 chapter-1（『三機工業三十五年史』1960等を典拠とする解説） | the-shashi.com（社史解説サイト） |  | https://the-shashi.com/tse/1961/chapter-1/ | partial |  |
+| S-SANKI-E-006 | 日経BP SPECIAL 三機工業 空調ビジネス特集記事 | 日経BP SPECIAL（広告性は本文から断定不能） | 2025 | https://special.nikkeibp.co.jp/atclh/ONB/25/sanki0310/ | partial |  |
+| S-SANKI-ER-002 | SANKI REPORT 2026（統合報告書）「建築設備事業」pp.34-41 | 三機工業株式会社 | 2026 | https://www.sanki.co.jp/report/doc/2026/report2026_01-P34.pdf | partial |  |
+| S-HVC-E-016 | 三機工業 有価証券報告書 第89期（2012年4月1日〜2013年3月31日）EDINET書類 S000DPUO | 三機工業株式会社（EDINET提出） | 2013-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000DPUO.pdf | partial |  |
+| S-HVC-E-027 | 三機工業 有価証券報告書 第102期（2025年4月1日〜2026年3月31日）EDINET書類 S100YH3A | 三機工業株式会社（EDINET提出） | 2026-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH3A.pdf | partial | S-SANKI-G-001 |
+| S-SANKI-E-003 | 三機工業 有価証券報告書 第101期（2024-04〜2025-03）全文テキスト（EDINET DB による転載ミラー） | EDINET DB（有報テキストの二次転載） | 2025 | https://edinetdb.jp/company/E00107/text?fy=2025 | partial |  |
+| S-SANKI-E-002 | 三機工業 有価証券報告書 第91期（2014-04〜2015-03）EDINET書類 S1005613 | 三機工業株式会社（EDINET提出） | 2015 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005613.pdf | partial |  |
+| S-SANKI-ER-007 | 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） | 三機工業株式会社 | 2026-11-13 | https://www.sanki.co.jp/ir/library/doc/settlement-account-R8_2q.pdf | partial |  |
+| S-SANKI-ER-001 | SANKI REPORT 2026（統合報告書）「脱炭素社会への貢献」pp.48-51 | 三機工業株式会社 | 2026 | https://www.sanki.co.jp/report/doc/2026/report2026_01-P48.pdf | partial |  |
+| S-SANKI-ER-006 | 三機工業グループ ESGデータ2026（環境）（更新日2026-08-31） | 三機工業株式会社 | 2026-08-31 | https://www.sanki.co.jp/sustainability/esgdata2026/environment.pdf | full |  |
+| S-SANKI-ER-008 | J-STAGE 検索API（service=3）所属＝三機工業および子会社6名義×期間（2000〜2014、2015〜2025、2000〜2025）×全文語（空調・クリーンルーム・成層・除湿・電気集じん・風量・LCA・下水）の件数 | 科学技術振興機構 J-STAGE |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=<名義>&text=<語>&pubyearfrom=<年>&pubyearto=<年> | full |  |
+| S-SANKI-ER-009 | 東京都下水道局 トピックス「森ヶ崎水再生センター消化ガス発電事業の基本協定の締結について」（2024-02-09） | 東京都下水道局 | 2024-02-09 | https://www.gesui.metro.tokyo.lg.jp/information/topics/2024/02/0209_6669 | full |  |
+| S-SANKI-ER-010 | 森ヶ崎水再生センター消化ガス発電事業 審査講評（令和6年1月、同事業提案審査委員会） | 東京都下水道局 森ヶ崎水再生センター消化ガス発電事業提案審査委員会 | 2024-01-19 | https://www.gesui.metro.tokyo.lg.jp/documents/d/gesui/sinsakohyo2 | partial |  |
+| S-HVC-E-017 | 三機工業 有価証券報告書 第90期（2013年4月1日〜2014年3月31日）EDINET書類 S1002BVO | 三機工業株式会社（EDINET提出） | 2014-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1002BVO.pdf | partial |  |
+| S-HVC-E-026 | 三機工業 有価証券報告書 第101期（2024年4月1日〜2025年3月31日）EDINET書類 S100W3GT | 三機工業株式会社（EDINET提出） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W3GT.pdf | partial |  |
+| S-HVC-E-023 | 三機工業 有価証券報告書 第97期（2020年4月1日〜2021年3月31日）EDINET書類 S100LKCW | 三機工業株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LKCW.pdf | partial | S-HVC-G-006 |
+| S-HVC-E-025 | 三機工業 有価証券報告書 第99期（2022年4月1日〜2023年3月31日）EDINET書類 S100R2EJ | 三機工業株式会社（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R2EJ.pdf | partial | S-HVC-G-008 |
+| S-HVC-E-019 | 三機工業 有価証券報告書 第93期（2016年4月1日〜2017年3月31日）EDINET書類 S100AM49 | 三機工業株式会社（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AM49.pdf | partial | S-HVC-G-005 |
+| S-HVC-E-020 | 三機工業 有価証券報告書 第94期（2017年4月1日〜2018年3月31日）EDINET書類 S100DETC | 三機工業株式会社（EDINET提出） | 2018-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100DETC.pdf | partial |  |
+| S-HVC-E-021 | 三機工業 有価証券報告書 第95期（2018年4月1日〜2019年3月31日）EDINET書類 S100G952 | 三機工業株式会社（EDINET提出） | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G952.pdf | partial |  |
+| S-CORE-017 | Yahoo Finance chart API 月次株価 1961.T (Sanki Engineering Co., Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1961.T?range=max&interval=1mo&events=div,split | full |  |
+| S-HVC-E-018 | 三機工業 有価証券報告書 第92期（2015年4月1日〜2016年3月31日）EDINET書類 S10082AL | 三機工業株式会社（EDINET提出） | 2016-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10082AL.pdf | partial |  |
+| S-SANKI-ER-004 | SANKI REPORT 2026（統合報告書）「人財」pp.58-62 | 三機工業株式会社 | 2026 | https://www.sanki.co.jp/report/doc/2026/report2026_01-P58.pdf | partial |  |
+| S-XE-005 | ダイダン株式会社 有価証券報告書 第96期（2024年4月〜2025年3月）（EDINET S100W6MU） | ダイダン株式会社（EDINET） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W6MU.pdf | partial |  |
+| S-HVC-E-031 | 三機工業 脱炭素社会への貢献（2026年版ページ：温室効果ガス排出量データ・CO2削減提案実績） | 三機工業株式会社 |  | https://www.sanki.co.jp/sustainability/environment/decarbonization/2026/ | full |  |
+| S-SANKI-E-007 | 東京都下水道局 森ヶ崎水再生センター消化ガス発電事業 優先交渉権者決定（検索結果の要約のみ。PDF取得はHTMLが返り失敗） | 東京都下水道局 | 2024-01-19 | https://www.gesui.metro.tokyo.lg.jp/news/pdf/kosyosyakettei.pdf | metadata_only |  |
+| S-SANKI-E-004 | EDINET DB 三機工業 サステナビリティ（統合報告書要約・二次集約） | EDINET DB（二次集約・要約） | 2026 | https://edinetdb.jp/company/E00107/sustainability/ | partial |  |
+| S-HVC-E-014 | 三機工業 サステナビリティ TCFD（2026年版ページ） | 三機工業株式会社 |  | https://www.sanki.co.jp/sustainability/environment/tcfd/2026/ | full |  |
+| S-SANKI-ER-005 | SANKI REPORT 2026（統合報告書）「バリューチェーン」pp.32-33 | 三機工業株式会社 | 2026 | https://www.sanki.co.jp/report/doc/2026/report2026_01-P32.pdf | full |  |
+| S-SANKI-ER-003 | SANKI REPORT 2026（統合報告書）「環境システム事業」「研究開発」pp.44-47 | 三機工業株式会社 | 2026 | https://www.sanki.co.jp/report/doc/2026/report2026_01-P47.pdf | partial |  |
+| S-SANKI-E-008 | 三機工業株式会社 関西支社 求人（careermap。検索結果要約のみ） | careermap（求人媒体） |  | https://www.careermap.jp/jobs/343405 | metadata_only |  |
+| S-TAKASAGO-E-001 | 高砂熱学工業 有価証券報告書 第146期（2025年4月1日〜2026年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full |  |
+| S-SHINRYO-E-007 | 第70期 連結貸借対照表・連結損益計算書（2025年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_70_consolidated.pdf | full |  |
+| S-HVC-E-033 | 新菱冷熱工業 第67期 連結貸借対照表・損益計算書（2022年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_67_consolidated.pdf | full | S-SHINRYO-G-008 |
+| S-SHINRYO-ER-003 | 第14回カーボンニュートラル賞 業績概要（応募申請書 様式3、新菱冷熱工業イノベーションハブ本館） | 一般社団法人建築設備技術者協会（応募者：新菱冷熱工業・三菱地所設計） | 2026-04 | https://www.jabmee.or.jp/wp-content/uploads/cn_14_1.pdf | partial |  |
+| S-SHINRYO-ER-002 | 「新菱冷熱工業イノベーションハブ本館」第14回「カーボンニュートラル賞」最上位賞『大賞』を受賞（ニュース） | 新菱冷熱工業株式会社 | 2026-06-26 | https://www.shinryo.com/news/20260626.html | full |  |
+| S-SANKI-E-009 | 三機工業株式会社 特許出願人一覧（ipforce。検索結果要約のみ） | ipforce（特許DB集約） |  | https://ipforce.jp/applicant-6902 | metadata_only |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-HVC-E-011 | validations | supports | 2013年3月末は三井生命9.00%が筆頭だが三井系事業会社は上位10位になく、2026年3月末も同様。三井不動産株式は半減し相互保有は無。反証条件（三井系事業会社合計20%超、役員派遣・技術契約）に該当する証拠なし。 |
+| K-HVC-E-002 | counterexamples | revalidated | 三機でFY2023→FY2025に産業空調比率が横ばいのまま粗利率が+7.3pt上昇。 |
+| K-HVC-E-003 | counterexamples | revalidated | FY2016→FY2018に従業員+1.8%で完成工事高+27.6%・粗利+44%（受注+25.5%）。人的容量が硬直的上限という形の反例。 |
+| K-HVC-E-004 | counterexamples | revalidated | Cat11原単位-76%に対し排出係数の感度上限は約25%（30%低下仮定）。係数依存の部分の反例。 |
+| K-XE-007 | counterexamples | revalidated | 関電工では繰越比変化の遅れと利益率変化に正の関係がない（1期0.00、2期−0.43）一方、2022→2025の採算上昇（+5.2pt）は共通。採算上昇を「容量逼迫」に帰す仮説は、需要・価格転嫁一般（受注時再価格設定）との識別が必要。 |
+| V-SANKI-ER-001 | validations | contradicts | 反例K-HVC-E-003は再計算でも成立する（FY2016→FY2018に単体従業員+1.8%で完成工事高+27.6%、粗利+44%）。新しい期間では、FY2025は従業員+1.2%（2,102→2,128人）・受注+11.3%に対し完成… |
+| V-SANKI-ER-005 | validations | inconclusive | 2026年12月時点で、三機の統合報告書・ウェブには自社施工物件のLCA算定結果（A1〜C4等）は見当たらず、先行する動きは低炭素鋼材（GXスチール）の採用、自社3施設のZEB化計画、カテゴリ11の削減提案制度にとどまる。J-STAGEで所… |
+| V-SANKI-ER-004 | validations | contradicts | K-XE-007と同型の結果が三機自身でも出た：ΔM(t)とΔ繰越比(t−1)の相関は−0.14（n=12）、(t−2)はほぼ0（RUN-XE-01）。これに対し受注伸び(t−1)とは0.38、繰越比水準(t−1)とは0.34。高砂も受注伸… |
+| H-SANKI-ER-01 | hypotheses | registered | 空調設備工事会社の完成工事総利益率の変化は、繰越高/完成工事高の変化（逼迫の増分）とは連動せず、受注時点の価格再設定（受注が伸びる局面での選別・単価改定）が1〜2期遅れて完成工事に現れる形で生じる。繰越比の高い水準は再設定を可能にする条件と… |
+| V-VAL-E-052 | validations | inconclusive | 予測1はFY2026通期（2027年6月有報）で窓は未到来（中間期は作成者使用済み）。予測3のFY2000〜FY2010は未使用期間だが、EDINETの公開期間外で、本タスクでは原典を取得できなかった。 |
+| H-VAL-E-007 | hypotheses | registered | 【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保… |
+| V-HVC-E-009 | validations | mixed | 産業空調受注の変動幅は非産業の1.86倍（高砂1.43倍）、2社の産業受注は相関0.69で同期し、共通の設備投資循環への感応は支持される。ただし受注構成の一方向的な産業シフトは見られず（産業受注比率FY2023 43.0%→FY2025 3… |
+| V-HVC-E-012 | validations | contradicts | 三機でも水準相関0.83はトレンド除去で0.30。差分相関は1期遅れ+0.57（n=13、境界的）だが2期遅れ-0.14。FY2023→25は比率横ばい（+0.4pt）で粗利率+7.3pt、FY2015→17も比率低下で粗利率上昇。ミックス… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-SANKI-ER-009 | validations | mixed | 年5%超の変化は3回（2022年度−30.5%、2023年度−14.7%、2025年度−20.2%）。2023年度は自己託送型太陽光PPAの運用開始、2025年度は他拠点の再エネ電力契約という調達属性・資産イベントが同年度に開示され、Sco… |
+| K-OBAYASHI-ER-001 | counterexamples | returned | 大林組連結のScope1+2は2021→2022年度に−22.6%（83.7千t減）で、再エネ調達（Scope2）の寄与は38.1千tにとどまり、過半はScope1（建設現場の軽油使用量−9%）の減少であった。総合建設の自社排出は施工量（活… |
+| K-SANKI-ER-001 | counterexamples | revalidated | 三機のカテゴリ11売上原単位は2020〜2025年度の6点すべてで減少（31.7→7.5 t/百万円、年−19〜−28%、2023年度のみ−1%）し、H-HVC-E-05の主命題「原単位は単調に推移しない」は三機では成立しない。滑らかな減少… |
+| V-SANKI-EF-001 | validations | inconclusive | 2026年12月時点で、三機について顧客施工物件の段階別LCA/WLC値も、統合報告書（2026年発行）の建物WLCの定常KPI表も確認されない（予測1・2と整合）。自社保有の研究・実証施設（三機テクノセンター、大和プロダクトセンター）につ… |
+| H-HVC-E-03 | hypotheses | registered | 空調設備工事3社は、自社施工建物の建物LCA/ホールライフカーボン算定結果（算定境界・機能単位を明示した定量値）を、2028年度目途の建築物LCA制度開始より前には開示しない。 |
+| K-SHINRYO-ER-001 | counterexamples | returned | 2028年3月末の期限前に、新菱が自社研究施設（2023竣工）のWLC 61.8kg-CO2e/m²・年をJ-CAT・評価期間60年・A1〜C4段階別内訳とともに、建築設備技術者協会の公開応募資料（2026-04）と自社ニュース（2026-… |
+| V-SANKI-ER-010 | validations | mixed | 予測1は三機で支持（ファシリティシステム部門の比率は最大7.1%、FY2025 5.7%）。予測3も概ね整合：森ヶ崎事業の性能指標（供給電力量、温水熱量、温室効果ガス削減効果、電力コスト円/kWh）は発注者（都）の要求水準・審査資料に現れ、… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-SANKI-ER-007 | validations | supports | 三機は本体が設計・施工管理・研究を担う専門工事会社で、R&Dセンター（53名）と三機テクノセンターは本体にある。J-STAGEの所属件数は本体が2000〜2014年360件・2015〜2025年159件に対し、施工を受託する100%子会社（… |
+| V-HVC-E-013 | validations | mixed | 高砂は従業員をFY2020→25に+16.7%増やしたが繰越高/完成工事高は0.96→1.21年に上昇し、受注が完成工事を上回る逼迫は同様に観測される。従業員横ばい窓FY2020→22では売上+15%・受注+19%で同率に近く、硬直的上限の… |
+| V-XE-007 | validations | supports | ダイダンの連結完成工事総利益率は12.17%（FY2022）→15.74%（FY2024）で+3.6pt（FY2025未取得）、年差分（FY2022〜2024：−0.55,+1.11,+2.46）は高砂と0.94、三機と1.00の相関。繰越… |
+| V-SANKI-ER-003 | validations | contradicts | 三機ではFY2023→FY2025に産業空調比率39.2%→39.6%（+0.4pt）のまま完成工事総利益率が14.7%→22.0%（+7.3pt）上昇しており、K-HVC-E-002は成立する。FY2026中間期も会社は利益率改善を「繰越… |
+| H-SANKI-ER-02 | hypotheses | registered | 三機のScope3カテゴリ11の2020〜2025年度の減少（−68%、売上原単位−76%）は、引渡設備の構成という塊状の要因ではなく、算定上の系統的要因（将来の排出係数経路の採用、対象製品範囲・使用年数の設定、または省エネ提案比率の上昇）… |
+| V-VAL-E-053 | validations | inconclusive | 予測1は2026年度（2027年公表）のカテゴリ11売上原単位で、窓は未到来。予測2は算定注記の開示待ち。 |
+| H-SANKI-E-01 | hypotheses | candidate | 三機工業の建築設備事業の収益機会は需要ではなく施工・調整の人的容量（施工要員・技術者・協力会社）で上限が決まり、省力化技術（測定ロボット、BIM/CAD自動化、研修）と案件選別がその上限と粗利率を動かす。 |
+| V-HVC-E-008 | validations | mixed | 該当6窓のうちFY2020→22・FY2023→25は売上が受注に遅れ予測どおりだが、FY2016→18（売上+27.6%、受注+25.5%、粗利+44%）とFY2022→24（売上+33.3%＞受注+13.1%）は反証条件（従業員横ばいで… |
+| H-HVC-E-01 | hypotheses | registered | 空調設備工事会社の粗利率は、個社の要員数の上限ではなく業界共通の施工容量逼迫（受注が完成工事を上回り繰越高/完成工事高が上昇する局面）に連動し、容量制約は数量の上限より価格・採算（受注選別）として現れる。 |
+| V-XE-008 | validations | contradicts | 関電工では繰越比変化の1期・2期遅れと利益率変化の相関は0.00・−0.43、繰越比水準(t−1)とは−0.33で、容量逼迫→1〜2期遅れの採算化は観察されない。ただし関電工の利益率もFY2022→2025に+5.2pt上昇しており、「専門… |
+| H-SANKI-E-02 | hypotheses | candidate | 産業空調（半導体・電池向けクリーンルーム、低露点環境）への技術投資は受注構成を産業空調側へ移し、設備投資サイクルへの感応度（受注の変動幅）を高める。 |
+| V-HVC-E-017 | validations | mixed | 高砂でも産業設備受注の変動幅は一般設備の1.43倍。ただしFY2025は産業受注が-13%減の一方で一般設備受注が+34%増え、総受注は増加しており、産業比率上昇が全社の受注変動を拡大するとは限らない。 |
+| H-SANKI-E-03 | hypotheses | candidate | Scope3削減率（2020年度比-62%）は物理的排出量の減少よりも、Category11（販売製品の使用）の算定前提（使用年数・排出係数・製品構成）の変化に強く依存する。 |
+| V-HVC-E-010 | validations | mixed | Cat11は-68%、売上は+34%で原単位-76%。係数が30%低下と仮定しても原単位低下の約25%しか説明できず、予測1（係数固定で削減率が大幅縮小）は支持されない。Cat1は売上と同率で増え、Cat11だけが急減しているため、物理的排… |
+| V-HVC-E-015 | validations | supports | 新菱の原単位は32→46→32→20→18千t/十億円と非単調で、2021年度に+45%。排出係数の緩やかな変化では説明できない年次変動があり、構成・算定範囲依存の方向と整合。 |
+| V-SANKI-ER-002 | validations | mixed | K-HVC-E-004（実際の電力排出係数が30%低下しても原単位低下の約25%しか説明しない）は、算定が「実績の系統係数を使う」前提の下では引き続き成立し、係数依存という狭い形は支持されない。ただし(1)2021年度値を加えた原単位は31… |
+| H-HVC-E-05 | hypotheses | registered | 空調設備工事会社のScope3カテゴリ11（販売した製品の使用）の年次変動は、電力排出係数の変化や機器効率よりも、当該年度に引き渡した設備の構成（大型のエネルギー消費設備の有無）と算定範囲に支配され、Cat11の売上原単位は単調に推移しない… |
+| V-XE-013 | validations | mixed | 総合建設（鹿島・大林組）では最大+70〜105%の年増があり非単調で整合。エクシオは2020→2024年度で単調減少（最大−5%）、三機も2022→2025で単調減少で、予測2（3社のいずれかで+20%以上の年）の型は空調・通信の金額原単位… |
+| V-SANKI-ER-011 | validations | mixed | 予測3は支持（カテゴリ1原単位1.82〜2.14で±20%内）。主命題の「カテゴリ11の売上原単位は単調に推移しない」は三機では成立しない：2021年度を加えた6点（2020〜2025年度）が連続して減少した（V-XE-013は2022〜2… |
+| H-SANKI-E-04 | hypotheses | candidate | 三井系との関係は資本支配ではなく、受注先（三井不動産）・取引金融機関・社外役員の出自を通じた顧客・資金・人材の関係であり、事業境界を三井グループに拡張しても設備技術上の意思決定権は得られない。 |
+| H-TAKASAGO-E-01 | hypotheses | candidate | 高砂熱学の利益水準は、半導体・産業クリーンルーム案件（産業設備）の比率と、省エネ型の高付加価値空調（SWIT系）の採用に連動しており、産業設備比率の上昇が採算改善を牽引してきたが、少数顧客への集中が同時に受注変動リスクを生んでいる。 |
+| H-SHINRYO-E-03 | hypotheses | candidate | 同社が算定するGHGの大半は顧客運用段階（Scope3カテゴリ11）にあり、WLC改善への寄与は設計提案の採用率と運用データのフィードバックに律速される。 |
+| X-HVC-E-007 | transfers | refuted | Cat11比率の恒常性は三機で不成立（K-HVC-E-005）。 |
+| K-HVC-E-005 | counterexamples | revalidated | 三機のCat11比率が94.1%→79.5%へ低下。Cat11比率9割超は同業の構造的定数ではない。 |
+| V-SHINRYO-ER-004 | validations | contradicts | 反証条件が成立した。新菱はイノベーションハブ本館（2023竣工、自社研究施設。カーボンニュートラル大賞は新菱冷熱と三菱地所設計の共同受賞で、統合報告書は本館建設工事で全工程にBIMを活用し施工を実証したと記載）について、J-CAT・評価期間… |
+| H-SHINRYO-ER-02 | hypotheses | registered | 空調設備工事会社による建物LCA/ホールライフカーボンの段階別結果の開示は、2028年度目途の建築物LCA制度開始の前には、自社（グループ）保有の研究・実証施設について、外部表彰・認証の審査資料と自社ニュースを経路として行われる形にとどまり… |
+| V-VAL-E-055 | validations | inconclusive | 予測1〜3の窓は2028年3月末（統合報告書は2027年発行分まで）で未到来。本版は親仮説H-HVC-E-03の反証条件「自社施工（または設計施工）建物」を、反例K-SHINRYO-ER-001（自社研究施設のWLC公表）を見た後に「顧客の… |
+| H-HVC-E-04 | hypotheses | registered | 高砂熱学の運用期収益（保守・メンテナンス）は施工高にほぼ比例し、連結売上比は約8%で構造的に安定している。運用期への事業転換は売上構成にはまだ現れておらず、比率を動かすのは買収である。 |
+| V-SANKI-ER-006 | validations | inconclusive | 中心予測（高砂の保守・メンテナンス売上比がFY2026〜FY2028に7.5〜8.5%）は期限前で判定できない。三機の類似指標（ファシリティシステム部門売上/完成工事高）は2.4%（FY2011）→7.1%（FY2023）→5.7%（FY2… |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| V-SANKI-ER-008 | validations | mixed | 三機では粗利率変化と受注伸び(t−1)の相関0.38が同時(t)0.19を上回り、FY2022・FY2024の受注増（+18%、+16%）の後にFY2023〜FY2025の粗利率上昇、FY2026中間期は受注減でも粗利率上昇と、1期程度の遅… |
+| K-EXEO-ER-002 | counterexamples | returned | H-XE-02の付随命題『利益率の先行指標は電気では受注伸び』に対し、電気・通信系のエクシオでは受注伸びと利益率変化が負相関（−0.51）、繰越代理と正相関（+0.44）で、空調型（繰越比）の挙動を示した（n=3）。会社は過去低利益案件の工… |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| H-HVC-E-02 | hypotheses | registered | 高砂熱学の採算改善の主因は一般・産業両区分に共通する受注採算の改善であり、産業設備比率の上昇は1期遅れの副次的寄与（粗利率上昇の3割以下）に留まる。 |
+
+<!-- AUTO-SOURCES-END -->
