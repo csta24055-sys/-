@@ -1,0 +1,38 @@
+{
+ "task_id": "KANEMATSU-general-W1",
+ "namespace": "KANEMATSU-G",
+ "extra_namespaces": [],
+ "company_id": "KANEMATSU",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "KANEMATSU-general-history",
+  "KANEMATSU-general-market",
+  "KANEMATSU-general-finance",
+  "KANEMATSU-general-leaders",
+  "KANEMATSU-general-governance",
+  "KANEMATSU-general-business",
+  "KANEMATSU-general-young",
+  "KANEMATSU-general-mid",
+  "KANEMATSU-general-senior",
+  "KANEMATSU-general-employment",
+  "KANEMATSU-general-culture",
+  "KANEMATSU-general-external",
+  "KANEMATSU-general-technology",
+  "KANEMATSU-general-supplement",
+  "KANEMATSU-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "第132期（FY2025）有価証券報告書本体はEDINET書類を特定できず未取得（FY2025は半期報告書の比較列のみ）",
+  "統合報告書・中期経営計画本体、社史（CiNiiで有効な書誌を得られず）、20年前の有報は未取得",
+  "採用詳細ページ・離職率・若手/ベテランの実務情報は未取得",
+  "1999年構造改革は二次情報（the-shashi.com）に依存し原典未照合",
+  "歴史研究書(神戸大)は目次・序文のみ。国会会議録は1発言のみ",
+  "法人番号は未確認（null）"
+ ]
+}
