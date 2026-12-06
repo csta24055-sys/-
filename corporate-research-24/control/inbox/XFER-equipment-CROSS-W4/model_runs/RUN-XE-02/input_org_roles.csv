@@ -1,0 +1,40 @@
+affil,cluster,in_study,body_role,demand_side_business,notes
+東京電力,PWR,TEPCO,engineer_operator,yes,HD/PG/EP etc. substring match
+関西電力,PWR,KEPCO,engineer_operator,yes,
+中部電力,PWR,CHUBU,engineer_operator,yes,
+電源開発,PWR,JPOWER,engineer_operator,no,
+東京ガス,GAS(out),,engineer_operator,yes,out-of-study comparator
+大阪ガス,GAS(out),,engineer_operator,yes,out-of-study comparator
+東邦ガス,GAS(out),,engineer_operator,yes,out-of-study comparator
+双日,TRG,SOJITZ,capital_holder,yes,ESCO subsidiaries overseas
+丸紅,TRG,MARUBENI,capital_holder,yes,DC development
+豊田通商,TRG,TOYOTA_TSUSHO,capital_holder,yes,
+住友商事,TRG,SUMITOMO_CORP,capital_holder,yes,retail/stores consolidated
+伊藤忠商事,TRG,ITOCHU,capital_holder,yes,FamilyMart franchise
+兼松,TRS,KANEMATSU,capital_holder,no,
+伊藤忠丸紅鉄鋼,TRS,MISI,capital_holder,no,
+東武不動産,RED,TOBU_REAL_ESTATE,capital_holder,yes,
+東武鉄道,RED(parent),,capital_holder,yes,parent of TOBU_REAL_ESTATE
+三菱地所,RED,MEC,capital_holder,yes,substring includes 三菱地所設計
+三菱地所設計,RED,MJD,designer,no,
+三井不動産,RED(out),,capital_holder,yes,out-of-study developer
+住友不動産,RED(out),,capital_holder,yes,out-of-study developer
+東急不動産,RED(out),,capital_holder,yes,out-of-study developer
+森ビル,RED(out),,developer_inhouse_design_operator,yes,out-of-study developer with in-house design and DHC operation (role per public profile; not verified here)
+日建設計,DESIGN(out),,designer,no,out-of-study independent designer
+丸の内熱供給,RED(sub),,engineer_operator,yes,MEC consolidated DHC subsidiary
+清水建設,GCN,SHIMIZU,builder_designer,no,
+鹿島建設,GCN,KAJIMA,builder_designer,no,
+大成建設,GCN,TAISEI,builder_designer,no,
+大林組,GCN,OBAYASHI,builder_designer,no,
+竹中工務店,GCN,TAKENAKA,builder_designer,no,
+高砂熱学,HVC,TAKASAGO,specialist_contractor,no,
+新菱冷熱,HVC,SHINRYO,specialist_contractor,no,
+三機工業,HVC,SANKI,specialist_contractor,no,
+関電工,EIC,KANDENKO,specialist_contractor,no,
+きんでん,EIC(out),,specialist_contractor,no,KEPCO equity-method affiliate
+トーエネック,EIC(out),,specialist_contractor,no,CHUBU affiliate
+九電工,EIC(out),,specialist_contractor,no,Kyushu Electric 22.6%
+ユアテック,EIC(out),,specialist_contractor,no,Tohoku Electric subsidiary 41.8%
+エクシオ,EIC,EXEO,specialist_contractor_telecom,no,0 hits also for 協和エクシオ/エクシオグループ
+日比谷総合設備,EIC(out),,specialist_contractor,no,EXEO cross-shareholding partner
