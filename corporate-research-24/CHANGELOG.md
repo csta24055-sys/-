@@ -34,3 +34,8 @@
   - `control/ledger_metadata_log.jsonl`：duplicate_of・access_status のメタデータ修正。
   - `control/k_revalidation_targets.json` を新設した。
 - 規則：plan §5f（修正範囲と minor の開示）、§5g（反例の自己再検証の是正）、§5h（統合の修正と後継版確認）、§5i（最終化）を追加した。
+- `tools/check.py`：改訂済み（superseded）仮説の引用検査を、本文（`<!-- AUTO-SOURCES-START -->` より前）に限った。自動の出典表は、反例・検証記録が引用する ID をそのまま転記するためである。後継版を併記していない本文の引用は、従来どおりエラーとする。
+- `tools/append_audit_status.py`：
+  - 監査記録の判定は、記録自身の「判定」見出し、または「判定：」「verdict:」で始まる行から読むことにした。従来は最初に現れた「判定」の語の後ろを読んでいたため、元の監査の判定を引いて誤ることがあった。
+  - 反例の独立再検証の一覧からは、発見元の系統の V 記録を除いた。訂正済みの V 記録には印を付ける。
+- `control/workflows/`：W7 の実行スクリプトを保存した（w7_successor.js、w7_fix_succ.js、w7k2_revalidate.js、w7_final_audit.js、succ_pairs.py）。
