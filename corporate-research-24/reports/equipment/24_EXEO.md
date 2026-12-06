@@ -255,3 +255,106 @@
 - **査読記録**：R-EXEO-E-001〜011、R-EIC-E-002〜007、R-XE-003〜009、R-EXEO-ER-001〜007。
 - **主な限界**：(1) 資料の大半が企業の自己開示で独立性が低い。(2) 空調・換気・空気質の事業規模を示す数値が存在しない。(3) 2026年度の判断は中間期・計画値に基づく暫定判断。(4) セグメント再編とM&Aにより系列が非連続。(5) 学術DB（S-EIC-E-017）はmetadata_onlyで、学会活動の不存在は未確認。(6) 統合報告書はレイアウト抽出で読んだため、段組の読み違いの可能性がある数値は表から直接確認したもののみ採用した。
 - 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 168 件、解決された資料 38 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-EXEO-E-001 | エクシオグループ株式会社 有価証券報告書 第71期（2024-04〜2025-03） | エクシオグループ株式会社（EDINET提出） | 2025-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0NZ.pdf | partial |  |
+| S-EXEO-E-003 | エクシオグループ株式会社 半期報告書 第72期中（2025-04〜2025-09） | エクシオグループ株式会社（EDINET提出） | 2025-11-07 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WZC3.pdf | partial |  |
+| S-EIC-E-006 | 協和エクシオ 有価証券報告書 第64期（2017年4月〜2018年3月） | 関東財務局（EDINET）／株式会社協和エクシオ | 2018-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100D9OO.pdf | partial |  |
+| S-EIC-E-007 | 協和エクシオ 有価証券報告書 第65期（2018年4月〜2019年3月） | 関東財務局（EDINET）／株式会社協和エクシオ | 2019-06-21 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G3HU.pdf | partial |  |
+| S-EIC-E-008 | 協和エクシオ 有価証券報告書 第66期（2019年4月〜2020年3月） | 関東財務局（EDINET）／株式会社協和エクシオ | 2020-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IWFS.pdf | partial |  |
+| S-EIC-E-009 | 協和エクシオ 有価証券報告書 第67期（2020年4月〜2021年3月） | 関東財務局（EDINET）／株式会社協和エクシオ | 2021-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LNDP.pdf | partial |  |
+| S-EIC-E-010 | エクシオグループ 有価証券報告書 第68期（2021年4月〜2022年3月） | 関東財務局（EDINET）／エクシオグループ株式会社 | 2022-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OC1D.pdf | partial |  |
+| S-EIC-E-012 | エクシオグループ 有価証券報告書 第69期（2022年4月〜2023年3月） | 関東財務局（EDINET）／エクシオグループ株式会社 | 2023-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R2LE.pdf | partial |  |
+| S-EXEO-E-002 | エクシオグループ株式会社 有価証券報告書 第70期（2023-04〜2024-03） | エクシオグループ株式会社（EDINET提出） | 2024-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSJ4.pdf | partial |  |
+| S-EIC-E-013 | エクシオグループ 有価証券報告書 第72期（2025年4月〜2026年3月） | 関東財務局（EDINET）／エクシオグループ株式会社 | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YI51.pdf | partial |  |
+| S-EXEO-ER-002 | エクシオグループ 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） | エクシオグループ株式会社 | 2026-11-06 | https://www.exeo.co.jp/wp-content/uploads/2026/11/kessann202609.pdf | partial |  |
+| S-EXEO-ER-001 | エクシオグループ 有価証券届出書（参照方式）2026-06-25（譲渡制限付株式報酬としての自己株式処分） | エクシオグループ株式会社（EDINET提出） | 2026-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YL01.pdf | partial | S-EXEO-E-004 |
+| S-EXEO-E-004 | エクシオグループ株式会社 有価証券届出書（参照方式）2026-06-25 | エクシオグループ株式会社（EDINET提出） | 2026-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YL01.pdf | metadata_only |  |
+| S-EXEO-ER-003 | エクシオグループ 2026年度第2四半期 決算補足資料（受注高・売上高・次期繰越高の事業別内訳） | エクシオグループ株式会社 | 2026-11-06 | https://www.exeo.co.jp/wp-content/uploads/2026/11/2hkessan202609.pdf | partial | S-EXEO-G-008 |
+| S-EXEO-ER-004 | エクシオグループ 半期報告書 第73期中（2026-04〜2026-09） | エクシオグループ株式会社（EDINET提出書類の自社掲載版） | 2026-11-06 | https://www.exeo.co.jp/wp-content/uploads/2026/11/2qhoukoku202609.pdf | partial | S-EXEO-GR-001 |
+| S-EXEO-ER-005 | エクシオグループ 統合報告書2026（日本語版） | エクシオグループ株式会社 | 2026-08 | https://www.exeo.co.jp/wp-content/uploads/2026/09/report2026_jp.pdf | partial |  |
+| S-EXEO-ER-006 | エクシオグループ 2025年度第2四半期 決算補足資料（旧セグメント：都市インフラの内訳 エネルギー/公共基盤/施設基盤） | エクシオグループ株式会社 | 2025-11 | https://www.exeo.co.jp/wp-content/uploads/2025/11/2hkessan202603.pdf | partial |  |
+| S-EXEO-ER-007 | エクシオグループ 2026年度第2四半期 決算説明資料 | エクシオグループ株式会社 | 2026-11 | https://www.exeo.co.jp/wp-content/uploads/2026/11/ksetsumei_202611.pdf | partial |  |
+| S-EXEO-E-006 | 建築設備・環境配慮 事例 No.08-001「エクシオグループ株式会社南関東支店」（五洋建設・日建連掲載資料） | 日本建設業連合会（建築）／五洋建設 | 2021 | https://nikkenren.com/kenchiku/sb/pdf/629/08-001.pdf | full |  |
+| S-EXEO-E-007 | エクシオGとIIJ、エッジデータセンター分野で業務連携し…提供開始（プレスリリース） | エクシオグループ株式会社（PR TIMES配信） | 2026-05-11 | https://prtimes.jp/main/html/rd/p/000000034.000069346.html | full |  |
+| S-EIC-E-017 | J-STAGE 検索API結果（全文検索「関電工 空調」「関電工 空気調和」「エクシオ 空調」「協和エクシオ 空調」）および各記事ページの著者所属照合 | 科学技術振興機構（J-STAGE） |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&text=%E9%96%A2%E9%9B%BB%E5%B7%A5%20%E7%A9%BA%E6%B0%97%E8%AA%BF%E5%92%8C | metadata_only |  |
+| S-EIC-E-004 | エクシオ（協和エクシオ）有価証券報告書 第62期（2015年4月〜2016年3月） | 関東財務局（EDINET）／株式会社協和エクシオ | 2016-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007TVA.pdf | partial |  |
+| S-EXEO-E-005 | エクシオグループ TCFD開示（2025年6月版） | エクシオグループ株式会社 | 2025-06 | https://www.exeo.co.jp/wp-content/uploads/2025/06/tcfd202506.pdf | partial |  |
+| S-EIC-E-016 | エクシオグループ TCFD開示（2026年6月版） | エクシオグループ株式会社 | 2026-06 | https://www.exeo.co.jp/wp-content/uploads/2026/06/tcfd202606.pdf | partial |  |
+| S-CORE-019 | Yahoo Finance chart API 月次株価 1951.T (EXEO Group, Inc.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1951.T?range=max&interval=1mo&events=div,split | full |  |
+| S-EXEO-E-009 | WIND EXPO春 国際風力発電展 出展のご報告（プロジェクトページ） | エクシオグループ株式会社 | 2026-03 | https://www.exeo.co.jp/project/7864.html | partial |  |
+| S-EIC-E-014 | エクシオグループ TCFD開示（2023年6月版） | エクシオグループ株式会社 | 2023-06 | https://www.exeo.co.jp/wp-content/uploads/2023/06/tcfd202306.pdf | partial |  |
+| S-EIC-E-015 | エクシオグループ TCFD開示（2024年6月版） | エクシオグループ株式会社 | 2024-06 | https://www.exeo.co.jp/wp-content/uploads/2024/06/tcfd202406.pdf | partial |  |
+| S-EXEO-E-008 | エクシオグループ 公式サイト トップページ（ニュース欄） | エクシオグループ株式会社 | 2026-12-06 | https://www.exeo.co.jp/ | partial |  |
+| S-GCN-E-001 | 鹿島環境データ集2026（脱炭素：単体・グループ スコープ別CO2排出量、省エネ設計に伴う削減量） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/sustainability/data/pdf/data_report2026r.pdf | partial |  |
+| S-OBAYASHI-E-010 | 大林組 ESGデータブック（環境・社会・ガバナンスデータ） | 大林組 | 2026 | https://www.obayashi.co.jp/sustainability/esg_data.html | partial |  |
+| S-HVC-E-031 | 三機工業 脱炭素社会への貢献（2026年版ページ：温室効果ガス排出量データ・CO2削減提案実績） | 三機工業株式会社 |  | https://www.sanki.co.jp/sustainability/environment/decarbonization/2026/ | full |  |
+| S-MEC-E2-030 | 三菱地所 サステナビリティ E：環境データ（ESGデータ）HTML表の再読（FY2019〜FY2025 全表） | 三菱地所株式会社 | 2026 | https://mec.disclosure.site/j/sustainability/activities/esg-data/environment/ | full | S-MEC-E-006 |
+| S-XE-004 | ダイダン株式会社 有価証券報告書 第94期（2022年4月〜2023年3月）（EDINET S100R7D4） | ダイダン株式会社（EDINET） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7D4.pdf | partial |  |
+| S-XE-005 | ダイダン株式会社 有価証券報告書 第96期（2024年4月〜2025年3月）（EDINET S100W6MU） | ダイダン株式会社（EDINET） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W6MU.pdf | partial |  |
+| S-EIC-E-001 | 株式会社関電工 有価証券報告書 第103期（2016年4月〜2017年3月） | 関東財務局（EDINET）／株式会社関電工 | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ANLF.pdf | partial |  |
+| S-EIC-E-002 | 株式会社関電工 有価証券報告書 第105期（2018年4月〜2019年3月） | 関東財務局（EDINET）／株式会社関電工 | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G0FP.pdf | partial |  |
+| S-TAKASAGO-E-001 | 高砂熱学工業 有価証券報告書 第146期（2025年4月1日〜2026年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-EIC-E-007 | validations | contradicts | 反証条件「空調工事会社の取得」は2021年度の光陽エンジニアリング子会社化で既に成立。日比谷総合設備とは相互保有。研究開発節に空調語は11期を通じ0件で、R&Dの部分は支持。仮説全体は棄却（H-EIC-E-04）、能力取込み経路はクラスタ仮… |
+| V-XE-006 | validations | contradicts | 高砂・三機では粗利率年差分と繰越/完成比(t−1)の相関0.42・0.34が受注伸び(t)との相関0.15・0.19を上回り、反証条件の型（繰越比と正相関で受注伸びとの相関を上回る）が空調設備工事で成立。関電工で観察された関係は電気・空調の… |
+| K-EIC-E-001 | counterexamples | revalidated | 旧仮説の反証条件「空調工事会社の取得」が2021年度の光陽エンジニアリング（空調・給排水衛生の管工事会社）子会社化で既に成立していた。日比谷総合設備との相互保有もあり、空調は「外部」ではなく資本関係で内部化されている。 |
+| K-XE-005 | counterexamples | revalidated | 九電工は1964年に空調・管工事を自社で開始し空調管工事が完成工事高の30.7%、空調論文76件。他の電力系設備工事会社も本体に空調研究を持つ。空調能力の資本取込みは電気・情報通信工事会社の一般則ではない。 |
+| V-EXEO-ER-001 | validations | contradicts | 反例K-EIC-E-001（2021年度の光陽エンジニアリング子会社化、日比谷総合設備との相互保有）を原仮説に当て直した。反証条件『空調工事会社の取得』は登録前に成立済みで、さらに統合報告書2026（W1・W2未使用）は社会インフラの主要事… |
+| V-EXEO-ER-007 | validations | supports | 予測1（FY2026の都市インフラ利益率<通信キャリア）：都市インフラは2026年度から社会インフラへ組替（C-EXEO-ER-003）。後継区分の中間期利益率は社会5.4%<通信インフラ10.5%、前中間期組替値も1.4%<9.1%で方向… |
+| V-EXEO-ER-012 | validations | mixed | 予測1（Scope1は約60千tで横ばい）：FY2025に55.8千t（基準年比−7.6%、前年比−5.1%）でEV等100%達成と同期し、横ばいから低下へ移行。反証条件は『車両以外の施策』なので不成立だが予測の記述は弱まった。予測2（Ca… |
+| V-XE-014 | validations | supports | エクシオはカテゴリ11の基準年値を版ごとに再表示（1,389,872→1,418,400t）、双日は2024年度値の改訂の約95%が算定定義の変更。再定義は総合建設固有でもなく、建設業固有でもない移行期の共通現象として成立。 |
+| V-EXEO-ER-011 | validations | supports | 予測3（性能指標は運転責任を持つ法人の開示にのみ現れる）：エクシオは二相式DLCでPUE改善を説明するが自社の実測PUEは示さず（C-EXEO-ER-009）、エッジDCでも冷却性能値は非開示で冷却モジュール設計はIIJ（… |
+| H-EXEO-E-01 | hypotheses | candidate | エクシオグループの設備関連価値は、電気・通信・システム統合の層に集中し、空調・衛生の熱環境設計と機器開発は外部パートナー（日比谷総合設備等）や外部製品（IIJのモジュール）に委ねられており、自社内の空調技術蓄積は小さい。 |
+| H-EIC-E-04 | hypotheses | rejected | エクシオグループの設備関連価値は電気・通信・システム統合層に集中し、空調・衛生の熱環境設計と機器開発は外部パートナー（日比谷総合設備等）や外部製品に委ねられ、空調工事会社の買収・子会社化は起きない（旧H-EXEO-E-01の内容を棄却記録と… |
+| H-EXEO-E-02 | hypotheses | candidate | エクシオのGHG削減実績は、自社運用（Scope2＝購入電力の再エネ化）と算定・境界要因（Scope3 Cat11の算定）に大きく依存しており、建築設備の運転性能向上による物理的削減とは別の要因で動いている。 |
+| H-EXEO-ER-003 | hypotheses | registered | エクシオのGHG実績は、自社排出では電力調達属性（再エネ切替）と車両電動化という調達・資産側の変化で動き、建築設備の運転性能改善による物理的削減は識別できない。Scope3（カテゴリー11が支配的）は売上と同方向にも動き得るが、売上原単位は… |
+| V-EIC-E-008 | validations | supports | FY2020→2024のScope1+2削減19.4千tの92%がScope2、Scope1は−2.6%（予測「約60千tで横ばい」支持）。Cat11はFY2023 −24.6%、FY2024 −15.9%で売上（−2.2%、+9.2%）と… |
+| H-EXEO-E-03 | hypotheses | candidate | 都市インフラ事業の成長（データセンター電気工事、洋上風力自営線、蓄電池・EV充電）の制約は資本ではなく熟練技術者の供給で、成長局面でもセグメント利益率は通信キャリアより低位にとどまる。 |
+| H-EIC-E-05 | hypotheses | registered | エクシオの都市インフラ事業の利益率は2022年度以降、通信キャリア事業を下回るが、その水準（約6〜6.6%）は技術者供給ではなく案件構成・受注選別で決まり、技術者制約は利益率ではなく売上伸び率の上限として現れ、M&Aによる施工会社の取得で緩… |
+| V-EIC-E-010 | validations | mixed | FY2022〜2025は都市インフラ<通信キャリア（支持）だがFY2021は8.47%>8.24%（反例）。差はFY2023まで±0.4pt以内でFY2024以降の拡大は通信キャリア側の上昇。FY2025は売上が受注に先行（+14.1% v… |
+| V-EXEO-ER-002 | validations | mixed | K-EIC-E-004（FY2021の都市インフラ8.47%>通信キャリア8.24%、FY2025の売上先行局面で利益率上昇）を原仮説に当て直した。未使用の2026年度中間期（新区分）でも社会インフラ利益率は1.4→5.4%と売上+9.1%… |
+| H-EXEO-E-04 | hypotheses | candidate | NTT東西・ドコモへの売上集中（約3割）は通信設備投資サイクルへの依存であり、都市インフラの拡大に伴い緩やかに低下するが、資本関係はなく、取引と人材（役員の出身）を通じた結び付きが主である。 |
+| H-EIC-E-06 | hypotheses | registered | エクシオのNTT東西・ドコモ向け売上は金額では横ばい〜増加（通信設備投資サイクル追随）で、依存度の低下は分母（M&Aを含むシステムソリューション・都市インフラ等の拡大）によって生じる。NTTとの資本関係はない。 |
+| V-EIC-E-012 | validations | mixed | 予測「第72期で東西比率が23.6%から低下」は成立（22.9%）、資本関係なしも維持（NTT保有「無」）。ただし前提の都市インフラ+20%超は不成立（+14.1%）で、低下の主因はシステムソリューション+41.3%。FY2017→2025… |
+| V-EXEO-ER-004 | validations | mixed | K-EIC-E-005（第72期の依存度低下はSSのM&A主導、FY2018の非連続低下）を原仮説に当て直した。原版の『都市インフラ拡大に伴い緩やかに低下』は、FY2018の非連続とSS主導で既に崩れていたが、未使用の会社計画ではFY202… |
+| V-EXEO-ER-008 | validations | supports | 予測3（NTTによる株式保有は発生しない）：2026-09-30の大株主上位10名にNTTなし（C-EXEO-ER-007）、2026-06の届出は役職員174名へのRS報酬で外部割当なし（C-EXEO-ER-001）で支持。予測1（FY2… |
+| H-EIC-E-07 | hypotheses | registered | 電気・情報通信工事会社の自社排出（Scope1+2）削減は、主にScope2（再エネ電力・証書を含む購入電力の調達）で生じ、Scope1（工事車両燃料）は電動化目標にもかかわらず横ばいに近い。Scope3は自社排出（Scope1+2）の10… |
+| V-XE-011 | validations | mixed | Scope2の寄与は三菱地所95%・東武72%・兼松61%で、80%基準は三菱地所のみ満たす。Scope1の±10%以内は東武（−7.1%）のみ、兼松−10.3%、三菱地所−15.0%（熱供給の都市ガス減）。Scope2主導の方向は共通だが… |
+| V-EXEO-ER-013 | validations | mixed | 予測1（Scope1+2削減の80%以上がScope2）：基準年比累積では81%で辛うじて成立するが、FY2024→2025単年では40%でScope1主導（60%）。予測2（Scope1の基準年比±10%以内、2026年度まで）：−7.6… |
+| K-EXEO-ER-001 | counterexamples | revalidated | エクシオFY2025はScope3が+8.6%と売上（+17.4%）と同方向に動き基準年値は据置（算定変更の明示なし）で、反証条件の型が1年成立した。単年のScope1+2削減は60%がScope1（EV100%と同期）で、Scope2主導… |
+| H-EIC-E-08 | hypotheses | registered | 電気・情報通信工事会社では、歴史的アンカー顧客（関電工＝東京電力、エクシオ＝NTT）向けの金額は長期に横ばい〜微増で、アンカー依存度の低下はアンカー以外の事業（建築設備・ICT・M&A）の拡大という分母効果で生じる。資本関係の有無（東京電力… |
+| V-XE-023 | validations | mixed | 九電工は九州電力送配電向け43,749→44,277百万円（+1.2%）で比率13.3%→11.1%（分母効果、予測どおり）。ユアテックは東北電力ネットワーク向け85,349→93,635百万円（+9.7%）で比率40.7%→42.2%に上… |
+| H-EIC-E-09 | hypotheses | registered | 電気・情報通信工事会社は空調・衛生能力を、自社研究開発ではなく資本関係（子会社化・相互保有・グループ協業）を通じて取り込む（関電工：1970年自社参入後、2008年川崎設備工業の資本参加とFY2025のグループ協業による空調強化；エクシオ：… |
+| H-EXEO-ER-001 | hypotheses | registered | 【EXEO固有・適用範囲限定】通信工事を起源とするエクシオでは、空調・衛生の能力は本体の研究開発ではなく、子会社（光陽エンジニアリング）・相互保有先（日比谷総合設備）・海外子会社を通じて保持され、データセンター等の電気主導の一括請負（電気・… |
+| V-XE-022 | validations | contradicts | 九電工は1964年に空調・管工事を自社で開始し、FY2023に空調管工事が完成工事高の30.7%、J-STAGEの空調論文76件。きんでん26件・トーエネック34件・ユアテック9件も本体所属の空調研究を持つ。電力系設備工事会社では空調能力の… |
+| V-EXEO-ER-005 | validations | mixed | K-XE-005（九電工は1964年に空調を自社開始し空調管30.7%・論文76件、他の電力系工事会社も本体に空調研究）により、『電気・情報通信工事会社は空調能力を資本関係で取り込む』は業種一般則として不成立で、関電工も自社形成（1970年… |
+| H-EIC-E-10 | hypotheses | registered | 等価構造モデル候補：電気・情報通信工事会社は、運用段階の便益（省エネ・脱炭素）を直接の収益として受け取らず、上流の関与（計測＝関電工のEMS、出資＝エクシオの匿名組合出資）を工事受注（改修・省エネ工事）へ変換する。価値流 =（上流関与の量）… |
+| V-XE-024 | validations | supports | 高砂の保守売上比は約8%で12年以上横ばい、三機のファシリティシステムは2〜7%、三菱地所設計の収益は件数×単価で、施工・設計側は運用便益を工事・保守・設計料に変換して受け取る構造が共通。運用成果を直接受け取るのは、熱源設備を自ら所有する主… |
+| H-EIC-E-11 | hypotheses | registered | 電気・情報通信工事会社の利益率の年変化は、施工容量の逼迫度（繰越/完成比）ではなく需要の伸び（受注伸び・価格転嫁）と同時に動く（関電工FY2015〜2025で受注伸びとの相関+0.67、繰越比(t−1)とは−0.33）。 |
+| H-EXEO-ER-002 | hypotheses | registered | 【EXEO固有】エクシオの社会（旧都市）インフラの利益率変化は当期の受注伸びではなく、繰越工事の受注時期（ヴィンテージ）構成で決まる：受注量確保を優先した低利益案件が工期の長期化で残存する間は利益率が抑えられ、選別受注で獲得した案件の完成比… |
+| V-EXEO-ER-006 | validations | contradicts | K-XE-006（空調設備工事では利益率変化が繰越比(t−1)と正相関で受注伸びより強い）を受け、H-EIC-E-11の事前登録予測『エクシオ都市インフラ（FY2022〜）でも受注伸び(t)と利益率変化(t)の相関が繰越比代理より高い』を検… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-MISI-ER-010 | validations | supports | MISIは本体が設計・施工・運転を担わず（流通・加工・算定支援）、RUN-XE-02で本体名義の空調論文は0件（C-XE-015）、別索引のCiNii検索でもSHASE/AIJ等の技術論文は一致しなかった（C-MISI-E2-017、索引メ… |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| V-EXEO-ER-009 | validations | mixed | 予測2（専門工事会社の採算改善は受注時点の逼迫から1〜2期遅れる）：エクシオ都市インフラは受注急増（FY2023 +29.7%）の2期後のFY2025に利益率+0.70pt、2026年度中間にさらに上昇し、CFOは低利益案件の工期長期化によ… |
+| K-EXEO-ER-002 | counterexamples | open | H-XE-02の付随命題『利益率の先行指標は電気では受注伸び』に対し、電気・通信系のエクシオでは受注伸びと利益率変化が負相関（−0.51）、繰越代理と正相関（+0.44）で、空調型（繰越比）の挙動を示した（n=3）。会社は過去低利益案件の工… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-EXEO-ER-014 | validations | supports | FY2025のScope1+2変化は−7.5%（5%超）で、同年度に電力調達属性の変更（自社管理拠点の再エネ由来電力100%達成）と車両の電動化（EV等100%）が開示されており、予測1（5%超の変化の大半に資産・定義・調達属性の変化が同年… |
+| H-XE-04 | hypotheses | registered | 【層横断・アンカー顧客の二重構造】電力・通信の旧独占事業者の設備工事会社では、アンカー向け比率は工種で分かれ（配電・通信設備≈90%超、空調・建築設備≈5%未満）、資本関係の強弱（20%台〜40%台、関係会社・親会社）はこの工種別構造を変え… |
+| V-EXEO-ER-010 | validations | inconclusive | 工種別のアンカー比率：NTTグループ向けは通信インフラ区分にのみ計上され（C-EXEO-ER-004）、社会インフラ（電気・空調を含む）の主な顧客はデータセンター事業者・ゼネコン・デベロッパー・自治体・発電事業者等でNTTは挙がらない（… |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| K-EIC-E-004 | counterexamples | revalidated | FY2021は都市インフラ利益率8.47%が通信キャリア8.24%を上回り、FY2025は売上が受注に先行して伸びた局面で利益率が上昇（5.93→6.63%）した。 |
+| K-EIC-E-005 | counterexamples | revalidated | 第72期のNTT依存度低下は都市インフラではなくシステムソリューションのM&A主導の拡大による。FY2018には3社子会社化で依存度が52.5%→45.8%へ非連続に低下し「緩やか」ではない。 |
+| K-XE-006 | counterexamples | revalidated | 空調設備工事では利益率変化が繰越/完成比(t−1)と正相関（0.42・0.34）し受注伸び（0.15・0.19）より強い。関電工で得た「容量逼迫→希少性レントは観察されない」は隣接する専門工事に転用できず、関電工固有（利益率定義・配電線区分… |
+
+<!-- AUTO-SOURCES-END -->

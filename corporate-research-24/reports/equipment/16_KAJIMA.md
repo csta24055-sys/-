@@ -522,3 +522,113 @@ FY2025は、業績・排出・設計指標が同じ方向に動いていない�
 
 ### 独立監査
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 170 件、解決された資料 49 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-KAJIMA-E-009 | 国税庁 法人番号公表サイト 鹿島建設株式会社（法人番号8010401006744） | 国税庁 | 2026-12-06 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010401006744 | partial |  |
+| S-KAJIMA-E-001 | 鹿島建設 有価証券報告書 第129期（2025-04〜2026-03） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial |  |
+| S-KAJIMA-E-002 | 鹿島建設 有価証券報告書 第123期（2019-04〜2020-03） | 鹿島建設株式会社（EDINET提出） | 2020-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100J072.pdf | partial |  |
+| S-KAJIMA-E-003 | 鹿島建設 有価証券報告書 第121期（2017-04〜2018-03） | 鹿島建設株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100D6JZ.pdf | partial |  |
+| S-KAJIMA-E-019 | シンガポールのR&Dエコシステムで人的ネットワークを構築——技術革新を追求し続ける鹿島建設（シンガポール経済開発庁 進出企業事例） | シンガポール経済開発庁（EDB） | 2024-06-20 | https://www.edb.gov.sg/ja/industries-case-studies/case-studies-library/r-d-kajima.html | full |  |
+| S-KAJIMA-ER-001 | J-STAGE WebAPI 論文検索（service=3）所属照会：鹿島建物総合管理・クリマテック・鹿島建設（2015〜2026年発行、全文語別件数と題名） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial | S-XE-001 |
+| S-KAJIMA-ER-002 | AI技術を用いたスマートウェルネスオフィスの設計に関する研究（第1報）適用建物の概要とAI制御システムの概要（空気調和・衛生工学会大会 学術講演論文集 2025, p.197） | 公益社団法人空気調和・衛生工学会 | 2025 | https://www.jstage.jst.go.jp/article/shasetaikai/2025.09/0/2025.09_197/_article/-char/ja/ | partial |  |
+| S-KAJIMA-ER-003 | 立体的な環境場を持つワークプレイスの計画と検証（第2報）ワークプレイスのコンセプトと空調計画の概要（空気調和・衛生工学会大会 学術講演論文集 2025, p.57） | 公益社団法人空気調和・衛生工学会 | 2025 | https://www.jstage.jst.go.jp/article/shasetaikai/2025.10/0/2025.10_57/_article/-char/ja/ | partial |  |
+| S-KAJIMA-E-020 | 鹿島建設 新卒採用 活躍する職種と社員を知る｜設備技術系 | 鹿島建設株式会社 |  | https://www.kajima.co.jp/prof/recruit/new/jobs/jobs05/index.html | full |  |
+| S-KAJIMA-E-021 | 鹿島建設 新卒採用 活躍する職種と社員を知る｜設備設計系 | 鹿島建設株式会社 |  | https://www.kajima.co.jp/prof/recruit/new/jobs/jobs06/index.html | full |  |
+| S-KAJIMA-E-015 | 鹿島建設 エネルギーサービス（ES） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/technology/data/energy_service/ | full |  |
+| S-KAJIMA-E-011 | 鹿島建設 ZEB（ゼロ・エネルギー・ビル）トップ | 鹿島建設株式会社 |  | https://www.kajima.co.jp/tech/energy_save/ | full |  |
+| S-KAJIMA-E-012 | 鹿島建設 ZEB 01 エコ・デザイン | 鹿島建設株式会社 |  | https://www.kajima.co.jp/tech/energy_save/design/index.html | full |  |
+| S-KAJIMA-E-013 | 鹿島建設 ZEB 03 エネルギーマネジメント | 鹿島建設株式会社 |  | https://www.kajima.co.jp/tech/energy_save/e_management/index.html | partial |  |
+| S-KAJIMA-E-018 | 鹿島建設 クリーンルームリニューアル技術 | 鹿島建設株式会社 |  | https://www.kajima.co.jp/technology/data/clean_renewal/ | full |  |
+| S-KAJIMA-E-022 | 鹿島建設 新卒採用 活躍する職種と社員を知る｜エンジニアリング系 | 鹿島建設株式会社 |  | https://www.kajima.co.jp/prof/recruit/new/jobs/jobs07/index.html | full |  |
+| S-KAJIMA-E-023 | 鹿島建設 データセンターソリューション リスクに強い！高信頼性の確保 | 鹿島建設株式会社 |  | https://www.kajima.co.jp/technology/data_center/quality/ | partial |  |
+| S-KAJIMA-E-024 | ASHRAE Journal 2026年4月号 Passive and Active Design in Singapore Headquarters | ASHRAE | 2026-04 | https://www.ashrae.org/technical-resources/publications-library/ashrae-journal/featured-articles/april-2026-passive-and-active-design-in-singapore-headquarters | not_retrieved |  |
+| S-KAJIMA-E-010 | 鹿島建設 沿革（企業情報） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/prof/history/ | partial |  |
+| S-KAJIMA-E-004 | 鹿島建設 有価証券報告書 第125期（2021-04〜2022-03） | 鹿島建設株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OBLA.pdf | partial |  |
+| S-KAJIMA-E-008 | 鹿島建設 有価証券報告書 第127期（2023-04〜2024-03） | 鹿島建設株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP3I.pdf | partial |  |
+| S-KAJIMA-E-005 | 鹿島建設 有価証券報告書 第128期（2024-04〜2025-03） | 鹿島建設株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W14C.pdf | partial |  |
+| S-GCN-E-017 | 鹿島建設 有価証券報告書 第122期（2018-04〜2019-03）（EDINET S100G4O0） | 鹿島建設株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G4O0.pdf | partial | S-KAJIMA-G-004 |
+| S-GCN-E-001 | 鹿島環境データ集2026（脱炭素：単体・グループ スコープ別CO2排出量、省エネ設計に伴う削減量） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/sustainability/data/pdf/data_report2026r.pdf | partial |  |
+| S-CORE-013 | Yahoo Finance chart API 月次株価 1812.T (Kajima Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1812.T?range=max&interval=1mo&events=div,split | full |  |
+| S-GCN-E-010 | 株式会社クリマテック 会社概要（マイナビ2027） | 株式会社マイナビ（企業提供情報） |  | https://job.mynavi.jp/27/pc/search/corp224836/outline.html | partial |  |
+| S-XE-001 | J-STAGE WebAPI 論文検索（service=3）所属・全文語による件数照会（2015〜2025年発行） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial |  |
+| S-KAJIMA-E-014 | 鹿島建設 ZEB 広い視点でZEBを捉えて普及を目指します | 鹿島建設株式会社 |  | https://www.kajima.co.jp/tech/energy_save/dissemination/index.html | partial |  |
+| S-KAJIMA-E-016 | 鹿島建設 エネルギーマネージメント（鹿島オペレーションアシスト） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/technology/data/energy/ | full |  |
+| S-KAJIMA-E-017 | 鹿島建設 環境・省エネ技術（エンジニアリング事業） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/technology/data/energy_saving_technology/ | full |  |
+| S-XE-002 | 株式会社九電工 有価証券報告書 第96期（2023年4月〜2024年3月）（EDINET S100TVRY） | 株式会社九電工（EDINET） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TVRY.pdf | partial |  |
+| S-XE-003 | 株式会社ユアテック 有価証券報告書 第110期（2023年4月〜2024年3月）（EDINET S100TSOQ） | 株式会社ユアテック（EDINET） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSOQ.pdf | partial |  |
+| S-GCN-E-016 | 大林組技術研究所報 バックナンバー No.71〜No.80（論文目次） | 株式会社大林組 |  | https://www.obayashi.co.jp/technology/shoho/backnumber/backnumber71-80.html | partial |  |
+| S-GCN-E-011 | 第一設備工業(株)(清水建設グループ)の会社概要（マイナビ2028） | 株式会社マイナビ（企業提供情報） |  | https://job.mynavi.jp/28/pc/search/corp70579/outline.html | partial |  |
+| S-SHIMIZU-E-001 | 清水建設 有価証券報告書 第123期（EDINET S100W7C5） | 関東財務局長提出（EDINET） | 2025-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7C5.pdf | partial |  |
+| S-GCN-E-012 | (株)TAKイーヴァック【竹中工務店グループ】の会社概要（マイナビ2028） | 株式会社マイナビ（企業提供情報） |  | https://job.mynavi.jp/28/pc/search/corp207404/outline.html | partial |  |
+| S-TAKENAKA-E-001 | 株式会社竹中工務店 有価証券報告書 第87期（2024年1月〜12月） | 株式会社竹中工務店（EDINET E00169） | 2025-03-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VGEJ.pdf | partial |  |
+| S-TAISEI-E-017 | 大成設備株式会社 企業情報（マイナビ2028） | 株式会社マイナビ（大成設備掲載） |  | https://job.mynavi.jp/28/pc/search/corp99721/outline.html | partial |  |
+| S-TAISEI-E-001 | 大成建設 有価証券報告書 第166期 | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | partial |  |
+| S-OBAYASHI-E-010 | 大林組 ESGデータブック（環境・社会・ガバナンスデータ） | 大林組 | 2026 | https://www.obayashi.co.jp/sustainability/esg_data.html | partial |  |
+| S-HVC-E-031 | 三機工業 脱炭素社会への貢献（2026年版ページ：温室効果ガス排出量データ・CO2削減提案実績） | 三機工業株式会社 |  | https://www.sanki.co.jp/sustainability/environment/decarbonization/2026/ | full |  |
+| S-EIC-E-016 | エクシオグループ TCFD開示（2026年6月版） | エクシオグループ株式会社 | 2026-06 | https://www.exeo.co.jp/wp-content/uploads/2026/06/tcfd202606.pdf | partial |  |
+| S-MEC-E2-030 | 三菱地所 サステナビリティ E：環境データ（ESGデータ）HTML表の再読（FY2019〜FY2025 全表） | 三菱地所株式会社 | 2026 | https://mec.disclosure.site/j/sustainability/activities/esg-data/environment/ | full | S-MEC-E-006 |
+| S-XE-004 | ダイダン株式会社 有価証券報告書 第94期（2022年4月〜2023年3月）（EDINET S100R7D4） | ダイダン株式会社（EDINET） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7D4.pdf | partial |  |
+| S-XE-005 | ダイダン株式会社 有価証券報告書 第96期（2024年4月〜2025年3月）（EDINET S100W6MU） | ダイダン株式会社（EDINET） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W6MU.pdf | partial |  |
+| S-EIC-E-001 | 株式会社関電工 有価証券報告書 第103期（2016年4月〜2017年3月） | 関東財務局（EDINET）／株式会社関電工 | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ANLF.pdf | partial |  |
+| S-EIC-E-002 | 株式会社関電工 有価証券報告書 第105期（2018年4月〜2019年3月） | 関東財務局（EDINET）／株式会社関電工 | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G0FP.pdf | partial |  |
+| S-TAKASAGO-E-001 | 高砂熱学工業 有価証券報告書 第146期（2025年4月1日〜2026年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full |  |
+| S-KAJIMA-E-025 | 鹿島建設 脱炭素ソリューション（M+3R） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/tech/carbon_neutral/ | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-KAJIMA-E-01 | hypotheses | candidate | 鹿島の設備関連の価値と責任は、設計施工一貫と専門子会社・協力会社への外注で成り立つ請負型が主体であり、運用段階の性能リスクは引渡し後に顧客が負うが、エネルギーサービス（所有型）の範囲に限り鹿島が運用段階の費用・リスクを負う。 |
+| V-GCN-E-005 | validations | mixed | クリマテックの売上286億円は鹿島の建築事業売上の約2.4%で、施工の大半はグループ外の専門会社への発注という請負型の記述と整合（予測2の「クリマテック等への発注比率が高い」は逆で、子会社比率は低い）。ES資産・収益は有報で識別できず、反証… |
+| V-XE-009 | validations | supports | 2019→2023年度の連結経常利益率は総合建設4社すべてで低下（−1.7〜−7.7pt）、専門工事会社は−0.1〜+4.0ptで、2024〜25年に専門工事会社の率が大きく上昇（高砂+11.3pt等）。ダイダンはFY2022に資機材高騰で… |
+| V-XE-010 | validations | mixed | 関電工FY2020（経常利益−12.7%）に研究開発費+6.6%、エクシオFY2022（セグメント利益−23%）に−2.0%。前者は予測どおり、後者は小幅な削減で「減少しない」に反するが削減幅は利益より遥かに小さい。 |
+| V-XE-012 | validations | mixed | 鹿島14.6・大林組6.6に対し、三機2.1、エクシオ0.8でいずれも単調減少、三菱地所は自社運用原単位×50年の算定で調達属性に連動。(i)「売上の数倍の変動」は竣工コホート×供用年数型のアルゴリズムでのみ成立し、(iii)「性能は単年に… |
+| V-XE-014 | validations | supports | エクシオはカテゴリ11の基準年値を版ごとに再表示（1,389,872→1,418,400t）、双日は2024年度値の改訂の約95%が算定定義の変更。再定義は総合建設固有でもなく、建設業固有でもない移行期の共通現象として成立。 |
+| V-XE-025 | validations | supports | 九電工の主な完成工事の発注者に清水建設・竹中工務店・大林組・鹿島建設、ユアテックに大成建設・清水建設・鹿島建設が並び、総合建設5社の建築工事の設備（電気）施工をグループ外の専門工事会社が担う事例が受注側の開示でも確認された。 |
+| K-GCN-E-003 | counterexamples | revalidated | FY2024に売上+9%に対しカテゴリ11−48%、Scope3−30%。カテゴリ11と売上の相関r≈0。 |
+| H-KAJIMA-ER-01 | hypotheses | registered | 鹿島の建物運用時CO2の開示指標（Scope3カテゴリ11＝竣工建物×60年、省エネ設計削減量＝自社設計竣工建物×20年）はいずれも当該年度の竣工コホートの一括計上であり、単年の増減は売上高ではなくコホートの大小に支配される。両者は同じコホ… |
+| V-GCN-E-010 | validations | supports | 竹中の運用時CO2はCASBEEの設計値、鹿島の省エネ削減量は設計値×20年、大林組の運用時CO2削減量・削減率も設計施工案件の評価値で、顧客建物の複数年実測対設計の公表は取得資料に見られない。鹿島はEF Detector等の運用データ解析… |
+| X-GCN-E-010 | transfers | testing | 鹿島は竣工面積を非開示。カテゴリ11は売上と無相関。面積データ取得後に検証。 |
+| K-XE-003 | counterexamples | revalidated | DCを保有・運用しない総合建設・空調設備工事会社にDC熱環境研究が存在し、自社DCを計画する関西電力本体は2015〜2025年に0件。保有・運用はDC熱環境研究の必要条件ではない。 |
+| H-GCN-E-10 | hypotheses | registered | 総合建設5社では、設備の技術判断（設計・積算・仕様決定・施工管理）は本体に置かれ、設備工事の施工実体の大半はグループ外の専門設備工事業者が担い、グループ設備子会社（第一設備工業、クリマテック、大成設備、オーク設備工業、TAKイーヴァック）の… |
+| V-KAJIMA-ER-007 | validations | inconclusive | 予測2（所有型ESは契約期間10〜15年の定額で収益化）はES契約（原則15年・毎月定額）の記述と整合するが、収益額は有報で識別できない。予測3（運転責任を持つ法人の開示にのみ性能指標）については、設計施工側の会社開示はBEI・設計削減量な… |
+| H-GCN-E-07 | hypotheses | registered | 総合建設の研究開発費の2019〜2025年の増勢は、所有構造による緩衝ではなく、上場各社の中期経営計画・SBT・資本市場向けコミットメントに結びついた水準目標として維持されており、利益急減年にも削減されにくい。非上場の竹中工務店はこのコミッ… |
+| H-GCN-E-09 | hypotheses | registered | 2022〜2024年度の総合建設の大型建築工事損失は、見積・契約から資材調達までの期間が長い固定価格請負と投入物価（資材・労務・設備工事価格）の上昇の組合せで生じたものであり、設備工事価格は損失要因の一部として監査人の記載に現れるが、会社開… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| K-KAJIMA-ER-001 | counterexamples | revalidated | 鹿島グループのScope1+2のFY2022の+14.7%は、資産イベント・算定定義変更・調達属性変更の開示を伴わず、単体の建設現場化石燃料+26%と同時に起きた（Scope1と現場燃料の対数変化r=0.996）。総合建設のScope1+2… |
+| K-GCN-E-011 | counterexamples | revalidated | 鹿島ES：ゼネコンが熱源設備を所有し15年定額で運転する所有型サービス。所有・運転主体と技術開発主体の分離はクラスタ普遍ではない（清水自身への反証ではなく一般化への反例）。 |
+| K-GCN-E-012 | counterexamples | revalidated | 鹿島ESの存在は「設計段階ツールを通じた価値移転（自社所有・運転で稼がない）」型が総合建設で普遍ではないことを示す。竹中自身への反証ではない。 |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-KAJIMA-ER-004 | validations | supports | 技術判断を担う本体は空調226件・BEMS34件で予測と整合。運用・保全を担う鹿島建物総合管理は27件（空調21件）で、題名は竣工後の運用実績・保全データ解析・換気量実測など自らの役割（運転・保全）に対応した主題に集中した。施工実体の一部を… |
+| H-KAJIMA-E-02 | hypotheses | candidate | 鹿島のCO2・環境R&Dの重心は運用側（空調・設備）より材料側（コンクリート・セメント）にあり、スコープ3の大半を占めるカテゴリ1+11の変動は工事量・材料構成に支配されるため、運用側施策（ZEB）の寄与は排出量の変動に現れにくい。 |
+| H-GCN-E-03 | hypotheses | registered | 鹿島のScope3の年次変動は、売上高（工事量）ではなく、カテゴリ11の竣工コホート（60年分の一括計上）とカテゴリ1の資材量・原単位に支配される。環境R&Dの公開事例は材料・構造施工側に偏り空調・設備側の比重は小さいが、この偏りは総合建設… |
+| V-GCN-E-006 | validations | mixed | 予測1（スコープ3の変動は売上と同方向）は不成立：カテゴリ11と売上の相関r≈0、FY2024は売上+9%に対しカテゴリ11−48%（K-GCN-E-003）。予測2（材料側の事例が設備側より多い）は成立（空調エネルギー系比率FY2017〜… |
+| V-KAJIMA-ER-001 | validations | mixed | 反例K-GCN-E-003は単体でも再確認された。予測1『スコープ3の前年比変動は売上（工事量）変動と同方向』は、単体カテゴリ11と単体売上の対数変化の符号一致が4年中2年、FY2024は単体売上+0.5%に対しカテゴリ11−63%で成立し… |
+| H-KAJIMA-E-03 | hypotheses | candidate | シンガポールの技術研究所（KaTRIS）とThe GEARは、熱帯気候下での自然換気・天井ファン・センサー制御の実証場として機能し、その知見が国内・海外案件のZEB／空調提案に移転される。 |
+| H-GCN-E-12 | hypotheses | registered | 鹿島のThe GEAR・KaTRIS（シンガポール）での自然換気・天井ファン・センサー制御の知見は、2028年度末までに国内案件の公開事例または有報【研究開発活動】に、出所（The GEAR/KaTRIS）を明示した形で少なくとも1件移転さ… |
+| V-GCN-E-007 | validations | inconclusive | 原反証条件は「移転がないこと」の確認に依存し期限がないため実質的に反証困難。FY2023〜FY2025の研究開発記述には空調系語がなく、国内移転の証拠は得られなかった（移転不存在の証明でもない）。判定：revise→H-GCN-E-12（期… |
+| V-KAJIMA-ER-002 | validations | mixed | 予測1：振幅は単体14.1倍・グループ14.7倍で5倍以上を満たす。相関はグループr≈0（水準・変化率）で満たすが、単体の対数変化相関は0.77（n=4、符号一致2/4）で／r／<0.3を満たさない。反証条件（同方向でr>0.7が3年以上）… |
+| H-KAJIMA-ER-02 | hypotheses | registered | 鹿島の設備価値は二つの回路で流れる。(A)設計施工回路：本体が設計・仕様決定・施工管理を担い（設計施工比率7割超）、施工実体は外部専門工事会社が担い、性能は設計値（BEI、省エネ設計削減量）で評価・開示され、引渡しで運用リスクは顧客へ移る。… |
+| V-KAJIMA-ER-003 | validations | inconclusive | 期限（2028年度末）前の中間点検で、出所を明示した国内適用記載は確認できなかった。The GEARの知見は、国内では有報の経営方針の成果事例（研究開発節ではない）と、2025年の国内学会でのAI制御システムの技術報告（本体4名・制御メーカ… |
+| H-GCN-E-01 | hypotheses | registered | 総合建設のScope3カテゴリ11は「当該年度に竣工（引渡し）した建物の設計段階の運用時CO2×想定供用年数」の一括計上であるため、(i) 年次変動は竣工コホートの大小・用途構成と算定範囲変更に支配されて売上高変動の数倍に達し、(ii) 社… |
+| H-GCN-E-05 | hypotheses | registered | Scope3（特にカテゴリ11）の基準年・算定範囲の再定義と遡及修正は総合建設5社に共通して頻発しており、清水建設の再定義頻度は同社固有のWLC管理未成熟の指標ではなく、業界横断の算定ルール未確立（WLC制度化・SSBJ開示の移行期）を反映… |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| V-KAJIMA-ER-005 | validations | mixed | 連結経常利益率は2019→2023年に−1.7pt（総合建設4社で最小）、FY2024も5.5%と低位で、FY2025に7.8%へ回復した。単体経常利益率は7.2〜7.4%（FY2021〜FY2023）→8.1%（FY2024）→11.1%… |
+| V-KAJIMA-ER-006 | validations | mixed | 年5%超の変化は2回（FY2022 +14.7%、FY2025 −8.8%）。FY2025は調達属性の変更（グリーン電力の初計上、カーボンニュートラル都市ガス）が同年度に開示され整合するが、属性項で説明できるのは一部で、現場化石燃料も−12… |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| K-GCN-E-009 | counterexamples | revalidated | 鹿島・竹中でもScope3の遡及修正・範囲追加・目標再設定があり、再定義頻度は清水固有の未成熟指標ではない。 |
+| K-GCN-E-010 | counterexamples | revalidated | カテゴリ1は鹿島（FY2022）・竹中（2021）でも同時期にピーク後低下しており、大林組のカテゴリ1低下を自社の低炭素資材採用に帰属させる予測は識別力がない。 |
+| X-GCN-E-014 | transfers | supported | 大成FY2025の研究開発記述の空調エネルギー系比率0.012（材料17・構造施工65）。R&D開示の材料・構造偏重は共通。 |
+| X-GCN-E-015 | transfers | partially_supported | 清水は空調エネルギー系比率が0.14→0.21と上昇しており、偏りの程度は鹿島より小さい。 |
+| X-GCN-E-003 | transfers | supported | クリマテック売上は鹿島建築売上の約2.4%。設計・設備技術系は本体、施工図は設備専門会社と協働（C-KAJIMA-E-029）。 |
+| X-GCN-E-007 | transfers | partially_supported | 鹿島のカテゴリ11は売上と無相関で振幅は売上の約14.6倍＝竣工コホート要因が支配的という点は成立。面積・用途データがないため性能寄与の分解は不能。 |
+| X-GCN-E-011 | transfers | supported | カテゴリ13の遡及見直し、カテゴリ15の2023年度追加。現象の転用は成立し、清水固有解釈を弱める。 |
+| X-GCN-E-018 | transfers | partially_supported | 省エネ削減量は設計値×20年。運用データ解析サービス（EF Detector）はあるが結果の公表はない。 |
+| X-GCN-E-022 | transfers | testing | 鹿島ESは所有・運転型で分離の例外。規模非開示のため「限定的」か判定不能。 |
+
+<!-- AUTO-SOURCES-END -->

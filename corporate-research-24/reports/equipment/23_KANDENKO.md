@@ -453,3 +453,101 @@ H-XE-05の予測3は、2種類の指標を区別して改版するのが妥当�
 
 ### 独立監査
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 156 件、解決された資料 31 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-KANDENKO-E-001 | 有価証券報告書 第111期（2024年4月〜2025年3月） | 株式会社関電工（EDINET提出） | 2025-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0RO.pdf | partial |  |
+| S-KANDENKO-E-010 | KANDENKO 統合報告書 2025（日本語版） | 株式会社関電工 | 2025 | https://www.kandenko.co.jp/ir/annual-report/assets/pdf/KANDENKO%20INTEGRATED%20REPORT%202025JP.pdf | partial |  |
+| S-KANDENKO-ER-001 | KANDENKO 統合報告書 2026（日本語版、2026年9月30日発行、75頁） | 株式会社関電工 | 2026-09-30 | https://www.kandenko.co.jp/ir/annual-report/assets/pdf/cf7c4a55334aa4b5daa2b4cc84aa50dbf6dfb37d.pdf | partial |  |
+| S-KANDENKO-E-008 | 有価証券報告書 第102期（平成27年4月〜平成28年3月） | 株式会社関電工（EDINET提出） | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZR3.pdf | partial |  |
+| S-EIC-E-001 | 株式会社関電工 有価証券報告書 第103期（2016年4月〜2017年3月） | 関東財務局（EDINET）／株式会社関電工 | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ANLF.pdf | partial |  |
+| S-KANDENKO-E-007 | 有価証券報告書 第104期（平成29年4月〜平成30年3月） | 株式会社関電工（EDINET提出） | 2018-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100D58V.pdf | partial |  |
+| S-EIC-E-002 | 株式会社関電工 有価証券報告書 第105期（2018年4月〜2019年3月） | 関東財務局（EDINET）／株式会社関電工 | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G0FP.pdf | partial |  |
+| S-KANDENKO-E-005 | 有価証券報告書 第106期（2019年4月〜2020年3月） | 株式会社関電工（EDINET提出） | 2020-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IWCB.pdf | partial |  |
+| S-KANDENKO-E-006 | 有価証券報告書 第107期（2020年4月〜2021年3月） | 株式会社関電工（EDINET提出） | 2021-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJ2W.pdf | partial |  |
+| S-KANDENKO-E-003 | 有価証券報告書 第108期（2021年4月〜2022年3月） | 株式会社関電工（EDINET提出） | 2022-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OAUS.pdf | partial |  |
+| S-KANDENKO-E-002 | 有価証券報告書 第109期（2022年4月〜2023年3月） | 株式会社関電工（EDINET提出） | 2023-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QZP5.pdf | partial |  |
+| S-KANDENKO-E-004 | 有価証券報告書 第110期（2023年4月〜2024年3月） | 株式会社関電工（EDINET提出） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TPUR.pdf | partial |  |
+| S-EIC-E-003 | 株式会社関電工 有価証券報告書 第112期（2025年4月〜2026年3月） | 関東財務局（EDINET）／株式会社関電工 | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOZ.pdf | partial |  |
+| S-KANDENKO-E-009 | 2026年3月期 決算短信〔日本基準〕（連結） | 株式会社関電工（JPX/TDnet） | 2026-04-28 | https://www2.jpx.co.jp/disc/19420/081220260601556468_tse-acedjpsm-19420-20260601319420-ixbrl.htm | partial |  |
+| S-KANDENKO-E-018 | 東京電力パワーグリッド 調達協力企業ページ（検索結果に表示されたが取得時403） | 東京電力パワーグリッド |  | https://www.tepco.co.jp/pg/consignment/partners/category-h/06-j.html | not_retrieved |  |
+| S-EIC-G-018 | 株式会社関電工 半期報告書 第113期中（2026年4月〜2026年9月） | 株式会社関電工 | 2026-11 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/c8b5cb12ed51c6b159c85dfd76c6324cd05b680b.pdf | partial |  |
+| S-KANDENKO-ER-002 | IoTデバイスを用いた在室人数推定に関する研究 第1報−大学学生食堂におけるPIR人感センサーを用いた推定（空気調和・衛生工学会 論文集 50巻335号 p.19、J-STAGE記事ページ） | 空気調和・衛生工学会（J-STAGE） | 2025-02-05 | https://www.jstage.jst.go.jp/article/shase/50/335/50_19/_article/-char/ja/ | partial |  |
+| S-KANDENKO-ER-003 | 電気設備のホールライフカーボン検討－ケーススタディ2024－（電気設備学会誌 45巻2号 p.117、J-STAGE記事ページ） | 電気設備学会（J-STAGE） | 2025 | https://www.jstage.jst.go.jp/article/ieiej/45/2/45_117/_article/-char/ja/ | partial |  |
+| S-KANDENKO-ER-004 | J-STAGE 検索API結果（全文検索「関電工」、発行年2025年以降、73件） | 科学技術振興機構（J-STAGE） |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&text=%E9%96%A2%E9%9B%BB%E5%B7%A5&pubyearfrom=2025&count=100 | metadata_only |  |
+| S-EIC-E-017 | J-STAGE 検索API結果（全文検索「関電工 空調」「関電工 空気調和」「エクシオ 空調」「協和エクシオ 空調」）および各記事ページの著者所属照合 | 科学技術振興機構（J-STAGE） |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&text=%E9%96%A2%E9%9B%BB%E5%B7%A5%20%E7%A9%BA%E6%B0%97%E8%AA%BF%E5%92%8C | metadata_only |  |
+| S-EIC-E-018 | 空気調和・衛生工学会大会学術講演論文集 2025年「スマートビルのための建築設備の高度開発に関する研究（第3報）既存HVACシステムの秒単位詳細計測と分析」記事ページ | 空気調和・衛生工学会（J-STAGE） | 2025 | https://www.jstage.jst.go.jp/article/shasetaikai/2025.10/0/2025.10_549/_article/-char/ja/ | partial |  |
+| S-EIC-E-019 | 空気調和・衛生工学会大会学術講演論文集 2025年「ビル用マルチエアコンの運転データの活用可能性に関する研究（第1報）」記事ページ | 空気調和・衛生工学会（J-STAGE） | 2025 | https://www.jstage.jst.go.jp/article/shasetaikai/2025.03/0/2025.03_262/_article/-char/ja/ | partial |  |
+| S-CORE-018 | Yahoo Finance chart API 月次株価 1942.T (Kandenko Co.,Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1942.T?range=max&interval=1mo&events=div,split | full |  |
+| S-KANDENKO-E-011 | 採用情報：建築設備・伝熱・環境工学分野の研究開発及び設計（主に空調システム） | 株式会社関電工（HRMOS採用ページ） |  | https://hrmos.co/pages/kandenko/jobs/0000030_03 | full |  |
+| S-KANDENKO-E-012 | 採用情報：給排水・空調設備工事の施工管理（2級管工事施工管理技士/1級管工事施工管理技士補） | 株式会社関電工（HRMOS採用ページ） |  | https://hrmos.co/pages/kandenko/jobs/0000008_01 | full |  |
+| S-KANDENKO-E-013 | 採用情報：給排水・空調設備工事の施工管理（1級管工事施工管理技士） | 株式会社関電工（HRMOS採用ページ） |  | https://hrmos.co/pages/kandenko/jobs/0000008_02 | full |  |
+| S-KANDENKO-E-014 | 採用情報：給排水・空調設備工事の施工管理（管工事施工管理技士の取得意志のある方・契約社員） | 株式会社関電工（HRMOS採用ページ） |  | https://hrmos.co/pages/kandenko/jobs/0000008_03 | full |  |
+| S-KANDENKO-E-015 | 採用情報：給排水・空調設備工事の設計業務［東京］ | 株式会社関電工（HRMOS採用ページ） |  | https://hrmos.co/pages/kandenko/jobs/0000008_04 | full |  |
+| S-KANDENKO-E-016 | 関電工の研究開発（核融合・加速器施設の電気設備）紹介記事 Journal of Plasma and Fusion Research 2026年6月号 p.3 記事 102-06RFE03 | プラズマ・核融合学会（関電工寄稿） | 2026-06 | https://www.jspf.or.jp/Journal/PDF_JSPF/jspf2026_06/102-06RFE/102-06RFE03.pdf | full |  |
+| S-XE-002 | 株式会社九電工 有価証券報告書 第96期（2023年4月〜2024年3月）（EDINET S100TVRY） | 株式会社九電工（EDINET） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TVRY.pdf | partial |  |
+| S-XE-003 | 株式会社ユアテック 有価証券報告書 第110期（2023年4月〜2024年3月）（EDINET S100TSOQ） | 株式会社ユアテック（EDINET） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSOQ.pdf | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-EIC-E-006 | validations | inconclusive | EMSは2026-03販売開始、データ活用で計画策定〜実行支援を一体提供し受注拡大を目指すと記載（導線命題と整合、ただし意図の記述で変換率は不明）。Scope3比率はFY2024も97.3%（記述的事実として維持）、カテゴリ内訳は有報非開示… |
+| V-EIC-E-009 | validations | supports | 関電工FY2020→2024（マーケット基準）Scope1+2削減6,198tの94%がScope2、Scope1は−3.7%。Scope2削減の47%はマーケット・ロケーション基準の差（証書・調達係数）に帰属。構造は転用可能。Scope3… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-MISI-ER-011 | validations | inconclusive | 予測1（年5%超のScope1+2変化には資産イベント・定義変更・調達属性変更が同年度に開示される）は、MISIの観測年（FY2024→FY2025）が+2.7%で5%未満のため適用できない（C-MISI-ER-010）。内訳ではScope… |
+| H-EIC-E-10 | hypotheses | registered | 等価構造モデル候補：電気・情報通信工事会社は、運用段階の便益（省エネ・脱炭素）を直接の収益として受け取らず、上流の関与（計測＝関電工のEMS、出資＝エクシオの匿名組合出資）を工事受注（改修・省エネ工事）へ変換する。価値流 =（上流関与の量）… |
+| V-XE-024 | validations | supports | 高砂の保守売上比は約8%で12年以上横ばい、三機のファシリティシステムは2〜7%、三菱地所設計の収益は件数×単価で、施工・設計側は運用便益を工事・保守・設計料に変換して受け取る構造が共通。運用成果を直接受け取るのは、熱源設備を自ら所有する主… |
+| V-EIC-E-005 | validations | contradicts | 繰越比(t−1)と利益率変化は負相関（pearson −0.33, spearman −0.41）、受注伸びとは正（+0.67/+0.68）。統合報告書はFY2024に施工力を確保できたと記載。容量逼迫が利益率を押し上げるという含意は支持さ… |
+| V-KANDENKO-ER-002 | validations | contradicts | 反例は再確認でも成立する。総利益率に定義を替えても繰越/完成比(t−1)との相関は負（pearson −0.43、spearman −0.62、n=10）で、『容量逼迫が利益率を押し上げる』含意は支持されない（… |
+| V-EIC-E-002 | validations | contradicts | 関電工所属著者の空調論文が1992〜2025年に30件以上（運用実測・運転最適化・長期運用実績を含む）。有報研究開発節はFY2015〜2022で空調語0件。「空調R&Dは小さい」「技術判断権限の多くは発注者側」は、少なくとも東京電力関連施設… |
+| V-KANDENKO-ER-001 | validations | contradicts | 反例は再確認でも成立する。2025年2月の空衛学会論文集に香川大学・関電工の在室人数推定論文（C-KANDENKO-ER-012）、2025年大会にビルマル運転データ研究（C-EIC-E-010）があり、統合報告書2026ではWATTMIL… |
+| X-EIC-E-006 | transfers | refuted | 関電工は自社空調部門（1970〜）と学会発表を持つ。資本取引による空調能力の取込み（川崎設備工業）は共通で、H-EIC-E-09へ一般化。 |
+| V-EIC-E-016 | validations | contradicts | 関電工は1970年に空調管工事を自社で開始し、2008年に川崎設備工業へ資本参加、FY2025にグループ会社との協業で空調衛生を強化、空衛学会に30件以上の自社所属論文。グループ会社経由の能力取込みは共通だが「自社蓄積が小さい」は関電工に転… |
+| V-XE-022 | validations | contradicts | 九電工は1964年に空調・管工事を自社で開始し、FY2023に空調管工事が完成工事高の30.7%、J-STAGEの空調論文76件。きんでん26件・トーエネック34件・ユアテック9件も本体所属の空調研究を持つ。電力系設備工事会社では空調能力の… |
+| V-XE-006 | validations | contradicts | 高砂・三機では粗利率年差分と繰越/完成比(t−1)の相関0.42・0.34が受注伸び(t)との相関0.15・0.19を上回り、反証条件の型（繰越比と正相関で受注伸びとの相関を上回る）が空調設備工事で成立。関電工で観察された関係は電気・空調の… |
+| K-EIC-E-002 | counterexamples | revalidated | 関電工所属著者の空調研究が1992〜2025年に30件以上あり、東京電力関連施設の長期運用実績・空調運転最適化、ZEB改修の運用変更実験、2025年の秒単位HVAC計測とビルマル運転データ研究を含む。「技術判断権限の多くは発注者側」「空調R… |
+| V-XE-008 | validations | contradicts | 関電工では繰越比変化の1期・2期遅れと利益率変化の相関は0.00・−0.43、繰越比水準(t−1)とは−0.33で、容量逼迫→1〜2期遅れの採算化は観察されない。ただし関電工の利益率もFY2022→2025に+5.2pt上昇しており、「専門… |
+| K-XE-007 | counterexamples | returned | 関電工では繰越比変化の遅れと利益率変化に正の関係がない（1期0.00、2期−0.43）一方、2022→2025の採算上昇（+5.2pt）は共通。採算上昇を「容量逼迫」に帰す仮説は、需要・価格転嫁一般（受注時再価格設定）との識別が必要。 |
+| H-KANDENKO-E-01 | hypotheses | candidate | 関電工の空調・衛生（環境設備）事業は、TEPCO関連の配電線工事とは別に民間・官公庁の建築設備需要で成り立つ施工責任型の機能であり、熱源・運転最適化などの技術判断権限の多くは発注者側（ゼネコン、設計事務所、施主）に残るため、価値は施工量（受… |
+| H-EIC-E-01 | hypotheses | registered | 関電工の環境設備（屋内線・環境設備工事）の収益は施工量（受注・完成・繰越）で実現し、運用段階の技術（空調運転データ計測・空調制御・EMS）は1990年代から研究として保有されているが、2026年時点では独立した収益区分として開示されず、改修… |
+| H-KANDENKO-E-02 | hypotheses | candidate | 半導体工場・データセンター・再開発向けの屋内線・環境設備工事の受注増に対し、制約は需要ではなく有資格の施工管理者・設計者と協力会社の施工容量であり、関電工は資格取得ルート（契約社員から正社員登用、キャリア採用）と産業空調への参入で時間遅れを… |
+| H-EIC-E-02 | hypotheses | registered | 関電工の屋内線・環境設備工事では、受注急増年に完成工事高が追随しない（繰越が積み上がる）ことがあり、施工処理量に時間遅れを伴う上限があるが、利益率は繰越の逼迫度ではなく受注の伸び（需要と価格転嫁）と同時に動く。 |
+| H-KANDENKO-E-03 | hypotheses | candidate | 自社開発EMS（WATTMILL）の1分値計測は、運用データを取得して更新・省エネ提案とコンサルティングの受注導線に変換する入口であり、関電工のカーボン上の主要な外部影響は自社のScope1+2ではなくScope3（約97%）と顧客設備の運… |
+| H-EIC-E-03 | hypotheses | registered | 関電工のEMS（ワットミル）は、計測データを建物のカーボンニュートラル計画・改修工事の受注へ変換する導線として設計されており、EMS自体の販売収益は改修・更新工事の受注に比べて小さい。 |
+| V-EIC-E-001 | validations | supports | TEPCO向け比率は全12年度で0.88〜1.35%（FY2025 0.99%）。予測は支持されたが、10年以上一定の事実で事前確率が高く、仮説の中核（運用段階の収益化が限定的）の検証力は小さい。判定：改訂（H-EIC-E-01）。 |
+| K-EIC-E-003 | counterexamples | revalidated | 会社はFY2024に施工力を確保できたと自己評価し、繰越/完成比(t−1)と利益率変化は負相関（−0.33）。容量逼迫が利益率を押し上げるという含意と整合しない。 |
+| V-KANDENKO-ER-003 | validations | mixed | 反例は『処理量の上限は買収で外れうる』という適用条件の限定として成立する。関電工では成長投資1,250億円程度に事業投資（M&A含む）が含まれるが（C-KANDENKO-ER-009）、FY2025・FY2026上期に空調・設備工事会社の大… |
+| K-EIC-E-007 | counterexamples | revalidated | エクシオ都市インフラはFY2024に売上+22.8%（共栄電業の新規連結を含む）と、関電工で観察された完成伸び上限（+16%程度）を超えた。施工容量はM&Aで購入可能で、上限仮説の適用条件を限定する。 |
+| H-KANDENKO-ER-01 | hypotheses | registered | 関電工の屋内線・環境設備工事では、施工会社の買収（新規連結）を伴わない期間に、受注急増年の完成工事高が受注に追随しないことがあり（処理量に時間遅れを伴う上限）、採算（提出会社完成工事総利益率・連結経常利益率）は繰越の逼迫度ではなく受注の伸び… |
+| V-KANDENKO-ER-004 | validations | contradicts | 反例は関電工にも当てはまる。関電工は1970年に空調管工事を自社で開始し（C-KANDENKO-E-007）、関電工所属の空調研究は1992〜2025年に30件以上、2025年にも論文集・大会で継続している（C-EIC-E-010、… |
+| H-EIC-E-09 | hypotheses | registered | 電気・情報通信工事会社は空調・衛生能力を、自社研究開発ではなく資本関係（子会社化・相互保有・グループ協業）を通じて取り込む（関電工：1970年自社参入後、2008年川崎設備工業の資本参加とFY2025のグループ協業による空調強化；エクシオ：… |
+| K-XE-005 | counterexamples | revalidated | 九電工は1964年に空調・管工事を自社で開始し空調管工事が完成工事高の30.7%、空調論文76件。他の電力系設備工事会社も本体に空調研究を持つ。空調能力の資本取込みは電気・情報通信工事会社の一般則ではない。 |
+| H-KANDENKO-ER-03 | hypotheses | registered | 関電工の空調・衛生（環境設備）能力は、1970年の空調管工事開始以来の自社形成（自社部門、空衛学会での関電工所属研究、空調管工部・技術開発部）を主経路とし、資本関係（2008年の川崎設備工業への資本参加、グループ会社との協業）は施工容量・分… |
+| V-KANDENKO-ER-005 | validations | mixed | 事前登録：K-XE-006の代替説明（関電工の関係は連結経常利益率という定義による見かけ）が正しければ、総利益率では繰越比(t−1)との相関が正になり受注伸びとの相関を下回る。結果：提出会社完成工事総利益率の年差分（FY2015〜2025、… |
+| H-EIC-E-11 | hypotheses | registered | 電気・情報通信工事会社の利益率の年変化は、施工容量の逼迫度（繰越/完成比）ではなく需要の伸び（受注伸び・価格転嫁）と同時に動く（関電工FY2015〜2025で受注伸びとの相関+0.67、繰越比(t−1)とは−0.33）。 |
+| K-XE-006 | counterexamples | revalidated | 空調設備工事では利益率変化が繰越/完成比(t−1)と正相関（0.42・0.34）し受注伸び（0.15・0.19）より強い。関電工で得た「容量逼迫→希少性レントは観察されない」は隣接する専門工事に転用できず、関電工固有（利益率定義・配電線区分… |
+| H-KANDENKO-ER-02 | hypotheses | registered | 関電工（配電線工事と屋内線・環境設備工事を併せ持つ電力系設備工事会社）では、採算の年変化は利益率の定義（連結経常利益率・提出会社完成工事総利益率）によらず受注の伸びと同時に動き、繰越/完成比(t−1)とは負に動く。空調設備専業（高砂・三機）… |
+| V-KANDENKO-ER-006 | validations | supports | 予測1：統合報告書2026・半期報告書ともWATTMILL・空調制御・保守運用の売上は区分開示されず（C-KANDENKO-ER-002、C-KANDENKO-ER-010）、反証条件（1%以上の区分開示）は不成立。ただし会社は『工事依存型… |
+| V-KANDENKO-ER-007 | validations | supports | 予測3：総利益率の年差分は受注伸びと+0.65、繰越比(t−1)と−0.43で、予測どおり受注伸びとの相関が高い（C-KANDENKO-ER-015、RUN-KANDENKO-ER-01）。FY2026上期も設備工事業の受注+12.4%と同… |
+| V-KANDENKO-ER-008 | validations | inconclusive | 統合報告書2026はWATTMILLの価値を短期＝設備更新・運用改善工事の拡大、中期＝コンサル、長期＝ストック型・プラットフォームと段階化し（C-KANDENKO-ER-002）、実証値は顧客の電気料金・契約電力の削減として示される（… |
+| V-KANDENKO-ER-009 | validations | mixed | 総利益率の年差分は繰越比変化の1期遅れと−0.02、2期遅れと−0.55で、『1〜2期遅れの採算改善』は関電工では観察されず、採算は受注伸び(t)と同時に動く（+0.65）。仮説は先行指標が電気では受注伸びとして現れることを許容しているため… |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| V-KANDENKO-ER-010 | validations | supports | 予測2：屋内線・環境設備のTEPCO向け受注比率は持株46%台の12年度で0.88〜1.35%（C-EIC-E-001）で成立。予測3：FY2026上期は東京電力グループ売上が+7.8%に対し東京電力以外の売上は+1.6%で、全体のTEPC… |
+| H-XE-04 | hypotheses | registered | 【層横断・アンカー顧客の二重構造】電力・通信の旧独占事業者の設備工事会社では、アンカー向け比率は工種で分かれ（配電・通信設備≈90%超、空調・建築設備≈5%未満）、資本関係の強弱（20%台〜40%台、関係会社・親会社）はこの工種別構造を変え… |
+| V-KANDENKO-ER-011 | validations | mixed | 中核命題（運用便益は所有・運転主体に帰属し、施工側には工事等として戻る）は関電工で整合する：WATTMILLの実証値は顧客の電気料金・契約電力の削減として示され、便益は建物所有者・使用者に帰属し、関電工はEMS販売・工事・将来のO&Mとして… |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| H-EIC-E-07 | hypotheses | registered | 電気・情報通信工事会社の自社排出（Scope1+2）削減は、主にScope2（再エネ電力・証書を含む購入電力の調達）で生じ、Scope1（工事車両燃料）は電動化目標にもかかわらず横ばいに近い。Scope3は自社排出（Scope1+2）の10… |
+| V-XE-011 | validations | mixed | Scope2の寄与は三菱地所95%・東武72%・兼松61%で、80%基準は三菱地所のみ満たす。Scope1の±10%以内は東武（−7.1%）のみ、兼松−10.3%、三菱地所−15.0%（熱供給の都市ガス減）。Scope2主導の方向は共通だが… |
+| H-EIC-E-08 | hypotheses | registered | 電気・情報通信工事会社では、歴史的アンカー顧客（関電工＝東京電力、エクシオ＝NTT）向けの金額は長期に横ばい〜微増で、アンカー依存度の低下はアンカー以外の事業（建築設備・ICT・M&A）の拡大という分母効果で生じる。資本関係の有無（東京電力… |
+| V-XE-023 | validations | mixed | 九電工は九州電力送配電向け43,749→44,277百万円（+1.2%）で比率13.3%→11.1%（分母効果、予測どおり）。ユアテックは東北電力ネットワーク向け85,349→93,635百万円（+9.7%）で比率40.7%→42.2%に上… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-MISI-ER-010 | validations | supports | MISIは本体が設計・施工・運転を担わず（流通・加工・算定支援）、RUN-XE-02で本体名義の空調論文は0件（C-XE-015）、別索引のCiNii検索でもSHASE/AIJ等の技術論文は一致しなかった（C-MISI-E2-017、索引メ… |
+| V-EIC-E-014 | validations | mixed | 都市インフラは受注−売上がFY2023 +53.4bn、FY2024 +34.4bnと蓄積し時間遅れを示すが、FY2024は売上+22.8%（共栄電業の連結を含む）、FY2025 +14.1%で消化。施工容量はM&Aで購入可能であり、関電工… |
+| V-EIC-E-004 | validations | mixed | 受注+10%超の4年度のうち2年度（FY2016、FY2025）は完成が大きく遅れ（+0.4%、+5.9%）、2年度（FY2023、FY2024）は追随。完成伸びの最大は+16.3%。容量の時間遅れは部分的に支持されるが工期長期化と識別不能… |
+
+<!-- AUTO-SOURCES-END -->
