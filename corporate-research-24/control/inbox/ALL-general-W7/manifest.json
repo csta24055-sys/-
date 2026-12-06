@@ -1,0 +1,41 @@
+{
+ "task_id": "ALL-general-W7",
+ "namespace": "ALL-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "integrator",
+ "model_requested": "opus/xhigh",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/general/25_ALL.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-ALL-G-01",
+   "dest": "evidence/model_runs/RUN-ALL-G-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-ALL-G-02",
+   "dest": "evidence/model_runs/RUN-ALL-G-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-ALL-G-03",
+   "dest": "evidence/model_runs/RUN-ALL-G-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-ALL-G-04",
+   "dest": "evidence/model_runs/RUN-ALL-G-04",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}
