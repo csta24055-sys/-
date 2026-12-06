@@ -399,3 +399,99 @@
   - 株価は二次データ。
   - 同業比較は単体と連結が混在。
 - 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 160 件、解決された資料 34 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TAKASAGO-G-001 | 高砂熱学工業 有価証券報告書 第146期 | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full | S-TAKASAGO-E-001 |
+| S-TAKASAGO-G-002 | 高砂熱学工業 有価証券報告書 第145期 | 高砂熱学工業株式会社（EDINET提出） | 2025-06-17 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYJS.pdf | partial |  |
+| S-HVC-G-004 | 高砂熱学工業 2026年度 第2四半期決算説明資料 | 高砂熱学工業株式会社（TDnet） | 2026-11-13 | https://www.release.tdnet.info/inbs/140120261112577469.pdf | partial |  |
+| S-TAKASAGO-G-013 | 高砂熱学工業 公式採用ページ（取得不能） | 高砂熱学工業株式会社（EDINET提出） |  | https://www.takasago.co.jp/recruit/ | not_retrieved |  |
+| S-TAKASAGO-G-012 | CiNii Research 検索結果：高砂熱学工業の社史（高砂熱学百年史 2024／高砂熱学工業70年の歩み 1994） | 国立情報学研究所 CiNii Research | 2024 | https://cir.nii.ac.jp/crid/1970023484924643328 | metadata_only |  |
+| S-TAKASAGO-G-009 | 第96回国会 衆議院法務委員会 1982-04-14 発言（前田宏政府委員） | 国立国会図書館 国会会議録検索システム | 1982-04-14 | https://kokkai.ndl.go.jp/txt/109605206X01419820414/50 | partial |  |
+| S-TAKASAGO-G-011 | 第104回国会 決算委員会 1986-05-16 発言（川上格説明員） | 国立国会図書館 国会会議録検索システム | 1986-05-16 | https://kokkai.ndl.go.jp/txt/110414103X01019860516/44 | partial |  |
+| S-TAKASAGO-G-010 | 第154回国会 衆議院予算委員会 2002-04-08 発言（細川律夫委員） | 国立国会図書館 国会会議録検索システム | 2002-04-08 | https://kokkai.ndl.go.jp/txt/115405261X02420020408/282 | partial |  |
+| S-TAKASAGO-G-008 | 高砂熱学工業 有価証券報告書 第135期 | 高砂熱学工業株式会社（EDINET提出） | 2015-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005790.pdf | partial | S-TAKASAGO-E-002 |
+| S-TAKASAGO-G-007 | 高砂熱学工業 有価証券報告書 第136期 | 高砂熱学工業株式会社（EDINET提出） | 2016-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007UR7.pdf | full |  |
+| S-TAKASAGO-G-006 | 高砂熱学工業 有価証券報告書 第140期 | 高砂熱学工業株式会社（EDINET提出） | 2020-07-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100JAKV.pdf | partial | S-TAKASAGO-E-003 |
+| S-HVC-G-001 | 高砂熱学工業 有価証券報告書 第137期 | 高砂熱学工業株式会社（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AIV7.pdf | partial |  |
+| S-HVC-G-002 | 高砂熱学工業 有価証券報告書 第141期 | 高砂熱学工業株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LL2N.pdf | partial |  |
+| S-TAKASAGO-G-004 | 高砂熱学工業 有価証券報告書 第143期 | 高砂熱学工業株式会社（EDINET提出） | 2023-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R30N.pdf | partial |  |
+| S-TAKASAGO-G-003 | 高砂熱学工業 有価証券報告書 第144期 | 高砂熱学工業株式会社（EDINET提出） | 2024-06-19 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TNK2.pdf | partial |  |
+| S-CORE-016 | Yahoo Finance chart API 月次株価 1969.T (Takasago Thermal Engineering Co., Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1969.T?range=max&interval=1mo&events=div,split | full |  |
+| S-HVC-G-003 | 高砂熱学工業 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） | 高砂熱学工業株式会社（TDnet） | 2026-11-13 | https://www.release.tdnet.info/inbs/140120261112576087.pdf | full |  |
+| S-HVC-G-015 | 高砂熱学工業 業績予想の修正に関するお知らせ（2026-11-13） | 高砂熱学工業株式会社（TDnet） | 2026-11-13 | https://www.release.tdnet.info/inbs/140120261111574002.pdf | full |  |
+| S-XG-001 | 建設工事費デフレーター（2020年度基準）年度次 | 国土交通省 総合政策局 情報政策課 建設経済統計調査室 | 2026-11-13 | https://www.mlit.go.jp/statistics/details/content/defnendo_261113.xlsx | full |  |
+| S-HVC-G-013 | 新日本空調 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） | 新日本空調株式会社（TDnet） | 2026-11-12 | https://www.release.tdnet.info/inbs/140120261111573175.pdf | partial |  |
+| S-HVC-G-018 | 朝日工業社 2027年３月期第２四半期決算発表の延期および半期報告書の提出期限延長申請の検討に関するお知らせ | 株式会社朝日工業社（TDnet） | 2026-11-10 | https://www.release.tdnet.info/inbs/140120261110571428.pdf | full |  |
+| S-SHIMIZU-G-001 | 清水建設 有価証券報告書 第124期（EDINET S100YDXD） | 関東財務局長提出（EDINET） | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf | partial |  |
+| S-KAJIMA-G-001 | 鹿島建設 有価証券報告書 第129期（2025年4月〜2026年3月） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial | S-KAJIMA-E-001 |
+| S-TAISEI-G2-001 | 有価証券報告書－第166期(2025/04/01－2026/03/31)（EDINET書類ID S100YBGF） | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | full | S-TAISEI-E-001 |
+| S-OBAYASHI-G2-001 | 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | full | S-OBAYASHI-E-001 |
+| S-TAKENAKA-G2-001 | 有価証券報告書 第88期(2025年12月期) 株式会社竹中工務店 (EDINET S100XU22) | 株式会社竹中工務店 / 金融庁EDINET | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | full | S-TAKENAKA-G-001 |
+| S-SANKI-G-001 | 有価証券報告書 第102期（三機工業株式会社） | 三機工業株式会社（EDINET提出） | 2026-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH3A.pdf | partial |  |
+| S-EIC-G-001 | 株式会社関電工 有価証券報告書 第91期（2004年4月〜2005年3月） | 株式会社関電工 | 2005-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/91_yukasyoken.pdf | partial |  |
+| S-EXEO-G2-003 | 株式会社協和エクシオ 有価証券報告書 第66期（2019年4月〜2020年3月） | 株式会社協和エクシオ | 2020 | https://www.exeo.co.jp/wp-content/uploads/2020/06/yuuhou202003.pdf | partial |  |
+| S-HVC-G-014 | ダイダン 2027年３月期 第２四半期（中間期）決算短信［日本基準］（連結） | ダイダン株式会社（TDnet） | 2026-11-11 | https://www.release.tdnet.info/inbs/140120261110572215.pdf | partial |  |
+| S-HVC-G-012 | 大気社 2027年3月期第2四半期（中間期）決算短信〔日本基準〕(連結) | 株式会社大気社（TDnet） | 2026-11-10 | https://www.release.tdnet.info/inbs/140120261110570464.pdf | partial |  |
+| S-HVC-G-010 | 三機工業 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕(連結) | 三機工業株式会社（TDnet） | 2026-11-13 | https://www.release.tdnet.info/inbs/140120261112577106.pdf | full |  |
+| S-SHINRYO-G-005 | 2025年9月期（第70期）連結貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_70_consolidated.pdf | full | S-SHINRYO-E-007 |
+| S-TAKASAGO-G-005 | 高砂熱学工業 有価証券報告書 第142期 | 高砂熱学工業株式会社（EDINET提出） | 2022-06-21 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OAYB.pdf | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-TAKASAGO-GR-001 | validations | mixed | 反証条件（受注残高水準で単体粗利率が前年比3pt以上低下）は未発動：2026年4–9月の単体24.1%（前年同期25.9%、−1.8pt）、繰越411,677百万円は過去最高、通期は上方修正。予測「20%超維持」も成立。ただし… |
+| V-TAKASAGO-GR-009 | validations | mixed | 予測1（FY2026配当性向35〜50%）：予想40.2%で整合（実績未確定）。予測2（純利益が減っても配当総額は前期以上）：純利益予想+6.7%、1株配当115→123円で累進は継続（減益の場合の検定は未実施）。予測3（中計2026投資累… |
+| H-TAKASAGO-GR-001 | hypotheses | registered | 高砂の株主還元は「配当性向40%目途の累進配当＋余剰時の機動的な自己株式取得」という規則で利益に追随して決まり、成長投資は会社定義では人的投資・BIM/T-Base・研究開発など費用性・無形の支出が中心で、M&Aや有形資産の形成は小さい。こ… |
+| V-HVC-G-012 | validations | supports | 高砂のFY2025セグメント営業利益は設備工事46,766、設備機器907百万円で設備機器の寄与は約1.9%。工事事業が利益の大宗を占める二層構造は高砂にも当てはまる。 |
+| V-HVC-G-013 | validations | supports | 高砂連結FY2025は粗利率22.1%（前期18.8%）、販管費率10.8%（10.3%）、三機FY2025は粗利率22.0%（18.8%）・営業利益率11.0%（8.6%）で、両社とも利益率上昇は粗利主導。2026年4–9月は高砂で販管費… |
+| X-HVC-G-007 | transfers | supported | 設備機器製造の利益寄与は約1.9%（FY2025）。時間遅れ部分は転用していない（三機で不支持）。 |
+| X-XG-010 | transfers | refuted | 三機79%、高砂34%（海外子会社連結化後）。 |
+| H-HVC-G-002 | hypotheses | registered | 空調設備工事会社の従業員数は需要と無関係に年1〜3%で積み上がる粘着的ストックであり、売上/従業員の上昇は受注残が厚く施工能力が制約となる局面（受注残/売上が過去平均を上回り、各社が「施工体制を勘案した受注」を明示する局面）でのみ生じる。需… |
+| V-TAKASAGO-GR-007 | validations | mixed | 高砂単体ではFY2013〜FY2025に本体からの分社は沿革上確認されず（保守子会社の統合は子会社同士の合併、C-TAKASAGO-G-004）、売上減少年（FY2014・FY2019・FY2020）に人員削減はなく売上/人は低下：予測3と… |
+| K-XG-002 | counterexamples | revalidated | 空調設備の粗利率が上昇し始めたFY2023に、同じ建設需要局面にある総合建設5社の利益率はトラフ（FY2020→FY2023で−0.1〜−8.2pt）にあり、クラスタ平均の標準化変化はGCN−0.8、HVC+0.6と逆符号だった。「業界共通… |
+| V-TAKASAGO-GR-004 | validations | contradicts | K-HVC-G-004（FY2022–FY2023は設備＋研究>還元、ROE上昇への還元寄与約9%）に加え、会社定義ではFY2023〜2025の成長投資580億円（事業投資370億円＋人的投資210億円）が株主還元430億円を上回り、成長投… |
+| V-TAKASAGO-GR-006 | validations | contradicts | 中計2026の成長投資枠900億円は事業投資（BIM・T-Base・研究開発、CN他、M&A）と人的投資を含み、FY2023〜2025の会社集計は580億円（64%、経過按分0.86）。うちM&Aは75億円（13%）にとどまり、2026年4… |
+| V-TAKASAGO-GR-008 | validations | contradicts | 高砂は会社定義で3年累計64%に達しており、累計は減らないため予測「期間終了時60%未満」は既に不成立、反証条件（70%以上）の発動見込みも高い。ただし機構は兼松（M&A案件が受け皿）と異なり、高砂の実行を支えたのは人的投資（210億円）と… |
+| X-XG-008 | transfers | supported | 高砂FY2025の連結化：連結+24%、本体+4%。 |
+| H-TAKASAGO-G-01 | hypotheses | candidate | FY2021以降の完成工事総利益率の上昇は、受注段階の採算選別と施工効率（供給制約下の価格転嫁）による構造的な利益率の水準変化であり、一時的な案件構成効果だけではない。 |
+| V-HVC-G-001 | validations | mixed | 判定：登録（原文のまま）。予測「受注残高水準の間は単体粗利率20%超を維持」は2026年4–9月で24.1%と維持、前年同期比−1.8ptで反証条件（3pt）は未発動、通期予想は上方修正（連結粗利率23.1%見込み）。ただし(1)カバレッジ… |
+| V-HVC-G-014 | validations | mixed | 三機は繰越+8.9%の下で粗利率19.2→23.3%に上昇し予測と整合。ただし三機の期首カバレッジは0.72〜0.85年と高砂より薄く、カバレッジの厚さが粗利率を決めるという機構は三機では観察されない（局面共通性の方が整合的）。 |
+| H-TAKASAGO-GR-002 | hypotheses | registered | 高砂のFY2021以降の完成工事総利益率の上昇の大半は、専門工事層（上場空調設備・電気通信工事）に共通するコスト上昇後の価格改定局面で説明され、同社固有の「採算選別・施工効率」成分は、連結粗利率の同業中央値との差として±3pt以内にとどまる… |
+| H-TAKASAGO-G-02 | hypotheses | candidate | 資本配分は成長投資の絶対額（設備投資・研究開発）より株主還元・政策保有縮減に比重が移り、ROE上昇は主に利益率改善と還元で説明され、成長投資枠（900億円超）の消化は限定的である。 |
+| V-HVC-G-002 | validations | mixed | 判定：改訂（H-HVC-G-001）。FY2022・FY2023は設備+研究が還元を上回り、FY2021は中計前に自己株式取得で還元が上回った（一方向の「移行」は不成立）。ROE 8.9→19.2%の上昇のうち還元の寄与は約1pt（約9%）… |
+| H-HVC-G-001 | hypotheses | registered | 高砂の株主還元が設備投資+研究開発費を上回るのは、配当性向40%目途の配当方針が利益急増に連動し、余剰資金が生じた年に自己株式取得が上乗せされる「利益水準×還元方針」の機械的帰結であり、中計期間中に資本配分の優先順位が一方向に移行したことを… |
+| H-TAKASAGO-G-03 | hypotheses | candidate | 単体従業員の伸びが売上の伸びより小さく、施工管理人材が成長の容量制約となるため、連結ではM&A・海外子会社化（THS等）で人員容量を外部調達している。 |
+| V-HVC-G-003 | validations | contradicts | 判定：改訂（H-HVC-G-002）。高砂単体でFY2019–FY2020に反証条件が成立（売上−0.9%/−12.9%、人員+0.6%/+2.5%、売上/人119.5→100.1百万円）。三機でもFY2015–17、FY2019–22に連… |
+| V-TAKASAGO-GR-002 | validations | contradicts | 反証は確認された：FY2019（売上−0.9%・人員+0.6%）とFY2020（−12.9%・+2.5%）で反証条件が2期連続成立し、売上/人は119.5→100.1百万円。加えてFY2014・FY2016・FY2024でも人員増加率が売上… |
+| V-TAKASAGO-GR-003 | validations | contradicts | 三機（連結、人員増加率平均1.1%・標準偏差1.5pt）でも需要減少年に人員が売上より速く増え、高砂（平均2.4%・1.7pt）と同じ粘着性を示す。関電工・大成でも売上減少年11件中10件で人員は減らない（C-XG-013）。人員を常時の容… |
+| V-XG-009 | validations | mixed | 人員sd/売上sdは関電工0.15、大成0.20で予測（<1/3）を満たし、エクシオは0.35と境界。売上減少年11件中10件で人員は減らず売上/人が低下（関電工FY2020売上−10.3%・人員+2.0%、大成FY2025−12.0%・+… |
+| H-HVC-G-008 | hypotheses | registered | 2023年以降の空調設備工事会社の粗利率上昇は、受注残の厚さではなく業界共通の需給逼迫局面（施工能力制約下で新規受注の採算・価格水準が切り替わり、旧採算案件の完成とともに売上に置き換わる）によるもので、各社固有の施策は水準差と時期差を説明す… |
+| V-XG-007 | validations | mixed | 電気通信工事の関電工はFY2023→FY2025に+4.4ptと空調設備と同期し、専門工事層に共通の局面は支持される。一方、総合建設はFY2023にトラフ（クラスタ平均z −0.8 対 HVC +0.6）で、「業界共通の需給逼迫」は建設業全… |
+| V-TAKASAGO-GR-005 | validations | mixed | 高砂単体の粗利率はFY2020→FY2023に+4.1pt（建築工事費+14.1%）で、同期に総合建設5社は−0.1〜−8.2pt（K-XG-002）。したがって「業界共通の局面」は建設業全体ではなく専門工事層に限定して読む必要がある。空調… |
+| H-HVC-G-009 | hypotheses | registered | 上場空調設備工事2社（高砂・三機）の中期経営計画の「成長投資」枠は実行率が計画の約3割にとどまり、資金は配当・自己株式・負債返済へ優先配分される傾向が、複数の中計期間で繰り返される。 |
+| V-XG-010 | validations | mixed | 空調設備の経過按分実行率0.29〜0.40に対し、清水0.98、大林0.72と総合建設は計画に近いペースで実行。兼松は3年配分計画約930億円に対し2年で約321億円（経過按分約0.52）で中間。低実行は資産軽量・受け皿のない企業の条件付き… |
+| H-XG-01 | hypotheses | registered | 建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化に… |
+| V-TAKASAGO-GR-010 | validations | inconclusive | 主予測は「次に建築工事費デフレーターが2年連続で年+5%以上上昇する局面」を条件とし、2026-12時点でFY2026のデフレーターは未取得のため検定できない。形成外の局面FY2013→FY2016（デフレーター+3.9%）では、高砂単体粗… |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
+| X-XG-002 | transfers | refuted | 三機0.56、高砂0.58。ただし高砂のM&A年（FY2025）は0.20で、M&A分には非弾性。 |
+| H-XG-03 | hypotheses | registered | 中期経営計画の成長投資の実行率は、投資の受け皿（不動産開発・再エネ等の資産パイプライン）を持つか否かで分かれる。受け皿を持つ総合建設は計画を経過按分でおおむね実行し（0.7〜1.0）、資産軽量の専門工事・専門商社は計画の3〜5割にとどまり、… |
+| V-KANEMATSU-GR-007 | validations | contradicts | 中計期間2.5年の累計は配分計画約930億円の45.4%（経過按分0.55）だが、IDAJ取得の現金対価を加えると82.3%、DX関連＋強み分野約600億円に対しては127.6%に達する見込み。兼松は不動産開発・再エネの資産パイプラインを持… |
+| K-HVC-G-001 | counterexamples | revalidated | 同じ需給局面・受注残の積み上がり（繰越+14.7%）と「採算・施工体制を考慮した受注」の下でも粗利率が16.7→15.2%に低下した同業がある。受注残の厚さ・需給逼迫は粗利率上昇の十分条件ではなく、高砂・新菱の上昇を「受注残高水準」や業界局… |
+| K-HVC-G-002 | counterexamples | revalidated | 事前登録の反証条件（人員増加率>完成工事高増加率が2期連続、売上/人低下）が形成期間外のFY2019–FY2020に成立。人員は需要に連動しない。 |
+| K-HVC-G-003 | counterexamples | revalidated | 転用先の三機でも同じ反証条件が複数期間で成立。人員容量制約は常時ではなく局面依存。 |
+| K-HVC-G-004 | counterexamples | revalidated | FY2022・FY2023は設備投資+研究開発費が株主還元を上回り、FY2021は中計前に還元が上回っていた。還元優位への一方向の「移行」は観察されず、ROE上昇への還元の寄与も約9%。 |
+| K-XG-006 | counterexamples | revalidated | 受注産業でも、総合建設は成長投資を経過按分0.72〜0.98で実行している。低実行の反復は「受注産業」「上場設備工事」一般ではなく、投資の受け皿（不動産開発・再エネ）を持たない資産軽量企業の条件付きの現象である可能性がある（H-XG-03）… |
+| K-KANEMATSU-GR-001 | counterexamples | revalidated | 資産軽量の専門商社である兼松で、中計期間2.5年時点の経過按分実行率は0.55だったが、2026年10月に事業子会社がIDAJ等を取得原価約395億円で取得し、3年累計の投資的支出は配分計画約930億円の約82%（DX＋強み分野約600億円… |
+| K-TAKASAGO-GR-001 | counterexamples | open | 高砂の中計2026成長投資枠900億円は人的投資・BIM/T-Base/研究開発・CN事業投資・M&Aを含む会社定義で、FY2023〜2025の会社集計は580億円（64%、経過按分0.86）。CF基準の狭義集計（28%）で導いた「実行率約… |
+| K-TAKASAGO-GR-002 | counterexamples | open | 資産パイプラインもM&A案件パイプラインも乏しい資産軽量の専門工事会社（高砂）が、会社定義では成長投資を3年で計画の64%（経過按分0.86）実行していた。実行を支えたのは人的投資210億円とBIM・T-Base・研究開発200億円で、M&… |
+| K-XG-010 | counterexamples | revalidated | エクシオは単体売上−5.1%の年に単体人員を−8.2%（4,194→3,851人）減らした（理由未開示）。グループ内の配置換え・分社があれば本体人員は粘着的でなくなり、反証条件「売上減少年に人員を3%以上削減」が境界変更で満たされうる。人員… |
+| X-HVC-G-002 | transfers | testing | 新菱FY2026（2026年9月期）決算が未公表。非上場で中間開示がなく、受注残も未開示のため条件部分（受注残高水準）は検証できない可能性。 |
+| X-TAKASAGO-GR-001 | transfers | proposed | 成長投資実行率の定義依存（会社定義とCF基準の乖離）を三機のPhase3・MTP2027に適用する提案。三機は還元目標をDOEで明示しており、還元規則の部分は機構が異なる。 |
+
+<!-- AUTO-SOURCES-END -->
