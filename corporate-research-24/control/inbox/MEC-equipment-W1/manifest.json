@@ -1,0 +1,32 @@
+{
+ "task_id": "MEC-equipment-W1",
+ "namespace": "MEC-E",
+ "extra_namespaces": [],
+ "company_id": "MEC",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "MEC-equipment-hvac_air",
+  "MEC-equipment-thermal",
+  "MEC-equipment-energy",
+  "MEC-equipment-wlc",
+  "MEC-equipment-connections",
+  "MEC-equipment-people_roles",
+  "MEC-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearch上限到達のため外部検索（J-STAGE・特許・SHASE・学会資料・ニュース）は未実施。会社IRライブラリ起点で収集",
+  "丸の内熱供給公式サイト（www.marunouchi-heat.co.jp）は接続不可",
+  "career.mec.co.jp の技術者職種ページは403。HRMOS求人票2件のみ取得",
+  "組織図ページは本文テキストにせず設備部署構成は未確認",
+  "法人番号は取得できず identity.json で null",
+  "FY2004〜FY2024有報の大半、事業等のリスク・ガバナンス全文は未読",
+  "独立性に関する申告：証券コード確認のため evidence/sources.jsonl を grep した際、他タスク（MEC-general系）の登録済み資料のタイトル・URL行（S-MEC-G-001, 002）が出力に混入して閲覧された。主張・仮説・考察は参照しておらず、本成果にも使用していない",
+  "ESGデータ表の列対応（左がFY2025）はHTML平文化からの推定。FY2019再エネ比率1.1%は要確認"
+ ]
+}
