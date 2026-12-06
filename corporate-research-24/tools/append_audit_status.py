@@ -67,8 +67,33 @@ def block(layer, cid):
     if ks:
         L.append('- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：' + '、'.join(f'{k}（{s}）' for k, s in ks)
                  + '。returned は独立再検証が未了であることを示す（control/plan.md §5g）。')
+        ind = independent_k_results([k for k, _ in ks])
+        if ind:
+            L.append('- 反例の独立再検証（発見元以外による）：' + '；'.join(ind)
+                     + '。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。')
     L += ['', END]
     return '\n'.join(L)
+
+
+def independent_k_results(kids):
+    """V records by independent K re-validators (W7K) or integrators (ALL-*-W7[FIX]) listing the K; W7K genuineness flags"""
+    flags = {}
+    for f in (ROOT / 'control/inbox').glob('XFER-*-W7K/krev.json'):
+        for r in json.loads(f.read_text(encoding='utf-8')):
+            flags[r['k_id']] = r
+    V = [json.loads(l) for l in (ROOT / 'evidence/validations.jsonl').read_text(encoding='utf-8').splitlines() if l.strip()]
+    out = []
+    for k in kids:
+        vs = [v for v in V if k in (v.get('counterexample_ids') or []) and
+              (str(v.get('provenance_task', '')).endswith('-W7K') or str(v.get('provenance_task', '')).startswith('ALL-'))]
+        if not vs:
+            continue
+        s = f'{k}：' + '・'.join(f'{v["id"]} {v.get("verdict")}' for v in vs)
+        fl = flags.get(k)
+        if fl is not None:
+            s += ('（真の反例）' if fl.get('genuine') else '（真の反例とは認めず）') + ('' if fl.get('agrees_with_raiser') else '・発見者の判定と不一致')
+        out.append(s)
+    return out
 
 
 def returned_ks(layer, cid):
