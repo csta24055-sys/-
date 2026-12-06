@@ -51,3 +51,4 @@ timestamp,phase,model_actual,effort_actual,observed_usage,unit,task_id,notes
 2026-12-06T19:16Z,W7,opus (Opus 5.5),xhigh,191130,subagent_tokens(workflow notice; excludes cache reads),AUDIT-equipment-B4-W7 wf_5323a4fa-e4a,"1 agent, 110 tool uses, 1,135 s"
 2026-12-06T19:19Z,W7,opus (Opus 5.5),xhigh,126034,subagent_tokens(workflow notice; excludes cache reads),AUDIT-equipment-B5-W7 wf_3aec4ba9-b4f,"1 agent, 71 tool uses, 1,019 s"
 2026-12-06T19:20Z,W6,opus (Opus 5.5),high,289982,subagent_tokens(workflow notice; excludes cache reads),XFER-equipment-W6V wf_0a2d098a-d35,"1 agent, 44 tool uses, 949 s; 56 V, 7 reconciled H, 5 K (1 to TAISEI-equipment-W7FIX, 4 to ALL-equipment-W7)"
+2026-12-06T19:22Z,W7,opus (Opus 5.5),high+xhigh,382383,subagent_tokens(workflow notice; excludes cache reads),MJD-general-W7FIX + AUDIT-general-R4-W7 wf_c43ff296-cb9,"2 agents, 71 tool uses, 545 s; 4 fixed, recheck pass_with_minor (1 new minor)"
