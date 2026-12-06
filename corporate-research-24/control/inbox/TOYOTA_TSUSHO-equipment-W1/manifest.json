@@ -1,0 +1,31 @@
+{
+ "task_id": "TOYOTA_TSUSHO-equipment-W1",
+ "namespace": "TOYOTA_TSUSHO-E",
+ "extra_namespaces": [],
+ "company_id": "TOYOTA_TSUSHO",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "TOYOTA_TSUSHO-equipment-hvac_air",
+  "TOYOTA_TSUSHO-equipment-thermal",
+  "TOYOTA_TSUSHO-equipment-energy",
+  "TOYOTA_TSUSHO-equipment-wlc",
+  "TOYOTA_TSUSHO-equipment-connections",
+  "TOYOTA_TSUSHO-equipment-people_roles",
+  "TOYOTA_TSUSHO-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "統合報告書PDFは多段組で抽出が崩れ頁番号を確定できず、キーワード検索の網羅性に限界",
+  "本体の採用ページ・社員紹介、CDP、サステナビリティデータブック、特許、J-STAGE論文は未取得",
+  "エネ・ビジョンの現況（連結範囲・規模・案件）は2017年プレスリリースと求人のみ",
+  "宗谷DCの冷却・PUE・受電容量は取得資料に記載なし",
+  "2020年以前の有報・長期時系列は未取得",
+  "法人番号・証券コードは取得資料から確認せず（identityではnull）",
+  "the-shashi.com（S-009）は検索要約のみで根拠不採用"
+ ]
+}
