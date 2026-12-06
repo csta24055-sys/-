@@ -283,7 +283,10 @@ def inspect(mode='scaffold'):
                 errors.append(f'self-review {r["report_id"]}')
             # citing a superseded version is allowed only together with a successor (honest history);
             # citing it alone means the report relies on a stale hypothesis version
-            stale = sorted(x for x in cited if x in superseded and not (successors.get(x, set()) & cited))
+            # the machine-generated source table (AUTO-SOURCES) quotes ledger records verbatim; it is not the report's
+            # reliance on a hypothesis version, so only the body (and its inserted check blocks) is tested here
+            body_cited = set(TEXT_ID_RE.findall(text.split('<!-- AUTO-SOURCES-START -->')[0]))
+            stale = sorted(x for x in body_cited if x in superseded and not (successors.get(x, set()) & cited))
             if stale:
                 errors.append(f'report cites superseded hypotheses {r["report_id"]}: {stale[:5]}')
     if mode == 'final':

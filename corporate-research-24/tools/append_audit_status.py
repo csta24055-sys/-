@@ -30,9 +30,15 @@ def writer_of(dest):
 
 
 def verdict(p):
+    """the record's own verdict: a '判定' heading or a line starting with 判定/verdict, else the first mention after '判定'"""
     if not p.is_file():
         return None
     t = p.read_text(encoding='utf-8')
+    for pat in (r'^#+\s*(?:総合)?判定[^\n]*\n(?:\s*\n)*[^\n]*', r'^\s*[-*]?\s*\**(?:総合)?(?:判定|verdict)\**\s*[：:][^\n]*'):
+        for m in re.finditer(pat, t, re.M | re.I):
+            v = VERD.search(m.group(0))
+            if v:
+                return v.group(1)
     i = t.find('判定')
     m = VERD.search(t, i if i >= 0 else 0) or VERD.search(t)
     return m.group(1) if m else '（判定の記載なし）'

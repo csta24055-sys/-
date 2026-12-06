@@ -1,5 +1,5 @@
 # 24社横断統合｜第二層：建築設備・環境工学視点の企業構造研究
-状態：W7修正版・独立再検証済み（監査 AUDIT-ALL-equipment-W7：needs_fix／修正 ALL-equipment-W7FIX／再検証 AUDIT-ALL-equipment-R-W7：needs_fix／第2次修正 ALL-equipment-W7FIX2／再検証 AUDIT-equipment-RSB-W7：pass_with_minor）・未解決の指摘は末尾「独立監査の状況」
+状態：W7修正版・独立再検証済み（監査 AUDIT-ALL-equipment-W7：needs_fix／修正 ALL-equipment-W7FIX／再検証 AUDIT-ALL-equipment-R-W7：pass_with_minor／第2次修正 ALL-equipment-W7FIX2／再検証 AUDIT-equipment-RSB-W7：pass_with_minor）・未解決の指摘は末尾「独立監査の状況」
 
 ## 研究範囲と方法
 
@@ -407,7 +407,7 @@ W7の統合はH-XE-01〜05を改訂し、後継H-ALL-E-01〜05を登録した（
 - 独立監査：AUDIT-ALL-equipment-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_ALL.md`
 - 指摘件数（重大度×状態）：major resolved 8、minor open 1・resolved 11
 - 修正：ALL-equipment-W7FIX／修正記録 `audit/findings/equipment_ALL_fixlog.md`
-- 修正の独立再検証：AUDIT-ALL-equipment-R-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_ALL_recheck.md`
+- 修正の独立再検証：AUDIT-ALL-equipment-R-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_ALL_recheck.md`
 - 統合の再検証で見つかった指摘への第2次修正：ALL-equipment-W7FIX2／修正記録 `audit/findings/equipment_ALL_fixlog2.md`
 - その修正の独立再検証：AUDIT-equipment-RSB-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_ALL_recheck2.md`
 - 未解決の指摘（1件）：AUD-EQU-ALL-RSB-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
