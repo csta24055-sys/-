@@ -1,0 +1,39 @@
+{
+ "task_id": "TOYOTA_TSUSHO-general-W1",
+ "namespace": "TOYOTA_TSUSHO-G",
+ "extra_namespaces": [],
+ "company_id": "TOYOTA_TSUSHO",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "TOYOTA_TSUSHO-general-history",
+  "TOYOTA_TSUSHO-general-market",
+  "TOYOTA_TSUSHO-general-finance",
+  "TOYOTA_TSUSHO-general-leaders",
+  "TOYOTA_TSUSHO-general-governance",
+  "TOYOTA_TSUSHO-general-business",
+  "TOYOTA_TSUSHO-general-young",
+  "TOYOTA_TSUSHO-general-mid",
+  "TOYOTA_TSUSHO-general-senior",
+  "TOYOTA_TSUSHO-general-employment",
+  "TOYOTA_TSUSHO-general-culture",
+  "TOYOTA_TSUSHO-general-external",
+  "TOYOTA_TSUSHO-general-technology",
+  "TOYOTA_TSUSHO-general-supplement",
+  "TOYOTA_TSUSHO-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "統合報告書・中期経営計画説明資料・社史（豊田通商公式サイト／CiNii・NDL）は未取得",
+  "約20年前（FY2005付近）の有価証券報告書は未取得（最古はFY2014期の第94期）",
+  "トーメン合併・CFAO取得の一次資料（適時開示・合併契約）未取得。二次整理ページと法人番号情報は検索要約のみ（metadata_only）",
+  "独立報道・行政処分・裁判・学術論文は未探索",
+  "若手・中堅・ベテランの実態、離職・採用実績は未取得",
+  "FY2015の連結赤字の原因は未確認",
+  "マイナビ以外の採用ページ・口コミは未精読（個人情報方針により社員紹介は記録しない）"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "task_id": "KAJIMA-general-W1",
+ "namespace": "KAJIMA-G",
+ "extra_namespaces": [],
+ "company_id": "KAJIMA",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "KAJIMA-general-history",
+  "KAJIMA-general-market",
+  "KAJIMA-general-finance",
+  "KAJIMA-general-leaders",
+  "KAJIMA-general-governance",
+  "KAJIMA-general-business",
+  "KAJIMA-general-young",
+  "KAJIMA-general-mid",
+  "KAJIMA-general-senior",
+  "KAJIMA-general-employment",
+  "KAJIMA-general-culture",
+  "KAJIMA-general-external",
+  "KAJIMA-general-technology",
+  "KAJIMA-general-supplement",
+  "KAJIMA-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "kajima.co.jp WebFetch 403（curlでは取得可）",
+  "公正取引委員会 報道発表ページ(S-KAJIMA-G-014)取得不能(403)",
+  "社史本文・裁判所判決文・FY2015単独の有報は未取得",
+  "採用ページの研修・配属詳細、口コミ、離職率は未取得",
+  "社長急逝等の報道は本文未取得（S-KAJIMA-G-013は存在のみ）",
+  "法人番号は未取得"
+ ]
+}
