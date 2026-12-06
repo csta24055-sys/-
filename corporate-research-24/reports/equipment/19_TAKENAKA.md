@@ -463,3 +463,108 @@ WLCの算定条件（評価年数、電源係数、フロンの扱い、更新�
 6. 室内環境の実測は2件（自社施設・単一ビル）しかない。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 211 件、解決された資料 47 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TAKENAKA-E2-025 | 国税庁 法人番号公表サイト 株式会社竹中工務店（法人番号3120001077469） | 国税庁 | 2026-12-07（サイト表示の情報時点） | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3120001077469 | full | S-TAKENAKA-G2-018 |
+| S-TAKENAKA-E-001 | 株式会社竹中工務店 有価証券報告書 第87期（2024年1月〜12月） | 株式会社竹中工務店（EDINET E00169） | 2025-03-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VGEJ.pdf | partial |  |
+| S-TAKENAKA-E2-011 | 株式会社竹中工務店 有価証券報告書 第81期（2018年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2019-03-27 | https://www.takenaka.co.jp/corp/bspl/pdf/30_81.pdf | partial |  |
+| S-TAKENAKA-E-003 | 2025年度（第88期）決算概要及び次期業績見通し | 株式会社竹中工務店 | 2026-02-27 | https://www.takenaka.co.jp/news/2026/02/04/pdf/20260227_Release_kessan.pdf | partial |  |
+| S-TAKENAKA-E-007 | TAKENAKA Corporate Report 2026（竹中グループ概要・歩み p3-7） | 株式会社竹中工務店 | 2026 | https://www.takenaka.co.jp/enviro/es_report/pdf/2026/p3-7.pdf | partial |  |
+| S-TAKENAKA-E2-001 | 株式会社竹中工務店 有価証券報告書 第71期（2008年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2009-03-27 | https://www.takenaka.co.jp/corp/bspl/pdf/20_71.pdf | partial |  |
+| S-TAKENAKA-E2-007 | 株式会社竹中工務店 有価証券報告書 第77期（2014年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2015-03-27 | https://www.takenaka.co.jp/corp/bspl/pdf/26_77.pdf | partial |  |
+| S-TAKENAKA-E2-009 | 株式会社竹中工務店 有価証券報告書 第79期（2016年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2017-03-28 | https://www.takenaka.co.jp/corp/bspl/pdf/28_79.pdf | partial |  |
+| S-TAKENAKA-ER-001 | 経団連カーボンニュートラル行動計画 2024年度フォローアップ結果 個別業種編（電気事業低炭素社会協議会の章を含む） | 一般社団法人 日本経済団体連合会（業種別報告：電気事業低炭素社会協議会） | 2024 | https://www.keidanren.or.jp/policy/2024/085_kobetsu32.pdf | partial |  |
+| S-TAKENAKA-E-011 | 竹中工務店公式サイト HTMLページ（トップ・環境・採用）取得試行 | 株式会社竹中工務店 |  | https://www.takenaka.co.jp/ | not_retrieved |  |
+| S-TAKENAKA-E2-024 | J-STAGE WebAPI 検索（affil=竹中工務店、cdjournal=shasetaikai／shase）ヒット件数 | 科学技術振興機構 J-STAGE | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97&cdjournal=shasetaikai&count=1 | metadata_only |  |
+| S-TAKENAKA-ER-002 | J-STAGE WebAPI 所属検索（affil=竹中工務店／竹中土木／アサヒファシリティズ／TAKイーヴァック／TAKプロパティ、全誌および空気調和・衛生工学会大会）総件数応答 | 国立研究開発法人 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=%E3%82%A2%E3%82%B5%E3%83%92%E3%83%95%E3%82%A1%E3%82%B7%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BA&count=1 | full |  |
+| S-TAKENAKA-E2-016 | TAKENAKA Corporate Report 2016 p15-16 ネット・ゼロエネルギービルを着々と実現 | 株式会社竹中工務店 | 2016 | https://www.takenaka.co.jp/enviro/es_report/pdf/2016/p15_16.pdf | partial |  |
+| S-TAKENAKA-E2-002 | 株式会社竹中工務店 有価証券報告書 第72期（2009年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2010-03-26 | https://www.takenaka.co.jp/corp/bspl/pdf/21_72.pdf | partial |  |
+| S-TAKENAKA-E2-003 | 株式会社竹中工務店 有価証券報告書 第73期（2010年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2011-03-25 | https://www.takenaka.co.jp/corp/bspl/pdf/22_73.pdf | partial |  |
+| S-TAKENAKA-E2-026 | 会社概要 丸の内熱供給株式会社 | 丸の内熱供給株式会社 | 2026-06 | https://www.marunetu.co.jp/company_information.html | full |  |
+| S-TAKENAKA-E2-019 | JP6577760B2 熱源制御装置、及び、熱源制御装置を用いた熱源システム（Google Patents） | Google Patents（特許庁公報データの再掲） |  | https://patents.google.com/patent/JP6577760B2/ja | partial |  |
+| S-TAKENAKA-E2-020 | JP7594393B2 空調システム（Google Patents） | Google Patents（特許庁公報データの再掲） |  | https://patents.google.com/patent/JP7594393B2/ja | partial |  |
+| S-TAKENAKA-E2-021 | JP7201325B2 空調システム（Google Patents） | Google Patents（特許庁公報データの再掲） |  | https://patents.google.com/patent/JP7201325B2/ja | partial |  |
+| S-TAKENAKA-E2-022 | JP5860212B2 高負荷空調システム（Google Patents） | Google Patents（特許庁公報データの再掲） |  | https://patents.google.com/patent/JP5860212B2/ja | partial |  |
+| S-TAKENAKA-E2-023 | JP5815319B2 空調装置（Google Patents） | Google Patents（特許庁公報データの再掲） |  | https://patents.google.com/patent/JP5815319B2/ja | partial |  |
+| S-TAKENAKA-E2-006 | 株式会社竹中工務店 有価証券報告書 第76期（2013年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2014-03-27 | https://www.takenaka.co.jp/corp/bspl/pdf/25_76.pdf | partial |  |
+| S-TAKENAKA-E2-008 | 株式会社竹中工務店 有価証券報告書 第78期（2015年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2016-03-25 | https://www.takenaka.co.jp/corp/bspl/pdf/27_78.pdf | partial |  |
+| S-TAKENAKA-E2-010 | 株式会社竹中工務店 有価証券報告書 第80期（2017年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2018-03-27 | https://www.takenaka.co.jp/corp/bspl/pdf/29_80.pdf | partial |  |
+| S-TAKENAKA-E-006 | 竹中工務店の脱炭素に向けた長期・中期目標（気候変動アクション最前線2022 セッション2 発表資料） | 日本気候リーダーズ・パートナーシップ（JCLP）等 JCAS2022／発表：株式会社竹中工務店 | 2022-10-14 | https://japanclimate.org/wp/wp-content/uploads/2022/10/S2-4_takenaka_jcas2022.pdf | partial |  |
+| S-TAKENAKA-E-004 | 竹中工務店 ESGデータ（環境）環境保全活動・GHG・環境データ集計表 | 株式会社竹中工務店 | 2026-08-07 | https://www.takenaka.co.jp/enviro/esg_data/date/pdf/environment.pdf | partial |  |
+| S-GCN-E-002 | 株式会社竹中工務店 有価証券報告書 第78期（2015年1月〜12月）（EDINET S100769J） | 株式会社竹中工務店（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100769J.pdf | partial | S-TAKENAKA-G-002 |
+| S-GCN-E-005 | 株式会社竹中工務店 有価証券報告書 第82期（2019年1月〜12月）（EDINET S100IA96） | 株式会社竹中工務店（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IA96.pdf | partial | S-TAKENAKA-G2-006 |
+| S-GCN-E-009 | 株式会社竹中工務店 有価証券報告書 第86期（2023年1月〜12月）（EDINET S100T4OE） | 株式会社竹中工務店（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T4OE.pdf | partial |  |
+| S-TAKENAKA-E2-004 | 株式会社竹中工務店 有価証券報告書 第74期（2011年1月〜12月） | 株式会社竹中工務店（EDINET E00169、自社サイト掲載の提出書類PDF） | 2012-03-27 | https://www.takenaka.co.jp/corp/bspl/pdf/23_74.pdf | partial |  |
+| S-TAKENAKA-E-005 | 環境戦略2050（2025年版） | 株式会社竹中工務店 | 2025 | https://www.takenaka.co.jp/library/booklet/pdf/kankyosenryaku2050.pdf | partial |  |
+| S-TAKENAKA-E-008 | TAKENAKA Corporate Report 2024（p14-30 重要課題・事業活動） | 株式会社竹中工務店 | 2024 | https://takenaka.co.jp/enviro/es_report/pdf/2024/p14_30.pdf | partial |  |
+| S-TAKENAKA-E2-017 | 【設計】設備設計_全国（竹中工務店 中途採用求人） | 株式会社竹中工務店（HRMOS採用ページ） |  | https://hrmos.co/pages/takenaka-corp/jobs/01-05-00 | full |  |
+| S-TAKENAKA-E2-018 | 【設備】設備施工管理_地域（エリア限定）_関東甲信越（竹中工務店 中途採用求人） | 株式会社竹中工務店（HRMOS採用ページ） |  | https://hrmos.co/pages/takenaka-corp/jobs/02-02-03 | full |  |
+| S-GCN-E-012 | (株)TAKイーヴァック【竹中工務店グループ】の会社概要（マイナビ2028） | 株式会社マイナビ（企業提供情報） |  | https://job.mynavi.jp/28/pc/search/corp207404/outline.html | partial |  |
+| S-TAKENAKA-E2-012 | 竹中技術研究報告 No.76 2020 特集 竹中技術研究所リニューアルプロジェクト（人の多様性に配慮した研究施設リニューアルの計画と評価） | 株式会社竹中工務店 技術研究所 | 2020 | https://www.takenaka.co.jp/rd/contents/gihou/gihou_2020/pdf/1_tokushu/1_S01.pdf | partial |  |
+| S-TAKENAKA-E2-013 | 新築実用オフィスビルにおける「普及型ZEB」に関する研究（第3報）空調負荷低減と機器容量のダウンサイジングによるエネルギー削減効果の検証（空気調和・衛生工学会大会学術講演論文集 J-14） | 空気調和・衛生工学会（J-STAGE公開） | 2020-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.10/0/2020.10_81/_pdf/-char/ja | full |  |
+| S-TAKENAKA-E2-014 | 放射環境を考慮した自然エネルギー利用のオフィス空調システムの構築（日本建築学会技術報告集 16(34)） | 日本建築学会（J-STAGE公開） | 2010-10-20 | https://www.jstage.jst.go.jp/article/aijt/16/34/16_34_1041/_article/-char/ja | partial |  |
+| S-TAKENAKA-E2-015 | PACを用いた膜天井放射空調の冷暖房性能に関する研究 第1報（空気調和・衛生工学会論文集 45(284)） | 空気調和・衛生工学会（J-STAGE公開） | 2020-11-05 | https://www.jstage.jst.go.jp/article/shase/45/284/45_1/_article/-char/ja | partial |  |
+| S-TAKENAKA-E-002 | 株式会社竹中工務店 半期報告書 第88期中（2025年1月〜6月） | 株式会社竹中工務店（EDINET E00169） | 2025-08-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WM2L.pdf | partial |  |
+| S-TAKENAKA-E2-027 | 事業内容 丸の内熱供給株式会社（供給状況） | 丸の内熱供給株式会社 | 2026-06 | https://www.marunetu.co.jp/business.html | full |  |
+| S-TAKENAKA-E-010 | 国会会議録検索システムAPI（クエリ『竹中工務店 空調』）0件応答 | 国立国会図書館 | 2026-12-06 | https://kokkai.ndl.go.jp/api/speech?any=竹中工務店 空調&maximumRecords=5&recordPacking=json | full |  |
+| S-KAJIMA-E-015 | 鹿島建設 エネルギーサービス（ES） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/technology/data/energy_service/ | full |  |
+| S-TAISEI-E-001 | 大成建設 有価証券報告書 第166期 | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | partial |  |
+| S-OBAYASHI-E-004 | 株式会社大林組 有価証券報告書 第118期 | EDINET（関東財務局提出） | 2022-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OE64.pdf | partial |  |
+| S-SHIMIZU-E-002 | 清水建設 有価証券報告書 第122期（EDINET S100TSMP） | 関東財務局長提出（EDINET） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSMP.pdf | partial |  |
+| S-TAKENAKA-ER-003 | 産業構造審議会 資源・エネルギーWG 2020年度 資料4-1（電気事業低炭素社会協議会 2019年度実績）取得試行 | 経済産業省 | 2020 | https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/chikyu_kankyo/shigen_wg/pdf/2020_001_04_01.pdf | not_retrieved |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-TAKENAKA-ER-001 | validations | contradicts | 反例K-GCN-E-002は正しい。補正後の面積当たり運用時CO2の低下（−60.7%、比0.394）が原仮説の反証閾値（約−55%）を下回る（＝閾値以上の低下が残る）ためには係数低下が12.7%未満であればよく、反証が崩れるには2019→… |
+| V-TAKENAKA-ER-004 | validations | inconclusive | 予測1（係数固定後も40%以上の低下）は、係数が2019→2025年に34.3%超低下していない限り成立する。業界の係数変化は10年間（2013→2023年度）で寄与−28.7%、直近1年−3.7%であり、−28.7%を仮定しても低下は約4… |
+| X-GCN-E-016 | transfers | supported | 竹中の運用時CO2はCASBEE設計値で実測の公表なし。 |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| H-GCN-E-01 | hypotheses | registered | 総合建設のScope3カテゴリ11は「当該年度に竣工（引渡し）した建物の設計段階の運用時CO2×想定供用年数」の一括計上であるため、(i) 年次変動は竣工コホートの大小・用途構成と算定範囲変更に支配されて売上高変動の数倍に達し、(ii) 社… |
+| K-GCN-E-002 | counterexamples | revalidated | 算定割合・面積補正後も面積当たり運用時CO2は−60.7%（トレンド換算−58%）で、事前登録の反証閾値−55%を超える。 |
+| V-XE-025 | validations | supports | 九電工の主な完成工事の発注者に清水建設・竹中工務店・大林組・鹿島建設、ユアテックに大成建設・清水建設・鹿島建設が並び、総合建設5社の建築工事の設備（電気）施工をグループ外の専門工事会社が担う事例が受注側の開示でも確認された。 |
+| V-GCN-E-018 | validations | inconclusive | 竹中で熱供給・ESCO等の収益は取得資料に見当たらず反証条件は不成立だが、不在の確認にとどまる。同業の鹿島はES（所有型）を提供し、設計施工価値移転型がクラスタ普遍ではないことを示す（K-GCN-E-012）。設計施工比率の年次系列は竹中で… |
+| V-TAKENAKA-ER-003 | validations | mixed | K-GCN-E-012は竹中への反証ではなく、竹中の取得資料に第三者向けの所有型エネルギーサービス・熱供給・ESCOの事業開示は見当たらない（反証条件は不成立、ただし不在の確認）。一方、竹中自身の開示を再点検すると、開発事業で当社が事務所ビ… |
+| H-TAKENAKA-ER-01 | hypotheses | registered | 竹中工務店の設備・環境工学上の価値実現は二つの経路からなる。主経路は設計施工請負を通じた顧客建物への性能移転（ZEBIA・Z-CARBO・CASBEE全数算定などの設計段階ツールと設計・施工管理の本体内製）で、便益は請負価格と受注に内包され… |
+| H-GCN-E-09 | hypotheses | registered | 2022〜2024年度の総合建設の大型建築工事損失は、見積・契約から資材調達までの期間が長い固定価格請負と投入物価（資材・労務・設備工事価格）の上昇の組合せで生じたものであり、設備工事価格は損失要因の一部として監査人の記載に現れるが、会社開… |
+| V-TAKENAKA-ER-006 | validations | mixed | 竹中の連結経常利益率は2019年6.62%から2022年2.86%へ3.8ポイント低下し（RUN-XE-01入力）、同期間に専門工事会社の率は横ばい〜上昇であった（V-XE-009）。元請の利益率低下が先行し大きいという予測1の過去局面版と… |
+| V-GCN-E-019 | validations | supports | TAKイーヴァックの売上148.1億円は竹中の国内建設売上の約1.2%で、設備工事の主要部分を子会社が自社施工しているという反証条件は成立しない。予測1（設備子会社の規模は本体に比べ小さい）・予測2（大部分は協力会社への発注）と整合し、清水… |
+| H-TAKENAKA-E-01 | hypotheses | candidate | 竹中工務店の設備・環境工学上の価値は、自社が設備を所有・運転して稼ぐ形ではなく、設計施工一貫の『設計段階の性能設計ツールと標準化（ZEBIA、Z-CARBO、CASBEE一律算定）』を通じて顧客資産（建物）の運用価値へ移転される形で実現され… |
+| K-TAKENAKA-ER-001 | counterexamples | revalidated | 竹中グループのScope1+2の前年比5%超の変化4年のうち、資産イベント・定義変更・調達属性の開示を伴うのは2025年（マーケット基準への切替が減少の約51%）と2023年（第三者検証開始、影響不明）のみで、2021年・2024年はグルー… |
+| H-TAKENAKA-E-02 | hypotheses | candidate | Scope3カテゴリ11（設計建物の運用時CO2）の2019年比約-63%、設計建物の運用時CO2合計の約-73%という減少は、延べ床面積・案件構成・算定範囲（68%→77%）・電源係数の変化の寄与が大きく、純粋な建物エネルギー性能の改善寄… |
+| H-GCN-E-04 | hypotheses | registered | 竹中工務店の設計建物の運用時CO2（カテゴリ11の主因）は、算定割合と延べ床面積を補正しても2019〜2025年に面積当たり約6割低下しており（年率約−13.5%のトレンド）、設計段階の省エネ性能向上（ZEB・CASBEE高ランク化）と電源… |
+| V-GCN-E-016 | validations | contradicts | 補正後の面積当たり運用時CO2は−60.7%（端点）、トレンド換算−58%で、事前登録の反証閾値（−55%）を超えた（K-GCN-E-002）。電源係数が12.7%以上低下していない限り反証が成立する。用途構成は未補正。予測1（補正で減少率… |
+| H-TAKENAKA-E-03 | hypotheses | candidate | 非上場でホールディング会社（TAKプロパティ・アサヒプロパティズ）に議決権が集中し、開発事業の長期安定収益を持つことが、短期の株価・配当圧力を弱め、環境・設備分野の研究開発や性能設計ツールへの継続投資を可能にしている。 |
+| H-GCN-E-06 | hypotheses | rejected | （棄却）非上場・持株会社集中・開発事業の安定収益が、研究開発費（環境・設備分野を含む）を受注・利益変動から緩衝し継続投資を可能にしている。 |
+| V-GCN-E-017 | validations | contradicts | 竹中の研究開発費は2019年以降横ばい（年率+0.2%、売上高比0.76%→0.59%）で、利益急減年（2020、2022）に+0.5%・−4.6%と利益と同方向に動いた。上場社は利益急減年にも大成+5〜+11%、大林+16.0%、清水+1… |
+| V-TAKENAKA-ER-002 | validations | contradicts | 2019〜2024年については反例どおり、研究開発費は横ばいで利益急減年（2020年、2022年）に+0.5%・−4.6%と利益と同方向に動き、上場同業のような増額はない。危機期では、売上が2008→2011年に−24.8%減る間、研究開発… |
+| H-TAKENAKA-ER-02 | hypotheses | registered | 竹中工務店の連結研究開発費は、所有構造による利益変動からの緩衝（棄却済みH-GCN-E-06）ではなく、売上高比0.45〜0.80%の帯の中で『絶対額の短期的な慣性』と『数年遅れの規模調整』によって決まる。売上が急減する局面では絶対額がほぼ… |
+| H-TAKENAKA-E-04 | hypotheses | candidate | 設備に関する技術判断（設計・性能・評価）は当社本体の設計部門と技術研究所が担う一方、設備工事の施工実体は子会社（TAKイーヴァック）と専門工事会社に分散しており、『技術的可能性』と『法人・責任の境界』が一致しない。 |
+| H-GCN-E-10 | hypotheses | registered | 総合建設5社では、設備の技術判断（設計・積算・仕様決定・施工管理）は本体に置かれ、設備工事の施工実体の大半はグループ外の専門設備工事業者が担い、グループ設備子会社（第一設備工業、クリマテック、大成設備、オーク設備工業、TAKイーヴァック）の… |
+| V-XE-012 | validations | mixed | 鹿島14.6・大林組6.6に対し、三機2.1、エクシオ0.8でいずれも単調減少、三菱地所は自社運用原単位×50年の算定で調達属性に連動。(i)「売上の数倍の変動」は竣工コホート×供用年数型のアルゴリズムでのみ成立し、(iii)「性能は単年に… |
+| H-GCN-E-05 | hypotheses | registered | Scope3（特にカテゴリ11）の基準年・算定範囲の再定義と遡及修正は総合建設5社に共通して頻発しており、清水建設の再定義頻度は同社固有のWLC管理未成熟の指標ではなく、業界横断の算定ルール未確立（WLC制度化・SSBJ開示の移行期）を反映… |
+| V-XE-014 | validations | supports | エクシオはカテゴリ11の基準年値を版ごとに再表示（1,389,872→1,418,400t）、双日は2024年度値の改訂の約95%が算定定義の変更。再定義は総合建設固有でもなく、建設業固有でもない移行期の共通現象として成立。 |
+| H-GCN-E-07 | hypotheses | registered | 総合建設の研究開発費の2019〜2025年の増勢は、所有構造による緩衝ではなく、上場各社の中期経営計画・SBT・資本市場向けコミットメントに結びついた水準目標として維持されており、利益急減年にも削減されにくい。非上場の竹中工務店はこのコミッ… |
+| V-XE-010 | validations | mixed | 関電工FY2020（経常利益−12.7%）に研究開発費+6.6%、エクシオFY2022（セグメント利益−23%）に−2.0%。前者は予測どおり、後者は小幅な削減で「減少しない」に反するが削減幅は利益より遥かに小さい。 |
+| V-XE-009 | validations | supports | 2019→2023年度の連結経常利益率は総合建設4社すべてで低下（−1.7〜−7.7pt）、専門工事会社は−0.1〜+4.0ptで、2024〜25年に専門工事会社の率が大きく上昇（高砂+11.3pt等）。ダイダンはFY2022に資機材高騰で… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-TAKENAKA-ER-005 | validations | supports | 設計・施工・研究を担う本体（竹中工務店）は全誌3,867件・空調学会大会1,019件で、索引上の年代別件数も1990年代138件→2020〜2026年330件と途絶していない（C-TAKENAKA-E2-024。年代別内訳はmetadata… |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| V-TAKENAKA-ER-007 | validations | mixed | 前年比5%超の変化は4年（2021年−8.6%、2023年+47.5%、2024年−33.2%、2025年−27.9%）。2025年は合計の算定基準がロケーション基準からマーケット基準に切り替わり（減少の約51%）、GHG化の注記もあり、予… |
+| K-GCN-E-004 | counterexamples | revalidated | 竹中の研究開発費は2019年以降横ばいで利益急減年に同方向に変化、上場3社は利益急減年も増額。緩衝仮説に反する。 |
+| K-GCN-E-012 | counterexamples | revalidated | 鹿島ESの存在は「設計段階ツールを通じた価値移転（自社所有・運転で稼がない）」型が総合建設で普遍ではないことを示す。竹中自身への反証ではない。 |
+| K-GCN-E-008 | counterexamples | revalidated | 竹中はカテゴリ11を含むScope3目標を持つが研究開発費は2019〜2024年に横ばい。カテゴリ11目標→研究開発配分の連結に反する事例。 |
+| X-GCN-E-007 | transfers | partially_supported | 鹿島のカテゴリ11は売上と無相関で振幅は売上の約14.6倍＝竣工コホート要因が支配的という点は成立。面積・用途データがないため性能寄与の分解は不能。 |
+| X-GCN-E-008 | transfers | partially_supported | 大林組では性能以外（範囲・グループ規模）の要因が支配的という点は成立するが、要因は面積ではなく算定範囲。 |
+| X-GCN-E-024 | transfers | not_applicable | 非上場性に関する仮説のため上場社へは転用不可。上場4社は対照群として使用（大成・大林・清水は利益急減年も研究開発費増）。 |
+| X-GCN-E-005 | transfers | supported | TAKイーヴァックは約1.2%。設計・積算の周辺機能も子会社化（C-TAKENAKA-E-007）。 |
+| X-GCN-E-012 | transfers | supported | 遡及修正注記と2022年の目標再設定（2018年基準→2019年基準、範囲変更）。 |
+| X-GCN-E-023 | transfers | refuted | 竹中はScope3（カテゴリ11含む）目標を持つが研究開発費は横ばい。目標の存在は研究開発費増を説明しない。 |
+
+<!-- AUTO-SOURCES-END -->

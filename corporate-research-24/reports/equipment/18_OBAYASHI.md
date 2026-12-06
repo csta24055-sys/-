@@ -328,3 +328,109 @@
 - 未確認のまま残す事項：電気集塵・クリーンルームの自社要素技術、熱供給事業、BEMS・ESCOの規模、設備職の人数、資格制度、1965〜2003年の設備部門史、FY2026上期の数値。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 200 件、解決された資料 34 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-OBAYASHI-E-001 | 株式会社大林組 有価証券報告書 第122期（2025-04〜2026-03） | EDINET（関東財務局提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | partial |  |
+| S-OBAYASHI-E-024 | 国税庁 法人番号公表サイト 株式会社大林組（変更履歴情報） | 国税庁 | 2026-12-06 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010401088742 | partial |  |
+| S-OBAYASHI-E-023 | 大林組およびオーク設備工業による富士防災の株式取得に関するお知らせ | 大林組 | 2021-11-02 | https://www.obayashi.co.jp/news/detail/news20211102_1.html | full |  |
+| S-OBAYASHI-E-009 | 株式会社大林組 有価証券報告書 第112期 | EDINET（関東財務局提出） | 2016-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZDM.pdf | partial |  |
+| S-OBAYASHI-E-019 | 大林組百年史 第3章 2 技術研究所の新設と技術開発（大林組Web掲載版） | 大林組 |  | https://www.obayashi.co.jp/chronicle/100yrs/t2c3s2.html | partial |  |
+| S-OBAYASHI-ER-001 | オーク設備工業株式会社 会社概要 | オーク設備工業株式会社 | 2026 | https://www.oaksetsubi.co.jp/company/info.html | full |  |
+| S-OBAYASHI-ER-002 | オーク設備工業株式会社 沿革 | オーク設備工業株式会社 | 2026 | https://www.oaksetsubi.co.jp/company/history.html | full |  |
+| S-OBAYASHI-E-010 | 大林組 ESGデータブック（環境・社会・ガバナンスデータ） | 大林組 | 2026 | https://www.obayashi.co.jp/sustainability/esg_data.html | partial |  |
+| S-GCN-E-014 | 大林組技術研究所報 バックナンバー No.51〜No.60（論文目次） | 株式会社大林組 |  | https://www.obayashi.co.jp/technology/shoho/backnumber/backnumber51-60.html | partial |  |
+| S-GCN-E-015 | 大林組技術研究所報 バックナンバー No.61〜No.70（論文目次） | 株式会社大林組 |  | https://www.obayashi.co.jp/technology/shoho/backnumber/backnumber61-70.html | partial |  |
+| S-GCN-E-016 | 大林組技術研究所報 バックナンバー No.71〜No.80（論文目次） | 株式会社大林組 |  | https://www.obayashi.co.jp/technology/shoho/backnumber/backnumber71-80.html | partial |  |
+| S-OBAYASHI-E-022 | 大林組技術研究所報 バックナンバー No.81〜No.90（論文目次） | 大林組技術研究所 | 2026 | https://www.obayashi.co.jp/technology/shoho/backnumber/backnumber81-90.html | partial |  |
+| S-OBAYASHI-E-017 | 世界最高レベルの省エネルギー性能と高いフレキシビリティを実現するデータセンター設計技術を開発（ニュースリリース） | 大林組 | 2018-02-26 | https://www.obayashi.co.jp/news/detail/news20180226_1.html | full |  |
+| S-OBAYASHI-E-004 | 株式会社大林組 有価証券報告書 第118期 | EDINET（関東財務局提出） | 2022-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OE64.pdf | partial |  |
+| S-OBAYASHI-E-016 | 大風量かつ吹出し口の結露抑制が可能な空調用誘引ユニット「in-DUCT」を開発（ニュースリリース） | 大林組 | 2023-04-04 | https://www.obayashi.co.jp/news/detail/news20230314_2.html | full |  |
+| S-OBAYASHI-E-015 | 建設現場の熱中症対策に、施工済みダクトを活用した仮設空調システムを構築（ニュースリリース） | 大林組 | 2025-07-11 | https://www.obayashi.co.jp/news/detail/news20250711_1.html | full |  |
+| S-OBAYASHI-E-018 | GXスチール「NSCarbolex Neutral」の空調ダクトおよび配管を国内初適用（ニュースリリース） | 大林組 | 2026-03-09 | https://www.obayashi.co.jp/news/detail/news20260309_1.html | full |  |
+| S-OBAYASHI-E-008 | 株式会社大林組 有価証券報告書 第113期 | EDINET（関東財務局提出） | 2017-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ALJP.pdf | partial |  |
+| S-OBAYASHI-E-005 | 株式会社大林組 有価証券報告書 第115期 | EDINET（関東財務局提出） | 2019-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G8TS.pdf | partial |  |
+| S-OBAYASHI-E-006 | 株式会社大林組 有価証券報告書 第116期 | EDINET（関東財務局提出） | 2020-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IYP5.pdf | partial |  |
+| S-OBAYASHI-E-007 | 株式会社大林組 有価証券報告書 第117期 | EDINET（関東財務局提出） | 2021-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LORK.pdf | partial |  |
+| S-OBAYASHI-E-003 | 株式会社大林組 有価証券報告書 第120期 | EDINET（関東財務局提出） | 2024-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TXH2.pdf | partial |  |
+| S-OBAYASHI-E-002 | 株式会社大林組 有価証券報告書 第121期 | EDINET（関東財務局提出） | 2025-06-19 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0FJ.pdf | partial |  |
+| S-CORE-015 | Yahoo Finance chart API 月次株価 1802.T (Obayashi Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1802.T?range=max&interval=1mo&events=div,split | full |  |
+| S-OBAYASHI-E-011 | 大林組 サステナビリティ 脱炭素社会（carbon） | 大林組 | 2026 | https://www.obayashi.co.jp/sustainability/environment/carbon.html | partial |  |
+| S-OBAYASHI-E-025 | 大林組 エンジニアリング事業（事業紹介ページ） | 大林組 | 2026 | https://www.obayashi.co.jp/business/engineering.html | partial |  |
+| S-OBAYASHI-E-020 | 新卒採用情報 社員インタビュー 設備【生産・設計】（設備設計職、2020年入社） | 大林組 |  | https://www.obayashi.co.jp/recruit/graduate/people/niwa.html | full |  |
+| S-OBAYASHI-ER-003 | オーク設備工業株式会社 実績紹介（竣工事例一覧） | オーク設備工業株式会社 | 2026 | https://www.oaksetsubi.co.jp/result/index.html | full |  |
+| S-OBAYASHI-E-013 | 国内使用電力の再生可能エネルギー導入を実質100%達成（ニュースリリース） | 大林組 | 2025-12-04 | https://www.obayashi.co.jp/news/detail/news20251204_2.html | partial |  |
+| S-OBAYASHI-E-012 | 大林組 気候関連の情報開示（TCFD提言に基づく開示） | 大林組 | 2026 | https://www.obayashi.co.jp/sustainability/environment/tcfd.html | partial |  |
+| S-OBAYASHI-E-014 | グリーン・バリューチェーンプラットフォーム 取組事例 2022年度 株式会社大林組（環境省） | 環境省 | 2022 | https://www.env.go.jp/earth/ondanka/supply_chain/gvc/files/jp2022/C2022_001_obayashi_jp.pdf | full |  |
+| S-OBAYASHI-E-021 | 経験者採用情報 社員インタビュー 設備設計（2018年入社・中途） | 大林組 |  | https://www.obayashi.co.jp/recruit/mid-career/people/moriyama.html | full |  |
+| S-TAKENAKA-E-004 | 竹中工務店 ESGデータ（環境）環境保全活動・GHG・環境データ集計表 | 株式会社竹中工務店 | 2026-08-07 | https://www.takenaka.co.jp/enviro/esg_data/date/pdf/environment.pdf | partial |  |
+| S-GCN-E-013 | 大林組技術研究所報 バックナンバー No.41〜No.50（論文目次） | 株式会社大林組 |  | https://www.obayashi.co.jp/technology/shoho/backnumber/backnumber41-50.html | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-OBAYASHI-E-01 | hypotheses | candidate | 大林組の設備関連の価値と責任は、設計施工案件の仕様決定権（ZEB化率等）に集約される一方、設備の施工・保守は子会社や外部サブコンに分離され、Scope3カテゴリ11は個別設備性能ではなく竣工面積に主に追随する。 |
+| V-GCN-E-011 | validations | contradicts | 事前登録予測1（カテゴリ11と竣工面積の相関r>0.8）に対し、代理の設計延べ面積との相関はr=−0.94と逆符号で、面積当たり排出は1.19→6.57t/m2と5.5倍（K-GCN-E-001）。連結売上とはr=0.97。予測2（ZEB化… |
+| H-GCN-E-02 | hypotheses | registered | 大林組の連結Scope3カテゴリ11は、単体設計施工建物の竣工規模ではなく、グループ全体（海外子会社を含む）の竣工規模または算定範囲・方法の変更（FY2023前後）に追随しており、単体設計施工案件のZEB化率上昇の効果は総量にはほぼ現れない… |
+| H-GCN-E-08 | hypotheses | registered | 大林組の設備・環境系の研究は社会問題化・技術的関心に同期または先行して行われ（規制施行の数年前）、規制施行に1年以内で同期するのは研究ではなく製品化・現場適用（例：熱中症対策義務化と仮設空調「涼人」）である。規制主題でも研究所報の題名に現れ… |
+| K-GCN-E-001 | counterexamples | revalidated | 大林組のカテゴリ11は単体設計施工の設計延べ面積と負相関（r=−0.94）で、面積当たりは1.19→6.57t/m2と5.5倍。予測「竣工面積とr>0.8」に反する。 |
+| H-GCN-E-01 | hypotheses | registered | 総合建設のScope3カテゴリ11は「当該年度に竣工（引渡し）した建物の設計段階の運用時CO2×想定供用年数」の一括計上であるため、(i) 年次変動は竣工コホートの大小・用途構成と算定範囲変更に支配されて売上高変動の数倍に達し、(ii) 社… |
+| V-XE-009 | validations | supports | 2019→2023年度の連結経常利益率は総合建設4社すべてで低下（−1.7〜−7.7pt）、専門工事会社は−0.1〜+4.0ptで、2024〜25年に専門工事会社の率が大きく上昇（高砂+11.3pt等）。ダイダンはFY2022に資機材高騰で… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-OBAYASHI-ER-001 | validations | contradicts | 反例K-GCN-E-001は原資料の再計算でも成立する（連結カテゴリ11と単体設計延べ面積r=−0.94、単体カテゴリ11でもr=−0.94、面積当たり1.08→5.70t/m2）。原仮説の予測1（竣工面積とr>0.8）は不成立で、カテゴリ… |
+| V-OBAYASHI-ER-004 | validations | contradicts | 単体カテゴリ11は連結の86.7〜90.1%を占め、2021→2025年度の増加1,961.7千tの84%（1,653.8千t）が単体で生じた。単体以外の分も132.9→440.8千tと増えたが寄与は16%にとどまる。主張の機構「グループ全… |
+| V-XE-025 | validations | supports | 九電工の主な完成工事の発注者に清水建設・竹中工務店・大林組・鹿島建設、ユアテックに大成建設・清水建設・鹿島建設が並び、総合建設5社の建築工事の設備（電気）施工をグループ外の専門工事会社が担う事例が受注側の開示でも確認された。 |
+| K-XE-003 | counterexamples | revalidated | DCを保有・運用しない総合建設・空調設備工事会社にDC熱環境研究が存在し、自社DCを計画する関西電力本体は2015〜2025年に0件。保有・運用はDC熱環境研究の必要条件ではない。 |
+| H-GCN-E-07 | hypotheses | registered | 総合建設の研究開発費の2019〜2025年の増勢は、所有構造による緩衝ではなく、上場各社の中期経営計画・SBT・資本市場向けコミットメントに結びついた水準目標として維持されており、利益急減年にも削減されにくい。非上場の竹中工務店はこのコミッ… |
+| V-XE-010 | validations | mixed | 関電工FY2020（経常利益−12.7%）に研究開発費+6.6%、エクシオFY2022（セグメント利益−23%）に−2.0%。前者は予測どおり、後者は小幅な削減で「減少しない」に反するが削減幅は利益より遥かに小さい。 |
+| V-GCN-E-013 | validations | inconclusive | 大林組のScope2は電力使用量が増える中で証書調達により0となり、竹中もマーケット基準がロケーション基準より約42%小さい。会計上のゼロ・削減が物理的削減と乖離する構造は同業にも存在する。ただし大成のZCB（建物単位）の相殺内訳そのものは… |
+| X-GCN-E-019 | transfers | partially_supported | Scope2実質ゼロは証書調達（電力使用量は増加）。建物LCAではなく企業排出での類推。 |
+| K-OBAYASHI-ER-002 | counterexamples | open | 大林組単体のカテゴリ11は連結の86.7〜90.1%を占め、2021→2025年度の連結増加の84%が単体で生じた。H-GCN-E-02の「グループ全体（海外子会社を含む）の竣工規模に追随」という機構に反する。改訂版… |
+| V-XE-012 | validations | mixed | 鹿島14.6・大林組6.6に対し、三機2.1、エクシオ0.8でいずれも単調減少、三菱地所は自社運用原単位×50年の算定で調達属性に連動。(i)「売上の数倍の変動」は竣工コホート×供用年数型のアルゴリズムでのみ成立し、(iii)「性能は単年に… |
+| K-GCN-E-010 | counterexamples | revalidated | カテゴリ1は鹿島（FY2022）・竹中（2021）でも同時期にピーク後低下しており、大林組のカテゴリ1低下を自社の低炭素資材採用に帰属させる予測は識別力がない。 |
+| K-GCN-E-011 | counterexamples | revalidated | 鹿島ES：ゼネコンが熱源設備を所有し15年定額で運転する所有型サービス。所有・運転主体と技術開発主体の分離はクラスタ普遍ではない（清水自身への反証ではなく一般化への反例）。 |
+| H-GCN-E-10 | hypotheses | registered | 総合建設5社では、設備の技術判断（設計・積算・仕様決定・施工管理）は本体に置かれ、設備工事の施工実体の大半はグループ外の専門設備工事業者が担い、グループ設備子会社（第一設備工業、クリマテック、大成設備、オーク設備工業、TAKイーヴァック）の… |
+| X-GCN-E-017 | transfers | supported | 運用時CO2削減量・削減率は設計施工案件の評価値。 |
+| H-GCN-E-05 | hypotheses | registered | Scope3（特にカテゴリ11）の基準年・算定範囲の再定義と遡及修正は総合建設5社に共通して頻発しており、清水建設の再定義頻度は同社固有のWLC管理未成熟の指標ではなく、業界横断の算定ルール未確立（WLC制度化・SSBJ開示の移行期）を反映… |
+| V-XE-014 | validations | supports | エクシオはカテゴリ11の基準年値を版ごとに再表示（1,389,872→1,418,400t）、双日は2024年度値の改訂の約95%が算定定義の変更。再定義は総合建設固有でもなく、建設業固有でもない移行期の共通現象として成立。 |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| H-OBAYASHI-ER-02 | hypotheses | registered | 大林組の連結Scope3カテゴリ11の2023年度以降の急増は、海外を含むグループ会社の規模拡大ではなく、単体（大林組本体）分の増加で生じており（増加の約84%）、その要因は単体の算定対象の拡大（設計施工以外の施工案件の算入等）、原単位・供… |
+| H-OBAYASHI-E-02 | hypotheses | candidate | 設備・環境系の研究テーマと製品化は、規制や環境事象の発生に1〜2年遅れて追随して現れる（感染症、熱中症義務化、水素等）。 |
+| V-GCN-E-012 | validations | contradicts | 未使用事象の土壌汚染対策法（2003年施行）では関連研究が施行前3年に4件、後3年に3件で、反証条件（事象前に同数以上・事象後に増加なし）が成立。熱中症対策義務化（2025）に対し暑熱研究は2020〜2021年で4〜5年先行。シックハウス規… |
+| V-OBAYASHI-ER-002 | validations | contradicts | 反例K-GCN-E-006は成立する。土壌VOC研究は土壌汚染対策法の施行前に4件、暑熱作業員研究は熱中症対策義務化の4〜5年前（No.84・85、2020〜2021）にあり、研究が規制に1〜2年遅れて追随するという原陳述は棄却。さらに現場… |
+| V-OBAYASHI-ER-005 | validations | mixed | 研究先行の部分は反する新証拠がなく維持される。製品化・現場適用について、規制施行年に同期する事例は涼人（2025）1件で、暑さ指数ウォッチャー（FY2015）は熱中症対策義務化の約10年前、in-DUCT（2023）は特定の規制施行と結びつ… |
+| H-OBAYASHI-ER-03 | hypotheses | registered | 大林組の設備・環境系の研究は規制施行や社会問題化に数年先行して現れる（研究先行）。一方、製品化・現場適用は二つの経路をもつ：規制や安全義務の施行と同期する経路（熱中症対策義務化と仮設空調「涼人」）と、規制とは独立に自社の設計施工・自社目標・… |
+| H-OBAYASHI-E-03 | hypotheses | candidate | 低炭素資材の採用は構造材（コンクリート等）から設備資材（空調ダクト・配管）へ拡張されており、顧客費用負担ではなく自社設計施工案件を起点に自社排出目標で駆動される。 |
+| V-GCN-E-014 | validations | mixed | 大成でも設備機器・資材の低炭素調達（配電盤低炭素鋼板、再エネ地金ケーブル等）は自社研究施設（幸手）で先行しており「自社案件起点」と整合。一方、カテゴリ1は鹿島（FY2022 921.6万t）・竹中（2021年1,992,981t）でも202… |
+| V-OBAYASHI-ER-003 | validations | mixed | 反例K-GCN-E-010は成立する。大林組の連結カテゴリ1（1,724.8→2,809.8→1,751.8→1,144.3→1,121.5千t）と単体カテゴリ1（1,330.3→1,737.3→1,251.0→756.6→741.4千t）… |
+| H-OBAYASHI-ER-01 | hypotheses | registered | 大林組の低炭素資材の採用は構造材（コンクリート・鉄骨）から設備資材（空調ダクト・配管）へ拡張されつつあり、その起点は顧客の費用負担や認証要請ではなく、自社のScope3カテゴリ1目標とインターナルカーボンプライシングに結びついた自社設計施工… |
+| H-OBAYASHI-E-04 | hypotheses | candidate | 設備子会社の取得と海外M&A（オーク設備工業2003、富士防災2021、GCON2025）は、設備専門人材と実施能力の確保を通じて、データセンター・半導体等の高度環境管理施設需要へ資本配分する連続的行動である。 |
+| V-GCN-E-015 | validations | inconclusive | 2021年の富士防災取得目的は「設備工事事業領域の深化・業容拡大とサプライチェーン強化」で、DC・半導体特化の記載はない（予測2に部分的反する）。GCON取得（2025）は半導体・DC。他4社の設備子会社は親の国内建築売上の1〜4%で、取得… |
+| V-OBAYASHI-ER-008 | validations | mixed | オーク設備工業は東芝系の全国空調工事会社として発足し2003年に大林グループ入りした汎用の空調・衛生工事会社で、掲載75件のうち半導体製造関連は東芝系譜の顧客3件（約4%）、データセンターは掲載なし。従業員は284名（2026-03）で、X… |
+| H-OBAYASHI-ER-04 | hypotheses | registered | 大林組の設備工事能力の取得は二段階である。国内（2003年オーク設備工業、2021年富士防災）は東芝系譜の顧客基盤を含む汎用の空調・衛生・消火の施工能力とサプライチェーンの確保で、データセンター・半導体への特化ではない。2025年の米国GC… |
+| H-GCN-E-09 | hypotheses | registered | 2022〜2024年度の総合建設の大型建築工事損失は、見積・契約から資材調達までの期間が長い固定価格請負と投入物価（資材・労務・設備工事価格）の上昇の組合せで生じたものであり、設備工事価格は損失要因の一部として監査人の記載に現れるが、会社開… |
+| V-OBAYASHI-ER-007 | validations | supports | 大林組本体は設計・施工の技術判断を担い（設計本部設備設計部、技術研究所、C-OBAYASHI-E-048、C-OBAYASHI-E-049）、本体名義の研究所報は1966年創刊から2025年号まで空調・換気・熱環境の題名を継続して含む（… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-OBAYASHI-ER-006 | validations | mixed | 年5%超の変化は連結3件（−22.6・−5.2・+7.4%）、単体3件（−27.7・−7.2・−8.5%）。連結2021→22・2022→23と単体2021→22は再エネ調達（単体再エネ822→63,084→111,864MWh）と同年度、… |
+| K-OBAYASHI-ER-001 | counterexamples | open | 大林組連結のScope1+2は2021→2022年度に−22.6%（83.7千t減）で、再エネ調達（Scope2）の寄与は38.1千tにとどまり、過半はScope1（建設現場の軽油使用量−9%）の減少であった。総合建設の自社排出は施工量（活… |
+| K-GCN-E-006 | counterexamples | revalidated | 土壌汚染対策法（2003）前の2000〜2002年に土壌VOC研究4件、熱中症義務化（2025）の4〜5年前に暑熱研究。研究は規制に追随せず先行。 |
+| X-GCN-E-009 | transfers | partially_supported | 竹中ではカテゴリ11と施工延べ床面積の相関r=0.59（n=7）で正だが予測閾値0.8未満。面積当たりは低下トレンドがあり「ZEB化の効果が現れない」は竹中では不成立。 |
+| X-GCN-E-010 | transfers | testing | 鹿島は竣工面積を非開示。カテゴリ11は売上と無相関。面積データ取得後に検証。 |
+| X-GCN-E-021 | transfers | partially_supported | 設備資材の低炭素調達は自社研究施設（幸手）で先行。顧客負担案件の比較データはない。 |
+| H-TAISEI-E-04 | hypotheses | candidate | 2020年代前半の大型建築案件の損失は、設備固有の技術・調達問題ではなく、構造(鉄骨精度)・資材価格・工程の問題で説明され、設備サブコン(大成設備)の存在は損失の波及を限定する/しないの両面で検証可能な境界要因である。 |
+| X-GCN-E-002 | transfers | partially_supported | 大林組FY2021の損失説明・KAMは資材・労務価格のみで設備への言及なし。ただし開示粒度の問題で設備寄与の否定にはならない。 |
+| H-SHIMIZU-E-04 | hypotheses | candidate | 設備に関する設計・見積・施工・研究の専門人材と責任が当社本体（設計・見積・研究）とグループ会社（設備施工）に分散し、技術判断権限は設計段階の資格者（建築設備士等）に置かれている。 |
+| X-GCN-E-006 | transfers | partially_supported | オーク設備工業の売上は未取得（従業員277名、2024年3月）。外部サブコン（三機工業）施工の公開事例あり（C-OBAYASHI-E-006）。M&Aで設備子会社を拡充している点は他社と異なる（H-OBAYASHI-E-04）。 |
+| H-TAKENAKA-E-02 | hypotheses | candidate | Scope3カテゴリ11（設計建物の運用時CO2）の2019年比約-63%、設計建物の運用時CO2合計の約-73%という減少は、延べ床面積・案件構成・算定範囲（68%→77%）・電源係数の変化の寄与が大きく、純粋な建物エネルギー性能の改善寄… |
+| X-GCN-E-008 | transfers | partially_supported | 大林組では性能以外（範囲・グループ規模）の要因が支配的という点は成立するが、要因は面積ではなく算定範囲。 |
+| H-SHIMIZU-E-03 | hypotheses | candidate | 温室効果ガス目標の基準・範囲が定期的に再定義され、目標値の連続比較ができないことが、運用段階を含む建物のWLC管理が会社内で未だ発展途上であることの指標になる。 |
+| X-GCN-E-013 | transfers | partially_supported | 範囲・方法変更は面積当たりの不連続からの推定で、注記による確認は未了。 |
+| H-TAISEI-E-02 | hypotheses | candidate | 大成建設の公開資料では設備性能は設計値・認証値(BEI、LC CO2)が中心で、運用実測は少数の自社建物に限られ、設計値と運用実績の乖離管理は本社部門の遠隔エネルギーサポート等の運用役務に依存する。 |
+| H-TAISEI-E-03 | hypotheses | candidate | ゼロカーボンビルの「ゼロ」は、低炭素材料・設備調達による物理的削減と、クレジット・証書・PV相殺の組合せで構成され、高効率設備・PV導入によるエンボディドカーボン増加との間にトレードオフがある。 |
+
+<!-- AUTO-SOURCES-END -->

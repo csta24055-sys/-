@@ -442,3 +442,85 @@
 6. 公正取引委員会の2020年命令は未確認である（S-SHIMIZU-E-017、not_retrieved）。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 134 件、解決された資料 25 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-SHIMIZU-E-016 | 清水建設株式会社 gBizINFO 基本情報（法人番号 1010401013565） | 経済産業省 gBizINFO |  | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1010401013565 | partial |  |
+| S-SHIMIZU-E-001 | 清水建設 有価証券報告書 第123期（EDINET S100W7C5） | 関東財務局長提出（EDINET） | 2025-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7C5.pdf | partial |  |
+| S-SHIMIZU-ER-002 | 清水建設 有価証券報告書 第118期（EDINET S100IXTR） | 関東財務局長提出（EDINET） | 2020-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IXTR.pdf | partial |  |
+| S-SHIMIZU-ER-001 | 清水建設 有価証券報告書 第116期（EDINET S100DFEZ） | 関東財務局長提出（EDINET） | 2018-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100DFEZ.pdf | partial |  |
+| S-SHIMIZU-G-003 | 清水建設 有価証券報告書 第117期（EDINET S100G7RN） | 関東財務局長提出（EDINET） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G7RN.pdf | partial |  |
+| S-GCN-G-003 | 清水建設 有価証券報告書 第119期（EDINET S100LSED） | 清水建設（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LSED.pdf | partial |  |
+| S-SHIMIZU-ER-003 | 清水建設 有価証券報告書 第120期（EDINET S100OG9M） | 関東財務局長提出（EDINET） | 2022-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OG9M.pdf | partial |  |
+| S-SHIMIZU-E-005 | 【環境大臣賞】温故創新の森 NOVARE（選定結果資料） | 環境省（政策ロードマップ関連表彰） |  | https://policies.env.go.jp/policy/roadmap/assets/prize/senteikekka-NOVARE.pdf | full |  |
+| S-SHIMIZU-E-004 | JR東海が発注する中央新幹線建設工事の受注調整に係る刑事告発に対する指名停止措置等について | 国土交通省 | 2018-03-29 | https://www.mlit.go.jp/common/001228567.pdf | full |  |
+| S-SHIMIZU-E-017 | 公正取引委員会 令和2年12月22日 排除措置命令・課徴金納付命令（リニア中央新幹線関連） | 公正取引委員会 | 2020-12-22 | https://www.jftc.go.jp/houdou/pressrelease/2020/dec/201222.html | not_retrieved |  |
+| S-SHIMIZU-E-002 | 清水建設 有価証券報告書 第122期（EDINET S100TSMP） | 関東財務局長提出（EDINET） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSMP.pdf | partial |  |
+| S-SHIMIZU-E-007 | AIを活用したクリーン空調最適制御システムを開発 | 清水建設 | 2022-12-21 | https://www.shimz.co.jp/company/about/news-release/2022/2022058.html | partial |  |
+| S-SHIMIZU-E-006 | 街区全体で熱を融通し、エネルギーを有効利用（街区熱融通システム「ネツノワ」） | 清水建設 | 2024-03-28 | https://www.shimz.co.jp/company/about/news-release/2024/2023068.html | partial |  |
+| S-SHIMIZU-E-010 | 建設生産に伴うCO2排出量の自動算出プラットフォームを開発（SCAT） | 清水建設・ゴーレム | 2023-03-23 | https://www.shimz.co.jp/company/about/news-release/2023/2022079.html | partial |  |
+| S-SHIMIZU-E-008 | 超高層プロジェクト向け仮設冷房システムを開発 | 清水建設 | 2026-09-25 | https://www.shimz.co.jp/company/about/news-release/2026/2026038.html | partial |  |
+| S-CORE-012 | Yahoo Finance chart API 月次株価 1803.T (Shimizu Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1803.T?range=max&interval=1mo&events=div,split | full |  |
+| S-SHIMIZU-E-003 | 清水建設 有価証券報告書 第121期（EDINET S100R7BX） | 関東財務局長提出（EDINET） | 2023-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7BX.pdf | partial |  |
+| S-SHIMIZU-E-009 | 清水建設 TCFD提言に基づく情報開示（サステナビリティ） | 清水建設 |  | https://www.shimz.co.jp/company/csr/environment/tcfd/ | partial |  |
+| S-SHIMIZU-E-011 | 既存ストックを活用し超高層の建て替え工期を1年以上短縮（Re-GENUS BASE） | 清水建設 | 2026-02-10 | https://www.shimz.co.jp/company/about/news-release/2026/2025038.html | partial |  |
+| S-SHIMIZU-E-012 | 【グローバル職】設備設計（採用情報） | 清水建設（HRMOS採用ページ） |  | https://hrmos.co/pages/shimz/jobs/1827581375466557542 | full |  |
+| S-SHIMIZU-E-015 | 【グローバル職】海外設備設計（採用情報） | 清水建設（HRMOS採用ページ） |  | https://hrmos.co/pages/shimz/jobs/1827581375466557477 | partial |  |
+| S-SHIMIZU-E-013 | 【グローバル職】研究職（技術研究所）（採用情報） | 清水建設（HRMOS採用ページ） |  | https://hrmos.co/pages/shimz/jobs/1827581375466557499 | partial |  |
+| S-KAJIMA-E-015 | 鹿島建設 エネルギーサービス（ES） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/technology/data/energy_service/ | full |  |
+| S-SHIMIZU-E-014 | 【グローバル職】設備見積（採用情報） | 清水建設（HRMOS採用ページ） |  | https://hrmos.co/pages/shimz/jobs/1827581375466557484 | partial |  |
+| S-GCN-E-011 | 第一設備工業(株)(清水建設グループ)の会社概要（マイナビ2028） | 株式会社マイナビ（企業提供情報） |  | https://job.mynavi.jp/28/pc/search/corp70579/outline.html | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-GCN-E-01 | hypotheses | registered | 総合建設のScope3カテゴリ11は「当該年度に竣工（引渡し）した建物の設計段階の運用時CO2×想定供用年数」の一括計上であるため、(i) 年次変動は竣工コホートの大小・用途構成と算定範囲変更に支配されて売上高変動の数倍に達し、(ii) 社… |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| V-XE-025 | validations | supports | 九電工の主な完成工事の発注者に清水建設・竹中工務店・大林組・鹿島建設、ユアテックに大成建設・清水建設・鹿島建設が並び、総合建設5社の建築工事の設備（電気）施工をグループ外の専門工事会社が担う事例が受注側の開示でも確認された。 |
+| V-SHIMIZU-ER-004 | validations | contradicts | 清水では3年間に少なくとも3種の変更が観測される：基準年（2017→2023年度）、Scope3範囲（カテゴリ11のみ→カテゴリ1+11）、カテゴリ11の範囲（自社設計のみに修正、基準9,451,379t→6,669,794t）、加えてSc… |
+| H-SHIMIZU-ER-02 | hypotheses | registered | 清水建設では、熱・搬送・空気清浄の設備技術の価値は主として設計提案・受注差別化（および子会社テクネット経由の技術商品販売）として回収され、熱源設備を自ら保有・運転して定額料金を得る所有型エネルギーサービス（鹿島ES型）は、少なくとも開示上は… |
+| H-SHIMIZU-E-01 | hypotheses | candidate | 熱・搬送を含む設備エネルギーの価値は、技術実証と設計施工受注の差別化に主として現れ、運転収益や資産保有の収益としては限定的にしか現れない。（所有・運転主体と技術開発主体の分離） |
+| K-GCN-E-011 | counterexamples | revalidated | 鹿島ES：ゼネコンが熱源設備を所有し15年定額で運転する所有型サービス。所有・運転主体と技術開発主体の分離はクラスタ普遍ではない（清水自身への反証ではなく一般化への反例）。 |
+| V-SHIMIZU-ER-001 | validations | supports | 反例は清水自身への反証ではない。清水のFY2019有報はクリーンEYEを「設計提案に織り込み…案件受注に結び付ける」、手術室空調を100%子会社テクネット経由で提供し「技術提案に織り込み…受注に結び付ける」と明記し（… |
+| H-SHIMIZU-E-02 | hypotheses | candidate | 設計施工建物の運用段階排出（Category11）をSBT目標に含めることで、ZEB・省エネ設備技術への研究開発配分と提案が経営指標に連結されている。 |
+| V-GCN-E-002 | validations | mixed | カテゴリ11を目標に含む点は5社共通で説明変数に変動がない。竹中は2022年12月以降Scope3（カテゴリ11含む）目標を持つが研究開発費は2019〜2024年に横ばい（K-GCN-E-008）。一方、清水の研究開発記述に占める空調エネル… |
+| H-GCN-E-11 | hypotheses | registered | 設計施工建物の運用段階排出（カテゴリ11）を目標に含めることは総合建設5社で共通（定数）であり、それ自体は研究開発費の増加を説明しない。清水建設では研究開発の公開事例に占める空調・エネルギー主題の比率がFY2022〜FY2024に上昇してお… |
+| K-GCN-E-008 | counterexamples | revalidated | 竹中はカテゴリ11を含むScope3目標を持つが研究開発費は2019〜2024年に横ばい。カテゴリ11目標→研究開発配分の連結に反する事例。 |
+| V-SHIMIZU-ER-002 | validations | contradicts | 清水の研究開発費はFY2017から毎年増加しており（111→162億円、C-SHIMIZU-ER-001）、FY2022有報の目標表が示す2017年度基準のカテゴリ11目標（C-SHIMIZU-E-021）やFY2024の2023年度基準・… |
+| V-SHIMIZU-ER-003 | validations | mixed | 予測2（総額の伸びと比率の変化は連動しない）は支持：研究開発費は8年連続増加する一方、比率は0.204→0.198→0.225→0.069→0.165→0.136→0.204→0.213と非単調で、水準相関0.004、増加率と比率差分の相関… |
+| H-SHIMIZU-ER-01 | hypotheses | registered | 清水建設の研究開発費総額（FY2017 111億→FY2024 212億円、8年連続増加）と、研究開発公開事例に占める空調・エネルギー主題の比率は独立に動く。比率は0.14〜0.23の帯で趨勢なく推移する「定常的な柱」であり（例外はFY20… |
+| H-SHIMIZU-E-03 | hypotheses | candidate | 温室効果ガス目標の基準・範囲が定期的に再定義され、目標値の連続比較ができないことが、運用段階を含む建物のWLC管理が会社内で未だ発展途上であることの指標になる。 |
+| V-GCN-E-003 | validations | mixed | 鹿島（カテゴリ13のダブルカウント見直し、カテゴリ15の2023年度からの追加）、竹中（遡及修正・2022年の目標再設定）、大林組（設計延べ面積当たりカテゴリ11が5.5倍となる不連続から範囲・方法変更を推定）でも再定義が確認・推定され、清… |
+| H-GCN-E-05 | hypotheses | registered | Scope3（特にカテゴリ11）の基準年・算定範囲の再定義と遡及修正は総合建設5社に共通して頻発しており、清水建設の再定義頻度は同社固有のWLC管理未成熟の指標ではなく、業界横断の算定ルール未確立（WLC制度化・SSBJ開示の移行期）を反映… |
+| V-XE-014 | validations | supports | エクシオはカテゴリ11の基準年値を版ごとに再表示（1,389,872→1,418,400t）、双日は2024年度値の改訂の約95%が算定定義の変更。再定義は総合建設固有でもなく、建設業固有でもない移行期の共通現象として成立。 |
+| H-SHIMIZU-E-04 | hypotheses | candidate | 設備に関する設計・見積・施工・研究の専門人材と責任が当社本体（設計・見積・研究）とグループ会社（設備施工）に分散し、技術判断権限は設計段階の資格者（建築設備士等）に置かれている。 |
+| K-GCN-E-007 | counterexamples | revalidated | 第一設備工業の売上は清水の国内建築売上の約1.4%で、「設備施工は第一設備工業の関与」は量的に過大。大半はグループ外業者。 |
+| V-SHIMIZU-ER-005 | validations | mixed | 反例は維持される：第一設備工業の売上（約147億円）は国内建築売上の約1.4%で（C-GCN-E-011）、原予測「施工は第一設備工業の関与」は量的に過大。設備見積職が専門工事業者から見積を徴収する記述（C-SHIMIZU-E-036）、受… |
+| H-GCN-E-10 | hypotheses | registered | 総合建設5社では、設備の技術判断（設計・積算・仕様決定・施工管理）は本体に置かれ、設備工事の施工実体の大半はグループ外の専門設備工事業者が担い、グループ設備子会社（第一設備工業、クリマテック、大成設備、オーク設備工業、TAKイーヴァック）の… |
+| H-TAISEI-E-04 | hypotheses | candidate | 2020年代前半の大型建築案件の損失は、設備固有の技術・調達問題ではなく、構造(鉄骨精度)・資材価格・工程の問題で説明され、設備サブコン(大成設備)の存在は損失の波及を限定する/しないの両面で検証可能な境界要因である。 |
+| V-SHIMIZU-ER-006 | validations | contradicts | 反例は維持されるが限定が付く。清水のKAMが「資材・設備工事価格の高騰」に言及したのは工事損失引当金が最大（1,258億円）で経常損失となったFY2023のみで、FY2021・FY2022（654億円）・FY2024（1,040億円）は建設… |
+| H-GCN-E-09 | hypotheses | registered | 2022〜2024年度の総合建設の大型建築工事損失は、見積・契約から資材調達までの期間が長い固定価格請負と投入物価（資材・労務・設備工事価格）の上昇の組合せで生じたものであり、設備工事価格は損失要因の一部として監査人の記載に現れるが、会社開… |
+| V-SHIMIZU-ER-007 | validations | mixed | 予測1（損失計上社は設備工事を独立の損失要因として数値化しない）は清水で4年とも成立。予測3（大型損失を出さなかった社は価格転嫁条項等で差がある）に対しては、清水自身がFY2021時点で「原則として」物価変動に基づく請負代金変更条項を盛り込… |
+| H-GCN-E-07 | hypotheses | registered | 総合建設の研究開発費の2019〜2025年の増勢は、所有構造による緩衝ではなく、上場各社の中期経営計画・SBT・資本市場向けコミットメントに結びついた水準目標として維持されており、利益急減年にも削減されにくい。非上場の竹中工務店はこのコミッ… |
+| V-SHIMIZU-ER-011 | validations | supports | 清水の経常利益減少年はFY2020（−23.6%）、FY2021（−52.2%）、FY2023（損失転落）で、研究開発費はそれぞれ+12.1%、+9.5%、+11.8%と増加。予測1（上場社は利益減少年にも研究開発費を減らさない）と整合し、… |
+| V-XE-012 | validations | mixed | 鹿島14.6・大林組6.6に対し、三機2.1、エクシオ0.8でいずれも単調減少、三菱地所は自社運用原単位×50年の算定で調達属性に連動。(i)「売上の数倍の変動」は竣工コホート×供用年数型のアルゴリズムでのみ成立し、(iii)「性能は単年に… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-SHIMIZU-ER-010 | validations | supports | 設計・施工の技術判断を担う本体型の清水では、研究開発費の94.9〜98.6%が当社（単体）に計上され（FY2017〜FY2024）、技術研究所（252人）を本体が保有し（C-SHIMIZU-E-015）、空調・熱の成果は本体名義で8年連続記… |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| V-SHIMIZU-ER-008 | validations | mixed | 方向と大きさは支持：清水の経常利益率はFY2019 8.12%→FY2023 −0.99%（−9.1pt）で、V-XE-009の総合建設4社（−1.7〜−7.7pt）より大きく、専門工事会社（−0.1〜+4.0pt）と対照的。FY2024に… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-SHIMIZU-ER-009 | validations | supports | 2022年度実績214,709t（2017年度基準275,575t比−22%）から2023年度基準325,340tへの+51.5%の跳ねは、基準年の再設定と目標体系の変更（定義変更）と同時に開示されており、運用効率では説明できない規模で予測… |
+| K-GCN-E-009 | counterexamples | revalidated | 鹿島・竹中でもScope3の遡及修正・範囲追加・目標再設定があり、再定義頻度は清水固有の未成熟指標ではない。 |
+| K-GCN-E-005 | counterexamples | revalidated | 同時期（FY2023）の清水建設の監査上の主要な検討事項が国内大型建築の損失見積に「資材・設備工事価格の高騰」を明記。損失が設備と無関係とする解釈は開示粒度の産物の可能性。 |
+| X-GCN-E-003 | transfers | supported | クリマテック売上は鹿島建築売上の約2.4%。設計・設備技術系は本体、施工図は設備専門会社と協働（C-KAJIMA-E-029）。 |
+| X-GCN-E-023 | transfers | refuted | 竹中はScope3（カテゴリ11含む）目標を持つが研究開発費は横ばい。目標の存在は研究開発費増を説明しない。 |
+| X-GCN-E-001 | transfers | refuted | 清水FY2023の監査上の主要な検討事項が「資材・設備工事価格の高騰」を明記。設備工事価格が損失構成要因に現れないという予測は清水では不成立。適用条件：固定価格・契約〜調達ラグの長い国内大型建築。 |
+| V-GCN-E-001 | validations | inconclusive | 5社とも建物の熱供給・設備運転収益を独立セグメントで開示していない（反証条件は不成立）。ただし鹿島はES（熱源設備を自ら所有し15年定額で運転）を提供しており、所有・運転主体と技術開発主体の分離はクラスタ普遍ではない（… |
+| V-XE-009 | validations | supports | 2019→2023年度の連結経常利益率は総合建設4社すべてで低下（−1.7〜−7.7pt）、専門工事会社は−0.1〜+4.0ptで、2024〜25年に専門工事会社の率が大きく上昇（高砂+11.3pt等）。ダイダンはFY2022に資機材高騰で… |
+
+<!-- AUTO-SOURCES-END -->
