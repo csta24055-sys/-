@@ -1,0 +1,46 @@
+{
+ "task_id": "XFER-general-W7S4",
+ "namespace": "SUC4G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "auditor",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/TAKASAGO_successor.md",
+   "dest": "audit/findings/general_TAKASAGO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/CHUBU_successor.md",
+   "dest": "audit/findings/general_CHUBU_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/SHINRYO_successor.md",
+   "dest": "audit/findings/general_SHINRYO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/SUMITOMO_CORP_successor.md",
+   "dest": "audit/findings/general_SUMITOMO_CORP_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/MARUBENI_successor.md",
+   "dest": "audit/findings/general_MARUBENI_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/TOBU_REAL_ESTATE_successor.md",
+   "dest": "audit/findings/general_TOBU_REAL_ESTATE_successor.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}
