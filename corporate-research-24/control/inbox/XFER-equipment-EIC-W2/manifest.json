@@ -1,0 +1,69 @@
+{
+ "task_id": "XFER-equipment-EIC-W2",
+ "namespace": "EIC-E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "KANDENKO-equipment-hypotheses",
+  "EXEO-equipment-hypotheses",
+  "XFER-equipment-EIC"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/KANDENKO_hypotheses.md",
+   "dest": "companies/KANDENKO/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KANDENKO_validation.md",
+   "dest": "companies/KANDENKO/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/EXEO_hypotheses.md",
+   "dest": "companies/EXEO/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/EXEO_validation.md",
+   "dest": "companies/EXEO/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/equipment_EIC.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-EIC-E-01",
+   "dest": "evidence/model_runs/RUN-EIC-E-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-EIC-E-02",
+   "dest": "evidence/model_runs/RUN-EIC-E-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-EIC-E-03",
+   "dest": "evidence/model_runs/RUN-EIC-E-03",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "空調単独の売上・利益・技術者数は両社とも区分開示なし（屋内線・環境設備／都市インフラの合算）",
+  "光陽エンジニアリングの規模、エクシオ都市インフラの顧客別内訳は未確認（X-EIC-E-007はproposedのまま）",
+  "関電工子会社（関工ファシリティーズ・川崎設備工業）の保守・空調売上は未取得",
+  "関電工Scope3カテゴリ内訳・ワットミル導入件数は未開示",
+  "エクシオCat11の算定方法・基準年再表示の理由は非開示",
+  "tepco.co.jp は取得不可（東京電力側の区分・調達資料）",
+  "J-STAGE論文は書誌・著者所属のみ確認で本文未読",
+  "本タスク作成の改訂・クラスタ仮説（H-EIC-E-01〜03,05〜11）は独立性規則により未検証（横断段階で検証が必要）"
+ ]
+}
