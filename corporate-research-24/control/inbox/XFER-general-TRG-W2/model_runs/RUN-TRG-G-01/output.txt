@@ -1,0 +1,29 @@
+company,fy_span,parent_first,parent_last,parent_chg_pct,cons_first,cons_last,cons_chg_pct,parent_cv_pct,parent_max_min_ratio,elasticity_ols_dln,n_yoy,acq_years(cons>=+10%):parent_chg_pct,parent_share_first_pct,parent_share_last_pct,ni_ratio_last_over_first
+SOJITZ,FY2010-FY2025,1731,2094,21.0,16456,26789,62.8,7.7,1.230,-0.023,15,FY2017:cons+25.8%/parent+0.3%|FY2023:cons+10.4%/parent+0.4%|FY2024:cons+10.1%/parent+0.7%,10.5,7.8,nan
+MARUBENI,FY2010-FY2025,4020,4225,5.1,30626,52658,71.9,3.0,1.109,0.136,13,FY2013:cons+17.4%/parent+3.0%,13.1,8.0,3.98
+SUMITOMO_CORP,FY2014-FY2025,5208,4938,-5.2,75448,82488,9.3,1.9,1.061,-0.014,11,FY2019:cons+10.6%/parent+1.6%,6.9,6.0,nan
+TOYOTA_TSUSHO,FY2010-FY2025,2745,2466,-10.2,31081,74927,141.1,4.4,1.161,0.092,15,FY2012:cons+42.8%/parent+0.5%|FY2019:cons+12.8%/parent+0.3%,8.8,3.3,7.86
+ITOCHU,FY2004-FY2025,3992,4125,3.3,40890,114570,180.2,2.3,1.077,0.029,21,FY2008:cons+13.9%/parent+1.7%|FY2009:cons+12.5%/parent+2.0%|FY2011:cons+12.8%/parent-1.1%|FY2012:cons+18.6%/parent-0.8%|FY2013:cons+24.5%/parent+0.4%|FY2018:cons+17.3%/parent+0.0%,9.8,3.6,11.68
+
+# 事前登録した判定（クラスタ共通仮説 H-TRG-G-01 / 各社H）
+# 予測A: 全社で 連結人員の年次対数変化に対する本体人員の弾性値 < 0.2
+# 予測B: 連結が前年比+10%以上増えた年の本体変化は±5%以内
+# 予測C: 全期間の本体人員変化の絶対値 < 10%（「固定」）
+SOJITZ: A=OK(beta=-0.023) C=NG(parent +21.0% vs cons +62.8%)
+MARUBENI: A=OK(beta=0.136) C=OK(parent +5.1% vs cons +71.9%)
+SUMITOMO_CORP: A=OK(beta=-0.014) C=OK(parent -5.2% vs cons +9.3%)
+TOYOTA_TSUSHO: A=OK(beta=0.092) C=NG(parent -10.2% vs cons +141.1%)
+ITOCHU: A=OK(beta=0.029) C=OK(parent +3.3% vs cons +180.2%)
+
+# 出向比率（他社への出向者/提出会社従業員、定義は各社の有報注記）
+SUMITOMO_CORP,FY2018,seconded=1836,parent_employees=5126,ratio=35.8%,S-SUMITOMO_CORP-G-002 【従業員の状況】(2)提出会社 注1 p.12
+SUMITOMO_CORP,FY2020,seconded=1754,parent_employees=5240,ratio=33.5%,S-TRG-G-002 【従業員の状況】(2)提出会社 注1 p.12
+SUMITOMO_CORP,FY2025,seconded=1639,parent_employees=4938,ratio=33.2%,S-SUMITOMO_CORP-G-001 【従業員の状況】(2)提出会社 注1 p.177
+MARUBENI,FY2014,seconded=1235,parent_employees=4379,ratio=28.2%,S-MARUBENI-G-002 【従業員の状況】(2)提出会社 注1 p.19
+MARUBENI,FY2020,seconded=1361,parent_employees=4389,ratio=31.0%,S-TRG-G-001 【従業員の状況】(2)提出会社 注1 p.18
+MARUBENI,FY2025,seconded=1349,parent_employees=4225,ratio=31.9%,S-MARUBENI-G-001 【従業員の状況】(2)提出会社 注1 p.139
+SOJITZ,FY2015,seconded=684,parent_employees=2270,ratio=30.1%,S-SOJITZ-G-002 【従業員の状況】(2)提出会社 p.11
+SOJITZ,FY2020,seconded=576,parent_employees=2551,ratio=22.6%,S-TRG-G-003 【従業員の状況】(2)提出会社 p.10
+SOJITZ,FY2025,seconded=542,parent_employees=2519,ratio=21.5%,S-SOJITZ-G-001 【従業員の状況】(2)提出会社 p.117
+ITOCHU,FY2016,seconded=1252,parent_employees=4285,ratio=29.2%,S-TRG-G-006 【従業員の状況】(2)提出会社 注2 p.19（国内937+海外315）
+ITOCHU,FY2025,seconded=1121,parent_employees=4125,ratio=27.2%,S-TRG-G-004 【従業員の状況】(2)提出会社 注2 p.119（国内826+海外295）
