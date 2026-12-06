@@ -17,7 +17,7 @@
    - (2) 層監査が報告どおりに点検したか：各層で原資料 1 件と記録・本文数件を開き直した。
    - (3) major の扱い：各 major に owner があり、層監査の判定に反映されているかを確認した。
 6. 原資料：EDINET の PDF 3 件（S100YISC、S100YIKH、S100YAY4）を disclosure2dl.edinet-fsa.go.jp から直接取得し、`pdftotext -layout` で読んだ。3 件とも HTTP 200 だった。アクセス拒否のホスト（tepco.co.jp、kepco.co.jp、chuden.co.jp、takasago.co.jp、jftc.go.jp、meti.go.jp）には接続していない。第三者の抽出サービス・キャッシュ・ミラーも使っていない。
-7. 書込みは本受け箱だけである。報告書・台帳・登録簿は変更していない。冒頭で読み取りの git コマンド（log・status）を 1 回実行したが、本監査の根拠には使っていない。同じ事実は plan.md §5i と merge_log で確認した。作業ファイルは /tmp/claude-0/s/525046745842/scratchpad/raw/AUDIT-final/ にある（check.json、check_full.json、check2.json、check_full2.json、stats.txt、stats2.txt、xlayer.txt）。これらは正本ではない。
+7. 書込みは本受け箱だけである。報告書・台帳・登録簿は変更していない。出力先については、指定の audit/final_audit.md だと `merge_inbox.py --dry-run` が「output dest not allowed」となった。そのため、manifest.json の出力先を audit/reviews/final_audit.md に変えた。registry の artifact と finalize_tasks.py は audit/final_audit.md を見るので、統括の対応が要る（AUD-FIN-ALL-06）。冒頭で読み取りの git コマンド（log・status）を 1 回実行したが、本監査の根拠には使っていない。同じ事実は plan.md §5i と merge_log で確認した。作業ファイルは /tmp/claude-0/s/525046745842/scratchpad/raw/AUDIT-final/ にある（check.json、check_full.json、check2.json、check_full2.json、stats.txt、stats2.txt、xlayer.txt）。これらは正本ではない。
 
 ## 機械検査（check.py --mode final：エラー件数と内訳、実質監査との区別）
 
@@ -39,7 +39,7 @@
 実質監査との区別：
 
 - 機械検査が示すのは、登録簿の状態と、記録どうしの機械的な整合だけである。内容の誤りとして機械検査に出た 3 件は、どれも層の最終監査がすでに指摘している。
-- 逆に、層の監査が実質点検で見つけた誤りの多くは、機械検査では検出できない。例は AUD-FIN-GEN-02（入力の欠落が「分母なし」と表示されたこと）、AUD-FIN-EQU-01〜08、本監査の AUD-FIN-ALL-01〜05 である。したがって、機械検査の残エラーが状態だけになっても、実質監査の合格を意味しない。
+- 逆に、層の監査が実質点検で見つけた誤りの多くは、機械検査では検出できない。例は AUD-FIN-GEN-02（入力の欠落が「分母なし」と表示されたこと）、AUD-FIN-EQU-01〜08、本監査の AUD-FIN-ALL-01〜06 である。したがって、機械検査の残エラーが状態だけになっても、実質監査の合格を意味しない。
 - 照合の注記：層監査の内訳は、第一層 493 件、第二層 301 件である。どちらも層共通の `<CID>-ID` 24 件を数えていない。493＋301＋24＝818 で、総数と一致する。
 - AUD-FIN-GEN-01 を受けて、check.py に反例の独立性の規則が加わった（plan.md §5i、21:14Z）。この規則は現在、違反を検出していない。対象の 2 件は returned に戻されているためである（shared/counterexamples.jsonl の status_history、2026-12-06T21:14:04Z、by coordinator）。
 
@@ -176,7 +176,7 @@ FINAL-equipment-W7（audit/reviews/final_equipment.md）の判定は **pass_with
 | G2 | 第一層 AUD-FIN-GEN-02（記録） | 欠測が「なし」と表示された経緯 | 25_ALL l.194「住友商事 FY2005→FY2006 … なし」。evidence/model_runs/RUN-ALL-GF-02/output.txt l.12（SUMITOMO_CORP 2005→2006、ta_growth=[]）。C-SUMITOMO_CORP-GR-003（総資産 +25.6%）。M-SUMITOMO_CORP-GR-035（FY2006 総資産 8,430,477 百万円、S-SUMITOMO_CORP-G2-002） | ○ 指摘どおり |
 | G3 | 第一層 AUD-FIN-GEN-01（記録） | 是正の状況 | shared/counterexamples.jsonl：K-SANKI-GR-002・K-TAKENAKA-GR-001 は status＝returned。status_history は revalidated→returned（coordinator、2026-12-06T21:14:04Z、ref は AUD-FIN-GEN-01）。独立の V 記録はまだ無い | ○ 着手済み。未解決なので open は正しい。19_TAKENAKA l.275 の本文「改訂版で吸収済み（revalidated）」は、W7K3 の結果に応じて見直しが要る |
 | G4 | 第一層 AUD-FIN-GEN-03(a)（本文） | 03_CHUBU の訂正済みの値 | 03_CHUBU l.86「提出会社61.1%、連結23.2%（期ずれ補正後23.9%）」 | ○ 統合の「未訂正」という記述が古いことを確認した |
-| E1 | 第二層 B8（原資料） | 25_ALL l.60 のトーエネックの空調管工事 2,466／19,762 百万円（12.5%）と、l.204 の上限 12.5%（電力グループの定義）、「中部電力グループ」の範囲 | EDINET S100YIKH（株式会社トーエネック、第108期、2025-04-01〜2026-03-31）の完成工事高の表：空調管工事 中部電力グループ 2,466・官公庁 559・一般民間 16,736・計 19,762。注記「中部電力㈱、中部電力パワーグリッド㈱、中部電力ミライズ㈱」 | ○ 層監査の B8 を再現できた |
+| E1 | 第二層 B8（原資料） | 25_ALL l.60 のトーエネックの空調管工事 2,466／19,762 百万円（12.5%）と、l.204 の「電力グループ」定義での 0.6〜12.5%（下限値）、「中部電力グループ」の範囲 | EDINET S100YIKH（株式会社トーエネック、第108期、2025-04-01〜2026-03-31）の完成工事高の表：空調管工事 中部電力グループ 2,466・官公庁 559・一般民間 16,736・計 19,762。注記「中部電力㈱、中部電力パワーグリッド㈱、中部電力ミライズ㈱」 | ○ 層監査の B8 を再現できた |
 | E2 | 第二層 C7・AUD-FIN-EQU-01（記録） | K-MEC-ER-003 の独立判定と 25_ALL の記述 | V-KRV-E-015（XFER-equipment-W7K、H-XE-05、inconclusive、「登録済みの予測に対する反例としては成立しない」）。25_ALL l.265「建物側指標の開示主体（K-MEC-ER-003）でも予測が崩れる」、l.340 | ○ 指摘どおり |
 | E3 | 第二層 C10・E11（本文） | AUD-FIN-EQU-05・07 が指す本文 | 05_SOJITZ l.458「別担当による検証を待つ」（台帳では K-SOJITZ-ER-001 は revalidated）。06_MARUBENI l.83「有価証券報告書で確認できる最新はFY2024」 | ○ 指摘どおり |
 | E4 | 第二層 B6・AUD-FIN-EQU-07 の前提 | 丸紅の FY2025 有報が台帳にあるか | evidence/sources.jsonl：S-MARUBENI-G-001（EDINET S100YAY4、FY2025、MARUBENI-general-W1、partial）。原典を取得し、丸紅株式会社 第102期（2025-04-01〜2026-03-31）、提出日 2026年6月12日 を確認した | × 層監査の「台帳になし」「書類番号を特定していない」は誤り（AUD-FIN-ALL-01）。指摘の向きは変わらない |
@@ -190,7 +190,7 @@ FINAL-equipment-W7（audit/reviews/final_equipment.md）の判定は **pass_with
 2. **未解決の major（2 件）**：
    - AUD-FIN-GEN-01：W7K3 による 2 件の反例の独立再検証が未了である。V 記録が無く、反例は returned のまま。
    - AUD-FIN-GEN-02：統合の低下局面の表、C-ALL-GF-001、【考察】の件数の修正と、その独立再検証が未了である（plan.md §5i の tag F）。
-3. **未解決の minor（85 件）**：第一層 46、W2-ACC-03 が 1、第二層 38 である。このうち最終監査の minor は、AUD-FIN-GEN-03〜07 と AUD-FIN-EQU-01〜08 の 13 件である。§5f の資源規則により、各報告の「独立監査の状況」で開示している。本監査の AUD-FIN-ALL-01〜05 は、マージ後にこれに加わる。
+3. **未解決の minor（85 件）**：第一層 46、W2-ACC-03 が 1、第二層 38 である。このうち最終監査の minor は、AUD-FIN-GEN-03〜07 と AUD-FIN-EQU-01〜08 の 13 件である。§5f の資源規則により、各報告の「独立監査の状況」で開示している。本監査の AUD-FIN-ALL-01〜06（すべて minor）は、マージ後にこれに加わる。
 4. **本文を取得していない資料**：not_retrieved 60 件、metadata_only 87 件。報告が未確認として扱っている主な例は次のとおり。
    - 公取委の原文（02_KEPCO、S-KEPCO-G-010）
    - 経産省の事業再編計画の資料（21_SHINRYO、第一層の C-HVC-G-022、設備層の S-SHINRYO-E-024）
@@ -210,6 +210,7 @@ FINAL-equipment-W7（audit/reviews/final_equipment.md）の判定は **pass_with
    - 個人名・優劣・助言の走査は、層監査の F 節に依拠し、再実行していない。
    - 件数と状態は 21:17Z 時点のもので、その後の W7K3・修正・最終化で変わる。
    - 最終監査 3 体の資源の行は、resource_log にまだ無い。
+9. **出力先の不一致**：本記録のマージ先は audit/reviews/final_audit.md である。registry と finalize_tasks.py の artifact は audit/final_audit.md である（AUD-FIN-ALL-06）。
 
 ## 判定
 
@@ -225,4 +226,5 @@ FINAL-equipment-W7（audit/reviews/final_equipment.md）の判定は **pass_with
   1. W7K3 が、発見元以外の V 記録で 2 件の反例を再検証し、その結果を 19_TAKENAKA・22_SANKI の表示にも反映すること。
   2. AUD-FIN-GEN-02 を修正し、修正者以外が再確認すること。
   3. §5i の規則で最終化すること。
-- minor（既存の 85 件と、本監査の AUD-FIN-ALL-01〜05）は、開示を続けることを条件に残しうる。
+- minor（既存の 85 件と、本監査の AUD-FIN-ALL-01〜06）は、開示を続けることを条件に残しうる。
+- 最終化の前に、本記録を registry の artifact（audit/final_audit.md）に置く必要がある（AUD-FIN-ALL-06）。
