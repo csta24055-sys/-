@@ -89,10 +89,13 @@ def independent_k_results(kids):
         for r in json.loads(f.read_text(encoding='utf-8')):
             flags[r['k_id']] = r
     V = [json.loads(l) for l in (ROOT / 'evidence/validations.jsonl').read_text(encoding='utf-8').splitlines() if l.strip()]
+    KREC = {json.loads(l)['id']: json.loads(l) for l in (ROOT / 'shared/counterexamples.jsonl').read_text(encoding='utf-8').splitlines() if l.strip()}
     out = []
     for k in kids:
+        kp = str((KREC.get(k) or {}).get('provenance_task') or '')
         vs = [v for v in V if k in (v.get('counterexample_ids') or []) and
-              (str(v.get('provenance_task', '')).endswith('-W7K') or str(v.get('provenance_task', '')).startswith('ALL-'))]
+              (str(v.get('provenance_task', '')).endswith('-W7K') or str(v.get('provenance_task', '')).startswith('ALL-'))
+              and not (kp and str(v.get('provenance_task', '')).startswith(kp))]  # same task or its lineage is not independent
         if not vs:
             continue
         corr = {}
