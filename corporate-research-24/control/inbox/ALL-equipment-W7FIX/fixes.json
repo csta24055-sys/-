@@ -1,0 +1,82 @@
+[
+ {
+  "issue_id": "AUD-ALL-EQU-01",
+  "status": "fixed",
+  "resolution": "Scope1の年変化を事前定義の活動量代理で恒等分解した（RUN-ALL-EF-03：同符号5/9、主項4/9、相関0.18〜0.71）。現場燃料はScope1の構成要素と明記し、結論2・M3′を「活動量の寄与は未検証」に改めた。訂正記録V-ALL-EF-002がV-ALL-E-002を訂正し、H-ALL-EF-03がH-ALL-E-03を改訂（統括への訂正依頼）。C-ALL-EF-002"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-02",
+  "status": "fixed",
+  "resolution": "役割表の17件を再符号化した（RUN-ALL-EF-02 input_recodes.csv、エクシオ・伊藤忠・兼松・MISI・電源開発・豊田通商・東京電力）。「個別報告との差」列を追加。C-ALL-EF-001がC-ALL-E-006を訂正（統括への訂正依頼）"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-03",
+  "status": "fixed",
+  "resolution": "役割・クラスタ・業種の各規則の例外数を同じ表で示した（本版の符号で0/1/0、W7の符号で1/2/1、伊藤忠のQをPとみなすと0/2/1）。いずれも標本内の確認。優位の主張は削除し、結論1を「符号化の整合の確認」に改めた。比較の優位はH-ALL-E-07の予測として扱った"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-04",
+  "status": "fixed",
+  "resolution": "単一のコードブック（O・Q符号を追加）でM1′を標本内で確認した（RUN-ALL-EF-02）。コードブックA・Bで不一致となる電力3社（215・126・111）とエクシオ等を反例候補として記載した。M2′・M4′は役割の関数として示せないため、単一の説明変数による統合の主張を限定した。V-ALL-EF-003"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-05",
+  "status": "fixed",
+  "resolution": "アンカー比率を各社有報の狭い定義による下限値と明記し、広義アンカーを事前定義するH-ALL-EF-04でH-ALL-E-04を改訂した。ES子会社込みの比率は発注額を台帳で確認できないため未確認とした。関電工の資本関係に時点を付けた（46.35%・47.2%：2025年3月末、35.3%：2026年3月末）。訂正記録V-ALL-EF-004がV-ALL-E-007を訂正（統括への訂正依頼）"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-06",
+  "status": "fixed",
+  "resolution": "M5′を3つの契約形態（顧客調達のユーティリティサービス・ES／DHC・熱販売／請負・保守）に分割し、業界間の分担の記述を修正した。H-ALL-EF-05でH-ALL-E-05を改訂。訂正記録V-ALL-EF-005がV-ALL-E-008を訂正（統括への訂正依頼）"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-07",
+  "status": "fixed",
+  "resolution": "局面を暦区分（FY≤2019／FY≥2020）と表記した。Fisher zで部分期間の相関差は標本誤差と区別できない（p=0.229〜1.0、比較24件）ことを明記した（RUN-ALL-EF-04、C-ALL-EF-003）。K-ALL-E-001は探索的な期間依存の兆候に格下げした（台帳の注記は統括への訂正依頼）。V-SHIMIZU-ER-008・V-TAISEI-ER-003の競合機構を取り込み、競合仮説H-ALL-EF-08を登録した。訂正記録V-ALL-EF-001がV-ALL-E-001を、V-ALL-EF-006がV-ALL-E-009を訂正（統括への訂正依頼）"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-08",
+  "status": "fixed",
+  "resolution": "台帳を取り直した（RUN-ALL-EF-01：仮説241・検証490・反例91）。*-EF-*主張81件のうち78件がW7のスナップショットに無かったことを確認した。個別監査の指摘と訂正記録の照合表を新設し、感度にS6列を追加した。クラスタの主比率の順位は不変"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-09",
+  "status": "fixed",
+  "resolution": "竹中2025の開示事象をCO2→GHGの定義変更（反対方向）に再符号化し、竹中2023は不明とした（RUN-ALL-EF-03 input_events_ef.csv、C-GCN-E-021）。V-ALL-EF-002に反映"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-10",
+  "status": "partial",
+  "resolution": "同一定義（連結経常利益率）の比0.54（清水を含めて0.56）と真の中央値0.32（0.34）を示し、清水FY2025を追加した（RUN-ALL-EF-04、C-SHIMIZU-EF-001）。竹中FY2025の利益率は設備層の台帳に無いため未確認のまま（層の独立性のため他層からは取り込んでいない）。V-ALL-EF-001"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-11",
+  "status": "fixed",
+  "resolution": "実効4方式と明記した。H-XE-01の自社当てはめを20/23件に訂正した。担当社以外の検証のみのS6を追加した（V-ALL-E-*を除きn=2で0.50）。0.50境界の「安定」判定を削除した（RUN-ALL-EF-01）。訂正記録V-ALL-EF-003がV-ALL-E-006を訂正（統括への訂正依頼）"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-12",
+  "status": "fixed",
+  "resolution": "棄却6件・検定不能3件・反証判定98件（取り直し時点）の分析表と、クラスタ×主題の内訳を新設した（RUN-ALL-EF-01）。H-ALL-E-03〜07の不成立条件を追記した。H-TRG-E-04の棄却根拠の訂正（K-TRG-E-006→K-ITOCHU-ER-001）を注記した"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-13",
+  "status": "fixed",
+  "resolution": "高砂の保守受注の倍増と買収の関係を時期の一致の記述に限定し、取得の寄与は分離できないと明記した（C-TAKASAGO-ER-001、C-TAKASAGO-ER-004）"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-14",
+  "status": "fixed",
+  "resolution": "GCNの学会経路について清水・大林組の所見（C-SHIMIZU-EF-012、C-OBAYASHI-EF-003）を取り込み、一般化を限定した"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-15",
+  "status": "fixed",
+  "resolution": "コードブック（P/S/A/X/?・O・Q）を本文とRUN-ALL-EF-02のREADMEに記載し、領域外の役割をOに再符号化した（本体施設のみの直接は4社→0社）"
+ },
+ {
+  "issue_id": "AUD-ALL-EQU-16",
+  "status": "partial",
+  "resolution": "K-EXEO-GR-001を照合する節を新設し、H-ALL-E-02の適用範囲を価格を決め直せる工種に限る考察を記載した（K-EXEO-ER-002と同方向）。層の独立性のため一般層の記録本文は読まず、統合監査の要約と反例台帳のID・hypothesis_id・statusの範囲での照合にとどまる"
+ }
+]

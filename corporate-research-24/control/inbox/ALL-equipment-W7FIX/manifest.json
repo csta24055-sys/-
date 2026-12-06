@@ -1,0 +1,61 @@
+{
+ "task_id": "ALL-equipment-W7FIX",
+ "namespace": "ALL-EF",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "integrator",
+ "model_requested": "opus/xhigh",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/equipment/25_ALL.md",
+   "replace": true
+  },
+  {
+   "src": "files/fixlog.md",
+   "dest": "audit/findings/equipment_ALL_fixlog.md",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-EF-01",
+   "dest": "evidence/model_runs/RUN-ALL-EF-01",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-EF-02",
+   "dest": "evidence/model_runs/RUN-ALL-EF-02",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-EF-03",
+   "dest": "evidence/model_runs/RUN-ALL-EF-03",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-EF-04",
+   "dest": "evidence/model_runs/RUN-ALL-EF-04",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "record-correction request: V-ALL-E-001 (H-XE-02) is corrected by V-ALL-EF-001 (same-definition margin ratio 0.54, Fisher z, competing mechanisms V-SHIMIZU-ER-008/V-TAISEI-ER-003); mark V-ALL-E-001 as corrected in shared/record_corrections.md",
+  "record-correction request: V-ALL-E-002 (H-XE-03) is corrected by V-ALL-EF-002 (site fuel is a Scope1 component, not activity; identity decomposition RUN-ALL-EF-03: activity term same sign 5/9, dominant 4/9; Takenaka 2025 recoded CO2->GHG)",
+  "record-correction request: V-ALL-E-006 (H-XE-01) is corrected by V-ALL-EF-003 (own-company fits 20/23, not 18; effective 4 sensitivity schemes; S6 n=2 ratio 0.50)",
+  "record-correction request: V-ALL-E-007 (H-XE-04) is corrected by V-ALL-EF-004 (narrow-definition anchor ratios are lower bounds; capital ratios time-stamped)",
+  "record-correction request: V-ALL-E-008 (H-XE-05) is corrected by V-ALL-EF-005 (benefit attribution split by contract type; customer procures energy in Kenes/Kajima ES)",
+  "record-correction request: V-ALL-E-009 (H-VAL-E-007) is corrected by V-ALL-EF-006 (sub-period correlation differences not distinguishable from sampling error, Fisher z p=0.229-1.0, 24 comparisons; calendar-period labels)",
+  "record-correction request: C-ALL-E-006 is corrected by C-ALL-EF-001 (role matrix recoded 17 cells for EXEO/ITOCHU/KANEMATSU/MISI/JPOWER/TOYOTA_TSUSHO/TEPCO; rule comparison exceptions 0/1/0; RUN-ALL-EF-02)",
+  "hypothesis supersession: H-ALL-E-03 -> H-ALL-EF-03, H-ALL-E-04 -> H-ALL-EF-04, H-ALL-E-05 -> H-ALL-EF-05 (registered, supersedes/change_reason set); coordinator to set H-ALL-E-03/04/05 status superseded. H-ALL-EF-08 registered as competing hypothesis to H-ALL-E-02",
+  "counterexample annotation request: K-ALL-E-001 should be annotated as an exploratory, statistically unidentified period-dependence signal (RUN-ALL-EF-04: TAKASAGO z=1.16 p=0.248, SANKI z=1.20 p=0.229); returning companies should not read it as an established regime effect",
+  "note for coordinator: H-TRG-E-04 rejection partly relies on K-TRG-E-006, which shared/record_corrections.md lists as corrected by K-ITOCHU-ER-001; the rejection needs re-checking by the TRG owner",
+  "note for coordinator: V-KRV-E-009 and V-KRV-E-012 treat site fuel as activity for H-XE-03 (same issue as AUD-ALL-EQU-01); not corrected here (not ALL-equipment-W7 records)",
+  "partial AUD-ALL-EQU-10: Takenaka FY2025 margin is not in the equipment ledger; rerun RUN-ALL-EF-04 once recorded",
+  "partial AUD-ALL-EQU-16: K-EXEO-GR-001 reconciled only via the audit summary and counterexample-ledger metadata (general-layer bodies not read for layer independence)",
+  "per-report impact of superseded H-XE-0x citations (75 report/ID pairs listed in report) is checked by separate independent task W7S (shared/models/equipment_successor_check.md); not claimed here"
+ ]
+}
