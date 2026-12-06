@@ -360,12 +360,12 @@ KAJIMA-general-external,KAJIMA,general,external,planned,KAJIMA-ID,companies/KAJI
 KAJIMA-general-technology,KAJIMA,general,technology,planned,KAJIMA-ID,companies/KAJIMA/general/areas/technology.md,
 KAJIMA-general-supplement,KAJIMA,general,supplement,planned,KAJIMA-ID,companies/KAJIMA/general/areas/supplement.md,
 KAJIMA-general-report,KAJIMA,general,report,planned,KAJIMA-general-history;KAJIMA-general-market;KAJIMA-general-finance;KAJIMA-general-leaders;KAJIMA-general-governance;KAJIMA-general-business;KAJIMA-general-young;KAJIMA-general-mid;KAJIMA-general-senior;KAJIMA-general-employment;KAJIMA-general-culture;KAJIMA-general-external;KAJIMA-general-technology;KAJIMA-general-supplement;KAJIMA-general-model,reports/general/16_KAJIMA.md,
-KAJIMA-equipment-hvac_air,KAJIMA,equipment,hvac_air,planned,KAJIMA-ID,companies/KAJIMA/equipment/areas/hvac_air.md,
-KAJIMA-equipment-thermal,KAJIMA,equipment,thermal,planned,KAJIMA-ID,companies/KAJIMA/equipment/areas/thermal.md,
-KAJIMA-equipment-energy,KAJIMA,equipment,energy,planned,KAJIMA-ID,companies/KAJIMA/equipment/areas/energy.md,
-KAJIMA-equipment-wlc,KAJIMA,equipment,wlc,planned,KAJIMA-ID,companies/KAJIMA/equipment/areas/wlc.md,
-KAJIMA-equipment-connections,KAJIMA,equipment,connections,planned,KAJIMA-ID,companies/KAJIMA/equipment/areas/connections.md,
-KAJIMA-equipment-people_roles,KAJIMA,equipment,people_roles,planned,KAJIMA-ID,companies/KAJIMA/equipment/areas/people_roles.md,
+KAJIMA-equipment-hvac_air,KAJIMA,equipment,hvac_air,reviewed,KAJIMA-ID,companies/KAJIMA/equipment/areas/hvac_air.md,merged:KAJIMA-equipment-W1
+KAJIMA-equipment-thermal,KAJIMA,equipment,thermal,reviewed,KAJIMA-ID,companies/KAJIMA/equipment/areas/thermal.md,merged:KAJIMA-equipment-W1
+KAJIMA-equipment-energy,KAJIMA,equipment,energy,reviewed,KAJIMA-ID,companies/KAJIMA/equipment/areas/energy.md,merged:KAJIMA-equipment-W1
+KAJIMA-equipment-wlc,KAJIMA,equipment,wlc,reviewed,KAJIMA-ID,companies/KAJIMA/equipment/areas/wlc.md,merged:KAJIMA-equipment-W1
+KAJIMA-equipment-connections,KAJIMA,equipment,connections,reviewed,KAJIMA-ID,companies/KAJIMA/equipment/areas/connections.md,merged:KAJIMA-equipment-W1
+KAJIMA-equipment-people_roles,KAJIMA,equipment,people_roles,reviewed,KAJIMA-ID,companies/KAJIMA/equipment/areas/people_roles.md,merged:KAJIMA-equipment-W1
 KAJIMA-equipment-report,KAJIMA,equipment,report,planned,KAJIMA-equipment-hvac_air;KAJIMA-equipment-thermal;KAJIMA-equipment-energy;KAJIMA-equipment-wlc;KAJIMA-equipment-connections;KAJIMA-equipment-people_roles;KAJIMA-equipment-model,reports/equipment/16_KAJIMA.md,
 TAISEI-ID,TAISEI,identity,identity,planned,,companies/TAISEI/identity.json,
 TAISEI-general-history,TAISEI,general,history,planned,TAISEI-ID,companies/TAISEI/general/areas/history.md,
@@ -690,7 +690,7 @@ MJD-equipment-snapshot,MJD,equipment,snapshot,planned,MJD-equipment-hvac_air;MJD
 MJD-equipment-hypotheses,MJD,equipment,hypotheses,planned,MJD-equipment-snapshot,companies/MJD/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 SHIMIZU-equipment-snapshot,SHIMIZU,equipment,snapshot,reviewed,SHIMIZU-equipment-hvac_air;SHIMIZU-equipment-thermal;SHIMIZU-equipment-energy;SHIMIZU-equipment-wlc;SHIMIZU-equipment-connections;SHIMIZU-equipment-people_roles,companies/SHIMIZU/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:SHIMIZU-equipment-W1
 SHIMIZU-equipment-hypotheses,SHIMIZU,equipment,hypotheses,planned,SHIMIZU-equipment-snapshot,companies/SHIMIZU/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
-KAJIMA-equipment-snapshot,KAJIMA,equipment,snapshot,planned,KAJIMA-equipment-hvac_air;KAJIMA-equipment-thermal;KAJIMA-equipment-energy;KAJIMA-equipment-wlc;KAJIMA-equipment-connections;KAJIMA-equipment-people_roles,companies/KAJIMA/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+KAJIMA-equipment-snapshot,KAJIMA,equipment,snapshot,reviewed,KAJIMA-equipment-hvac_air;KAJIMA-equipment-thermal;KAJIMA-equipment-energy;KAJIMA-equipment-wlc;KAJIMA-equipment-connections;KAJIMA-equipment-people_roles,companies/KAJIMA/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:KAJIMA-equipment-W1
 KAJIMA-equipment-hypotheses,KAJIMA,equipment,hypotheses,planned,KAJIMA-equipment-snapshot,companies/KAJIMA/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 TAISEI-equipment-snapshot,TAISEI,equipment,snapshot,planned,TAISEI-equipment-hvac_air;TAISEI-equipment-thermal;TAISEI-equipment-energy;TAISEI-equipment-wlc;TAISEI-equipment-connections;TAISEI-equipment-people_roles,companies/TAISEI/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 TAISEI-equipment-hypotheses,TAISEI,equipment,hypotheses,planned,TAISEI-equipment-snapshot,companies/TAISEI/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
