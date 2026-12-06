@@ -1,0 +1,128 @@
+{
+ "SK": {
+  "table": [
+   {
+    "fy": 2020,
+    "scope3_kt_per_bn": 33.7,
+    "cat11_share": 0.941,
+    "cat1_kt_per_bn": 1.84
+   },
+   {
+    "fy": 2022,
+    "scope3_kt_per_bn": 21.0,
+    "cat11_share": 0.903,
+    "cat1_kt_per_bn": 1.9
+   },
+   {
+    "fy": 2023,
+    "scope3_kt_per_bn": 18.4,
+    "cat11_share": 0.878,
+    "cat1_kt_per_bn": 2.14
+   },
+   {
+    "fy": 2024,
+    "scope3_kt_per_bn": 12.2,
+    "cat11_share": 0.832,
+    "cat1_kt_per_bn": 1.97
+   },
+   {
+    "fy": 2025,
+    "scope3_kt_per_bn": 9.4,
+    "cat11_share": 0.795,
+    "cat1_kt_per_bn": 1.84
+   }
+  ],
+  "decomposition": {
+   "metric": "cat11_t",
+   "from": "2020",
+   "to": "2025",
+   "dln_total": -1.149,
+   "dln_sales": 0.293,
+   "dln_intensity": -1.441,
+   "pct_change_total": -0.683,
+   "pct_change_intensity": -0.763,
+   "share_of_intensity_drop_explainable_by_factor_drop": {
+    "10%": 0.073,
+    "20%": 0.155,
+    "30%": 0.247
+   }
+  },
+  "cv_scope3_intensity": 0.447,
+  "scope3_yoy": [
+   -0.374,
+   0.018,
+   -0.244,
+   -0.222
+  ],
+  "cat1_vs_sales_growth": {
+   "cat1": 0.342,
+   "sales": 0.34
+  }
+ },
+ "SH": {
+  "table": [
+   {
+    "fy": 2020,
+    "scope3_kt_per_bn": 32.2,
+    "cat11_share": null,
+    "cat1_kt_per_bn": null
+   },
+   {
+    "fy": 2021,
+    "scope3_kt_per_bn": 45.9,
+    "cat11_share": null,
+    "cat1_kt_per_bn": null
+   },
+   {
+    "fy": 2022,
+    "scope3_kt_per_bn": 32.2,
+    "cat11_share": null,
+    "cat1_kt_per_bn": null
+   },
+   {
+    "fy": 2023,
+    "scope3_kt_per_bn": 20.5,
+    "cat11_share": null,
+    "cat1_kt_per_bn": null
+   },
+   {
+    "fy": 2024,
+    "scope3_kt_per_bn": 18.2,
+    "cat11_share": 0.936,
+    "cat1_kt_per_bn": null
+   }
+  ],
+  "decomposition": {
+   "metric": "scope3_t",
+   "from": "2020",
+   "to": "2024",
+   "dln_total": -0.272,
+   "dln_sales": 0.298,
+   "dln_intensity": -0.571,
+   "pct_change_total": -0.238,
+   "pct_change_intensity": -0.435,
+   "share_of_intensity_drop_explainable_by_factor_drop": {
+    "10%": 0.185,
+    "20%": 0.391,
+    "30%": 0.625
+   }
+  },
+  "cv_scope3_intensity": 0.333,
+  "scope3_yoy": [
+   0.453,
+   -0.221,
+   -0.33,
+   0.004
+  ]
+ },
+ "TK": {
+  "table": [
+   {
+    "fy": 2025,
+    "scope3_kt_per_bn": 12.7,
+    "cat11_share": null,
+    "cat1_kt_per_bn": null
+   }
+  ]
+ }
+}

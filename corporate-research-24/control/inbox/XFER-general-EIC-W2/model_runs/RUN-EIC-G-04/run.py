@@ -33,3 +33,22 @@ for a, b in ((2004, 2014), (2014, 2020), (2015, 2024)):
 dec('KANDENKO 東電(総額近似)', tg, sg, 2015, 2024)
 dec('KANDENKO 東電(総額近似)', tg, sg, 2020, 2025)
 open(os.path.join(D, 'output.txt'), 'w', encoding='utf-8').write('\n'.join(out)+'\n'); print('\n'.join(out))
+
+# 転用検証（H-KANDENKO-G-01 → EXEO）：NTT比率（東＋ドコモ、毎年開示）の変化と営業利益率の変化
+def rank(v):
+    s = sorted(range(len(v)), key=lambda i: v[i]); r = [0]*len(v)
+    for k, i in enumerate(s): r[i] = k+1
+    return r
+def sp(x, y):
+    rx, ry = rank(x), rank(y); n = len(x); mx = (n+1)/2
+    num = sum((a-mx)*(b-mx) for a, b in zip(rx, ry)); den = (sum((a-mx)**2 for a in rx)*sum((b-mx)**2 for b in ry))**.5
+    return num/den
+opm = lambda y: 100*f(E[y]['op_cons'])/S(y)
+rat = lambda y: 100*ed(y)/S(y)
+yrs = list(range(2013, 2026))
+x = [rat(y)-rat(y-1) for y in yrs]; yv = [opm(y)-opm(y-1) for y in yrs]
+agree = sum(1 for a, b in zip(x, yv) if a*b < 0)
+o2 = [f"--- 転用：EXEO Δ(NTT東+ドコモ比率) vs ΔOPM FY2013-2025 n={len(x)} spearman={sp(x, yv):.3f} 符号一致(比率低下↔利益率上昇)={agree}/{len(x)}",
+      'EXEO OPM(%): ' + ' '.join(f"FY{y}:{opm(y):.2f}" for y in range(2012, 2026)),
+      f"EXEO FY2017→FY2025: NTT東+ドコモ比率 {rat(2017):.1f}→{rat(2025):.1f}%, OPM {opm(2017):.2f}→{opm(2025):.2f}%"]
+open(os.path.join(D, 'output.txt'), 'a', encoding='utf-8').write('\n'.join(o2)+'\n'); print('\n'.join(o2))

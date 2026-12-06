@@ -1,0 +1,352 @@
+{
+"TK": {
+"table": [
+{
+"fy": 2012,
+"orders": 191911.0,
+"sales": 196662.0,
+"backlog": 144381.0,
+"emp": 1859.0,
+"backlog_years": 0.734,
+"sales_per_emp_mjpy": 105.8,
+"orders_per_emp_mjpy": 103.2,
+"gpm": 0.073
+},
+{
+"fy": 2013,
+"orders": 200897.0,
+"sales": 185654.0,
+"backlog": 159624.0,
+"emp": 1850.0,
+"backlog_years": 0.86,
+"sales_per_emp_mjpy": 100.4,
+"orders_per_emp_mjpy": 108.6,
+"gpm": 0.1009
+},
+{
+"fy": 2014,
+"orders": 208658.0,
+"sales": 180473.0,
+"backlog": 187809.0,
+"emp": 1858.0,
+"backlog_years": 1.041,
+"sales_per_emp_mjpy": 97.1,
+"orders_per_emp_mjpy": 112.3,
+"gpm": 0.1091
+},
+{
+"fy": 2015,
+"orders": 214489.0,
+"sales": 199204.0,
+"backlog": 203094.0,
+"emp": 1885.0,
+"backlog_years": 1.02,
+"sales_per_emp_mjpy": 105.7,
+"orders_per_emp_mjpy": 113.8,
+"gpm": 0.1078
+},
+{
+"fy": 2016,
+"orders": 203262.0,
+"sales": 200944.0,
+"backlog": 205412.0,
+"emp": 1950.0,
+"backlog_years": 1.022,
+"sales_per_emp_mjpy": 103.0,
+"orders_per_emp_mjpy": 104.2,
+"gpm": 0.128
+},
+{
+"fy": 2017,
+"orders": 216132.0,
+"sales": 217473.0,
+"backlog": 204071.0,
+"emp": 2025.0,
+"backlog_years": 0.938,
+"sales_per_emp_mjpy": 107.4,
+"orders_per_emp_mjpy": 106.7,
+"gpm": 0.133
+},
+{
+"fy": 2018,
+"orders": 254041.0,
+"sales": 245125.0,
+"backlog": 212986.0,
+"emp": 2051.0,
+"backlog_years": 0.869,
+"sales_per_emp_mjpy": 119.5,
+"orders_per_emp_mjpy": 123.9,
+"gpm": 0.1229
+},
+{
+"fy": 2019,
+"orders": 222525.0,
+"sales": 242951.0,
+"backlog": 192562.0,
+"emp": 2064.0,
+"backlog_years": 0.793,
+"sales_per_emp_mjpy": 117.7,
+"orders_per_emp_mjpy": 107.8,
+"gpm": 0.13
+},
+{
+"fy": 2020,
+"orders": 222444.0,
+"sales": 211731.0,
+"backlog": 203275.0,
+"emp": 2116.0,
+"backlog_years": 0.96,
+"sales_per_emp_mjpy": 100.1,
+"orders_per_emp_mjpy": 105.1,
+"gpm": 0.1288
+},
+{
+"fy": 2021,
+"orders": 241916.0,
+"sales": 220621.0,
+"backlog": 222460.0,
+"emp": 2131.0,
+"backlog_years": 1.008,
+"sales_per_emp_mjpy": 103.5,
+"orders_per_emp_mjpy": 113.5,
+"gpm": 0.1409
+},
+{
+"fy": 2022,
+"orders": 264146.0,
+"sales": 244149.0,
+"backlog": 242456.0,
+"emp": 2166.0,
+"backlog_years": 0.993,
+"sales_per_emp_mjpy": 112.7,
+"orders_per_emp_mjpy": 122.0,
+"gpm": 0.1387
+},
+{
+"fy": 2023,
+"orders": 301173.0,
+"sales": 268656.0,
+"backlog": 274973.0,
+"emp": 2230.0,
+"backlog_years": 1.024,
+"sales_per_emp_mjpy": 120.5,
+"orders_per_emp_mjpy": 135.1,
+"gpm": 0.1701
+},
+{
+"fy": 2024,
+"orders": 307974.0,
+"sales": 274274.0,
+"backlog": 308673.0,
+"emp": 2365.0,
+"backlog_years": 1.125,
+"sales_per_emp_mjpy": 116.0,
+"orders_per_emp_mjpy": 130.2,
+"gpm": 0.206
+},
+{
+"fy": 2025,
+"orders": 342634.0,
+"sales": 294496.0,
+"backlog": 356811.0,
+"emp": 2469.0,
+"backlog_years": 1.212,
+"sales_per_emp_mjpy": 119.3,
+"orders_per_emp_mjpy": 138.8,
+"gpm": 0.252
+}
+],
+"falsifier_windows": [
+{
+"window": "FY2012->FY2014",
+"orders_growth": 0.087,
+"sales_growth": -0.082,
+"gp_growth": 0.371,
+"emp_growth": -0.001,
+"sales_per_emp_growth": -0.082
+},
+{
+"window": "FY2013->FY2015",
+"orders_growth": 0.068,
+"sales_growth": 0.073,
+"gp_growth": 0.146,
+"emp_growth": 0.019,
+"sales_per_emp_growth": 0.053
+},
+{
+"window": "FY2019->FY2021",
+"orders_growth": 0.087,
+"sales_growth": -0.092,
+"gp_growth": -0.016,
+"emp_growth": 0.032,
+"sales_per_emp_growth": -0.121
+},
+{
+"window": "FY2020->FY2022",
+"orders_growth": 0.187,
+"sales_growth": 0.153,
+"gp_growth": 0.242,
+"emp_growth": 0.024,
+"sales_per_emp_growth": 0.126
+}
+],
+"max_1yr_sales_per_emp_jump": {
+"fy": 2018,
+"sales_per_emp_growth": 0.113,
+"emp_growth": 0.013
+}
+},
+"SK": {
+"table": [
+{
+"fy": 2012,
+"orders": 152276.0,
+"sales": 138158.0,
+"backlog": 104875.0,
+"emp": 1918.0,
+"backlog_years": 0.759,
+"sales_per_emp_mjpy": 72.0,
+"orders_per_emp_mjpy": 79.4,
+"gpm": 0.1
+},
+{
+"fy": 2013,
+"orders": 152628.0,
+"sales": 154930.0,
+"backlog": 101495.0,
+"emp": 1908.0,
+"backlog_years": 0.655,
+"sales_per_emp_mjpy": 81.2,
+"orders_per_emp_mjpy": 80.0,
+"gpm": 0.0972
+},
+{
+"fy": 2014,
+"orders": 159197.0,
+"sales": 162721.0,
+"backlog": 96685.0,
+"emp": 1908.0,
+"backlog_years": 0.594,
+"sales_per_emp_mjpy": 85.3,
+"orders_per_emp_mjpy": 83.4,
+"gpm": 0.0897
+},
+{
+"fy": 2015,
+"orders": 162122.0,
+"sales": 160845.0,
+"backlog": 96429.0,
+"emp": 1926.0,
+"backlog_years": 0.6,
+"sales_per_emp_mjpy": 83.5,
+"orders_per_emp_mjpy": 84.2,
+"gpm": 0.12
+},
+{
+"fy": 2016,
+"orders": 158772.0,
+"sales": 149053.0,
+"backlog": 104555.0,
+"emp": 1933.0,
+"backlog_years": 0.701,
+"sales_per_emp_mjpy": 77.1,
+"orders_per_emp_mjpy": 82.1,
+"gpm": 0.1248
+},
+{
+"fy": 2017,
+"orders": 174724.0,
+"sales": 149828.0,
+"backlog": 127695.0,
+"emp": 1969.0,
+"backlog_years": 0.852,
+"sales_per_emp_mjpy": 76.1,
+"orders_per_emp_mjpy": 88.7,
+"gpm": 0.1352
+},
+{
+"fy": 2018,
+"orders": 199329.0,
+"sales": 190256.0,
+"backlog": 134842.0,
+"emp": 1967.0,
+"backlog_years": 0.709,
+"sales_per_emp_mjpy": 96.7,
+"orders_per_emp_mjpy": 101.3,
+"gpm": 0.1408
+},
+{
+"fy": 2019,
+"orders": 171546.0,
+"sales": 183881.0,
+"backlog": 120297.0,
+"emp": 1992.0,
+"backlog_years": 0.654,
+"sales_per_emp_mjpy": 92.3,
+"orders_per_emp_mjpy": 86.1,
+"gpm": 0.1479
+},
+{
+"fy": 2020,
+"orders": 175555.0,
+"sales": 166503.0,
+"backlog": 126973.0,
+"emp": 2048.0,
+"backlog_years": 0.763,
+"sales_per_emp_mjpy": 81.3,
+"orders_per_emp_mjpy": 85.7,
+"gpm": 0.1421
+},
+{
+"fy": 2021,
+"orders": 177179.0,
+"sales": 171134.0,
+"backlog": 130607.0,
+"emp": 2096.0,
+"backlog_years": 0.763,
+"sales_per_emp_mjpy": 81.6,
+"orders_per_emp_mjpy": 84.5,
+"gpm": 0.1493
+},
+{
+"fy": 2022,
+"orders": 209263.0,
+"sales": 166644.0,
+"backlog": 170754.0,
+"emp": 2073.0,
+"backlog_years": 1.025,
+"sales_per_emp_mjpy": 80.4,
+"orders_per_emp_mjpy": 100.9,
+"gpm": 0.1336
+},
+{
+"fy": 2023,
+"orders": 203583.0,
+"sales": 194604.0,
+"backlog": 177253.0,
+"emp": 2100.0,
+"backlog_years": 0.911,
+"sales_per_emp_mjpy": 92.7,
+"orders_per_emp_mjpy": 96.9,
+"gpm": 0.147
+},
+{
+"fy": 2024,
+"orders": 236768.0,
+"sales": 222211.0,
+"backlog": 189271.0,
+"emp": 2102.0,
+"backlog_years": 0.852,
+"sales_per_emp_mjpy": 105.7,
+"orders_per_emp_mjpy": 112.6,
+"gpm": 0.184
+},
+{
+"fy": 2025,
+"orders": 263512.0,
+"sales": 220235.0,
+"backlog": 229956.0,
+"emp": 2128.0,
+"backlog_years": 1.044,
+"sales_per_emp_mjpy": 103.5,
+"orders_per_emp_mjpy":
