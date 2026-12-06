@@ -1,0 +1,111 @@
+{
+ "company_id": "KANEMATSU",
+ "role": "proposal",
+ "legal_name": "兼松株式会社",
+ "legal_name_en": "KANEMATSU CORPORATION",
+ "corporate_number": null,
+ "securities_code": "8020",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場"
+ ],
+ "established": "1918-03-18（株式会社兼松商店設立。前身は1889-08-15創業の豪州貿易兼松房治郎商店）",
+ "headquarters": "登記上の本店：神戸市中央区伊藤町119番地、本社：東京都千代田区丸の内（2022年11月移転）",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+   "share": "17.20%",
+   "as_of": "2025-03-31"
+  },
+  {
+   "name": "株式会社日本カストディ銀行（信託口）",
+   "share": null,
+   "as_of": "2025-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "豪州貿易兼松房治郎商店",
+   "period": "1889-1918",
+   "relation": "個人商店としての前身"
+  },
+  {
+   "name": "株式会社兼松商店",
+   "period": "1918-1943",
+   "relation": "法人設立時の商号"
+  },
+  {
+   "name": "江商株式会社",
+   "period": "1891-1967",
+   "relation": "1967年に合併し兼松江商株式会社（1990年に兼松株式会社へ改称）"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1918-1967",
+   "entity": "兼松商店／兼松株式会社",
+   "relation": "self",
+   "scope_note": "単体中心（連結開示期以前）",
+   "source_ids": [
+    "S-KANEMATSU-G-001",
+    "S-KANEMATSU-G-005"
+   ]
+  },
+  {
+   "period": "1967-1999",
+   "entity": "兼松江商（1990年以降兼松）",
+   "relation": "merger",
+   "scope_note": "江商との合併。繊維・非繊維を含む総合商社型",
+   "source_ids": [
+    "S-KANEMATSU-G-001"
+   ]
+  },
+  {
+   "period": "1999-2002",
+   "entity": "兼松",
+   "relation": "self",
+   "scope_note": "構造改革で専門商社化、本社人員を約6割削減（二次資料）",
+   "source_ids": [
+    "S-KANEMATSU-G-001",
+    "S-KANEMATSU-G-006"
+   ]
+  },
+  {
+   "period": "2003-2014",
+   "entity": "兼松",
+   "relation": "self",
+   "scope_note": "J-GAAP連結。売上高は総額基準",
+   "source_ids": [
+    "S-KANEMATSU-G-003"
+   ]
+  },
+  {
+   "period": "2014-現在",
+   "entity": "兼松",
+   "relation": "self",
+   "scope_note": "IFRS連結。収益は純額寄りでJ-GAAP売上高と非連続。FY2024末に連結子会社109社・持分法26社",
+   "source_ids": [
+    "S-KANEMATSU-G-001",
+    "S-KANEMATSU-G-004"
+   ]
+  },
+  {
+   "period": "2025-04以降",
+   "entity": "兼松（兼松トレーディング除外）",
+   "relation": "self",
+   "scope_note": "鉄鋼貿易子会社を阪和興業へ全株譲渡し連結から外れる",
+   "source_ids": [
+    "S-KANEMATSU-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "法人番号は本タスクで未確認（null）。FY2014以降はIFRS連結、それ以前はJ-GAAP。2023年に兼松エレクトロニクスと兼松サステックを完全子会社化しており、従業員・収益の増加にM&A・連結範囲変更の寄与が含まれうる。2026-01-01に1対2の株式分割。",
+ "source_ids": [
+  "S-KANEMATSU-G-001",
+  "S-KANEMATSU-G-002",
+  "S-KANEMATSU-G-003",
+  "S-KANEMATSU-G-004",
+  "S-KANEMATSU-G-005",
+  "S-KANEMATSU-G-006"
+ ]
+}

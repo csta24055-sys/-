@@ -1,0 +1,31 @@
+{
+ "task_id": "TAISEI-equipment-W1",
+ "namespace": "TAISEI-E",
+ "extra_namespaces": [],
+ "company_id": "TAISEI",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "TAISEI-equipment-hvac_air",
+  "TAISEI-equipment-thermal",
+  "TAISEI-equipment-energy",
+  "TAISEI-equipment-wlc",
+  "TAISEI-equipment-connections",
+  "TAISEI-equipment-people_roles",
+  "TAISEI-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "大成建設公式サイト・技術センター所報・J-STAGE論文・特許・SHASE賞資料は未取得(検索で到達できず)",
+  "T-ZCB 2022年発表ページはURLのみ把握し未取得",
+  "採用ページ・社員紹介(設備設計職)は未取得、設備職の若手・中堅・ベテランの公開例は欠測",
+  "証券コード・法人番号は読取資料で確認できず(null)",
+  "有報は節単位読了で全文査読ではない(第165/162/160/155期は研究開発費等の数値のみ)",
+  "電気集塵・IAQ・地域冷暖房・LCCに関する資料は未発見",
+  "ZEB実証棟の実測成果は未取得"
+ ]
+}
