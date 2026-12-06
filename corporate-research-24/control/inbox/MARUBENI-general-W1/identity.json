@@ -1,0 +1,88 @@
+{
+ "company_id": "MARUBENI",
+ "role": "proposal",
+ "legal_name": "丸紅株式会社",
+ "legal_name_en": "Marubeni Corporation",
+ "corporate_number": null,
+ "securities_code": "8002",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場"
+ ],
+ "established": "1949-12-01（前身1858年創業）",
+ "headquarters": "東京都千代田区（有報の記載。FY2014時点は東京都千代田区大手町）",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行（信託口）",
+   "share": "14.56%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "ステート ストリート バンク アンド トラスト カンパニー505104",
+   "share": "9.83%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "日本カストディ銀行（信託口）",
+   "share": "6.35%",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "大建産業（株丸紅商店・三興を経る）",
+   "period": "〜1949",
+   "relation": "前身。戦後の過度経済力集中排除法の適用を受け商事部門を第二会社として分離"
+  },
+  {
+   "name": "高島屋飯田",
+   "period": "〜1955",
+   "relation": "1955年合併"
+  },
+  {
+   "name": "東通",
+   "period": "〜1966",
+   "relation": "1966年合併"
+  },
+  {
+   "name": "南洋物産",
+   "period": "〜1973",
+   "relation": "1973年合併"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "FY2014〜FY2025",
+   "entity": "丸紅株式会社連結",
+   "relation": "self",
+   "scope_note": "IFRS連結。連結子会社324社・関連会社等153社（FY2025）",
+   "source_ids": [
+    "S-MARUBENI-G-001",
+    "S-MARUBENI-G-002"
+   ]
+  },
+  {
+   "period": "2001-10〜",
+   "entity": "伊藤忠丸紅鉄鋼",
+   "relation": "subsidiary",
+   "scope_note": "伊藤忠商事と共同設立、議決権50.00%、関連会社等欄に記載。連結／持分法の区分は要確認",
+   "source_ids": [
+    "S-MARUBENI-G-001"
+   ]
+  },
+  {
+   "period": "FY2025",
+   "entity": "丸紅新電力・三峰川電力・丸紅洋上風力開発・SmartestEnergy",
+   "relation": "subsidiary",
+   "scope_note": "電力事業の主要関係会社（有報の記載による）",
+   "source_ids": [
+    "S-MARUBENI-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "本層は連結（IFRS）を主とし、人事は提出会社（単体）を区別する。法人番号は取得できず未記入。FY2025よりセグメント再編のため過年度と非連続。",
+ "source_ids": [
+  "S-MARUBENI-G-001",
+  "S-MARUBENI-G-002"
+ ]
+}

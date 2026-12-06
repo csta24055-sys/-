@@ -1,0 +1,28 @@
+{
+ "task_id": "MARUBENI-equipment-W1",
+ "namespace": "MARUBENI-E",
+ "extra_namespaces": [],
+ "company_id": "MARUBENI",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "MARUBENI-equipment-hvac_air",
+  "MARUBENI-equipment-thermal",
+  "MARUBENI-equipment-energy",
+  "MARUBENI-equipment-wlc",
+  "MARUBENI-equipment-connections",
+  "MARUBENI-equipment-people_roles",
+  "MARUBENI-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "EDINET閲覧UIは未使用。統合報告書2025は一部のみ抽出で精読せず",
+  "証券コード・法人番号は資料上未確認",
+  "サウジJV・DC・国内電力の技術仕様、国内熱供給出資、建材WLC、職種別採用・社員紹介は未取得",
+  "環境データ☆付値の意味未確認"
+ ]
+}
