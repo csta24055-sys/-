@@ -1,4 +1,15 @@
-# RUN-ALL-GF-02 資本の低下局面の全列挙・比の判別力・関電FY2024・三機の連続年（RUN-ALL-G-04 [A][C]の訂正版）
+# RUN-ALL-GF3-01 資本の低下局面の全列挙（RUN-ALL-GF-02の再実行：住友商事FY2005・FY2006の総資産を入力に追加）
+- タスク：ALL-general-W7FIX3（opus/high）、2026-12-06。対応する監査指摘：AUD-FIN-GEN-02（最終監査 FINAL-general-W7）。元のラン RUN-ALL-GF-02（ALL-general-W7FIX）を複製し、方法・閾値・乱数種は変えていない。
+- 変更点（入力のみ）：
+  - `extract.py`：同義語表に `total_assets_usgaap`→total_assets を追加した。正本台帳でこの名前の指標は住友商事FY2006の総資産 M-SUMITOMO_CORP-GR-035（8,430,477百万円、米国会計基準、S-SUMITOMO_CORP-G2-002 p.1）の1件だけで、旧版の抽出はこれを取りこぼしていた。
+  - `input/asset_obs.csv`：住友商事FY2005の総資産6,711,900百万円を追加した。正本台帳に指標の記録はなく、主張C-SUMITOMO_CORP-GR-003（事実、S-SUMITOMO_CORP-G2-002 p.1）の「6兆7,119億円」を百万円に直した値（億円単位の丸め）。
+  - `input/capital_events.csv`：住友商事FY2006の分母膨張（asset_expansion、C-SUMITOMO_CORP-GR-003・M-SUMITOMO_CORP-GR-035）を加えた。この型は資本事象（external_capital・equity_instrument・policy_buyback）に数えないため、比の集計には影響しない。
+- 再現手順：`python3 extract.py` → `python3 run.py > output.txt`（正本台帳から入力を再生成。本スナップショットは2026-12-06の正本から生成し、1,944行）。
+- 結果（RUN-ALL-GF-02との差）：出力の差は住友商事FY2005→FY2006局面だけである。この局面の ta_growth は [] から [(2006, +25.6%)] に、expansion は [] から [2006] に変わった。分母膨張を含む局面は6件から7件になった。そのうち回復したのは伊藤忠FY2017・鹿島FY2023・住友商事FY2005の3件（比1.84・1.18・0.82）、観測終端で未回復または未観測なのは4件で変わらない。資本事象のない回復7件、比0.55〜1.95、帰無シミュレーション [N]（71〜93%、f^7=0.09〜0.58）、未回復・未観測6件、[P3][C][T] は変わらない。
+- 限界：FY2005の総資産は億円単位の丸め値（成長率への影響は±0.002pt未満）。米国会計基準の期間で、IFRS期間の比率と直接比較しない。そのほかはRUN-ALL-GF-02と同じ（帰無モデルは独立正規の年変化、回復の判定は観測年に依存、鹿島・大成の増加率は純資産で自己資本を近似）。
+
+## 元のラン（RUN-ALL-GF-02）のREADME
+### RUN-ALL-GF-02 資本の低下局面の全列挙・比の判別力・関電FY2024・三機の連続年（RUN-ALL-G-04 [A][C]の訂正版）
 - タスク：ALL-general-W7FIX（opus/xhigh）、2026-12-06。対応する監査指摘：AUD-ALL-GEN-01・03・08・13・15・16。
 - 再現手順：`python3 extract.py [--extra control/inbox/ALL-general-W7FIX/metrics.jsonl]`（RUN-ALL-GF-01と同じ規則で input/metrics_snapshot.csv を再生成）→ `python3 run.py > output.txt`
 - 入力：
