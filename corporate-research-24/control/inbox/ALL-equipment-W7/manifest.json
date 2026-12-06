@@ -1,0 +1,41 @@
+{
+ "task_id": "ALL-equipment-W7",
+ "namespace": "ALL-E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "integrator",
+ "model_requested": "opus/xhigh",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/equipment/25_ALL.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-ALL-E-01",
+   "dest": "evidence/model_runs/RUN-ALL-E-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-ALL-E-02",
+   "dest": "evidence/model_runs/RUN-ALL-E-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-ALL-E-03",
+   "dest": "evidence/model_runs/RUN-ALL-E-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-ALL-E-04",
+   "dest": "evidence/model_runs/RUN-ALL-E-04",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}
