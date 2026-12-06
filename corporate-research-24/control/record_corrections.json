@@ -1,9 +1,83 @@
 [
- {"ids": ["M-SANKI-G-051", "M-SANKI-G-052", "M-SANKI-G-053", "M-SANKI-G-054"], "problem": "セグメント利益の基準を営業利益としているが、有報（S-SANKI-G-001 p.119-120 注3）では経常利益に調整されている", "correct_ids": ["C-SANKI-GR-001"], "found_by": "SANKI-general-W5"},
- {"ids": ["C-SANKI-G-027"], "problem": "分割後EPS 148.99円は単体EPS。連結EPSは153.51円", "correct_ids": ["C-SANKI-GR-009"], "found_by": "SANKI-general-W5"},
- {"ids": ["C-MEC-G-018"], "problem": "社長就任年が誤り（正しくは2011年）", "correct_ids": ["C-RED-G-006"], "found_by": "XFER-general-RED-W2"},
- {"ids": ["M-SUMITOMO_CORP-E-013"], "problem": "38Mtは Scope3 全体ではなくカテゴリ13+15の目標基準値", "correct_ids": ["C-TRG-E-017"], "found_by": "XFER-equipment-TRG-W2"},
- {"ids": ["C-KANDENKO-G-015"], "problem": "東電向け売上比率低下の解釈：FY2021以降の収益認識基準（東電PG支給材の純額表示）による会計要因約5.2ptを含む", "correct_ids": ["C-KANDENKO-GR-006"], "found_by": "XFER-general-EIC-W2 / KANDENKO-general-W5"},
- {"ids": ["M-CHUBU-G-038"], "problem": "配当性向61.1%は提出会社（単体）の値で、scope『連結』は誤り（連結配当性向23.2%）", "correct_ids": [], "found_by": "AUDIT-general-B1-W7 (AUD-GEN-CHUBU-01)"},
- {"ids": ["companies/ITOCHU/identity.json"], "problem": "伊藤忠丸紅鉄鋼を子会社としていたが、有報では持分法適用関連会社／ジョイント・ベンチャー（identity_corrections.json で訂正済み）", "correct_ids": ["C-ITOCHU-G2-012"], "found_by": "ITOCHU-general-W5"}
+ {
+  "ids": [
+   "M-SANKI-G-051",
+   "M-SANKI-G-052",
+   "M-SANKI-G-053",
+   "M-SANKI-G-054"
+  ],
+  "problem": "セグメント利益の基準を営業利益としているが、有報（S-SANKI-G-001 p.119-120 注3）では経常利益に調整されている",
+  "correct_ids": [
+   "C-SANKI-GR-001"
+  ],
+  "found_by": "SANKI-general-W5"
+ },
+ {
+  "ids": [
+   "C-SANKI-G-027"
+  ],
+  "problem": "分割後EPS 148.99円は単体EPS。連結EPSは153.51円",
+  "correct_ids": [
+   "C-SANKI-GR-009"
+  ],
+  "found_by": "SANKI-general-W5"
+ },
+ {
+  "ids": [
+   "C-MEC-G-018"
+  ],
+  "problem": "社長就任年が誤り（正しくは2011年）",
+  "correct_ids": [
+   "C-RED-G-006"
+  ],
+  "found_by": "XFER-general-RED-W2"
+ },
+ {
+  "ids": [
+   "M-SUMITOMO_CORP-E-013"
+  ],
+  "problem": "38Mtは Scope3 全体ではなくカテゴリ13+15の目標基準値",
+  "correct_ids": [
+   "C-TRG-E-017"
+  ],
+  "found_by": "XFER-equipment-TRG-W2"
+ },
+ {
+  "ids": [
+   "C-KANDENKO-G-015"
+  ],
+  "problem": "東電向け売上比率低下の解釈：FY2021以降の収益認識基準（東電PG支給材の純額表示）による会計要因約5.2ptを含む",
+  "correct_ids": [
+   "C-KANDENKO-GR-006"
+  ],
+  "found_by": "XFER-general-EIC-W2 / KANDENKO-general-W5"
+ },
+ {
+  "ids": [
+   "M-CHUBU-G-038"
+  ],
+  "problem": "配当性向61.1%は提出会社（単体）の値で、scope『連結』は誤り（連結配当性向23.2%）",
+  "correct_ids": [],
+  "found_by": "AUDIT-general-B1-W7 (AUD-GEN-CHUBU-01)"
+ },
+ {
+  "ids": [
+   "companies/ITOCHU/identity.json"
+  ],
+  "problem": "伊藤忠丸紅鉄鋼を子会社としていたが、有報では持分法適用関連会社／ジョイント・ベンチャー（identity_corrections.json で訂正済み）",
+  "correct_ids": [
+   "C-ITOCHU-G2-012"
+  ],
+  "found_by": "ITOCHU-general-W5"
+ },
+ {
+  "ids": [
+   "C-TAKENAKA-G2-018"
+  ],
+  "problem": "事業等のリスク項目数を12としているが原典は14項目",
+  "correct_ids": [
+   "C-TAKENAKA-GR-009"
+  ],
+  "found_by": "TAKENAKA-general-W5"
+ }
 ]
