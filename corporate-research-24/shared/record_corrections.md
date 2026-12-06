@@ -58,3 +58,4 @@
 | V-ALL-GF-005 | 予測2の成立を「3局面中1つ」としたが、正しくは5年中2年（FY2023・FY2024）。判定mixedは不変（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | V-ALL-GF2-001 | ALL-general-W7FIX2 |
 | C-ALL-GF-007 | 三機の女性管理職比率M-SANKI-G-077を年度の規則で落としていた。女性管理職比率×本体人員シェアは−0.71（n=20）、HVC中央値2.9（2社）（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-003 | ALL-general-W7FIX2 |
 | C-ALL-GF-008 | 「支持指数の変化は最大約0.13」は出力で裏付けがない（最大約0.10）。訂正記録の二重計上を防ぐ規則をRUN-ALL-GF2-03に実装（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-002 | ALL-general-W7FIX2 |
+| C-ALL-GF-001 | 住友商事FY2005→FY2006局面を「分母膨張なし」とした。これはRUN-ALL-GF-02の入力に住友商事FY2005・FY2006の総資産がなかったための欠測で、欠測を「なし」として表示していた（最終独立監査 AUD-FIN-GEN-02）。訂正後は分母膨張の局面7件・回復3件。統括注記（AUD-GEN-ALL-RSF-01）：訂正記録の「翌FY2007の回復の約91%が総資産の縮小」の典拠は C-SUMITOMO_CORP-GR-010（推論）であり、C-SUMITOMO_CORP-GR-003・M-SUMITOMO_CORP-GR-035 には91%の記載はない。 | C-ALL-GF3-001 | FINAL-general-W7 (fixed by ALL-general-W7FIX3, RUN-ALL-GF3-01; confirmed by AUDIT-general-RSF-W7) |

@@ -566,11 +566,11 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-equipment-B1-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_MISI.md`
-- 指摘件数（重大度×状態）：major resolved 1、minor resolved 6
+- 指摘件数（重大度×状態）：major resolved 1、minor open 1・resolved 6
 - 修正：MISI-equipment-W7FIX／修正記録 `audit/findings/equipment_MISI_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R2-W7／判定 **pass**／記録 `audit/reviews/equipment_MISI_recheck.md`
-- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
-- 未解決の指摘：なし
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘 1 件
+- 未解決の指摘（1件）：AUD-FIN-ALL-03（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRS-E-007（revalidated）、K-TRS-E-008（revalidated）、K-TRS-E-009（revalidated）、K-XE-008（revalidated）、K-XE-009（revalidated）、K-KANEMATSU-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-KANEMATSU-ER-001：V-KRV-E-003 inconclusive（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 

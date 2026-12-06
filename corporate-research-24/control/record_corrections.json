@@ -565,5 +565,15 @@
    "C-ALL-GF2-002"
   ],
   "found_by": "ALL-general-W7FIX2"
+ },
+ {
+  "ids": [
+   "C-ALL-GF-001"
+  ],
+  "problem": "住友商事FY2005→FY2006局面を「分母膨張なし」とした。これはRUN-ALL-GF-02の入力に住友商事FY2005・FY2006の総資産がなかったための欠測で、欠測を「なし」として表示していた（最終独立監査 AUD-FIN-GEN-02）。訂正後は分母膨張の局面7件・回復3件。統括注記（AUD-GEN-ALL-RSF-01）：訂正記録の「翌FY2007の回復の約91%が総資産の縮小」の典拠は C-SUMITOMO_CORP-GR-010（推論）であり、C-SUMITOMO_CORP-GR-003・M-SUMITOMO_CORP-GR-035 には91%の記載はない。",
+  "correct_ids": [
+   "C-ALL-GF3-001"
+  ],
+  "found_by": "FINAL-general-W7 (fixed by ALL-general-W7FIX3, RUN-ALL-GF3-01; confirmed by AUDIT-general-RSF-W7)"
  }
 ]
