@@ -1,0 +1,29 @@
+{
+ "task_id": "KANEMATSU-equipment-W1",
+ "namespace": "KANEMATSU-E",
+ "extra_namespaces": [],
+ "company_id": "KANEMATSU",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "KANEMATSU-equipment-hvac_air",
+  "KANEMATSU-equipment-thermal",
+  "KANEMATSU-equipment-energy",
+  "KANEMATSU-equipment-wlc",
+  "KANEMATSU-equipment-connections",
+  "KANEMATSU-equipment-people_roles",
+  "KANEMATSU-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "kanematsu-sustech.com 接続不能",
+  "サステナビリティ/ESG個別資料・統合報告書・1999年前後の有報・社史は未取得",
+  "特許・J-STAGE・採用ページ未探索",
+  "法人番号・証券コードは有報本文で未確認",
+  "兼松エンジニアリングとの資本関係未確認"
+ ]
+}

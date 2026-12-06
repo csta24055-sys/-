@@ -1,0 +1,36 @@
+{
+ "task_id": "CHUBU-general-W1",
+ "namespace": "CHUBU-G",
+ "extra_namespaces": [],
+ "company_id": "CHUBU",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "CHUBU-general-history",
+  "CHUBU-general-market",
+  "CHUBU-general-finance",
+  "CHUBU-general-leaders",
+  "CHUBU-general-governance",
+  "CHUBU-general-business",
+  "CHUBU-general-young",
+  "CHUBU-general-mid",
+  "CHUBU-general-senior",
+  "CHUBU-general-employment",
+  "CHUBU-general-culture",
+  "CHUBU-general-external",
+  "CHUBU-general-technology",
+  "CHUBU-general-supplement",
+  "CHUBU-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "www.chuden.co.jp は既知の接続不可のため公式サイト(採用ページ・社史・統合報告書・中計)未取得",
+  "公正取引委員会 jftc.go.jp はAccess Denied(S-CHUBU-G-008)、同文資料をcao.go.jp経由で取得",
+  "FY2005前後の有報・社史書誌・歴代社長情報・調査委員会報告書・採用/離職データ・独立報道/学術論文は未取得",
+  "FY2023→FY2024の連結従業員約5,800人減少の理由は未確認"
+ ]
+}
