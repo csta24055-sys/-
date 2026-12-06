@@ -1,0 +1,25 @@
+{
+ "task_id": "XFER-general-W7K",
+ "namespace": "KRV-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cross_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/k_revalidation.md",
+   "dest": "shared/models/general_k_revalidation.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "FY2026通期決算（2027年4〜5月）が未到来のため、H-VAL-G-06・H-TEPCO-GR-01の通期判定は保留（V-KRV-G-001、V-KRV-G-005）",
+  "中部の調査報告書本体・料金算定誤りの原因報告・業務改善命令書は未読（chuden.co.jp・meti.go.jpは取得禁止の指定）（V-KRV-G-003）",
+  "K台帳の状態更新（returned→revalidated）は統括の作業として残す"
+ ]
+}
