@@ -216,6 +216,15 @@ def inspect(mode='scaffold'):
             errors.append(f'bad counterexample status {r["id"]}')
         if mode == 'final' and r['status'] == 'open':
             errors.append(f'counterexample not returned to origin {r["id"]}')
+        if r['status'] in ('revalidated', 'resolved'):
+            # independence (plan §5g/§5i, AUD-FIN-GEN-01): a revalidated K needs a V record from a task other than the
+            # raiser, outside the raiser's integration lineage (ALL-<layer>-W7 -> ALL-<layer>-W7FIX*)
+            kp = str(r.get('provenance_task') or '')
+            indep = [v for v in data['validations'] if r['id'] in (v.get('counterexample_ids') or [])
+                     and str(v.get('provenance_task') or '') != kp
+                     and not (kp.startswith('ALL-') and str(v.get('provenance_task') or '').startswith(kp))]
+            if not indep:
+                errors.append(f'counterexample {r["status"]} without an independent V record {r["id"]}')
 
     # frozen snapshots must be immutable
     fl = ROOT / 'control/freeze_log.csv'

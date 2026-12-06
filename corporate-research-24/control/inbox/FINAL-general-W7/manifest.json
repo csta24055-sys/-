@@ -1,0 +1,21 @@
+{
+ "task_id": "FINAL-general-W7",
+ "namespace": "FING",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "auditor",
+ "model_requested": "opus/xhigh",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/final_general.md",
+   "dest": "audit/reviews/final_general.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}
