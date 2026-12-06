@@ -313,3 +313,88 @@
   - AUD-GEN-TOYOTA_TSUSHO-02（minor）：「唯一の連結赤字」を観測範囲（FY2010〜FY2025）に限定した。
   - AUD-GEN-TOYOTA_TSUSHO-03（minor）：「4期連続」を「3期連続（4時点）」に改めた。
   - 本修正版は再検証待ちである。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 169 件、解決された資料 26 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TOYOTA_TSUSHO-G-001 | 豊田通商 有価証券報告書 第105期 | 豊田通商株式会社 (EDINET) | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD8J.pdf | partial | S-TOYOTA_TSUSHO-E-001 |
+| S-TOYOTA_TSUSHO-G-006 | 豊田通商 有価証券報告書 第94期 | 豊田通商株式会社 (EDINET) | 2015-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1004ZK6.pdf | partial |  |
+| S-TOYOTA_TSUSHO-G-005 | 豊田通商 有価証券報告書 第99期 | 豊田通商株式会社 (EDINET) | 2020-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IVAP.pdf | partial |  |
+| S-TOYOTA_TSUSHO-G-002 | 豊田通商 有価証券報告書 第104期 | 豊田通商株式会社 (EDINET) | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZM9.pdf | partial |  |
+| S-TOYOTA_TSUSHO-G-003 | 豊田通商 有価証券報告書 第103期 | 豊田通商株式会社 (EDINET) | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TO14.pdf | partial |  |
+| S-TOYOTA_TSUSHO-G-004 | 豊田通商 有価証券報告書 第102期 | 豊田通商株式会社 (EDINET) | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R1J4.pdf | partial |  |
+| S-TOYOTA_TSUSHO-GR-001 | 豊田通商 平成29年3月期 決算短信〔IFRS〕（連結）（2017年6月23日、前連結会計年度＝2016年3月期のIFRS組替値を含む） | 豊田通商株式会社 | 2017-06-23 | https://www.toyota-tsusho.com/ir/earnings-presentations/upload_files/Kessan%20Tanshi%20IFRS0623.pdf | partial |  |
+| S-TOYOTA_TSUSHO-GR-002 | 豊田通商 2017年3月期連結決算概要（国際会計基準）（2017年6月23日） | 豊田通商株式会社 | 2017-06-23 | https://www.toyota-tsusho.com/ir/earnings-presentations/upload_files/Kessan%20Gaiyo%20IFRS.pdf | full |  |
+| S-TOYOTA_TSUSHO-GR-003 | MONOist「2025年度通期でもスズキがホンダを抜いて2位に、明暗分かれた日系自動車生産」2/5ページ（自動車メーカー生産動向） | アイティメディア MONOist（報道） | 2026-05-21 | https://monoist.itmedia.co.jp/mn/articles/2605/21/news020_2.html | partial |  |
+| S-TOYOTA_TSUSHO-G-008 | 第217回国会 衆議院 外務委員会 2025-04-02 岩屋毅外務大臣答弁（ナミベ港） | 国立国会図書館 国会会議録検索システム | 2025-04-02 | https://kokkai.ndl.go.jp/txt/121703968X00520250402/123 | partial |  |
+| S-TRG-G-010 | MONOist「2024年度の新車生産はスズキのみ増加、グローバル生産体制に転機 自動車メーカー生産動向」2/5ページ | アイティメディア MONOist（報道） | 2025-05-29 | https://monoist.itmedia.co.jp/mn/articles/2505/29/news071_2.html | partial |  |
+| S-CORE-008 | Yahoo Finance chart API 月次株価 8015.T (Toyota Tsusho Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8015.T?range=max&interval=1mo&events=div,split | full |  |
+| S-TOYOTA_TSUSHO-G-007 | 豊田通商(株)の新卒採用・会社概要（マイナビ2027） | 株式会社マイナビ | 2026-02-12 | https://job.mynavi.jp/27/pc/search/corp39235/outline.html | partial |  |
+| S-TOYOTA_TSUSHO-G-012 | トーメンとの統合（合併）に関する二次整理ページ（the-shashi.com） | the-shashi.com（個人運営と思われる二次集約） |  | https://the-shashi.com/tse/8015/decisions/tomen-merger-2006/ | metadata_only | S-TOYOTA_TSUSHO-E-009 |
+| S-TRG-G-001 | 丸紅株式会社 有価証券報告書 第97期（2020年4月1日〜2021年3月31日） | 丸紅株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LO78.pdf | partial |  |
+| S-TRG-G-002 | 住友商事株式会社 有価証券報告書 第153期（2020年4月1日〜2021年3月31日） | 住友商事株式会社（EDINET提出） | 2021-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJW1.pdf | partial |  |
+| S-TRG-G-003 | 双日株式会社 有価証券報告書 第18期（2020年4月1日〜2021年3月31日） | 双日株式会社（EDINET提出） | 2021-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJNH.pdf | partial | S-SOJITZ-E-004 |
+| S-SUMITOMO_CORP-G-002 | 住友商事株式会社 有価証券報告書 第151期（2018年4月〜2019年3月） | 関東財務局提出（EDINET） | 2019-06-21 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G2LA.pdf | partial |  |
+| S-CORE-010 | Yahoo Finance chart API 月次株価 8001.T (ITOCHU Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8001.T?range=max&interval=1mo&events=div,split | full |  |
+| S-CORE-005 | Yahoo Finance chart API 月次株価 2768.T (Sojitz Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/2768.T?range=max&interval=1mo&events=div,split | full |  |
+| S-CORE-006 | Yahoo Finance chart API 月次株価 8002.T (Marubeni Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8002.T?range=max&interval=1mo&events=div,split | full |  |
+| S-CORE-009 | Yahoo Finance chart API 月次株価 8053.T (Sumitomo Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8053.T?range=max&interval=1mo&events=div,split | full |  |
+| S-TOYOTA_TSUSHO-G-009 | 衆議院 経済産業委員会 2023-05-12 政府参考人答弁（リチウム） | 国立国会図書館 国会会議録検索システム | 2023-05-12 | https://kokkai.ndl.go.jp/txt/121104080X01420230512/136 | partial |  |
+| S-TOYOTA_TSUSHO-G-010 | 衆議院 国土交通委員会 2017-06-07 清水忠史議員質疑（運転日報等） | 国立国会図書館 国会会議録検索システム | 2017-06-07 | https://kokkai.ndl.go.jp/txt/119304319X02320170607/93 | partial |  |
+| S-TOYOTA_TSUSHO-G-011 | 参議院 外交防衛委員会 2026-07-16 答弁（母子手帳・西アフリカ） | 国立国会図書館 国会会議録検索システム | 2026-07-16 | https://kokkai.ndl.go.jp/txt/122113950X01620260716/43 | partial |  |
+| S-TOYOTA_TSUSHO-G-013 | 豊田通商株式会社 法人番号情報（houjin.jp） | houjin.jp（二次集約） |  | https://houjin.jp/c/6180001031731 | metadata_only |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-VAL-G-002 | validations | supports | 年次OLS傾きは、全14対で−0.010、連結／Δ／≥10%の年を除く11対で−0.040、+10%以上の年だけを除く13対で−0.063であり、いずれも0.2未満だった。連結+10%以上の年の本体変化は、FY2018→FY2019（連結+… |
+| V-VAL-G-005 | validations | mixed | 伊藤忠（どの改訂版の作成者も使っていない）の持分比率系列で、1pt以上のショック3件を見た。FY2007→FY2008は18.5%→16.36%で翌年20.1%、FY2014→FY2015は28.4%→27.3%で翌年29.6%、FY201… |
+| H-VAL-G-01 | hypotheses | registered | 総合商社の持分比率ER＝E/Aの変化は ΔlnER＝ΔlnE−ΔlnA に分解でき、持分Eの増加は当期利益−還元＋OCI＋資本性調達の和である。1〜6ptのショックの後、当期利益が黒字（g>0）で、総資産の伸びが持分の伸びを上回らなければ、… |
+| H-VAL-G-02 | hypotheses | registered | 総合商社5社の提出会社人員は、連結人員の年次変化に非弾性である（傾き<0.2）。推定法は次のように固定する。人員は有報の「提出会社の従業員数」（統合報告書の非財務指標は用いない）とする。10対以上の連続年の年次対数差のOLS傾きを用い、連結… |
+| H-VAL-G-03 | hypotheses | registered | 出資・権益の評価損益が大きい総合商社の大幅減益年（前年比−30%以下）の主導経路は、外乱の型と局面の段階で決まる。資源価格の下落型の初年は減損等の一過性が主導する（豊田通商2016年3月期、住友商事FY2014）。下落が2年以上続く場合、2… |
+| H-TRG-G-09 | hypotheses | rejected | （棄却）大型統合・取得が事業範囲を階段状に拡大し、統合後の再編と株価・利益の下落局面を伴い、公式ビジョンが取得先に追随して更新される、という原仮説は検証可能な形で成立しない。 |
+| V-TRG-G-012 | validations | contradicts | 連結人員の階段状増加（CFAO年+42.8%）は連結範囲の機械的帰結。トーメン合併後の2005→2008年株価−70%は5社共通の下落（−45〜−79%）で取得固有の下落とは言えない。CFAO後2012→2015年は+32%で5社中位。ビジ… |
+| V-TOYOTA_TSUSHO-GR-002 | validations | contradicts | 2005→2008年の株価下落−70%は5社共通（−45〜−79%）で反例は維持される。FY2015の損失は機械・エネルギー・プラントプロジェクト本部の減損（59,868百万円）と繰延税金資産の見直しで生じ、CFAOを含む自動車本部は同年も… |
+| V-TRG-G-011 | validations | inconclusive | 会長のトヨタ出身、旧トーメン出身者の企画・CFO・監査への偏り、社長のC職・海外子会社経由は2時点で整合。ただし形成に用いた資料と同一で、前向き予測（次の2回の社長交代）は未到来。 |
+| V-XG-017 | validations | inconclusive | 三機の社長は三井物産出身だが、三井物産は大株主上位になく（旧三井生命は2019年に大樹生命へ商号変更、C-XG-011）、三井物産が三機の主要顧客かは未確認で、「取引依存」を判定できない。豊田通商はトヨタとの持分と取引の両方があり識別できな… |
+| V-TOYOTA_TSUSHO-GR-003 | validations | mixed | 豊田通商では年次傾き+0.09、長期差分−0.12で、どちらの推定法でも0.2未満。境界変更年（FY2012連結+42.8%・本体+0.5%、FY2019 +12.8%・+0.3%）の本体反応は±1%未満で、Radius取得のFY2025（… |
+| V-TRG-G-010 | validations | mixed | 連結+10%以上の年（FY2012 CFAO、FY2019）の単体変化は+0.5%・+0.3%で反証条件（取得年に単体+5%以上）は不成立。単体は2,745→2,466人（−10.2%）。ただし単体は社外出向者を除く就業人員であり、減少が出… |
+| H-TRG-G-08 | hypotheses | registered | 豊田通商のトヨタグループ向け収益比率はFY2022〜FY2025に上昇したが、その上昇はトヨタの生産台数と同方向に連動しない（価格・取引範囲・連結範囲の変化が主因）。 |
+| V-TOYOTA_TSUSHO-GR-006 | validations | supports | FY2025は生産+2.2%・比率+1.4ptで符号は一致したが、グループ向け収益の伸び（約+20.6%）は台数の約9倍、FY2024も生産−2.9%の下でグループ向け収益+8.2%で、2年続けて台数では説明できない伸びとなった。主張（台数… |
+| H-TRG-G-03 | hypotheses | registered | 総合商社の利益変動は非対称である：損失・大幅減益（前年比−30%以下）年は減損等の一過性損益が主導し、増益年は実態（市況・事業）損益が主導することが多い。 |
+| V-TOYOTA_TSUSHO-GR-005 | validations | supports | FY2015の損失は固定資産減損71,993百万円と税引前利益を上回る法人所得税費用77,552百万円（繰延税金資産の見直しを含む）で生じ、売上総利益（612,539百万円）は翌期より大きかった。損失年は一過性主導で、豊田通商は電力型（経常… |
+| V-TOYOTA_TSUSHO-GR-004 | validations | mixed | 時定数：FY2011〜FY2012の低下（24.44→21.16%）はFY2014に24.83%で回復（3期）、IFRSのFY2015ショック（移行日25.06→23.35%、−1.71pt）はFY2016に24.94%、FY2017に27… |
+| V-TOYOTA_TSUSHO-GR-007 | validations | supports | M&A年（FY2012 CFAO：連結+42.8%・本体+0.5%、FY2019：+12.8%・+0.3%）の本体変化は±5%以内で予測と整合。Radius取得年FY2025（+8.4%）も本体−0.04%。連結が内部成長で+1〜4%増えた… |
+| H-TOYOTA_TSUSHO-GR-01 | hypotheses | registered | 総合商社の持分比率は、損失・包括損益マイナス・資産膨張・大型取得による1〜6ptのショックの後、回復期の当期利益が正（g>0）である限り1〜3年で回復する。ただし回復の経路は①利益蓄積、②その他の包括利益（為替換算・有価証券評価）、③分母（… |
+| H-TOYOTA_TSUSHO-GR-02 | hypotheses | registered | 総合商社5社の提出会社人員は、グループ外からの取り込み（M&A・連結範囲の拡大）による連結人員の増加に対して非弾性である。判定は推定法を固定して行う：(a)連結が前年比+10%以上増えた年（境界変更年）の本体人員変化、(b)境界変更年を除い… |
+| V-TOYOTA_TSUSHO-GR-001 | validations | contradicts | 反例K-TRG-G-02（FY2024：生産−2.9%で比率+1.2pt）は原資料で確認でき、原予測『台数が減る年には比率が低下』は反証されたまま。FY2025は生産+2.2%・比率+1.4ptで符号は一致したが、グループ向け収益は約+20… |
+| H-TOYOTA_TSUSHO-G-01 | hypotheses | candidate | トヨタグループ向け収益比率は、分散化の発信にもかかわらず2022年度以降上昇しており、その上昇はトヨタグループ生産量とトヨタ系M&A・資産入替で説明され、非自動車の成長では相殺されない（自動車系アンカー依存の再強化）。 |
+| K-TRG-G-02 | counterexamples | revalidated | トヨタのグローバル生産が2024年度に−2.9%減少した年に、トヨタグループ向け収益比率は17.4%→18.6%へ上昇した。 |
+| H-TOYOTA_TSUSHO-G-04 | hypotheses | candidate | 大型の統合・取得（2000加商、2006トーメン、2012 CFAO、2025 Radius）は事業範囲を階段状に拡大するが、統合後のポートフォリオ再編と株価・利益の下落局面を伴い、公式の「次の柱」発信は取得先に追随して更新される。 |
+| K-TRG-G-10 | counterexamples | revalidated | トーメン合併後の2005→2008年の株価下落（−70%）は5社共通（−45〜−79%）で、取得固有の下落局面とは言えない。 |
+| H-TRG-G-10 | hypotheses | registered | 総合商社5社では、提出会社（本体）人員は連結人員の変化とM&Aに対して非弾性（年次対数変化の弾性値<0.2）であり、本体人員の長期変化は連結規模ではなく各社固有の人事方針（採用・出向定義・再雇用）で決まる。 |
+| K-XG-003 | counterexamples | revalidated | 年次回帰の弾性は5社とも0.2未満だが、長期差分（FY2005→FY2025、FY2010→FY2025）では丸紅0.26、双日0.39と0.2を超える。登録版の反証条件「弾性値が0.2以上となる社が出る」は推定法（年次か長期か）で結論が変… |
+| H-TRG-G-04 | hypotheses | registered | 総合商社の持分比率は、損失・包括損益マイナス・資産膨張・大型取得のいずれかによる1〜6ptのショックを受けても、主に利益蓄積によって1〜3年で回復する（自己修復的な資本の時定数）。大型投資は主因の一つにすぎず、回復に資産入替が必須ではない。 |
+| K-XG-004 | counterexamples | revalidated | 東京電力の連結自己資本比率は10.5%→5.1%（FY2011）から2年でFY2010水準に戻ったが、FY2012の純資産増加は当期純損失△6,853億円の下で機構の1兆円出資（増資）により生じた。「回復は主に利益蓄積」という機構は、損失が… |
+| K-XG-005 | counterexamples | revalidated | 電力の大幅減益・損失年は燃料費・期ずれ・調整力費用という経常費用の変化で生じ、一過性損益が主導していない（関電FY2015の回復は経常費用−5,131億円）。損失の一過性主導という非対称性は、資産（出資）の評価損が損益変動の主経路である業態… |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
+| V-TOYOTA_TSUSHO-GR-008 | validations | mixed | 予測『総合商社で回復が3年を超える例は損失が2期以上続いた場合に限られる』に反する例はない（FY2015の損失は1期のみ、回復2期以内、増資なし。FY2011の低下は黒字下で3期後に回復、境界例）。ただし回復の速度は利益率だけでなくOCI（… |
+| H-XG-04 | hypotheses | registered | 自己資本比率がショック後に戻る時定数は業種に固有ではなく、ショック後の利益率（内部留保の速度）と外部資本の注入で決まる。利益が数期続けて負の規制業種では、1〜3年での回復は公的資本の注入なしには起きず、注入後の回復は利益の回復と規制上の料金… |
+| K-TOYOTA_TSUSHO-GR-01 | counterexamples | returned | 豊田通商ではFY2012→FY2014の自己資本増加約3,656億円のうち当期純利益は1,406億円で、大半がその他の包括利益（為替換算・有価証券評価、約3,343億円）だった。FY2015のショックも当期損失（△193億円）ではなくOCI… |
+| V-TOYOTA_TSUSHO-GR-009 | validations | mixed | FY2015は機械・エネルギー・プラントプロジェクト本部の減損59,868百万円で同本部が△48,252百万円となり、翌期+15,939百万円へ約642億円振れた。FY2025はグリーンインフラの減損12,425百万円で同本部利益が36,5… |
+| H-TOYOTA_TSUSHO-G-02 | hypotheses | candidate | 資本配分は「軽い仲介」から現場資産・事業会社（発電設備、リサイクル、アフリカの販売網）へ傾斜しており、その結果、連結従業員の増加が単体従業員の減少と並行し、利益が少数の重い資産に集中するとともに、減損が収益を乱す頻度が上がる。 |
+| H-TOYOTA_TSUSHO-G-03 | hypotheses | candidate | トップ人事は「トヨタ出身会長（監督・関係維持）」「自社叩き上げ社長・副会長」「旧トーメン系CFO・監査役」の三系統の分担で動き、社長はC職（CDTO・CFO等）またはトヨタ出向・海外子会社（CFAO）経験を経由して昇格する。 |
+| H-TRG-G-11 | hypotheses | registered | 総合商社の社長は、単一商品部門の長としての経歴だけでなく、全社横断機能（経営企画・財務/CFO・デジタル/次世代事業・海外地域統括・海外事業会社トップ）の経験を就任前に経る。 |
+| V-XG-022 | validations | supports | 三菱地所の歴代社長は海外事業部門担当（木村）、経理・総務・経営企画（杉山）、ロックフェラーグループ社（中島）と全社横断・海外統括の経歴を持つ。三機の2026年社長は三井物産出身で当社のデジタル改革推進副本部長を経た。少数事例で予測と整合。 |
+| H-TRG-G-05 | hypotheses | registered | 総合商社の大型出資の減損は、取得が市況ピーク期に集中し、顕在化が商品価格下落・外部需要ショック期に複数社で同期して起きる。取得から顕在化までの5〜10年の遅れは独立の変数ではなく、この二つの時期の時間差として現れる。 |
+| V-XG-013 | validations | mixed | 電力ではFY2011〜FY2012に東電・関電・中部が同時に経常損失（外部ショックへの同期）で同期性は成立。総合建設のトラフはFY2021〜FY2024に分散（大林FY2021、竹中FY2022、清水・大成FY2023、鹿島FY2024）し… |
+| V-VAL-G-009 | validations | supports | 豊田通商の2016年3月期（親会社帰属当期損益は67,571→△19,280百万円）は損失の初年に当たる。固定資産減損71,993百万円と、繰延税金資産の見直しによる税負担（税引前利益76,769百万円に対し法人所得税77,552百万円）が… |
+| X-TRG-G-004 | transfers | supported | CFAO取得年（FY2012）は投資CF/前期総資産−11.4%で低下−1.4pt、翌年回復。原仮説の投資起因の形に最も近い唯一の例（日本基準期）。 |
+| X-TRG-G-008 | transfers | partially_supported | 非弾性は成立。本体は−10.2%で「固定」より減少寄り。人員が出向者除く就業人員で定義が異なる。 |
+| X-TRG-G-014 | transfers | partially_supported | 豊田通商の現社長はCFAO副社長・トヨタ出向・CDTO経由で、海外事業会社・全社横断機能の経路は共通。会長はトヨタ出身で系列固有。 |
+
+<!-- AUTO-SOURCES-END -->
