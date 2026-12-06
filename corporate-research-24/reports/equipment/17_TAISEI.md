@@ -504,3 +504,108 @@
 - リニューアルZEB実証の効果を表す数値の不一致（10%と7%、C-TAISEI-E-025）は未解消である。ZEB実証棟の竣工時期の記載差（C-TAISEI-E-023）は、運用開始の実績（C-TAISEI-ER-007）により施工期間側の記載が整合すると判断したが、確定ではない。
 
 独立監査：W7で別担当（AUDIT-equipment-B4-W7）が実施し、判定は needs_fix（major 1件、minor 4件）だった（audit/reviews/equipment_TAISEI.md）。本版はその指摘に対応した修正版で、対応内容は audit/findings/equipment_TAISEI_fixlog.md に記録した。出典表の技術誌記事（S-TAISEI-E-013・014）の題名に含まれる非役員の個人名は、台帳の題名の正規化を統括に依頼しており、本文では個人名を記録しない。再検証待ち。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 189 件、解決された資料 33 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TAISEI-E-001 | 大成建設 有価証券報告書 第166期 | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | partial |  |
+| S-TAISEI-E-017 | 大成設備株式会社 企業情報（マイナビ2028） | 株式会社マイナビ（大成設備掲載） |  | https://job.mynavi.jp/28/pc/search/corp99721/outline.html | partial |  |
+| S-TAISEI-ER-001 | J-STAGE WebAPI（service=3）検索結果：所属「大成建設」×本文語「ZEB 実測」「運用実績 一次エネルギー」「クリーンルーム」「電気集塵」（2015年〜）、所属「大成建設」「大成設備」×「空調」（2015〜2025年） | 科学技術振興機構（J-STAGE） |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=%E5%A4%A7%E6%88%90%E5%BB%BA%E8%A8%AD&text=ZEB+%E5%AE%9F%E6%B8%AC&pubyearfrom=2015&count=100 | full |  |
+| S-TAISEI-ER-002 | 都市型中規模オフィスビルのリニューアルZEBに関する研究（第2報）横浜オフィス運用後のエネルギー評価（空気調和・衛生工学会大会学術講演論文集 2024 第8巻 pp.389-392、DOI 10.18948/shasetaikai.2024.08.0_389） | 空気調和・衛生工学会（著者所属：大成建設） | 2024-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2024.08/0/2024.08_389/_article/-char/ja/ | full |  |
+| S-XE-001 | J-STAGE WebAPI 論文検索（service=3）所属・全文語による件数照会（2015〜2025年発行） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial |  |
+| S-TAISEI-E-009 | 環境省 CO2排出削減対策強化誘導型技術開発・実証事業 事業概要 都市部における中小規模建物の超低炭素化（ZEB化）に関する実証（大成建設） | 環境省 | 2013 | https://www.env.go.jp/earth/ondanka/cpttv_funds/pdf/db/148.pdf | full |  |
+| S-TAISEI-E-008 | 大成建設 有価証券報告書 第154期 | 大成建設株式会社（EDINET提出） | 2014-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10029VC.pdf | partial |  |
+| S-TAISEI-ER-005 | 都市型ZEBの実証・評価に関する研究（第6報）建物運用状況とエネルギー収支実績（空気調和・衛生工学会大会学術講演論文集 2015 第10巻 pp.61-64、DOI 10.18948/shasetaikai.2015.10.0_61） | 空気調和・衛生工学会（著者所属：大成建設） | 2015-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2015.10/0/2015.10_61/_article/-char/ja/ | partial |  |
+| S-TAISEI-E-012 | 令和7年度成果発表会 リニューアルZEBモデルの実証（大成建設 ZEB・スマートコミュニティ部） | 環境省（大成建設発表資料） | 2026 | https://www.env.go.jp/earth/ondanka/cpttv_funds/pdf/case/2026/taisei.pdf | partial |  |
+| S-TAISEI-E-013 | 信藤邦太「建築物ライフサイクルCO2の評価ツール「T-LCAシミュレーターCO2」の開発」建設機械施工 Vol.75 No.5 pp.72-77 | 日本建設機械施工協会 | 2023-05 | https://jcmanet.or.jp/bunken/kikanshi/2023/5/072.pdf | partial |  |
+| S-TAISEI-E-015 | ニュースリリース 日本初のゼロカーボンビル 大成建設グループ次世代技術研究所「T-FIELD／SATTE」が本格運用を開始 | 大成建設株式会社・大成ロテック株式会社 | 2026-02-16 | https://www.taiseirotec.co.jp/wp-content/uploads/2026/02/20260216.pdf | partial |  |
+| S-TAISEI-E-014 | 豊村裕・敦賀谷俊・光本皓平「ゼロカーボンビル建設プロジェクトにおける脱炭素技術」建設機械施工 Vol.77 No.6 pp.82-88 | 日本建設機械施工協会 | 2025-06 | https://jcmanet.or.jp/bunken/kikanshi/2025/6/082.pdf | partial |  |
+| S-TAISEI-E-003 | 大成建設 有価証券報告書 第164期 | 大成建設株式会社（EDINET提出） | 2024-06-21 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TL7V.pdf | partial |  |
+| S-TAISEI-E-004 | 大成建設 有価証券報告書 第163期 | 大成建設株式会社（EDINET提出） | 2023-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R0RE.pdf | partial |  |
+| S-CORE-014 | Yahoo Finance chart API 月次株価 1801.T (Taisei Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1801.T?range=max&interval=1mo&events=div,split | full |  |
+| S-TAISEI-E-016 | ZED石狩（新築データセンター）サステナブル建築事例 No.12-089 | 日本建設業連合会 | 2025 | https://www.nikkenren.com/kenchiku/sb/pdf/860/12-089.pdf | partial |  |
+| S-TAISEI-ER-003 | 大規模生産施設でのZEB化実現に関する研究（第8報）運用3年目のZEF評価対象における一次エネルギー消費量の分析（空気調和・衛生工学会大会学術講演論文集 2025 第8巻 p.265〜、DOI 10.18948/shasetaikai.2025.08.0_265） | 空気調和・衛生工学会（著者所属：大成建設） | 2025-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2025.08/0/2025.08_265/_article/-char/ja/ | partial |  |
+| S-TAISEI-ER-004 | ZEB化された公共研究施設の性能検証 第4報 運用段階でのエネルギー収支実績（2019年度）（空気調和・衛生工学会大会学術講演論文集 2021 第10巻 p.169〜、DOI 10.18948/shasetaikai.2021.10.0_169） | 空気調和・衛生工学会（著者所属：大成建設・名古屋大学・久米設計） | 2021-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2021.10/0/2021.10_169/_article/-char/ja/ | partial |  |
+| S-TAISEI-E-010 | 環境省 「地域循環型共生圏」の構築に向けたリニューアルZEBモデルの実証（成果報告資料） | 環境省 | 2025 | https://www.env.go.jp/earth/ondanka/cpttv_funds/pdf/db/326.pdf | partial |  |
+| S-TAISEI-E-011 | 環境省 「地域循環型共生圏」の構築に向けたリニューアルZEBモデルの実証（事業概要1枚） | 環境省 |  | https://www.env.go.jp/earth/ondanka/cpttv_funds/pdf/db/274.pdf | full |  |
+| S-XE-002 | 株式会社九電工 有価証券報告書 第96期（2023年4月〜2024年3月）（EDINET S100TVRY） | 株式会社九電工（EDINET） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TVRY.pdf | partial |  |
+| S-XE-003 | 株式会社ユアテック 有価証券報告書 第110期（2023年4月〜2024年3月）（EDINET S100TSOQ） | 株式会社ユアテック（EDINET） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSOQ.pdf | partial |  |
+| S-TAISEI-E-002 | 大成建設 有価証券報告書 第165期 | 大成建設株式会社（EDINET提出） | 2025-06-17 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VY00.pdf | partial |  |
+| S-SHIMIZU-E-002 | 清水建設 有価証券報告書 第122期（EDINET S100TSMP） | 関東財務局長提出（EDINET） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSMP.pdf | partial |  |
+| S-XE-004 | ダイダン株式会社 有価証券報告書 第94期（2022年4月〜2023年3月）（EDINET S100R7D4） | ダイダン株式会社（EDINET） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7D4.pdf | partial |  |
+| S-XE-005 | ダイダン株式会社 有価証券報告書 第96期（2024年4月〜2025年3月）（EDINET S100W6MU） | ダイダン株式会社（EDINET） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W6MU.pdf | partial |  |
+| S-EIC-E-001 | 株式会社関電工 有価証券報告書 第103期（2016年4月〜2017年3月） | 関東財務局（EDINET）／株式会社関電工 | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ANLF.pdf | partial |  |
+| S-EIC-E-002 | 株式会社関電工 有価証券報告書 第105期（2018年4月〜2019年3月） | 関東財務局（EDINET）／株式会社関電工 | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G0FP.pdf | partial |  |
+| S-TAKASAGO-E-001 | 高砂熱学工業 有価証券報告書 第146期（2025年4月1日〜2026年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full |  |
+| S-SHIMIZU-ER-003 | 清水建設 有価証券報告書 第120期（EDINET S100OG9M） | 関東財務局長提出（EDINET） | 2022-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OG9M.pdf | partial |  |
+| S-SHIMIZU-E-001 | 清水建設 有価証券報告書 第123期（EDINET S100W7C5） | 関東財務局長提出（EDINET） | 2025-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7C5.pdf | partial |  |
+| S-GCN-E-018 | 大成建設 有価証券報告書 第157期（2016-04〜2017-03）（EDINET S100AMTW） | 大成建設株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AMTW.pdf | partial |  |
+| S-GCN-E-019 | 大成建設 有価証券報告書 第161期（2020-04〜2021-03）（EDINET S100LMW1） | 大成建設株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LMW1.pdf | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| K-GCN-E-005 | counterexamples | revalidated | 同時期（FY2023）の清水建設の監査上の主要な検討事項が国内大型建築の損失見積に「資材・設備工事価格の高騰」を明記。損失が設備と無関係とする解釈は開示粒度の産物の可能性。 |
+| V-TAISEI-ER-001 | validations | mixed | 大成建設の4期のKAMは見積りの合理性を一般的に扱い「設備」「価格」の語を含まず、全文にも「設備工事」の語がない（C-TAISEI-ER-002）。損失要因の会社説明は鉄骨精度・資材価格・契約から着工までの長期化・工程逼迫で（… |
+| V-TAISEI-ER-003 | validations | supports | 大成はFY2022〜23に見積提出後の長期化した固定価格の大型工事で損失を吸収し（C-TAISEI-E-013）、工事損失引当金はFY2024末1,027億円をピークにFY2025末764億円へ減少（C-TAISEI-E-015）、FY20… |
+| H-TAISEI-E-02 | hypotheses | candidate | 大成建設の公開資料では設備性能は設計値・認証値(BEI、LC CO2)が中心で、運用実測は少数の自社建物に限られ、設計値と運用実績の乖離管理は本社部門の遠隔エネルギーサポート等の運用役務に依存する。 |
+| V-TAISEI-ER-006 | validations | contradicts | 自社建物以外で、公共研究施設（FY2019の太陽光抜き実績/計画0.74、空調−20%）と大規模生産施設（運用1〜3年目の連報、3年目は計画比+11%）の計画対実績が大成建設所属の著者により公表され、市庁舎（運用2年目）・寒冷地ZEB複合庁… |
+| H-TAISEI-ER-01 | hypotheses | registered | 大成建設の設備性能の公表は経路で二分される：有報・KPI・事業化資料は設計値・認証値（BEI、ZEB化率、LC CO2計画値）で構成され、運用実測は学会講演論文の経路で自社建物と顧客建物（公共研究施設・庁舎・生産施設等）の複数年の計画対実績… |
+| V-TAISEI-EF-001 | validations | contradicts | 反証条件は生産施設で成立する。第8報は運用3年目の実績BEI（消費0.49、供給0.39、合計0.10）を運用2年目（合計0.06）と並べ、太陽光抜きの実績を計画値比+11%と報告しており、前報（第6報）が運用2年目を報告している。これは実… |
+| H-TAISEI-ER-02 | hypotheses | registered | 大成建設のZEB事業化は、独自要素技術（躯体放射空調・吸着式冷凍機等）の移植よりも、汎用設備（ビルマルチ・全熱交換器等）の組合せと制御・計測のローコスト化、および自社建物・顧客建物の実測実績の提示で構成されており、設計施工案件のZEB化率（… |
+| H-GCN-E-01 | hypotheses | registered | 総合建設のScope3カテゴリ11は「当該年度に竣工（引渡し）した建物の設計段階の運用時CO2×想定供用年数」の一括計上であるため、(i) 年次変動は竣工コホートの大小・用途構成と算定範囲変更に支配されて売上高変動の数倍に達し、(ii) 社… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| H-TAISEI-E-03 | hypotheses | candidate | ゼロカーボンビルの「ゼロ」は、低炭素材料・設備調達による物理的削減と、クレジット・証書・PV相殺の組合せで構成され、高効率設備・PV導入によるエンボディドカーボン増加との間にトレードオフがある。 |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| V-TAISEI-EF-002 | validations | inconclusive | 反証条件の量的基準（グループ設備子会社の売上が国内建築売上の10%以上）は大成では満たされない（建築外部顧客売上比3.9%）。一方、中心命題「設備工事の施工実体の大半はグループ外」は、大成設備の上限比率が6.4%/φo（φo=0.10で約6… |
+| V-TAISEI-ER-008 | validations | supports | 外注費は単体完成工事原価の61〜68%（FY2025 7,564億円）で、大成設備の売上486億円は外注費の約6.4%に相当する。大成設備の売上が全額親会社向けでも外注の9割超はグループ外に向かうため、「施工実体の大半はグループ外の専門工事… |
+| H-GCN-E-10 | hypotheses | registered | 総合建設5社では、設備の技術判断（設計・積算・仕様決定・施工管理）は本体に置かれ、設備工事の施工実体の大半はグループ外の専門設備工事業者が担い、グループ設備子会社（第一設備工業、クリマテック、大成設備、オーク設備工業、TAKイーヴァック）の… |
+| V-TAISEI-ER-005 | validations | supports | 所属「大成建設」×「空調」（2015〜2025年）は253件で著者の集計（C-XE-006）を再現し、所属「大成設備」は3件（実測解析1件、取扱説明書指針2件）にとどまった。大成設備は空調・衛生・電気の施工を担う専門工事会社だが技術判断（設… |
+| V-GCN-E-010 | validations | supports | 竹中の運用時CO2はCASBEEの設計値、鹿島の省エネ削減量は設計値×20年、大林組の運用時CO2削減量・削減率も設計施工案件の評価値で、顧客建物の複数年実測対設計の公表は取得資料に見られない。鹿島はEF Detector等の運用データ解析… |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| K-EXEO-ER-002 | counterexamples | revalidated | H-XE-02の付随命題『利益率の先行指標は電気では受注伸び』に対し、電気・通信系のエクシオでは受注伸びと利益率変化が負相関（−0.51）、繰越代理と正相関（+0.44）で、空調型（繰越比）の挙動を示した（n=3）。会社は過去低利益案件の工… |
+| H-VAL-E-007 | hypotheses | registered | 【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保… |
+| H-TAISEI-E-04 | hypotheses | candidate | 2020年代前半の大型建築案件の損失は、設備固有の技術・調達問題ではなく、構造(鉄骨精度)・資材価格・工程の問題で説明され、設備サブコン(大成設備)の存在は損失の波及を限定する/しないの両面で検証可能な境界要因である。 |
+| H-GCN-E-09 | hypotheses | registered | 2022〜2024年度の総合建設の大型建築工事損失は、見積・契約から資材調達までの期間が長い固定価格請負と投入物価（資材・労務・設備工事価格）の上昇の組合せで生じたものであり、設備工事価格は損失要因の一部として監査人の記載に現れるが、会社開… |
+| V-TAISEI-ER-002 | validations | mixed | 予測1（損失計上社の会社開示は設備工事を独立の損失要因として数値化しない）は大成で成立。予測2（KAMまたは決算説明資料で設備工事価格に言及する社が損失計上社の過半）は、KAMに限れば清水のみ（大成・大林組は言及なし）で3社中1社にとどまり… |
+| V-VAL-E-039 | validations | inconclusive | 予測1〜3はFY2026〜FY2028の有報と2026〜2028年の学会講演に依存し、窓は未到来（2026年大会講演集は索引登載途中）。 |
+| K-TAISEI-ER-001 | counterexamples | revalidated | 大成建設所属の学会講演論文で、顧客建物（公共研究施設FY2019の太陽光抜き実績/計画0.74、大規模生産施設の運用1〜3年目で3年目は計画比+11%）の複数年の計画対実績が公表されている。H-TAISEI-E-02の反証条件が成立し、… |
+| X-GCN-E-016 | transfers | supported | 竹中の運用時CO2はCASBEE設計値で実測の公表なし。 |
+| V-ALL-E-005 | validations | contradicts | 反証的。大成建設については、顧客の大規模生産施設の運用3年目の計画比+11%（太陽光を除く一次エネルギー）を含む複数年の計画対実績が学会経路で公表されており（C-TAISEI-ER-010）、反証条件「顧客建物を含む複数年の実測対設計」を満… |
+| H-ALL-E-06 | hypotheses | registered | 【総合建設・性能公表の経路】総合建設5社の設備性能の公表は経路で二分される：有報・統合報告・KPIは設計値・認証値（BEI、ZEB化率、計画CO2）と自社建物の短期実績で構成され、顧客建物を含む複数年の運用実測（計画対実績）は学会論文の経路… |
+| H-TAISEI-E-01 | hypotheses | candidate | 大成建設の設備・環境技術は、自社実証建物(技術センターZEB実証棟、横浜支店ビル、次世代技術研究所)を性能指標(BEI、ライフサイクルCO2)の公開実績に変換し、設計施工案件のZEB化率として受注に接続する仕組みで事業化されている。 |
+| V-TAISEI-ER-007 | validations | mixed | 実証建物の性能値が事業化資料に引用される点（予測1の後段）は横浜ビルで成立する。しかし横浜ビルは「汎用技術」でZEB Readyを達成し（C-TAISEI-ER-008）、リニューアルZEB実証も普及型ビルマルチの低コスト化が主題（… |
+| V-GCN-E-008 | validations | inconclusive | 大成（81%、面積比・単体）と大林組（69%、ZEB認証なしのZEB水準を含む）はZEB化率の定義が異なり直接比較できない。竹中はZEB件数（計画値、Oriented含む）が2025年に31→21件へ減少した。自社実証建物は5社とも保有して… |
+| V-VAL-E-040 | validations | inconclusive | 予測1〜3は2026〜2028年の運用報告・ZEB化率・リニューアルZEB資料に依存し、窓は未到来。 |
+| V-GCN-E-013 | validations | inconclusive | 大林組のScope2は電力使用量が増える中で証書調達により0となり、竹中もマーケット基準がロケーション基準より約42%小さい。会計上のゼロ・削減が物理的削減と乖離する構造は同業にも存在する。ただし大成のZCB（建物単位）の相殺内訳そのものは… |
+| X-GCN-E-019 | transfers | partially_supported | Scope2実質ゼロは証書調達（電力使用量は増加）。建物LCAではなく企業排出での類推。 |
+| X-GCN-E-020 | transfers | partially_supported | マーケット基準がロケーション基準より約42%小（2025）。同上の類推。 |
+| V-TAISEI-ER-004 | validations | inconclusive | Scope1+2は2022年度318千t→2024年度305千t（−4%、2年で年5%未満）で、基準年値は対象会社追加により更新されており「定義・範囲変更」項の存在は確認できる。ただし年5%超の変化がなく予測1の検定対象にならない。カテゴリ… |
+| K-OBAYASHI-ER-001 | counterexamples | revalidated | 大林組連結のScope1+2は2021→2022年度に−22.6%（83.7千t減）で、再エネ調達（Scope2）の寄与は38.1千tにとどまり、過半はScope1（建設現場の軽油使用量−9%）の減少であった。総合建設の自社排出は施工量（活… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| H-GCN-E-05 | hypotheses | registered | Scope3（特にカテゴリ11）の基準年・算定範囲の再定義と遡及修正は総合建設5社に共通して頻発しており、清水建設の再定義頻度は同社固有のWLC管理未成熟の指標ではなく、業界横断の算定ルール未確立（WLC制度化・SSBJ開示の移行期）を反映… |
+| V-TAISEI-ER-009 | validations | supports | 大成もScope1+2の基準年値・目標値を対象会社追加（ピーエス三菱・東洋建設の連結化等）により更新しており、総合建設5社に算定範囲の再定義が共通するという主張と整合する。予測1（2026〜2028年に3社以上の変更）は将来であり未判定。 |
+| V-XE-009 | validations | supports | 2019→2023年度の連結経常利益率は総合建設4社すべてで低下（−1.7〜−7.7pt）、専門工事会社は−0.1〜+4.0ptで、2024〜25年に専門工事会社の率が大きく上昇（高砂+11.3pt等）。ダイダンはFY2022に資機材高騰で… |
+| V-XE-025 | validations | supports | 九電工の主な完成工事の発注者に清水建設・竹中工務店・大林組・鹿島建設、ユアテックに大成建設・清水建設・鹿島建設が並び、総合建設5社の建築工事の設備（電気）施工をグループ外の専門工事会社が担う事例が受注側の開示でも確認された。 |
+| V-XE-012 | validations | mixed | 鹿島14.6・大林組6.6に対し、三機2.1、エクシオ0.8でいずれも単調減少、三菱地所は自社運用原単位×50年の算定で調達属性に連動。(i)「売上の数倍の変動」は竣工コホート×供用年数型のアルゴリズムでのみ成立し、(iii)「性能は単年に… |
+| V-XE-010 | validations | mixed | 関電工FY2020（経常利益−12.7%）に研究開発費+6.6%、エクシオFY2022（セグメント利益−23%）に−2.0%。前者は予測どおり、後者は小幅な削減で「減少しない」に反するが削減幅は利益より遥かに小さい。 |
+| H-GCN-E-07 | hypotheses | registered | 総合建設の研究開発費の2019〜2025年の増勢は、所有構造による緩衝ではなく、上場各社の中期経営計画・SBT・資本市場向けコミットメントに結びついた水準目標として維持されており、利益急減年にも削減されにくい。非上場の竹中工務店はこのコミッ… |
+| V-XE-014 | validations | supports | エクシオはカテゴリ11の基準年値を版ごとに再表示（1,389,872→1,418,400t）、双日は2024年度値の改訂の約95%が算定定義の変更。再定義は総合建設固有でもなく、建設業固有でもない移行期の共通現象として成立。 |
+| X-GCN-E-001 | transfers | refuted | 清水FY2023の監査上の主要な検討事項が「資材・設備工事価格の高騰」を明記。設備工事価格が損失構成要因に現れないという予測は清水では不成立。適用条件：固定価格・契約〜調達ラグの長い国内大型建築。 |
+| X-GCN-E-002 | transfers | partially_supported | 大林組FY2021の損失説明・KAMは資材・労務価格のみで設備への言及なし。ただし開示粒度の問題で設備寄与の否定にはならない。 |
+| H-SHIMIZU-E-04 | hypotheses | candidate | 設備に関する設計・見積・施工・研究の専門人材と責任が当社本体（設計・見積・研究）とグループ会社（設備施工）に分散し、技術判断権限は設計段階の資格者（建築設備士等）に置かれている。 |
+| H-KAJIMA-E-02 | hypotheses | candidate | 鹿島のCO2・環境R&Dの重心は運用側（空調・設備）より材料側（コンクリート・セメント）にあり、スコープ3の大半を占めるカテゴリ1+11の変動は工事量・材料構成に支配されるため、運用側施策（ZEB）の寄与は排出量の変動に現れにくい。 |
+| H-TAKENAKA-E-04 | hypotheses | candidate | 設備に関する技術判断（設計・性能・評価）は当社本体の設計部門と技術研究所が担う一方、設備工事の施工実体は子会社（TAKイーヴァック）と専門工事会社に分散しており、『技術的可能性』と『法人・責任の境界』が一致しない。 |
+| X-GCN-E-004 | transfers | supported | 大成設備は大成建築売上の約3.9%で5社中最大比率だが、施工の大半はグループ外。 |
+| X-GCN-E-014 | transfers | supported | 大成FY2025の研究開発記述の空調エネルギー系比率0.012（材料17・構造施工65）。R&D開示の材料・構造偏重は共通。 |
+| X-GCN-E-025 | transfers | supported | 大成設備は大成建築売上の約3.9%。技術判断は本体（設計本部・技術センター）、施工は大成設備と外部業者。 |
+| H-OBAYASHI-E-03 | hypotheses | candidate | 低炭素資材の採用は構造材（コンクリート等）から設備資材（空調ダクト・配管）へ拡張されており、顧客費用負担ではなく自社設計施工案件を起点に自社排出目標で駆動される。 |
+| X-GCN-E-021 | transfers | partially_supported | 設備資材の低炭素調達は自社研究施設（幸手）で先行。顧客負担案件の比較データはない。 |
+| H-TAKENAKA-E-03 | hypotheses | candidate | 非上場でホールディング会社（TAKプロパティ・アサヒプロパティズ）に議決権が集中し、開発事業の長期安定収益を持つことが、短期の株価・配当圧力を弱め、環境・設備分野の研究開発や性能設計ツールへの継続投資を可能にしている。 |
+| X-GCN-E-024 | transfers | not_applicable | 非上場性に関する仮説のため上場社へは転用不可。上場4社は対照群として使用（大成・大林・清水は利益急減年も研究開発費増）。 |
+
+<!-- AUTO-SOURCES-END -->
