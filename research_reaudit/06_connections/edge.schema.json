@@ -1,0 +1,49 @@
+{
+  "type": "object",
+  "required": [
+    "from_id",
+    "to_id",
+    "relation",
+    "evidence_ref",
+    "status",
+    "comparability"
+  ],
+  "properties": {
+    "from_id": {
+      "type": "string"
+    },
+    "to_id": {
+      "type": "string"
+    },
+    "relation": {
+      "enum": [
+        "supports",
+        "contradicts",
+        "complements",
+        "extends",
+        "shares_variable",
+        "shares_method",
+        "hypothesized_cause",
+        "not_comparable",
+        "no_supported_relation"
+      ]
+    },
+    "evidence_ref": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PENDING",
+        "IN_PROGRESS",
+        "COMPLETE",
+        "BLOCKED"
+      ]
+    },
+    "comparability": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "string"
+    }
+  }
+}
