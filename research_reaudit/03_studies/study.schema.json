@@ -1,0 +1,76 @@
+{
+  "type": "object",
+  "required": [
+    "study_id",
+    "source_ids",
+    "primary_class",
+    "purpose",
+    "method",
+    "conditions",
+    "results",
+    "strengths",
+    "limitations",
+    "features",
+    "evidence_ref",
+    "status"
+  ],
+  "properties": {
+    "study_id": {
+      "type": "string"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "primary_class": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "method": {
+      "type": "string"
+    },
+    "conditions": {
+      "type": "string"
+    },
+    "results": {
+      "type": "string"
+    },
+    "strengths": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "features": {
+      "type": "string"
+    },
+    "uncertainty": {
+      "type": "string"
+    },
+    "applicability": {
+      "type": "string"
+    },
+    "evidence_ref": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PENDING",
+        "IN_PROGRESS",
+        "COMPLETE",
+        "BLOCKED"
+      ]
+    }
+  }
+}
