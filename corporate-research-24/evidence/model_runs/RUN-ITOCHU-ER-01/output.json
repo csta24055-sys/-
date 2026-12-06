@@ -1,0 +1,100 @@
+{
+ "steps": [
+  {
+   "from": 2021,
+   "to": 2022,
+   "s12_from_kt": 2201.0,
+   "s12_to_kt": 1766.0,
+   "d_s12_kt": -435.0,
+   "d_s12_pct": -19.8,
+   "d_s1_kt": -319.0,
+   "d_s2_kt": -116.0,
+   "d_domestic_kt": -374.0,
+   "d_overseas_kt": -59.0,
+   "implied_s2_factor_from_t_per_MWh": 0.437,
+   "implied_s2_factor_to_t_per_MWh": 0.393,
+   "s2_volume_term_kt": -49.1,
+   "s2_factor_term_kt": -66.9,
+   "over_5pct": true
+  },
+  {
+   "from": 2022,
+   "to": 2023,
+   "s12_from_kt": 1766.0,
+   "s12_to_kt": 1689.0,
+   "d_s12_kt": -77.0,
+   "d_s12_pct": -4.4,
+   "d_s1_kt": -104.0,
+   "d_s2_kt": 27.0,
+   "d_domestic_kt": -22.0,
+   "d_overseas_kt": -52.0,
+   "implied_s2_factor_from_t_per_MWh": 0.393,
+   "implied_s2_factor_to_t_per_MWh": 0.375,
+   "s2_volume_term_kt": 57.5,
+   "s2_factor_term_kt": -30.5,
+   "over_5pct": false
+  },
+  {
+   "from": 2023,
+   "to": 2024,
+   "s12_from_kt": 1689.0,
+   "s12_to_kt": 1727.0,
+   "d_s12_kt": 38.0,
+   "d_s12_pct": 2.2,
+   "d_s1_kt": 25.0,
+   "d_s2_kt": 13.0,
+   "d_domestic_kt": 23.0,
+   "d_overseas_kt": 14.0,
+   "implied_s2_factor_from_t_per_MWh": 0.375,
+   "implied_s2_factor_to_t_per_MWh": 0.347,
+   "s2_volume_term_kt": 63.5,
+   "s2_factor_term_kt": -50.5,
+   "over_5pct": false
+  },
+  {
+   "from": 2024,
+   "to": 2025,
+   "s12_from_kt": 1727.0,
+   "s12_to_kt": 1861.0,
+   "d_s12_kt": 134.0,
+   "d_s12_pct": 7.8,
+   "d_s1_kt": 75.0,
+   "d_s2_kt": 59.0,
+   "d_domestic_kt": -3.0,
+   "d_overseas_kt": 139.0,
+   "implied_s2_factor_from_t_per_MWh": 0.347,
+   "implied_s2_factor_to_t_per_MWh": 0.379,
+   "s2_volume_term_kt": 1.4,
+   "s2_factor_term_kt": 57.6,
+   "over_5pct": true
+  }
+ ],
+ "notes": [
+  "implied factor = group Scope2 / group electricity; mixes domestic adjusted supplier factors (incl. certificates) and IEA factors for overseas; not a physical factor",
+  "Cat14 is published to 1 significant figure in Mt (0.5-1.5 Mt band)",
+  "FY2022 drop coincides with deconsolidation note (※1 industrial steam) and partial site sale note (※2 chilled water) on p.134; FY2025 includes estimates for some subsidiaries (p.135)"
+ ],
+ "fy2021_fy2025": {
+  "elec_change_pct": 12.6,
+  "s2_change_pct": -2.4,
+  "implied_factor_change_pct": -13.3,
+  "s2_volume_term_kt": 90.5,
+  "s2_factor_term_kt": -107.5
+ },
+ "parent_share_of_s12_pct": {
+  "2021": 0.273,
+  "2022": 0.34,
+  "2023": 0.118,
+  "2024": 0.116,
+  "2025": 0.107
+ },
+ "cat14_over_s12": {
+  "2021": 0.45,
+  "2022": 0.57,
+  "2023": 0.53,
+  "2024": 0.58,
+  "2025": 0.54
+ },
+ "cat14_min_Mt": 0.9,
+ "group_s2_always_below_familymart_s2_2025": true
+}
