@@ -1,0 +1,40 @@
+{
+ "task_id": "TEPCO-general-W1",
+ "namespace": "TEPCO-G",
+ "extra_namespaces": [],
+ "company_id": "TEPCO",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "TEPCO-general-history",
+  "TEPCO-general-market",
+  "TEPCO-general-finance",
+  "TEPCO-general-leaders",
+  "TEPCO-general-governance",
+  "TEPCO-general-business",
+  "TEPCO-general-young",
+  "TEPCO-general-mid",
+  "TEPCO-general-senior",
+  "TEPCO-general-employment",
+  "TEPCO-general-culture",
+  "TEPCO-general-external",
+  "TEPCO-general-technology",
+  "TEPCO-general-supplement",
+  "TEPCO-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "www.tepco.co.jp（採用ページ・IR掲載有報PDF）：403/Access Denied、回避せず",
+  "waseda.jp掲載の求人票PDF：Cloudflare確認ページ、回避せず",
+  "poppler(pdftotext)は日本語フォントパック未導入で空出力。代替としてpdfminerで抽出（EDINET PDFに抽出不可メタデータフラグがあるが、保護はなく公開開示書類のため通常の抽出器で読了。要確認事項として記録）",
+  "FY2015有報（約10年前）のEDINET書類IDを特定できず、FY2016有報で代替。20年前資料は未取得",
+  "独立源が国会会議録のみ（事故調報告書・規制委議事・学術論文・報道・社史は未収集）",
+  "法人番号は国税庁サイト未取得のためnull",
+  "pdfminerの表抽出で行列順が崩れるため、セグメント別設備投資・配当等は不採用",
+  "WebSearchの要約には誤りが含まれるため（例：FY2025の数値の食い違い）、主張には原本確認分のみ使用"
+ ]
+}
