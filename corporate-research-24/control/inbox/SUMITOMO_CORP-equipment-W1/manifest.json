@@ -1,0 +1,29 @@
+{
+ "task_id": "SUMITOMO_CORP-equipment-W1",
+ "namespace": "SUMITOMO_CORP-E",
+ "extra_namespaces": [],
+ "company_id": "SUMITOMO_CORP",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "SUMITOMO_CORP-equipment-hvac_air",
+  "SUMITOMO_CORP-equipment-thermal",
+  "SUMITOMO_CORP-equipment-energy",
+  "SUMITOMO_CORP-equipment-wlc",
+  "SUMITOMO_CORP-equipment-connections",
+  "SUMITOMO_CORP-equipment-people_roles",
+  "SUMITOMO_CORP-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearch上限到達によりDOCID探索・J-STAGE・特許・採用ページ・国会会議録を検索できず",
+  "2025年度(2026年3月期)有報PDFリンクは本文がNot Foundで取得不能",
+  "統合報告書・サステナビリティ詳細サイト(Scope3カテゴリ別表)未取得",
+  "法人番号は未確認(gBizINFO検索結果から特定できず)",
+  "FY2023有報は262頁のうち主要節のみ読了(partial)"
+ ]
+}
