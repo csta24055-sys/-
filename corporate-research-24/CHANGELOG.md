@@ -16,3 +16,21 @@
 - `tools/reconcile_identity.py`：注記付き名称・番号の正規化、単一資料項目と補充候補（W1B）の取込み。
 - `tools/usage_proxy.py`：サブエージェント記録からの代理指標集計（`control/usage_proxy.csv`）。
 - `tests/test_tools.py`：研究進行（台帳・凍結・同定・報告書）に依存しないよう一時複製をひな型状態へ戻す。
+
+## 1.3（2026-12-06）W7 の監査・修正・最終化のための統括ツールと規則
+- 新設ツール（統括専用）：
+  - `tools/append_audit_status.py`：報告末尾の「独立監査の状況」ブロックと 2 行目の状態行を監査台帳から生成する。
+  - `tools/audit_summary.py`：層ごとの個別監査の集計を作る。
+  - `tools/apply_issue_updates.py`：修正の fixes.json と再検証の rechecks.json を issues.csv に反映する。
+  - `tools/render_record_corrections.py`：`control/record_corrections.json` から `shared/record_corrections.md` を作る。
+  - `tools/insert_successor_check.py`：後継版確認（W7S）の記録を報告の仮説節の末尾に挿入する。
+  - `tools/successor_summary.py`：W7S の集約 `shared/models/<layer>_successor_check.md` を作る。
+  - `tools/finalize_tasks.py`：根拠を確認できた行だけ done に進める（plan §5i）。
+  - `tools/update_report_registry.py`：報告の登録簿（著者＝最終執筆タスク、evidence_ids、査読者・done）を同期する。反例（K）は、発見元以外による V 記録がマージされると revalidated に進める。発見タスク自身の V と、統合タスク（ALL-<layer>-W7）の反例に対する同じ系統（ALL-<layer>-W7FIX*）の V は数えない（plan §5g・§5i）。
+- `tools/append_source_table.py`、`tools/build_company_pack.py`、`tools/reconcile_identity.py`：W5〜W7 の運用に合わせて修正した。
+- 台帳：
+  - `control/record_corrections.json`：誤りのある記録と訂正記録の対応。
+  - `control/redaction_log.jsonl`：非役員の個人名を削除した記録。
+  - `control/ledger_metadata_log.jsonl`：duplicate_of・access_status のメタデータ修正。
+  - `control/k_revalidation_targets.json` を新設した。
+- 規則：plan §5f（修正範囲と minor の開示）、§5g（反例の自己再検証の是正）、§5h（統合の修正と後継版確認）、§5i（最終化）を追加した。
