@@ -445,3 +445,74 @@ FY2025の非エネルギーGHGは30,769t減少し、そのうち27,110tがメタ
 7. 若手・中堅・ベテランの実務と配属の公開例は取得していない。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 140 件、解決された資料 22 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-MARUBENI-E-001 | EDINET 有価証券報告書 第101期（2024年4月〜2025年3月）丸紅株式会社 | 丸紅株式会社（EDINET提出） | 2025-06-17 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYGC.pdf | partial |  |
+| S-MARUBENI-E-008 | 全てのデータセンターの電力を再生可能エネルギー由来に（三菱地所・丸紅・丸の内ダイレクトアクセス、2022-02-07） | 三菱地所／丸紅／丸の内ダイレクトアクセス | 2022-02-07 | https://www.marubeni.com/jp/news/2022/release/20220207J.pdf | full |  |
+| S-MARUBENI-E-003 | EDINET 半期報告書 第102期中（2025年4月〜9月）丸紅株式会社 | 丸紅株式会社（EDINET提出） | 2025-11-10 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100X01N.pdf | partial |  |
+| S-MARUBENI-E-009 | Yondr Groupとのハイパースケールデータセンター開発に関するパートナーシップ契約の締結について（2024-02-15） | 丸紅株式会社 | 2024-02-15 | https://www.marubeni.com/jp/news/2024/info/00009.html | full |  |
+| S-MARUBENI-E-007 | サウジアラビア・地域冷房事業参画を目的とした合弁会社の設立に関する契約の締結について（2023-01-23） | 丸紅株式会社 | 2023-01-23 | https://www.marubeni.com/jp/news/2023/release/00009.html | full |  |
+| S-MARUBENI-ER-001 | 丸紅 サステナビリティ 環境マネジメント（ISO14001、省エネ・省資源・廃棄物削減活動の実施、東京本社の環境保全） | 丸紅株式会社 | 2026 | https://marubeni.disclosure.site/ja/themes/14/ | partial |  |
+| S-MARUBENI-ER-002 | Yondr Group Green Finance Framework v2（2026年1月） | Yondr Group | 2026-01-16 | https://www.yondrgroup.com/wp-content/uploads/2026/01/Yondr_green_finance_framework_v2.pdf | partial |  |
+| S-MARUBENI-ER-003 | 丸の内ダイレクトアクセス、東京駅前常盤橋プロジェクト「TOKYO TORCH」街区に「大手町第2データセンター」を開設（クラウド Watch、2021-07-05） | インプレス（クラウド Watch） | 2021-07-05 | https://cloud.watch.impress.co.jp/docs/news/1335739.html | full |  |
+| S-MARUBENI-ER-004 | J-STAGE WebAPI 論文検索（service=3、affil=丸紅、count=100）結果集合 | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=%E4%B8%B8%E7%B4%85&count=100 | metadata_only |  |
+| S-MARUBENI-E-002 | EDINET 有価証券報告書 第91期（平成26年4月〜平成27年3月）丸紅株式会社 | 丸紅株式会社（EDINET提出） | 2015-06-19 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1004YP4.pdf | partial |  |
+| S-MARUBENI-E-005 | 丸紅 気候変動対策への貢献（TCFD提言に基づく情報開示） | 丸紅株式会社 | 2026 | https://www.marubeni.com/jp/sustainability/environment/tcfd/ | partial |  |
+| S-MARUBENI-E-006 | 丸紅グループの購入電力のCO2フリー化推進ならびに温室効果ガス排出削減目標について（2020-09-08） | 丸紅株式会社 | 2020-09-08 | https://www.marubeni.com/jp/news/2020/release/00020.html | partial |  |
+| S-MARUBENI-E-004 | 丸紅 環境データ（GHG排出量・エネルギー消費量ほか） | 丸紅株式会社 | 2026 | https://www.marubeni.com/jp/sustainability/environment/env_data/ | partial |  |
+| S-CORE-006 | Yahoo Finance chart API 月次株価 8002.T (Marubeni Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8002.T?range=max&interval=1mo&events=div,split | full |  |
+| S-TRG-E-005 | INTERNET Watch「さくらインターネット、外気冷房を利用した石狩データセンターを開所」（2011-11-16） | 株式会社インプレス（INTERNET Watch） | 2011-11-16 | https://internet.watch.impress.co.jp/docs/news/491170.html | partial |  |
+| S-TRG-E-006 | さくらインターネット株式会社 有価証券報告書（2026年6月15日提出）【沿革】ほか | さくらインターネット株式会社（EDINET） | 2026-06-15 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBG6.pdf | partial |  |
+| S-SUMITOMO_CORP-E-001 | 住友商事 有価証券報告書 第156期（2023年4月〜2024年3月） | 住友商事株式会社 | 2024-06-21 | https://www.sumitomocorp.com/-/media/Files/hq/ir/report/yuho/2023/20240621yuho.pdf | full |  |
+| S-TRG-E-007 | クラウド Watch データセンターサービスガイド：SCSK netXDC 千葉第2センター（2014-12-20） | 株式会社インプレス（クラウド Watch） | 2014-12-20 | https://cloud.watch.impress.co.jp/docs/cdc/dcguide/1110965.html | partial |  |
+| S-TRG-E-003 | 豊田通商 プレスリリース「国内初の風力発電所直結型グリーンデータセンター事業開始」（2026-01-14） | 豊田通商株式会社 | 2026-01-14 | https://www.toyota-tsusho.com/press/detail/260114_006755.html | full |  |
+| S-TRG-E-004 | 宗谷グリーンデータセンターⅠ（仮称）概要（豊田通商・ユーラスエナジーHD、2026-01-14、PDF 11頁） | 豊田通商株式会社／株式会社ユーラスエナジーホールディングス | 2026-01-14 | https://www.toyota-tsusho.com/press/upload_files/202601141400_03.pdf | full |  |
+| S-MARUBENI-E-011 | 丸紅 採用情報トップページ | 丸紅株式会社 | 2026 | https://www.marubeni.com/jp/recruit/ | partial |  |
+| S-MARUBENI-E-010 | 丸紅 統合報告書2025 SECTION4 事業ポートフォリオ | 丸紅株式会社 | 2025 | https://www.marubeni.com/jp/ir/reports/integrated_report/pdf/2025_jp_04.pdf | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-MARUBENI-E-01 | hypotheses | candidate | 丸紅における設備・環境工学上の価値は、建築設備の自社設計・運用ではなく、海外ユーティリティ（地域冷房等）や発電・データセンターへの出資・事業開発とエネルギー属性（再エネ・証書）調達を通じて実現され、技術判断は提携先・EPC・運営会社に所在す |
+| V-TRG-E-004 | validations | inconclusive | 判定：登録（原文のまま）。丸紅の気候関連の研究開発費は年1千万円前後（森林保全・GHG削減等）で、設備技術の研究開発組織を示す費目はない。サウジ地域冷房の分担（冷却技術はUDEI）は形成データで、未使用の丸紅案件では検証できていない。反証条 |
+| V-XE-018 | validations | supports | 総合商社5社本体の空調研究は0〜1件（有報以外の媒体でも本体に技術成果なし）。不動産では運転法人の丸の内熱供給12件に対し三菱地所本体は最大5件、電力では熱源の保有・運転を担うKenes等の事業実装層と本体研究層が併存。運転責任を持つ法人に |
+| K-TRG-E-002 | counterexamples | revalidated | 石炭ネット容量が2019→2025年度で−53%でもScope1エネルギー起源CO2は−6%、Cat15発電は−9%で、Scope1+2減少の68%はScope2。石炭容量はScope1+2の駆動因ではない。 |
+| K-TRG-E-004 | counterexamples | revalidated | 双日が親会社だった施設運営子会社が、外気冷房・PUE1.11を開所時の事業価値の中心として公表。双日の施設事業で性能指標が開示されないという一般化、および豊田通商・丸紅のDC仮説（熱環境は電力に従属・稼働後まで出ない）に対する反例。 |
+| K-TRG-E-005 | counterexamples | revalidated | 総合商社の連結子会社が開設前に外気冷却・PUE目標1.3を公表。「熱環境の公表は稼働段階以降」「DC価値は電力・環境属性で代替される」の一般性に反する。 |
+| K-XE-010 | counterexamples | revalidated | Scope1+2の大きな段差（三菱地所FY2025のScope2−79%）が資産イベント・定義変更なしに電力調達属性の切替で生じる。分解式に調達属性項を追加しない限り「前2項が支配的」は成立しない。 |
+| H-TRG-E-02 | hypotheses | registered | 丸紅のScope1+2の変化は、(a) 連結子会社の入替と境界規則（清算・売却方針決定済み子会社の除外）によるScope1の変化と、(b) 購入電力の属性（再エネ調達とマーケット基準係数）によるScope2の変化で説明され、石炭火力ネット容 |
+| H-TRG-E-06 | hypotheses | registered | 丸紅が公表するデータセンター関連の価値指標が電力・再エネ調達・環境価値に偏るのは、丸紅がDCの設備運転責任を持たず（再エネ供給計画・事業開発を担当）、冷却・PUEの判断が運転主体（Yondr、丸の内ダイレクトアクセスの運営者）にあるためであ |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果 |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率 |
+| V-MARUBENI-ER-001 | validations | contradicts | 反例を確認。原仮説の機構（石炭ネット容量の削減→Scope1・2の減少）は不成立。炭素強度は58.3〜61.3kg/GJで一定で、石炭の比重低下に伴う炭素強度の低下はScope1に現れない。原仮説のうち『事務所・建物の設備効率改善は主因では |
+| V-MARUBENI-ER-009 | validations | supports | 事業領域では、DCの冷却・PUE基準は提携先・運営会社の名義にあり、地域冷房でも冷却技術はUDEIが担う（形成データ）。反証条件（丸紅が地域冷房・DC案件で設計・運転保守を直接担う、自社の設備系技術部門・研究所の公開）は発動しない。ただし丸 |
+| H-MARUBENI-E-02 | hypotheses | candidate | データセンター関連で丸紅が公表する価値指標は、冷却効率（PUE等）ではなく電力・再エネ調達量・環境価値（証書）であり、エネルギー属性の調達が物理的な省エネ・熱管理の代替指標として扱われる。 |
+| V-MARUBENI-ER-003 | validations | contradicts | 原仮説の解釈部分（エネルギー属性の調達が物理的な省エネ・熱管理の代替指標として扱われる）は棄却側。丸紅が関わる2件のDCでも、運営主体側では空調方式（大手町第2DCの空冷N+1）や設計PUE基準（Yondrの1.5以下）が開示されており、物 |
+| V-MARUBENI-ER-004 | validations | contradicts | 開発主体のYondrは、案件の稼働前に設計PUE1.5以下を資金充当の適格基準として掲げ、冷却技術・ISO50001・運用データ共有を戦略に置く。性能指標は稼働後ではなく開発・資金調達段階で現れるという反例の型は丸紅の提携先でも成立し、『D |
+| H-MARUBENI-E-03 | hypotheses | candidate | 丸紅グループのScope1・2の減少は、事務所・建物の設備効率改善よりも、石炭火力のネット容量削減や資産の入替・売却（ポートフォリオ変更）に主として駆動される。 |
+| V-MARUBENI-ER-002 | validations | mixed | 予測2（Scope1の5%超変化年に連結子会社の売却・清算・新規連結が開示される）：該当年はFY2022→23（−5.1%）とFY2024→25（−11.6%）。いずれも燃料熱量の同程度の減少（−8.0%、−11.4%）を伴うが、環境データ |
+| V-MARUBENI-ER-005 | validations | supports | 予測1：Yondrは設計PUE1.5以下と冷却技術を自社名義で開示し、丸の内DAの新DCでは空調方式（空冷N+1）が開設時に公表された。丸紅本体の同案件の公表には性能指標がない。反証条件（運転主体の開示にもPUE・冷却指標がない）は発動しな |
+| H-TRG-E-10 | hypotheses | registered | 【クラスタ等価構造モデル：排出の段差】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 運用効率項 で表され、前2項が支配的で、建物設備を含む運用効率項は年1〜2%程度以 |
+| V-MARUBENI-ER-006 | validations | mixed | 丸紅のScope1+2の年5%超の変化はFY2024→25（−9.9%）の1回で、同年度に定義変更はなく（定義変更はFY2023→24に集中、その年は−4.2%）、特定済みの資産イベントもなく、燃料活動量の減少（−11.4%）として現れた。 |
+| V-MARUBENI-ER-007 | validations | inconclusive | 丸紅で年5%超のScope1+2変化はFY2024→25の1件のみで、同年度に定義変更・調達属性変更（再エネ比率は22→20%と逆方向）はなく、資産イベントは特定できない（燃料活動量−11.4%）。1件中0件が説明されるが標本1で、予測の『 |
+| V-MARUBENI-ER-008 | validations | inconclusive | 丸紅本体の有報の研究開発欄は記載なし、気候関連研究開発費は年1千万円前後で、設備研究組織は確認できない（既存証拠）。DCの冷却・PUEの判断はYondr（Energy and Sustainability専門家、Development Te |
+| V-TRG-E-005 | validations | mixed | 判定：改訂（H-TRG-E-06へ）。エネルギー消費量は17,515→14,445千GJ（−18%）、再エネ比率は23→20%で、両者は同期しない（反証条件は発動しない）が、「再エネ比率は証書調達で上昇する」という予測前半は外れた。同クラス |
+| V-TRG-E-006 | validations | contradicts | 判定：改訂（H-TRG-E-02へ）。予測1（石炭持分容量の減少年度にScope1が低下）は不成立：2019→2025年度で容量−53%に対しScope1エネルギー起源CO2は−6%、Cat15発電は−9%（弾性0.17）。Scope1+2 |
+| V-TRG-E-026 | validations | supports | 丸紅のDC関連公表（丸の内DA 2022、Yondr 2024）は再エネ電力・証書が主題で、冷却・PUEの記載はない。転用は支持されるが、丸紅は両案件で運転主体ではない。 |
+| H-TRG-E-09 | hypotheses | registered | 【クラスタ仮説：運転責任所在＝性能指標の開示所在】総合商社グループでは、施設の物理性能指標（冷却方式・PUE・エネルギー原単位・冷媒）は、その施設の設備運転責任を持つ法人の開示にのみ現れ、商社本体の開示では資本（のれん・投資額）、電力量・電 |
+| H-TRG-E-11 | hypotheses | registered | 【クラスタ仮説：建物設備排出の境界外化】総合商社グループでは、建物設備（空調・冷凍冷蔵・照明）を起源とする運用排出の所在が算定境界の選択で決まる：直営・連結施設はScope2（住友商事の店舗・倉庫、伊藤忠の国内グループ会社）、加盟店舗はSc |
+| H-MARUBENI-ER-001 | hypotheses | registered | 丸紅グループのScope1+2の年次変化は、(a) 連結燃焼資産の燃料活動量（炭素強度は約58〜61kg-CO2/GJでほぼ一定）、(b) 算定定義（係数基準・GWP・連結範囲規則）、(c) 購入電力の暗黙排出係数（係数改定・国別係数）、( |
+| H-MARUBENI-ER-002 | hypotheses | registered | 【クラスタ等価構造モデル：排出の段差（改訂）】総合商社のScope1+2の年度変化は ΔE ≒ 資産・境界イベント（連結燃焼資産の出入り、連結範囲規則）＋算定定義の変更（係数基準・GWP）＋電力調達属性（再エネ契約・証書と暗黙係数）＋保持資 |
+| X-TRG-E-004 | transfers | supported | ポートフォリオ駆動は単一資産（Van Phong）で強く成立。ただし機構は「連結燃焼資産の出入り」であり、丸紅版の石炭容量機構ではない（H-TRG-E-02・H-TRG-E-10へ）。 |
+| X-TRG-E-005 | transfers | partially_supported | 段差は売却年度と一致、改訂は定義変更。 |
+| X-TRG-E-006 | transfers | testing | 2025年度の増加は海外グループ会社が主だが事象未特定。次年度の関係会社異動で判定。 |
+| X-TRG-E-009 | transfers | supported | 丸紅は運転主体でなく、公表は電力中心。転用元と同じ条件（開発・電力供給側の役割）で成立。独立証拠ではない。 |
+| X-TRS-E-010 | transfers | proposed | 同上（もう一方の50%株主）。両親会社の方針差がMISIの目標型にどう反映されるか。 |
+
+<!-- AUTO-SOURCES-END -->
