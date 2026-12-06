@@ -1,0 +1,29 @@
+{
+ "task_id": "SHIMIZU-equipment-W1",
+ "namespace": "SHIMIZU-E",
+ "extra_namespaces": [],
+ "company_id": "SHIMIZU",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "SHIMIZU-equipment-hvac_air",
+  "SHIMIZU-equipment-thermal",
+  "SHIMIZU-equipment-energy",
+  "SHIMIZU-equipment-wlc",
+  "SHIMIZU-equipment-connections",
+  "SHIMIZU-equipment-people_roles",
+  "SHIMIZU-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "公正取引委員会（jftc.go.jp）はAccess Deniedで本文取得不可、2020-12命令の内容は未確認（回避せず）",
+  "EDINET第124期（FY2025）有報は検索で見つからず未取得、最新は第123期（FY2024）",
+  "pdftotextは日本語フォント不足で使えずpypdfで抽出（表の列崩れの可能性）",
+  "電気集塵・SHASE賞・J-STAGE論文・BEMS実測・ZEB件数・設備収益・設備施工人材は未取得/未確認",
+  "公式サイトTCFDページの更新日不明、新旧表併存"
+ ]
+}

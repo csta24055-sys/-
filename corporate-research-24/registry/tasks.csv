@@ -337,12 +337,12 @@ SHIMIZU-general-external,SHIMIZU,general,external,planned,SHIMIZU-ID,companies/S
 SHIMIZU-general-technology,SHIMIZU,general,technology,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/technology.md,
 SHIMIZU-general-supplement,SHIMIZU,general,supplement,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/supplement.md,
 SHIMIZU-general-report,SHIMIZU,general,report,planned,SHIMIZU-general-history;SHIMIZU-general-market;SHIMIZU-general-finance;SHIMIZU-general-leaders;SHIMIZU-general-governance;SHIMIZU-general-business;SHIMIZU-general-young;SHIMIZU-general-mid;SHIMIZU-general-senior;SHIMIZU-general-employment;SHIMIZU-general-culture;SHIMIZU-general-external;SHIMIZU-general-technology;SHIMIZU-general-supplement;SHIMIZU-general-model,reports/general/15_SHIMIZU.md,
-SHIMIZU-equipment-hvac_air,SHIMIZU,equipment,hvac_air,planned,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/hvac_air.md,
-SHIMIZU-equipment-thermal,SHIMIZU,equipment,thermal,planned,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/thermal.md,
-SHIMIZU-equipment-energy,SHIMIZU,equipment,energy,planned,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/energy.md,
-SHIMIZU-equipment-wlc,SHIMIZU,equipment,wlc,planned,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/wlc.md,
-SHIMIZU-equipment-connections,SHIMIZU,equipment,connections,planned,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/connections.md,
-SHIMIZU-equipment-people_roles,SHIMIZU,equipment,people_roles,planned,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/people_roles.md,
+SHIMIZU-equipment-hvac_air,SHIMIZU,equipment,hvac_air,reviewed,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/hvac_air.md,merged:SHIMIZU-equipment-W1
+SHIMIZU-equipment-thermal,SHIMIZU,equipment,thermal,reviewed,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/thermal.md,merged:SHIMIZU-equipment-W1
+SHIMIZU-equipment-energy,SHIMIZU,equipment,energy,reviewed,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/energy.md,merged:SHIMIZU-equipment-W1
+SHIMIZU-equipment-wlc,SHIMIZU,equipment,wlc,reviewed,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/wlc.md,merged:SHIMIZU-equipment-W1
+SHIMIZU-equipment-connections,SHIMIZU,equipment,connections,reviewed,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/connections.md,merged:SHIMIZU-equipment-W1
+SHIMIZU-equipment-people_roles,SHIMIZU,equipment,people_roles,reviewed,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/people_roles.md,merged:SHIMIZU-equipment-W1
 SHIMIZU-equipment-report,SHIMIZU,equipment,report,planned,SHIMIZU-equipment-hvac_air;SHIMIZU-equipment-thermal;SHIMIZU-equipment-energy;SHIMIZU-equipment-wlc;SHIMIZU-equipment-connections;SHIMIZU-equipment-people_roles;SHIMIZU-equipment-model,reports/equipment/15_SHIMIZU.md,
 KAJIMA-ID,KAJIMA,identity,identity,planned,,companies/KAJIMA/identity.json,
 KAJIMA-general-history,KAJIMA,general,history,planned,KAJIMA-ID,companies/KAJIMA/general/areas/history.md,
@@ -688,7 +688,7 @@ MEC-equipment-snapshot,MEC,equipment,snapshot,planned,MEC-equipment-hvac_air;MEC
 MEC-equipment-hypotheses,MEC,equipment,hypotheses,planned,MEC-equipment-snapshot,companies/MEC/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 MJD-equipment-snapshot,MJD,equipment,snapshot,planned,MJD-equipment-hvac_air;MJD-equipment-thermal;MJD-equipment-energy;MJD-equipment-wlc;MJD-equipment-connections;MJD-equipment-people_roles,companies/MJD/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 MJD-equipment-hypotheses,MJD,equipment,hypotheses,planned,MJD-equipment-snapshot,companies/MJD/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
-SHIMIZU-equipment-snapshot,SHIMIZU,equipment,snapshot,planned,SHIMIZU-equipment-hvac_air;SHIMIZU-equipment-thermal;SHIMIZU-equipment-energy;SHIMIZU-equipment-wlc;SHIMIZU-equipment-connections;SHIMIZU-equipment-people_roles,companies/SHIMIZU/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+SHIMIZU-equipment-snapshot,SHIMIZU,equipment,snapshot,reviewed,SHIMIZU-equipment-hvac_air;SHIMIZU-equipment-thermal;SHIMIZU-equipment-energy;SHIMIZU-equipment-wlc;SHIMIZU-equipment-connections;SHIMIZU-equipment-people_roles,companies/SHIMIZU/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:SHIMIZU-equipment-W1
 SHIMIZU-equipment-hypotheses,SHIMIZU,equipment,hypotheses,planned,SHIMIZU-equipment-snapshot,companies/SHIMIZU/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 KAJIMA-equipment-snapshot,KAJIMA,equipment,snapshot,planned,KAJIMA-equipment-hvac_air;KAJIMA-equipment-thermal;KAJIMA-equipment-energy;KAJIMA-equipment-wlc;KAJIMA-equipment-connections;KAJIMA-equipment-people_roles,companies/KAJIMA/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 KAJIMA-equipment-hypotheses,KAJIMA,equipment,hypotheses,planned,KAJIMA-equipment-snapshot,companies/KAJIMA/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
