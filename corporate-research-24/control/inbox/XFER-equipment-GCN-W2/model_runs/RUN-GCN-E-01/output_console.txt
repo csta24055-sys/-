@@ -1,0 +1,131 @@
+{
+ "TAKENAKA": {
+  "years": [
+   "2019",
+   "2025"
+  ],
+  "sd_dlog_cat11": 0.394,
+  "sd_dlog_sales": 0.085,
+  "sd_dlog_cat1": 0.127,
+  "corr_cat11_sales": [
+   -0.402,
+   7
+  ],
+  "corr_dlog_cat11_dlog_sales": [
+   0.378,
+   6
+  ],
+  "volatility_ratio_cat11_to_sales": 4.64,
+  "corr_cat11_area": [
+   0.593,
+   7
+  ],
+  "cat11_per_area_t_per_m2": {
+   "2019": 1.917,
+   "2020": 2.059,
+   "2021": 0.907,
+   "2022": 1.298,
+   "2023": 1.249,
+   "2024": 1.344,
+   "2025": 1.156
+  },
+  "decomposition": {
+   "2019": {
+    "raw_t_per_m2": 1.829,
+    "coverage_adj_t_per_m2": 2.69
+   },
+   "2020": {
+    "raw_t_per_m2": 1.953,
+    "coverage_adj_t_per_m2": 3.338
+   },
+   "2021": {
+    "raw_t_per_m2": 0.797,
+    "coverage_adj_t_per_m2": 1.224
+   },
+   "2022": {
+    "raw_t_per_m2": 1.543,
+    "coverage_adj_t_per_m2": 2.26
+   },
+   "2023": {
+    "raw_t_per_m2": 1.143,
+    "coverage_adj_t_per_m2": 1.642
+   },
+   "2024": {
+    "raw_t_per_m2": 1.224,
+    "coverage_adj_t_per_m2": 1.547
+   },
+   "2025": {
+    "raw_t_per_m2": 0.818,
+    "coverage_adj_t_per_m2": 1.057
+   }
+  },
+  "change_2019_2025_pct": {
+   "opco2_total": -72.8,
+   "per_area_raw": -55.3,
+   "per_area_coverage_adj": -60.7
+  },
+  "trend_coverage_adj_pct_per_year": -13.5,
+  "trend_implied_change_6y_pct": -58.0,
+  "trend_resid_sd_log": 0.281,
+  "corr_zebcount_vs_cov_adj_intensity": [
+   -0.527,
+   7
+  ],
+  "ratio_cat11_to_opco2": {
+   "2019": 1.048,
+   "2020": 1.054,
+   "2021": 1.138,
+   "2022": 0.841,
+   "2023": 1.093,
+   "2024": 1.098,
+   "2025": 1.414
+  }
+ },
+ "KAJIMA": {
+  "years": [
+   "2021",
+   "2025"
+  ],
+  "sd_dlog_cat11": 0.539,
+  "sd_dlog_sales": 0.037,
+  "sd_dlog_cat1": 0.272,
+  "corr_cat11_sales": [
+   -0.004,
+   5
+  ],
+  "corr_dlog_cat11_dlog_sales": [
+   -0.006,
+   4
+  ],
+  "volatility_ratio_cat11_to_sales": 14.57
+ },
+ "OBAYASHI": {
+  "years": [
+   "2021",
+   "2025"
+  ],
+  "sd_dlog_cat11": 0.481,
+  "sd_dlog_sales": 0.073,
+  "sd_dlog_cat1": 0.446,
+  "corr_cat11_sales": [
+   0.967,
+   5
+  ],
+  "corr_dlog_cat11_dlog_sales": [
+   0.895,
+   4
+  ],
+  "volatility_ratio_cat11_to_sales": 6.59,
+  "corr_cat11_area": [
+   -0.939,
+   5
+  ],
+  "cat11_per_area_t_per_m2": {
+   "2021": 1.194,
+   "2022": 0.914,
+   "2023": 2.724,
+   "2024": 5.615,
+   "2025": 6.574
+  }
+ }
+}
