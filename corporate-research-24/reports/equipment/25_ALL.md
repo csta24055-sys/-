@@ -420,12 +420,13 @@ W7の統合はH-XE-01〜05を改訂し、後継H-ALL-E-01〜05を登録した（
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-ALL-equipment-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_ALL.md`
-- 指摘件数（重大度×状態）：major resolved 8、minor open 1・resolved 11
+- 指摘件数（重大度×状態）：major resolved 8、minor open 5・resolved 11
 - 修正：ALL-equipment-W7FIX／修正記録 `audit/findings/equipment_ALL_fixlog.md`
 - 修正の独立再検証：AUDIT-ALL-equipment-R-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_ALL_recheck.md`
 - 統合の再検証で見つかった指摘への第2次修正：ALL-equipment-W7FIX2／修正記録 `audit/findings/equipment_ALL_fixlog2.md`
 - その修正の独立再検証：AUDIT-equipment-RSB-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_ALL_recheck2.md`
-- 未解決の指摘（1件）：AUD-EQU-ALL-RSB-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘 4 件
+- 未解決の指摘（5件）：AUD-EQU-ALL-RSB-01（minor）、AUD-FIN-EQU-01（minor）、AUD-FIN-EQU-02（minor）、AUD-FIN-EQU-03（minor）、AUD-FIN-EQU-04（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-JPOWER-ER-001（revalidated）、K-JPOWER-ER-002（revalidated）、K-TEPCO-ER-002（revalidated）、K-SOJITZ-ER-001（revalidated）、K-OBAYASHI-ER-001（revalidated）、K-TAKENAKA-ER-001（revalidated）、K-MEC-ER-001（revalidated）、K-MEC-ER-003（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-JPOWER-ER-001：V-ALL-E-006 mixed（訂正済→V-ALL-EF-003）・V-KRV-E-001 mixed・V-ALL-EF-003 mixed（真の反例）；K-JPOWER-ER-002：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-002 mixed（真の反例）；K-TEPCO-ER-002：V-ALL-E-006 mixed（訂正済→V-ALL-EF-003）・V-KRV-E-006 mixed・V-ALL-EF-003 mixed（真の反例）；K-SOJITZ-ER-001：V-ALL-E-008 mixed（訂正済→V-ALL-EF-005）・V-KRV-E-008 mixed・V-ALL-EF-005 mixed（真の反例）；K-OBAYASHI-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-ALL-EF-002 mixed；K-TAKENAKA-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-009 contradicts（訂正済→V-KRV2-E-002）・V-ALL-EF-002 mixed・V-KRV2-E-002 contradicts・V-KRV2-E-004 inconclusive（真の反例）；K-MEC-ER-001：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-013 mixed（真の反例）；K-MEC-ER-003：V-ALL-E-008 mixed（訂正済→V-ALL-EF-005）・V-KRV-E-015 inconclusive・V-ALL-EF-005 mixed（真の反例とは認めず）・発見者の判定と不一致。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 

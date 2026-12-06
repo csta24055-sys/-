@@ -507,6 +507,7 @@ H-XE-05の予測3は、2種類の指標を区別して改版するのが妥当�
 - 指摘件数（重大度×状態）：major resolved 1、minor resolved 3
 - 修正：KANDENKO-equipment-W7FIX／修正記録 `audit/findings/equipment_KANDENKO_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R4-W7／判定 **pass**／記録 `audit/reviews/equipment_KANDENKO_recheck.md`
+- 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘なし
 - 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-EIC-E-002（revalidated）、K-EIC-E-003（revalidated）、K-EIC-E-007（revalidated）、K-XE-005（revalidated）、K-XE-006（revalidated）、K-CHUBU-ER-001（revalidated）、K-EXEO-ER-001（revalidated）、K-EXEO-ER-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-CHUBU-ER-001：V-ALL-E-007 mixed（訂正済→V-ALL-EF-004）・V-KRV-E-004 mixed・V-ALL-EF-004 mixed（真の反例）；K-EXEO-ER-001：V-KRV-E-011 mixed（真の反例）；K-EXEO-ER-002：V-ALL-E-001 mixed（訂正済→V-ALL-EF-001）・V-ALL-EF-001 mixed。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
