@@ -1,0 +1,20 @@
+period  basis                     lead_share  food_margin  pred1(>=50%)  falsifier_zone(<40%)
+FY2009  operating_profit_JGAAP         48.9%       1.37%         False                 False
+FY2010  operating_profit_JGAAP         53.4%       1.04%          True                 False
+FY2015  operating_profit_IFRS          57.8%       0.64%          True                 False
+FY2016  operating_profit_IFRS          65.6%       1.09%          True                 False
+FY2018  operating_profit_IFRS          62.9%       1.61%          True                 False
+FY2019  operating_profit_IFRS          68.8%       0.95%          True                 False
+FY2020  operating_profit_IFRS          76.5%       0.61%          True                 False
+FY2021  operating_profit_IFRS          67.3%       1.24%          True                 False
+FY2022  operating_profit_IFRS          53.2%       1.19%          True                 False
+FY2024  operating_profit_IFRS          61.7%       2.19%          True                 False
+FY2025  operating_profit_IFRS          63.9%       2.46%          True                 False
+FY2020  net_profit_owners_IFRS         62.7%       0.61%          True                 False
+FY2021  net_profit_owners_IFRS         52.3%       0.88%          True                 False
+FY2022  net_profit_owners_IFRS         47.5%       0.64%         False                 False
+FY2023  net_profit_owners_IFRS         63.7%          NA          True                 False
+FY2024  net_profit_owners_IFRS         62.4%       0.86%          True                 False
+FY2025  net_profit_owners_IFRS         64.9%       1.50%          True                 False
+net-basis FY2020-2025: min 47.5% max 64.9% periods<50%: ['FY2022']
+operating-basis FY2009-2025: min 48.9% max 76.5% periods<50%: ['FY2009']
