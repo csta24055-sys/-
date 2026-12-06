@@ -54,3 +54,7 @@
 | V-KRV-E-009 | H-XE-03の再検証で現場燃料を活動量として扱った。排出の構成要素でない活動量（連結売上・単体建設事業売上）で再試験すると、4年とも原単位項が優勢である。反例K-TAKENAKA-ER-001は真の反例として残るが、欠けている項は活動量ではなく建設の現場燃料原単位（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-002 | XFER-equipment-K2-W7K |
 | V-KRV-E-012 | H-XE-03の再検証で現場燃料を活動量として扱った。FY2024の論拠（Scope1が現場燃料と同方向）は撤回。反例K-KAJIMA-ER-001が真の反例として成り立つのはFY2022に限られ、FY2023〜FY2025はScope1と活動量が逆方向（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-003 | XFER-equipment-K2-W7K |
 | V-TRG-E-016 | 前提「関係内容不変」は誤り（K-ITOCHU-ER-001：第99期以降、営業上の取引欄が『業務受託』から『－』に変化）。判定（H-TRG-E-04の棄却）は維持し、前提を置き換えた（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-005 | XFER-equipment-K2-W7K |
+| C-ALL-GF-005 | 三機FY2024の期首受注残/売上を「台帳になし」とした（正本RUN-SANKI-GR-01に0.79）。受注残の厚い年はFY2021〜FY2025の5年で、量と価格がともに上がったのは2年（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-001 | ALL-general-W7FIX2 |
+| V-ALL-GF-005 | 予測2の成立を「3局面中1つ」としたが、正しくは5年中2年（FY2023・FY2024）。判定mixedは不変（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | V-ALL-GF2-001 | ALL-general-W7FIX2 |
+| C-ALL-GF-007 | 三機の女性管理職比率M-SANKI-G-077を年度の規則で落としていた。女性管理職比率×本体人員シェアは−0.71（n=20）、HVC中央値2.9（2社）（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-003 | ALL-general-W7FIX2 |
+| C-ALL-GF-008 | 「支持指数の変化は最大約0.13」は出力で裏付けがない（最大約0.10）。訂正記録の二重計上を防ぐ規則をRUN-ALL-GF2-03に実装（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-002 | ALL-general-W7FIX2 |

@@ -525,5 +525,45 @@
    "V-KRV2-E-005"
   ],
   "found_by": "XFER-equipment-K2-W7K"
+ },
+ {
+  "ids": [
+   "C-ALL-GF-005"
+  ],
+  "problem": "三機FY2024の期首受注残/売上を「台帳になし」とした（正本RUN-SANKI-GR-01に0.79）。受注残の厚い年はFY2021〜FY2025の5年で、量と価格がともに上がったのは2年（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2）",
+  "correct_ids": [
+   "C-ALL-GF2-001"
+  ],
+  "found_by": "ALL-general-W7FIX2"
+ },
+ {
+  "ids": [
+   "V-ALL-GF-005"
+  ],
+  "problem": "予測2の成立を「3局面中1つ」としたが、正しくは5年中2年（FY2023・FY2024）。判定mixedは不変（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2）",
+  "correct_ids": [
+   "V-ALL-GF2-001"
+  ],
+  "found_by": "ALL-general-W7FIX2"
+ },
+ {
+  "ids": [
+   "C-ALL-GF-007"
+  ],
+  "problem": "三機の女性管理職比率M-SANKI-G-077を年度の規則で落としていた。女性管理職比率×本体人員シェアは−0.71（n=20）、HVC中央値2.9（2社）（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2）",
+  "correct_ids": [
+   "C-ALL-GF2-003"
+  ],
+  "found_by": "ALL-general-W7FIX2"
+ },
+ {
+  "ids": [
+   "C-ALL-GF-008"
+  ],
+  "problem": "「支持指数の変化は最大約0.13」は出力で裏付けがない（最大約0.10）。訂正記録の二重計上を防ぐ規則をRUN-ALL-GF2-03に実装（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2）",
+  "correct_ids": [
+   "C-ALL-GF2-002"
+  ],
+  "found_by": "ALL-general-W7FIX2"
  }
 ]
