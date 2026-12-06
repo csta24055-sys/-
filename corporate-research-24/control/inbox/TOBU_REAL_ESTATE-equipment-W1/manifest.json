@@ -1,0 +1,30 @@
+{
+ "task_id": "TOBU_REAL_ESTATE-equipment-W1",
+ "namespace": "TOBU_REAL_ESTATE-E",
+ "extra_namespaces": [],
+ "company_id": "TOBU_REAL_ESTATE",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "TOBU_REAL_ESTATE-equipment-hvac_air",
+  "TOBU_REAL_ESTATE-equipment-thermal",
+  "TOBU_REAL_ESTATE-equipment-energy",
+  "TOBU_REAL_ESTATE-equipment-wlc",
+  "TOBU_REAL_ESTATE-equipment-connections",
+  "TOBU_REAL_ESTATE-equipment-people_roles",
+  "TOBU_REAL_ESTATE-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearch上限（200回/ターン）に到達し検索エンジン経由の探索（EDINET有報DOCID・J-STAGE・特許・SHASE賞・東京都報告書・CDP）が未実施",
+  "gBizINFO検索がHTTP405で法人番号・上場有無の公的確認が未取得",
+  "東武エネルギーマネジメント公式サイトはメンテナンス表示で内容未取得",
+  "PCF『性能・品質』節は画像で本文抽出不能",
+  "統合報告書は48頁中該当頁（p.23-25,36,47-48）のみ読了",
+  "東武不動産個社の環境・設備・エネルギーデータは公開確認できず（欠測であり存在否定ではない）"
+ ]
+}
