@@ -1,0 +1,38 @@
+{
+ "task_id": "TOBU_REAL_ESTATE-general-W1",
+ "namespace": "TOBU_REAL_ESTATE-G",
+ "extra_namespaces": [],
+ "company_id": "TOBU_REAL_ESTATE",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "TOBU_REAL_ESTATE-general-history",
+  "TOBU_REAL_ESTATE-general-market",
+  "TOBU_REAL_ESTATE-general-finance",
+  "TOBU_REAL_ESTATE-general-leaders",
+  "TOBU_REAL_ESTATE-general-governance",
+  "TOBU_REAL_ESTATE-general-business",
+  "TOBU_REAL_ESTATE-general-young",
+  "TOBU_REAL_ESTATE-general-mid",
+  "TOBU_REAL_ESTATE-general-senior",
+  "TOBU_REAL_ESTATE-general-employment",
+  "TOBU_REAL_ESTATE-general-culture",
+  "TOBU_REAL_ESTATE-general-external",
+  "TOBU_REAL_ESTATE-general-technology",
+  "TOBU_REAL_ESTATE-general-supplement",
+  "TOBU_REAL_ESTATE-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearchの利用上限に達し、報道・学術・行政処分・決算公告・社史の探索が未実施",
+  "国税庁法人番号サイト名称検索URLが404、gBizINFOがHTTP405のため法人番号未確認（アクセス制限は回避せず）",
+  "第196期以前の有価証券報告書（約20年前）は東武IRページの一覧になく未取得",
+  "東武不動産は非上場で単体財務諸表・株価が欠測（親会社数値で代用しない）",
+  "社員紹介・キャリア採用ページはWebFetch要約のみ（本文未精読）",
+  "国会会議録は語検索1件（無関係）のみ。旧称での検索は未実施"
+ ]
+}
