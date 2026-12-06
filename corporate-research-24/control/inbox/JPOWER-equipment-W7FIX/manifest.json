@@ -1,0 +1,6 @@
+{"task_id":"JPOWER-equipment-W7FIX","namespace":"JPOWER-EF","extra_namespaces":[],"company_id":"JPOWER","layer":"equipment","role":"report_fixer","model_requested":"opus/high","completes_tasks":[],"task_status_after_merge":"reviewed",
+ "outputs":[{"src":"files/report.md","dest":"reports/equipment/04_JPOWER.md","replace":true},
+            {"src":"files/fixlog.md","dest":"audit/findings/equipment_JPOWER_fixlog.md","replace":true},
+            {"src":"files/model.md","dest":"companies/JPOWER/equipment/models/README.md","replace":true},
+            {"src":"files/run","dest":"evidence/model_runs/RUN-JPOWER-EF-01","replace":true}],
+ "read_shared":true,"complete":true,"blockers":[]}
