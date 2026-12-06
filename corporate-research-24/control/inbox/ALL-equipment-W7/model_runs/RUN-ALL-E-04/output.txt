@@ -9,3 +9,7 @@ tech_role_vs_parent_direct {"tech_role=True|parent_direct=False": 5, "tech_role=
 tech_role_vs_parent_direct_robust_subset {"tech_role=True|parent_direct=False": 4, "tech_role=False|parent_direct=False": 7, "tech_role=True|parent_direct=True": 7}
 n_robust_subset 18
 share_unconfirmed_cells 0.106
+design_or_construction_P_vs_parent_direct {"dc_P=False|parent_direct=False": 13, "dc_P=True|parent_direct=True": 10, "dc_P=True|parent_direct=False": 1}
+exceptions_to_dc_rule ["EXEO"]
+operation_or_maintenance_P_without_design_construction ["TEPCO", "JPOWER", "TOYOTA_TSUSHO", "MISI"]
+caution "link_parent=直接 is coded as revenue of the reporting entity from providing the technology to third parties; the dc_P cross-tab is a consistency check of the coding, not an independent test."

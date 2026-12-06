@@ -44,13 +44,21 @@ cross = collections.Counter((tj(r), r['link_parent'] == '直接') for r in rows)
 # robustness: restrict to companies whose row is backed by >=2 readable primary-source claims
 robust = [r for r in rows if grade[r['company']]['n_primary_readable'] >= 2]
 cross_r = collections.Counter((tj(r), r['link_parent'] == '直接') for r in robust)
+dc = lambda r: any('P' in r[ro].split(';') for ro in ('設計', '施工'))
+own_only = lambda r: tj(r) and not dc(r)
+cross_dc = collections.Counter((dc(r), r['link_parent'] == '直接') for r in rows)
+exceptions = [r['company'] for r in rows if dc(r) != (r['link_parent'] == '直接')]
+own_facility_only = [r['company'] for r in rows if own_only(r)]
 unknown_share = round(sum(r[ro] == '?' for r in rows for ro in ROLES) / (len(rows) * len(ROLES)), 3)
 out = {'unresolved_ids': unresolved, 'evidence_grade': grade, 'role_code_counts': {k: dict(v) for k, v in role_counts.items()},
        'cluster_share_entity_itself_P': cluster_P, 'cluster_share_group_P_or_S': cluster_group,
        'link_pairs_parent_group': {f'{a}->{b}': n for (a, b), n in links.items()}, 'by_parent_type': {k: dict(v) for k, v in by_type.items()},
        'tech_role_vs_parent_direct': {f'tech_role={a}|parent_direct={b}': n for (a, b), n in cross.items()},
        'tech_role_vs_parent_direct_robust_subset': {f'tech_role={a}|parent_direct={b}': n for (a, b), n in cross_r.items()}, 'n_robust_subset': len(robust),
-       'share_unconfirmed_cells': unknown_share}
+       'share_unconfirmed_cells': unknown_share,
+       'design_or_construction_P_vs_parent_direct': {f'dc_P={a}|parent_direct={b}': n for (a, b), n in cross_dc.items()},
+       'exceptions_to_dc_rule': exceptions, 'operation_or_maintenance_P_without_design_construction': own_facility_only,
+       'caution': 'link_parent=直接 is coded as revenue of the reporting entity from providing the technology to third parties; the dc_P cross-tab is a consistency check of the coding, not an independent test.'}
 json.dump(out, open(here/'output.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 with open(here/'output.txt', 'w', encoding='utf-8') as f:
     for k, v in out.items(): f.write(k + ' ' + json.dumps(v, ensure_ascii=False) + '\n')
