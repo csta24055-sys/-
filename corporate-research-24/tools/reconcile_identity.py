@@ -111,6 +111,21 @@ def main():
     comps = load_json('config/companies.json')
     for c in comps:
         out, issues = reconcile(c['id'], sources)
+        corr_p = ROOT / f'companies/{c["id"]}/identity_corrections.json'
+        if corr_p.is_file():
+            # coordinator-maintained, evidence-backed corrections found after reconciliation (each needs a claim/source ID)
+            for corr in json.loads(corr_p.read_text(encoding='utf-8')):
+                if not corr.get('evidence_ids') or any(x not in sources and not x.startswith('C-') for x in corr['evidence_ids']):
+                    issues.append(f'correction without resolvable evidence: {corr}')
+                    continue
+                if corr.get('field') == 'boundaries':
+                    for b in out.get('boundaries') or []:
+                        if b.get('entity') == corr['entity']:
+                            b.update(corr['set'])
+                            b['corrected_by'] = corr['evidence_ids']
+                else:
+                    out[corr['field']] = corr['set']
+                out.setdefault('corrections', []).append(corr)
         print(f'{c["id"]:18s} {out["status"]:10s} {out.get("legal_name")} {out.get("corporate_number")} {issues}')
         if write:
             (ROOT / f'companies/{c["id"]}/identity.json').write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

@@ -84,11 +84,17 @@
     {
       "period": "2001〜2026",
       "entity": "伊藤忠丸紅鉄鋼株式会社",
-      "relation": "subsidiary",
-      "scope_note": "取込比率50.0%（統合レポート）。連結／持分法の区分と丸紅との共同保有構造は有報で要確認＝境界未確定",
+      "relation": "equity_method_affiliate",
+      "scope_note": "議決権50.0%（丸紅と共同保有）。有報（2009年3月期・2016年3月期・2026年3月期）で持分法適用関連会社／関連会社・ジョイント・ベンチャーに区分され、連結子会社ではない（C-ITOCHU-G2-012）",
       "source_ids": [
         "S-ITOCHU-G-001",
         "S-ITOCHU-G-002"
+      ],
+      "corrected_by": [
+        "C-ITOCHU-G2-012",
+        "S-ITOCHU-G2-001",
+        "S-ITOCHU-G2-002",
+        "S-ITOCHU-G2-003"
       ]
     },
     {
@@ -137,5 +143,22 @@
     "securities_code",
     "listed"
   ],
-  "verification_issues": []
+  "verification_issues": [],
+  "corrections": [
+    {
+      "field": "boundaries",
+      "entity": "伊藤忠丸紅鉄鋼株式会社",
+      "set": {
+        "relation": "equity_method_affiliate",
+        "scope_note": "議決権50.0%（丸紅と共同保有）。有報（2009年3月期・2016年3月期・2026年3月期）で持分法適用関連会社／関連会社・ジョイント・ベンチャーに区分され、連結子会社ではない（C-ITOCHU-G2-012）"
+      },
+      "evidence_ids": [
+        "C-ITOCHU-G2-012",
+        "S-ITOCHU-G2-001",
+        "S-ITOCHU-G2-002",
+        "S-ITOCHU-G2-003"
+      ],
+      "found_by": "ITOCHU-general-W5 open issue; applied by coordinator 2026-12-07"
+    }
+  ]
 }
