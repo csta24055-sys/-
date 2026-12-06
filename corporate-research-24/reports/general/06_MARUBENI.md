@@ -448,3 +448,111 @@ FY2025の利益水準は過去最高圏にある。ただし、金融・リー�
   - AUD-GEN-MARUBENI-03：全期間の考察と結論の「経路の移行」を、持分増加の構成の変化に限定した。あわせて、交絡の3点を併記した。
   - AUD-GEN-MARUBENI-04：FY2015の表記を623億円に統一した。
 - 本修正版は再検証待ちである。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 248 件、解決された資料 27 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-MARUBENI-G2-003 | 国税庁法人番号公表サイト 丸紅株式会社の情報（法人番号9010001008776） | 国税庁 | 2021-06-04 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010001008776 | full |  |
+| S-MARUBENI-G2-004 | Gビズインフォ 丸紅株式会社（法人番号9010001008776）基本情報・特許・認定 | 経済産業省 gBizINFO（国税庁・特許庁・EDINET等の集約） | 2026-12-06 | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=9010001008776 | partial |  |
+| S-MARUBENI-G-001 | 丸紅株式会社 有価証券報告書 第102期（2025年度） | 丸紅株式会社 / EDINET | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAY4.pdf | partial |  |
+| S-MARUBENI-G2-001 | 丸紅株式会社 有価証券報告書 第92期（平成27年度） | 丸紅株式会社 / EDINET | 2016-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007V9S.pdf | partial |  |
+| S-MARUBENI-G2-002 | 丸紅株式会社 有価証券報告書 第82期（平成17年度）（EDINET提出書類 2006/06/23、第三者サイトkabupro.jpがPDFを配信） | 丸紅株式会社（EDINET提出書類の第三者ミラー: 株主プロ） | 2006-06-23 | http://www.kabupro.jp/edp/20060623/0060DGMT.pdf | partial |  |
+| S-TRG-G-001 | 丸紅株式会社 有価証券報告書 第97期（2020年4月1日〜2021年3月31日） | 丸紅株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LO78.pdf | partial |  |
+| S-MARUBENI-G-002 | 丸紅株式会社 有価証券報告書 第91期（平成26年度） | 丸紅株式会社 / EDINET | 2015-06-19 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1004YP4.pdf | partial | S-MARUBENI-E-002 |
+| S-MARUBENI-GF-001 | Financial Results of Shoshas for the year ended March 31, 2002（総合商社各社の決算一覧、英文） | 一般社団法人日本貿易会（Japan Foreign Trade Council） | unknown | https://www.jftc.or.jp/english/balancesheet_e_pdfs/200203Shoshas-eng.pdf | full |  |
+| S-MARUBENI-GF-004 | Financial Results of Shoshas for the year ended March 31, 2006（総合商社各社の決算一覧、英文） | 一般社団法人日本貿易会（Japan Foreign Trade Council） | unknown | https://www.jftc.or.jp/english/balancesheet_e_pdfs/200603Shoshas-eng.pdf | full |  |
+| S-MARUBENI-GF-002 | Financial Results of Shoshas for the year ended March 31, 2003（総合商社各社の決算一覧、英文） | 一般社団法人日本貿易会（Japan Foreign Trade Council） | unknown | https://www.jftc.or.jp/english/balancesheet_e_pdfs/200303Shoshas-eng.pdf | full |  |
+| S-MARUBENI-GF-003 | Financial Results of Shoshas for the year ended March 31, 2004（総合商社各社の決算一覧、英文） | 一般社団法人日本貿易会（Japan Foreign Trade Council） | unknown | https://www.jftc.or.jp/english/balancesheet_e_pdfs/200403Shoshas-eng.pdf | full |  |
+| S-MARUBENI-G-004 | 第150回国会 参議院 政治倫理の確立及び選挙制度に関する特別委員会 2000年11月20日 林紀子発言（ロッキード事件・丸紅への言及） | 国立国会図書館 国会会議録検索システム | 2000-11-20 | https://kokkai.ndl.go.jp/txt/115014578X01020001120/179 | partial |  |
+| S-MARUBENI-G-005 | 衆議院 外務委員会 2006年4月21日 谷本龍哉発言（ロッキード事件丸紅ルート裁判への言及） | 国立国会図書館 国会会議録検索システム | 2006-04-21 | https://kokkai.ndl.go.jp/txt/116403968X01120060421/29 | partial |  |
+| S-MARUBENI-G2-005 | 第186回国会 参議院 外交防衛委員会 2014年5月22日 牧野たかお大臣政務官答弁（丸紅・JICA・外務省のODA排除措置） | 国立国会図書館 国会会議録検索システム | 2014-05-22 | https://kokkai.ndl.go.jp/txt/118613950X01720140522/175 | partial |  |
+| S-MARUBENI-G2-006 | 丸紅 新卒・キャリア採用 オープン採用情報（2027年度入社） | 丸紅株式会社 | 2026-12-06 | https://www.marubeni-recruit.com/new-graduate/open | full |  |
+| S-MARUBENI-G2-010 | 丸紅 数字で知る丸紅（社員・働き方・事業の数値） | 丸紅株式会社 | 2026-12-06 | https://www.marubeni-recruit.com/company/data | full |  |
+| S-CORE-006 | Yahoo Finance chart API 月次株価 8002.T (Marubeni Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8002.T?range=max&interval=1mo&events=div,split | full |  |
+| S-MARUBENI-G-006 | U.S. Department of Justice, Marubeni Corporation Sentenced for Foreign Bribery Violations（検索結果要約のみ確認） | U.S. Department of Justice | 2014-05-15 | https://www.justice.gov/opa/pr/marubeni-corporation-sentenced-foreign-bribery-violations | metadata_only |  |
+| S-MARUBENI-G2-011 | U.S. Department of Justice, Marubeni Corporation Sentenced for Foreign Bribery Violations（本文取得再試行） | U.S. Department of Justice | 2014-05-15 | https://www.justice.gov/opa/pr/marubeni-corporation-sentenced-foreign-bribery-violations | not_retrieved | S-MARUBENI-G-006 |
+| S-MARUBENI-G-003 | CiNii Research 検索「丸紅 社史」書誌記録（丸紅社史1974、丸紅本史1984、丸紅通史2008 ほか） | CiNii Research（国立情報学研究所） | 2026-12-06 | https://cir.nii.ac.jp/opensearch/all?q=%E4%B8%B8%E7%B4%85%20%E7%A4%BE%E5%8F%B2&format=json&count=16 | metadata_only |  |
+| S-MARUBENI-G2-009 | 丸紅 人財マネジメント（GC2027グループ人財戦略・人財開発・健康経営） | 丸紅株式会社 | 2026-12-06 | https://www.marubeni-recruit.com/culture/hr-management | full |  |
+| S-MARUBENI-G2-007 | 丸紅 新卒・キャリア採用 Career Vision採用情報（2027年度入社） | 丸紅株式会社 | 2026-12-06 | https://www.marubeni-recruit.com/new-graduate/career-vision | full |  |
+| S-MARUBENI-G2-008 | 丸紅 採用FAQ（新卒・キャリア共通／新卒採用） | 丸紅株式会社 | 2026-12-06 | https://www.marubeni-recruit.com/recruit-info/faq | partial |  |
+| S-TRG-G-002 | 住友商事株式会社 有価証券報告書 第153期（2020年4月1日〜2021年3月31日） | 住友商事株式会社（EDINET提出） | 2021-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJW1.pdf | partial |  |
+| S-TRG-G-003 | 双日株式会社 有価証券報告書 第18期（2020年4月1日〜2021年3月31日） | 双日株式会社（EDINET提出） | 2021-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJNH.pdf | partial | S-SOJITZ-E-004 |
+| S-TOYOTA_TSUSHO-G-005 | 豊田通商 有価証券報告書 第99期 | 豊田通商株式会社 (EDINET) | 2020-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IVAP.pdf | partial |  |
+| S-SUMITOMO_CORP-G-002 | 住友商事株式会社 有価証券報告書 第151期（2018年4月〜2019年3月） | 関東財務局提出（EDINET） | 2019-06-21 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G2LA.pdf | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-MARUBENI-GR-05 | hypotheses | registered | GC2027期間（FY2025〜FY2027）の丸紅は、株主還元後フリーキャッシュフロー（営業資金増減等を除く会社定義）の3か年累計黒字と持分比率の非低下を同時に維持し、大型の一過性損失が生じても配当の累進性を維持する資本配分の規律の下で運… |
+| K-TRG-G-07 | counterexamples | revalidated | 双日の本体就業人員は2011→2026年に+21%と増加し、出向比率は30.1%→21.5%へ低下。丸紅型の「本体固定・出向拡大」はクラスタ共通ではない（非弾性のみ共通）。 |
+| H-MARUBENI-G-01 | hypotheses | candidate | 丸紅の連結利益の年変動は、少数の大型事業投資（資源・穀物・不動産・リース等）の評価損益・売却益・減損が主導し、定常的な商品取引収益ではない。GC2027期は資本配分規律（還元後FCF黒字）で変動を吸収する設計へ移行している。 |
+| H-TRG-G-03 | hypotheses | registered | 総合商社の利益変動は非対称である：損失・大幅減益（前年比−30%以下）年は減損等の一過性損益が主導し、増益年は実態（市況・事業）損益が主導することが多い。 |
+| V-TRG-G-005 | validations | mixed | 丸紅2020年3月期の損失は複数の大型投資の減損主導で原仮説と整合。伊藤忠では一過性の前年差が純利益前年差の二乗和の65%を説明するが、一過性主導の年は10年中4年で、反証条件（実態が過半を説明）に該当する年が多数。減益年（FY2020・F… |
+| V-MARUBENI-GR-001 | validations | mixed | 丸紅でもFY2015（−41%）は前年差で一過性が改善（+332〜+913億円）し実態が悪化（約−672億円）しており、「年変動は少数大型案件の一過性が主導」という一般形は丸紅自身でも成立しない年がある。FY2014・FY2019の損失・大… |
+| K-TRG-G-09 | counterexamples | revalidated | 伊藤忠FY2016〜FY2025で、一過性損益の変化が実態の変化を上回った年は10年中4年で、増益年の多くは実態主導。 |
+| H-MARUBENI-G-02 | hypotheses | candidate | 提出会社（本体）の人員は約4,200〜4,400人で固定的に管理され、連結人員の増加（M&A・事業会社拡大）は子会社が吸収する。本体は投資管理・グループ機能へ移り、若手は出向・事業会社経験を通じて現場知識を得る。 |
+| H-MARUBENI-GR-01 | hypotheses | registered | 丸紅の提出会社（本体）人員は、FY2010以降、連結人員の変化に非弾性（年次弾性<0.2）で4,000〜4,460人の帯に管理され、M&A等による連結増は子会社層が吸収する。ただし20年の長期では本体人員は人事方針の局面で水準が移る（FY2… |
+| V-TRG-G-006 | validations | supports | 提出会社従業員は4,020〜4,458人（CV 3.0%）、連結変化に対する弾性0.14、Gavilon取得年（連結+17.4%）でも+3.0%。出向比率は28.2%→31.0%→31.9%と上昇。予測・反証条件とも支持側。 |
+| V-TRG-G-019 | validations | mixed | 弾性<0.2と取得年の本体安定は5社すべてで成立。長期水準は伊藤忠+3.3%・住友商事−5.2%で丸紅と同型、双日+21.0%・豊田通商−10.2%は±5%の固定予測から外れる。出向比率の上昇は丸紅のみで、双日・住友商事・伊藤忠は低下。共通… |
+| V-MARUBENI-GR-002 | validations | mixed | FY2010以降の非弾性（年次傾き0.12、FY2013の連結+17.4%でも本体+3.0%）とFY2014以降の出向比率上昇（28.2→31.9%）は再確認された。一方、FY2005→FY2015に本体は+24.6%（3,562→4,43… |
+| H-MARUBENI-G-03 | hypotheses | candidate | 社長の出身部門は、その時点の経営課題（財務健全化→エネルギー資源の再編→電力・グリーン→次世代事業・投資管理）に対応して移り変わり、特定の商品部門が定着的に社長を輩出する構造ではない。 |
+| H-TRG-G-11 | hypotheses | registered | 総合商社の社長は、単一商品部門の長としての経歴だけでなく、全社横断機能（経営企画・財務/CFO・デジタル/次世代事業・海外地域統括・海外事業会社トップ）の経験を就任前に経る。 |
+| V-TRG-G-007 | validations | inconclusive | 「経営課題に対応して出身部門が移る」は課題を事後に割り当てられるため反証不能。反証条件（4代中3代が同一部門）は満たされず「特定部門の定着なし」は記述として成立するが、n=4で偶然と区別できない。 |
+| H-MARUBENI-G-04 | hypotheses | candidate | 共同出資会社への営業切り出し（鉄鋼：2001年伊藤忠丸紅鉄鋼）は、低粗利・商品取引型事業の人員と資本を軽くし、残る金属セグメントを資源・リサイクル中心へ寄せる効果を持つが、利益構成への効果は個別に検証が必要。 |
+| V-TRG-G-008 | validations | inconclusive | 金属セグメント利益の持分法内訳（伊藤忠丸紅鉄鋼の取込額）は本タスクで取得できず、判定不能。人員面（金属の提出会社276人・連結528人）は予測と整合するが反証力が低い。 |
+| H-MARUBENI-GR-02 | hypotheses | registered | 出資の評価損益が損益変動の主経路である総合商社では、損失・大幅減益（前年比−30%以下）の初年は減損等の一過性損益の悪化が前年差を主導するが、市況低迷が2年以上続く場合の2年目以降の減益は、一過性損益が高水準のまま横ばい（前年差では中立）と… |
+| V-XG-012 | validations | contradicts | 電力の損失・回復は燃料費・期ずれ・調整力費用という経常費用の変化で生じ（関電FY2015の回復は経常費用−5,131億円、順位相関−0.56〜−0.65）、一過性損益が主導していない。損失年の一過性主導という非対称性は電力に転用できない。 |
+| V-MARUBENI-GR-005 | validations | mixed | 電力（K-XG-005）は仮説の適用範囲外として扱うのが妥当（H-TRG-G-03は総合商社に限定済み）。丸紅内ではFY2014（減損・のれん減損）とFY2019（エネルギー・穀物等の減損）は一過性主導で整合するが、FY2015（−41%）… |
+| H-TRG-G-04 | hypotheses | registered | 総合商社の持分比率は、損失・包括損益マイナス・資産膨張・大型取得のいずれかによる1〜6ptのショックを受けても、主に利益蓄積によって1〜3年で回復する（自己修復的な資本の時定数）。大型投資は主因の一つにすぎず、回復に資産入替が必須ではない。 |
+| H-MARUBENI-GR-03 | hypotheses | registered | 総合商社の持分比率は、損失・包括損益マイナス・資産膨張・大型取得による1〜6ptのショックの後、ショック後の利益（包括利益）が正であれば1〜3年で回復する。回復の構成は、利益・包括利益、資本性調達（永久劣後ローン・優先株・転換社債の転換）、… |
+| V-XG-011 | validations | mixed | 中部電力は−2.6ptのショックから2年で利益により回復し、時定数1〜3年と整合。東京電力は5.1%から2年でFY2010水準（10.5%）に戻ったが、FY2012の回復は当期純損失△6,853億円の下での機構の1兆円出資によるもので、仮説… |
+| V-MARUBENI-GR-004 | validations | mixed | 回復年数はFY2015ショックが1年、FY2019ショックが3年で予測（1〜3年）と整合。FY2019後の回復は包括利益によるもので外部資本の注入はない（劣後ローンはむしろ負債へ置換）。一方、FY2016の回復では持分増加366,671百万… |
+| H-TRG-G-05 | hypotheses | registered | 総合商社の大型出資の減損は、取得が市況ピーク期に集中し、顕在化が商品価格下落・外部需要ショック期に複数社で同期して起きる。取得から顕在化までの5〜10年の遅れは独立の変数ではなく、この二つの時期の時間差として現れる。 |
+| V-XG-013 | validations | mixed | 電力ではFY2011〜FY2012に東電・関電・中部が同時に経常損失（外部ショックへの同期）で同期性は成立。総合建設のトラフはFY2021〜FY2024に分散（大林FY2021、竹中FY2022、清水・大成FY2023、鹿島FY2024）し… |
+| H-TRG-G-10 | hypotheses | registered | 総合商社5社では、提出会社（本体）人員は連結人員の変化とM&Aに対して非弾性（年次対数変化の弾性値<0.2）であり、本体人員の長期変化は連結規模ではなく各社固有の人事方針（採用・出向定義・再雇用）で決まる。 |
+| H-MARUBENI-GR-04 | hypotheses | registered | 総合商社5社の提出会社（本体）人員は、年次の対数変化（境界変更年を除く連続年の対の回帰）で連結人員に非弾性（傾き<0.2）であり、連結+10%以上の年でも本体は±3%以内にとどまる。長期差分の弾性は窓に含まれる人事方針の局面（採用拡大期・抑… |
+| V-XG-001 | validations | mixed | 年次回帰の傾きは−0.02〜+0.12で登録版の予測（<0.2）と一致し、連結+10%超の年の本体変化は±3%以内。一方、長期差分では丸紅0.26、双日0.39と0.2を超え、伊藤忠0.03、住友商事0.16、豊田通商−0.12。本体人員の… |
+| V-XG-002 | validations | contradicts | 非弾性（<0.2）が成り立ったのはエクシオ（0.07、年次0.11）のみ。総合建設0.43〜0.74、空調設備0.56・0.58、関電工1.03（年次0.68）、三菱地所1.16、MISI（2022→2026年4月）約1.8。ただしM&A年… |
+| V-MARUBENI-GR-003 | validations | mixed | 丸紅の長期差分0.26はFY2005→FY2010（ε=1.08）の同時拡大局面を窓に含むことで生じ、FY2010→FY2025は0.09、FY2015→FY2025は−0.18。年次回帰はFY2015を含めて0.12（除外時0.14）で登… |
+| V-XG-022 | validations | supports | 三菱地所の歴代社長は海外事業部門担当（木村）、経理・総務・経営企画（杉山）、ロックフェラーグループ社（中島）と全社横断・海外統括の経歴を持つ。三機の2026年社長は三井物産出身で当社のデジタル改革推進副本部長を経た。少数事例で予測と整合。 |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
+| V-MARUBENI-GR-006 | validations | mixed | 予測1に対応するM&A年（FY2013、Gavilon取得期、連結+17.4%）の本体変化は+3.0%で±5%以内（ただしこの点は作成者も使用）。一方、FY2005→FY2010には総合商社の丸紅で本体と連結がほぼ同率で拡大（ε≈1.08）… |
+| H-XG-04 | hypotheses | registered | 自己資本比率がショック後に戻る時定数は業種に固有ではなく、ショック後の利益率（内部留保の速度）と外部資本の注入で決まる。利益が数期続けて負の規制業種では、1〜3年での回復は公的資本の注入なしには起きず、注入後の回復は利益の回復と規制上の料金… |
+| V-MARUBENI-GR-007 | validations | supports | FY2019（損失1期）後は利益が正に戻り、外部資本なしに3年で回復した。FY2015（損失なし・包括損益マイナス）は1年で回復し、資本性調達（劣後ローン）が持分増加の過半を占めたが、それを除いても回復は達成されている。FY2001（損失）… |
+| V-VAL-G-028 | validations | inconclusive | 作成者外のデータで判定できる予測はない。一般形（年次の非弾性）は住友商事の年次推定で支持された（H-TRG-G-10の分岐）。丸紅固有の帯と出向比率は未検定である。 |
+| H-VAL-G-02 | hypotheses | registered | 総合商社5社の提出会社人員は、連結人員の年次変化に非弾性である（傾き<0.2）。推定法は次のように固定する。人員は有報の「提出会社の従業員数」（統合報告書の非財務指標は用いない）とする。10対以上の連続年の年次対数差のOLS傾きを用い、連結… |
+| V-VAL-G-009 | validations | supports | 豊田通商の2016年3月期（親会社帰属当期損益は67,571→△19,280百万円）は損失の初年に当たる。固定資産減損71,993百万円と、繰延税金資産の見直しによる税負担（税引前利益76,769百万円に対し法人所得税77,552百万円）が… |
+| H-VAL-G-03 | hypotheses | registered | 出資・権益の評価損益が大きい総合商社の大幅減益年（前年比−30%以下）の主導経路は、外乱の型と局面の段階で決まる。資源価格の下落型の初年は減損等の一過性が主導する（豊田通商2016年3月期、住友商事FY2014）。下落が2年以上続く場合、2… |
+| V-VAL-G-006 | validations | supports | 伊藤忠（どの改訂版の作成者も使っていない）の持分比率系列で、1pt以上のショック3件を見た。FY2007→FY2008は18.5%→16.36%で翌年20.1%、FY2014→FY2015は28.4%→27.3%で翌年29.6%、FY201… |
+| H-VAL-G-01 | hypotheses | registered | 総合商社の持分比率ER＝E/Aの変化は ΔlnER＝ΔlnE−ΔlnA に分解でき、持分Eの増加は当期利益−還元＋OCI＋資本性調達の和である。1〜6ptのショックの後、当期利益が黒字（g>0）で、総資産の伸びが持分の伸びを上回らなければ、… |
+| V-VAL-G-003 | validations | supports | 年次OLS傾きは、全14対で−0.010、連結／Δ／≥10%の年を除く11対で−0.040、+10%以上の年だけを除く13対で−0.063であり、いずれも0.2未満だった。連結+10%以上の年の本体変化は、FY2018→FY2019（連結+… |
+| V-VAL-G-029 | validations | inconclusive | 作成者外のデータで判定できる予測はない。 |
+| K-XG-003 | counterexamples | revalidated | 年次回帰の弾性は5社とも0.2未満だが、長期差分（FY2005→FY2025、FY2010→FY2025）では丸紅0.26、双日0.39と0.2を超える。登録版の反証条件「弾性値が0.2以上となる社が出る」は推定法（年次か長期か）で結論が変… |
+| K-XG-004 | counterexamples | revalidated | 東京電力の連結自己資本比率は10.5%→5.1%（FY2011）から2年でFY2010水準に戻ったが、FY2012の純資産増加は当期純損失△6,853億円の下で機構の1兆円出資（増資）により生じた。「回復は主に利益蓄積」という機構は、損失が… |
+| K-MARUBENI-GR-02 | counterexamples | returned | 丸紅の持分比率はFY2015の−1.29ptのショックから1年で回復したが、持分増加366,671百万円の約66%は2016年8月の永久劣後特約付ローン（IFRS上その他資本性金融商品243,589百万円）で、包括利益は約42%にとどまった… |
+| K-XG-005 | counterexamples | revalidated | 電力の大幅減益・損失年は燃料費・期ずれ・調整力費用という経常費用の変化で生じ、一過性損益が主導していない（関電FY2015の回復は経常費用−5,131億円）。損失の一過性主導という非対称性は、資産（出資）の評価損が損益変動の主経路である業態… |
+| K-MARUBENI-GR-01 | counterexamples | returned | 丸紅FY2015の大幅減益（−41%）は、会社説明では「減損損失が主因」だが、前年差では一過性と識別できる項目が+332〜+913億円の改善、経常的項目が約−672億円の悪化で、実態の悪化が主導した。v2の予測（−30%以下の年は一過性の悪… |
+| X-TRG-G-001 | transfers | partially_supported | 伊藤忠は一過性損益を会社定義で開示しており分解可能。一過性主導は10年中4年（減益年は2/2で一過性主導）。非対称形（H-TRG-G-03）としてのみ転用可能。 |
+| X-TRG-G-006 | transfers | supported | 本体非弾性・取得年安定は成立。出向比率は29.2→27.2%で低下し、出向増の部分は不適用。 |
+| X-TRG-G-007 | transfers | partially_supported | 本体非弾性は成立、出向比率は35.8→33.2%で低下。連結人員の伸び自体が小さい（+9%）ため検定力が低い。 |
+| X-TRG-G-009 | transfers | partially_supported | 非弾性は成立するが本体就業人員は+21%（2011→2026）と増加、出向比率は30.1→21.5%に低下。再建後の採用回復という固有要因。 |
+| X-TRG-G-003 | transfers | partially_supported | 丸紅FY2019の低下（−5.1pt）は当期損失・包括損益マイナスが原因で、投資ではない。回復は3年。 |
+| X-TRG-G-011 | transfers | partially_supported | 丸紅FY2019の減損は2010年代の大型投資で形は一致。ただし市況ショック年への同期が強く、遅れの独立性は未確認。 |
+| X-TRG-G-013 | transfers | partially_supported | 丸紅の社長も財務・CDIO等の全社横断機能経由が多いが、2019年就任社長は電力部門長中心。H-TRG-G-11として再定式化。 |
+| X-XG-001 | transfers | refuted | 総合建設5社の長期弾性0.43〜0.74。本体が施工主体で、内部成長に本体人員が追随する。 |
+| X-XG-002 | transfers | refuted | 三機0.56、高砂0.58。ただし高砂のM&A年（FY2025）は0.20で、M&A分には非弾性。 |
+| X-XG-004 | transfers | refuted | 三菱地所FY2007→FY2025で1.16（本体就業人員の伸びが連結を上回る）。 |
+| X-XG-005 | transfers | refuted | MISIは2022→2026年4月で連結+7.5%、単体+13.6%（約1.8）。兼松は連結がほぼ横ばいで判定不能。 |
+| X-XG-025 | transfers | refuted | 損失は経常費用（燃料）主導。 |
+| X-XG-003 | transfers | partially_supported | エクシオ0.07（M&A・子会社層成長）は成立、関電工1.03（本体主導の内部成長）は不成立。 |
+| X-XG-024 | transfers | partially_supported | 中部は成立、東京電力は公的資本注入による回復。 |
+| X-XG-026 | transfers | partially_supported | 同期性は成立、減損主導ではない。 |
+| X-XG-027 | transfers | partially_supported | 同一局面だが時期は1〜3年分散。 |
+| X-XG-040 | transfers | supported | 三菱地所の社長は全社横断機能を経る。 |
+| X-XG-041 | transfers | supported | 三機の現社長はデジタル改革推進を経由。 |
+
+<!-- AUTO-SOURCES-END -->
