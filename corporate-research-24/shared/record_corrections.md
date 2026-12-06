@@ -51,3 +51,6 @@
 | V-ALL-E-008 | H-XE-05で便益の帰属を契約形態で分けていなかった（ケネス／鹿島ESではエネルギーを顧客が調達）（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-005 | ALL-equipment-W7FIX |
 | V-ALL-E-009 | H-VAL-E-007の期間分割相関の差を有意とみなしていた。Fisher zでは標本誤差と区別できない（p=0.229〜1.0、24比較）。期間ラベルも暦年に修正（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-006 | ALL-equipment-W7FIX |
 | C-ALL-E-006 | 役割行列のコード化に誤りがあった。EXEO・ITOCHU・KANEMATSU・MISI・JPOWER・TOYOTA_TSUSHO・TEPCOの17セルを再コード化し、規則比較の例外は0/1/0となった（RUN-ALL-EF-02）（統合監査 AUDIT-ALL-equipment-W7 の指摘） | C-ALL-EF-001 | ALL-equipment-W7FIX |
+| V-KRV-E-009 | H-XE-03の再検証で現場燃料を活動量として扱った。排出の構成要素でない活動量（連結売上・単体建設事業売上）で再試験すると、4年とも原単位項が優勢である。反例K-TAKENAKA-ER-001は真の反例として残るが、欠けている項は活動量ではなく建設の現場燃料原単位（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-002 | XFER-equipment-K2-W7K |
+| V-KRV-E-012 | H-XE-03の再検証で現場燃料を活動量として扱った。FY2024の論拠（Scope1が現場燃料と同方向）は撤回。反例K-KAJIMA-ER-001が真の反例として成り立つのはFY2022に限られ、FY2023〜FY2025はScope1と活動量が逆方向（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-003 | XFER-equipment-K2-W7K |
+| V-TRG-E-016 | 前提「関係内容不変」は誤り（K-ITOCHU-ER-001：第99期以降、営業上の取引欄が『業務受託』から『－』に変化）。判定（H-TRG-E-04の棄却）は維持し、前提を置き換えた（独立再検証 XFER-equipment-K2-W7K（W7K2）） | V-KRV2-E-005 | XFER-equipment-K2-W7K |
