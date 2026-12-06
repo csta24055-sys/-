@@ -1,0 +1,46 @@
+{
+ "task_id": "XFER-general-W7S1",
+ "namespace": "SUC1G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "auditor",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/KANDENKO_successor.md",
+   "dest": "audit/findings/general_KANDENKO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/OBAYASHI_successor.md",
+   "dest": "audit/findings/general_OBAYASHI_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/EXEO_successor.md",
+   "dest": "audit/findings/general_EXEO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/SHIMIZU_successor.md",
+   "dest": "audit/findings/general_SHIMIZU_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/TOYOTA_TSUSHO_successor.md",
+   "dest": "audit/findings/general_TOYOTA_TSUSHO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/MEC_successor.md",
+   "dest": "audit/findings/general_MEC_successor.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}

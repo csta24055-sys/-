@@ -1,0 +1,46 @@
+{
+ "task_id": "XFER-general-W7S2",
+ "namespace": "SUC2G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "auditor",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/TEPCO_successor.md",
+   "dest": "audit/findings/general_TEPCO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/SANKI_successor.md",
+   "dest": "audit/findings/general_SANKI_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/SOJITZ_successor.md",
+   "dest": "audit/findings/general_SOJITZ_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/KAJIMA_successor.md",
+   "dest": "audit/findings/general_KAJIMA_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/MISI_successor.md",
+   "dest": "audit/findings/general_MISI_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/MJD_successor.md",
+   "dest": "audit/findings/general_MJD_successor.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}
