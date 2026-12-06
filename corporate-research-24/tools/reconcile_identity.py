@@ -18,12 +18,18 @@ def norm_name(s):
     if not s:
         return ''
     s = re.sub(r'[\s　]', '', str(s))
+    # drop annotations such as （英訳名 ...） / (通称 ...) appended by workers
+    s = re.sub(r'[（(][^）)]*[）)]', '', s)
     s = s.replace('株式会社', '').replace('(株)', '').replace('（株）', '')
     return s
 
 
 def norm_num(s):
-    return re.sub(r'\D', '', str(s)) if s else ''
+    # first contiguous digit run (workers sometimes append notes containing other IDs)
+    if not s:
+        return ''
+    m = re.search(r'\d{4,13}', str(s))
+    return m.group(0) if m else ''
 
 
 def reconcile(cid, sources):
@@ -42,6 +48,13 @@ def reconcile(cid, sources):
               'headquarters', 'parent_or_major_shareholders', 'predecessor_entities', 'boundaries', 'consolidation_notes'):
         if prop.get(k) not in (None, '', []):
             out[k] = prop[k]
+    single = []
+    if check:
+        for k in ('legal_name_en', 'corporate_number', 'securities_code', 'established', 'headquarters'):
+            if prop.get(k) in (None, '', []) and check.get(k) not in (None, '', []):
+                out[k] = check[k]
+                single.append(k)
+    out['single_source_fields'] = single  # stated by only one W1 task; not cross-checked
     srcs = [s for s in (prop.get('source_ids') or []) if s in sources]
     missing = [s for s in (prop.get('source_ids') or []) if s not in sources]
     if missing:

@@ -1,0 +1,37 @@
+{
+ "task_id": "SUMITOMO_CORP-general-W1",
+ "namespace": "SUMITOMO_CORP-G",
+ "extra_namespaces": [],
+ "company_id": "SUMITOMO_CORP",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "SUMITOMO_CORP-general-history",
+  "SUMITOMO_CORP-general-market",
+  "SUMITOMO_CORP-general-finance",
+  "SUMITOMO_CORP-general-leaders",
+  "SUMITOMO_CORP-general-governance",
+  "SUMITOMO_CORP-general-business",
+  "SUMITOMO_CORP-general-young",
+  "SUMITOMO_CORP-general-mid",
+  "SUMITOMO_CORP-general-senior",
+  "SUMITOMO_CORP-general-employment",
+  "SUMITOMO_CORP-general-culture",
+  "SUMITOMO_CORP-general-external",
+  "SUMITOMO_CORP-general-technology",
+  "SUMITOMO_CORP-general-supplement",
+  "SUMITOMO_CORP-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "検索予算上限のためFY2015前後の有価証券報告書の書類IDを特定できず（FY2018有報の5年表で補完）",
+  "採用ページ https://www.sumitomocorp.com/ja/jp/careers は404",
+  "統合報告書・社史書誌・裁判/行政処分資料・学術論文は未取得",
+  "有報のキャッシュ・フロー・アロケーションは画像で数値未取得",
+  "法人番号未取得"
+ ]
+}
