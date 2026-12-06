@@ -1,0 +1,15 @@
+company,fy,disclosed_event_same_year,event_type,claim_id,event_ef,effective_on_computed_value
+OBAYASHI,2022,yes,procurement_attribute(renewable electricity 822->63084MWh),C-OBAYASHI-ER-005,yes,yes
+OBAYASHI,2023,yes,procurement_attribute(parent renewable electricity 63084->111864MWh = 100% of parent electricity),C-OBAYASHI-ER-003,yes,yes
+OBAYASHI,2024,no(unconfirmed in read range),,C-OBAYASHI-ER-005,no(unconfirmed in read range),no
+OBAYASHI,2025,yes,fuel_substitution(GTL/renewable diesel),C-OBAYASHI-ER-005,yes,yes
+KAJIMA,2022,no,,C-KAJIMA-ER-010,no,no
+KAJIMA,2023,no,,C-KAJIMA-ER-010,no,no
+KAJIMA,2024,no,,C-KAJIMA-ER-010,no,no
+KAJIMA,2025,yes,procurement_attribute(green power first booked; carbon-neutral city gas),C-KAJIMA-ER-010,yes,yes
+TAKENAKA,2020,no,,C-TAKENAKA-ER-004,no,no
+TAKENAKA,2021,no,,C-TAKENAKA-ER-004,no,no
+TAKENAKA,2022,no,,C-TAKENAKA-ER-004,no,no
+TAKENAKA,2023,yes(effect unknown),third-party verification started,C-TAKENAKA-ER-004,yes(effect unknown),unknown(third-party verification note only)
+TAKENAKA,2024,no,,C-TAKENAKA-ER-004,no,no
+TAKENAKA,2025,yes,basis_switch(location->market)~51% of decrease,C-GCN-E-021;C-TAKENAKA-ER-002,yes(gas scope CO2->GHG; basis switch excluded from the computed location-based series),opposite_direction(GHG adds gases -> upward; observed change downward)
