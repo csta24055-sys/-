@@ -404,3 +404,90 @@ CO2/石炭はほぼ定数であり（C-PWR-E-014）、国内Scope1の年変化�
 - 修正：JPOWER-equipment-W7FIX（2026-12-06）。AUD-EQU-JPOWER-01（FY2025改良工事費の記録と予測1の in-sample 明記、後続検定をFY2026以降に限定）、AUD-EQU-JPOWER-02（FY2023改良工事費の補完と同一窓での再計算）、AUD-EQU-JPOWER-03（FY2025の区分別内訳とシナリオ2の観測指標の区別）、AUD-EQU-JPOWER-04（排出段差の代替説明の列挙と「同期」水準への表現修正）に対応した。修正内容は audit/findings/equipment_JPOWER_fixlog.md。
 - 監査所見（知見3の見出しの水準）にもあわせて対応し、「通読範囲で確認できない」水準に改めた。
 - 本修正版は再検証待ちである。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 162 件、解決された資料 34 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-JPOWER-E-017 | 国税庁 法人番号公表サイト 電源開発株式会社 変更履歴 | 国税庁 |  | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010001050764 | partial |  |
+| S-JPOWER-E-001 | 電源開発 有価証券報告書 第73期（2024年4月〜2025年3月） | 電源開発株式会社（EDINET提出） | 2025-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4NR.pdf | partial | S-JPOWER-G-001 |
+| S-JPOWER-ER-002 | 電源開発 有価証券報告書 第67期（会社IR掲載PDF、EDINET提出書類の印刷版） | 電源開発株式会社 | 2019-06 | https://www.jpower.co.jp/ir/pdf/houkoku67q4.pdf | partial | S-JPOWER-G-004 |
+| S-JPOWER-ER-003 | 電源開発 有価証券報告書 第68期（会社IR掲載PDF、EDINET提出書類の印刷版） | 電源開発株式会社 | 2020-06 | https://www.jpower.co.jp/ir/pdf/houkoku68q4.pdf | partial |  |
+| S-JPOWER-ER-005 | 電源開発 有価証券報告書 第70期（会社IR掲載PDF、EDINET提出書類の印刷版） | 電源開発株式会社 | 2022-06 | https://www.jpower.co.jp/ir/pdf/houkoku70q4.pdf | partial | S-JPOWER-G-005 |
+| S-PWR-E-011 | 電源開発 有価証券報告書 第72期（2023年4月〜2024年3月） | 電源開発株式会社（会社IR掲載PDF、EDINET提出書類の印刷版） | 2024-06 | https://www.jpower.co.jp/ir/pdf/houkoku72q4.pdf | partial |  |
+| S-JPOWER-E-002 | J-POWER ESGデータ（環境負荷データ・GHG排出量・人財データ） | 電源開発株式会社 |  | https://www.jpower.co.jp/sustainability/esg_data/other/ | full |  |
+| S-JPOWER-ER-001 | J-STAGE 検索API（service=3）所属機関=電源開発ほかグループ会社名、本文語=空調・換気・集じん・脱硫・石炭灰・ボイラ・揚水・ダム・地熱・ガス化・騒音・温排水／全件 の検索結果件数と空調ヒット15件の書誌 | 科学技術振興機構 J-STAGE |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=電源開発&text=空調 | metadata_only |  |
+| S-PWR-E-010 | 電源開発 有価証券報告書 第74期（2025年4月〜2026年3月） | 電源開発株式会社（会社IR掲載PDF、EDINET提出書類の印刷版） | 2026-06 | https://www.jpower.co.jp/ir/pdf/houkoku74q4.pdf | partial |  |
+| S-JPOWER-E-005 | J-POWERグループ統合報告書2023 補足資料〈E〉環境負荷への対策 | 電源開発株式会社 |  | https://www.jpower.co.jp/ir/pdf/rep2023/23_e3-1.pdf | full |  |
+| S-JPOWER-E-007 | J-POWER 火力発電事業について | 電源開発株式会社 |  | https://www.jpower.co.jp/bs/karyoku/kar00100.html | full |  |
+| S-JPOWER-E-008 | J-POWER 火力発電所一覧（2025年4月1日現在） | 電源開発株式会社 |  | https://www.jpower.co.jp/bs/karyoku/ichiran.html | full |  |
+| S-JPOWER-E-009 | J-POWER 化石電源のゼロエミッション化への取り組み | 電源開発株式会社 |  | https://www.jpower.co.jp/bs/karyoku/rd/ | partial |  |
+| S-JPOWER-ER-004 | 電源開発 有価証券報告書 第69期（会社IR掲載PDF、EDINET提出書類の印刷版） | 電源開発株式会社 | 2021-06 | https://www.jpower.co.jp/ir/pdf/houkoku69q4.pdf | partial |  |
+| S-JPOWER-ER-006 | 電源開発 有価証券報告書 第71期（会社IR掲載PDF、EDINET提出書類の印刷版） | 電源開発株式会社 | 2023-06 | https://www.jpower.co.jp/ir/pdf/houkoku71q4.pdf | partial |  |
+| S-VAL-E-005 | 電源開発株式会社 有価証券報告書 第63期 | 電源開発株式会社（EDINET） | 2015-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100522X.pdf | partial | S-JPOWER-G-003 |
+| S-VAL-E-004 | 電源開発株式会社 有価証券報告書 第64期 | 電源開発株式会社（EDINET） | 2016-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007SXK.pdf | partial | S-JPOWER-GR-001 |
+| S-VAL-E-002 | 電源開発株式会社 有価証券報告書 第65期 | 電源開発株式会社（EDINET） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AMEJ.pdf | partial | S-JPOWER-GR-002 |
+| S-VAL-E-003 | 電源開発株式会社 有価証券報告書 第66期 | 電源開発株式会社（EDINET） | 2018-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100DC43.pdf | partial | S-JPOWER-GR-003 |
+| S-VAL-E-001 | 電源開発株式会社 有価証券報告書 第74期 | 電源開発株式会社（EDINET） | 2026-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YISC.pdf | partial | S-JPOWER-G-002 |
+| S-CORE-004 | Yahoo Finance chart API 月次株価 9513.T (Electric Power Development Co., Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/9513.T?range=max&interval=1mo&events=div,split | full |  |
+| S-JPOWER-E-003 | J-POWERグループ統合報告書2026 ESG補足資料 国内事業に伴うINPUT/OUTPUT【2025年度】 | 電源開発株式会社 |  | https://www.jpower.co.jp/ir/pdf/rep2026/26_e1-1.pdf | full |  |
+| S-JPOWER-E-004 | J-POWERグループ統合報告書2026 ESG補足資料 循環型社会形成の推進 | 電源開発株式会社 |  | https://www.jpower.co.jp/ir/pdf/rep2026/26_e3-2.pdf | full |  |
+| S-JPOWER-E-010 | J-POWER 新卒採用 部門を知る | 電源開発株式会社 |  | https://www.jpower.co.jp/recruit/new/jobfield/ | partial |  |
+| S-JPOWER-E-012 | J-POWER 新卒採用トップ（人を知る・プロジェクト一覧） | 電源開発株式会社 | 2026-11-10 | https://www.jpower.co.jp/recruit/new/ | partial |  |
+| S-JPOWER-E-016 | J-POWER 多様なビジネス展開（卸供給・VPP等） | 電源開発株式会社 |  | https://www.jpower.co.jp/bs/other/oth00100.html | full |  |
+| S-PWR-E-012 | J-POWERグループ統合報告書2023 補足資料〈E〉国内事業に伴うINPUT/OUTPUT【2022年度】 | 電源開発株式会社 | 2023 | https://www.jpower.co.jp/ir/pdf/rep2023/23_e1-1.pdf | full |  |
+| S-JPOWER-E-015 | J-POWER 地熱発電事業 | 電源開発株式会社 |  | https://www.jpower.co.jp/bs/renewable_energy/geothermal/ | partial |  |
+| S-JPOWER-E-006 | J-POWERグループ統合報告書2024 補足資料〈E：環境編〉カーボンニュートラルに向けた取り組み | 電源開発株式会社 | 2024 | https://www.jpower.co.jp/ir/pdf/rep2024/24_e2-1.pdf | partial |  |
+| S-JPOWER-E-014 | J-POWER エンジニアリングソリューション | 電源開発株式会社 |  | https://www.jpower.co.jp/bs/sol10000.html | full |  |
+| S-JPOWER-E-013 | J-POWER エンジニアリングテクノロジー | 電源開発株式会社 |  | https://www.jpower.co.jp/bs/tec10000.html | full |  |
+| S-JPOWER-E-011 | J-POWER 新卒採用 人財育成（CDP・研修制度） | 電源開発株式会社 |  | https://www.jpower.co.jp/recruit/new/environment/development/ | partial |  |
+| S-VAL-E-006 | J-STAGE WebAPI（service=3）照会表 VAL-E：所属＝電力7社・JERA・日本原子力発電・ガス7社・電力系通信子会社・電気工事会社14社・デベロッパー10社 × 本文語（空調・蓄熱・需給調整・デマンドレスポンス・負荷平準化・データセンター・冷却・ガス化・ダム・ボイラ）× 発行年 | 科学技術振興機構（J-STAGE） | 2026-12-07（照会時点の索引） | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=<所属>&text=<語>&pubyearfrom=<年>&pubyearto=<年>&count=1 | full |  |
+| S-PWR-E-001 | J-STAGE 検索API（service=3）所属機関=東京電力／関西電力／中部電力／電源開発、全文語=空調／全件 の検索結果集合 | 科学技術振興機構 J-STAGE |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=<社名>&text=空調 | metadata_only |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-VAL-E-012 | validations | mixed | 発電専業の本体は日本原子力発電0/56（0%）、JERA 2/22（9.1%）で、反証閾値10%未満（ダム・ボイラ等の件数が空調以上）。電源開発は2025年0/23、2026年0/12（照会時点）で予測1の途中経過は整合する。一方、小売・需… |
+| V-VAL-E-013 | validations | mixed | 予測1：FY2025の改良工事費は79,922百万円で、予測帯65,000〜85,000に入る（支持）。予測3：海外が総額の31.9%を占めたFY2025でも改良工事費は前年比+12.5%で、減少しない（支持）。FY2014〜FY2017（… |
+| H-VAL-E-001 | hypotheses | registered | 【電力クラスタ・分岐統合】電力グループの建築設備（空調・蓄熱・ZEB）知識がどの法人名義に現れるかは、需要側事業の有無ではなく、各法人が建物・需要側設備について技術判断（設計・運転・顧客設備の提案・自社施設の改修）を担うかで決まる。研究＝本… |
+| H-PWR-E-10 | hypotheses | registered | J-POWERの大気排出原単位（NOx・SOx）は『安定』ではなく設備群の構成（高経年機の停止・休止）で段階的に変化し、石炭1t当たりCO2は炭素含有で決まり一定である。石炭灰有効利用率は外部需要に上限づけられ90〜97%の範囲に留まる。 |
+| H-JPOWER-EF-001 | hypotheses | registered | 電源開発の既存設備改良工事費（有報注記）は、大型新設（大間原子力・大間幹線）が工程未定のなかで、単調ではないが中期的に増加する傾向をもち（FY2018→FY2025 年率約6.2%、前年比減少はFY2022の−3.5%のみ）、海外新設・移行… |
+| H-JPOWER-ER-002 | hypotheses | registered | 電源開発の国内設備投資は、大型新設（大間原子力・大間幹線）が工程未定のなかで既存設備の維持更新が主体となり、既存設備改良工事費は高経年化に応じて逓増する（FY2018〜FY2024で年率約5%）。改良工事費は海外新設や移行投資の多寡とは独立… |
+| V-JPOWER-ER-002 | validations | mixed | 電源開発を三層構造の例外とする部分は維持される：所属=電源開発の空調比率は全期間1.3%（15/1,140）、2015〜2025年1.7%（4/239）で予測『5%未満』の範囲。ただし駆動差『需要側事業の有無』は、本体が技術者・運転者型で全… |
+| V-PWR-E-014 | validations | supports | ロケーション基準の揚水除外値10万tは前年14万tから-28.6%で予測範囲（±30%）の内側、マーケット基準では-21%。反証条件（±50%超）は満たされない。ただし境界ぎりぎりで、購入電力の実減少（-29%）の理由は未説明。転用：関西電… |
+| X-PWR-E-009 | transfers | not_applicable | 関西電力は揚水動力を自社発受電の控除として内部処理（C-PWR-E-017）。揚水動力を購入する卸電気事業者固有の境界問題。 |
+| V-PWR-E-013 | validations | supports | 国内CO2/石炭使用量は2.684（FY2022、未使用期間）、2.640、2.659、2.616で変動係数0.95%、『Scope1は石炭使用量にほぼ比例』は支持。ただしこれは石炭の炭素含有による物理的恒等式に近く情報量は小さい。原単位±… |
+| V-PWR-E-007 | validations | supports | 関西電力の資本財は『Σ設備投資額×排出原単位』（第101期注記※6）、不動産販売は『売却量×原単位×残存法定耐用年数』（※12）で、建物の設計・資材に依存しない按分であることを再確認。同じ方式の電源開発では資本財/設備投資が3.339、3.… |
+| X-PWR-E-013 | transfers | supported | 電源開発も資本財を設備投資額×原単位で算定し、比が3.29〜3.34 t/百万円で一定（C-PWR-E-013）。 |
+| V-XE-005 | validations | inconclusive | 三菱地所の比は3.42→1.43（変動係数0.30、前年比最大27%）で一定比にならず、電源開発の3.32（変動係数<1%）型の金額按分は業種横断の性質ではない。電力会社についての予測（FY2022〜2025のCV<2%等）は本データでは検… |
+| X-XE-005 | transfers | refuted | 三菱地所のカテゴリ2/設備投資は変動係数0.30。金額按分一定比は電力（電源開発・関西電力）の算定慣行で、業種横断の性質ではない。 |
+| V-JPOWER-ER-003 | validations | mixed | 反証条件（技術者・運転者型の本体で設備研究が途絶し子会社のみに移る例）には当たらない：電源開発の空調研究は本体でも子会社でも乏しく、子会社への移転は見られない（C-JPOWER-ER-003）。本体は技術者・運転者型として自らの運転・建設領… |
+| H-JPOWER-E-04 | hypotheses | candidate | 建築設備（空調・換気・BEMS）の専門職務は、J-POWERでは独立の部門・外部開示対象として可視化されず、発電所設備（機電）・土木建築部門・施工設計子会社に埋め込まれており、設備関連人材は「プラント一体型」ローテーションで形成される。 |
+| V-PWR-E-015 | validations | supports | 電源開発所属の文献に占める空調の比率は1.3%（15/1,140）で、東京電力15.0%、関西電力14.9%、中部電力18.0%より一桁低く、建築設備が独立の研究・職務領域として可視化されていないという主張と整合する。比較対象の3社は需要側… |
+| X-PWR-E-021 | transfers | refuted | 東京電力では建築設備の研究・職務がHD・PG・JFS・東電設計で可視化されており、『建築設備職務は独立に可視化されない』は電力一般ではない。 |
+| X-PWR-E-003 | transfers | not_applicable | 電源開発には配電網と上場の系列設備工事会社が無く、施工はJ-POWERハイテック（連結子会社）。比較構造が成立しない。 |
+| H-JPOWER-E-01 | hypotheses | candidate | 石炭火力の大気・灰環境設備（脱硫脱硝・集じん・灰処理）の性能指標（ばいじん・NOx・SOx原単位、灰有効利用率）は、設備更新と運用管理で安定して保たれ、その責任は発電所運用と環境系子会社（エンテック・ジェネレーションサービス・開発肥料）に分… |
+| V-PWR-E-012 | validations | contradicts | 予測1の後段『NOx・SOx原単位は稼働低下年でも0.2倍を超えて増減しない』は、引用元のFY2025でNOx 0.47→0.34（-28%）、SOx 0.21→0.15（-29%）となり不成立。石炭1t当たりでもNOx -28%、SOx … |
+| V-JPOWER-ER-001 | validations | contradicts | 反例は維持される。石炭1t当たりNOxはFY2023 1.47、FY2024 1.51、FY2025 1.08 kg/t、SOxは0.59、0.66、0.50 kg/tで、FY2023→FY2024は±12%以内の変動だがFY2025に-2… |
+| H-JPOWER-ER-001 | hypotheses | registered | 電力会社の建築設備（空調・蓄熱・ZEB）の知識が法人本体の名義に現れるかは、需要側事業の有無ではなく、本体が建物・需要側設備の領域で技術判断（設計・運転・顧客設備の提案）を担うかで決まる。発電・土木の技術者・運転者型の本体でも、技術判断の対… |
+| K-PWR-E-008 | counterexamples | revalidated | FY2025のNOx・SOx原単位が-28%・-29%（石炭1t当たりでも-28%・-25%）で予測『0.2倍を超えて増減しない』に反し、FY2022の石炭灰有効利用率95.8%は予測範囲92〜95%の外。 |
+| X-PWR-E-010 | transfers | not_applicable | 東京電力の火力はJERA（持分法）へ承継済で、石炭火力の環境設備・灰は連結外。JERAはクラスタ外。 |
+| X-PWR-E-012 | transfers | proposed | 関西電力は舞鶴等の石炭火力を連結内に保有。ESGデータ（kepco.co.jp 403）が得られず未検定。転用する場合は改訂版H-PWR-E-10を用いること。 |
+| H-JPOWER-E-02 | hypotheses | candidate | J-POWERのGHG排出は石炭消費量に強く連動し、高効率機導入やバイオマス混焼の公式発信にもかかわらず、移行期間の短期では発電量当たり原単位がほぼ一定で、削減は稼働抑制や設備停止（松島）に依存する。資本配分は既存設備改良と移行投資（GEN… |
+| H-JPOWER-E-03 | hypotheses | candidate | FY2025のScope2急増は揚水動力の算定境界変更による見かけの変化であり、揚水動力を除いた購入電力起因排出は前年水準と同等である。これは揚水（ポンプ電力）という「運転エネルギー」が排出算定上どの主体・境界に置かれるかで見え方が変わるこ… |
+| H-PWR-E-07 | hypotheses | registered | 電力会社のScope3カテゴリ2（資本財）は『設備投資額×単一の金額原単位』の按分で算定されるため、資本財排出/設備投資の比は年次で一定（変動2%未満）となり、低炭素コンクリート等の資材・設計選択による内包炭素の差は開示値に現れない。したが… |
+| H-PWR-E-09 | hypotheses | registered | 電力会社の連結設備投資に占める送配電（ネットワーク）比率は、規制ネットワーク事業一般の性質ではなく、火力発電の連結外化（JERA移管）の有無で決まる：JERA移管済の東京電力・中部電力は50%以上、火力を連結内に持つ関西電力・電源開発は40… |
+| X-PWR-E-016 | transfers | refuted | 送変電比率21.8〜23.5%。 |
+| H-PWR-E-12 | hypotheses | registered | 電力会社の建築設備（空調・蓄熱・ZEB）に関わる知識は『研究＝本体（HD・研究所）／事業実装＝子会社・持分法関連会社／施工＝電力系設備工事会社（一般民間市場依存）』の三層に分かれ、有報の開示区分はこのうち事業実装の法人名しか映さない。電源開… |
+| V-XE-002 | validations | mixed | 電力3社と同じく本体が技術者・運転者のガス3社では本体所属の空調研究が存在（東京ガス134件）し、三層のうち「研究＝本体」は電力外にも成立する。しかし需要側事業（店舗・DC・賃貸ビル）を持つ総合商社5社・東武は本体所属0件で、需要側事業の有… |
+| K-XE-002 | counterexamples | revalidated | 需要側事業（店舗・DC・賃貸ビル）を持つ総合商社・東武の本体所属の空調研究は0件で、三層構造の駆動差を「需要側事業の有無」とすると他業種で破綻する。本体が設計・施工・運転を担うかで書き直すべき。 |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| K-JPOWER-ER-001 | counterexamples | revalidated | 電源開発の本体は技術者・運転者型で全1,140件を本体名義で発表するが、空調は15件（建物主題5件）で、発表はダム・ボイラ・ガス化・揚水・石炭灰・脱硫に集中し、子会社名義でも空調0件。『本体の役割』を領域横断で分類すると技術者・運転者型の例… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-JPOWER-ER-004 | validations | mixed | 部分的に支持、部分的に不適合。①定義変更項：FY2025のScope2は揚水動力の全量計上で14→107万tとなり、定義変更が同年度に開示されている（C-JPOWER-E-019）点は予測1と整合。②運用効率項は小さい：石炭1t当たりCO2… |
+| K-JPOWER-ER-002 | counterexamples | revalidated | 発電事業者の国内Scope1のFY2024 +6.4%は石炭使用+5.6%・発電+4.2%の活動量（稼働）が主項で、分解式『資産イベント＋定義変更＋調達属性＋運用効率』のいずれにも当たらない。またFY2025はScope1 -5.7%（海外… |
+
+<!-- AUTO-SOURCES-END -->

@@ -545,3 +545,106 @@
   - AUD-EQU-TAKASAGO-03（minor）：受注減→売上構成の因果の断定、利益率の定義の混在、知見5の一般化 →「最新年度・現況」「事業価値・都市/施設との接続」「知見と考察」「構造モデル・適用限界」の節で限定。
   - AUD-EQU-TAKASAGO-04（minor）：日本ピーマックの1972年に証拠IDがない →「歴史的全期間」の節で C-TAKASAGO-EF-002（沿革 p.4）を付記。
 - 本修正版は再検証待ちである。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 186 件、解決された資料 35 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TAKASAGO-E-001 | 高砂熱学工業 有価証券報告書 第146期（2025年4月1日〜2026年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full |  |
+| S-TAKASAGO-E-006 | 高砂熱学工業 会社概要（公式サイト） | 高砂熱学工業株式会社 |  | https://www.tte-net.com/corporate/profile/ | partial |  |
+| S-TAKASAGO-ER-002 | 高砂熱学工業 半期報告書 第146期中（2025年4月1日〜2025年9月30日）EDINET書類 S100X4MD | 高砂熱学工業株式会社（EDINET提出） | 2025-11-14 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100X4MD.pdf | partial |  |
+| S-TAKASAGO-ER-001 | 高砂熱学工業 半期報告書 第147期中（2026年4月1日〜2026年9月30日）EDINET書類 S100ZHAW | 高砂熱学工業株式会社（EDINET提出） | 2026-11-13 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZHAW.pdf | partial |  |
+| S-TAKASAGO-E-002 | 高砂熱学工業 有価証券報告書 第135期（平成26年4月1日〜平成27年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2015 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005790.pdf | partial |  |
+| S-HVC-E-001 | 高砂熱学工業 有価証券報告書 第133期（2012年4月1日〜2013年3月31日）EDINET書類 S000DRTZ | 高砂熱学工業株式会社（EDINET提出） | 2013-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000DRTZ.pdf | partial |  |
+| S-HVC-E-011 | 高砂熱学工業 有価証券報告書 第145期（2024年4月1日〜2025年3月31日）EDINET書類 S100VYJS | 高砂熱学工業株式会社（EDINET提出） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYJS.pdf | partial | S-TAKASAGO-G-002 |
+| S-TAKASAGO-E-003 | 高砂熱学工業 有価証券報告書 第140期（2019年4月1日〜2020年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2020 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100JAKV.pdf | partial |  |
+| S-TAKASAGO-ER-003 | 三機工業 半期報告書 第103期中（2026年4月1日〜2026年9月30日）EDINET書類 S100ZH0C | 三機工業株式会社（EDINET提出） | 2026-11-13 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZH0C.pdf | partial |  |
+| S-HVC-G-014 | ダイダン 2027年３月期 第２四半期（中間期）決算短信［日本基準］（連結） | ダイダン株式会社（TDnet） | 2026-11-11 | https://www.release.tdnet.info/inbs/140120261110572215.pdf | partial |  |
+| S-TAKASAGO-ER-004 | J-STAGE 検索API 所属検索結果（高砂熱学・日本ピーマック・TMES・丸誠、2015〜2025年発行、本文語「空調」有無） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=TMES&pubyearfrom=2015&pubyearto=2025&text=%E7%A9%BA%E8%AA%BF | partial |  |
+| S-TAKASAGO-ER-006 | データセンター空調システムの課題解決の為の実験・検証室の概要（空気調和・衛生工学会大会学術講演論文集 2025）J-STAGE書誌ページ | 空気調和・衛生工学会（J-STAGE） | 2025 | https://www.jstage.jst.go.jp/article/shasetaikai/2025.03/0/2025.03_53/_article/-char/ja/ | partial |  |
+| S-TAKASAGO-E-004 | 高砂熱学工業 公式サイト 沿革ページ | 高砂熱学工業株式会社 |  | https://www.tte-net.com/corporate/history/ | partial |  |
+| S-TAKASAGO-E-007 | 日経ビジネス電子版 SPECIAL 高砂熱学工業 半導体クリーンルーム空調（TCR-SWIT）特集 | 日経BP |  | https://special.nikkeibp.co.jp/atclh/ONB/25/tte_net0929/ | partial |  |
+| S-CORE-016 | Yahoo Finance chart API 月次株価 1969.T (Takasago Thermal Engineering Co., Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1969.T?range=max&interval=1mo&events=div,split | full |  |
+| S-TAKASAGO-E-008 | CiNii Research 検索結果（高砂熱学工業関連の論文・資料書誌：成層空調クリーンルーム、イノベーションセンター実証評価シリーズ等） | 国立情報学研究所 CiNii Research |  | https://cir.nii.ac.jp/opensearch/all?q=%E9%AB%98%E7%A0%82%E7%86%B1%E5%AD%A6%E5%B7%A5%E6%A5%AD&format=json | metadata_only |  |
+| S-TAKASAGO-E-009 | 高砂熱学工業 求人情報（転職サイト掲載：doda） | doda（求人媒体） |  | https://doda.jp/DodaFront/View/CompanyJobs/j_id__00001223505/ | metadata_only |  |
+| S-HVC-E-002 | 高砂熱学工業 有価証券報告書 第134期（2013年4月1日〜2014年3月31日）EDINET書類 S1002AJH | 高砂熱学工業株式会社（EDINET提出） | 2014-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1002AJH.pdf | partial |  |
+| S-HVC-E-010 | 高砂熱学工業 有価証券報告書 第144期（2023年4月1日〜2024年3月31日）EDINET書類 S100TNK2 | 高砂熱学工業株式会社（EDINET提出） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TNK2.pdf | partial | S-TAKASAGO-G-003 |
+| S-HVC-E-003 | 高砂熱学工業 有価証券報告書 第136期（2015年4月1日〜2016年3月31日）EDINET書類 S1007UR7 | 高砂熱学工業株式会社（EDINET提出） | 2016-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007UR7.pdf | partial | S-TAKASAGO-G-007 |
+| S-HVC-E-005 | 高砂熱学工業 有価証券報告書 第138期（2017年4月1日〜2018年3月31日）EDINET書類 S100D8JI | 高砂熱学工業株式会社（EDINET提出） | 2018-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100D8JI.pdf | partial |  |
+| S-HVC-E-009 | 高砂熱学工業 有価証券報告書 第143期（2022年4月1日〜2023年3月31日）EDINET書類 S100R30N | 高砂熱学工業株式会社（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R30N.pdf | partial | S-TAKASAGO-G-004 |
+| S-HVC-E-006 | 高砂熱学工業 有価証券報告書 第139期（2018年4月1日〜2019年3月31日）EDINET書類 S100G7UI | 高砂熱学工業株式会社（EDINET提出） | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G7UI.pdf | partial |  |
+| S-HVC-E-007 | 高砂熱学工業 有価証券報告書 第141期（2020年4月1日〜2021年3月31日）EDINET書類 S100LL2N | 高砂熱学工業株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LL2N.pdf | partial | S-HVC-G-002 |
+| S-HVC-E-027 | 三機工業 有価証券報告書 第102期（2025年4月1日〜2026年3月31日）EDINET書類 S100YH3A | 三機工業株式会社（EDINET提出） | 2026-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH3A.pdf | partial | S-SANKI-G-001 |
+| S-SHINRYO-E-007 | 第70期 連結貸借対照表・連結損益計算書（2025年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_70_consolidated.pdf | full |  |
+| S-HVC-E-033 | 新菱冷熱工業 第67期 連結貸借対照表・損益計算書（2022年9月期） | 新菱冷熱工業株式会社 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_67_consolidated.pdf | full | S-SHINRYO-G-008 |
+| S-HVC-E-004 | 高砂熱学工業 有価証券報告書 第137期（2016年4月1日〜2017年3月31日）EDINET書類 S100AIV7 | 高砂熱学工業株式会社（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AIV7.pdf | partial | S-HVC-G-001 |
+| S-XE-004 | ダイダン株式会社 有価証券報告書 第94期（2022年4月〜2023年3月）（EDINET S100R7D4） | ダイダン株式会社（EDINET） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7D4.pdf | partial |  |
+| S-XE-005 | ダイダン株式会社 有価証券報告書 第96期（2024年4月〜2025年3月）（EDINET S100W6MU） | ダイダン株式会社（EDINET） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W6MU.pdf | partial |  |
+| S-XE-001 | J-STAGE WebAPI 論文検索（service=3）所属・全文語による件数照会（2015〜2025年発行） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial |  |
+| S-GCN-E-016 | 大林組技術研究所報 バックナンバー No.71〜No.80（論文目次） | 株式会社大林組 |  | https://www.obayashi.co.jp/technology/shoho/backnumber/backnumber71-80.html | partial |  |
+| S-TAKASAGO-ER-005 | 某データセンターにおける熱源改修工事後の初期性能検証への取り組み（第4報）（空気調和・衛生工学会大会学術講演論文集 2024）J-STAGE書誌ページ | 空気調和・衛生工学会（J-STAGE） | 2024 | https://www.jstage.jst.go.jp/article/shasetaikai/2024.08/0/2024.08_309/_article/-char/ja/ | partial |  |
+| S-TAKASAGO-E-005 | 高砂熱学イノベーションセンター（公式サイト研究開発ページ） | 高砂熱学工業株式会社 |  | https://www.tte-net.com/lab/introduction/ | partial |  |
+| S-HVC-E-015 | 国土交通省 建築物のライフサイクルカーボン削減に関する検討会 ページ | 国土交通省 |  | https://www.mlit.go.jp/jutakukentiku/build/jutakukentiku_house_tk4_000302.html | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-HVC-E-03 | hypotheses | registered | 空調設備工事3社は、自社施工建物の建物LCA/ホールライフカーボン算定結果（算定境界・機能単位を明示した定量値）を、2028年度目途の建築物LCA制度開始より前には開示しない。 |
+| V-TAKASAGO-ER-007 | validations | inconclusive | 高砂の有報（2026年6月）では建物LCAは2025年8月の委員会で「2028年度を見据えた対応の検討」とされる段階で、算定結果の記載はない。FY2026半期報告書（2026年11月）は対処すべき課題・事業等のリスクに重要な変更なしと記す。… |
+| H-HVC-E-05 | hypotheses | registered | 空調設備工事会社のScope3カテゴリ11（販売した製品の使用）の年次変動は、電力排出係数の変化や機器効率よりも、当該年度に引き渡した設備の構成（大型のエネルギー消費設備の有無）と算定範囲に支配され、Cat11の売上原単位は単調に推移しない… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-TAKASAGO-ER-011 | validations | inconclusive | 高砂の有報は2019→2024年度の累計△24.4%と施策（HV・EV化、LED化、コーポレートPPA等の再エネ電力、空調の効率的利用、施工プロセス改革）を記すが、年度別系列がなく、年5%超の変化の年度と同年度の事象を対応づけられない。施策… |
+| H-TAKASAGO-E-03 | hypotheses | candidate | 同社は設備の請負施工者（便益と資産リスクは顧客が負う）にとどまらず、保守・設備総合管理、エネルギーマネジメント（海外M&A）、水素・地域熱利用などへ運用期の収益を取りに行っており、運用側収益比率が上がるかどうかが事業モデルの転換を測る指標に… |
+| K-HVC-E-007 | counterexamples | revalidated | 新菱の粗利率上昇と同時期・同規模の上昇が研究拠点戦略の異なる高砂・三機でも生じ、利益率データは技術差別化を識別しない。 |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| V-TAKASAGO-ER-012 | validations | supports | 予測1：買収寄与のないFY2013〜FY2025の保守売上比は7.4〜8.8%で10%未満にとどまり、受注ベースで10%を超えたのは海外の運用保守・EMS子会社の損益を初めて含むFY2026上期だけである（整合）。予測3：有報・イノベーショ… |
+| H-TAKASAGO-E-01 | hypotheses | candidate | 高砂熱学の利益水準は、半導体・産業クリーンルーム案件（産業設備）の比率と、省エネ型の高付加価値空調（SWIT系）の採用に連動しており、産業設備比率の上昇が採算改善を牽引してきたが、少数顧客への集中が同時に受注変動リスクを生んでいる。 |
+| V-HVC-E-001 | validations | contradicts | 水準相関0.84はトレンド除去で0.26に低下。差分相関は同期-0.16、1期遅れ+0.38、2期遅れ+0.25（いずれも有意でない）。反証条件に該当する窓がFY2012→14、FY2015→17の2つ。区分差20ptと仮定してもミックス効… |
+| V-HVC-E-012 | validations | contradicts | 三機でも水準相関0.83はトレンド除去で0.30。差分相関は1期遅れ+0.57（n=13、境界的）だが2期遅れ-0.14。FY2023→25は比率横ばい（+0.4pt）で粗利率+7.3pt、FY2015→17も比率低下で粗利率上昇。ミックス… |
+| V-TAKASAGO-ER-001 | validations | contradicts | 反例K-HVC-E-001は再計算でも成立する：FY2012→FY2014は産業設備比率27.35→24.94%で完成工事総利益率7.30→10.91%、FY2015→FY2017は29.04→24.99%で10.78→13.30%と、比率… |
+| V-TAKASAGO-ER-002 | validations | contradicts | 三機のFY2023→FY2025（産業空調比率横ばいで粗利率+7.3pt）という反例は、同業同期の採算改善が区分構成と無関係に起きうることを示し、高砂の原仮説にも移る。FY2026上期は三機+4.1pt、ダイダン+4.4ptと同業の採算改善… |
+| H-HVC-E-02 | hypotheses | registered | 高砂熱学の採算改善の主因は一般・産業両区分に共通する受注採算の改善であり、産業設備比率の上昇は1期遅れの副次的寄与（粗利率上昇の3割以下）に留まる。 |
+| V-TAKASAGO-ER-006 | validations | mixed | 予測1の前提（産業設備比率の5pt以上の低下）はFY2026上期の売上分解で約10.9ptの低下として生じ、連結売上総利益率は22.1%と20%以上を保ち、反証条件（同業横ばい以上で高砂が3pt以上低下）は成立しなかった（△0.7pt）。こ… |
+| H-TAKASAGO-ER-01 | hypotheses | registered | 高砂熱学（提出会社）の完成工事総利益率の変化Δmは、(a)空調専門工事会社に共通する受注時の再価格設定・受注選別の成分（同業同期成分。先行指標は同業の繰越比・受注伸び）と、(b)個社成分（完工案件の構成＝産業設備/一般設備、大型案件の完工時… |
+| V-VAL-E-051 | validations | inconclusive | 予測1・2はFY2026通期（2027年6月の第8期以降有報）、予測3はFY2027までの系列に依存する。2026年度上期データは作成者使用済みで、独立検定にならない。 |
+| H-TAKASAGO-E-02 | hypotheses | candidate | 同社の気候価値は自社排出（Scope1,2はScope3の約0.15%）ではなく顧客の使用段階の排出削減に宿り、資本は物理設備よりBIM等の施工DXと研究開発に配分されており、建物ホールライフカーボンの算定・開示は顧客や制度の要請（2028… |
+| V-HVC-E-002 | validations | inconclusive | 仮説は(1)気候価値が顧客使用段階に宿る、(2)資本がDXに向かう、(3)WLC開示は外部要請後、の3命題を束ねており最小でない。(3)の制度時期（2028年度目途）は行政資料で確認できた。予測は2026〜2028年の将来事象で現時点では検… |
+| V-HVC-E-003 | validations | contradicts | 保守・メンテナンス売上比は12年間7.8〜8.4%で横ばい（FY2014 8.4%→FY2025 7.9%）。2014年の保守会社合併後も上昇がない。仮説の反証条件「保守売上比が3期以上横ばい」は過去の全期間で既に成立しており、「運用期の収… |
+| V-TAKASAGO-ER-004 | validations | contradicts | 全13期の再計算で比率は7.39%（FY2018）〜8.79%（FY2020）の範囲にあり趨勢はない。C-HVC-E-023の範囲表記（7.8〜8.4%）は抜粋年によるもので、全期間はより広いが「3期以上横ばい」という反証条件の成立は変わら… |
+| H-HVC-E-04 | hypotheses | registered | 高砂熱学の運用期収益（保守・メンテナンス）は施工高にほぼ比例し、連結売上比は約8%で構造的に安定している。運用期への事業転換は売上構成にはまだ現れておらず、比率を動かすのは買収である。 |
+| V-TAKASAGO-ER-008 | validations | inconclusive | FY2026上期の保守・メンテナンス受注は受注全体の10.5%（前年同期6.8%）へ上がり、同期はタイの運用保守・EMS子会社の損益を上期で初めて含む期である。予測2（比率が9%を超える場合、増分の過半は新規連結子会社による）の方向とは整合… |
+| H-SANKI-E-01 | hypotheses | candidate | 三機工業の建築設備事業の収益機会は需要ではなく施工・調整の人的容量（施工要員・技術者・協力会社）で上限が決まり、省力化技術（測定ロボット、BIM/CAD自動化、研修）と案件選別がその上限と粗利率を動かす。 |
+| V-TAKASAGO-ER-003 | validations | contradicts | 高砂でもFY2016→FY2018に従業員+5.2%で完成工事高+22.0%、1人当たり完成工事高+16%と、要員が硬直的上限ではないことが確認された（反例K-HVC-E-003と同型）。逆にFY2012→FY2014は従業員横ばいで受注+… |
+| H-HVC-E-01 | hypotheses | registered | 空調設備工事会社の粗利率は、個社の要員数の上限ではなく業界共通の施工容量逼迫（受注が完成工事を上回り繰越高/完成工事高が上昇する局面）に連動し、容量制約は数量の上限より価格・採算（受注選別）として現れる。 |
+| V-TAKASAGO-ER-005 | validations | mixed | 高砂では、(1)採算改善の開始（FY2023 +3.1pt）が繰越比の上昇（FY2024 1.13、FY2025 1.21）に先行しており、繰越比→1〜2期遅れの採算化という順序は単体では確認できない。(2)繰越比が過去最高の1.21年でF… |
+| V-XE-007 | validations | supports | ダイダンの連結完成工事総利益率は12.17%（FY2022）→15.74%（FY2024）で+3.6pt（FY2025未取得）、年差分（FY2022〜2024：−0.55,+1.11,+2.46）は高砂と0.94、三機と1.00の相関。繰越… |
+| V-XE-008 | validations | contradicts | 関電工では繰越比変化の1期・2期遅れと利益率変化の相関は0.00・−0.43、繰越比水準(t−1)とは−0.33で、容量逼迫→1〜2期遅れの採算化は観察されない。ただし関電工の利益率もFY2022→2025に+5.2pt上昇しており、「専門… |
+| V-XE-013 | validations | mixed | 総合建設（鹿島・大林組）では最大+70〜105%の年増があり非単調で整合。エクシオは2020→2024年度で単調減少（最大−5%）、三機も2022→2025で単調減少で、予測2（3社のいずれかで+20%以上の年）の型は空調・通信の金額原単位… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-TAKASAGO-ER-009 | validations | supports | 設計・施工を担う本体（211件）、機器の設計・製造を担う日本ピーマック（20件：水熱源ヒートポンプ、潜顕分離、ウォールスルー空調等の機器開発・実証）、運転・保守・設備総合管理を担うTMES（11件：データセンター熱源改修後の性能検証、LCC… |
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| V-TAKASAGO-ER-010 | validations | mixed | 高砂の完成工事総利益率はFY2020 12.9%→FY2021 14.1%→FY2022 13.9%と資機材高騰期に小幅に下がり、FY2023 17.0%から上昇した。受注伸び（FY2022 +9.2%、FY2023 +14.0%）の後に採… |
+| K-HVC-E-001 | counterexamples | revalidated | 未使用期間FY2012→FY2014・FY2015→FY2017で産業設備比率が低下しながら完成工事総利益率が持続的に上昇（反証条件に該当）。 |
+| K-HVC-E-002 | counterexamples | revalidated | 三機でFY2023→FY2025に産業空調比率が横ばいのまま粗利率が+7.3pt上昇。 |
+| K-HVC-E-003 | counterexamples | revalidated | FY2016→FY2018に従業員+1.8%で完成工事高+27.6%・粗利+44%（受注+25.5%）。人的容量が硬直的上限という形の反例。 |
+| K-HVC-E-006 | counterexamples | revalidated | 保守・メンテナンス売上比がFY2014〜FY2025の12年間7.8〜8.4%で横ばい（反証条件「3期以上横ばい」が過去期間で成立）。 |
+| K-XE-007 | counterexamples | revalidated | 関電工では繰越比変化の遅れと利益率変化に正の関係がない（1期0.00、2期−0.43）一方、2022→2025の採算上昇（+5.2pt）は共通。採算上昇を「容量逼迫」に帰す仮説は、需要・価格転嫁一般（受注時再価格設定）との識別が必要。 |
+| X-HVC-E-001 | transfers | refuted | 三機は産業空調部門を開示しており同型の検定が可能。区分定義は異なる（高砂は一般/産業設備、三機は部門）。転用先でも反例（K-HVC-E-002）。 |
+| X-HVC-E-003 | transfers | partially_supported | 高砂は増員しつつ繰越が積み上がる。逼迫は観測されるが要員数の硬直的上限は支持されない。修正版はH-HVC-E-01（3社）。 |
+| X-HVC-E-005 | transfers | partially_supported | 三機のファシリティシステム部門は2011〜2023年に比率上昇、その後低下。部門定義の差に注意。 |
+| X-HVC-E-008 | transfers | partially_supported | 産業受注の高変動・同期性は共通。全社受注の変動拡大は高砂では一般設備が相殺。 |
+| X-XE-007 | transfers | supported | FY2022→FY2024で+3.6pt、年差分は高砂・三機と同期。FY2025の値で+5pt条件を再判定する必要。 |
+| X-XE-008 | transfers | refuted | 関電工では繰越比と利益率変化に正の遅れ関係なし。採算の同時上昇自体は共通。 |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| C-HVC-E-023 | 保守比率「12年間7.8〜8.4%」は抜粋年の範囲。FY2013〜FY2025の全13期では7.39%（FY2018）〜8.79%（FY2020）。横ばいという結論は不変 | C-TAKASAGO-ER-007 |
+
+<!-- AUTO-SOURCES-END -->
