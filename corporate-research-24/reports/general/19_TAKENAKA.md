@@ -383,3 +383,97 @@ ESGデータ（S-TAKENAKA-G2-008）には有報との不一致がある（2019�
 - 二体制の閾値は事後的に置いたものである。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 175 件、解決された資料 41 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TAKENAKA-G2-018 | 国税庁法人番号公表サイト 株式会社竹中工務店の情報(法人番号3120001077469) | 国税庁 | 2026-12-07 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3120001077469 | full |  |
+| S-TAKENAKA-G2-001 | 有価証券報告書 第88期(2025年12月期) 株式会社竹中工務店 (EDINET S100XU22) | 株式会社竹中工務店 / 金融庁EDINET | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | full | S-TAKENAKA-G-001 |
+| S-TAKENAKA-G-001 | 株式会社竹中工務店 有価証券報告書 第88期（2025年1月1日〜2025年12月31日） | 株式会社竹中工務店（EDINET E00169、近畿財務局提出） | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | partial |  |
+| S-TAKENAKA-G2-002 | 有価証券報告書 第78期(2015年12月期) 株式会社竹中工務店 (EDINET S100769J) | 株式会社竹中工務店 / 金融庁EDINET | 2016-03-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100769J.pdf | full | S-TAKENAKA-G-002 |
+| S-TAKENAKA-G2-006 | 有価証券報告書 第82期(2019年12月期) 株式会社竹中工務店 (EDINET S100IA96) | 株式会社竹中工務店 / 金融庁EDINET | 2020-03-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IA96.pdf | full |  |
+| S-TAKENAKA-G-004 | 株式会社竹中工務店｜Gビズインフォ（法人番号3120001077469） | 経済産業省 gBizINFO | 2026-12 | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=3120001077469 | partial |  |
+| S-TAKENAKA-G-002 | 株式会社竹中工務店 有価証券報告書 第78期（平成27年1月1日〜平成27年12月31日） | 株式会社竹中工務店（EDINET E00169） | 2016 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100769J.pdf | partial |  |
+| S-TAKENAKA-G-012 | 竹中工務店 公式サイト（会社概要・沿革・IR・採用） | 株式会社竹中工務店 |  | https://www.takenaka.co.jp/corporate/outline/ | not_retrieved |  |
+| S-TAKENAKA-G2-008 | 竹中工務店 人材・労働環境 ESGデータ(社会) 2026/4/1版 | 株式会社竹中工務店 | 2026-04-01 | https://www.takenaka.co.jp/enviro/esg_data/date/pdf/social.pdf | full |  |
+| S-TAKENAKA-G-005 | 竹中工務店（日本語版ウィキペディア） | Wikipedia（編集者多数） |  | https://ja.wikipedia.org/wiki/竹中工務店 | partial |  |
+| S-TAKENAKA-G-003 | 株式会社竹中工務店 有価証券報告書 第75期（平成24年1月1日〜平成24年12月31日） | 株式会社竹中工務店（EDINET E00169） | 2013 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000D0Z4.pdf | partial |  |
+| S-TAKENAKA-G2-007 | 有価証券報告書 第83期(2020年12月期) 株式会社竹中工務店 (EDINET S100L14N) | 株式会社竹中工務店 / 金融庁EDINET | 2021-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100L14N.pdf | full |  |
+| S-TAKENAKA-G2-003 | 有価証券報告書 第79期(2016年12月期) 株式会社竹中工務店 (EDINET S1009WUR) | 株式会社竹中工務店 / 金融庁EDINET | 2017-03-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1009WUR.pdf | full |  |
+| S-TAKENAKA-G2-004 | 有価証券報告書 第80期(2017年12月期) 株式会社竹中工務店 (EDINET S100CLF1) | 株式会社竹中工務店 / 金融庁EDINET | 2018-03-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100CLF1.pdf | full |  |
+| S-TAKENAKA-G2-005 | 有価証券報告書 第81期(2018年12月期) 株式会社竹中工務店 (EDINET S100FH4E) | 株式会社竹中工務店 / 金融庁EDINET | 2019-03-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100FH4E.pdf | full |  |
+| S-TAKENAKA-G-010 | CiNii Research 検索結果（竹中工務店 社史）：竹中工務店九十年史ほか書誌 | 国立情報学研究所 CiNii Research | 2026-12-06 | https://cir.nii.ac.jp/opensearch/all?q=%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97%20%E7%A4%BE%E5%8F%B2&format=json | metadata_only |  |
+| S-TAKENAKA-G2-012 | 第94回国会 参議院 大蔵委員会 昭和56年5月15日 近藤忠孝君の発言 | 国立国会図書館 国会会議録検索システム | 1981-05-15 | https://kokkai.ndl.go.jp/txt/109414629X02119810515/4 | full |  |
+| S-TAKENAKA-G2-013 | 第94回国会 衆議院 大蔵委員会 昭和56年4月24日 正森成二君の発言 | 国立国会図書館 国会会議録検索システム | 1981-04-24 | https://kokkai.ndl.go.jp/txt/109404629X02619810424/70 | full |  |
+| S-TAKENAKA-G2-015 | 竹中工務店を労災隠しで指名停止（労務情報Blog、nikkei bpnet 2008-01-04付記事の引用） | 労務情報Blog (livedoor) | 2008-01-04 | https://tutida.livedoor.biz/archives/50420712.html | partial |  |
+| S-TAKENAKA-G2-016 | 竹中工務店を労災隠しで指名停止に、近畿地整（日経クロステック） | 日経BP 日経クロステック | 2007-12-28 | https://xtech.nikkei.com/kn/article/building/news/20071228/514690/ | metadata_only |  |
+| S-TAKENAKA-G-008 | 第189回国会 参議院 文教科学委員会 会議録（2015-08-04）下村博文君発言 | 国立国会図書館 国会会議録検索システム | 2015-08-04 | https://kokkai.ndl.go.jp/txt/118915104X01820150804/7 | partial |  |
+| S-GCN-G-019 | 竹中工務店 有価証券報告書 第76期（EDINET S1001I3E） | 竹中工務店（EDINET提出） | 2014-03 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1001I3E.pdf | partial |  |
+| S-GCN-G-020 | 竹中工務店 有価証券報告書 第85期（EDINET S100QEZU） | 竹中工務店（EDINET提出） | 2023-03 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QEZU.pdf | partial | S-GCN-E-008 |
+| S-GCN-G-021 | 竹中工務店 有価証券報告書 第86期（EDINET S100T4OE） | 竹中工務店（EDINET提出） | 2024-03 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T4OE.pdf | partial | S-GCN-E-009 |
+| S-SHIMIZU-G-001 | 清水建設 有価証券報告書 第124期（EDINET S100YDXD） | 関東財務局長提出（EDINET） | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf | partial |  |
+| S-KAJIMA-G-001 | 鹿島建設 有価証券報告書 第129期（2025年4月〜2026年3月） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial | S-KAJIMA-E-001 |
+| S-TAISEI-G2-001 | 有価証券報告書－第166期(2025/04/01－2026/03/31)（EDINET書類ID S100YBGF） | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | full | S-TAISEI-E-001 |
+| S-OBAYASHI-G2-001 | 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | full | S-OBAYASHI-E-001 |
+| S-XG-001 | 建設工事費デフレーター（2020年度基準）年度次 | 国土交通省 総合政策局 情報政策課 建設経済統計調査室 | 2026-11-13 | https://www.mlit.go.jp/statistics/details/content/defnendo_261113.xlsx | full |  |
+| S-TAKENAKA-G2-009 | Ｔ事件（令和５年不第25号事件）命令書交付について（東京都労働委員会） | 東京都労働委員会 | 2025-01-29 | https://www.toroui.metro.tokyo.lg.jp/meirei/2025/meirei5-25 | full |  |
+| S-TAKENAKA-G2-010 | 東京都労委令和5年（不）第25号 竹中工務店不当労働行為審査事件(概要情報) 労働委員会命令データベース | 厚生労働省(中央労働委員会事務局) | 2024-12-03 | https://www.mhlw.go.jp/churoi/meirei_db/mei/m12576.html | full |  |
+| S-TAKENAKA-G2-014 | 福島原発の二次下請け巡り「団体交渉を」 都労委、竹中工務店に命令（朝日新聞） | 朝日新聞社 | 2025-01-29 | https://www.asahi.com/articles/AST1Y2SX4T1YOXIE023M.html | partial |  |
+| S-TAKENAKA-G2-017 | 高齢労災で「竹中工務店」子会社などを提訴（今野晴貴・Yahoo!ニュース エキスパート） | Yahoo!ニュース(寄稿者:今野晴貴) | 2024-09-13 | https://news.yahoo.co.jp/expert/articles/4e07c1ed355e08dc826c8153c36c9345bbaf5248 | full |  |
+| S-TAKENAKA-G-007 | 第213回国会 参議院 決算委員会 会議録（2024-06-10）山添拓君発言 | 国立国会図書館 国会会議録検索システム | 2024-06-10 | https://kokkai.ndl.go.jp/txt/121314103X00920240610/183 | partial |  |
+| S-GCN-G-002 | 清水建設 有価証券報告書 第115期（EDINET S100AJAY） | 清水建設（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AJAY.pdf | partial |  |
+| S-SHIMIZU-G-003 | 清水建設 有価証券報告書 第117期（EDINET S100G7RN） | 関東財務局長提出（EDINET） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G7RN.pdf | partial |  |
+| S-GCN-G-003 | 清水建設 有価証券報告書 第119期（EDINET S100LSED） | 清水建設（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LSED.pdf | partial |  |
+| S-GCN-G-004 | 清水建設 有価証券報告書 第121期（EDINET S100R7BX） | 清水建設（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7BX.pdf | partial | S-SHIMIZU-E-003 |
+| S-TAKENAKA-G-006 | 第217回国会 参議院 環境委員会 会議録（2025-03-24）山本太郎君発言 | 国立国会図書館 国会会議録検索システム | 2025-03-24 | https://kokkai.ndl.go.jp/txt/121714006X00420250324/155 | partial |  |
+| S-TAKENAKA-G-009 | 第213回国会 衆議院 国土交通委員会 会議録（2024-05-22）高橋千鶴子君発言 | 国立国会図書館 国会会議録検索システム | 2024-05-22 | https://kokkai.ndl.go.jp/txt/121304319X01620240522/172 | partial |  |
+| S-TAKENAKA-G2-011 | 第217回国会 参議院 環境委員会 令和7年3月24日 山本太郎君の発言 | 国立国会図書館 国会会議録検索システム | 2025-03-24 | https://kokkai.ndl.go.jp/txt/121714006X00420250324/155 | full | S-TAKENAKA-G-006 |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-TAKENAKA-GR-001 | validations | contradicts | 竹中単独でも識別力がない。特命>50%の3年（2011・2013・2024）の後は、2011→2012に−0.43pt、2013後は+0.85/+2.58pt、2024後は+2.47pt。特命<35%の4年（2015・2020・2021・2… |
+| V-TAKENAKA-GR-008 | validations | supports | 弾性は2008→2025で0.37、2012→2025で0.66、2015→2025で0.74、2015→2020で1.11、縮小期2008→2012で1.18（提出会社−6.9%、連結−5.8%）と、5年以上の窓はすべて0.3以上で予測2… |
+| V-GCN-G-004 | validations | inconclusive | 支店長（本店長）経験を経たトップは清水・大成・鹿島・竹中で共通に観察され（大林は未確認）、昇進経路はクラスタ内で変動がなく、清水固有の構造や企業間の差を説明できない。後半命題は観測可能な予測・反証条件を持たない。予測1（歴代社長の過半が支店… |
+| V-GCN-G-015 | validations | contradicts | 特命比率と翌期・翌々期の利益率変化の相関はプールr=+0.09/+0.02、年次・企業効果除去後−0.11/+0.03、特命>50%年の翌期改善率0.60対0.58で差なし。竹中単独でもr=+0.13/+0.24（n=14/13）と弱い。反… |
+| V-XG-019 | validations | mixed | 電気通信工事は関電工0.18〜0.45%、エクシオ0.02〜0.16%（定義変更前）と帯の下限を下回る。空調設備の高砂は研究開発1,133〜2,971百万円で単体売上比0.5〜1.1%と帯内、設備投資が研究開発を上回る（FY2021〜FY2… |
+| V-XG-008 | validations | supports | 高砂FY2013〜FY2020でカバレッジと粗利率の相関r=0.45（n=7）と弱く、FY2021〜FY2025の+11ptはカバレッジ変化（0.90→1.05年）に不釣り合い。三機はカバレッジ0.72〜0.85年でほぼ一定のまま+6.4p… |
+| H-TAKENAKA-G-01 | hypotheses | candidate | 建築受注に占める特命比率の上昇（設計段階からの先行関与）は、受注残の積み上がりと工事採算の改善に1〜2年先行して現れる。需要の強さ（価格転嫁余地）と競争入札からの離脱が同時に作用する。 |
+| H-GCN-G-013 | hypotheses | rejected | （棄却として記録）建築受注に占める特命比率の上昇は、受注残の積み上がりと工事採算の改善に1〜2年先行する。 |
+| H-TAKENAKA-G-02 | hypotheses | candidate | 自己資本の積み増し（自己資本比率25.9%→56.4%）が、配当・基本給・開発投資の裁量を作り、利益の増加に遅れて処遇と配当を引き上げる。利益減少期には配当を維持し（容量が緩衝する）、基本給は上げ方向に固定化される。 |
+| H-GCN-G-014 | hypotheses | registered | 竹中の1株配当は「通常配当60円の下限＋同年度の利益に連動する上乗せ（特別配当等）」で決まり、減益年には同年度に上乗せ部分のみが削られ、60円を下回らない。 |
+| H-TAKENAKA-GR-01 | hypotheses | registered | 竹中の1株配当は『利益水準の局面に依存する下限＋同年度の利益に連動する上乗せ（特別配当等）』で決まる。連結経常利益率が約2.8%以上の局面では減益年でも下限60円を維持し、上乗せのみを同年度に削る。経常利益率が約2.2%未満の低収益局面が続… |
+| V-GCN-G-016 | validations | mixed | 予測1は不成立：配当は同年度の利益に連動（2016・2017同年増配、2018・2020同年減配）でラグ0（K-GCN-G-010）。予測3は成立方向：2015–2020の減益年でも60円を下回らない。給与は平均年間給与（賞与込み）が202… |
+| V-TAKENAKA-GR-002 | validations | contradicts | ラグ1年の予測はFY2021〜2025でも不成立：増益のFY2024（純利益37,464→56,154百万円）に同年度70円、FY2025（→103,011）に同年度100円で、K-GCN-G-010の同年連動を再確認した。減益のFY202… |
+| V-TAKENAKA-GR-005 | validations | mixed | FY2021〜2025では予測どおり：減益のFY2022（連結経常利益率2.86%）は60円を維持、増益のFY2021・2023は据え置き、FY2024・2025は同年度に70円・100円へ増配し、『2年連続増益で据え置き後に翌々年一括増額… |
+| H-TAKENAKA-G-03 | hypotheses | candidate | 株主が創業家関連法人・財団・持株会に集中する所有構造（上位10名で96.7%）が、短期の市場圧力を遮断して長期保有型の開発事業資産（約1,340億円＋在外約1,512億円）と品質・研究への継続投資を許容する。一方で創業家は社長職を離れた後も… |
+| H-GCN-G-015 | hypotheses | registered | 所有の集中（創業家関連法人・財団・持株会で上位10名9割超）が続く限り、竹中は景気後退期にも開発事業資産を売却せず保有を継続する。研究開発費は所有構造でなく採算に連動して増減しうる。 |
+| H-TAKENAKA-GR-02 | hypotheses | registered | 所有が集中する竹中は、減益局面でも開発事業の投資残高（開発事業本部の帳簿価額）を縮小せず、物件の入替（賃貸面積の減少）はあっても売却による縮小は起きない。研究開発費は開発資産と異なり利益水準の局面に従い、連結経常利益率が約2.2%未満の低収… |
+| V-GCN-G-017 | validations | mixed | 開発事業の賃貸面積は2012→2013で維持・微増し、開発資産保有の継続は支持。研究開発費は2011→2013で−22.8%と削減されており、予測1の研究開発部分は不成立（K-GCN-G-011）。大株主構成は10年連続し予測2は成立。上場… |
+| V-TAKENAKA-GR-003 | validations | mixed | 連結経常利益がFY2017 115,304→FY2020 46,954百万円と3年連続減少した局面で、研究開発費は7,701→9,398百万円（+22.0%）と増え、開発事業本部の帳簿価額も94,974→107,427百万円（+13.1%）… |
+| V-TAKENAKA-GR-006 | validations | mixed | 帳簿価額はFY2017 94,974→FY2018 94,106（−0.9%）→FY2019 99,614→FY2020 107,427百万円（+13.1%）で、反証条件（20%以上の減少）にも予測1の10%にも該当せず保有継続を支持。一方… |
+| H-GCN-G-004 | hypotheses | registered | 総合建設5社の利益率は業界共通の需給・コスト局面で大半（分散の約8割）が決まり、企業固有成分は大型工事の損失計上（工事損失引当の急増）が集中する年に限られる。鹿島のFY2014→FY2016の利益急増は共通局面とFY2014損失計上の反動の… |
+| V-XG-006 | validations | mixed | 全社共通の年次成分53.5%、クラスタ×年17.6%、企業残差28.9%。共通局面は層をまたいで存在する（クラスタ平均の相関GCN–HVC 0.53、GCN–EIC 0.58、HVC–EIC 0.81）が、総合建設内部の79.2%より小さく… |
+| H-GCN-G-007 | hypotheses | registered | 総合建設5社の研究開発費は売上高の0.5〜1.5%に収まり、年次の不動産・開発投資額を下回る。技術重視の公式発信は研究開発費の絶対額の増加とは一致するが、年次資本配分の比重は不動産・開発に置かれる。 |
+| X-GCN-G-020 | transfers | supported | 竹中FY2025の研究開発費/売上0.63%、開発設備投資179億円が研究開発費102億円を上回る。 |
+| H-GCN-G-009 | hypotheses | registered | 建築採算の急落（2021〜2024年の5社のトラフ）は、資材・労務費の急騰局面で、固定価格の手持ち工事残高（とくに競争受注で取った大型建築）が厚い企業ほど深く、手持ち工事の消化に応じて1〜3年の時期差で現れる。受注量の増減そのものは原因では… |
+| V-XG-005 | validations | contradicts | 総合建設5社はコスト+14.1%の局面で−0.1〜−8.2pt低下（仮説と整合）。しかし受注残が売上の0.7〜1.6年分ある空調設備2社は+0.5・+4.1pt、関電工+1.4pt、エクシオ−0.8ptで、固定価格の手持ち工事という条件だけ… |
+| V-TAKENAKA-GR-004 | validations | mixed | FY2019〜21平均の建築競争受注比率（100−特命）は竹中64.2%、清水61.0%、大成56.6%、大林55.8%、鹿島55.0%で、ピーク→トラフの低下幅（大成9.5、清水9.4、竹中6.0、大林5.4、鹿島4.3pt）との順位相関… |
+| H-GCN-G-011 | hypotheses | registered | 総合建設の単体利益率の変化は、同期および1〜3期前の建築受注量の変化ではほとんど予測できず（業界共通成分を除いた相関／r／<0.25）、受注の急減年にも同期の利益率は低下しない。利益率は手持ち工事の採算と業界共通局面で決まる。 |
+| H-GCN-G-012 | hypotheses | registered | 総合建設5社で公表される法令違反（談合・虚偽報告・安全関係）の事案は、官公庁・準公共発注の大型土木（JV代表を含む）に偏って発生する。 |
+| V-TAKENAKA-GR-007 | validations | inconclusive | 確認できた事案は、2007年の民間高層マンション現場での労災隠し（近畿地整の指名停止、二次報道による）、1980年の申告漏れ（国会での議員言及のみで一次未確認、案件類型に当たらない）、2024〜2025年の福島第一原発4号機カバーリング工事… |
+| H-GCN-G-016 | hypotheses | registered | 建築の特命比率は企業固有の採算先行指標ではなく、需給逼迫局面に5社で同時に上昇する共通指標である（2020–23年の38〜41%から2025年55%へ）。 |
+| H-XG-01 | hypotheses | registered | 建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化に… |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
+| K-GCN-G-001 | counterexamples | revalidated | 清水FY2019は建築特命比率50.9%（>50%）だったが単体経常利益率は8.65%→7.89%（FY2020）→3.41%（FY2021）と2期連続で低下。特命比率の高さは翌1〜2年の採算改善を保証しない。 |
+| K-GCN-G-002 | counterexamples | revalidated | 大林FY2020は建築特命比率51.6%だったが、翌FY2021の単体経常利益率は8.44%→1.42%へ急落した。 |
+| K-GCN-G-010 | counterexamples | revalidated | 予測「利益増の翌年に配当増（ラグ約1年）」に対し、配当は同年度の利益に連動して増減した（2016・2017増益年に同年増配、2018・2020減益年に同年減配）。 |
+| K-GCN-G-011 | counterexamples | revalidated | 景気後退後の2011→2013年に研究開発費が7,131→5,502百万円（−22.8%）へ削減されており、「研究開発の削減が小さい」予測に反する（開発事業の賃貸面積は維持）。 |
+| K-XG-001 | counterexamples | revalidated | 手持ち工事残高が売上の0.7〜1.6年分ある空調設備工事会社でも、建築工事費+14.1%（FY2020→FY2023）の局面で粗利率は低下せず（三機+0.5pt、高砂単体+4.1pt）、関電工も営業利益率+1.4pt。固定価格の手持ち工事の… |
+| K-TAKENAKA-GR-001 | counterexamples | revalidated | 『1株配当は60円を下回らない』に対し、FY2008の50円からFY2009に40円へ引き下げられ、FY2013まで40円が続いた（連結経常利益率1.1〜2.1%の低収益局面）。60円の下限は全期間の不変量ではなく、通常の減益局面（経常利益… |
+
+<!-- AUTO-SOURCES-END -->
