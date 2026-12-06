@@ -1,0 +1,31 @@
+{
+ "task_id": "JPOWER-equipment-W1",
+ "namespace": "JPOWER-E",
+ "extra_namespaces": [],
+ "company_id": "JPOWER",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "JPOWER-equipment-hvac_air",
+  "JPOWER-equipment-thermal",
+  "JPOWER-equipment-energy",
+  "JPOWER-equipment-wlc",
+  "JPOWER-equipment-connections",
+  "JPOWER-equipment-people_roles",
+  "JPOWER-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "gBizINFO API HTTP500で取得不能",
+  "企業サイト技術開発ページ等（corp/technology, bs/field/envi_eng, water）404",
+  "国会会議録APIで民営化関連検索0件",
+  "統合報告書本編・組織図・技報・特許・J-STAGE・業界団体資料は未取得",
+  "有価証券報告書は約3割のみ通読（partial）",
+  "過去年度(FY2019-2022)の環境データ・長期時系列は未取得",
+  "建築設備・熱供給・WLCは不在確認（通読範囲内）で未確認扱い"
+ ]
+}
