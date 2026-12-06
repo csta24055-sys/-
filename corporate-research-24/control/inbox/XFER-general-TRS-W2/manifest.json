@@ -1,0 +1,18 @@
+{"task_id":"XFER-general-TRS-W2","namespace":"TRS-G","extra_namespaces":[],"company_id":null,"layer":"general","role":"cluster_validator","model_requested":"opus/high",
+ "completes_tasks":["KANEMATSU-general-hypotheses","MISI-general-hypotheses","XFER-general-TRS"],"task_status_after_merge":"verified",
+ "outputs":[
+  {"src":"files/KANEMATSU_hypotheses.md","dest":"companies/KANEMATSU/general/hypotheses/README.md","replace":false},
+  {"src":"files/KANEMATSU_validation.md","dest":"companies/KANEMATSU/general/validation/README.md","replace":false},
+  {"src":"files/MISI_hypotheses.md","dest":"companies/MISI/general/hypotheses/README.md","replace":false},
+  {"src":"files/MISI_validation.md","dest":"companies/MISI/general/validation/README.md","replace":false},
+  {"src":"files/cluster.md","dest":"shared/industry/general_TRS.md","replace":false},
+  {"src":"model_runs/RUN-TRS-G-01","dest":"evidence/model_runs/RUN-TRS-G-01","replace":false},
+  {"src":"model_runs/RUN-TRS-G-02","dest":"evidence/model_runs/RUN-TRS-G-02","replace":false},
+  {"src":"model_runs/RUN-TRS-G-03","dest":"evidence/model_runs/RUN-TRS-G-03","replace":false}],
+ "read_shared":false,"complete":true,
+ "blockers":[
+  "MISI：地域・事業別損益が非開示のため H-MISI-G-02 は検定不能（H-TRS-G-05 untestable）。親会社（伊藤忠商事・丸紅）開示は未調査",
+  "鋼材市況指数（日銀企業物価指数等）未取得のため、MISIの収益を価格成分と数量成分に分離できていない",
+  "兼松：1999年以前の部門別利益・社長経歴と1999年構造改革の原典が未取得（因果部分は検定不能）",
+  "MISI：歴代社長の出身母体（親会社）を公開検索で確認できず、X-TRS-G-004 は proposed のまま",
+  "改訂版 H-TRS-G-01〜04/06 とクラスタ仮説 H-TRS-G-07/08 は独立性規則により本タスクでは未検証（FY2026通期資料で後続段階が検定）"]}
