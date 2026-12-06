@@ -1,0 +1,29 @@
+{
+ "task_id": "EXEO-general-W1B",
+ "namespace": "EXEO-G2",
+ "extra_namespaces": [],
+ "company_id": "EXEO",
+ "layer": "general",
+ "role": "gap_filler",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/addendum.md",
+   "dest": "companies/EXEO/general/collection_addendum_W1B.md",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "約20年前の有報：EDINETのPDFが旧書類で存在せず未取得（FY2005以降の書類一覧のみ確認）",
+  "社史本文（協和エクシオ50年史ほか）未取得、書誌のみ",
+  "FY2021-FY2024の有報と統合報告書2025の精読は未実施",
+  "協和電設・協和エクシオ側の国会での説明は未取得",
+  "職種別の初期配属・離職率・中途採用数は未取得（外部採用サイトは未確認）",
+  "学術論文・特許・独立報道は未収集（WebSearch不使用）",
+  "公取委審決・判決はExa抽出テキスト経由（curlはAccess Denied）で全文保存なし"
+ ]
+}
