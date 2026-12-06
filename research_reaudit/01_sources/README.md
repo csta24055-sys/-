@@ -1,0 +1,2 @@
+# Source acquisition
+Separate local subfolders box/, literature/, standards/, chats/, baseline/. Walk authorized Box folders recursively with pagination; maintain a folder scan ledger. Follow references and DOI links; record full-text access and unresolved sources. Store only permitted copies locally; do not circumvent access controls. Keep source ID, version, locator and digest. No private IDs or URLs in Git.
