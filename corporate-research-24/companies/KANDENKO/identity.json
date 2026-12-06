@@ -23,6 +23,11 @@
       "name": "東京電力ホールディングス株式会社",
       "share": "間接47.2%（関連当事者情報注記）",
       "as_of": "2025-03-31"
+    },
+    {
+      "name": "東京電力パワーグリッド株式会社",
+      "share": "34.46%（68,596千株、自己株式控除後。2026年2月の売出し後）",
+      "as_of": "2026-03-31"
     }
   ],
   "predecessor_entities": [
@@ -115,5 +120,32 @@
     "securities_code",
     "listed"
   ],
-  "verification_issues": []
+  "verification_issues": [],
+  "corrections": [
+    {
+      "field": "parent_or_major_shareholders",
+      "set": [
+        {
+          "name": "東京電力パワーグリッド株式会社",
+          "share": "46.35%（自己株式除く。直接46.4%＋間接0.3%と関連当事者注記）",
+          "as_of": "2025-03-31"
+        },
+        {
+          "name": "東京電力ホールディングス株式会社",
+          "share": "間接47.2%（関連当事者情報注記）",
+          "as_of": "2025-03-31"
+        },
+        {
+          "name": "東京電力パワーグリッド株式会社",
+          "share": "34.46%（68,596千株、自己株式控除後。2026年2月の売出し後）",
+          "as_of": "2026-03-31"
+        }
+      ],
+      "evidence_ids": [
+        "C-KANDENKO-ER-001"
+      ],
+      "found_by": "KANDENKO-equipment-W5 open issue; applied by coordinator 2026-12-06 (UTC)",
+      "note": "2025-03-31 時点の値は正しいため残し、2026-03-31 時点を追加（時点別）。東京電力HDの間接保有の新値は未確認"
+    }
+  ]
 }

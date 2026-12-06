@@ -12,3 +12,10 @@
 | M-CHUBU-G-038 | 配当性向61.1%は提出会社（単体）の値で、scope『連結』は誤り（連結配当性向23.2%） | （訂正記録なし：本一覧で訂正） | AUDIT-general-B1-W7 (AUD-GEN-CHUBU-01) |
 | companies/ITOCHU/identity.json | 伊藤忠丸紅鉄鋼を子会社としていたが、有報では持分法適用関連会社／ジョイント・ベンチャー（identity_corrections.json で訂正済み） | C-ITOCHU-G2-012 | ITOCHU-general-W5 |
 | C-TAKENAKA-G2-018 | 事業等のリスク項目数を12としているが原典は14項目 | C-TAKENAKA-GR-009 | TAKENAKA-general-W5 |
+| C-TEPCO-E-022, C-TEPCO-E-023 | 関係会社表の抽出順序の崩れにより、日本ファシリティ・ソリューション（JFS）に別会社（東京電力ホームテック等）の事業内容「省エネルギー化に関する企画…設計及び施工」と議決権51.0%を対応させていた。第101・102期有報ではJFSは議決権100.0%（間接）・事業内容「エネルギーサービス」 | C-TEPCO-ER-004 | TEPCO-equipment-W5 |
+| C-HVC-E-023 | 保守比率「12年間7.8〜8.4%」は抜粋年の範囲。FY2013〜FY2025の全13期では7.39%（FY2018）〜8.79%（FY2020）。横ばいという結論は不変 | C-TAKASAGO-ER-007 | TAKASAGO-equipment-W5 |
+| C-SHIMIZU-E-031 | 「導入先は未公表」としていたが、FY2019有報は複数の電子デバイス装置メーカーの生産ラインでの採用を記載。「約50%」は循環風量削減率（ランニングコストは30%削減）で指標定義に注意 | C-SHIMIZU-ER-004 | SHIMIZU-equipment-W5 |
+| C-XE-011 | 東武グループのScope2寄与72%は有報の保証前集計値による。保証付き系列（環境データ頁）では98.8%で結論が変わる。Scope1も有報104千tと環境データ頁122,358tで不一致 | C-TOBU_REAL_ESTATE-ER-006 | TOBU_REAL_ESTATE-equipment-W5 |
+| K-TRG-E-006 | 「資本・持分・兼任・関係内容は不変」は誤り。中設エンジの営業上の取引欄は第98期「業務受託」→第99期以降「－」に変わっている（V-TRG-E-016 も同じ前提に依拠） | K-ITOCHU-ER-001 | ITOCHU-equipment-W5 |
+| M-TAKENAKA-E-014, C-TAKENAKA-E-019 | 2025年のScope1+2合計102,485tはScope2マーケット基準との和（2019〜2024年はロケーション基準との和）。基準年比−31.4%は異なる算定基準の比較で、ロケーション基準でそろえると−17.9%（122,781t） | C-TAKENAKA-ER-001, C-TAKENAKA-ER-002 | TAKENAKA-equipment-W5 |
+| M-HVC-E-293, M-HVC-E-296, M-HVC-E-299, M-HVC-E-302, M-HVC-E-305 | 指標名 scope3_emissions だが値は表の「合計」（Scope1,2を含む）で、Scope3単独より0.1〜0.2%大きい。ESGデータ2026の2020年度Scope3「9,395,143」は誤植で6,395,143が整合。カテゴリ11比率の結論は不変 | C-SANKI-ER-005 | SANKI-equipment-W5 |
