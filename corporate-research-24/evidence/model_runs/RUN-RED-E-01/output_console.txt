@@ -1,0 +1,100 @@
+{
+ "scope12_reduction_t": 351728.0,
+ "share_of_scope12_reduction_from_scope2": 0.9495,
+ "scope1_share_of_scope12_fy2025": 0.8071,
+ "implied_heat_ef_t_per_GJ_fy2025": 0.04085,
+ "electricity_by_year": {
+  "2019": {
+   "scope2_heat_t_est": 33561,
+   "scope2_elec_t_est": 324451,
+   "nonre_MWh": 1228148.0,
+   "implied_ef_t_per_MWh": 0.264,
+   "re_ratio": 0.0113,
+   "elec_kWh_per_m2_total_floor": 163.6,
+   "boundary": "incl_tenant"
+  },
+  "2020": {
+   "scope2_heat_t_est": 29165,
+   "scope2_elec_t_est": 267074,
+   "nonre_MWh": 992998.0,
+   "implied_ef_t_per_MWh": 0.269,
+   "re_ratio": 0.031,
+   "elec_kWh_per_m2_total_floor": 131.3,
+   "boundary": "incl_tenant"
+  },
+  "2021": {
+   "scope2_heat_t_est": 28480,
+   "scope2_elec_t_est": 163005,
+   "nonre_MWh": 358852.0,
+   "implied_ef_t_per_MWh": 0.454,
+   "re_ratio": 0.3079,
+   "elec_kWh_per_m2_total_floor": 66.8,
+   "boundary": "excl_tenant"
+  },
+  "2022": {
+   "scope2_heat_t_est": 30688,
+   "scope2_elec_t_est": 123971,
+   "nonre_MWh": 271807.0,
+   "implied_ef_t_per_MWh": 0.456,
+   "re_ratio": 0.5145,
+   "elec_kWh_per_m2_total_floor": 69.5,
+   "boundary": "excl_tenant"
+  },
+  "2023": {
+   "scope2_heat_t_est": 28497,
+   "scope2_elec_t_est": 102708,
+   "nonre_MWh": 251809.0,
+   "implied_ef_t_per_MWh": 0.408,
+   "re_ratio": 0.5539,
+   "elec_kWh_per_m2_total_floor": 80.7,
+   "boundary": "excl_tenant"
+  },
+  "2024": {
+   "scope2_heat_t_est": 25785,
+   "scope2_elec_t_est": 90176,
+   "nonre_MWh": 227276.0,
+   "implied_ef_t_per_MWh": 0.397,
+   "re_ratio": 0.6189,
+   "elec_kWh_per_m2_total_floor": 86.1,
+   "boundary": "excl_tenant"
+  },
+  "2025": {
+   "scope2_heat_t_est": 24038,
+   "scope2_elec_t_est": 0,
+   "nonre_MWh": 0.0,
+   "implied_ef_t_per_MWh": null,
+   "re_ratio": 1.0,
+   "elec_kWh_per_m2_total_floor": 84.9,
+   "boundary": "excl_tenant"
+  }
+ },
+ "decomp_fy2021_fy2025": {
+  "scope2_elec_change_t": -163005,
+  "consumption_effect_t": 15790,
+  "procurement_and_factor_effect_t": -178795,
+  "electricity_change_pct": 9.7,
+  "heat_change_pct": -15.6
+ },
+ "dhc_gas_share_of_scope1_gas_city_gas_heating_value_hhv": 0.728,
+ "dhc_gas_share_of_scope12_city_gas_heating_value_hhv": 0.588,
+ "dhc_gas_share_of_scope1_gas_city_gas_heating_value_low": 0.648,
+ "dhc_gas_share_of_scope12_city_gas_heating_value_low": 0.523,
+ "total_reduction_t": 2254617.0,
+ "reduction_share": {
+  "scope1_t": 0.0079,
+  "scope2_t": 0.1481,
+  "cat2_t": 0.1673,
+  "cat11_t": 0.6653,
+  "cat13_t": 0.0705
+ },
+ "share_electricity_linked_(scope2+cat11+cat13)": 0.884,
+ "office_energy_intensity_GJ_per_m2": {
+  "2019": 0.708,
+  "2020": 0.634,
+  "2021": 0.568,
+  "2022": 0.385,
+  "2023": 0.371,
+  "2024": 0.262,
+  "2025": 0.382
+ }
+}

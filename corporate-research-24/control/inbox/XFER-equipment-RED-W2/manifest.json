@@ -1,0 +1,79 @@
+{
+ "task_id": "XFER-equipment-RED-W2",
+ "namespace": "RED-E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "TOBU_REAL_ESTATE-equipment-hypotheses",
+  "MEC-equipment-hypotheses",
+  "MJD-equipment-hypotheses",
+  "XFER-equipment-RED"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/TOBU_REAL_ESTATE_hypotheses.md",
+   "dest": "companies/TOBU_REAL_ESTATE/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TOBU_REAL_ESTATE_validation.md",
+   "dest": "companies/TOBU_REAL_ESTATE/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MEC_hypotheses.md",
+   "dest": "companies/MEC/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MEC_validation.md",
+   "dest": "companies/MEC/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MJD_hypotheses.md",
+   "dest": "companies/MJD/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MJD_validation.md",
+   "dest": "companies/MJD/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/equipment_RED.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-RED-E-01",
+   "dest": "evidence/model_runs/RUN-RED-E-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-RED-E-02",
+   "dest": "evidence/model_runs/RUN-RED-E-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-RED-E-03",
+   "dest": "evidence/model_runs/RUN-RED-E-03",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "国交省 建設業者検索は自動照会を「不正なアクセス」として拒否（回避せず）。東武不動産の許可業種は未確認（S-RED-E-012）",
+  "東京都 地球温暖化対策報告書の公表データ検索はJavaScript描画で取得できず、東武不動産の個社報告の有無は未確認（S-RED-E-013）",
+  "Google Patentsの検索API（xhr）は本環境の権限で利用不可。三菱地所設計の空調特許24件の出願人構成（単独/共同）はJ-PlatPat等で未確認",
+  "三菱地所設計の単体売上高総額は未開示。親会社向け比率は親会社有報の設計監理営業収益を分母とした推定",
+  "三菱地所のScope3カテゴリー2の算定方法、丸の内熱供給のFY2025燃料量、Torch Towerの熱源方式は未取得",
+  "危機期（2008〜2010年）の有報は本タスクで未読（FY2016・FY2019・FY2021のみ追加）",
+  "改訂・新規仮説（H-RED-E-01〜12）は独立性規則により本タスクで未検証。H-RED-E-02・H-RED-E-10の事前登録予測はFY2026データ（2027年公表）で判定"
+ ]
+}
