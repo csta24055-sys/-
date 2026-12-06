@@ -312,3 +312,84 @@ SBU・権限(未観測) ─ ─ ─▶ 資本配分の単位（人員指標に�
 - 設備・環境工学の視点は、設備層の独立研究に委ねた。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 197 件、解決された資料 24 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-SUMITOMO_CORP-G2-005 | 国税庁 法人番号公表サイト 住友商事株式会社（変更履歴情報） | 国税庁 | 2018-09-20 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010001008692 | full |  |
+| S-SUMITOMO_CORP-G-001 | 住友商事株式会社 有価証券報告書 第158期（2025年4月〜2026年3月） | 関東財務局提出（EDINET） | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YARD.pdf | partial |  |
+| S-SUMITOMO_CORP-G2-001 | 住友商事株式会社 有価証券報告書 第148期（2015年4月〜2016年3月） | 関東財務局提出（EDINET） | 2016-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007V4T.pdf | partial |  |
+| S-SUMITOMO_CORP-G2-003 | 住友商事株式会社 有価証券報告書 第158期（2025年4月〜2026年3月）（W1B追加読了：人財・リスク・沿革） | 関東財務局提出（EDINET） | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YARD.pdf | partial | S-SUMITOMO_CORP-G-001 |
+| S-SUMITOMO_CORP-G2-004 | 住友商事 統合報告書2025（全体版PDF） | 住友商事 | 2025 | https://www.sumitomocorp.com/jp/-/media/Files/hq/ir/report/investors-guide/2025/ar2025jp_all.pdf | partial |  |
+| S-SUMITOMO_CORP-G2-002 | 住友商事株式会社 有価証券報告書 第140期（2007年4月〜2008年3月）（会社IRサイト掲載の提出データ出力版） | 住友商事（EDINET提出データの出力版） | 2008-06-20 | https://www.sumitomocorp.com/-/media/Files/hq/ir/report/yuho/2007/yuho140.pdf | partial |  |
+| S-SUMITOMO_CORP-GR-001 | 住友商事株式会社 有価証券報告書 第142期（2009年4月〜2010年3月）（会社IRサイト掲載の提出データ出力版） | 住友商事（EDINET提出データの出力版） | 2010-06-21 | https://www.sumitomocorp.com/-/media/Files/hq/ir/report/yuho/2009/yuho142.pdf | full |  |
+| S-SUMITOMO_CORP-G-003 | 参議院 決算委員会 会議録（1996年6月20日）住友商事銅地金取引に関する質疑 | 国立国会図書館 国会会議録検索システム | 1996-06-20 | https://kokkai.ndl.go.jp/txt/113614103X00119960620/133 | partial |  |
+| S-SUMITOMO_CORP-G2-007 | 参議院 外交防衛委員会 会議録（2022年4月14日）マタバリ石炭火力・住友商事の方針改定への質疑 | 国立国会図書館 国会会議録検索システム | 2022-04-14 | https://kokkai.ndl.go.jp/txt/120813950X00920220414/92 | partial |  |
+| S-SUMITOMO_CORP-G2-010 | ロイター「住商、マダガスカルのニッケル事業で減損 あらゆる選択肢検討」 | ロイター | 2024-05-02 | https://jp.reuters.com/markets/world-indices/5LHWO336TZL2BDCHSS4U5D7UNQ-2024-05-02/ | full |  |
+| S-CORE-009 | Yahoo Finance chart API 月次株価 8053.T (Sumitomo Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8053.T?range=max&interval=1mo&events=div,split | full |  |
+| S-SUMITOMO_CORP-G2-014 | CiNii Research 記録「4番手総合商社の苦衷 住友商事：資源大敗の研究」週刊東洋経済 2014-11-22 | CiNii Research（国立情報学研究所） | 2014-11-22 | https://cir.nii.ac.jp/crid/1522825130813276928 | metadata_only |  |
+| S-SUMITOMO_CORP-G-007 | 住友商事 採用情報ページ（取得試行） | 住友商事 |  | https://www.sumitomocorp.com/ja/jp/careers | not_retrieved |  |
+| S-SUMITOMO_CORP-G-004 | 衆議院 法務委員会 会議録（2001年11月28日 住友商事銅不正取引事件の言及） | 国立国会図書館 国会会議録検索システム | 2001-11-28 | https://kokkai.ndl.go.jp/txt/115305206X01420011128/218 | partial |  |
+| S-SUMITOMO_CORP-G-006 | 衆議院 法務委員会 会議録（2001年11月27日）住友商事銅不正取引事件・代表訴訟への言及 | 国立国会図書館 国会会議録検索システム | 2001-11-27 | https://kokkai.ndl.go.jp/txt/115305206X01320011127/30 | partial |  |
+| S-SUMITOMO_CORP-G-002 | 住友商事株式会社 有価証券報告書 第151期（2018年4月〜2019年3月） | 関東財務局提出（EDINET） | 2019-06-21 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G2LA.pdf | partial |  |
+| S-TRG-G-002 | 住友商事株式会社 有価証券報告書 第153期（2020年4月1日〜2021年3月31日） | 住友商事株式会社（EDINET提出） | 2021-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJW1.pdf | partial |  |
+| S-SUMITOMO_CORP-G2-012 | 日本経済新聞「住商、マダガスカルのニッケル事業撤退 今期損失700億円 英資源投資会社に売却」 | 日本経済新聞 | 2026-05-02 | https://www.nikkei.com/article/DGKKZO96033700R00C26A5TB0000/ | partial |  |
+| S-SUMITOMO_CORP-G2-011 | Reuters "Sumitomo finances Ambatovy stake sale to exit project, sources say" | Reuters | 2026-06-08 | https://www.reuters.com/world/africa/sumitomo-finances-ambatovy-stake-sale-exit-project-sources-say-2026-06-08/ | partial |  |
+| S-SUMITOMO_CORP-G2-013 | 日本経済新聞「住友商事、4～6月期 ニッケル鉱山減損550億円」 | 日本経済新聞 | 2020-07-20 | https://www.nikkei.com/article/DGXMZO61732420Q0A720C2DTA000/ | partial |  |
+| S-SUMITOMO_CORP-G2-006 | 住友商事 新卒採用 募集要項（2027年度入社） | 住友商事 | 2026-01 | https://sumitomocorp-recruiting.com/recruit/new-graduate/description/ | full |  |
+| S-SUMITOMO_CORP-G2-008 | 参議院 厚生労働委員会 会議録（2025年5月27日）就職活動中のハラスメントに関する質疑 | 国立国会図書館 国会会議録検索システム | 2025-05-27 | https://kokkai.ndl.go.jp/txt/121714260X01520250527/76 | partial |  |
+| S-SUMITOMO_CORP-G2-009 | 衆議院 環境委員会 会議録（2023年11月10日）輸入木質バイオマス発電と商社の関与 | 国立国会図書館 国会会議録検索システム | 2023-11-10 | https://kokkai.ndl.go.jp/txt/121204006X00220231110/80 | partial |  |
+| S-SUMITOMO_CORP-G-005 | 参議院 資源エネルギーに関する調査会 会議録（2017年2月8日） | 国立国会図書館 国会会議録検索システム | 2017-02-08 | https://kokkai.ndl.go.jp/txt/119314396X00120170208/12 | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| K-TRG-G-04 | counterexamples | revalidated | 住友商事自身の2020年3月期の持分比率低下（35.0→31.3%）は包括損益マイナスによるもので大型投資ではなく、2026年3月期の低下も資産膨張（貴金属リース時価評価・円安・現金）とSCSK資本取引が主で投資CFは△1,559億円。丸紅 |
+| V-SUMITOMO_CORP-GR-001 | validations | mixed | 原仮説の形（大型投資で比率低下→2〜3年で回復）に合う事例は住友商事自身の過去に1件ある：FY2006に投資CF△4,531億円（前期末総資産の6.8%）・総資産+25.6%で比率が1.9pt下がり、翌年に戻った。ただし回復は1年で、その9 |
+| H-TRG-G-12 | hypotheses | registered | 住友商事の単体人員は連結の伸びと無関係に約4,900〜5,300人で推移し、単体の出向比率は30%台前半で緩やかに低下している。2024年SBU再編が権限を戦略単位へ集約したかは人員指標からは判定できない。 |
+| V-SUMITOMO_CORP-GR-004 | validations | mixed | 時定数は支持：回復済みの比率ショック2件は1年（FY2006）と3年（FY2019）、持分額ショック3件は1年（FY2008）、2年（FY2015）、2年（FY2019）で、いずれも増資なし。FY2019ショックの回復はFY2020の当期損 |
+| V-TRG-G-014 | validations | mixed | 丸紅2020年3月期の減損は2010年代の大型投資（石油・ガス、穀物、銅、航空機リース）で、出資から数年後の顕在化という原仮説の形と整合。しかし損失・大幅減益7件中6件が資源価格下落期・コロナ期に集中し、顕在化の時期は市況ショックで説明でき |
+| V-SUMITOMO_CORP-GR-005 | validations | mixed | FY2014（資源価格下落期）は判明分の一過性が減益額の約102%、FY2023（アンバトビー等の一過性約1,500億円）は約84%で、非対称性は成立。FY2020（コロナ期）は注記記載分で約49%にとどまり、会社自身がEPC案件の追加コス |
+| H-SUMITOMO_CORP-G-01 | hypotheses | candidate | 住友商事の資本配分は『大型投資で自己資本比率が低下→資産入替で回復』の循環で動き、回復には2〜3年の時間遅れがある（投資が先行し、売却益が後追いする）。 |
+| V-TRG-G-013 | validations | mixed | 回復済み8件の回復年数は1〜3年（中央値2）で「2〜3年」の時間遅れは概ね支持。だが低下原因は投資関与3/10、損失/包括損益4/10、資産膨張4/10。住友商事自身の2020年3月期低下は包括損益マイナス（投資CFは前期総資産比−2.6% |
+| H-TRG-G-04 | hypotheses | registered | 総合商社の持分比率は、損失・包括損益マイナス・資産膨張・大型取得のいずれかによる1〜6ptのショックを受けても、主に利益蓄積によって1〜3年で回復する（自己修復的な資本の時定数）。大型投資は主因の一つにすぎず、回復に資産入替が必須ではない。 |
+| H-SUMITOMO_CORP-GR-001 | hypotheses | registered | 住友商事の持分比率は、持分額（当期利益＋その他の包括利益−還元−資本取引）と総資産（取得・資産膨張・圧縮・為替）の二経路の合成として動く。ショック後1〜3年で戻る時定数は、当期利益が黒字（g>0）で外部資本の注入がないことを条件に成立するが |
+| H-SUMITOMO_CORP-G-02 | hypotheses | candidate | 同社の大きな損失は、不正・統制事案（1996年）と大型海外資源・金融出資の評価遅れ（2014年以降）に二分され、後者は出資後数年で減損として顕在化する。 |
+| H-TRG-G-05 | hypotheses | registered | 総合商社の大型出資の減損は、取得が市況ピーク期に集中し、顕在化が商品価格下落・外部需要ショック期に複数社で同期して起きる。取得から顕在化までの5〜10年の遅れは独立の変数ではなく、この二つの時期の時間差として現れる。 |
+| H-SUMITOMO_CORP-G-03 | hypotheses | candidate | 単体の人員は小さく（約4,900人）で約3分の1が出向中であり、収益と人材形成の実質的な場は子会社・関連会社にあるため、本社の権限は組織再編（SBU化等）で戦略単位へ集約される方向に動く。 |
+| V-TRG-G-015 | validations | mixed | 単体は5,208→4,938人（−5.2%）で横ばい予測と整合、単体/連結は7.8%→6.0%に低下。予測「出向比率は低下しない」に対し35.8%→33.5%→33.2%と緩やかに低下（反証条件は「出向比率低下かつ単体比率上昇」の同時成立の |
+| V-SUMITOMO_CORP-GR-002 | validations | mixed | 「単体は小さく約3分の1が出向」は約18年持続（出向比率31.4〜35.8%）し支持。単体人員は連結の2倍化（FY2003→FY2007）にも反応せず、単体/連結比は13.9%（FY2003）→6.0%（FY2025）と低下。一方、出向比率 |
+| H-TRG-G-03 | hypotheses | registered | 総合商社の利益変動は非対称である：損失・大幅減益（前年比−30%以下）年は減損等の一過性損益が主導し、増益年は実態（市況・事業）損益が主導することが多い。 |
+| V-XG-012 | validations | contradicts | 電力の損失・回復は燃料費・期ずれ・調整力費用という経常費用の変化で生じ（関電FY2015の回復は経常費用−5,131億円、順位相関−0.56〜−0.65）、一過性損益が主導していない。損失年の一過性主導という非対称性は電力に転用できない。 |
+| H-SUMITOMO_CORP-GR-002 | hypotheses | registered | 住友商事の大幅減益・損失年の主経路は出資・固定資産の評価損（一過性）だが、その支配度は外乱の型で異なる。資源価格下落型の局面（FY2014）と個別案件の損失確定（FY2023）では判明した一過性の悪化が減益額の大半を占め、需要ショック型の局 |
+| V-XG-011 | validations | mixed | 中部電力は−2.6ptのショックから2年で利益により回復し、時定数1〜3年と整合。東京電力は5.1%から2年でFY2010水準（10.5%）に戻ったが、FY2012の回復は当期純損失△6,853億円の下での機構の1兆円出資によるもので、仮説 |
+| V-XG-013 | validations | mixed | 電力ではFY2011〜FY2012に東電・関電・中部が同時に経常損失（外部ショックへの同期）で同期性は成立。総合建設のトラフはFY2021〜FY2024に分散（大林FY2021、竹中FY2022、清水・大成FY2023、鹿島FY2024）し |
+| H-TRG-G-10 | hypotheses | registered | 総合商社5社では、提出会社（本体）人員は連結人員の変化とM&Aに対して非弾性（年次対数変化の弾性値<0.2）であり、本体人員の長期変化は連結規模ではなく各社固有の人事方針（採用・出向定義・再雇用）で決まる。 |
+| V-XG-001 | validations | mixed | 年次回帰の傾きは−0.02〜+0.12で登録版の予測（<0.2）と一致し、連結+10%超の年の本体変化は±3%以内。一方、長期差分では丸紅0.26、双日0.39と0.2を超え、伊藤忠0.03、住友商事0.16、豊田通商−0.12。本体人員の |
+| V-XG-002 | validations | contradicts | 非弾性（<0.2）が成り立ったのはエクシオ（0.07、年次0.11）のみ。総合建設0.43〜0.74、空調設備0.56・0.58、関電工1.03（年次0.68）、三菱地所1.16、MISI（2022→2026年4月）約1.8。ただしM&A年 |
+| V-SUMITOMO_CORP-GR-003 | validations | supports | 住友商事では推定法に依存せず非弾性が成立：年次回帰の傾き+0.014（20組）、長期差分0.03（FY2003→FY2007）、0.06（FY2003→FY2025）、0.16（FY2007→FY2025）で、いずれも0.2未満。連結+10 |
+| X-XG-001 | transfers | refuted | 総合建設5社の長期弾性0.43〜0.74。本体が施工主体で、内部成長に本体人員が追随する。 |
+| V-SUMITOMO_CORP-GR-006 | validations | mixed | 連結と無関係という記述は支持（年次傾き+0.014）。予測帯4,700〜5,300人はFY2007〜FY2025の全年で成立するが、FY2003〜FY2006は4,637〜4,717人で下限付近または下回る。出向比率30〜36%の帯はFY2 |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連 |
+| V-SUMITOMO_CORP-GR-007 | validations | supports | 子会社層での成長・縮小に本体はほぼ反応しない：連結+10%超の5年（FY2004〜FY2007、FY2019）の本体変化は−0.9〜+1.7%、連結−10%超の2年（FY2015・FY2018）は−0.1%と+0.7%。長期弾性は0.03〜 |
+| H-XG-04 | hypotheses | registered | 自己資本比率がショック後に戻る時定数は業種に固有ではなく、ショック後の利益率（内部留保の速度）と外部資本の注入で決まる。利益が数期続けて負の規制業種では、1〜3年での回復は公的資本の注入なしには起きず、注入後の回復は利益の回復と規制上の料金 |
+| V-SUMITOMO_CORP-GR-008 | validations | supports | 回復済み5件（比率2件・持分額3件）はすべて増資なしで1〜3年以内に回復し、当期損失が2期以上続いた例はない（最長はFY2020の1期）。「回復が3年を超えるのは損失が2期以上続いた場合に限る」に反する例はなく、FY2019ショックでは回復 |
+| K-TRG-G-06 | counterexamples | revalidated | 出向比率が35.8%→33.5%→33.2%と緩やかに低下し、予測「再編後も出向比率は低下しない」に反する方向。 |
+| K-XG-003 | counterexamples | revalidated | 年次回帰の弾性は5社とも0.2未満だが、長期差分（FY2005→FY2025、FY2010→FY2025）では丸紅0.26、双日0.39と0.2を超える。登録版の反証条件「弾性値が0.2以上となる社が出る」は推定法（年次か長期か）で結論が変 |
+| K-XG-004 | counterexamples | revalidated | 東京電力の連結自己資本比率は10.5%→5.1%（FY2011）から2年でFY2010水準に戻ったが、FY2012の純資産増加は当期純損失△6,853億円の下で機構の1兆円出資（増資）により生じた。「回復は主に利益蓄積」という機構は、損失が |
+| K-XG-005 | counterexamples | revalidated | 電力の大幅減益・損失年は燃料費・期ずれ・調整力費用という経常費用の変化で生じ、一過性損益が主導していない（関電FY2015の回復は経常費用−5,131億円）。損失の一過性主導という非対称性は、資産（出資）の評価損が損益変動の主経路である業態 |
+| K-SUMITOMO_CORP-GR-001 | counterexamples | open | 住友商事のFY2006比率ショック（19.4→17.5%）からの1年での回復は、その91%が総資産の縮小（8.43→7.57兆円）によるもので、株主資本はほぼ横ばい（+1.3%）だった。FY2015には持分額が9.2%減ったのに総資産の縮小 |
+| X-TRG-G-002 | transfers | partially_supported | 伊藤忠の低下2件（FY2008、FY2015）は包括損益マイナスと投資を伴い翌年回復。回復の遅れは住友商事より短い（1年）。 |
+| X-TRG-G-003 | transfers | partially_supported | 丸紅FY2019の低下（−5.1pt）は当期損失・包括損益マイナスが原因で、投資ではない。回復は3年。 |
+| X-TRG-G-004 | transfers | supported | CFAO取得年（FY2012）は投資CF/前期総資産−11.4%で低下−1.4pt、翌年回復。原仮説の投資起因の形に最も近い唯一の例（日本基準期）。 |
+| X-TRG-G-005 | transfers | testing | 双日FY2025の低下（31.4→29.9%）は総資産+18%の膨張で、回復は未到来（前向き検証）。 |
+| X-TRG-G-011 | transfers | partially_supported | 丸紅FY2019の減損は2010年代の大型投資で形は一致。ただし市況ショック年への同期が強く、遅れの独立性は未確認。 |
+| X-TRG-G-007 | transfers | partially_supported | 本体非弾性は成立、出向比率は35.8→33.2%で低下。連結人員の伸び自体が小さい（+9%）ため検定力が低い。 |
+| X-TRG-G-012 | transfers | partially_supported | 住友商事のSCSK完全子会社化はネットDER0.57→0.68の局面で実行（閾値内）。ただし資本取引で投資CFに現れず、「投資額」の定義を揃える必要がある。 |
+| X-XG-025 | transfers | refuted | 損失は経常費用（燃料）主導。 |
+
+<!-- AUTO-SOURCES-END -->
