@@ -1,0 +1,46 @@
+{
+ "task_id": "XFER-equipment-W7S1",
+ "namespace": "SUC1E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "auditor",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/TAISEI_successor.md",
+   "dest": "audit/findings/equipment_TAISEI_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/KEPCO_successor.md",
+   "dest": "audit/findings/equipment_KEPCO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/KAJIMA_successor.md",
+   "dest": "audit/findings/equipment_KAJIMA_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/SUMITOMO_CORP_successor.md",
+   "dest": "audit/findings/equipment_SUMITOMO_CORP_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/MJD_successor.md",
+   "dest": "audit/findings/equipment_MJD_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/MISI_successor.md",
+   "dest": "audit/findings/equipment_MISI_successor.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}

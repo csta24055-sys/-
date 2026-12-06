@@ -695,9 +695,9 @@ S-TOBU_REAL_ESTATE-E-020,diet_record,partial,kokkai,S-TOBU_REAL_ESTATE-G-018,国
 S-TOBU_REAL_ESTATE-E-021,company_web,metadata_only,company_web:tobu-em.co.jp,,株式会社東武エネルギーマネジメント
 S-TOBU_REAL_ESTATE-E-022,statistics,full,cinii,,国立情報学研究所 CiNii Research
 S-TOBU_REAL_ESTATE-E-023,government,not_retrieved,gbizinfo,,経済産業省 gBizINFO
-S-OBAYASHI-G-001,securities_report,partial,edinet:OBAYASHI,,株式会社大林組（関東財務局提出）
+S-OBAYASHI-G-001,securities_report,partial,edinet:OBAYASHI,S-OBAYASHI-E-001,株式会社大林組（関東財務局提出）
 S-OBAYASHI-G-002,securities_report,metadata_only,edinet:OBAYASHI,,株式会社大林組（関東財務局提出）
-S-OBAYASHI-G-003,securities_report,partial,edinet:OBAYASHI,,株式会社大林組（関東財務局提出）
+S-OBAYASHI-G-003,securities_report,partial,edinet:OBAYASHI,S-OBAYASHI-E-009,株式会社大林組（関東財務局提出）
 S-OBAYASHI-G-004,securities_report,partial,edinet:OBAYASHI,,株式会社大林組（関東財務局提出）
 S-OBAYASHI-G-005,integrated_report,partial,company_web:ir.obayashi.co.jp,,株式会社大林組
 S-OBAYASHI-G-006,integrated_report,partial,company_web:ir.obayashi.co.jp,,株式会社大林組
@@ -733,7 +733,7 @@ S-TAKENAKA-G-009,diet_record,partial,kokkai,,国立国会図書館 国会会議�
 S-TAKENAKA-G-010,corporate_history,metadata_only,cinii,,国立情報学研究所 CiNii Research
 S-TAKENAKA-G-011,other,partial,irbank,,IRBANK（二次集計サイト）
 S-TAKENAKA-G-012,company_web,not_retrieved,company_web:takenaka.co.jp,,株式会社竹中工務店
-S-ITOCHU-G2-001,securities_report,partial,edinet:ITOCHU,,伊藤忠商事株式会社（金融庁EDINET提出）
+S-ITOCHU-G2-001,securities_report,partial,edinet:ITOCHU,S-ITOCHU-E-002,伊藤忠商事株式会社（金融庁EDINET提出）
 S-ITOCHU-G2-002,securities_report,partial,edinet:ITOCHU,,伊藤忠商事株式会社（金融庁EDINET提出）
 S-ITOCHU-G2-003,securities_report,partial,company_web:itochu.co.jp,,伊藤忠商事株式会社
 S-ITOCHU-G2-004,recruitment,partial,company_web:career.itochu.co.jp,,伊藤忠商事株式会社 人事・総務部
@@ -853,8 +853,8 @@ S-EXEO-G2-005,diet_record,partial,kokkai,,国立国会図書館 国会会議録�
 S-EXEO-G2-006,diet_record,partial,kokkai,,国立国会図書館 国会会議録検索システム
 S-EXEO-G2-007,diet_record,partial,kokkai,,国立国会図書館 国会会議録検索システム
 S-EXEO-G2-008,diet_record,partial,kokkai,,国立国会図書館 国会会議録検索システム
-S-EXEO-G2-009,government,partial,jftc:snk.jftc.go.jp,,公正取引委員会
-S-EXEO-G2-010,court,partial,jftc:snk.jftc.go.jp,,東京高等裁判所（公正取引委員会審決等データベース掲載）
+S-EXEO-G2-009,government,not_retrieved,jftc:snk.jftc.go.jp,,公正取引委員会
+S-EXEO-G2-010,court,not_retrieved,jftc:snk.jftc.go.jp,,東京高等裁判所（公正取引委員会審決等データベース掲載）
 S-EXEO-G2-011,government,partial,nta:houjin-bangou,,国税庁
 S-EXEO-G2-012,recruitment,full,company_web:exeo.co.jp,,エクシオグループ株式会社
 S-EXEO-G2-013,recruitment,full,company_web:exeo.co.jp,,エクシオグループ株式会社
@@ -1431,3 +1431,5 @@ S-OBAYASHI-EF-004,academic_paper,partial,academic:shase,,空気調和・衛生�
 S-OBAYASHI-EF-005,academic_paper,partial,academic:shase,,空気調和・衛生工学会（大会学術講演論文集 2025）
 S-OBAYASHI-EF-006,academic_paper,partial,academic:shase,,空気調和・衛生工学会（論文集 49巻331号）
 S-OBAYASHI-EF-007,academic_paper,partial,academic:shase,,空気調和・衛生工学会（大会学術講演論文集 2023）
+S-TAKENAKA-EF-001,securities_report,partial,edinet:TAKENAKA,S-TAKENAKA-G-001,株式会社竹中工務店（EDINET E00169）
+S-TAKENAKA-EF-002,academic_paper,full,academic_index:jstage.jst.go.jp,,国立研究開発法人 科学技術振興機構（J-STAGE）

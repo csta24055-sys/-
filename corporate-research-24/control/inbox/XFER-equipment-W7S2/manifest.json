@@ -1,0 +1,46 @@
+{
+ "task_id": "XFER-equipment-W7S2",
+ "namespace": "SUC2E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "auditor",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/TAKASAGO_successor.md",
+   "dest": "audit/findings/equipment_TAKASAGO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/EXEO_successor.md",
+   "dest": "audit/findings/equipment_EXEO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/OBAYASHI_successor.md",
+   "dest": "audit/findings/equipment_OBAYASHI_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/ITOCHU_successor.md",
+   "dest": "audit/findings/equipment_ITOCHU_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/TAKENAKA_successor.md",
+   "dest": "audit/findings/equipment_TAKENAKA_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/TOBU_REAL_ESTATE_successor.md",
+   "dest": "audit/findings/equipment_TOBU_REAL_ESTATE_successor.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}

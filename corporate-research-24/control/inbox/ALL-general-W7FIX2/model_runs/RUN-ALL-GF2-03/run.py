@@ -1,4 +1,4 @@
-"""RUN-ALL-GF-03: 結論群別の支持指数の、重み付けスキームと独立性の分類に対する感度（RUN-ALL-G-03の補強。AUD-ALL-GEN-09・12）。
+"""RUN-ALL-GF2-03（RUN-ALL-GF-03の訂正版、AUD-ALL-GEN-R-03：訂正記録を原記録と二重に数えない）: 結論群別の支持指数の、重み付けスキームと独立性の分類に対する感度（RUN-ALL-G-03の補強。AUD-ALL-GEN-09・12）。
 支持指数 S=Σw·d/Σw（supports=+1, mixed=0, contradicts=−1, inconclusive除外）。|S|≥0.33で支持/反する、未満は混合（RUN-ALL-G-03と同じ閾値）。
 重み: W0=信頼性+独立性+直接性の平均（欠損4.5、RUN-ALL-G-03と同じ） / W1=独立性を強調 (1+独立性)^2（欠損は1） / W2=同一原典系統の減衰（結論群内で同じ原典系統の組を持つVの数で割る）
       / W3=重みのある（主張に解決できる）Vのみ。独立原典の分類: I0=RUN-ALL-G-03と同じ / I1=S-SOJITZ-G-006（個人運営の二次サイト）を独立から除外。
@@ -7,7 +7,7 @@
 import csv, collections
 from pathlib import Path
 D = Path(__file__).parent / 'input'
-V = list(csv.DictReader(open(D/'validations.csv', encoding='utf-8')))
+V = [v for v in csv.DictReader(open(D/'validations.csv', encoding='utf-8')) if v.get('is_correction', '0') != '1']  # 訂正記録は原記録の判定の差し替えとしてだけ使う
 S = {r['id']: r for r in csv.DictReader(open(D/'sources.csv', encoding='utf-8'))}
 R = collections.defaultdict(list)
 for r in csv.DictReader(open(D/'ref_sources.csv', encoding='utf-8')): R[r['ref']].append(r)
@@ -55,6 +55,7 @@ for mode in ('as-is', 'corr'):
         for v in V:
             if v['hypothesis_id'] not in hids: continue
             vd = CORR.get(v['id'], v['verdict']) if mode == 'corr' else v['verdict']
+            if vd == '': continue  # 同じ訂正記録が複数の原記録を訂正する場合、2件目以降は数えない
             if vd in SC: vs.append((v, SC[vd]))
         famc = collections.Counter(P[v['id']]['fam'] for v, _ in vs)
         w0 = idx([(P[v['id']]['W0'], d) for v, d in vs]); w1 = idx([(P[v['id']]['W1'], d) for v, d in vs])
