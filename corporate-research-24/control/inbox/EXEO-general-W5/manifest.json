@@ -1,0 +1,58 @@
+{
+ "task_id": "EXEO-general-W5",
+ "namespace": "EXEO-GR",
+ "extra_namespaces": [],
+ "company_id": "EXEO",
+ "layer": "general",
+ "role": "report_writer",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "EXEO-general-validation",
+  "EXEO-general-model"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/general/24_EXEO.md",
+   "replace": false
+  },
+  {
+   "src": "files/model.md",
+   "dest": "companies/EXEO/general/models/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/RUN-EXEO-GR-01/README.md",
+   "dest": "evidence/model_runs/RUN-EXEO-GR-01/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/RUN-EXEO-GR-01/run.py",
+   "dest": "evidence/model_runs/RUN-EXEO-GR-01/run.py",
+   "replace": false
+  },
+  {
+   "src": "files/RUN-EXEO-GR-01/output.txt",
+   "dest": "evidence/model_runs/RUN-EXEO-GR-01/output.txt",
+   "replace": false
+  },
+  {
+   "src": "files/RUN-EXEO-GR-01/input/exeo_panel_RUN-EIC-G-04.csv",
+   "dest": "evidence/model_runs/RUN-EXEO-GR-01/input/exeo_panel_RUN-EIC-G-04.csv",
+   "replace": false
+  },
+  {
+   "src": "files/RUN-EXEO-GR-01/input/exeo_segment_factbook_h1.csv",
+   "dest": "evidence/model_runs/RUN-EXEO-GR-01/input/exeo_segment_factbook_h1.csv",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "公取委審決DB（snk.jftc.go.jp）はAkamaiで直接取得不可。S-EXEO-G2-009/010の内容は独立原典で未照合のため報告書では未確認扱い",
+  "FY2026通期・FY2027の有報が未到来のため H-EIC-G-006/007 の将来予測、H-EXEO-GR-01/02 は未検証",
+  "NTT側の設備投資額系列、協力会社人数、離職・年齢別構成は未取得"
+ ]
+}
