@@ -522,9 +522,9 @@
 | S-TAISEI-E-008 | 大成建設 有価証券報告書 第154期 | 大成建設株式会社（EDINET提出） | 2014-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10029VC.pdf | partial |  |
 | S-TAISEI-ER-005 | 都市型ZEBの実証・評価に関する研究（第6報）建物運用状況とエネルギー収支実績（空気調和・衛生工学会大会学術講演論文集 2015 第10巻 pp.61-64、DOI 10.18948/shasetaikai.2015.10.0_61） | 空気調和・衛生工学会（著者所属：大成建設） | 2015-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2015.10/0/2015.10_61/_article/-char/ja/ | partial |  |
 | S-TAISEI-E-012 | 令和7年度成果発表会 リニューアルZEBモデルの実証（大成建設 ZEB・スマートコミュニティ部） | 環境省（大成建設発表資料） | 2026 | https://www.env.go.jp/earth/ondanka/cpttv_funds/pdf/case/2026/taisei.pdf | partial |  |
-| S-TAISEI-E-013 | 信藤邦太「建築物ライフサイクルCO2の評価ツール「T-LCAシミュレーターCO2」の開発」建設機械施工 Vol.75 No.5 pp.72-77 | 日本建設機械施工協会 | 2023-05 | https://jcmanet.or.jp/bunken/kikanshi/2023/5/072.pdf | partial |  |
+| S-TAISEI-E-013 | （著者名省略：個人名は記録しない）「建築物ライフサイクルCO2の評価ツール「T-LCAシミュレーターCO2」の開発」建設機械施工 Vol.75 No.5 pp.72-77 | 日本建設機械施工協会 | 2023-05 | https://jcmanet.or.jp/bunken/kikanshi/2023/5/072.pdf | partial |  |
 | S-TAISEI-E-015 | ニュースリリース 日本初のゼロカーボンビル 大成建設グループ次世代技術研究所「T-FIELD／SATTE」が本格運用を開始 | 大成建設株式会社・大成ロテック株式会社 | 2026-02-16 | https://www.taiseirotec.co.jp/wp-content/uploads/2026/02/20260216.pdf | partial |  |
-| S-TAISEI-E-014 | 豊村裕・敦賀谷俊・光本皓平「ゼロカーボンビル建設プロジェクトにおける脱炭素技術」建設機械施工 Vol.77 No.6 pp.82-88 | 日本建設機械施工協会 | 2025-06 | https://jcmanet.or.jp/bunken/kikanshi/2025/6/082.pdf | partial |  |
+| S-TAISEI-E-014 | （著者名省略：個人名は記録しない）「ゼロカーボンビル建設プロジェクトにおける脱炭素技術」建設機械施工 Vol.77 No.6 pp.82-88 | 日本建設機械施工協会 | 2025-06 | https://jcmanet.or.jp/bunken/kikanshi/2025/6/082.pdf | partial |  |
 | S-TAISEI-E-003 | 大成建設 有価証券報告書 第164期 | 大成建設株式会社（EDINET提出） | 2024-06-21 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TL7V.pdf | partial |  |
 | S-TAISEI-E-004 | 大成建設 有価証券報告書 第163期 | 大成建設株式会社（EDINET提出） | 2023-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R0RE.pdf | partial |  |
 | S-CORE-014 | Yahoo Finance chart API 月次株価 1801.T (Taisei Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1801.T?range=max&interval=1mo&events=div,split | full |  |
