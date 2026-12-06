@@ -10,16 +10,16 @@
    "distinct_originals": 24,
    "sources_by_kind": {
     "securities_report": 15,
-    "bibliographic_database": 2,
-    "academic_paper": 4,
     "diet_record": 3,
     "government": 3,
-    "recruitment": 2
+    "recruitment": 2,
+    "academic_paper": 4,
+    "bibliographic_database": 2
    },
    "access": {
+    "full": 6,
     "partial": 17,
     "metadata_only": 5,
-    "full": 6,
     "not_retrieved": 1
    },
    "reviews_by_coverage": {
@@ -38,13 +38,13 @@
    "claims_contradicted": 1,
    "hypotheses_by_status": {
     "candidate": 4,
-    "registered": 18
+    "registered": 21
    },
    "validations_by_verdict": {
     "contradicts": 10,
-    "mixed": 25,
-    "inconclusive": 11,
-    "supports": 29
+    "mixed": 29,
+    "inconclusive": 12,
+    "supports": 31
    },
    "transfers_in": 8,
    "transfers_out": 3,
@@ -180,6 +180,21 @@
      "id": "H-KEPCO-ER-003",
      "status": "registered",
      "statement": "電力会社グループの建築設備知識の三層（研究・事業実装・施工）は、需要側事業の有無ではなく、各法人が担う技術判断（設計・運転）の対象で決まる（H-XE-01の電力版）。本体は発電・系統・需要家技術の判断者であるため研究層を持ち、熱源を所有・運転する子会社は運転最適化の研究を併せ持ち、資本保有・通信が主の子会社には空調研究が現れない。電源開発の薄い空調研究は需要側施設の技術判断の不在による。"
+    },
+    {
+     "id": "H-VAL-E-001",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力グループの建築設備（空調・蓄熱・ZEB）知識がどの法人名義に現れるかは、需要側事業の有無ではなく、各法人が建物・需要側設備について技術判断（設計・運転・顧客設備の提案・自社施設の改修）を担うかで決まる。研究＝本体／実装＝子会社／施工＝設備工事会社の三層は、本体がその技術判断を担う場合に限って成り立つ。ただし技術判断の有無は文献件数から逆算せず、組織・職務の一次資料で独"
+    },
+    {
+     "id": "H-VAL-E-002",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力グループのデータセンター冷却・室内熱環境の研究は、DCの保有・運用（資本・運営）ではなく、DCの冷却・空調について技術判断（設計・改修計画・性能検証・運転改善）を担う法人の名義に現れる。保有・運用は必要条件でも十分条件でもない：DCを運営する電力系通信子会社やDC合弁の名義には研究がほぼ現れず、技術判断を担う本体・送配電会社には保有なしでも現れうる。"
+    },
+    {
+     "id": "H-VAL-E-003",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力系蓄熱設備の評価軸のうち、効率（COP・省エネ・CO2）は全期間・全主体の共通軸であり、電力の料金制度に固有なのは負荷平準化（蓄熱調整契約期）の語彙だけである。需給調整・DRは2015年以降、電力・ガス・設計者に共有される目的で、電力系の比率はガス系の2倍を超えない。グループ内では、系統・小売に接する法人の名義にDR・需給調整が現れ、熱源を所有・運転する法人の名義は効"
     }
    ],
    "metrics": [
@@ -625,21 +640,21 @@
    "sources": 29,
    "distinct_originals": 28,
    "sources_by_kind": {
-    "industry_association": 1,
-    "corporate_history": 1,
+    "securities_report": 4,
     "academic_paper": 7,
-    "patent": 4,
-    "diet_record": 1,
-    "financial_results": 1,
     "company_web": 6,
     "bibliographic_database": 1,
-    "securities_report": 4,
+    "financial_results": 1,
+    "government": 2,
     "recruitment": 1,
-    "government": 2
+    "patent": 4,
+    "diet_record": 1,
+    "industry_association": 1,
+    "corporate_history": 1
    },
    "access": {
-    "partial": 13,
     "full": 11,
+    "partial": 13,
     "metadata_only": 5
    },
    "reviews_by_coverage": {
@@ -657,14 +672,14 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 4,
-    "registered": 18,
+    "registered": 21,
     "untestable": 1
    },
    "validations_by_verdict": {
     "contradicts": 10,
-    "supports": 31,
-    "inconclusive": 13,
-    "mixed": 29
+    "supports": 33,
+    "inconclusive": 15,
+    "mixed": 32
    },
    "transfers_in": 6,
    "transfers_out": 6,
@@ -803,6 +818,21 @@
      "id": "H-KEPCO-ER-004",
      "status": "registered",
      "statement": "関西電力グループのデータセンター熱環境（冷却・空調）の技術成果は、DCの所有（資本）ではなく、冷却設備の設計・施工・運転の技術判断を担う法人の名義に現れる。ハイパースケールDCを合弁（関西電力サイラスワン）、都市型DCを情報通信事業で展開しても、グループ内に冷却の技術判断が置かれない限り、本体・オプテージ・Kenes名義のDC熱環境文献は現れない。"
+    },
+    {
+     "id": "H-VAL-E-001",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力グループの建築設備（空調・蓄熱・ZEB）知識がどの法人名義に現れるかは、需要側事業の有無ではなく、各法人が建物・需要側設備について技術判断（設計・運転・顧客設備の提案・自社施設の改修）を担うかで決まる。研究＝本体／実装＝子会社／施工＝設備工事会社の三層は、本体がその技術判断を担う場合に限って成り立つ。ただし技術判断の有無は文献件数から逆算せず、組織・職務の一次資料で独"
+    },
+    {
+     "id": "H-VAL-E-002",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力グループのデータセンター冷却・室内熱環境の研究は、DCの保有・運用（資本・運営）ではなく、DCの冷却・空調について技術判断（設計・改修計画・性能検証・運転改善）を担う法人の名義に現れる。保有・運用は必要条件でも十分条件でもない：DCを運営する電力系通信子会社やDC合弁の名義には研究がほぼ現れず、技術判断を担う本体・送配電会社には保有なしでも現れうる。"
+    },
+    {
+     "id": "H-VAL-E-003",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力系蓄熱設備の評価軸のうち、効率（COP・省エネ・CO2）は全期間・全主体の共通軸であり、電力の料金制度に固有なのは負荷平準化（蓄熱調整契約期）の語彙だけである。需給調整・DRは2015年以降、電力・ガス・設計者に共有される目的で、電力系の比率はガス系の2倍を超えない。グループ内では、系統・小売に接する法人の名義にDR・需給調整が現れ、熱源を所有・運転する法人の名義は効"
     }
    ],
    "metrics": [
@@ -1336,20 +1366,20 @@
    "sources": 19,
    "distinct_originals": 18,
    "sources_by_kind": {
-    "academic_paper": 3,
     "securities_report": 8,
+    "bibliographic_database": 1,
+    "recruitment": 1,
     "government": 4,
     "company_web": 2,
-    "recruitment": 1,
-    "bibliographic_database": 1
+    "academic_paper": 3
    },
    "access": {
-    "metadata_only": 3,
     "partial": 14,
+    "metadata_only": 3,
     "full": 2
    },
    "reviews_by_coverage": {
-    "partial": 20,
+    "partial": 21,
     "full": 2,
     "metadata": 3
    },
@@ -1363,13 +1393,13 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 3,
-    "registered": 15
+    "registered": 18
    },
    "validations_by_verdict": {
-    "mixed": 27,
-    "supports": 29,
+    "mixed": 30,
+    "supports": 30,
     "contradicts": 6,
-    "inconclusive": 10
+    "inconclusive": 11
    },
    "transfers_in": 4,
    "transfers_out": 8,
@@ -1483,6 +1513,21 @@
      "id": "H-KEPCO-ER-003",
      "status": "registered",
      "statement": "電力会社グループの建築設備知識の三層（研究・事業実装・施工）は、需要側事業の有無ではなく、各法人が担う技術判断（設計・運転）の対象で決まる（H-XE-01の電力版）。本体は発電・系統・需要家技術の判断者であるため研究層を持ち、熱源を所有・運転する子会社は運転最適化の研究を併せ持ち、資本保有・通信が主の子会社には空調研究が現れない。電源開発の薄い空調研究は需要側施設の技術判断の不在による。"
+    },
+    {
+     "id": "H-VAL-E-001",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力グループの建築設備（空調・蓄熱・ZEB）知識がどの法人名義に現れるかは、需要側事業の有無ではなく、各法人が建物・需要側設備について技術判断（設計・運転・顧客設備の提案・自社施設の改修）を担うかで決まる。研究＝本体／実装＝子会社／施工＝設備工事会社の三層は、本体がその技術判断を担う場合に限って成り立つ。ただし技術判断の有無は文献件数から逆算せず、組織・職務の一次資料で独"
+    },
+    {
+     "id": "H-VAL-E-002",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力グループのデータセンター冷却・室内熱環境の研究は、DCの保有・運用（資本・運営）ではなく、DCの冷却・空調について技術判断（設計・改修計画・性能検証・運転改善）を担う法人の名義に現れる。保有・運用は必要条件でも十分条件でもない：DCを運営する電力系通信子会社やDC合弁の名義には研究がほぼ現れず、技術判断を担う本体・送配電会社には保有なしでも現れうる。"
+    },
+    {
+     "id": "H-VAL-E-003",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力系蓄熱設備の評価軸のうち、効率（COP・省エネ・CO2）は全期間・全主体の共通軸であり、電力の料金制度に固有なのは負荷平準化（蓄熱調整契約期）の語彙だけである。需給調整・DRは2015年以降、電力・ガス・設計者に共有される目的で、電力系の比率はガス系の2倍を超えない。グループ内では、系統・小売に接する法人の名義にDR・需給調整が現れ、熱源を所有・運転する法人の名義は効"
     }
    ],
    "metrics": [
@@ -1981,41 +2026,43 @@
    "identity_status": "verified",
    "legal_name": "電源開発株式会社",
    "listed": true,
-   "sources": 27,
+   "sources": 32,
    "distinct_originals": 24,
    "sources_by_kind": {
+    "integrated_report": 5,
+    "statutory_filing": 5,
     "securities_report": 8,
     "company_web": 8,
-    "bibliographic_database": 2,
-    "integrated_report": 5,
     "recruitment": 3,
-    "market_data_aggregator": 1
+    "market_data_aggregator": 1,
+    "bibliographic_database": 2
    },
    "access": {
-    "partial": 14,
     "full": 11,
+    "partial": 19,
     "metadata_only": 2
    },
    "reviews_by_coverage": {
     "partial": 14,
     "full": 10,
-    "metadata": 2
+    "metadata": 2,
+    "excerpt": 5
    },
-   "claims": 59,
+   "claims": 60,
    "claims_by_kind": {
-    "fact": 46,
+    "fact": 47,
     "inference": 6,
     "estimate": 7
    },
    "claims_contradicted": 1,
    "hypotheses_by_status": {
     "candidate": 4,
-    "registered": 9
+    "registered": 10
    },
    "validations_by_verdict": {
     "contradicts": 2,
     "supports": 27,
-    "mixed": 19,
+    "mixed": 22,
     "inconclusive": 8
    },
    "transfers_in": 4,
@@ -2101,6 +2148,11 @@
      "id": "H-KEPCO-ER-003",
      "status": "registered",
      "statement": "電力会社グループの建築設備知識の三層（研究・事業実装・施工）は、需要側事業の有無ではなく、各法人が担う技術判断（設計・運転）の対象で決まる（H-XE-01の電力版）。本体は発電・系統・需要家技術の判断者であるため研究層を持ち、熱源を所有・運転する子会社は運転最適化の研究を併せ持ち、資本保有・通信が主の子会社には空調研究が現れない。電源開発の薄い空調研究は需要側施設の技術判断の不在による。"
+    },
+    {
+     "id": "H-VAL-E-001",
+     "status": "registered",
+     "statement": "【電力クラスタ・分岐統合】電力グループの建築設備（空調・蓄熱・ZEB）知識がどの法人名義に現れるかは、需要側事業の有無ではなく、各法人が建物・需要側設備について技術判断（設計・運転・顧客設備の提案・自社施設の改修）を担うかで決まる。研究＝本体／実装＝子会社／施工＝設備工事会社の三層は、本体がその技術判断を担う場合に限って成り立つ。ただし技術判断の有無は文献件数から逆算せず、組織・職務の一次資料で独"
     }
    ],
    "metrics": [
@@ -2447,6 +2499,94 @@
      "value": 0.5,
      "unit": "kg/t-coal",
      "scope": "国内事業"
+    },
+    {
+     "id": "M-VAL-E-001",
+     "metric": "existing_facility_improvement_cost",
+     "period": "FY2014",
+     "value": 42960,
+     "unit": "百万円",
+     "scope": "連結（FY2025は発電事業及び送変電事業）"
+    },
+    {
+     "id": "M-VAL-E-002",
+     "metric": "existing_facility_improvement_cost",
+     "period": "FY2015",
+     "value": 52291,
+     "unit": "百万円",
+     "scope": "連結（FY2025は発電事業及び送変電事業）"
+    },
+    {
+     "id": "M-VAL-E-003",
+     "metric": "existing_facility_improvement_cost",
+     "period": "FY2016",
+     "value": 58120,
+     "unit": "百万円",
+     "scope": "連結（FY2025は発電事業及び送変電事業）"
+    },
+    {
+     "id": "M-VAL-E-004",
+     "metric": "existing_facility_improvement_cost",
+     "period": "FY2017",
+     "value": 47595,
+     "unit": "百万円",
+     "scope": "連結（FY2025は発電事業及び送変電事業）"
+    },
+    {
+     "id": "M-VAL-E-005",
+     "metric": "existing_facility_improvement_cost",
+     "period": "FY2025",
+     "value": 79922,
+     "unit": "百万円",
+     "scope": "連結（FY2025は発電事業及び送変電事業）"
+    },
+    {
+     "id": "M-VAL-E-006",
+     "metric": "capex_total",
+     "period": "FY2014",
+     "value": 146894,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-VAL-E-007",
+     "metric": "capex_overseas",
+     "period": "FY2014",
+     "value": 75158,
+     "unit": "百万円",
+     "scope": "連結・海外事業"
+    },
+    {
+     "id": "M-VAL-E-008",
+     "metric": "capex_total",
+     "period": "FY2017",
+     "value": 98716,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-VAL-E-009",
+     "metric": "capex_overseas",
+     "period": "FY2017",
+     "value": 5018,
+     "unit": "百万円",
+     "scope": "連結・海外事業"
+    },
+    {
+     "id": "M-VAL-E-010",
+     "metric": "capex_total",
+     "period": "FY2025",
+     "value": 188576,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-VAL-E-011",
+     "metric": "capex_overseas",
+     "period": "FY2025",
+     "value": 60226,
+     "unit": "百万円",
+     "scope": "連結・海外事業"
     }
    ]
   },
@@ -2458,12 +2598,12 @@
    "sources": 17,
    "distinct_originals": 17,
    "sources_by_kind": {
-    "company_esg_data": 1,
-    "news_article": 1,
     "company_press_release": 3,
+    "company_esg_data": 1,
     "company_web": 3,
     "securities_report": 8,
-    "statutory_filing": 1
+    "statutory_filing": 1,
+    "news_article": 1
    },
    "access": {
     "full": 8,
@@ -2483,12 +2623,12 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 3,
-    "registered": 13
+    "registered": 14
    },
    "validations_by_verdict": {
     "supports": 34,
     "mixed": 29,
-    "inconclusive": 9,
+    "inconclusive": 14,
     "contradicts": 1
    },
    "transfers_in": 4,
@@ -2588,6 +2728,11 @@
      "id": "H-SOJITZ-ER-02",
      "status": "registered",
      "statement": "双日グループでは、建築設備・熱環境の性能指標（冷却方式・PUE・省エネ量・COP・室内環境）は、設備を所有または運転責任を持つ法人の開示（例：親会社期間2011〜2017年のさくらインターネット石狩データセンター）にのみ数値で現れる。顧客の設備を設計・施工・保守する請負型の設備事業会社（Ellis Air・Climatech・Freestate・McClure）では、価値は売上規模・施工実績・保守"
+    },
+    {
+     "id": "H-VAL-E-004",
+     "status": "registered",
+     "statement": "【総合商社クラスタ・分岐統合：排出の段差 v3】総合商社のScope1+2の年度変化は ΔE ≒ 資産・境界イベント（連結燃焼資産の出入り・稼働開始/停止、連結範囲規則）＋算定定義の変更（係数基準・GWP・集計閾値・エネルギー管理権原による再分類）＋電力調達属性（証書・契約・係数の年次更新）＋保持資産の活動量（燃料熱量・稼働率）＋運用効率 で表す。調達属性項の上限は Scope2比率s2×係数の相"
     }
    ],
    "metrics": [
@@ -3210,16 +3355,16 @@
    "distinct_originals": 14,
    "sources_by_kind": {
     "company_web": 7,
-    "securities_report": 3,
-    "company_report": 1,
-    "press": 1,
+    "academic_index": 1,
     "recruitment": 1,
-    "academic_index": 1
+    "press": 1,
+    "securities_report": 3,
+    "company_report": 1
    },
    "access": {
-    "partial": 9,
     "full": 4,
-    "metadata_only": 1
+    "metadata_only": 1,
+    "partial": 9
    },
    "reviews_by_coverage": {
     "partial": 10,
@@ -3234,10 +3379,10 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 3,
-    "registered": 12
+    "registered": 13
    },
    "validations_by_verdict": {
-    "inconclusive": 9,
+    "inconclusive": 14,
     "mixed": 21,
     "contradicts": 5,
     "supports": 30
@@ -3332,6 +3477,11 @@
      "id": "H-SOJITZ-ER-01",
      "status": "registered",
      "statement": "【クラスタ等価構造モデル：排出の段差（改訂）】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 電力調達属性項（証書・契約・係数基準） ＋ 運用効率項 で表す。Scope2比率が低く燃焼資産を連結する社・年度（双日：Scope2はScope1+2の約3分の1以下、属性項は0.4〜2.8%）では前2項が±5%超の変化の大半を説明す"
+    },
+    {
+     "id": "H-VAL-E-004",
+     "status": "registered",
+     "statement": "【総合商社クラスタ・分岐統合：排出の段差 v3】総合商社のScope1+2の年度変化は ΔE ≒ 資産・境界イベント（連結燃焼資産の出入り・稼働開始/停止、連結範囲規則）＋算定定義の変更（係数基準・GWP・集計閾値・エネルギー管理権原による再分類）＋電力調達属性（証書・契約・係数の年次更新）＋保持資産の活動量（燃料熱量・稼働率）＋運用効率 で表す。調達属性項の上限は Scope2比率s2×係数の相"
     }
    ],
    "metrics": [
@@ -3802,18 +3952,18 @@
    "distinct_originals": 27,
    "sources_by_kind": {
     "company_web": 12,
-    "academic_paper": 3,
-    "other": 2,
     "public_agency_registry": 2,
     "integrated_report": 2,
-    "government": 1,
     "securities_report": 4,
-    "diet_record": 1
+    "other": 2,
+    "academic_paper": 3,
+    "diet_record": 1,
+    "government": 1
    },
    "access": {
+    "partial": 17,
     "full": 5,
-    "metadata_only": 5,
-    "partial": 17
+    "metadata_only": 5
    },
    "reviews_by_coverage": {
     "partial": 9,
@@ -3831,14 +3981,14 @@
    "claims_contradicted": 1,
    "hypotheses_by_status": {
     "candidate": 4,
-    "registered": 10,
+    "registered": 11,
     "rejected": 1
    },
    "validations_by_verdict": {
-    "mixed": 24,
+    "mixed": 25,
     "contradicts": 10,
     "supports": 25,
-    "inconclusive": 8
+    "inconclusive": 9
    },
    "transfers_in": 3,
    "transfers_out": 6,
@@ -3937,6 +4087,11 @@
      "id": "H-KANEMATSU-ER-002",
      "status": "registered",
      "statement": "【クラスタ・適用範囲限定】連結に大型燃焼資産（発電所・資源権益等）を持たない商社では、自社Scope1+2は取扱物のScope3（カテゴリー1を算定する場合）の1%未満で、本社の空調熱源はビル所有者側（テナントとして購入電力またはScope3カテゴリー8で計上）にあるため、設備・環境工学上の主要な接続は建築設備の運転ではなく取引物の炭素会計（Scope3カテゴリー1・10、CFP/EPD、削減貢献"
+    },
+    {
+     "id": "H-VAL-E-005",
+     "status": "registered",
+     "statement": "【専門商社クラスタ・分岐統合】兼松（上限キャップ＋削減貢献量型）と伊藤忠丸紅鉄鋼（基準年比削減率型）の気候目標の型の違いは、排出構造では説明できない。両社とも大型燃焼資産を連結せず、Scope1+2/Scope3は1%未満、Scope2比率は0.63〜0.67でほぼ同じである。型の違いは、各社が自社の価値をどこに置くか（取引起点のScope3削減貢献か、自社排出の削減実績か）という企業固有の位置づ"
     }
    ],
    "metrics": [
@@ -4590,16 +4745,16 @@
    "sources": 21,
    "distinct_originals": 21,
    "sources_by_kind": {
-    "company_web": 3,
-    "academic_index": 1,
-    "company_press_release": 4,
     "securities_report": 4,
-    "recruitment": 2,
-    "company_presentation": 1,
-    "company_esg_data": 1,
-    "corporate_history": 1,
     "integrated_report": 3,
-    "government_report": 1
+    "company_press_release": 4,
+    "recruitment": 2,
+    "company_web": 3,
+    "company_esg_data": 1,
+    "academic_index": 1,
+    "company_presentation": 1,
+    "government_report": 1,
+    "corporate_history": 1
    },
    "access": {
     "partial": 9,
@@ -4618,12 +4773,12 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 4,
-    "registered": 12
+    "registered": 13
    },
    "validations_by_verdict": {
     "supports": 32,
     "mixed": 20,
-    "inconclusive": 9,
+    "inconclusive": 15,
     "contradicts": 6
    },
    "transfers_in": 2,
@@ -4722,6 +4877,11 @@
      "id": "H-SOJITZ-ER-01",
      "status": "registered",
      "statement": "【クラスタ等価構造モデル：排出の段差（改訂）】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 電力調達属性項（証書・契約・係数基準） ＋ 運用効率項 で表す。Scope2比率が低く燃焼資産を連結する社・年度（双日：Scope2はScope1+2の約3分の1以下、属性項は0.4〜2.8%）では前2項が±5%超の変化の大半を説明す"
+    },
+    {
+     "id": "H-VAL-E-004",
+     "status": "registered",
+     "statement": "【総合商社クラスタ・分岐統合：排出の段差 v3】総合商社のScope1+2の年度変化は ΔE ≒ 資産・境界イベント（連結燃焼資産の出入り・稼働開始/停止、連結範囲規則）＋算定定義の変更（係数基準・GWP・集計閾値・エネルギー管理権原による再分類）＋電力調達属性（証書・契約・係数の年次更新）＋保持資産の活動量（燃料熱量・稼働率）＋運用効率 で表す。調達属性項の上限は Scope2比率s2×係数の相"
     }
    ],
    "metrics": [
@@ -5103,19 +5263,19 @@
    "sources": 25,
    "distinct_originals": 24,
    "sources_by_kind": {
-    "securities_report": 4,
-    "government": 2,
     "company_web": 11,
     "academic_database": 1,
-    "corporate_history": 1,
-    "recruitment": 2,
     "diet_record": 2,
+    "government": 2,
+    "securities_report": 4,
+    "recruitment": 2,
     "academic_paper": 1,
-    "news_article": 1
+    "news_article": 1,
+    "corporate_history": 1
    },
    "access": {
-    "partial": 7,
     "full": 15,
+    "partial": 7,
     "not_retrieved": 1,
     "metadata_only": 2
    },
@@ -5134,10 +5294,10 @@
    "claims_contradicted": 1,
    "hypotheses_by_status": {
     "candidate": 3,
-    "registered": 12
+    "registered": 13
    },
    "validations_by_verdict": {
-    "inconclusive": 8,
+    "inconclusive": 14,
     "mixed": 21,
     "supports": 30,
     "contradicts": 2
@@ -5233,6 +5393,11 @@
      "id": "H-SOJITZ-ER-01",
      "status": "registered",
      "statement": "【クラスタ等価構造モデル：排出の段差（改訂）】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 電力調達属性項（証書・契約・係数基準） ＋ 運用効率項 で表す。Scope2比率が低く燃焼資産を連結する社・年度（双日：Scope2はScope1+2の約3分の1以下、属性項は0.4〜2.8%）では前2項が±5%超の変化の大半を説明す"
+    },
+    {
+     "id": "H-VAL-E-004",
+     "status": "registered",
+     "statement": "【総合商社クラスタ・分岐統合：排出の段差 v3】総合商社のScope1+2の年度変化は ΔE ≒ 資産・境界イベント（連結燃焼資産の出入り・稼働開始/停止、連結範囲規則）＋算定定義の変更（係数基準・GWP・集計閾値・エネルギー管理権原による再分類）＋電力調達属性（証書・契約・係数の年次更新）＋保持資産の活動量（燃料熱量・稼働率）＋運用効率 で表す。調達属性項の上限は Scope2比率s2×係数の相"
     }
    ],
    "metrics": [
@@ -5839,13 +6004,13 @@
    "distinct_originals": 18,
    "sources_by_kind": {
     "company_sustainability_web": 1,
+    "company_web": 6,
+    "statutory_filing": 2,
     "industry_association": 2,
     "securities_report": 6,
-    "company_web": 6,
-    "recruitment_platform": 1,
-    "statutory_filing": 2,
     "integrated_report": 1,
-    "academic_index": 1
+    "academic_index": 1,
+    "recruitment_platform": 1
    },
    "access": {
     "full": 7,
@@ -5864,14 +6029,14 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 4,
-    "registered": 13,
+    "registered": 14,
     "rejected": 1
    },
    "validations_by_verdict": {
     "supports": 35,
     "mixed": 26,
     "contradicts": 4,
-    "inconclusive": 10
+    "inconclusive": 15
    },
    "transfers_in": 7,
    "transfers_out": 2,
@@ -5980,6 +6145,11 @@
      "id": "H-SOJITZ-ER-01",
      "status": "registered",
      "statement": "【クラスタ等価構造モデル：排出の段差（改訂）】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 電力調達属性項（証書・契約・係数基準） ＋ 運用効率項 で表す。Scope2比率が低く燃焼資産を連結する社・年度（双日：Scope2はScope1+2の約3分の1以下、属性項は0.4〜2.8%）では前2項が±5%超の変化の大半を説明す"
+    },
+    {
+     "id": "H-VAL-E-004",
+     "status": "registered",
+     "statement": "【総合商社クラスタ・分岐統合：排出の段差 v3】総合商社のScope1+2の年度変化は ΔE ≒ 資産・境界イベント（連結燃焼資産の出入り・稼働開始/停止、連結範囲規則）＋算定定義の変更（係数基準・GWP・集計閾値・エネルギー管理権原による再分類）＋電力調達属性（証書・契約・係数の年次更新）＋保持資産の活動量（燃料熱量・稼働率）＋運用効率 で表す。調達属性項の上限は Scope2比率s2×係数の相"
     }
    ],
    "metrics": [
@@ -6337,13 +6507,13 @@
    "sources": 28,
    "distinct_originals": 24,
    "sources_by_kind": {
-    "statistics": 3,
     "company_web": 14,
-    "other": 3,
     "government": 3,
+    "statistics": 3,
     "integrated_report": 2,
-    "diet_record": 1,
-    "financial_results": 2
+    "financial_results": 2,
+    "other": 3,
+    "diet_record": 1
    },
    "access": {
     "full": 17,
@@ -6367,11 +6537,11 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 3,
-    "registered": 12
+    "registered": 13
    },
    "validations_by_verdict": {
-    "mixed": 22,
-    "inconclusive": 9,
+    "mixed": 23,
+    "inconclusive": 12,
     "contradicts": 7,
     "supports": 24
    },
@@ -6461,6 +6631,11 @@
      "id": "H-KANEMATSU-ER-002",
      "status": "registered",
      "statement": "【クラスタ・適用範囲限定】連結に大型燃焼資産（発電所・資源権益等）を持たない商社では、自社Scope1+2は取扱物のScope3（カテゴリー1を算定する場合）の1%未満で、本社の空調熱源はビル所有者側（テナントとして購入電力またはScope3カテゴリー8で計上）にあるため、設備・環境工学上の主要な接続は建築設備の運転ではなく取引物の炭素会計（Scope3カテゴリー1・10、CFP/EPD、削減貢献"
+    },
+    {
+     "id": "H-VAL-E-005",
+     "status": "registered",
+     "statement": "【専門商社クラスタ・分岐統合】兼松（上限キャップ＋削減貢献量型）と伊藤忠丸紅鉄鋼（基準年比削減率型）の気候目標の型の違いは、排出構造では説明できない。両社とも大型燃焼資産を連結せず、Scope1+2/Scope3は1%未満、Scope2比率は0.63〜0.67でほぼ同じである。型の違いは、各社が自社の価値をどこに置くか（取引起点のScope3削減貢献か、自社排出の削減実績か）という企業固有の位置づ"
     }
    ],
    "metrics": [
@@ -6819,23 +6994,23 @@
    "distinct_originals": 26,
    "sources_by_kind": {
     "company_web": 20,
-    "industry_association": 1,
-    "press_release": 3,
-    "government": 5,
-    "trade_media": 1,
-    "recruitment": 6,
-    "securities_report": 2,
-    "diet_record": 1,
-    "government_database": 1,
     "corporate_history": 1,
+    "government": 5,
+    "industry_association": 1,
+    "recruitment": 6,
     "statistics": 2,
+    "trade_media": 1,
+    "diet_record": 1,
+    "securities_report": 2,
+    "government_database": 1,
+    "press_release": 3,
     "integrated_report": 1
    },
    "access": {
-    "partial": 6,
     "full": 35,
-    "metadata_only": 1,
-    "not_retrieved": 2
+    "partial": 6,
+    "not_retrieved": 2,
+    "metadata_only": 1
    },
    "reviews_by_coverage": {
     "full": 32,
@@ -6856,7 +7031,7 @@
     "registered": 8
    },
    "validations_by_verdict": {
-    "mixed": 22,
+    "mixed": 23,
     "supports": 28,
     "contradicts": 2,
     "inconclusive": 8
@@ -7574,24 +7749,24 @@
    "sources": 61,
    "distinct_originals": 53,
    "sources_by_kind": {
-    "annual_securities_report": 2,
-    "securities_report": 8,
-    "recruitment": 3,
-    "academic_paper": 22,
     "company_web": 13,
-    "company_ir_supplement": 2,
-    "integrated_report": 2,
-    "statistics": 2,
-    "patent": 1,
-    "government": 3,
+    "securities_report": 8,
+    "academic_paper": 22,
     "news": 1,
+    "press_release": 1,
+    "company_ir_supplement": 2,
+    "statistics": 2,
+    "government": 3,
     "financial_results": 1,
-    "press_release": 1
+    "recruitment": 3,
+    "annual_securities_report": 2,
+    "patent": 1,
+    "integrated_report": 2
    },
    "access": {
     "partial": 33,
-    "full": 21,
-    "metadata_only": 7
+    "metadata_only": 7,
+    "full": 21
    },
    "reviews_by_coverage": {
     "partial": 36,
@@ -7611,8 +7786,8 @@
     "registered": 12
    },
    "validations_by_verdict": {
-    "mixed": 29,
-    "inconclusive": 13,
+    "mixed": 30,
+    "inconclusive": 15,
     "supports": 29
    },
    "transfers_in": 3,
@@ -8815,19 +8990,19 @@
    "sources": 47,
    "distinct_originals": 35,
    "sources_by_kind": {
-    "annual_securities_report": 2,
     "company_web": 18,
-    "patent": 4,
+    "government": 4,
     "financial_results": 4,
+    "academic_paper": 6,
+    "diet_record": 1,
+    "technical_report": 1,
+    "securities_report": 2,
     "government_database": 1,
     "recruitment": 2,
-    "academic_paper": 6,
-    "securities_report": 2,
-    "other": 1,
-    "government": 4,
-    "technical_report": 1,
     "corporate_history": 1,
-    "diet_record": 1
+    "patent": 4,
+    "annual_securities_report": 2,
+    "other": 1
    },
    "access": {
     "partial": 28,
@@ -8852,8 +9027,8 @@
     "rejected": 1
    },
    "validations_by_verdict": {
-    "mixed": 25,
-    "inconclusive": 12,
+    "mixed": 26,
+    "inconclusive": 13,
     "contradicts": 3,
     "supports": 29
    },
@@ -9692,11 +9867,11 @@
    "sources": 22,
    "distinct_originals": 22,
    "sources_by_kind": {
-    "company_web": 6,
     "government": 3,
-    "recruitment_platform": 1,
+    "recruitment": 4,
     "securities_report": 8,
-    "recruitment": 4
+    "company_web": 6,
+    "recruitment_platform": 1
    },
    "access": {
     "partial": 19,
@@ -9718,7 +9893,7 @@
     "registered": 11
    },
    "validations_by_verdict": {
-    "inconclusive": 8,
+    "inconclusive": 10,
     "mixed": 28,
     "supports": 31,
     "contradicts": 2
@@ -10238,20 +10413,20 @@
    "sources": 28,
    "distinct_originals": 26,
    "sources_by_kind": {
+    "government": 2,
+    "company_esg_data": 1,
+    "securities_report": 6,
     "company_web": 9,
     "corporate_history": 1,
-    "securities_report": 6,
-    "academic_index": 1,
-    "recruitment": 3,
-    "academic_paper": 3,
-    "government": 2,
-    "recruitment_platform": 1,
     "statutory_filing": 1,
-    "company_esg_data": 1
+    "academic_paper": 3,
+    "recruitment": 3,
+    "recruitment_platform": 1,
+    "academic_index": 1
    },
    "access": {
-    "full": 10,
     "partial": 17,
+    "full": 10,
     "not_retrieved": 1
    },
    "reviews_by_coverage": {
@@ -10273,7 +10448,7 @@
    },
    "validations_by_verdict": {
     "mixed": 32,
-    "inconclusive": 11,
+    "inconclusive": 13,
     "supports": 33
    },
    "transfers_in": 6,
@@ -11009,14 +11184,14 @@
    "sources": 19,
    "distinct_originals": 19,
    "sources_by_kind": {
-    "securities_report": 5,
     "academic_conference": 4,
-    "government": 4,
-    "recruitment": 1,
-    "technical_report": 2,
     "academic_index": 1,
+    "industry_association": 1,
+    "securities_report": 5,
+    "technical_report": 2,
+    "government": 4,
     "company_web": 1,
-    "industry_association": 1
+    "recruitment": 1
    },
    "access": {
     "partial": 15,
@@ -11040,7 +11215,7 @@
     "registered": 10
    },
    "validations_by_verdict": {
-    "inconclusive": 9,
+    "inconclusive": 11,
     "mixed": 26,
     "supports": 31,
     "contradicts": 2
@@ -11513,17 +11688,17 @@
    "sources": 25,
    "distinct_originals": 25,
    "sources_by_kind": {
+    "securities_report": 3,
     "company_web": 13,
+    "corporate_history": 1,
+    "technical_report": 1,
     "company_technical_report_index": 3,
     "government": 2,
-    "recruitment": 2,
-    "technical_report": 1,
-    "corporate_history": 1,
-    "securities_report": 3
+    "recruitment": 2
    },
    "access": {
-    "full": 11,
-    "partial": 14
+    "partial": 14,
+    "full": 11
    },
    "reviews_by_coverage": {
     "partial": 16,
@@ -11544,7 +11719,7 @@
    "validations_by_verdict": {
     "contradicts": 5,
     "mixed": 27,
-    "inconclusive": 8,
+    "inconclusive": 12,
     "supports": 30
    },
    "transfers_in": 6,
@@ -12134,18 +12309,18 @@
    "sources": 45,
    "distinct_originals": 42,
    "sources_by_kind": {
-    "integrated_report": 3,
-    "industry_association": 2,
     "securities_report": 15,
-    "patent": 5,
-    "company_web": 4,
-    "diet_record": 1,
     "academic_paper": 6,
-    "technical_report": 1,
+    "patent": 5,
     "statutory_filing": 3,
+    "integrated_report": 3,
+    "company_web": 4,
+    "industry_association": 2,
+    "government": 1,
     "recruitment": 2,
     "financial_results": 1,
-    "government": 1,
+    "technical_report": 1,
+    "diet_record": 1,
     "recruitment_platform": 1
    },
    "access": {
@@ -12173,7 +12348,7 @@
    },
    "validations_by_verdict": {
     "contradicts": 4,
-    "inconclusive": 9,
+    "inconclusive": 11,
     "supports": 31,
     "mixed": 24
    },
@@ -13097,12 +13272,12 @@
    "distinct_originals": 20,
    "sources_by_kind": {
     "securities_report": 17,
-    "company_web": 2,
     "academic_paper": 4,
-    "news": 1,
-    "earnings_release": 1,
+    "corporate_history": 1,
     "recruitment": 1,
-    "corporate_history": 1
+    "company_web": 2,
+    "news": 1,
+    "earnings_release": 1
    },
    "access": {
     "partial": 24,
@@ -13123,11 +13298,11 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 3,
-    "registered": 12
+    "registered": 13
    },
    "validations_by_verdict": {
     "contradicts": 10,
-    "inconclusive": 14,
+    "inconclusive": 17,
     "mixed": 31,
     "supports": 28
    },
@@ -13225,6 +13400,11 @@
      "id": "H-SHINRYO-ER-02",
      "status": "registered",
      "statement": "空調設備工事会社による建物LCA/ホールライフカーボンの段階別結果の開示は、2028年度目途の建築物LCA制度開始の前には、自社（グループ）保有の研究・実証施設について、外部表彰・認証の審査資料と自社ニュースを経路として行われる形にとどまり、顧客の施工物件や統合報告書の定常KPIとしては開示されない。"
+    },
+    {
+     "id": "H-VAL-E-007",
+     "status": "registered",
+     "statement": "【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保を優先した低採算案件や長工期の大型案件が繰越に残る会社（エクシオ、空調専業の高砂・三機）では、繰越の構成（ヴィンテージ）を通じて1〜2期遅れて動く。"
     }
    ],
    "metrics": [
@@ -14846,22 +15026,22 @@
    "sources": 34,
    "distinct_originals": 31,
    "sources_by_kind": {
+    "academic_paper": 1,
     "company_web": 14,
-    "news": 1,
     "financial_results": 6,
-    "corporate_history": 1,
     "integrated_report": 2,
+    "recruitment": 2,
     "financial_statement_summary": 3,
     "government": 2,
-    "academic_paper": 1,
     "industry_association": 1,
-    "recruitment": 2,
-    "academic_index": 1
+    "news": 1,
+    "academic_index": 1,
+    "corporate_history": 1
    },
    "access": {
+    "metadata_only": 1,
     "full": 28,
     "partial": 4,
-    "metadata_only": 1,
     "not_retrieved": 1
    },
    "reviews_by_coverage": {
@@ -14883,7 +15063,7 @@
     "untestable": 2
    },
    "validations_by_verdict": {
-    "inconclusive": 12,
+    "inconclusive": 16,
     "mixed": 26,
     "supports": 27,
     "contradicts": 4
@@ -16013,16 +16193,16 @@
    "distinct_originals": 28,
    "sources_by_kind": {
     "other": 1,
-    "securities_report": 14,
     "integrated_report": 5,
-    "earnings_release": 1,
-    "recruitment": 1,
+    "government": 3,
+    "news": 1,
+    "securities_report": 14,
+    "market_data_aggregator": 1,
     "company_web": 3,
     "bibliographic_database": 1,
-    "government": 3,
-    "market_data_aggregator": 1,
-    "corporate_history": 1,
-    "news": 1
+    "earnings_release": 1,
+    "recruitment": 1,
+    "corporate_history": 1
    },
    "access": {
     "partial": 23,
@@ -16043,13 +16223,13 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 4,
-    "registered": 11
+    "registered": 12
    },
    "validations_by_verdict": {
     "mixed": 35,
     "supports": 30,
     "contradicts": 5,
-    "inconclusive": 13
+    "inconclusive": 16
    },
    "transfers_in": 4,
    "transfers_out": 5,
@@ -16144,6 +16324,11 @@
      "id": "H-SHINRYO-ER-02",
      "status": "registered",
      "statement": "空調設備工事会社による建物LCA/ホールライフカーボンの段階別結果の開示は、2028年度目途の建築物LCA制度開始の前には、自社（グループ）保有の研究・実証施設について、外部表彰・認証の審査資料と自社ニュースを経路として行われる形にとどまり、顧客の施工物件や統合報告書の定常KPIとしては開示されない。"
+    },
+    {
+     "id": "H-VAL-E-007",
+     "status": "registered",
+     "statement": "【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保を優先した低採算案件や長工期の大型案件が繰越に残る会社（エクシオ、空調専業の高砂・三機）では、繰越の構成（ヴィンテージ）を通じて1〜2期遅れて動く。"
     }
    ],
    "metrics": [
@@ -17853,18 +18038,18 @@
    "sources": 27,
    "distinct_originals": 27,
    "sources_by_kind": {
-    "integrated_report": 2,
-    "recruitment": 5,
-    "semiannual_report": 1,
-    "securities_report": 8,
-    "financial_results": 1,
     "academic_paper": 5,
     "statutory_filing": 3,
-    "academic_index": 2
+    "recruitment": 5,
+    "integrated_report": 2,
+    "financial_results": 1,
+    "securities_report": 8,
+    "academic_index": 2,
+    "semiannual_report": 1
    },
    "access": {
-    "partial": 19,
     "full": 6,
+    "partial": 19,
     "metadata_only": 2
    },
    "reviews_by_coverage": {
@@ -17881,13 +18066,13 @@
    "claims_contradicted": 0,
    "hypotheses_by_status": {
     "candidate": 3,
-    "registered": 16
+    "registered": 18
    },
    "validations_by_verdict": {
-    "supports": 34,
+    "supports": 35,
     "contradicts": 8,
     "mixed": 33,
-    "inconclusive": 14
+    "inconclusive": 16
    },
    "transfers_in": 4,
    "transfers_out": 3,
@@ -18005,6 +18190,16 @@
      "id": "H-KANDENKO-ER-03",
      "status": "registered",
      "statement": "関電工の空調・衛生（環境設備）能力は、1970年の空調管工事開始以来の自社形成（自社部門、空衛学会での関電工所属研究、空調管工部・技術開発部）を主経路とし、資本関係（2008年の川崎設備工業への資本参加、グループ会社との協業）は施工容量・分野（産業空調等）を補う従経路である。資本取引による取込みを主経路とする命題は、電力系設備工事会社一般にも関電工自身にも当てはまらない。"
+    },
+    {
+     "id": "H-VAL-E-006",
+     "status": "registered",
+     "statement": "【電気・通信工事クラスタ・分岐統合】電気・情報通信工事会社が空調・衛生の能力をどう持つかは、会社の起源（配電工事を起源とする電力系か、通信工事を起源とする会社か）で分岐する。電力系設備工事会社は空調を自社部門で形成し、本体名義の空調研究を持ち、資本関係は施工容量・分野の補完にとどまる。通信系は空調を子会社・相互保有先・提携先で保持し、データセンター等の一括請負の構成要素として事業化するため、本体名"
+    },
+    {
+     "id": "H-VAL-E-007",
+     "status": "registered",
+     "statement": "【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保を優先した低採算案件や長工期の大型案件が繰越に残る会社（エクシオ、空調専業の高砂・三機）では、繰越の構成（ヴィンテージ）を通じて1〜2期遅れて動く。"
     }
    ],
    "metrics": [
@@ -18450,17 +18645,17 @@
    "sources": 28,
    "distinct_originals": 25,
    "sources_by_kind": {
-    "statutory_filing": 8,
     "corporate_disclosure": 8,
-    "securities_report": 6,
+    "statutory_filing": 8,
     "company_web": 4,
+    "securities_report": 6,
     "industry_association": 1,
     "academic_index": 1
    },
    "access": {
     "partial": 24,
-    "metadata_only": 2,
-    "full": 2
+    "full": 2,
+    "metadata_only": 2
    },
    "reviews_by_coverage": {
     "partial": 23,
@@ -18478,13 +18673,13 @@
    "hypotheses_by_status": {
     "candidate": 4,
     "rejected": 1,
-    "registered": 15
+    "registered": 17
    },
    "validations_by_verdict": {
     "contradicts": 9,
-    "supports": 35,
+    "supports": 36,
     "mixed": 35,
-    "inconclusive": 11
+    "inconclusive": 13
    },
    "transfers_in": 3,
    "transfers_out": 4,
@@ -18608,6 +18803,16 @@
      "id": "H-EXEO-ER-003",
      "status": "registered",
      "statement": "エクシオのGHG実績は、自社排出では電力調達属性（再エネ切替）と車両電動化という調達・資産側の変化で動き、建築設備の運転性能改善による物理的削減は識別できない。Scope3（カテゴリー11が支配的）は売上と同方向にも動き得るが、売上原単位は算定係数・製品構成の変化で低下し、水準は算定ヴィンテージに依存する。"
+    },
+    {
+     "id": "H-VAL-E-006",
+     "status": "registered",
+     "statement": "【電気・通信工事クラスタ・分岐統合】電気・情報通信工事会社が空調・衛生の能力をどう持つかは、会社の起源（配電工事を起源とする電力系か、通信工事を起源とする会社か）で分岐する。電力系設備工事会社は空調を自社部門で形成し、本体名義の空調研究を持ち、資本関係は施工容量・分野の補完にとどまる。通信系は空調を子会社・相互保有先・提携先で保持し、データセンター等の一括請負の構成要素として事業化するため、本体名"
+    },
+    {
+     "id": "H-VAL-E-007",
+     "status": "registered",
+     "statement": "【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保を優先した低採算案件や長工期の大型案件が繰越に残る会社（エクシオ、空調専業の高砂・三機）では、繰越の構成（ヴィンテージ）を通じて1〜2期遅れて動く。"
     }
    ],
    "metrics": [

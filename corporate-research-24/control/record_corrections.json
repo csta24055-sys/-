@@ -113,13 +113,14 @@
  },
  {
   "ids": [
-   "C-XE-011"
+   "C-XE-011",
+   "V-XE-011"
   ],
-  "problem": "東武グループのScope2寄与72%は有報の保証前集計値による。保証付き系列（環境データ頁）では98.8%で結論が変わる。Scope1も有報104千tと環境データ頁122,358tで不一致",
+  "problem": "東武グループのScope2寄与72%は有報の保証前集計値による。保証付き系列（環境データ頁）では98.8%で結論が変わる。Scope1も有報104千tと環境データ頁122,358tで不一致。V-XE-011 の結果文（東武72%、80%基準は三菱地所のみ）も同じ入力に依拠（保証付き系列では東武も80%基準を満たす）",
   "correct_ids": [
    "C-TOBU_REAL_ESTATE-ER-006"
   ],
-  "found_by": "TOBU_REAL_ESTATE-equipment-W5"
+  "found_by": "TOBU_REAL_ESTATE-equipment-W5 / XFER-equipment-W6V"
  },
  {
   "ids": [

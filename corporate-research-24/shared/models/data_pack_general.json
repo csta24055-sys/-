@@ -11,8 +11,8 @@
    "sources_by_kind": {
     "securities_report": 7,
     "statistics": 2,
-    "diet_record": 2,
     "market_data_aggregator": 1,
+    "diet_record": 2,
     "recruitment": 1
    },
    "access": {
@@ -1750,18 +1750,18 @@
    "sources": 18,
    "distinct_originals": 17,
    "sources_by_kind": {
+    "diet_record": 4,
+    "market_data_aggregator": 1,
     "securities_report": 7,
     "government": 2,
     "other": 2,
-    "diet_record": 4,
     "recruitment": 1,
-    "statistics": 1,
-    "market_data_aggregator": 1
+    "statistics": 1
    },
    "access": {
     "partial": 15,
-    "not_retrieved": 1,
-    "full": 2
+    "full": 2,
+    "not_retrieved": 1
    },
    "reviews_by_coverage": {
     "partial": 15,
@@ -1769,10 +1769,10 @@
     "metadata": 1,
     "full": 2
    },
-   "claims": 75,
+   "claims": 80,
    "claims_by_kind": {
-    "fact": 67,
-    "inference": 8
+    "fact": 71,
+    "inference": 9
    },
    "claims_contradicted": 0,
    "hypotheses_by_status": {
@@ -3000,6 +3000,70 @@
      "value": 104760,
      "unit": "百万円",
      "scope": "電気事業（原子力）"
+    },
+    {
+     "id": "M-KEPCO-GF-001",
+     "metric": "equity_ratio",
+     "period": "FY2020 (2020-04-01〜2021-03-31)",
+     "value": 20.9,
+     "unit": "%",
+     "scope": "連結"
+    },
+    {
+     "id": "M-KEPCO-GF-002",
+     "metric": "equity_ratio",
+     "period": "FY2022 (2022-04-01〜2023-03-31)",
+     "value": 20.4,
+     "unit": "%",
+     "scope": "連結"
+    },
+    {
+     "id": "M-KEPCO-GF-003",
+     "metric": "equity_ratio",
+     "period": "FY2024 (2024-04-01〜2025-03-31)",
+     "value": 31.8,
+     "unit": "%",
+     "scope": "連結"
+    },
+    {
+     "id": "M-KEPCO-GF-004",
+     "metric": "new_share_issuance_equity_increase",
+     "period": "FY2024 (2024-04-01〜2025-03-31)",
+     "value": 281440,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-KEPCO-GF-005",
+     "metric": "treasury_share_disposal_equity_increase",
+     "period": "FY2024 (2024-04-01〜2025-03-31)",
+     "value": 97443,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-KEPCO-GF-006",
+     "metric": "capital_stock",
+     "period": "FY2024末 (2025-03-31)",
+     "value": 630040,
+     "unit": "百万円",
+     "scope": "提出会社"
+    },
+    {
+     "id": "M-KEPCO-GF-007",
+     "metric": "net_income_attributable_to_parent",
+     "period": "FY2024 (2024-04-01〜2025-03-31)",
+     "value": 420364,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-KEPCO-GF-008",
+     "metric": "eps_basic",
+     "period": "FY2025 (2025-04-01〜2026-03-31)",
+     "value": 341.14,
+     "unit": "円",
+     "scope": "連結"
     }
    ]
   },
@@ -3011,28 +3075,28 @@
    "sources": 21,
    "distinct_originals": 20,
    "sources_by_kind": {
-    "timely_disclosure": 1,
-    "securities_report": 8,
-    "market_data_aggregator": 1,
-    "semiannual_report": 1,
     "statistics": 4,
     "diet_record": 2,
+    "news": 1,
+    "timely_disclosure": 1,
     "government": 3,
-    "news": 1
+    "semiannual_report": 1,
+    "market_data_aggregator": 1,
+    "securities_report": 8
    },
    "access": {
     "full": 7,
     "partial": 14
    },
    "reviews_by_coverage": {
-    "partial": 18,
+    "partial": 20,
     "excerpt": 2,
     "full": 7
    },
-   "claims": 71,
+   "claims": 73,
    "claims_by_kind": {
-    "fact": 65,
-    "inference": 4,
+    "fact": 66,
+    "inference": 5,
     "interpretation": 1,
     "estimate": 1
    },
@@ -4070,6 +4134,46 @@
      "value": 0.836,
      "unit": "ratio",
      "scope": "IMFアジアLNG×EXJPUS"
+    },
+    {
+     "id": "M-CHUBU-GF-001",
+     "metric": "payout_ratio_consolidated",
+     "period": "FY2025 (2025-04-01〜2026-03-31)",
+     "value": 23.2,
+     "unit": "%",
+     "scope": "連結"
+    },
+    {
+     "id": "M-CHUBU-GF-002",
+     "metric": "payout_ratio_consolidated_adjusted",
+     "period": "FY2025 (2025-04-01〜2026-03-31)",
+     "value": 23.9,
+     "unit": "%",
+     "scope": "連結（期ずれ補正後）"
+    },
+    {
+     "id": "M-CHUBU-GF-003",
+     "metric": "payout_ratio_parent",
+     "period": "FY2025 (2025-04-01〜2026-03-31)",
+     "value": 61.1,
+     "unit": "%",
+     "scope": "提出会社"
+    },
+    {
+     "id": "M-CHUBU-GF-004",
+     "metric": "capex",
+     "period": "FY2019 (2019-04-01〜2020-03-31)",
+     "value": 242646,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-CHUBU-GF-005",
+     "metric": "capex_network",
+     "period": "FY2019 (2019-04-01〜2020-03-31)",
+     "value": 118361,
+     "unit": "百万円",
+     "scope": "電力ネットワークセグメント（セグメント間取引消去前）"
     }
    ]
   },
@@ -4078,31 +4182,33 @@
    "identity_status": "verified",
    "legal_name": "電源開発株式会社",
    "listed": true,
-   "sources": 17,
-   "distinct_originals": 17,
+   "sources": 20,
+   "distinct_originals": 20,
    "sources_by_kind": {
     "securities_report": 11,
-    "recruitment": 1,
     "diet_record": 3,
-    "academic_paper": 1,
-    "market_data_aggregator": 1
+    "statistics": 3,
+    "recruitment": 1,
+    "market_data_aggregator": 1,
+    "academic_paper": 1
    },
    "access": {
-    "full": 13,
+    "full": 16,
     "partial": 3,
     "metadata_only": 1
    },
    "reviews_by_coverage": {
-    "partial": 12,
+    "partial": 13,
     "excerpt": 4,
-    "full": 1,
+    "full": 4,
     "metadata": 1
    },
-   "claims": 76,
+   "claims": 82,
    "claims_by_kind": {
-    "fact": 69,
+    "fact": 72,
     "inference": 5,
-    "interpretation": 2
+    "interpretation": 2,
+    "estimate": 3
    },
    "claims_contradicted": 0,
    "hypotheses_by_status": {
@@ -6005,6 +6111,78 @@
      "value": 3284.0,
      "unit": "JPY",
      "scope": "listed share (ticker 9513.T)"
+    },
+    {
+     "id": "M-JPOWER-GF-001",
+     "metric": "equity_method_investment_income",
+     "period": "FY2025 (2025-04〜2026-03)",
+     "value": 63878,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-JPOWER-GF-002",
+     "metric": "equity_method_investment_income",
+     "period": "FY2024 (2024-04〜2025-03)",
+     "value": 14464,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-JPOWER-GF-003",
+     "metric": "extraordinary_loss_total",
+     "period": "FY2025 (2025-04〜2026-03)",
+     "value": 51817,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-JPOWER-GF-004",
+     "metric": "impairment_loss",
+     "period": "FY2025 (2025-04〜2026-03)",
+     "value": 32988,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-JPOWER-GF-005",
+     "metric": "impairment_loss_genex_australia",
+     "period": "FY2025 (2025-04〜2026-03)",
+     "value": 23235,
+     "unit": "百万円",
+     "scope": "連結（JP Generation Australia／GENEX）"
+    },
+    {
+     "id": "M-JPOWER-GF-006",
+     "metric": "impairment_loss_takasago_thermal",
+     "period": "FY2025 (2025-04〜2026-03)",
+     "value": 4849,
+     "unit": "百万円",
+     "scope": "連結（高砂火力発電所）"
+    },
+    {
+     "id": "M-JPOWER-GF-007",
+     "metric": "loss_on_retirement_of_fixed_assets_ohma",
+     "period": "FY2025 (2025-04〜2026-03)",
+     "value": 18829,
+     "unit": "百万円",
+     "scope": "連結（大間原子力発電所計画）"
+    },
+    {
+     "id": "M-JPOWER-GF-008",
+     "metric": "income_before_income_taxes",
+     "period": "FY2025 (2025-04〜2026-03)",
+     "value": 106714,
+     "unit": "百万円",
+     "scope": "連結"
+    },
+    {
+     "id": "M-JPOWER-GF-009",
+     "metric": "construction_in_progress",
+     "period": "FY2025末 (2026-03-31)",
+     "value": 774903,
+     "unit": "百万円",
+     "scope": "連結（大間関連を含む）"
     }
    ]
   },
@@ -6017,14 +6195,14 @@
    "distinct_originals": 11,
    "sources_by_kind": {
     "diet_record": 2,
+    "company_web": 1,
+    "review_site": 1,
+    "recruitment": 1,
+    "market_data_aggregator": 1,
+    "news": 1,
     "statistics": 1,
     "securities_report": 4,
-    "recruitment": 1,
-    "news": 1,
-    "statutory_filing": 1,
-    "review_site": 1,
-    "company_web": 1,
-    "market_data_aggregator": 1
+    "statutory_filing": 1
    },
    "access": {
     "partial": 8,
@@ -6883,18 +7061,18 @@
    "sources": 18,
    "distinct_originals": 16,
    "sources_by_kind": {
-    "government": 4,
-    "securities_report": 4,
-    "recruitment": 4,
-    "statutory_filing": 1,
     "company_web": 1,
+    "securities_report": 4,
+    "government": 4,
     "diet_record": 3,
-    "market_data_aggregator": 1
+    "recruitment": 4,
+    "market_data_aggregator": 1,
+    "statutory_filing": 1
    },
    "access": {
-    "not_retrieved": 1,
-    "partial": 10,
     "full": 6,
+    "partial": 10,
+    "not_retrieved": 1,
     "metadata_only": 1
    },
    "reviews_by_coverage": {
@@ -8053,11 +8231,11 @@
    "sources_by_kind": {
     "securities_report": 10,
     "earnings_release": 2,
-    "news": 1,
     "diet_record": 3,
-    "market_data_aggregator": 1,
+    "recruitment": 1,
     "academic_paper": 1,
-    "recruitment": 1
+    "market_data_aggregator": 1,
+    "news": 1
    },
    "access": {
     "partial": 17,
@@ -9759,9 +9937,9 @@
     "recruitment": 1
    },
    "access": {
-    "full": 2,
     "partial": 14,
-    "metadata_only": 1
+    "metadata_only": 1,
+    "full": 2
    },
    "reviews_by_coverage": {
     "partial": 5,
@@ -10630,20 +10808,20 @@
    "sources": 23,
    "distinct_originals": 22,
    "sources_by_kind": {
-    "diet_record": 7,
-    "news": 4,
-    "academic_paper": 1,
     "government": 1,
+    "news": 4,
+    "diet_record": 7,
     "securities_report": 6,
-    "statutory_filing": 1,
     "market_data_aggregator": 1,
+    "statutory_filing": 1,
+    "academic_paper": 1,
     "integrated_report": 1,
     "recruitment": 1
    },
    "access": {
+    "full": 5,
     "partial": 17,
-    "metadata_only": 1,
-    "full": 5
+    "metadata_only": 1
    },
    "reviews_by_coverage": {
     "partial": 13,
@@ -12122,22 +12300,22 @@
    "sources": 27,
    "distinct_originals": 24,
    "sources_by_kind": {
-    "government": 2,
-    "integrated_report": 3,
-    "company_web": 1,
-    "academic_paper": 1,
-    "diet_record": 4,
-    "recruitment": 3,
-    "securities_report": 4,
-    "corporate_history": 2,
     "secondary_compilation": 1,
     "statutory_filing": 4,
+    "market_data_aggregator": 1,
+    "recruitment": 3,
+    "academic_paper": 1,
+    "company_web": 1,
+    "securities_report": 4,
+    "diet_record": 4,
+    "government": 2,
+    "integrated_report": 3,
     "news": 1,
-    "market_data_aggregator": 1
+    "corporate_history": 2
    },
    "access": {
-    "full": 5,
     "partial": 18,
+    "full": 5,
     "metadata_only": 2,
     "not_retrieved": 2
    },
@@ -15563,14 +15741,14 @@
    "distinct_originals": 30,
    "sources_by_kind": {
     "company_web": 8,
-    "rating_report": 2,
-    "recruitment": 4,
-    "other": 2,
-    "diet_record": 1,
-    "financial_results": 6,
     "integrated_report": 4,
-    "government": 1,
-    "press_release": 2
+    "other": 2,
+    "financial_results": 6,
+    "recruitment": 4,
+    "diet_record": 1,
+    "press_release": 2,
+    "rating_report": 2,
+    "government": 1
    },
    "access": {
     "partial": 14,
@@ -16711,19 +16889,19 @@
    "sources": 40,
    "distinct_originals": 39,
    "sources_by_kind": {
-    "news": 7,
+    "recruitment": 8,
     "company_web": 4,
     "securities_report": 11,
-    "recruitment": 8,
-    "government": 4,
     "diet_record": 2,
     "statistics": 2,
+    "news": 7,
+    "government": 4,
     "corporate_history": 1,
     "integrated_report": 1
    },
    "access": {
-    "full": 22,
     "partial": 17,
+    "full": 22,
     "metadata_only": 1
    },
    "reviews_by_coverage": {
@@ -18418,21 +18596,21 @@
    "sources": 24,
    "distinct_originals": 19,
    "sources_by_kind": {
-    "recruitment": 1,
     "securities_report": 18,
-    "other": 1,
     "diet_record": 2,
+    "news": 1,
     "market_data_aggregator": 1,
-    "news": 1
+    "other": 1,
+    "recruitment": 1
    },
    "access": {
-    "not_retrieved": 1,
     "partial": 20,
+    "full": 2,
     "metadata_only": 1,
-    "full": 2
+    "not_retrieved": 1
    },
    "reviews_by_coverage": {
-    "partial": 20,
+    "partial": 21,
     "full": 1,
     "excerpt": 1,
     "metadata": 2
@@ -21238,31 +21416,31 @@
    "identity_status": "verified",
    "legal_name": "株式会社三菱地所設計",
    "listed": false,
-   "sources": 32,
-   "distinct_originals": 24,
+   "sources": 35,
+   "distinct_originals": 27,
    "sources_by_kind": {
-    "recruitment": 5,
-    "company_web": 6,
-    "securities_report": 10,
-    "financial_results": 8,
-    "corporate_history": 1,
+    "securities_report": 11,
     "academic_paper": 1,
-    "diet_record": 1
+    "financial_results": 10,
+    "corporate_history": 1,
+    "diet_record": 1,
+    "recruitment": 5,
+    "company_web": 6
    },
    "access": {
-    "full": 17,
-    "partial": 14,
-    "metadata_only": 1
+    "partial": 15,
+    "metadata_only": 1,
+    "full": 19
    },
    "reviews_by_coverage": {
-    "partial": 14,
-    "full": 17,
+    "partial": 17,
+    "full": 19,
     "metadata": 1
    },
-   "claims": 80,
+   "claims": 82,
    "claims_by_kind": {
     "fact": 66,
-    "inference": 14
+    "inference": 16
    },
    "claims_contradicted": 0,
    "hypotheses_by_status": {
@@ -22906,6 +23084,30 @@
      "value": 65.3,
      "unit": "%",
      "scope": "単体"
+    },
+    {
+     "id": "M-MJD-GF-001",
+     "metric": "design_supervision_subline_revenue_PARENT_MEC",
+     "period": "FY2021 (2021-04-01〜2022-03-31)",
+     "value": 20615,
+     "unit": "百万円",
+     "scope": "三菱地所連結・設計監理・不動産サービス事業のうち設計監理（三菱地所設計以外の子会社と内部営業収益を含む）"
+    },
+    {
+     "id": "M-MJD-GF-002",
+     "metric": "design_supervision_subline_revenue_PARENT_MEC",
+     "period": "FY2022 (2022-04-01〜2023-03-31)",
+     "value": 20940,
+     "unit": "百万円",
+     "scope": "三菱地所連結・設計監理・不動産サービス事業のうち設計監理（三菱地所設計以外の子会社と内部営業収益を含む）"
+    },
+    {
+     "id": "M-MJD-GF-003",
+     "metric": "advances_received",
+     "period": "FY2025 (2025-04-01〜2026-03-31)",
+     "value": 3996.146,
+     "unit": "百万円",
+     "scope": "単体"
     }
    ]
   },
@@ -22917,13 +23119,13 @@
    "sources": 16,
    "distinct_originals": 13,
    "sources_by_kind": {
-    "market_data_aggregator": 1,
     "recruitment": 1,
     "securities_report": 7,
-    "corporate_website": 1,
     "government": 2,
+    "market_data_aggregator": 1,
+    "diet_record": 3,
     "corporate_history": 1,
-    "diet_record": 3
+    "corporate_website": 1
    },
    "access": {
     "full": 4,
@@ -24401,21 +24603,21 @@
    "sources": 28,
    "distinct_originals": 18,
    "sources_by_kind": {
+    "government": 2,
     "securities_report": 13,
     "extraordinary_report": 4,
     "news": 2,
+    "diet_record": 2,
     "corporate_history": 2,
-    "government": 2,
-    "recruitment": 1,
     "semiannual_report": 1,
     "market_data_aggregator": 1,
-    "diet_record": 2
+    "recruitment": 1
    },
    "access": {
+    "not_retrieved": 1,
     "partial": 17,
     "full": 8,
-    "metadata_only": 2,
-    "not_retrieved": 1
+    "metadata_only": 2
    },
    "reviews_by_coverage": {
     "partial": 16,
@@ -26764,17 +26966,17 @@
    "sources": 35,
    "distinct_originals": 32,
    "sources_by_kind": {
-    "recruitment": 7,
     "financial_results": 4,
+    "recruitment": 7,
     "company_web": 4,
-    "mid_term_plan": 2,
-    "securities_report": 6,
-    "news": 2,
-    "diet_record": 3,
     "corporate_history": 3,
+    "securities_report": 6,
+    "diet_record": 3,
     "government": 2,
+    "news": 2,
+    "market_data_aggregator": 1,
     "semiannual_report": 1,
-    "market_data_aggregator": 1
+    "mid_term_plan": 2
    },
    "access": {
     "partial": 20,
@@ -29010,18 +29212,18 @@
    "sources": 28,
    "distinct_originals": 19,
    "sources_by_kind": {
-    "market_data_aggregator": 1,
-    "company_web": 3,
     "securities_report": 12,
-    "recruitment": 3,
-    "government": 3,
     "news": 1,
+    "diet_record": 3,
+    "recruitment": 3,
     "integrated_report": 2,
-    "diet_record": 3
+    "company_web": 3,
+    "government": 3,
+    "market_data_aggregator": 1
    },
    "access": {
-    "full": 18,
-    "partial": 10
+    "partial": 10,
+    "full": 18
    },
    "reviews_by_coverage": {
     "partial": 12,
@@ -31331,13 +31533,13 @@
    "sources": 31,
    "distinct_originals": 26,
    "sources_by_kind": {
+    "government": 4,
+    "corporate_history": 1,
     "securities_report": 13,
     "news": 4,
-    "other": 1,
     "diet_record": 7,
-    "government": 4,
     "company_web": 1,
-    "corporate_history": 1
+    "other": 1
    },
    "access": {
     "full": 15,
@@ -34055,18 +34257,18 @@
    "sources_by_kind": {
     "securities_report": 10,
     "earnings_release": 2,
-    "corporate_history": 1,
     "market_data_aggregator": 1,
     "diet_record": 3,
-    "recruitment": 1,
     "timely_disclosure": 2,
-    "ir_presentation": 1
+    "recruitment": 1,
+    "ir_presentation": 1,
+    "corporate_history": 1
    },
    "access": {
     "partial": 13,
     "full": 6,
-    "metadata_only": 1,
-    "not_retrieved": 1
+    "not_retrieved": 1,
+    "metadata_only": 1
    },
    "reviews_by_coverage": {
     "partial": 12,
@@ -35602,25 +35804,25 @@
    "distinct_originals": 42,
    "sources_by_kind": {
     "company_web": 16,
-    "financial_results": 13,
     "recruitment": 9,
-    "earnings_release": 4,
-    "government_record": 1,
+    "financial_results": 13,
     "diet_record": 6,
+    "earnings_release": 4,
     "statistics": 1,
     "other": 2,
-    "corporate_history": 2,
+    "securities_report": 1,
     "financial_statement": 1,
+    "corporate_history": 2,
     "mid_term_plan": 1,
-    "government": 1,
+    "government_record": 1,
     "academic_paper": 1,
-    "securities_report": 1
+    "government": 1
    },
    "access": {
     "full": 51,
     "partial": 3,
-    "metadata_only": 3,
-    "not_retrieved": 2
+    "not_retrieved": 2,
+    "metadata_only": 3
    },
    "reviews_by_coverage": {
     "full": 22,
@@ -36802,22 +37004,22 @@
    "sources": 20,
    "distinct_originals": 17,
    "sources_by_kind": {
-    "public_agency_registry": 1,
     "securities_report": 8,
-    "database": 1,
-    "earnings_release": 1,
-    "diet_record": 1,
-    "statistics": 1,
-    "government": 1,
-    "ir_presentation": 1,
     "market_data_aggregator": 1,
-    "other": 1,
     "recruitment": 2,
-    "corporate_history": 1
+    "statistics": 1,
+    "diet_record": 1,
+    "corporate_history": 1,
+    "ir_presentation": 1,
+    "other": 1,
+    "earnings_release": 1,
+    "database": 1,
+    "public_agency_registry": 1,
+    "government": 1
    },
    "access": {
-    "full": 6,
     "partial": 13,
+    "full": 6,
     "metadata_only": 1
    },
    "reviews_by_coverage": {
@@ -38304,22 +38506,22 @@
    "sources": 33,
    "distinct_originals": 24,
    "sources_by_kind": {
-    "government": 1,
     "securities_report": 20,
-    "semiannual_report": 1,
-    "corporate_history": 1,
+    "government": 1,
     "statistics": 1,
-    "market_data_aggregator": 1,
-    "financial_results": 1,
-    "news": 1,
     "diet_record": 3,
-    "recruitment": 3
+    "corporate_history": 1,
+    "market_data_aggregator": 1,
+    "recruitment": 3,
+    "semiannual_report": 1,
+    "news": 1,
+    "financial_results": 1
    },
    "access": {
-    "not_retrieved": 1,
     "partial": 26,
-    "metadata_only": 1,
-    "full": 5
+    "full": 5,
+    "not_retrieved": 1,
+    "metadata_only": 1
    },
    "reviews_by_coverage": {
     "partial": 22,
@@ -40880,16 +41082,16 @@
    "sources": 32,
    "distinct_originals": 32,
    "sources_by_kind": {
-    "court": 1,
-    "company_ir": 1,
-    "securities_report": 14,
     "diet_record": 6,
-    "financial_results": 1,
-    "recruitment": 3,
+    "government": 2,
+    "securities_report": 14,
     "market_data_aggregator": 1,
+    "court": 1,
     "mid_term_plan": 1,
     "corporate_history": 2,
-    "government": 2
+    "company_ir": 1,
+    "recruitment": 3,
+    "financial_results": 1
    },
    "access": {
     "partial": 27,

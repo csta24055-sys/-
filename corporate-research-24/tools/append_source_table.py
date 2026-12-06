@@ -7,7 +7,7 @@ writers never hand-type URLs (prevents fabricated or mistyped locators).
 Usage: python3 tools/append_source_table.py reports/general/01_TEPCO.md [...] | --all
 """
 from pathlib import Path
-import re, sys
+import json, re, sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, KINDS, TEXT_ID_RE, read_jsonl, csvrows
 
@@ -26,7 +26,19 @@ def esc(s):
     return str(s if s is not None else '').replace('|', '／').replace('\n', ' ')
 
 
-def build(text, led):
+def corrections():
+    """record id -> correction entry (control/record_corrections.json; see shared/record_corrections.md)"""
+    p = ROOT / 'control/record_corrections.json'
+    out = {}
+    if p.is_file():
+        for c in json.loads(p.read_text(encoding='utf-8')):
+            for i in c['ids']:
+                out[i] = c
+    return out
+
+
+def build(text, led, corr=None):
+    corr = corr or {}
     cited = list(dict.fromkeys(x for x in TEXT_ID_RE.findall(text.split(START)[0])))
     src_ids, other = [], []
     for i in cited:
@@ -56,7 +68,16 @@ def build(text, led):
                 continue
             st = r.get('status') or r.get('verdict') or ''
             summ = r.get('statement') or r.get('result') or r.get('description') or r.get('notes') or ''
-            lines.append(f'| {i} | {k} | {esc(st)} | {esc(clip(str(summ), 120))} |')
+            mark = '［記録訂正あり：下表］' if i in corr else ''
+            lines.append(f'| {i} | {k} | {esc(st)} | {mark}{esc(clip(str(summ), 120))} |')
+    hit = [i for i in cited if i in corr]
+    if hit:
+        lines += ['', '### 記録訂正の注記（自動生成：shared/record_corrections.md）', '',
+                  '本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。', '',
+                  '| 引用ID | 問題 | 訂正記録 |', '|---|---|---|']
+        for i in hit:
+            c = corr[i]
+            lines.append(f'| {i} | {esc(c["problem"])} | {esc(", ".join(c.get("correct_ids") or []) or "（本一覧で訂正）")} |')
     if unresolved:
         lines += ['', f'**未解決ID（要修正）**: {", ".join(unresolved)}']
     lines += ['', END, '']
@@ -65,6 +86,7 @@ def build(text, led):
 
 def main():
     led = {k: {r['id']: r for r in read_jsonl(ROOT / p)[0]} for k, (p, _) in KINDS.items()}
+    corr = corrections()
     if '--all' in sys.argv:
         paths = [ROOT / r['path'] for r in csvrows('registry/reports.csv')]
     else:
@@ -75,7 +97,7 @@ def main():
             continue
         body = t.split(START)[0].rstrip() + '\n\n'
         tail = t.split(END, 1)[1].lstrip('\n') if END in t else ''
-        block, unresolved = build(body, led)
+        block, unresolved = build(body, led, corr)
         p.write_text(body + block + tail, encoding='utf-8')
         print(f'{p.relative_to(ROOT)}: unresolved={len(unresolved)}')
 

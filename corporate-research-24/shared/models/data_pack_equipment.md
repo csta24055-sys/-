@@ -4,30 +4,30 @@
 
 | 社 | クラスタ | 法人同定 | 資料(独立原典) | 全文/部分査読 | 主張(事実/推論) | 反証付主張 | 数値 | 仮説(状態) | 検証(判定) | 転用 in/out | 反例 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| TEPCO | PWR | verified | 29(24) | 3/19 | 58(43/5) | 1 | 54 | {'candidate': 4, 'registered': 18} | {'contradicts': 10, 'mixed': 25, 'inconclusive': 11, 'supports': 29} | 8/3 | 11 |
-| KEPCO | PWR | verified | 29(28) | 10/8 | 82(72/6) | 0 | 65 | {'candidate': 4, 'registered': 18, 'untestable': 1} | {'contradicts': 10, 'supports': 31, 'inconclusive': 13, 'mixed': 29} | 6/6 | 9 |
-| CHUBU | PWR | verified | 19(18) | 2/20 | 59(52/5) | 0 | 61 | {'candidate': 3, 'registered': 15} | {'mixed': 27, 'supports': 29, 'contradicts': 6, 'inconclusive': 10} | 4/8 | 9 |
-| JPOWER | PWR | verified | 27(24) | 10/14 | 59(46/6) | 1 | 43 | {'candidate': 4, 'registered': 9} | {'contradicts': 2, 'supports': 27, 'mixed': 19, 'inconclusive': 8} | 4/5 | 5 |
-| SOJITZ | TRG | verified | 17(17) | 5/11 | 64(52/12) | 0 | 76 | {'candidate': 3, 'registered': 13} | {'supports': 34, 'mixed': 29, 'inconclusive': 9, 'contradicts': 1} | 4/4 | 4 |
-| MARUBENI | TRG | verified | 14(14) | 4/10 | 57(46/11) | 0 | 57 | {'candidate': 3, 'registered': 12} | {'inconclusive': 9, 'mixed': 21, 'contradicts': 5, 'supports': 30} | 2/3 | 2 |
-| KANEMATSU | TRS | verified | 27(27) | 7/9 | 81(68/8) | 1 | 80 | {'candidate': 4, 'registered': 10, 'rejected': 1} | {'mixed': 24, 'contradicts': 10, 'supports': 25, 'inconclusive': 8} | 3/6 | 9 |
-| TOYOTA_TSUSHO | TRG | verified | 21(21) | 12/16 | 56(47/7) | 0 | 46 | {'candidate': 4, 'registered': 12} | {'supports': 32, 'mixed': 20, 'inconclusive': 9, 'contradicts': 6} | 2/6 | 3 |
-| SUMITOMO_CORP | TRG | verified | 25(24) | 14/8 | 80(69/11) | 1 | 74 | {'candidate': 3, 'registered': 12} | {'inconclusive': 8, 'mixed': 21, 'supports': 30, 'contradicts': 2} | 5/1 | 3 |
-| ITOCHU | TRG | verified | 20(18) | 6/12 | 56(49/7) | 0 | 43 | {'candidate': 4, 'registered': 13, 'rejected': 1} | {'supports': 35, 'mixed': 26, 'contradicts': 4, 'inconclusive': 10} | 7/2 | 4 |
-| MISI | TRS | verified | 28(24) | 17/10 | 48(39/5) | 0 | 43 | {'candidate': 3, 'registered': 12} | {'mixed': 22, 'inconclusive': 9, 'contradicts': 7, 'supports': 24} | 4/5 | 6 |
-| TOBU_REAL_ESTATE | RED | verified | 44(26) | 32/9 | 76(67/5) | 0 | 78 | {'candidate': 4, 'registered': 8} | {'mixed': 22, 'supports': 28, 'contradicts': 2, 'inconclusive': 8} | 3/4 | 3 |
-| MEC | RED | verified | 61(53) | 13/36 | 108(88/11) | 1 | 136 | {'candidate': 4, 'registered': 12} | {'mixed': 29, 'inconclusive': 13, 'supports': 29} | 3/4 | 6 |
-| MJD | RED | verified | 47(35) | 28/17 | 79(69/7) | 0 | 92 | {'candidate': 4, 'registered': 10, 'rejected': 1} | {'mixed': 25, 'inconclusive': 12, 'contradicts': 3, 'supports': 29} | 2/0 | 6 |
-| SHIMIZU | GCN | verified | 22(22) | 3/24 | 51(45/2) | 0 | 51 | {'candidate': 4, 'registered': 11} | {'inconclusive': 8, 'mixed': 28, 'supports': 31, 'contradicts': 2} | 2/9 | 6 |
-| KAJIMA | GCN | verified | 28(26) | 10/18 | 74(60/10) | 0 | 78 | {'candidate': 3, 'registered': 13} | {'mixed': 32, 'inconclusive': 11, 'supports': 33} | 6/2 | 3 |
-| TAISEI | GCN | verified | 19(19) | 4/14 | 68(57/10) | 1 | 46 | {'candidate': 4, 'registered': 10} | {'inconclusive': 9, 'mixed': 26, 'supports': 31, 'contradicts': 2} | 5/7 | 4 |
-| OBAYASHI | GCN | verified | 25(25) | 11/16 | 71(61/8) | 1 | 58 | {'candidate': 4, 'registered': 14} | {'contradicts': 5, 'mixed': 27, 'inconclusive': 8, 'supports': 30} | 6/3 | 7 |
-| TAKENAKA | GCN | verified | 45(42) | 8/27 | 96(80/7) | 1 | 102 | {'candidate': 4, 'registered': 11, 'rejected': 1} | {'contradicts': 4, 'inconclusive': 9, 'supports': 31, 'mixed': 24} | 6/4 | 5 |
-| TAKASAGO | HVC | verified | 27(20) | 0/22 | 70(55/14) | 0 | 201 | {'candidate': 3, 'registered': 12} | {'contradicts': 10, 'inconclusive': 14, 'mixed': 31, 'supports': 28} | 5/3 | 6 |
-| SHINRYO | HVC | verified | 34(31) | 24/4 | 80(69/11) | 1 | 127 | {'candidate': 4, 'registered': 10, 'rejected': 1, 'untestable': 2} | {'inconclusive': 12, 'mixed': 26, 'supports': 27, 'contradicts': 4} | 3/5 | 5 |
-| SANKI | HVC | verified | 32(28) | 6/23 | 71(63/8) | 0 | 212 | {'candidate': 4, 'registered': 11} | {'mixed': 35, 'supports': 30, 'contradicts': 5, 'inconclusive': 13} | 4/5 | 5 |
-| KANDENKO | EIC | verified | 27(27) | 6/14 | 72(61/11) | 0 | 54 | {'candidate': 3, 'registered': 16} | {'supports': 34, 'contradicts': 8, 'mixed': 33, 'inconclusive': 14} | 4/3 | 8 |
-| EXEO | EIC | verified | 28(25) | 2/23 | 70(61/7) | 0 | 61 | {'candidate': 4, 'rejected': 1, 'registered': 15} | {'contradicts': 9, 'supports': 35, 'mixed': 35, 'inconclusive': 11} | 3/4 | 9 |
+| TEPCO | PWR | verified | 29(24) | 3/19 | 58(43/5) | 1 | 54 | {'candidate': 4, 'registered': 21} | {'contradicts': 10, 'mixed': 29, 'inconclusive': 12, 'supports': 31} | 8/3 | 11 |
+| KEPCO | PWR | verified | 29(28) | 10/8 | 82(72/6) | 0 | 65 | {'candidate': 4, 'registered': 21, 'untestable': 1} | {'contradicts': 10, 'supports': 33, 'inconclusive': 15, 'mixed': 32} | 6/6 | 9 |
+| CHUBU | PWR | verified | 19(18) | 2/21 | 59(52/5) | 0 | 61 | {'candidate': 3, 'registered': 18} | {'mixed': 30, 'supports': 30, 'contradicts': 6, 'inconclusive': 11} | 4/8 | 9 |
+| JPOWER | PWR | verified | 32(24) | 10/14 | 60(47/6) | 1 | 54 | {'candidate': 4, 'registered': 10} | {'contradicts': 2, 'supports': 27, 'mixed': 22, 'inconclusive': 8} | 4/5 | 5 |
+| SOJITZ | TRG | verified | 17(17) | 5/11 | 64(52/12) | 0 | 76 | {'candidate': 3, 'registered': 14} | {'supports': 34, 'mixed': 29, 'inconclusive': 14, 'contradicts': 1} | 4/4 | 4 |
+| MARUBENI | TRG | verified | 14(14) | 4/10 | 57(46/11) | 0 | 57 | {'candidate': 3, 'registered': 13} | {'inconclusive': 14, 'mixed': 21, 'contradicts': 5, 'supports': 30} | 2/3 | 2 |
+| KANEMATSU | TRS | verified | 27(27) | 7/9 | 81(68/8) | 1 | 80 | {'candidate': 4, 'registered': 11, 'rejected': 1} | {'mixed': 25, 'contradicts': 10, 'supports': 25, 'inconclusive': 9} | 3/6 | 9 |
+| TOYOTA_TSUSHO | TRG | verified | 21(21) | 12/16 | 56(47/7) | 0 | 46 | {'candidate': 4, 'registered': 13} | {'supports': 32, 'mixed': 20, 'inconclusive': 15, 'contradicts': 6} | 2/6 | 3 |
+| SUMITOMO_CORP | TRG | verified | 25(24) | 14/8 | 80(69/11) | 1 | 74 | {'candidate': 3, 'registered': 13} | {'inconclusive': 14, 'mixed': 21, 'supports': 30, 'contradicts': 2} | 5/1 | 3 |
+| ITOCHU | TRG | verified | 20(18) | 6/12 | 56(49/7) | 0 | 43 | {'candidate': 4, 'registered': 14, 'rejected': 1} | {'supports': 35, 'mixed': 26, 'contradicts': 4, 'inconclusive': 15} | 7/2 | 4 |
+| MISI | TRS | verified | 28(24) | 17/10 | 48(39/5) | 0 | 43 | {'candidate': 3, 'registered': 13} | {'mixed': 23, 'inconclusive': 12, 'contradicts': 7, 'supports': 24} | 4/5 | 6 |
+| TOBU_REAL_ESTATE | RED | verified | 44(26) | 32/9 | 76(67/5) | 0 | 78 | {'candidate': 4, 'registered': 8} | {'mixed': 23, 'supports': 28, 'contradicts': 2, 'inconclusive': 8} | 3/4 | 3 |
+| MEC | RED | verified | 61(53) | 13/36 | 108(88/11) | 1 | 136 | {'candidate': 4, 'registered': 12} | {'mixed': 30, 'inconclusive': 15, 'supports': 29} | 3/4 | 6 |
+| MJD | RED | verified | 47(35) | 28/17 | 79(69/7) | 0 | 92 | {'candidate': 4, 'registered': 10, 'rejected': 1} | {'mixed': 26, 'inconclusive': 13, 'contradicts': 3, 'supports': 29} | 2/0 | 6 |
+| SHIMIZU | GCN | verified | 22(22) | 3/24 | 51(45/2) | 0 | 51 | {'candidate': 4, 'registered': 11} | {'inconclusive': 10, 'mixed': 28, 'supports': 31, 'contradicts': 2} | 2/9 | 6 |
+| KAJIMA | GCN | verified | 28(26) | 10/18 | 74(60/10) | 0 | 78 | {'candidate': 3, 'registered': 13} | {'mixed': 32, 'inconclusive': 13, 'supports': 33} | 6/2 | 3 |
+| TAISEI | GCN | verified | 19(19) | 4/14 | 68(57/10) | 1 | 46 | {'candidate': 4, 'registered': 10} | {'inconclusive': 11, 'mixed': 26, 'supports': 31, 'contradicts': 2} | 5/7 | 4 |
+| OBAYASHI | GCN | verified | 25(25) | 11/16 | 71(61/8) | 1 | 58 | {'candidate': 4, 'registered': 14} | {'contradicts': 5, 'mixed': 27, 'inconclusive': 12, 'supports': 30} | 6/3 | 7 |
+| TAKENAKA | GCN | verified | 45(42) | 8/27 | 96(80/7) | 1 | 102 | {'candidate': 4, 'registered': 11, 'rejected': 1} | {'contradicts': 4, 'inconclusive': 11, 'supports': 31, 'mixed': 24} | 6/4 | 5 |
+| TAKASAGO | HVC | verified | 27(20) | 0/22 | 70(55/14) | 0 | 201 | {'candidate': 3, 'registered': 13} | {'contradicts': 10, 'inconclusive': 17, 'mixed': 31, 'supports': 28} | 5/3 | 6 |
+| SHINRYO | HVC | verified | 34(31) | 24/4 | 80(69/11) | 1 | 127 | {'candidate': 4, 'registered': 10, 'rejected': 1, 'untestable': 2} | {'inconclusive': 16, 'mixed': 26, 'supports': 27, 'contradicts': 4} | 3/5 | 5 |
+| SANKI | HVC | verified | 32(28) | 6/23 | 71(63/8) | 0 | 212 | {'candidate': 4, 'registered': 12} | {'mixed': 35, 'supports': 30, 'contradicts': 5, 'inconclusive': 16} | 4/5 | 5 |
+| KANDENKO | EIC | verified | 27(27) | 6/14 | 72(61/11) | 0 | 54 | {'candidate': 3, 'registered': 18} | {'supports': 35, 'contradicts': 8, 'mixed': 33, 'inconclusive': 16} | 4/3 | 8 |
+| EXEO | EIC | verified | 28(25) | 2/23 | 70(61/7) | 0 | 61 | {'candidate': 4, 'rejected': 1, 'registered': 17} | {'contradicts': 9, 'supports': 36, 'mixed': 35, 'inconclusive': 13} | 3/4 | 9 |
 
 ## 全仮説一覧（層内）
 
@@ -259,3 +259,10 @@
 | H-SHINRYO-ER-01 | SHINRYO | registered | 3 | H-HVC-E-06 | 新菱冷熱のScope3カテゴリ11（引渡し後の建築設備の運用、15年）は、2023年度以降、当該期間の受注量（受注3,000万円以上の案件）にほぼ比例する算定様式で計上されている。そのためCat11とScope3の年次変動は受注量の変動で大半が説明され、設計提案（実施率100%で一定）や電力排出係数の変化は年次変動の主 |
 | H-SHINRYO-ER-02 | TAKASAGO,SANKI,SHINRYO | registered | 3 | H-HVC-E-03 | 空調設備工事会社による建物LCA/ホールライフカーボンの段階別結果の開示は、2028年度目途の建築物LCA制度開始の前には、自社（グループ）保有の研究・実証施設について、外部表彰・認証の審査資料と自社ニュースを経路として行われる形にとどまり、顧客の施工物件や統合報告書の定常KPIとしては開示されない。 |
 | H-SHINRYO-ER-03 | SHINRYO | registered | 1 |  | 新菱冷熱のFY2025の受注急増（受注高502,592百万円、前年度比+52.8%、受注/売上1.47）は受注時点の価格再設定を通じて1〜2期遅れで完成工事の採算に反映され、連結売上総利益率はFY2026〜FY2027にFY2025水準（23.6%）から大きく低下しない。 |
+| H-VAL-E-001 | TEPCO,KEPCO,CHUBU,JPOWER | registered | 3 | H-PWR-E-12 | 【電力クラスタ・分岐統合】電力グループの建築設備（空調・蓄熱・ZEB）知識がどの法人名義に現れるかは、需要側事業の有無ではなく、各法人が建物・需要側設備について技術判断（設計・運転・顧客設備の提案・自社施設の改修）を担うかで決まる。研究＝本体／実装＝子会社／施工＝設備工事会社の三層は、本体がその技術判断を担う場合に限っ |
+| H-VAL-E-002 | TEPCO,KEPCO,CHUBU | registered | 4 | H-PWR-E-05 | 【電力クラスタ・分岐統合】電力グループのデータセンター冷却・室内熱環境の研究は、DCの保有・運用（資本・運営）ではなく、DCの冷却・空調について技術判断（設計・改修計画・性能検証・運転改善）を担う法人の名義に現れる。保有・運用は必要条件でも十分条件でもない：DCを運営する電力系通信子会社やDC合弁の名義には研究がほぼ現 |
+| H-VAL-E-003 | TEPCO,KEPCO,CHUBU | registered | 4 | H-PWR-E-08 | 【電力クラスタ・分岐統合】電力系蓄熱設備の評価軸のうち、効率（COP・省エネ・CO2）は全期間・全主体の共通軸であり、電力の料金制度に固有なのは負荷平準化（蓄熱調整契約期）の語彙だけである。需給調整・DRは2015年以降、電力・ガス・設計者に共有される目的で、電力系の比率はガス系の2倍を超えない。グループ内では、系統・ |
+| H-VAL-E-004 | SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU | registered | 3 | H-TRG-E-10 | 【総合商社クラスタ・分岐統合：排出の段差 v3】総合商社のScope1+2の年度変化は ΔE ≒ 資産・境界イベント（連結燃焼資産の出入り・稼働開始/停止、連結範囲規則）＋算定定義の変更（係数基準・GWP・集計閾値・エネルギー管理権原による再分類）＋電力調達属性（証書・契約・係数の年次更新）＋保持資産の活動量（燃料熱量 |
+| H-VAL-E-005 | KANEMATSU,MISI | registered | 3 | H-TRS-E-009 | 【専門商社クラスタ・分岐統合】兼松（上限キャップ＋削減貢献量型）と伊藤忠丸紅鉄鋼（基準年比削減率型）の気候目標の型の違いは、排出構造では説明できない。両社とも大型燃焼資産を連結せず、Scope1+2/Scope3は1%未満、Scope2比率は0.63〜0.67でほぼ同じである。型の違いは、各社が自社の価値をどこに置くか |
+| H-VAL-E-006 | KANDENKO,EXEO | registered | 3 | H-EIC-E-09 | 【電気・通信工事クラスタ・分岐統合】電気・情報通信工事会社が空調・衛生の能力をどう持つかは、会社の起源（配電工事を起源とする電力系か、通信工事を起源とする会社か）で分岐する。電力系設備工事会社は空調を自社部門で形成し、本体名義の空調研究を持ち、資本関係は施工容量・分野の補完にとどまる。通信系は空調を子会社・相互保有先・ |
+| H-VAL-E-007 | KANDENKO,EXEO,TAKASAGO,SANKI | registered | 3 | H-EIC-E-11 | 【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保を優先した低採算案件や長工期の大型案件が繰越に残る会社（エクシオ、空調専業の高砂 |

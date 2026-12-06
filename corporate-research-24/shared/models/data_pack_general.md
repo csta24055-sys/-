@@ -5,9 +5,9 @@
 | 社 | クラスタ | 法人同定 | 資料(独立原典) | 全文/部分査読 | 主張(事実/推論) | 反証付主張 | 数値 | 仮説(状態) | 検証(判定) | 転用 in/out | 反例 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | TEPCO | PWR | verified | 13(13) | 2/15 | 81(67/14) | 0 | 196 | {'candidate': 3, 'registered': 18} | {'contradicts': 6, 'mixed': 18, 'inconclusive': 10, 'supports': 24} | 6/6 | 10 |
-| KEPCO | PWR | verified | 18(17) | 2/15 | 75(67/8) | 0 | 139 | {'candidate': 3, 'registered': 13} | {'mixed': 15, 'contradicts': 11, 'inconclusive': 8, 'supports': 25} | 6/4 | 8 |
-| CHUBU | PWR | verified | 21(20) | 7/18 | 71(65/5) | 0 | 111 | {'candidate': 4, 'registered': 17, 'rejected': 1} | {'mixed': 21, 'contradicts': 4, 'supports': 28, 'inconclusive': 7} | 6/7 | 9 |
-| JPOWER | PWR | verified | 17(17) | 1/12 | 76(69/7) | 0 | 226 | {'candidate': 3, 'registered': 8, 'rejected': 1} | {'contradicts': 5, 'mixed': 14, 'supports': 18, 'inconclusive': 5} | 4/5 | 6 |
+| KEPCO | PWR | verified | 18(17) | 2/15 | 80(71/9) | 0 | 147 | {'candidate': 3, 'registered': 13} | {'mixed': 15, 'contradicts': 11, 'inconclusive': 8, 'supports': 25} | 6/4 | 8 |
+| CHUBU | PWR | verified | 21(20) | 7/20 | 73(66/6) | 0 | 116 | {'candidate': 4, 'registered': 17, 'rejected': 1} | {'mixed': 21, 'contradicts': 4, 'supports': 28, 'inconclusive': 7} | 6/7 | 9 |
+| JPOWER | PWR | verified | 20(20) | 4/13 | 82(72/7) | 0 | 235 | {'candidate': 3, 'registered': 8, 'rejected': 1} | {'contradicts': 5, 'mixed': 14, 'supports': 18, 'inconclusive': 5} | 4/5 | 6 |
 | SOJITZ | TRG | verified | 13(11) | 2/11 | 83(70/12) | 0 | 82 | {'candidate': 4, 'registered': 23} | {'mixed': 23, 'contradicts': 7, 'supports': 25, 'inconclusive': 8} | 2/3 | 12 |
 | MARUBENI | TRG | verified | 18(16) | 4/13 | 96(82/14) | 0 | 121 | {'candidate': 4, 'registered': 21} | {'mixed': 23, 'supports': 24, 'inconclusive': 9, 'contradicts': 6} | 3/5 | 12 |
 | KANEMATSU | TRS | verified | 19(17) | 1/18 | 81(68/13) | 0 | 198 | {'candidate': 3, 'registered': 7} | {'mixed': 10, 'inconclusive': 5, 'contradicts': 4, 'supports': 2} | 3/3 | 6 |
@@ -16,8 +16,8 @@
 | ITOCHU | TRG | verified | 27(24) | 4/16 | 108(99/9) | 3 | 405 | {'candidate': 3, 'registered': 21} | {'mixed': 23, 'contradicts': 7, 'supports': 23, 'inconclusive': 6} | 4/1 | 12 |
 | MISI | TRS | verified | 30(30) | 16/22 | 71(62/8) | 2 | 130 | {'candidate': 3, 'registered': 5, 'untestable': 1} | {'mixed': 9, 'inconclusive': 4, 'contradicts': 4, 'supports': 1} | 3/3 | 6 |
 | TOBU_REAL_ESTATE | RED | verified | 40(39) | 14/19 | 82(63/19) | 2 | 195 | {'candidate': 4, 'registered': 10, 'rejected': 1} | {'contradicts': 6, 'mixed': 9, 'inconclusive': 5, 'supports': 2} | 5/2 | 7 |
-| MEC | RED | verified | 24(19) | 1/20 | 80(68/12) | 0 | 337 | {'candidate': 3, 'registered': 9} | {'mixed': 9, 'contradicts': 4, 'supports': 16, 'inconclusive': 4} | 0/5 | 5 |
-| MJD | RED | verified | 32(24) | 17/14 | 80(66/14) | 0 | 195 | {'candidate': 4, 'registered': 8} | {'contradicts': 3, 'mixed': 6, 'supports': 5, 'inconclusive': 3} | 4/2 | 4 |
+| MEC | RED | verified | 24(19) | 1/21 | 80(68/12) | 0 | 337 | {'candidate': 3, 'registered': 9} | {'mixed': 9, 'contradicts': 4, 'supports': 16, 'inconclusive': 4} | 0/5 | 5 |
+| MJD | RED | verified | 35(27) | 19/17 | 82(66/16) | 0 | 198 | {'candidate': 4, 'registered': 8} | {'contradicts': 3, 'mixed': 6, 'supports': 5, 'inconclusive': 3} | 4/2 | 4 |
 | SHIMIZU | GCN | verified | 16(13) | 3/10 | 79(70/8) | 0 | 159 | {'candidate': 4, 'registered': 23, 'untestable': 1} | {'mixed': 23, 'inconclusive': 21, 'contradicts': 5, 'supports': 18} | 6/4 | 8 |
 | KAJIMA | GCN | verified | 28(18) | 7/16 | 85(74/6) | 0 | 272 | {'candidate': 4, 'registered': 19} | {'mixed': 23, 'supports': 18, 'contradicts': 3, 'inconclusive': 16} | 5/7 | 6 |
 | TAISEI | GCN | verified | 35(32) | 11/16 | 102(84/17) | 2 | 257 | {'candidate': 3, 'registered': 18, 'rejected': 1, 'untestable': 1} | {'contradicts': 5, 'inconclusive': 18, 'mixed': 18, 'supports': 17} | 6/5 | 6 |
