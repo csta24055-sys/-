@@ -295,3 +295,180 @@ P=本体、S=連結子会社、A=持分法・合弁、X=グループ外、?=未�
 本稿の統合は単一の担当による再解析で、役割表の符号化、開示事象の判定、局面の区切りに担当の判断が入る。会社別報告は所在の手がかりとしてのみ用い、報告と台帳が食い違う箇所は台帳に従った。索引・メタ資料に依拠する主張は内容未読の観測として扱い、取得できない資料に依拠する主張は未確認とした。条件付きの見通しは登録仮説の予測を条件づけて述べたもので、将来の結果を約束しない。
 
 統合監査：別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 149 件、解決された資料 87 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TAKASAGO-E-002 | 高砂熱学工業 有価証券報告書 第135期（平成26年4月1日〜平成27年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2015 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005790.pdf | partial |  |
+| S-TAKASAGO-E-003 | 高砂熱学工業 有価証券報告書 第140期（2019年4月1日〜2020年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2020 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100JAKV.pdf | partial |  |
+| S-HVC-E-009 | 高砂熱学工業 有価証券報告書 第143期（2022年4月1日〜2023年3月31日）EDINET書類 S100R30N | 高砂熱学工業株式会社（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R30N.pdf | partial | S-TAKASAGO-G-004 |
+| S-TAKASAGO-E-001 | 高砂熱学工業 有価証券報告書 第146期（2025年4月1日〜2026年3月31日） | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full |  |
+| S-HVC-E-006 | 高砂熱学工業 有価証券報告書 第139期（2018年4月1日〜2019年3月31日）EDINET書類 S100G7UI | 高砂熱学工業株式会社（EDINET提出） | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G7UI.pdf | partial |  |
+| S-HVC-E-007 | 高砂熱学工業 有価証券報告書 第141期（2020年4月1日〜2021年3月31日）EDINET書類 S100LL2N | 高砂熱学工業株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LL2N.pdf | partial | S-HVC-G-002 |
+| S-MEC-E2-030 | 三菱地所 サステナビリティ E：環境データ（ESGデータ）HTML表の再読（FY2019〜FY2025 全表） | 三菱地所株式会社 | 2026 | https://mec.disclosure.site/j/sustainability/activities/esg-data/environment/ | full | S-MEC-E-006 |
+| S-KANEMATSU-E2-002 | 兼松 ESGデータ（環境・社会・ガバナンス） | 兼松株式会社 | 2026-08 | https://www.kanematsu.co.jp/sustainability/esg-data | partial |  |
+| S-TOBU_REAL_ESTATE-E2-002 | 東武鉄道 有価証券報告書 第206期（2025/04/01-2026/03/31） | 東武鉄道株式会社（EDINET提出書類 E04094の自社掲載PDF） | 2026-06-22 | https://www.tobu.co.jp/pdf/ir/fr/report20260622.pdf | full |  |
+| S-TOBU_REAL_ESTATE-E2-003 | 東武鉄道 有価証券報告書 第205期（2024/04/01-2025/03/31） | 東武鉄道株式会社（EDINET） | 2025-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VXA3.pdf | full |  |
+| S-TOBU_REAL_ESTATE-E-019 | 環境データ｜東武鉄道公式サイト | 東武鉄道株式会社 |  | https://www.tobu.co.jp/corporation/kankyo/data/ | full |  |
+| S-TAKENAKA-E-004 | 竹中工務店 ESGデータ（環境）環境保全活動・GHG・環境データ集計表 | 株式会社竹中工務店 | 2026-08-07 | https://www.takenaka.co.jp/enviro/esg_data/date/pdf/environment.pdf | partial |  |
+| S-OBAYASHI-E-010 | 大林組 ESGデータブック（環境・社会・ガバナンスデータ） | 大林組 | 2026 | https://www.obayashi.co.jp/sustainability/esg_data.html | partial |  |
+| S-KAJIMA-E-001 | 鹿島建設 有価証券報告書 第129期（2025-04〜2026-03） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial |  |
+| S-TAISEI-E-001 | 大成建設 有価証券報告書 第166期 | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | partial |  |
+| S-OBAYASHI-E-001 | 株式会社大林組 有価証券報告書 第122期（2025-04〜2026-03） | EDINET（関東財務局提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | partial |  |
+| S-TAKENAKA-E-001 | 株式会社竹中工務店 有価証券報告書 第87期（2024年1月〜12月） | 株式会社竹中工務店（EDINET E00169） | 2025-03-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VGEJ.pdf | partial |  |
+| S-XE-005 | ダイダン株式会社 有価証券報告書 第96期（2024年4月〜2025年3月）（EDINET S100W6MU） | ダイダン株式会社（EDINET） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W6MU.pdf | partial |  |
+| S-KANDENKO-E-008 | 有価証券報告書 第102期（平成27年4月〜平成28年3月） | 株式会社関電工（EDINET提出） | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZR3.pdf | partial |  |
+| S-EIC-E-001 | 株式会社関電工 有価証券報告書 第103期（2016年4月〜2017年3月） | 関東財務局（EDINET）／株式会社関電工 | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ANLF.pdf | partial |  |
+| S-KANDENKO-E-007 | 有価証券報告書 第104期（平成29年4月〜平成30年3月） | 株式会社関電工（EDINET提出） | 2018-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100D58V.pdf | partial |  |
+| S-EIC-E-002 | 株式会社関電工 有価証券報告書 第105期（2018年4月〜2019年3月） | 関東財務局（EDINET）／株式会社関電工 | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G0FP.pdf | partial |  |
+| S-KANDENKO-E-005 | 有価証券報告書 第106期（2019年4月〜2020年3月） | 株式会社関電工（EDINET提出） | 2020-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IWCB.pdf | partial |  |
+| S-KANDENKO-E-006 | 有価証券報告書 第107期（2020年4月〜2021年3月） | 株式会社関電工（EDINET提出） | 2021-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJ2W.pdf | partial |  |
+| S-KANDENKO-E-003 | 有価証券報告書 第108期（2021年4月〜2022年3月） | 株式会社関電工（EDINET提出） | 2022-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OAUS.pdf | partial |  |
+| S-KANDENKO-E-002 | 有価証券報告書 第109期（2022年4月〜2023年3月） | 株式会社関電工（EDINET提出） | 2023-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QZP5.pdf | partial |  |
+| S-KANDENKO-E-004 | 有価証券報告書 第110期（2023年4月〜2024年3月） | 株式会社関電工（EDINET提出） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TPUR.pdf | partial |  |
+| S-KANDENKO-E-001 | 有価証券報告書 第111期（2024年4月〜2025年3月） | 株式会社関電工（EDINET提出） | 2025-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0RO.pdf | partial |  |
+| S-EIC-E-003 | 株式会社関電工 有価証券報告書 第112期（2025年4月〜2026年3月） | 関東財務局（EDINET）／株式会社関電工 | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOZ.pdf | partial |  |
+| S-XE-002 | 株式会社九電工 有価証券報告書 第96期（2023年4月〜2024年3月）（EDINET S100TVRY） | 株式会社九電工（EDINET） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TVRY.pdf | partial |  |
+| S-XE-003 | 株式会社ユアテック 有価証券報告書 第110期（2023年4月〜2024年3月）（EDINET S100TSOQ） | 株式会社ユアテック（EDINET） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSOQ.pdf | partial |  |
+| S-XE-001 | J-STAGE WebAPI 論文検索（service=3）所属・全文語による件数照会（2015〜2025年発行） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial |  |
+| S-JPOWER-ER-001 | J-STAGE 検索API（service=3）所属機関=電源開発ほかグループ会社名、本文語=空調・換気・集じん・脱硫・石炭灰・ボイラ・揚水・ダム・地熱・ガス化・騒音・温排水／全件 の検索結果件数と空調ヒット15件の書誌 | 科学技術振興機構 J-STAGE |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=電源開発&text=空調 | metadata_only |  |
+| S-EIC-G-018 | 株式会社関電工 半期報告書 第113期中（2026年4月〜2026年9月） | 株式会社関電工 | 2026-11 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/c8b5cb12ed51c6b159c85dfd76c6324cd05b680b.pdf | partial |  |
+| S-EXEO-E-001 | エクシオグループ株式会社 有価証券報告書 第71期（2024-04〜2025-03） | エクシオグループ株式会社（EDINET提出） | 2025-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0NZ.pdf | partial |  |
+| S-EIC-E-013 | エクシオグループ 有価証券報告書 第72期（2025年4月〜2026年3月） | 関東財務局（EDINET）／エクシオグループ株式会社 | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YI51.pdf | partial |  |
+| S-EIC-E-012 | エクシオグループ 有価証券報告書 第69期（2022年4月〜2023年3月） | 関東財務局（EDINET）／エクシオグループ株式会社 | 2023-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R2LE.pdf | partial |  |
+| S-EXEO-ER-002 | エクシオグループ 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） | エクシオグループ株式会社 | 2026-11-06 | https://www.exeo.co.jp/wp-content/uploads/2026/11/kessann202609.pdf | partial |  |
+| S-EXEO-E-002 | エクシオグループ株式会社 有価証券報告書 第70期（2023-04〜2024-03） | エクシオグループ株式会社（EDINET提出） | 2024-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSJ4.pdf | partial |  |
+| S-TAKASAGO-ER-001 | 高砂熱学工業 半期報告書 第147期中（2026年4月1日〜2026年9月30日）EDINET書類 S100ZHAW | 高砂熱学工業株式会社（EDINET提出） | 2026-11-13 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZHAW.pdf | partial |  |
+| S-TAKASAGO-ER-002 | 高砂熱学工業 半期報告書 第146期中（2025年4月1日〜2025年9月30日）EDINET書類 S100X4MD | 高砂熱学工業株式会社（EDINET提出） | 2025-11-14 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100X4MD.pdf | partial |  |
+| S-CHUBU-E-003 | 株式会社トーエネック 有価証券報告書 第108期（2025年4月〜2026年3月） | 株式会社トーエネック（EDINET） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIKH.pdf | partial |  |
+| S-CHUBU-E-002 | 中部電力 有価証券報告書 第101期（2024年4月〜2025年3月） | 中部電力株式会社（EDINET） | 2025-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZ3E.pdf | partial |  |
+| S-CHUBU-E-001 | 中部電力 有価証券報告書 第102期（2025年4月〜2026年3月） | 中部電力株式会社（EDINET提出書類の公開コピー） | 2026-06-24 | https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/securities-report/20260624/S100YDH0.pdf | partial |  |
+| S-JPOWER-E-002 | J-POWER ESGデータ（環境負荷データ・GHG排出量・人財データ） | 電源開発株式会社 |  | https://www.jpower.co.jp/sustainability/esg_data/other/ | full |  |
+| S-JPOWER-E-003 | J-POWERグループ統合報告書2026 ESG補足資料 国内事業に伴うINPUT/OUTPUT【2025年度】 | 電源開発株式会社 |  | https://www.jpower.co.jp/ir/pdf/rep2026/26_e1-1.pdf | full |  |
+| S-SUMITOMO_CORP-E2-004 | ESGデータ 環境関連データ（Scope1・2、エネルギー使用量・電力使用量） | 住友商事株式会社 | 2026 | https://sumitomocorp.disclosure.site/ja/themes/18 | full |  |
+| S-SHINRYO-ER-003 | 第14回カーボンニュートラル賞 業績概要（応募申請書 様式3、新菱冷熱工業イノベーションハブ本館） | 一般社団法人建築設備技術者協会（応募者：新菱冷熱工業・三菱地所設計） | 2026-04 | https://www.jabmee.or.jp/wp-content/uploads/cn_14_1.pdf | partial |  |
+| S-SHINRYO-ER-002 | 「新菱冷熱工業イノベーションハブ本館」第14回「カーボンニュートラル賞」最上位賞『大賞』を受賞（ニュース） | 新菱冷熱工業株式会社 | 2026-06-26 | https://www.shinryo.com/news/20260626.html | full |  |
+| S-TEPCO-ER-001 | J-STAGE WebAPI 論文検索（service=3）東京電力グループ法人別の所属照会（東京電力ホールディングス・パワーグリッド・エナジーパートナー・リニューアブルパワー・日本ファシリティ・ソリューション・東電設計・東京都市サービス・TEPCOホームテック・アット東京・東京パワーテクノロジー）×全文語（全件・空調・蓄熱・データセンター 空調）、2015〜2025年・2026年発行、および東京電力ホールディングス×空調（2016〜2025）・東京電力×蓄熱（2012〜2020）の題名一覧 | 科学技術振興機構 J-STAGE |  | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial | S-XE-001 |
+| S-GCN-E-001 | 鹿島環境データ集2026（脱炭素：単体・グループ スコープ別CO2排出量、省エネ設計に伴う削減量） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/sustainability/data/pdf/data_report2026r.pdf | partial |  |
+| S-MEC-E-001 | 三菱地所株式会社 有価証券報告書 2025年度（自2025年4月1日 至2026年3月31日）EDINETコードE03856 | 三菱地所株式会社 | 2026 | https://www.mec.co.jp/ir/library/2026/4Q/yuho2025.pdf | full |  |
+| S-TAISEI-E-008 | 大成建設 有価証券報告書 第154期 | 大成建設株式会社（EDINET提出） | 2014-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10029VC.pdf | partial |  |
+| S-SOJITZ-E-001 | 双日株式会社 有価証券報告書 FY2014 第12期 (2014-04〜2015-03) | 双日株式会社 | 2015-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005380.pdf | full |  |
+| S-EXEO-E-007 | エクシオGとIIJ、エッジデータセンター分野で業務連携し…提供開始（プレスリリース） | エクシオグループ株式会社（PR TIMES配信） | 2026-05-11 | https://prtimes.jp/main/html/rd/p/000000034.000069346.html | full |  |
+| S-SANKI-E-001 | 三機工業 有価証券報告書 第100期（2023-04〜2024-03）EDINET書類 S100TP39 | 三機工業株式会社（EDINET提出） | 2024 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP39.pdf | partial |  |
+| S-KEPCO-E-004 | 再生可能エネルギー熱事業者支援事業 成果報告会「中之島フェスティバルタワー・ウエストへの河川水熱供給事業」 | 株式会社関電エネルギーソリューション（SII 環境共創イニシアチブ 掲載資料） |  | https://sii.or.jp/re_energy30/uploads/kandenenergysolution_01.pdf | partial |  |
+| S-KEPCO-E-001 | 関西電力 有価証券報告書 第101期（2024年4月〜2025年3月） | 関西電力株式会社（EDINET提出） | 2025-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W38I.pdf | full |  |
+| S-MARUBENI-E-005 | 丸紅 気候変動対策への貢献（TCFD提言に基づく情報開示） | 丸紅株式会社 | 2026 | https://www.marubeni.com/jp/sustainability/environment/tcfd/ | partial |  |
+| S-JPOWER-E-001 | 電源開発 有価証券報告書 第73期（2024年4月〜2025年3月） | 電源開発株式会社（EDINET提出） | 2025-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4NR.pdf | partial | S-JPOWER-G-001 |
+| S-SOJITZ-E-008 | 双日株式会社 有価証券報告書 FY2024 第22期 (2024-04〜2025-03) | 双日株式会社 | 2025-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VY7S.pdf | full |  |
+| S-SOJITZ-ER-001 | Sojitz News Release "Sojitz Enters Energy Conservation Business in Australia"（Ellis Air取得、2023-05-17） | 双日株式会社 | 2023-05-17 | https://www.sojitz.com/en/news/article/20230517.html | full |  |
+| S-KAJIMA-E-015 | 鹿島建設 エネルギーサービス（ES） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/technology/data/energy_service/ | full |  |
+| S-EXEO-ER-005 | エクシオグループ 統合報告書2026（日本語版） | エクシオグループ株式会社 | 2026-08 | https://www.exeo.co.jp/wp-content/uploads/2026/09/report2026_jp.pdf | partial |  |
+| S-JPOWER-E-010 | J-POWER 新卒採用 部門を知る | 電源開発株式会社 |  | https://www.jpower.co.jp/recruit/new/jobfield/ | partial |  |
+| S-MEC-ER-004 | 大手町ビル外装改修における窓熱性能の向上検証（空気調和・衛生工学会大会 2020） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.5/0/2020.5_121/_article/-char/ja/ | full |  |
+| S-MEC-ER-002 | UX向上に特化したAI世代クラウドBEMS（第3報）某ビルにおけるクラウドBEMS活用業務の構築と効果（空気調和・衛生工学会大会 2020, I-10, pp.37-40） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.9/0/2020.9_37/_article/-char/ja/ | full |  |
+| S-KEPCO-ER-002 | ユーティリティサービス®｜提供サービス｜株式会社関電エネルギーソリューション | 株式会社関電エネルギーソリューション |  | https://www.kenes.jp/utility/ | full |  |
+| S-KEPCO-ER-003 | 近鉄不動産株式会社 あべのハルカスさま｜お客さまの声｜実績・事例｜株式会社関電エネルギーソリューション | 株式会社関電エネルギーソリューション |  | https://www.kenes.jp/results/utility/abenoharukas.html | full |  |
+| S-SOJITZ-ER-002 | Sojitz News Release "Sojitz Acquires Energy Efficient HVAC Provider and Mechanical Service Contractor in Australia"（Climatech 70%取得、2025-01-30） | 双日株式会社 | 2025-01-30 | https://www.sojitz.com/en/news/article/20250130.html | full |  |
+| S-TAISEI-ER-002 | 都市型中規模オフィスビルのリニューアルZEBに関する研究（第2報）横浜オフィス運用後のエネルギー評価（空気調和・衛生工学会大会学術講演論文集 2024 第8巻 pp.389-392、DOI 10.18948/shasetaikai.2024.08.0_389） | 空気調和・衛生工学会（著者所属：大成建設） | 2024-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2024.08/0/2024.08_389/_article/-char/ja/ | full |  |
+| S-TAISEI-ER-003 | 大規模生産施設でのZEB化実現に関する研究（第8報）運用3年目のZEF評価対象における一次エネルギー消費量の分析（空気調和・衛生工学会大会学術講演論文集 2025 第8巻 p.265〜、DOI 10.18948/shasetaikai.2025.08.0_265） | 空気調和・衛生工学会（著者所属：大成建設） | 2025-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2025.08/0/2025.08_265/_article/-char/ja/ | partial |  |
+| S-TAISEI-ER-004 | ZEB化された公共研究施設の性能検証 第4報 運用段階でのエネルギー収支実績（2019年度）（空気調和・衛生工学会大会学術講演論文集 2021 第10巻 p.169〜、DOI 10.18948/shasetaikai.2021.10.0_169） | 空気調和・衛生工学会（著者所属：大成建設・名古屋大学・久米設計） | 2021-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2021.10/0/2021.10_169/_article/-char/ja/ | partial |  |
+| S-TAISEI-ER-001 | J-STAGE WebAPI（service=3）検索結果：所属「大成建設」×本文語「ZEB 実測」「運用実績 一次エネルギー」「クリーンルーム」「電気集塵」（2015年〜）、所属「大成建設」「大成設備」×「空調」（2015〜2025年） | 科学技術振興機構（J-STAGE） |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=%E5%A4%A7%E6%88%90%E5%BB%BA%E8%A8%AD&text=ZEB+%E5%AE%9F%E6%B8%AC&pubyearfrom=2015&count=100 | full |  |
+| S-TAKENAKA-E2-013 | 新築実用オフィスビルにおける「普及型ZEB」に関する研究（第3報）空調負荷低減と機器容量のダウンサイジングによるエネルギー削減効果の検証（空気調和・衛生工学会大会学術講演論文集 J-14） | 空気調和・衛生工学会（J-STAGE公開） | 2020-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.10/0/2020.10_81/_pdf/-char/ja | full |  |
+| S-HVC-E-031 | 三機工業 脱炭素社会への貢献（2026年版ページ：温室効果ガス排出量データ・CO2削減提案実績） | 三機工業株式会社 |  | https://www.sanki.co.jp/sustainability/environment/decarbonization/2026/ | full |  |
+| S-EIC-E-016 | エクシオグループ TCFD開示（2026年6月版） | エクシオグループ株式会社 | 2026-06 | https://www.exeo.co.jp/wp-content/uploads/2026/06/tcfd202606.pdf | partial |  |
+| S-KAJIMA-ER-001 | J-STAGE WebAPI 論文検索（service=3）所属照会：鹿島建物総合管理・クリマテック・鹿島建設（2015〜2026年発行、全文語別件数と題名） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial | S-XE-001 |
+| S-OBAYASHI-E-011 | 大林組 サステナビリティ 脱炭素社会（carbon） | 大林組 | 2026 | https://www.obayashi.co.jp/sustainability/environment/carbon.html | partial |  |
+| S-TEPCO-G-001 | 東京電力ホールディングス 有価証券報告書 第102期（2025年度） | 東京電力ホールディングス株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIHR.pdf | partial |  |
+| S-TEPCO-E-008 | 東京電力ホールディングス 有価証券報告書 第101期 | 東京電力ホールディングス株式会社（EDINET提出書類） | 2025-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4QX.pdf | partial |  |
+| S-TEPCO-E-013 | 日本ファシリティ・ソリューション株式会社 求人「電気設備の設計・エンジニアリング業務（発注者）」 | 日本ファシリティ・ソリューション株式会社（HRMOS掲載） |  | https://hrmos.co/pages/j-facility/jobs/0000009 | full |  |
+| S-SHIMIZU-ER-002 | 清水建設 有価証券報告書 第118期（EDINET S100IXTR） | 関東財務局長提出（EDINET） | 2020-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IXTR.pdf | partial |  |
+| S-SUMITOMO_CORP-E-004 | 住友商事グループのカーボンニュートラル化（気候関連資料・2026年2月目標更新） | 住友商事株式会社 |  | https://www.sumitomocorp.com/-/media/Files/hq/sustainability/climate/climate_ja | full |  |
+| S-SANKI-ER-006 | 三機工業グループ ESGデータ2026（環境）（更新日2026-08-31） | 三機工業株式会社 | 2026-08-31 | https://www.sanki.co.jp/sustainability/esgdata2026/environment.pdf | full |  |
+| S-SANKI-ER-001 | SANKI REPORT 2026（統合報告書）「脱炭素社会への貢献」pp.48-51 | 三機工業株式会社 | 2026 | https://www.sanki.co.jp/report/doc/2026/report2026_01-P48.pdf | partial |  |
+| S-HVC-E-001 | 高砂熱学工業 有価証券報告書 第133期（2012年4月1日〜2013年3月31日）EDINET書類 S000DRTZ | 高砂熱学工業株式会社（EDINET提出） | 2013-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000DRTZ.pdf | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-XE-02 | hypotheses | registered | 【層横断・採算の分担】投入物価・需要の同時変動の下で、採算の変化は契約上の価格再設定の時点で分かれる：長期の固定価格請負を抱える元請（総合建設）は投入物価上昇を損失として吸収し、受注時に価格を再設定できる専門工事会社（空調・電気）は1〜2期… |
+| H-VAL-E-007 | hypotheses | registered | 【電気・通信・空調工事・分岐統合】専門工事会社の利益率変化の先行指標は業種（電気か空調か）ではなく、繰越工事の構成で決まる。工期の短い計画工事（配電線等）が多く、受注時に価格を決め直せる会社（関電工）では受注伸び(t)と同時に動く。受注確保… |
+| V-SHIMIZU-ER-008 | validations | mixed | 方向と大きさは支持：清水の経常利益率はFY2019 8.12%→FY2023 −0.99%（−9.1pt）で、V-XE-009の総合建設4社（−1.7〜−7.7pt）より大きく、専門工事会社（−0.1〜+4.0pt）と対照的。FY2024に… |
+| V-TAISEI-ER-003 | validations | supports | 大成はFY2022〜23に見積提出後の長期化した固定価格の大型工事で損失を吸収し（C-TAISEI-E-013）、工事損失引当金はFY2024末1,027億円をピークにFY2025末764億円へ減少（C-TAISEI-E-015）、FY20… |
+| K-JPOWER-ER-002 | counterexamples | revalidated | 発電事業者の国内Scope1のFY2024 +6.4%は石炭使用+5.6%・発電+4.2%の活動量（稼働）が主項で、分解式『資産イベント＋定義変更＋調達属性＋運用効率』のいずれにも当たらない。またFY2025はScope1 -5.7%（海外… |
+| V-SOJITZ-ER-007 | validations | supports | ±5%超の年度変化は2回（2019→2020年度−18.8%、2022→2023年度−18.1%）で、いずれも資産事象と同年。他の4回は±3.4%以内。属性項は0.4〜2.8%。運用効率の定量開示はない。建物設備の排出の所在については、冷凍… |
+| V-ITOCHU-ER-007 | validations | supports | ±5%超の2回とも同年度に資産イベントまたは境界・係数の事象があり（2/2）、運用効率のみで5%超を説明する開示はない。建物設備の運用排出は加盟店分がカテゴリ14（Scope1+2の約0.5倍）に置かれ、命題と整合する。予測2（カテゴリ11… |
+| V-KANEMATSU-ER-013 | validations | mixed | 兼松で年5%超のScope1+2変化はFY2022→FY2023（−6.2%）の1回のみで、その主因はScope2原単位の低下（−1,153t）とScope1の減少（−726t）であり、同年度に資産売却・算定定義変更・再エネ調達切替の開示は… |
+| K-MEC-ER-001 | counterexamples | revalidated | 三菱地所のFY2020のScope1+2 −13.3%は、テナント込み境界の電力使用量−17.5%がScope2 −17.3%とほぼ同率で動いたもので、再エネ比率は+2ポイント、総延床面積は+2.8%であり、分解式『資産イベント＋定義変更＋… |
+| V-SANKI-ER-009 | validations | mixed | 年5%超の変化は3回（2022年度−30.5%、2023年度−14.7%、2025年度−20.2%）。2023年度は自己託送型太陽光PPAの運用開始、2025年度は他拠点の再エネ電力契約という調達属性・資産イベントが同年度に開示され、Sco… |
+| V-SHINRYO-ER-007 | validations | mixed | Scope1+2の年5%超の変化は3回（2022年度+11.7%、2023年度−15.1%、2025年度−16.8%）。2025年度はスコープ2が−24.6%に対し電気使用量−7.3%で、kWh当たり排出が−18.6%と係数・調達属性の項が… |
+| V-EXEO-ER-014 | validations | supports | FY2025のScope1+2変化は−7.5%（5%超）で、同年度に電力調達属性の変更（自社管理拠点の再エネ由来電力100%達成）と車両の電動化（EV等100%）が開示されており、予測1（5%超の変化の大半に資産・定義・調達属性の変化が同年… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| H-XE-04 | hypotheses | registered | 【層横断・アンカー顧客の二重構造】電力・通信の旧独占事業者の設備工事会社では、アンカー向け比率は工種で分かれ（配電・通信設備≈90%超、空調・建築設備≈5%未満）、資本関係の強弱（20%台〜40%台、関係会社・親会社）はこの工種別構造を変え… |
+| K-JPOWER-ER-001 | counterexamples | revalidated | 電源開発の本体は技術者・運転者型で全1,140件を本体名義で発表するが、空調は15件（建物主題5件）で、発表はダム・ボイラ・ガス化・揚水・石炭灰・脱硫に集中し、子会社名義でも空調0件。『本体の役割』を領域横断で分類すると技術者・運転者型の例… |
+| K-TEPCO-ER-002 | counterexamples | revalidated | 東京電力グループ内で、DCを運用する持分法会社アット東京の名義の文献は0件、設計会社の東電設計は全187件中空調2件。役割『運転者』『設計者』は対象分野（建築設備か否か）と運転の内製・委託を限定しないと名義の所在を予測できない。 |
+| K-OBAYASHI-ER-001 | counterexamples | revalidated | 大林組連結のScope1+2は2021→2022年度に−22.6%（83.7千t減）で、再エネ調達（Scope2）の寄与は38.1千tにとどまり、過半はScope1（建設現場の軽油使用量−9%）の減少であった。総合建設の自社排出は施工量（活… |
+| K-KAJIMA-ER-001 | counterexamples | revalidated | 鹿島グループのScope1+2のFY2022の+14.7%は、資産イベント・算定定義変更・調達属性変更の開示を伴わず、単体の建設現場化石燃料+26%と同時に起きた（Scope1と現場燃料の対数変化r=0.996）。総合建設のScope1+2… |
+| K-TAKENAKA-ER-001 | counterexamples | revalidated | 竹中グループのScope1+2の前年比5%超の変化4年のうち、資産イベント・定義変更・調達属性の開示を伴うのは2025年（マーケット基準への切替が減少の約51%）と2023年（第三者検証開始、影響不明）のみで、2021年・2024年はグルー… |
+| K-CHUBU-ER-001 | counterexamples | revalidated | トーエネック（中部電力の持分法関連会社、2007〜2024年は連結子会社）の空調管工事の中部電力グループ向け比率はFY2024 8.4%、FY2025 12.5%で、H-XE-04予測2の『空調・建築設備のアンカー比率は≈5%未満』を超える… |
+| K-SOJITZ-ER-001 | counterexamples | revalidated | H-XE-05は「商社の省エネ事業会社」を熱源設備を所有・運転し運用便益を収益として受ける主体に分類するが、双日の省エネ・空調事業会社（McClure、Ellis Air、Climatech、Freestate）は顧客設備の設計・施工・保守… |
+| K-MEC-ER-003 | counterexamples | revalidated | 建物側の性能指標（窓の熱貫流率実測、改修後BEI）は熱源の運転主体ではない建物所有者（三菱地所本体）と設計者（三菱地所設計）が公表しており、予測3『運転責任を持つ法人の開示にのみ性能指標が現れる』は熱源設備の指標（COP等）に限定しない限り… |
+| H-ALL-E-01 | hypotheses | registered | 【層横断・知識所在 v2】建物設備（空調・熱）の技術知識が法人本体の名義に現れるかは、その法人本体が「建物設備の領域で」技術判断を担う役割（設計・施工・運転、または所有者としての計測・運用改善）を持つかで決まる。発電・土木など他領域の技術者… |
+| H-ALL-E-02 | hypotheses | registered | 【層横断・採算の分担 v2】投入物価の上昇局面では、長期の固定価格請負を抱える元請（総合建設）が損失を先に吸収し、受注時に価格を決め直せる専門工事会社は損失が小さく後から採算化する。専門工事会社の利益率の先行指標は業種ではなく繰越の構成と局… |
+| H-ALL-E-03 | hypotheses | registered | 【層横断・運用炭素の会計回路 v2】自社Scope1+2の年度変化は ΔE ≒ 資産・境界イベント＋算定定義・基準の変更＋調達属性（電力・燃料）＋活動量（施工の現場燃料、発電の稼働、テナントの電力需要）＋運用効率 で表され、どの項が支配する… |
+| H-ALL-E-04 | hypotheses | registered | 【層横断・アンカー顧客の二重構造 v2】電力・通信の旧独占事業者系の設備工事会社では、アンカー向け比率は工種で分かれ（配電・通信設備は約90%前後以上、空調・建築設備は20%未満で観測0.6〜12.5%）、空調工種の比率の会社差は資本関係の… |
+| H-ALL-E-05 | hypotheses | registered | 【層横断・運用価値の帰属 v2】空調・熱設備の運用段階の便益は、業種名ではなく契約形態で帰属が決まる：熱源設備を所有し運転責任を負う契約（ユーティリティサービス・ES・地域冷暖房）の主体には長期の定額・使用料として帰属し、設計・施工・保守の… |
+| H-ALL-E-07 | hypotheses | registered | 【層横断・技術と事業の接続】建物設備技術と事業の接続の強さ（直接／間接／潜在／非関連）は、報告主体の本体が価値連鎖で担う役割で決まる：本体が第三者向けの設計または施工を担う場合は本体で直接接続し、資本保有・持株・素材供給の本体では接続は子会… |
+| V-MJD-ER-010 | validations | mixed | 帰属の主命題は当社で整合する：当社は熱源資産を持たず（有形固定資産213百万円、C-MJD-E-019）、DHCの運転支援も設計監理・コンサルとして提供し（C-MJD-ER-009）、収益は件数×単価で説明される（C-MJD-ER-006）… |
+| K-EXEO-ER-002 | counterexamples | revalidated | H-XE-02の付随命題『利益率の先行指標は電気では受注伸び』に対し、電気・通信系のエクシオでは受注伸びと利益率変化が負相関（−0.51）、繰越代理と正相関（+0.44）で、空調型（繰越比）の挙動を示した（n=3）。会社は過去低利益案件の工… |
+| V-ALL-E-001 | validations | mixed | 混合。①中核命題（長期の固定価格請負を抱える元請は投入物価上昇を吸収し、受注時に価格を決め直せる専門工事会社は遅れて採算化する）は、FY2019→2023に総合建設4社が−1.66〜−7.69pt、専門工事3社が−0.09〜+4.01ptと… |
+| V-ALL-E-002 | validations | mixed | 混合（関係式は改訂が必要）。①大林組2021→22年度の−83.7千t（−22.6%）は、Scope2 45.5%（調達属性：単体再エネ使用量822→63,084MWh）、単体Scope1 21.3%、単体以外のグループScope1 33.… |
+| K-OBAYASHI-ER-002 | counterexamples | revalidated | 大林組単体のカテゴリ11は連結の86.7〜90.1%を占め、2021→2025年度の連結増加の84%が単体で生じた。H-GCN-E-02の「グループ全体（海外子会社を含む）の竣工規模に追随」という機構に反する。改訂版… |
+| H-GCN-E-02 | hypotheses | registered | 大林組の連結Scope3カテゴリ11は、単体設計施工建物の竣工規模ではなく、グループ全体（海外子会社を含む）の竣工規模または算定範囲・方法の変更（FY2023前後）に追随しており、単体設計施工案件のZEB化率上昇の効果は総量にはほぼ現れない… |
+| V-ALL-E-003 | validations | contradicts | 反証的。単体比率は90.1・87.8・88.1・86.7・86.7%で、2021→2025年度の連結増加1,961.7千tのうち単体分は1,653.8千t（84.3%）であり、K-OBAYASHI-ER-002の数値を再現した（… |
+| H-OBAYASHI-ER-02 | hypotheses | registered | 大林組の連結Scope3カテゴリ11の2023年度以降の急増は、海外を含むグループ会社の規模拡大ではなく、単体（大林組本体）分の増加で生じており（増加の約84%）、その要因は単体の算定対象の拡大（設計施工以外の施工案件の算入等）、原単位・供… |
+| K-SHINRYO-ER-001 | counterexamples | revalidated | 2028年3月末の期限前に、新菱が自社研究施設（2023竣工）のWLC 61.8kg-CO2e/m²・年をJ-CAT・評価期間60年・A1〜C4段階別内訳とともに、建築設備技術者協会の公開応募資料（2026-04）と自社ニュース（2026-… |
+| H-HVC-E-03 | hypotheses | registered | 空調設備工事3社は、自社施工建物の建物LCA/ホールライフカーボン算定結果（算定境界・機能単位を明示した定量値）を、2028年度目途の建築物LCA制度開始より前には開示しない。 |
+| V-ALL-E-004 | validations | contradicts | 反証的。新菱冷熱は自社研究施設（イノベーションハブ本館、2023竣工）のホールライフカーボン61.8kg-CO2e/m²・年を、J-CAT・評価期間60年・CO2＋HFCsの算定条件とA1〜C4の段階別値つきで2026年に公表しており（… |
+| H-SHINRYO-ER-02 | hypotheses | registered | 空調設備工事会社による建物LCA/ホールライフカーボンの段階別結果の開示は、2028年度目途の建築物LCA制度開始の前には、自社（グループ）保有の研究・実証施設について、外部表彰・認証の審査資料と自社ニュースを経路として行われる形にとどまり… |
+| K-TAISEI-ER-001 | counterexamples | revalidated | 大成建設所属の学会講演論文で、顧客建物（公共研究施設FY2019の太陽光抜き実績/計画0.74、大規模生産施設の運用1〜3年目で3年目は計画比+11%）の複数年の計画対実績が公表されている。H-TAISEI-E-02の反証条件が成立し、… |
+| H-TAISEI-E-02 | hypotheses | candidate | 大成建設の公開資料では設備性能は設計値・認証値(BEI、LC CO2)が中心で、運用実測は少数の自社建物に限られ、設計値と運用実績の乖離管理は本社部門の遠隔エネルギーサポート等の運用役務に依存する。 |
+| V-ALL-E-005 | validations | contradicts | 反証的。大成建設については、顧客の大規模生産施設の運用3年目の計画比+11%（太陽光を除く一次エネルギー）を含む複数年の計画対実績が学会経路で公表されており（C-TAISEI-ER-010）、反証条件「顧客建物を含む複数年の実測対設計」を満… |
+| H-TAISEI-ER-01 | hypotheses | registered | 大成建設の設備性能の公表は経路で二分される：有報・KPI・事業化資料は設計値・認証値（BEI、ZEB化率、LC CO2計画値）で構成され、運用実測は学会講演論文の経路で自社建物と顧客建物（公共研究施設・庁舎・生産施設等）の複数年の計画対実績… |
+| H-ALL-E-06 | hypotheses | registered | 【総合建設・性能公表の経路】総合建設5社の設備性能の公表は経路で二分される：有報・統合報告・KPIは設計値・認証値（BEI、ZEB化率、計画CO2）と自社建物の短期実績で構成され、顧客建物を含む複数年の運用実測（計画対実績）は学会論文の経路… |
+| V-SHINRYO-ER-004 | validations | contradicts | 反証条件が成立した。新菱はイノベーションハブ本館（2023竣工、自社研究施設。カーボンニュートラル大賞は新菱冷熱と三菱地所設計の共同受賞で、統合報告書は本館建設工事で全工程にBIMを活用し施工を実証したと記載）について、J-CAT・評価期間… |
+| V-TAKASAGO-ER-007 | validations | inconclusive | 高砂の有報（2026年6月）では建物LCAは2025年8月の委員会で「2028年度を見据えた対応の検討」とされる段階で、算定結果の記載はない。FY2026半期報告書（2026年11月）は対処すべき課題・事業等のリスクに重要な変更なしと記す。… |
+| V-SANKI-ER-005 | validations | inconclusive | 2026年12月時点で、三機の統合報告書・ウェブには自社施工物件のLCA算定結果（A1〜C4等）は見当たらず、先行する動きは低炭素鋼材（GXスチール）の採用、自社3施設のZEB化計画、カテゴリ11の削減提案制度にとどまる。J-STAGEで所… |
+| V-VAL-E-055 | validations | inconclusive | 予測1〜3の窓は2028年3月末（統合報告書は2027年発行分まで）で未到来。本版は親仮説H-HVC-E-03の反証条件「自社施工（または設計施工）建物」を、反例K-SHINRYO-ER-001（自社研究施設のWLC公表）を見た後に「顧客の… |
+| V-GCN-E-010 | validations | supports | 竹中の運用時CO2はCASBEEの設計値、鹿島の省エネ削減量は設計値×20年、大林組の運用時CO2削減量・削減率も設計施工案件の評価値で、顧客建物の複数年実測対設計の公表は取得資料に見られない。鹿島はEF Detector等の運用データ解析… |
+| X-GCN-E-016 | transfers | supported | 竹中の運用時CO2はCASBEE設計値で実測の公表なし。 |
+| V-ALL-E-006 | validations | mixed | 混合。支持比率は6方式で0.92〜0.94（検証n=19、独立原典に限ると16件）と高いが、20件中18件は各社担当による自社への当てはめで、反証的な事例は役割の定義を変えて吸収されている。①資本保有体の本体で空調文献5件以上は13組織中3… |
+| V-ALL-E-007 | validations | mixed | 混合。配電線工事のアンカー比率は九電工97.9〜98.0%、ユアテック95.9〜96.3%、関電工87.9〜98.2%で90%前後以上（C-XE-001、C-XE-002、C-PWR-E-008）。空調・屋内工種は九電工0.58〜0.62%… |
+| V-ALL-E-008 | validations | mixed | 混合。中核（熱源設備の運用便益は所有・運転主体に収益として帰属し、施工・設計側には工事・保守として戻る）は維持：Kenes（関西電力）や鹿島ESは熱源を所有し15年・定額で収益化し（C-KEPCO-ER-010、… |
+| V-ALL-E-009 | validations | mixed | 混合。関電工の受注伸び(t)との正の相関は期間に頑健（FY2019以前0.75、FY2020以降0.69、FY2023以前0.50）で、仮説の関電工側と整合。エクシオは繰越代理(t−1)と正（+0.43、n=3）。一方、空調2社の繰越/完成… |
+| K-ALL-E-001 | counterexamples | open | H-VAL-E-007は空調専業（高砂・三機）の利益率変化が繰越の構成を通じて1〜2期遅れて動くとするが、繰越/完成比(t−1)との相関はFY2019以前に高砂−0.04（n=8）・三機−0.34、FY2020以降に0.73・0.57（n=… |
+| H-TAKASAGO-ER-01 | hypotheses | registered | 高砂熱学（提出会社）の完成工事総利益率の変化Δmは、(a)空調専門工事会社に共通する受注時の再価格設定・受注選別の成分（同業同期成分。先行指標は同業の繰越比・受注伸び）と、(b)個社成分（完工案件の構成＝産業設備/一般設備、大型案件の完工時… |
+| H-SANKI-ER-01 | hypotheses | registered | 空調設備工事会社の完成工事総利益率の変化は、繰越高/完成工事高の変化（逼迫の増分）とは連動せず、受注時点の価格再設定（受注が伸びる局面での選別・単価改定）が1〜2期遅れて完成工事に現れる形で生じる。繰越比の高い水準は再設定を可能にする条件と… |
+| H-TRG-E-10 | hypotheses | registered | 【クラスタ等価構造モデル：排出の段差】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 運用効率項 で表され、前2項が支配的で、建物設備を含む運用効率項は年1〜2%程度以… |
+| H-TRG-E-11 | hypotheses | registered | 【クラスタ仮説：建物設備排出の境界外化】総合商社グループでは、建物設備（空調・冷凍冷蔵・照明）を起源とする運用排出の所在が算定境界の選択で決まる：直営・連結施設はScope2（住友商事の店舗・倉庫、伊藤忠の国内グループ会社）、加盟店舗はSc… |
+| H-HVC-E-05 | hypotheses | registered | 空調設備工事会社のScope3カテゴリ11（販売した製品の使用）の年次変動は、電力排出係数の変化や機器効率よりも、当該年度に引き渡した設備の構成（大型のエネルギー消費設備の有無）と算定範囲に支配され、Cat11の売上原単位は単調に推移しない… |
+| V-OBAYASHI-ER-004 | validations | contradicts | 単体カテゴリ11は連結の86.7〜90.1%を占め、2021→2025年度の増加1,961.7千tの84%（1,653.8千t）が単体で生じた。単体以外の分も132.9→440.8千tと増えたが寄与は16%にとどまる。主張の機構「グループ全… |
+| H-EIC-E-11 | hypotheses | registered | 電気・情報通信工事会社の利益率の年変化は、施工容量の逼迫度（繰越/完成比）ではなく需要の伸び（受注伸び・価格転嫁）と同時に動く（関電工FY2015〜2025で受注伸びとの相関+0.67、繰越比(t−1)とは−0.33）。 |
+| H-TRS-E-009 | hypotheses | registered | 【クラスタ】商社の気候目標の型は所有・統治構造に従う：独立上場の専門商社（兼松）は上限キャップ＋削減貢献量型（SBT不採用）、総合商社2社の折半出資会社（MISI）は親会社方針と整合する基準年比削減率型（1.5℃整合を明言）を採る。 |
+| K-ITOCHU-ER-001 | counterexamples | returned | 中設エンジの営業上の取引欄は第98期「業務受託」から第99期以降「－」へ、事業内容の記述変更と同時に変わった。H-TRG-E-12の予測3（関係内容は変わらない）に反し、V-TRG-E-016・K-TRG-E-006が前提とした「業務受託は… |
+
+### 記録訂正の注記（自動生成：shared/record_corrections.md）
+
+本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
+
+| 引用ID | 問題 | 訂正記録 |
+|---|---|---|
+| C-HVC-E-023 | 保守比率「12年間7.8〜8.4%」は抜粋年の範囲。FY2013〜FY2025の全13期では7.39%（FY2018）〜8.79%（FY2020）。横ばいという結論は不変 | C-TAKASAGO-ER-007 |
+| C-XE-011 | 東武グループのScope2寄与72%は有報の保証前集計値による。保証付き系列（環境データ頁）では98.8%で結論が変わる。Scope1も有報104千tと環境データ頁122,358tで不一致。V-XE-011 の結果文（東武72%、80%基準は三菱地所のみ）も同じ入力に依拠（保証付き系列では東武も80%基準を満たす） | C-TOBU_REAL_ESTATE-ER-006 |
+
+<!-- AUTO-SOURCES-END -->
