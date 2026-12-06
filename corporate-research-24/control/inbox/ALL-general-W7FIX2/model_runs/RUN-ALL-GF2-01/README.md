@@ -1,5 +1,7 @@
-# RUN-ALL-GF-01 最新年度マトリクス・クラスタ中央値・財務×人材×組織の連関（RUN-ALL-G-01／RUN-ALL-G-02の訂正版）
-- タスク：ALL-general-W7FIX（opus/xhigh）、2026-12-06。対応する監査指摘：AUD-ALL-GEN-02・06・10・16。
+# RUN-ALL-GF2-01（RUN-ALL-GF-01の訂正版） 最新年度マトリクス・クラスタ中央値・財務×人材×組織の連関（RUN-ALL-G-01／RUN-ALL-G-02の訂正版）
+- タスク：ALL-general-W7FIX2（opus/high）、2026-12-06。対応する指摘：AUD-ALL-GEN-R-02。元のラン RUN-ALL-GF-01（ALL-general-W7FIX、AUD-ALL-GEN-02・06・10・16）を複製し、run.py の年度関数 fy() だけを変えた。
+- 変更点：4月1日・4月時点の値（例 '2026-04'、'2026-04-01時点'）を前年度末の状態として前年度に帰属させる。RUN-ALL-GF-01 は fy('2026-04')=2026 となり、FY2026の中間・予想を除く「年度≥2026を除外」の規則で三機の女性管理職比率 M-SANKI-G-077（2026年4月の実績2.3%、S-SANKI-G-001 p.19）を落としていた。MJDの人員（2026-04-01時点）は連結でないため従来どおり除外、東武不動産（2026-06-01）は年度末直後ではないため除外のまま。
+- 変更の影響：HVCの女性管理職比率の中央値 3.5（1社）→2.9（2社）。女性管理職比率×本体人員シェア 全体−0.68（n=19）→−0.71（n=20、p=0.001、q=0.044）、クラスタ内−0.09→−0.19（p=0.42）。平均給与×女性管理職比率 全体+0.67→+0.62（n=20、q=0.066）。置換の乱数列が変わるため、他の対のp・qも小さく動く（ROE×株価CAGR p=0.0018・q=0.044 等）。Bonferroniを通る対（クラスタ内の平均給与×最大下落率）とFDR q<0.10の対の集合は不変。以下の「主結果」は元のランの記述で、数値は本ランの output.txt を正とする。
 - 再現手順（標準ライブラリのみ）：
   1. `python3 extract.py`（正本台帳 evidence/metrics.jsonl から input/metrics_snapshot.csv と input/companies.csv を再生成。マージ前は `--extra control/inbox/ALL-general-W7FIX/metrics.jsonl` でM-ALL-GF-001を加える）
   2. `python3 run.py > output.txt`
