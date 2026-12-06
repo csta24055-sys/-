@@ -1,0 +1,96 @@
+{
+ "task_id": "XFER-equipment-TRG-W2",
+ "namespace": "TRG-E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "SOJITZ-equipment-hypotheses",
+  "MARUBENI-equipment-hypotheses",
+  "TOYOTA_TSUSHO-equipment-hypotheses",
+  "SUMITOMO_CORP-equipment-hypotheses",
+  "ITOCHU-equipment-hypotheses",
+  "XFER-equipment-TRG"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/SOJITZ_hypotheses.md",
+   "dest": "companies/SOJITZ/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SOJITZ_validation.md",
+   "dest": "companies/SOJITZ/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MARUBENI_hypotheses.md",
+   "dest": "companies/MARUBENI/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MARUBENI_validation.md",
+   "dest": "companies/MARUBENI/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TOYOTA_TSUSHO_hypotheses.md",
+   "dest": "companies/TOYOTA_TSUSHO/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TOYOTA_TSUSHO_validation.md",
+   "dest": "companies/TOYOTA_TSUSHO/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SUMITOMO_CORP_hypotheses.md",
+   "dest": "companies/SUMITOMO_CORP/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SUMITOMO_CORP_validation.md",
+   "dest": "companies/SUMITOMO_CORP/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/ITOCHU_hypotheses.md",
+   "dest": "companies/ITOCHU/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/ITOCHU_validation.md",
+   "dest": "companies/ITOCHU/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/equipment_TRG.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-TRG-E-01",
+   "dest": "evidence/model_runs/RUN-TRG-E-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-TRG-E-02",
+   "dest": "evidence/model_runs/RUN-TRG-E-02",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "住友商事のサステナビリティディスクロージャーサイト（Scope3全カテゴリ合計・Scope2施設種別）は旧URLが404/移転で未取得",
+  "SCSK netXDC・さくらインターネット石狩DCのPUEは業界紙経由（一次資料未取得）",
+  "丸紅のDC提携先（Yondr・丸の内DA）の自社開示と2026年度以降の新規案件は未取得",
+  "豊田通商本体の採用ページ・Scope3目標の対象カテゴリは未確認",
+  "伊藤忠エネクス・東京都市サービスの熱供給資料は許可ドメイン外で未取得（W1ブロッカー継続）",
+  "中設エンジの情報は求人媒体の二次資料のみ（doda掲載ページは503）",
+  "台帳 M-SUMITOMO_CORP-E-013 のmetric名（scope3_total_baseline）は出典上Cat13+15の目標基準値で、統括による訂正が必要（C-TRG-E-017）"
+ ]
+}
