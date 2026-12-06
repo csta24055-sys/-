@@ -1,0 +1,31 @@
+{
+ "task_id": "TEPCO-equipment-W1",
+ "namespace": "TEPCO-E",
+ "extra_namespaces": [],
+ "company_id": "TEPCO",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "TEPCO-equipment-hvac_air",
+  "TEPCO-equipment-thermal",
+  "TEPCO-equipment-energy",
+  "TEPCO-equipment-wlc",
+  "TEPCO-equipment-connections",
+  "TEPCO-equipment-people_roles",
+  "TEPCO-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "www.tepco.co.jp は403：第102期（FY2025）有報、ZEBページ、EP学会賞プレス、ESGデータ集2026は未読（FY2025の最新年度本文が欠測）",
+  "nra.go.jp の候補URLは404（福島第一の換気・ダスト資料未取得）",
+  "gBizINFO 405：法人番号未確認",
+  "第95期（FY2018）有報は未取得",
+  "pdftotextは日本語フォント欠落で抽出不能、pdfminerで代替。表の列順が崩れ関係会社の持株比率等の対応が未確定",
+  "電気集塵・空気清浄度・WLC・鉄鋼資材調達は証拠未取得（非存在の証明ではない）",
+  "JFS別求人0000020は404"
+ ]
+}

@@ -15,12 +15,12 @@ TEPCO-general-external,TEPCO,general,external,reviewed,TEPCO-ID,companies/TEPCO/
 TEPCO-general-technology,TEPCO,general,technology,reviewed,TEPCO-ID,companies/TEPCO/general/areas/technology.md,merged:TEPCO-general-W1
 TEPCO-general-supplement,TEPCO,general,supplement,reviewed,TEPCO-ID,companies/TEPCO/general/areas/supplement.md,merged:TEPCO-general-W1
 TEPCO-general-report,TEPCO,general,report,planned,TEPCO-general-history;TEPCO-general-market;TEPCO-general-finance;TEPCO-general-leaders;TEPCO-general-governance;TEPCO-general-business;TEPCO-general-young;TEPCO-general-mid;TEPCO-general-senior;TEPCO-general-employment;TEPCO-general-culture;TEPCO-general-external;TEPCO-general-technology;TEPCO-general-supplement;TEPCO-general-model,reports/general/01_TEPCO.md,
-TEPCO-equipment-hvac_air,TEPCO,equipment,hvac_air,planned,TEPCO-ID,companies/TEPCO/equipment/areas/hvac_air.md,
-TEPCO-equipment-thermal,TEPCO,equipment,thermal,planned,TEPCO-ID,companies/TEPCO/equipment/areas/thermal.md,
-TEPCO-equipment-energy,TEPCO,equipment,energy,planned,TEPCO-ID,companies/TEPCO/equipment/areas/energy.md,
-TEPCO-equipment-wlc,TEPCO,equipment,wlc,planned,TEPCO-ID,companies/TEPCO/equipment/areas/wlc.md,
-TEPCO-equipment-connections,TEPCO,equipment,connections,planned,TEPCO-ID,companies/TEPCO/equipment/areas/connections.md,
-TEPCO-equipment-people_roles,TEPCO,equipment,people_roles,planned,TEPCO-ID,companies/TEPCO/equipment/areas/people_roles.md,
+TEPCO-equipment-hvac_air,TEPCO,equipment,hvac_air,reviewed,TEPCO-ID,companies/TEPCO/equipment/areas/hvac_air.md,merged:TEPCO-equipment-W1
+TEPCO-equipment-thermal,TEPCO,equipment,thermal,reviewed,TEPCO-ID,companies/TEPCO/equipment/areas/thermal.md,merged:TEPCO-equipment-W1
+TEPCO-equipment-energy,TEPCO,equipment,energy,reviewed,TEPCO-ID,companies/TEPCO/equipment/areas/energy.md,merged:TEPCO-equipment-W1
+TEPCO-equipment-wlc,TEPCO,equipment,wlc,reviewed,TEPCO-ID,companies/TEPCO/equipment/areas/wlc.md,merged:TEPCO-equipment-W1
+TEPCO-equipment-connections,TEPCO,equipment,connections,reviewed,TEPCO-ID,companies/TEPCO/equipment/areas/connections.md,merged:TEPCO-equipment-W1
+TEPCO-equipment-people_roles,TEPCO,equipment,people_roles,reviewed,TEPCO-ID,companies/TEPCO/equipment/areas/people_roles.md,merged:TEPCO-equipment-W1
 TEPCO-equipment-report,TEPCO,equipment,report,planned,TEPCO-equipment-hvac_air;TEPCO-equipment-thermal;TEPCO-equipment-energy;TEPCO-equipment-wlc;TEPCO-equipment-connections;TEPCO-equipment-people_roles;TEPCO-equipment-model,reports/equipment/01_TEPCO.md,
 KEPCO-ID,KEPCO,identity,identity,planned,,companies/KEPCO/identity.json,
 KEPCO-general-history,KEPCO,general,history,planned,KEPCO-ID,companies/KEPCO/general/areas/history.md,
@@ -660,7 +660,7 @@ KANDENKO-general-model,KANDENKO,general,model,planned,KANDENKO-general-validatio
 EXEO-general-validation,EXEO,general,validation,planned,EXEO-general-hypotheses;XFER-general-EIC;XFER-general-CROSS,companies/EXEO/general/validation/README.md,"validations, counterexamples, revisions"
 EXEO-general-model,EXEO,general,model,planned,EXEO-general-validation,companies/EXEO/general/models/README.md,company structure model
 AUDIT-general-individual,ALL,general,audit,planned,TEPCO-general-report;KEPCO-general-report;CHUBU-general-report;JPOWER-general-report;SOJITZ-general-report;MARUBENI-general-report;KANEMATSU-general-report;TOYOTA_TSUSHO-general-report;SUMITOMO_CORP-general-report;ITOCHU-general-report;MISI-general-report;TOBU_REAL_ESTATE-general-report;MEC-general-report;MJD-general-report;SHIMIZU-general-report;KAJIMA-general-report;TAISEI-general-report;OBAYASHI-general-report;TAKENAKA-general-report;TAKASAGO-general-report;SHINRYO-general-report;SANKI-general-report;KANDENKO-general-report;EXEO-general-report,audit/reviews/general_individual_audit.md,independent audit of 24 individual reports
-TEPCO-equipment-snapshot,TEPCO,equipment,snapshot,planned,TEPCO-equipment-hvac_air;TEPCO-equipment-thermal;TEPCO-equipment-energy;TEPCO-equipment-wlc;TEPCO-equipment-connections;TEPCO-equipment-people_roles,companies/TEPCO/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+TEPCO-equipment-snapshot,TEPCO,equipment,snapshot,reviewed,TEPCO-equipment-hvac_air;TEPCO-equipment-thermal;TEPCO-equipment-energy;TEPCO-equipment-wlc;TEPCO-equipment-connections;TEPCO-equipment-people_roles,companies/TEPCO/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:TEPCO-equipment-W1
 TEPCO-equipment-hypotheses,TEPCO,equipment,hypotheses,planned,TEPCO-equipment-snapshot,companies/TEPCO/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
 KEPCO-equipment-snapshot,KEPCO,equipment,snapshot,planned,KEPCO-equipment-hvac_air;KEPCO-equipment-thermal;KEPCO-equipment-energy;KEPCO-equipment-wlc;KEPCO-equipment-connections;KEPCO-equipment-people_roles,companies/KEPCO/equipment/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 KEPCO-equipment-hypotheses,KEPCO,equipment,hypotheses,planned,KEPCO-equipment-snapshot,companies/KEPCO/equipment/hypotheses/README.md,pre-registered predictions and falsifiers
