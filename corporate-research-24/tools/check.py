@@ -316,6 +316,12 @@ def inspect(mode='scaffold'):
         for kind in ('sources', 'reviews', 'claims', 'hypotheses', 'validations'):
             if not data[kind]:
                 errors.append('empty final ledger ' + kind)
+    # traceability: accessed, non-duplicate sources should have at least one review record (docs/01)
+    reviewed = {r.get('source_id') for r in data['reviews']}
+    unreviewed = [s['id'] for s in data['sources'] if s['id'] not in reviewed and not s.get('duplicate_of')
+                  and not s['id'].startswith('S-CORE-') and s.get('access_status') in ('full', 'partial')]
+    if unreviewed:
+        warnings.append(f'{len(unreviewed)} accessed sources lack a review record: {unreviewed[:30]}')
     return {'mode': mode, 'companies': len(companies), 'tasks': len(tasks), 'reports': len(reports),
             'record_counts': {k: len(v) for k, v in data.items()}, 'errors': errors, 'warnings': warnings}
 

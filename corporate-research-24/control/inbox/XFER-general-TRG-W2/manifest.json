@@ -1,0 +1,101 @@
+{
+ "task_id": "XFER-general-TRG-W2",
+ "namespace": "TRG-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "SOJITZ-general-hypotheses",
+  "MARUBENI-general-hypotheses",
+  "TOYOTA_TSUSHO-general-hypotheses",
+  "SUMITOMO_CORP-general-hypotheses",
+  "ITOCHU-general-hypotheses",
+  "XFER-general-TRG"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/SOJITZ_hypotheses.md",
+   "dest": "companies/SOJITZ/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SOJITZ_validation.md",
+   "dest": "companies/SOJITZ/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MARUBENI_hypotheses.md",
+   "dest": "companies/MARUBENI/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MARUBENI_validation.md",
+   "dest": "companies/MARUBENI/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TOYOTA_TSUSHO_hypotheses.md",
+   "dest": "companies/TOYOTA_TSUSHO/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TOYOTA_TSUSHO_validation.md",
+   "dest": "companies/TOYOTA_TSUSHO/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SUMITOMO_CORP_hypotheses.md",
+   "dest": "companies/SUMITOMO_CORP/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SUMITOMO_CORP_validation.md",
+   "dest": "companies/SUMITOMO_CORP/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/ITOCHU_hypotheses.md",
+   "dest": "companies/ITOCHU/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/ITOCHU_validation.md",
+   "dest": "companies/ITOCHU/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/general_TRG.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-TRG-G-01",
+   "dest": "evidence/model_runs/RUN-TRG-G-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-TRG-G-02",
+   "dest": "evidence/model_runs/RUN-TRG-G-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-TRG-G-03",
+   "dest": "evidence/model_runs/RUN-TRG-G-03",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "改訂仮説H-TRG-G-01〜08,10〜12は独立性規則により本タスクでは未検証（異業種横断段階で検証）",
+  "伊藤忠1998年当時のネットDERは一次資料（AR1998）未照合、ファミリーマート取得額は二次資料（S-TRG-G-009）",
+  "丸紅FY2015・住友商事FY2013以前の有報は未取得（持分比率ショックの取りこぼしあり）",
+  "H-MARUBENI-G-04の判定に必要な伊藤忠丸紅鉄鋼の持分法取込額は未取得（inconclusive）",
+  "各社一過性損益の年次系列は伊藤忠のみ。資源価格指数による外乱の外生分類は未実施",
+  "豊田通商の単体出向者数の時系列未取得（単体人員減少の定義交絡が未解消）",
+  "EDINET API（キー必須）は使用せず、文書IDはWeb検索で特定しPDFを直接取得"
+ ]
+}
