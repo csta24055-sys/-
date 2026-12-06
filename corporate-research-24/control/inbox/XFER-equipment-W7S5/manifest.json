@@ -1,0 +1,21 @@
+{
+ "task_id": "XFER-equipment-W7S5",
+ "namespace": "SUC5E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "auditor",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/ALL_successor.md",
+   "dest": "audit/findings/equipment_ALL_successor.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}
