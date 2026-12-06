@@ -1,0 +1,97 @@
+"""Coordinator-only: write a machine-generated independent-audit status block into formal reports.
+
+For each report with an audit record (audit/reviews/<layer>_<CID>.md), the block summarises:
+audit task + verdict, issue counts by severity/status (audit/issues.csv), fix task + fixlog, re-check task + verdict,
+and lists every issue that is still open (e.g. minor issues left unaddressed under the resource rule, plan §5f).
+The block replaces the placeholder line '独立監査：W7で別担当が実施（結果は追記）' or a previous block, else it is
+inserted before <!-- AUTO-SOURCES-START --> (or appended). Report bodies are otherwise untouched.
+Usage: python3 tools/append_audit_status.py [report_path ...]   (default: all non-placeholder reports)
+"""
+from pathlib import Path
+import collections, csv, json, re, sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import ROOT, csvrows
+
+START, END = '<!-- AUDIT-STATUS-START -->', '<!-- AUDIT-STATUS-END -->'
+PLACEHOLDER = re.compile(r'^独立監査：W7で別担当が実施（結果は追記）\s*$', re.M)
+VERD = re.compile(r'\b(pass_with_minor|needs_fix|reject|pass)\b')
+
+
+def writer_of(dest):
+    task = None
+    for line in (ROOT / 'control/merge_log.jsonl').read_text(encoding='utf-8').splitlines():
+        if not line.strip():
+            continue
+        m = json.loads(line)
+        man = ROOT / 'control/inbox' / m['task_id'] / 'manifest.json'
+        if man.is_file() and any(o.get('dest') == dest for o in json.loads(man.read_text(encoding='utf-8')).get('outputs') or []):
+            task = m['task_id']
+    return task
+
+
+def verdict(p):
+    if not p.is_file():
+        return None
+    t = p.read_text(encoding='utf-8')
+    i = t.find('判定')
+    m = VERD.search(t, i if i >= 0 else 0) or VERD.search(t)
+    return m.group(1) if m else '（判定の記載なし）'
+
+
+def block(layer, cid):
+    rid = f'{layer}_{cid}'
+    a_p = ROOT / f'audit/reviews/{rid}.md'
+    if not a_p.is_file():
+        return None
+    owners = {f'{cid}-{layer}-W5', f'{cid}-{layer}-W7FIX', f'ALL-{layer}-W7'} if cid != 'ALL' else {f'ALL-{layer}-W7'}
+    iss = [r for r in csvrows('audit/issues.csv') if r['owner'] in owners and (cid == 'ALL' or not r['owner'].startswith('ALL-'))]
+    cnt = collections.Counter((r['severity'], r['status']) for r in iss)
+    sev = ['critical', 'major', 'minor']
+    sts = sorted({s for _, s in cnt})
+    L = [START, '### 独立監査の状況（統括が監査台帳から自動生成）', '',
+         f'- 独立監査：{writer_of(f"audit/reviews/{rid}.md") or "（不明）"}／判定 **{verdict(a_p)}**／記録 `audit/reviews/{rid}.md`']
+    L.append('- 指摘件数（重大度×状態）：' + '、'.join(f'{s} ' + '・'.join(f'{st} {cnt[(s, st)]}' for st in sts if cnt[(s, st)]) for s in sev if any(cnt[(s, st)] for st in sts)) if iss else '- 指摘件数：0')
+    f_p = ROOT / f'audit/findings/{rid}_fixlog.md'
+    if f_p.is_file():
+        L.append(f'- 修正：{writer_of(f"audit/findings/{rid}_fixlog.md") or "（不明）"}／修正記録 `audit/findings/{rid}_fixlog.md`')
+    r_p = ROOT / f'audit/reviews/{rid}_recheck.md'
+    if r_p.is_file():
+        L.append(f'- 修正の独立再検証：{writer_of(f"audit/reviews/{rid}_recheck.md") or "（不明）"}／判定 **{verdict(r_p)}**／記録 `audit/reviews/{rid}_recheck.md`')
+    open_ = [r for r in iss if r['status'] == 'open']
+    if open_:
+        L.append(f'- 未解決の指摘（{len(open_)}件）：' + '、'.join(f'{r["id"]}（{r["severity"]}）' for r in open_)
+                 + '。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。')
+    else:
+        L.append('- 未解決の指摘：なし')
+    L += ['', END]
+    return '\n'.join(L)
+
+
+def apply(path):
+    p = ROOT / path
+    text = p.read_text(encoding='utf-8')
+    if '状態：未開始' in text:
+        return 'skip(placeholder)'
+    layer = path.split('/')[1]
+    cid = Path(path).stem.split('_', 1)[1]
+    b = block(layer, cid)
+    if b is None:
+        return 'skip(no audit)'
+    if START in text:
+        text = re.sub(re.escape(START) + r'.*?' + re.escape(END), lambda _: b, text, count=1, flags=re.S)
+    elif PLACEHOLDER.search(text):
+        text = PLACEHOLDER.sub(lambda _: b, text, count=1)
+    elif '<!-- AUTO-SOURCES-START -->' in text:
+        text = text.replace('<!-- AUTO-SOURCES-START -->', b + '\n\n<!-- AUTO-SOURCES-START -->', 1)
+    else:
+        text = text.rstrip('\n') + '\n\n' + b + '\n'
+    p.write_text(text, encoding='utf-8')
+    return 'ok'
+
+
+if __name__ == '__main__':
+    paths = sys.argv[1:] or [r['path'] for r in csvrows('registry/reports.csv')]
+    res = collections.Counter()
+    for x in paths:
+        res[apply(x)] += 1
+    print(json.dumps(res, ensure_ascii=False))
