@@ -1,0 +1,80 @@
+{
+ "company_id": "CHUBU",
+ "role": "proposal",
+ "legal_name": "中部電力株式会社",
+ "legal_name_en": "Chubu Electric Power Company, Incorporated",
+ "corporate_number": null,
+ "securities_code": "9502",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所",
+  "名古屋証券取引所"
+ ],
+ "established": "1951-05",
+ "headquarters": "名古屋市(本店の正確な所在地は本タスクで未確認)",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+   "share": "13.63%",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "中部配電株式会社",
+   "period": "〜1951-05",
+   "relation": "設備の出資"
+  },
+  {
+   "name": "日本発送電株式会社",
+   "period": "〜1951-05",
+   "relation": "設備の譲渡(中部地域分)"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1951-2015",
+   "entity": "中部電力株式会社",
+   "relation": "self",
+   "scope_note": "垂直統合の電気事業者(連結+単体)",
+   "source_ids": [
+    "S-CHUBU-G-001",
+    "S-CHUBU-G-002"
+   ]
+  },
+  {
+   "period": "2015-2019",
+   "entity": "株式会社JERA",
+   "relation": "subsidiary",
+   "scope_note": "燃料・海外・火力を段階承継(2015-04設立〜2019-04)。現在は持分法適用関連会社",
+   "source_ids": [
+    "S-CHUBU-G-001"
+   ]
+  },
+  {
+   "period": "2020-04〜",
+   "entity": "中部電力パワーグリッド株式会社",
+   "relation": "subsidiary",
+   "scope_note": "一般送配電事業を承継、連結",
+   "source_ids": [
+    "S-CHUBU-G-001"
+   ]
+  },
+  {
+   "period": "2020-04〜",
+   "entity": "中部電力ミライズ株式会社",
+   "relation": "subsidiary",
+   "scope_note": "小売電気事業を承継、連結",
+   "source_ids": [
+    "S-CHUBU-G-001",
+    "S-CHUBU-G-003"
+   ]
+  }
+ ],
+ "consolidation_notes": "2020-04以降の提出会社は原子力・再エネ・管理等を保有する事業持株的な親会社。連結範囲には2021年以降エスコン等が加わる。FY2023→FY2024で連結従業員が約5,800人減少した理由は未確認。JERA損益は持分法で連結経常に取り込まれる。共同出資者(東京電力等)は本タスクでは未確認。",
+ "source_ids": [
+  "S-CHUBU-G-001",
+  "S-CHUBU-G-002",
+  "S-CHUBU-G-003"
+ ]
+}
