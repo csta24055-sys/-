@@ -1,0 +1,29 @@
+{
+ "task_id": "KEPCO-equipment-W1",
+ "namespace": "KEPCO-E",
+ "extra_namespaces": [],
+ "company_id": "KEPCO",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "KEPCO-equipment-hvac_air",
+  "KEPCO-equipment-thermal",
+  "KEPCO-equipment-energy",
+  "KEPCO-equipment-wlc",
+  "KEPCO-equipment-connections",
+  "KEPCO-equipment-people_roles",
+  "KEPCO-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "www.kepco.co.jp は403（統合報告書・ESGレポート・技報・採用ページ・プレス・第102期有報IR掲載PDFは取得不能）",
+  "第102期（2026年3月期）有報のEDINET文書IDを特定できず最新年度はFY2024まで",
+  "金品受取り問題の第三者委員会報告書・公取委・経産省の公表原文は未取得（有報の当社記述に依存）",
+  "日本熱供給事業協会・SHASE/J-STAGE・特許の検索は未実施",
+  "Kenes河川水熱供給資料は図表数値が抽出不能"
+ ]
+}
