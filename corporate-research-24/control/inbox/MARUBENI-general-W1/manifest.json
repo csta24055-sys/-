@@ -1,0 +1,40 @@
+{
+ "task_id": "MARUBENI-general-W1",
+ "namespace": "MARUBENI-G",
+ "extra_namespaces": [],
+ "company_id": "MARUBENI",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "MARUBENI-general-history",
+  "MARUBENI-general-market",
+  "MARUBENI-general-finance",
+  "MARUBENI-general-leaders",
+  "MARUBENI-general-governance",
+  "MARUBENI-general-business",
+  "MARUBENI-general-young",
+  "MARUBENI-general-mid",
+  "MARUBENI-general-senior",
+  "MARUBENI-general-employment",
+  "MARUBENI-general-culture",
+  "MARUBENI-general-external",
+  "MARUBENI-general-technology",
+  "MARUBENI-general-supplement",
+  "MARUBENI-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "FY2025有報は主要節のみ読了（全248頁未了）",
+  "社史本文・2002〜2013年・FY2016〜FY2023の有報は未取得",
+  "DOJページ本文は取得不能（検索要約のみ）",
+  "新卒・中途採用ページ（職種・初期配属・研修）は本文未取得",
+  "法人番号は確認できず null",
+  "伊藤忠丸紅鉄鋼の連結／持分法区分は未確認",
+  "技術・特許・独立報道・裁判資料は未調査",
+  "WebFetchは未試行（EDINET/curl中心）"
+ ]
+}
