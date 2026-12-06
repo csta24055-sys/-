@@ -1,1 +1,44 @@
-{"task_id":"SHIMIZU-general-W5","namespace":"SHIMIZU-GR","extra_namespaces":[],"company_id":"SHIMIZU","layer":"general","role":"report_writer","model_requested":"opus/high","completes_tasks":["SHIMIZU-general-validation","SHIMIZU-general-model"],"task_status_after_merge":"reviewed","outputs":[{"src":"files/report.md","dest":"reports/general/15_SHIMIZU.md","replace":false},{"src":"files/model.md","dest":"companies/SHIMIZU/general/models/README.md","replace":false},{"src":"files/RUN-SHIMIZU-GR-01","dest":"evidence/model_runs/RUN-SHIMIZU-GR-01","replace":false}],"read_shared":true,"complete":false,"blockers":[]}
+{
+ "task_id": "SHIMIZU-general-W5",
+ "namespace": "SHIMIZU-GR",
+ "extra_namespaces": [],
+ "company_id": "SHIMIZU",
+ "layer": "general",
+ "role": "report_writer",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "SHIMIZU-general-validation",
+  "SHIMIZU-general-model"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/general/15_SHIMIZU.md",
+   "replace": false
+  },
+  {
+   "src": "files/model.md",
+   "dest": "companies/SHIMIZU/general/models/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/RUN-SHIMIZU-GR-01",
+   "dest": "evidence/model_runs/RUN-SHIMIZU-GR-01",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "FY2026上期（2026-04〜09）の決算短信・半期報告書を取得できず（IRページの決算資料PDFが静的HTMLに現れず、IRBANKは504）。最新通期はFY2025のまま",
+  "FY2009以前の有報（第107・109期）はEDINET PDFが取得不能（XML応答）で、FY2008〜FY2010の特命比率・利益率、2007〜08年のコスト局面は未取得",
+  "H-GCN-G-009の5社内予測（FY2020末建築繰越高比率×トラフ深さの順位相関）は他4社の繰越高系列が必要で未検定。K-XG-001は清水分のみ再検証",
+  "H-SHIMIZU-GR-01・H-SHIMIZU-GR-02（本タスク作成の改訂仮説）は未検証：FY2026〜FY2028の有報で別タスクが検証",
+  "H-GCN-G-012・H-XG-01・H-XG-05は予測期間未到来・該当事象なしで未検証（V記録なし）",
+  "H-XG-03の受け皿定義（M&A枠を含むか）の改訂はCROSS側の判断（K-KANEMATSU-GR-001）。本タスクは新版を作らず清水分の中間判定のみ",
+  "公取委の2018・2020年発表（S-SHIMIZU-G-011/012）はnot_retrievedのまま。命令日・課徴金額・清水の2019年営業停止の一次資料は未確認",
+  "2026年の株価下落（2025年末2,738.5円→2,221円）の要因と株式分割の有無は未確認",
+  "若手・中堅・ベテランの実務の一次記述、2007年以前の歴代社長、FY2024・FY2025の自己株式取得額は未取得"
+ ]
+}
