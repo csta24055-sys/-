@@ -264,3 +264,124 @@
 - 本報告は総合層の資料・報告を読んでいない。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 221 件、解決された資料 60 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-MEC-E2-002 | EDINETコードリスト（ダウンロード実行日2026年12月06日現在） | 金融庁（EDINET） | 2026-12-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip | full |  |
+| S-MEC-E2-003 | 国税庁 法人番号公表サイト 三菱地所株式会社の情報（法人番号2010001008774） | 国税庁 | 2026-12-07 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001008774 | full |  |
+| S-MEC-E-001 | 三菱地所株式会社 有価証券報告書 2025年度（自2025年4月1日 至2026年3月31日）EDINETコードE03856 | 三菱地所株式会社 | 2026 | https://www.mec.co.jp/ir/library/2026/4Q/yuho2025.pdf | full |  |
+| S-MEC-E-009 | 株式会社三菱地所設計 会社概要 | 株式会社三菱地所設計 | 2026 | https://www.mjd.co.jp/about/company/ | partial | S-MJD-G-001 |
+| S-MEC-E-004 | 三菱地所グループ 統合報告書2026（日本語・見開き版） | 三菱地所株式会社 | 2026 | https://www.mec.co.jp/assets/img/annual/integratedreport2026j_p.pdf | partial |  |
+| S-MEC-E-014 | 三菱地所 採用情報（グループ企業の採用情報を含む） | 三菱地所株式会社 | 2026 | https://www.mec.co.jp/saiyou/ | partial |  |
+| S-RED-E-010 | CO2排出量削減｜三菱地所レジデンス（サステナビリティ） | 三菱地所レジデンス株式会社 |  | https://www.mec-r.com/sustainability/environment/carbon-neutral.html | partial |  |
+| S-MEC-E-002 | 三菱地所株式会社 有価証券報告書 第96期（平成11年4月1日〜平成12年3月31日） | 三菱地所株式会社 | 2000 | https://www.mec.co.jp/ir/library/2000/4Q/mec96y_0.pdf | partial |  |
+| S-MEC-E-005 | 三菱地所 2025年度（2026年3月期）決算 IR Data Book | 三菱地所株式会社 | 2026 | https://www.mec.co.jp/ir/library/2026/4Q/databook_2025_4.pdf | partial |  |
+| S-MEC-ER-001 | J-STAGE 検索WebAPI（service=3）著者所属検索 affil=三菱地所株式会社／丸の内熱供給／三菱地所プロパティマネジメント／三菱地所設計（2026-12-06実行） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=%E4%B8%89%E8%8F%B1%E5%9C%B0%E6%89%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&count=100 | partial |  |
+| S-MEC-E2-004 | 三菱地所株式会社 有価証券報告書 第106期（平成21年度） | 三菱地所株式会社 | 2010-06-26 | https://www.mec.co.jp/ir/library/2010/4Q/mec106y_0.pdf | partial |  |
+| S-MEC-E2-005 | 三菱地所株式会社 有価証券報告書 第108期（平成23年度） | 三菱地所株式会社 | 2012 | https://www.mec.co.jp/ir/library/2012/4Q/mec108y_0.pdf | partial |  |
+| S-MEC-E2-006 | 三菱地所株式会社 有価証券報告書 第111期（平成26年度） | 三菱地所株式会社 | 2015 | https://www.mec.co.jp/ir/library/2015/4Q/mec111y_0.pdf | partial |  |
+| S-MEC-E2-007 | 三菱地所株式会社 有価証券報告書 第116期（2019年度） | 三菱地所株式会社 | 2020 | https://www.mec.co.jp/ir/library/2020/4Q/mec116y_0.pdf | partial |  |
+| S-MEC-E2-008 | 三菱地所株式会社 有価証券報告書 2024年度 | 三菱地所株式会社 | 2025 | https://www.mec.co.jp/ir/library/2025/4Q/yuho2024.pdf | partial |  |
+| S-RED-E-004 | 三菱地所株式会社 有価証券報告書 第113期（平成28年4月1日〜平成29年3月31日） | 三菱地所株式会社 | 2017-06 | https://www.mec.co.jp/ir/library/2017/4Q/mec113y_0.pdf | partial | S-RED-G-014 |
+| S-RED-E-003 | 三菱地所株式会社 有価証券報告書 第118期（2021年4月1日〜2022年3月31日） | 三菱地所株式会社 | 2022-06 | https://www.mec.co.jp/ir/library/2022/4Q/mec118y_0.pdf | partial | S-RED-G-018 |
+| S-MEC-E2-009 | 都市型地域冷暖房における供給の最適化 その2 冷水の変温度最適化制御の試行導入（空気調和・衛生工学会大会 2023, pp.37-40） | 空気調和・衛生工学会 | 2023-09 | https://www.jstage.jst.go.jp/article/shasetaikai/2023.02/0/2023.02_37/_pdf | full |  |
+| S-MEC-E2-021 | JP6415855B2 循環システム（Google Patents） | Google Patents（特許庁公報データ） | 2018-10-31 | https://patents.google.com/patent/JP6415855B2/ja | partial |  |
+| S-MEC-E2-022 | 「新マンションエアロテック」に関する特許を取得（三菱地所ホーム プレスリリース） | 三菱地所ホーム株式会社（PR TIMES） | 2021-10-05 | https://prtimes.jp/main/html/rd/p/000000107.000000724.html | full |  |
+| S-MEC-ER-005 | 躯体蓄熱併用型輻射空調システムを導入した次世代テナントオフィスビル（第6報）潜熱処理に対応した高効率外調機システムの概要と運転実績（空気調和・衛生工学会大会 2014） | 空気調和・衛生工学会 | 2014 | https://www.jstage.jst.go.jp/article/shasetaikai/2014.8/0/2014.8_189/_article/-char/ja/ | partial |  |
+| S-MEC-ER-004 | 大手町ビル外装改修における窓熱性能の向上検証（空気調和・衛生工学会大会 2020） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.5/0/2020.5_121/_article/-char/ja/ | full |  |
+| S-MEC-ER-003 | UX向上に特化したAI世代クラウドBEMS（第4報）クラウドBEMSの複数ビルへの展開と活用状況（空気調和・衛生工学会大会 2021） | 空気調和・衛生工学会 | 2021 | https://www.jstage.jst.go.jp/article/shasetaikai/2021.9/0/2021.9_65/_article/-char/ja/ | full |  |
+| S-MEC-ER-002 | UX向上に特化したAI世代クラウドBEMS（第3報）某ビルにおけるクラウドBEMS活用業務の構築と効果（空気調和・衛生工学会大会 2020, I-10, pp.37-40） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.9/0/2020.9_37/_article/-char/ja/ | full |  |
+| S-MEC-ER-007 | C-29 加湿冷却を積極的に利用した『外気系・循環気系の相互補完型』二重ダクト空調システムの検討（空気調和・衛生工学会大会 1997） | 空気調和・衛生工学会 | 1997 | https://www.jstage.jst.go.jp/article/shasetaikai/1997.2/0/1997.2_605/_article/-char/ja/ | partial |  |
+| S-MEC-ER-006 | 空気清浄器の知覚空気汚染物質除去効率に関する研究（空気調和・衛生工学会論文集 19巻54号） | 空気調和・衛生工学会 | 1994 | https://www.jstage.jst.go.jp/article/shase/19/54/19_KJ00006791713/_article/-char/ja/ | partial |  |
+| S-MEC-ER-008 | B-55 丸ノ内ビルヂングの室内熱光環境実測（空気調和・衛生工学会大会 1992） | 空気調和・衛生工学会 | 1992 | https://www.jstage.jst.go.jp/article/shasetaikai/1992/0/1992_489/_article/-char/ja/ | partial |  |
+| S-MEC-ER-009 | 躯体蓄熱併用型輻射空調システムを導入した次世代テナントオフィスビル（第2報）計測計画および実測計画について（空気調和・衛生工学会大会 2013） | 空気調和・衛生工学会 | 2013 | https://www.jstage.jst.go.jp/article/shasetaikai/2013.6/0/2013.6_57/_article/-char/ja/ | partial |  |
+| S-MEC-ER-010 | D-11 大深度温度成層型蓄熱槽を有する空調システムの性能評価に関する研究（その2）システムの年間性能評価（空気調和・衛生工学会大会 1996） | 空気調和・衛生工学会 | 1996 | https://www.jstage.jst.go.jp/article/shasetaikai/1996.1/0/1996.1_261/_article/-char/ja/ | partial |  |
+| S-MEC-ER-011 | C-36 オフィスにおける簡易型窓システムの性能評価（空気調和・衛生工学会大会 1997） | 空気調和・衛生工学会 | 1997 | https://www.jstage.jst.go.jp/article/shasetaikai/1997.2/0/1997.2_633/_article/-char/ja/ | partial |  |
+| S-MEC-E2-030 | 三菱地所 サステナビリティ E：環境データ（ESGデータ）HTML表の再読（FY2019〜FY2025 全表） | 三菱地所株式会社 | 2026 | https://mec.disclosure.site/j/sustainability/activities/esg-data/environment/ | full | S-MEC-E-006 |
+| S-MEC-E2-017 | 国内最大規模となるカーボンニュートラル都市ガス導入（丸の内熱供給・東京ガス 共同リリースPDF） | 丸の内熱供給株式会社／東京ガス株式会社 | 2021-10-18 | https://www.marunetu.co.jp/pdf/20211018.pdf | full |  |
+| S-RED-E-005 | 三菱地所グループ 統合報告書2022 | 三菱地所株式会社 | 2022 | https://www.mec.co.jp/assets/img/annual/integratedreport2022.pdf | partial |  |
+| S-MEC-E2-012 | E-1 空調冷熱源システムの運転実態と最適化改善手法に関する研究（第1報）（空気調和・衛生工学会大会 2003） | 空気調和・衛生工学会 | 2003-08-20 | https://www.jstage.jst.go.jp/article/shasetaikai/2003.1/0/2003.1_273/_pdf | partial |  |
+| S-MEC-E2-013 | H-47 躯体蓄熱併用型輻射空調システムを導入した「低炭素型改修オフィス」（空気調和・衛生工学会大会 2012） | 空気調和・衛生工学会 | 2012-08-20 | https://www.jstage.jst.go.jp/article/shasetaikai/2012.2/0/2012.2_1923/_pdf | partial |  |
+| S-MEC-E2-014 | 国際基準に基づいた空調衛生設備のエンボディドカーボンの実態分析（日本建築学会環境系論文集 90(838), 657-665） | 日本建築学会 | 2025-12-01 | https://www.jstage.jst.go.jp/article/aije/90/838/90_657/_pdf | full |  |
+| S-MEC-E2-001 | 三菱地所株式会社 組織図（2026年9月1日現在）PDF | 三菱地所株式会社 | 2026-09-01 | https://www.mec.co.jp/assets/img/organization/jp_org.pdf | full |  |
+| S-MEC-E-007 | 株式会社三菱地所設計 ソリューション 都市エネルギー（DHC） | 株式会社三菱地所設計 | 2026 | https://www.mjd.co.jp/solutions/dhc/ | partial | S-MJD-E-015 |
+| S-MEC-E-003 | 三菱地所株式会社 有価証券報告書 平成16年度（平成16年4月1日〜平成17年3月31日） | 三菱地所株式会社 | 2005-06-24 | https://www.mec.co.jp/ir/library/2005/4Q/mec101y_0.pdf | partial |  |
+| S-MEC-E2-011 | 都市型地域冷暖房の省エネルギー手法に関する研究 未利用エネルギー（中水熱）利用システム導入実績（空気調和・衛生工学会大会 2018） | 空気調和・衛生工学会 | 2018 | https://www.jstage.jst.go.jp/article/shasetaikai/2018.2/0/2018.2_97/_pdf | full |  |
+| S-MEC-E2-015 | 「エネルギーまちづくりアクション2050」を策定（三菱地所・丸の内熱供給 ニュースリリース） | 三菱地所株式会社／丸の内熱供給株式会社 | 2021-03-25 | https://www.mec.co.jp/news/archives/mec210325_energy_strategy.pdf | full |  |
+| S-MEC-E2-016 | 丸の内エリアを中心に19棟の全電力を再生可能エネルギー由来に（三菱地所ニュースリリース） | 三菱地所株式会社 | 2021-01-21 | https://www.mec.co.jp/news/archives/mec210121_renewable_electricity.pdf | full |  |
+| S-RED-E-011 | 「常盤橋タワーサブプラント」竣工 ＜大手町地区初となる地上階プラント＞（丸の内熱供給リリース、三菱地所xTECH掲載） | 丸の内熱供給株式会社（三菱地所運営メディア掲載） | 2021-07-21 | https://xtech.mec.co.jp/news/5579 | full |  |
+| S-MEC-E2-018 | 国内最大規模となるカーボンニュートラル都市ガス導入（東京ガス ニュース） | 東京ガス株式会社 | 2021-10-18 | https://www.tokyo-gas.co.jp/news/press/20211018-01.html | partial |  |
+| S-RED-E-002 | 三菱地所 2022年3月期 決算補足資料（主な財務データ5年推移を含む） | 三菱地所株式会社 |  | https://www.mec.co.jp/ir/library/2022/4Q/fact_2022_4.pdf | partial |  |
+| S-RED-E-001 | 三菱地所 2023年度（2024年3月期）決算 IR Data Book（決算補足データ） | 三菱地所株式会社 |  | https://www.mec.co.jp/ir/library/2024/4Q/databook_2023_4.pdf | partial |  |
+| S-CORE-011 | Yahoo Finance chart API 月次株価 8802.T (Mitsubishi Estate Co., Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/8802.T?range=max&interval=1mo&events=div,split | full |  |
+| S-MEC-E-012 | 三菱地所株式会社 技術者採用 ビル営業部WPS室／電気設備、機械設備（空調設備・衛生設備）関連技術担当 | 三菱地所株式会社（HRMOS掲載） | 2026 | https://hrmos.co/pages/mec/jobs/0000135 | full |  |
+| S-MEC-E-006 | 三菱地所 サステナビリティ E：環境データ（ESGデータ） | 三菱地所株式会社 | 2026 | https://mec.disclosure.site/j/sustainability/activities/esg-data/environment/ | partial |  |
+| S-MEC-E-010 | 設備設計者が語る。環境・設備のアイデアノート Vol.27 ホールライフカーボン時代の既存建物の価値再生とBCP強化（三菱地所設計） | 株式会社三菱地所設計 | 2026-04-28 | https://www.mjd.co.jp/insights/80506/ | full | S-MJD-E-009 |
+| S-MEC-E2-026 | ZEBを目指した中規模事務所ビルの計画と検証（第19報）（空気調和・衛生工学会大会 2021） | 空気調和・衛生工学会 | 2021 | https://www.jstage.jst.go.jp/article/shasetaikai/2021.10/0/2021.10_237/_article/-char/ja/ | metadata_only |  |
+| S-MEC-E2-027 | 健康配慮空調を導入した本社ビル設備計画（第1報）建物概要と設備計画（空気調和・衛生工学会大会 2023） | 空気調和・衛生工学会 | 2023 | https://www.jstage.jst.go.jp/article/shasetaikai/2023.08/0/2023.08_125/_article/-char/ja/ | metadata_only |  |
+| S-MEC-E2-010 | 都市型地域冷暖房における供給の最適化 その3 冷水温度最適化制御とフリークーリングの効果的な活用に向けた試行（空気調和・衛生工学会大会 2024） | 空気調和・衛生工学会 | 2024 | https://www.jstage.jst.go.jp/article/shasetaikai/2024.02/0/2024.02_133/_pdf | full |  |
+| S-MEC-E2-019 | Gビズインフォ 法人活動情報（特許情報）分類ごとの件数（法人番号2010001008774） | 経済産業省 Gビズインフォ | 2026-12-06 | https://info.gbiz.go.jp/hojin/patent?Category=1&hojinBango=2010001008774 | full |  |
+| S-MEC-E2-024 | 地域冷暖房の負荷実態に基づく省エネルギー手法に関する研究 その1（空気調和・衛生工学会大会 2016） | 空気調和・衛生工学会 | 2016 | https://www.jstage.jst.go.jp/article/shasetaikai/2016.2/0/2016.2_81/_article/-char/ja/ | metadata_only |  |
+| S-MEC-E2-023 | コジェネレーション過給機のインタークーラ排熱を有効活用する熱回収システムの開発と運転実績（空気調和・衛生工学会大会 2017） | 空気調和・衛生工学会 | 2017 | https://www.jstage.jst.go.jp/article/shasetaikai/2017.2/0/2017.2_105/_article/-char/ja/ | metadata_only |  |
+| S-MEC-E2-025 | 都市型地域冷暖房の省エネルギー手法に関する研究 その3 AI技術を活用した最適設定自動化手法の評価（空気調和・衛生工学会大会 2020） | 空気調和・衛生工学会 | 2020 | https://www.jstage.jst.go.jp/article/shasetaikai/2020.2/0/2020.2_77/_article/-char/ja/ | metadata_only |  |
+| S-MEC-E2-028 | 地域冷暖房の洞道における配管からの熱損失低減に関する研究（その3）（空気調和・衛生工学会大会 2024） | 空気調和・衛生工学会 | 2024 | https://www.jstage.jst.go.jp/article/shasetaikai/2024.02/0/2024.02_97/_article/-char/ja/ | metadata_only |  |
+| S-MEC-E-013 | 三菱地所株式会社 技術者採用 建築関連技術担当 | 三菱地所株式会社（HRMOS掲載） | 2026 | https://hrmos.co/pages/mec/jobs/0000223 | full |  |
+| S-XE-001 | J-STAGE WebAPI 論文検索（service=3）所属・全文語による件数照会（2015〜2025年発行） | 科学技術振興機構（J-STAGE） | 2026-12-06 | https://api.jstage.jst.go.jp/searchapi/do?service=3 | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-MEC-ER-011 | validations | inconclusive | 三菱地所のカテゴリー11は売却面積×前年度の自社Scope1+2原単位×50年で、FY2019→FY2025の約79%減は主に原単位の半減（0.063→0.031t/m2、主因は再エネ調達）による。販売物件のZEH-M性能は算定値に直接入ら… |
+| V-MEC-ER-010 | validations | mixed | 大手町ビル（1958年竣工、延床111,272m2）は再開発ではなくリノベーションで『100年ビル』を目指すと本体筆頭の論文に明記され、v1反証条件の後半（大丸有での改修優先の決定）は字義上満たされる。しかし理由は既存ストック活用・オフィス… |
+| V-MEC-ER-007 | validations | mixed | 熱源設備の性能指標（COP、変温度制御・フリークーリングの電力量）は運転主体の丸の内熱供給を含む論文に現れ、地域冷暖房の収益は運転子会社に計上される（FY2009〜FY2019で7,828〜9,386百万円、本体は『冷温熱の購入』の需要家）… |
+| V-RED-E-017 | validations | mixed | 三菱地所本体は設備・技術を冠した部署が組織図に無く空調特許も0件だが、ビル営業部WPS室で電気・機械設備のテナント入居工事の設計監理・CMを担う技術者を経験者採用しており、設備の発注者側技術判断（B工事の設計監理、見積査定、A工事との調整）… |
+| H-MEC-E-01 | hypotheses | candidate | MECでは設備・環境技術の実質的な設計・運転・更新知識が法人境界で子会社（三菱地所設計、プロパティマネジメント、丸の内熱供給）に分散して蓄積され、親会社本体は発注者・調整者・資本配分者として振る舞う。 |
+| H-RED-E-01 | hypotheses | registered | 三菱地所グループでは、設備・熱の技術成果（空調特許・設備技術論文・DHC運転最適化）は子会社（三菱地所設計・丸の内熱供給）名義に蓄積し、本体は技術開発・設計を持たずに、面的エネルギー戦略（スマートエネルギーデザイン部）、電力・熱の調達契約、… |
+| H-MEC-ER-02 | hypotheses | registered | 三菱地所グループでは、熱源・空調システムの設計と熱源運転の技術成果（空調特許・設計論文・DHC運転最適化）は三菱地所設計・丸の内熱供給名義に集中し、本体は研究開発費を計上せず空調特許も持たない。ただし本体は資本保有・発注者として、(a)面的… |
+| V-RED-E-001 | validations | mixed | 予測1（R&D「該当なし」継続）はFY2016・FY2021でも成立（既存7時点と合わせFY1999〜FY2025の9時点）。特許：本体17件中F24/F25は0件、三菱地所設計50件中24件で、技術成果の子会社所在は支持。ただし本体には2… |
+| V-RED-E-015 | validations | mixed | 東武鉄道有報の研究開発は運輸のみ（不動産は該当なし）、東武不動産の特許0件。設備管理は東武ビルマネジメント、熱供給は東武エネルギーマネジメント等の別法人で、SHASE技術賞の検証・評価者として現れるのも東武エネルギーマネジメント。技術記録が… |
+| V-MEC-ER-002 | validations | mixed | 核（設計・熱源運転の技術知識は子会社に蓄積）は支持：丸の内熱供給49件・三菱地所設計551件に対し、本体の空調・熱主題は1992〜2021年に10件、分社後は5件。ただし本体は戦略部署（K-RED-E-006）に加え、グループ横断チームで次… |
+| V-MEC-ER-005 | validations | mixed | 予測3は不成立：本体所属者が筆頭の空調・熱の実測・運用論文が2014年（輻射空調ビルの外調機運転実績）、2020年（大手町ビル窓の熱貫流率実測1.63W/m2K）、2021年（クラウドBEMSの20ビル展開と使用量変化）にあり、BENIはエ… |
+| H-MEC-E-02 | hypotheses | candidate | MECの運用起因GHG（Scope1+2）の大幅低下は主として再エネ電力調達（比率1.1%→100%）で説明され、熱供給・ガス・Scope3資本財/販売物件使用が残余となるため、2030年以降の追加削減は建物設備性能・躯体炭素・熱源の脱炭素… |
+| H-RED-E-02 | hypotheses | registered | 三菱地所の運用起因GHG（Scope1+2）の減少は電力の再エネ調達でほぼ全量説明され（同一境界FY2021〜FY2025で電力消費は増加）、再エネ100%後の残余は購入熱ではなく連結熱供給子会社（丸の内熱供給）の都市ガス燃焼（Scope1… |
+| V-RED-E-002 | validations | mixed | 核心は支持：同一境界で電力使用量は+9.7%、電力由来Scope2の減少163,005tは全量が調達・係数要因で、効率改善が過半という反証条件は不成立。ただし(1)FY2019〜FY2020の電力系列はテナント込みで境界が不連続（FY201… |
+| V-MEC-ER-001 | validations | mixed | K-RED-E-004は再確認された：同年水準r=−0.41、1年遅れ水準r=−0.73、2年遅れ水準r=−0.55で正の水準連動はどの遅れでも無い。同年の対数変化はr=+0.66だが6回中同符号3回でFY2023の同時増加（設備投資+57… |
+| H-MEC-E-03 | hypotheses | candidate | MECグループにおいてホールライフカーボンは投資判断の定量制約ではなく、再開発（丸の内の長期更新）と資産価値・認証対応を優先する枠組みの中の補助指標として扱われ、既存ストック活用は海外・個別案件で選択的に行われる。 |
+| H-MEC-ER-01 | hypotheses | registered | 三菱地所グループでは、WLC（エンボディード含む）は物件別の定量的な投資制約として開示されず、既存ストック活用の決定（大手町ビルの再開発ではなくリノベーションによる「100年ビル」、ロンドン改修の既存躯体約75%再利用）は資産価値・商品の多… |
+| V-RED-E-003 | validations | inconclusive | 反証条件（物件別WLC目標の投資要件化、丸の内で改修を新築より優先）を示す資料は読了範囲に無く、FY2026設備投資予想733,000百万円とTOKYO TORCH等の新築継続は仮説と整合。一方、カテゴリー2が設備投資と逆行して減っている（… |
+| H-MEC-E-04 | hypotheses | candidate | 丸の内の地域冷暖房は、MEC本体・子会社（丸の内熱供給）・設計子会社（三菱地所設計）が計画-設計-運転-更新の連鎖を内部化する仕組みで、持分の上昇（56.8%→65.6%）は熱源を面的な資産・排出管理の対象に組み込む方向を示す。 |
+| V-RED-E-004 | validations | supports | 予測1（持分維持・上昇）：FY2021も65.6%、売却なし。予測2（新築でもDHC接続）：TOKYO TORCH常盤橋タワー（2021年竣工）に丸の内熱供給がビル内サブプラントを新設し接続。予測3（熱由来排出が残余として課題化）：統合報告… |
+| V-RED-E-016 | validations | mixed | 東武グループでも熱供給（東武エネルギーマネジメント：スカイツリー地区、延床182,563m2、蓄熱槽約7,000m3）は親会社100%子会社が所有・運営し、グループ施設が需要家となる内部化が見られる。ただし東武不動産と熱供給会社の関係を示す… |
+| H-RED-E-11 | hypotheses | registered | 三菱地所グループの地域冷暖房は、計画・設計（三菱地所設計）—所有・運転（丸の内熱供給、連結65.6%）—需要家（三菱地所本体）の連鎖がグループ内で閉じ、新築超高層（常盤橋タワー）でもビル内に熱供給会社のサブプラントを置く形で接続が選択される… |
+| V-MEC-ER-006 | validations | inconclusive | 反証条件は不成立：FY2025も丸の内熱供給65.6%（池袋地域冷暖房68.0%）。統合報告書2026に熱源の電化・燃料転換の記述は無く、CRREMケース2の残余（地域冷暖房・ガス）の記述が維持されている。丸の内熱供給は2016〜2025年… |
+| H-RED-E-07 | hypotheses | registered | 販売・回転型の不動産事業で売主が環境性能（ZEH・BELS等）に投資し開示するかは、保有期間（運用便益の帰属）だけでは決まらず、売主グループが販売物件の使用段階排出（Scope3カテゴリー11等）を数値目標の対象として算定しているかで分岐す… |
+| V-TOBU_REAL_ESTATE-ER-005 | validations | supports | 条件は継続：統合報告書2026のGHGはScope1+2のみが対象、目標はCO2 30%削減（2022年度比）でScope3カテゴリーの語は無い（C-TOBU_REAL_ESTATE-ER-009）。結果も予測どおり：第三弾リリースにZEH… |
+| H-RED-E-09 | hypotheses | registered | 不動産・設計クラスタでは、設備・熱の技術成果（空調特許・設備技術論文・DHC運転データ）は資本を保有するデベロッパー本体ではなく、設計子会社・熱供給子会社など専門子会社の名義に現れ、本体の技術職務は発注・調整・テナント工事・資産技術支援に寄… |
+| H-TOBU_REAL_ESTATE-ER-01 | hypotheses | registered | 不動産クラスタで設備・熱の技術成果（空調論文・特許・熱源運転データ）が法人本体の名義に現れるかは、その本体が中央熱源・地域冷暖房等の設計または運転の技術判断を担うかで決まる。資本保有・発注・PM型の本体（東武不動産、三菱地所本体）では成果は… |
+| V-XE-021 | validations | mixed | 三井不動産11・東急不動産5・住友不動産0と本体は少なく、三菱地所本体も三菱地所設計を除くと最大5件で予測と整合。ただし森ビルは本体所属の空調論文65件（蓄熱46件）で、自社に設計・運転機能を持つデベロッパーでは本体に技術成果が現れる。反証… |
+| V-TOBU_REAL_ESTATE-ER-003 | validations | mixed | 予測2は支持：東武エネルギーマネジメント14件・錦糸町熱供給2件、東武不動産・東武ビルマネジメント・西池袋熱供給0件（C-TOBU_REAL_ESTATE-ER-004）。ただしK-XE-004（森ビル本体65件）により「デベロッパー本体で… |
+| V-MEC-ER-003 | validations | mixed | 三菱地所本体の空調関連は2015〜2025年に3件（2020年2件・2021年）で、森ビル65件と比べ一桁少なく、丸の内熱供給は同期間29件。本体が設計・運転を内製しない資本保有型であることと整合し、K-XE-004が示す『本体の役割』によ… |
+| V-MEC-ER-008 | validations | supports | 支持：資本保有・発注型の三菱地所本体の空調・熱主題は任意の3年窓で最大3件（2019〜2021年）で反証条件の5件に届かず、運転主体の丸の内熱供給は2016〜2025年に29件、管理受託会社の三菱地所プロパティマネジメントは全3件（空調・エ… |
+| H-RED-E-10 | hypotheses | registered | 親会社グループが電力の再エネ調達を開始すると、グループScope2はエネルギー消費量の変化と無関係に急減し、運用排出の残余はScope1（熱供給・ガス燃焼）へ移る。東武グループでは2026年4月の東武線使用電力の再エネ置換と東武のでんきのC… |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
+| V-TOBU_REAL_ESTATE-ER-006 | validations | supports | 予測1は東武グループで支持：資本保有・発注型の東武不動産0件、東武鉄道の空調0件（RUN-XE-02）に対し、熱供給子会社（運転者）計16件。予測3も支持：東武不動産は2020年以降開発を新設し第三弾まで進めたが、設計・施工は外部で本体所属… |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
+| V-MEC-ER-009 | validations | mixed | 5%超の変化5回のうち4回（FY2021境界変更＋再エネ、FY2022再エネ、FY2023延床面積−13.2%＋ガス係数低下、FY2025再エネ61.9→100%）は同年度の資産・定義・調達属性で説明でき、予測1は成立。反証条件の定量開示は… |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工… |
+| H-TOBU_REAL_ESTATE-E-02 | hypotheses | candidate | 短期投資回転型（取得→改装/開発→外部投資家へ売却）では運用段階のエネルギー便益・設備更新負担が買い手に帰属するため、環境性能への投資と開示は売却価格・流動性に反映される範囲に限定される。 |
+| V-RED-E-014 | validations | contradicts | 三菱地所レジデンスは2025年以降の全分譲販売・賃貸募集物件でZEH-M Oriented（またはZEH Oriented）を標準とし、入居後CO2の見える化を施策に掲げる。三菱地所のScope3カテゴリー11は売却床面積×前年度m2当たり… |
+| V-MEC-ER-004 | validations | contradicts | 三菱地所レジデンスは2025年以降の全分譲・賃貸募集物件でZEH-M Orientedを標準とし（C-RED-E-017）、回転型でも環境仕様が標準化されているため、原機構は三菱地所では不成立（contradicts）。ただし三菱地所のカテ… |
+| K-RED-E-004 | counterexamples | revalidated | Scope3カテゴリー2は連結設備投資と水準で負相関（r=−0.41）、カテゴリー2/設備投資は3.42→1.43t/百万円と58%低下し、設備投資最大のFY2025に最小。予測3「カテゴリー2は建設投資に連動」に反する。 |
+| K-RED-E-006 | counterexamples | revalidated | 三菱地所本体は2021年4月にスマートエネルギーデザイン部を設置し、エネルギーまちづくりアクション2050の推進組織としている。本体が「発注者・調整者・資本配分者」にとどまるという記述に対し、本体内のエネルギー戦略部署という競合仮説側の事実… |
+| K-MEC-ER-002 | counterexamples | revalidated | 本体所属者が筆頭の空調・熱の実測・運用論文（2014年輻射空調外調機の運転実績、2020年大手町ビル窓熱性能の実測、2021年クラウドBEMSの20ビル展開）があり、予測3『設計値・実測値を含む技術論文の著者所属に本体は現れない』に反する。 |
+| K-XE-004 | counterexamples | revalidated | 森ビル所属の空調論文65件（蓄熱46件）。設計・運転を内製するデベロッパーでは本体に技術成果が現れ、「デベロッパー本体ではなく専門子会社」という一般化の境界条件（本体の役割）を示す。特許での再検定が必要。 |
+| K-RED-E-003 | counterexamples | revalidated | 三菱地所レジデンスは販売・賃貸という運用便益が買い手・入居者に帰属する事業で、2025年以降の全物件にZEH-M Orientedを標準採用。「回転型では環境投資は価格反映範囲に限定」の機構に対する同クラスタ内の反例。 |
+| K-MEC-ER-003 | counterexamples | revalidated | 建物側の性能指標（窓の熱貫流率実測、改修後BEI）は熱源の運転主体ではない建物所有者（三菱地所本体）と設計者（三菱地所設計）が公表しており、予測3『運転責任を持つ法人の開示にのみ性能指標が現れる』は熱源設備の指標（COP等）に限定しない限り… |
+| K-MEC-ER-001 | counterexamples | revalidated | 三菱地所のFY2020のScope1+2 −13.3%は、テナント込み境界の電力使用量−17.5%がScope2 −17.3%とほぼ同率で動いたもので、再エネ比率は+2ポイント、総延床面積は+2.8%であり、分解式『資産イベント＋定義変更＋… |
+
+<!-- AUTO-SOURCES-END -->
