@@ -1,0 +1,19 @@
+# 修正記録（最終監査）｜ALL｜general
+
+- 修正タスク：ALL-general-W7FIX3（opus/high）、2026-12-06。対象：reports/general/25_ALL.md（第2修正版）。根拠：層の最終監査 FINAL-general-W7（audit/reviews/final_general.md）の指摘 AUD-FIN-GEN-02（major）・AUD-FIN-GEN-03・AUD-FIN-GEN-04（minor）と、再検証 AUDIT-general-RS-W7 の残りの指摘 AUD-GEN-ALL-RS-01（minor）。
+- 本タスクは報告書の作成・監査・再確認・後継版確認・反例の再検証のいずれにも関わっていない。新規の資料・指標・検証記録は登録していない（reviews.jsonl の追加は不要）。原典は再取得していない（数値は正本台帳と正本のモデルランから取った）。
+- 追加記録：C-ALL-GF3-001（corrects C-ALL-GF-001）、RUN-ALL-GF3-01（RUN-ALL-GF-02の再実行）。RUN-ALL-GF2-03 の README を、そのランの実際の入力・出力に合わせて書き直した版で置き換える。
+
+| issue id | severity | what was wrong | what was changed (section) | evidence IDs | status |
+|---|---|---|---|---|---|
+| AUD-FIN-GEN-02 | major | RUN-ALL-GF-02 の入力に住友商事FY2005・FY2006の総資産がなく（抽出の同義語に total_assets_usgaap がなかった）、FY2005→FY2006局面の分母欄を「なし」と表示した（欠測のゼロ扱い）。分母膨張の局面を6件・回復2件と数えた | RUN-ALL-GF3-01 で再実行（同義語に total_assets_usgaap を追加、FY2005の総資産を C-SUMITOMO_CORP-GR-003 から入力）。出力の差はこの局面だけで、FY2006 +25.6%、分母膨張7件・回復3件（伊藤忠FY2017・鹿島FY2023・住友商事FY2005）。歴史的全期間と最新年度（低下局面の表の住友商事行、【考察】分母の膨張の扱い）、共通構造3（観測事実の引用、経路の分母の縮小）、統合モデル・限界・感度（【限界】自己資本比率の低下の経路）、横断仮説・検証・反例（訂正記録の表に C-ALL-GF-001→C-ALL-GF3-001）、結論3（引用の併記）、研究範囲と方法・出典（第3修正版の記録）。比0.55〜1.95、回復7件、帰無の71〜93%、未回復6件、結論1〜6の向きは不変 | RUN-ALL-GF3-01、C-ALL-GF3-001、C-SUMITOMO_CORP-GR-003、M-SUMITOMO_CORP-GR-035、M-SUMITOMO_CORP-G2-021、S-SUMITOMO_CORP-G2-002 | fixed |
+| AUD-FIN-GEN-03 | minor | (a) 03_CHUBU を「連結の値と読める記述のまま未訂正」、(b) 24_EXEO の結論に影響する対を「修正待ち」「残る」、(c) 第2修正版を「再確認を待つ」、(d) 反例の状態（再検証済み92・還元中11・解決2）を時点なしで記載し、いずれも現状と異なった | (a) 記録の訂正の反映：AUD-GEN-CHUBU-01 resolved、03_CHUBU は提出会社61.1%・連結23.2%に訂正済み。(b) 後継仮説への置換の節と限界6：AUD-GEN-EXEO-S-01 は EXEO-general-W7FIX2 の修正と AUDIT-general-RS-W7 の確認で resolved（2026-12-06時点）。(c) 独立監査：第2修正版は AUDIT-general-RS-W7 が再確認済み（pass_with_minor）、最終監査と第3修正版の行を追加。(d) 研究範囲と方法：台帳の規模の件数は旧版作成時の概数と明記し、反例の状態を2026-12-06時点の台帳（総合105件すべて revalidated、最後の2件 K-SANKI-GR-002・K-TAKENAKA-GR-001 は V-KRV3-G-001 mixed・V-KRV3-G-002 contradicts）に改めた。冒頭の状態行も更新 | shared/counterexamples.jsonl（python で集計：総合105件 revalidated）、V-KRV3-G-001、V-KRV3-G-002、shared/models/general_successor_check.md、audit/issues.csv（AUD-GEN-CHUBU-01・AUD-GEN-EXEO-S-01 resolved） | fixed |
+| AUD-FIN-GEN-04 | minor | 統合は H-ALL-G-05 と採算式で専門工事の約2年の反発（k=2）を維持し、H-XG-01 の検証を「支持1、mixed 3、判定不能3」とだけ集計して、EXEO の都市インフラで k=2 の反発がないとする独立再検証 V-KRV-G-008（contradicts）を本文で扱っていなかった | 横断仮説・検証・反例（既存の横断仮説の状況：H-XG-01 の検証9件＝支持1・mixed 4・判定不能3・contradicts 1 に V-ALL-G-011 と V-KRV-G-008 を加えて集計。後継仮説への置換の H-XG-01→H-ALL-G-05 に V-KRV-G-008 の例外を追記）、統合モデル・限界・感度（採算式の r·ΔP(t−τ) に注記、【限界】共通モデルが適用されない企業・領域に「専門工事の反発（k=2）の例外」を追加）。H-ALL-G-05 は未検証のまま | V-KRV-G-008、C-KRV-G-011、V-ALL-G-011、H-XG-01、H-ALL-G-05 | fixed |
+| AUD-GEN-ALL-RS-01 | minor | 結論5・6が訂正前の記録 C-ALL-GF-007・C-ALL-GF-008 を引用し、【限界】小標本が旧ラン RUN-ALL-GF-01 を引用していた。RUN-ALL-GF2-03 README の入力行（抽出時点432件、訂正記録5件）と主結果行（最大約0.13）が実際の入力・出力と異なった | 結論5：クラスタ内+0.20（p=0.39、RUN-ALL-GF2-01 linkage.csv で確認）に RUN-ALL-GF2-01 と「C-ALL-GF-007はC-ALL-GF2-003で訂正」を併記。結論6：C-ALL-GF2-002〈C-ALL-GF-008の訂正〉、最大約0.10。【限界】小標本：RUN-ALL-GF2-01（n=12〜21の66対を linkage.csv で確認）。RUN-ALL-GF2-03 README：入力行を validations.csv 442件＝原記録431件＋訂正記録11件、verdict_corrections.csv 訂正の対10件（自動抽出）に、主結果行を431件中417件・最大0.10（正本のままで0.075）に改め、旧値「最大約0.13」は元のランの記述と明記 | RUN-ALL-GF2-01、RUN-ALL-GF2-03、C-ALL-GF2-002、C-ALL-GF2-003 | fixed |
+
+## 付記
+- RUN-ALL-GF3-01 の入力スナップショットは2026-12-06の正本台帳から extract.py で再生成した（1,944行。RUN-ALL-GF-02 の1,943行に M-SUMITOMO_CORP-GR-035 が加わった）。出力を RUN-ALL-GF-02 と diff し、差が住友商事FY2005局面の3行（局面の行、回復事例の分母膨張の注記、分母膨張の局面の一覧）だけであることを確認した。
+- 住友商事FY2005の総資産は正本台帳に指標がなく、事実の主張 C-SUMITOMO_CORP-GR-003 の億円単位の値（6兆7,119億円）を用いた。成長率+25.6%は台帳の記載と一致する。
+- 記録訂正の依頼（統括）：C-ALL-GF-001 → C-ALL-GF3-001 を shared/record_corrections.md / control/record_corrections.json に登録すること。
+- 冒頭の AUDIT-STATUS ブロックと SUCCESSOR-CHECK ブロックは変更していない（統括が再生成する）。AUTO-SOURCES ブロックは指示どおり削除した。
+- 再確認：本修正は修正者以外の担当による再確認が必要である。

@@ -1,0 +1,41 @@
+{
+ "task_id": "ALL-general-W7FIX3",
+ "namespace": "ALL-GF3",
+ "extra_namespaces": [],
+ "company_id": "ALL",
+ "layer": "general",
+ "role": "report_fixer",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/general/25_ALL.md",
+   "replace": true
+  },
+  {
+   "src": "files/fixlog.md",
+   "dest": "audit/findings/general_ALL_fixlog3.md",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-GF3-01",
+   "dest": "evidence/model_runs/RUN-ALL-GF3-01",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-GF2-03_README.md",
+   "dest": "evidence/model_runs/RUN-ALL-GF2-03/README.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "RECORD-CORRECTION REQUEST（shared/record_corrections.md / control/record_corrections.jsonへの登録を統括に依頼。原記録は追記専用で未変更）: C-ALL-GF-001 → C-ALL-GF3-001：住友商事FY2005→FY2006局面の総資産が入力になく分母膨張を『なし』とした。分母膨張の局面は7件・回復3件（AUD-FIN-GEN-02、ALL-general-W7FIX3）",
+  "RE-VERIFICATION REQUIRED: AUD-FIN-GEN-02〜04・AUD-GEN-ALL-RS-01の修正は修正者以外による再確認が必要。本稿の状態は『W7修正版（最終監査の指摘対応・再検証待ち）』。",
+  "NOTE: evidence/model_runs/RUN-ALL-GF2-03/README.md をドキュメントのみ置換（AUD-GEN-ALL-RS-01の指示。コード・入力・出力は不変）。",
+  "NOTE: 新規の資料・指標・検証記録の登録なし（reviews.jsonlの追加は不要）。原典の再取得なし。H-ALL-G-01〜06は検証していない。"
+ ]
+}

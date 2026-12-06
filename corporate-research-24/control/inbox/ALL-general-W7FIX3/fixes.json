@@ -1,0 +1,22 @@
+[
+ {
+  "issue_id": "AUD-FIN-GEN-02",
+  "status": "fixed",
+  "resolution": "RUN-ALL-GF3-01でRUN-ALL-GF-02を再実行（抽出にtotal_assets_usgaap＝M-SUMITOMO_CORP-GR-035を追加、FY2005総資産をC-SUMITOMO_CORP-GR-003から入力）。住友商事FY2005→FY2006局面はFY2006総資産+25.6%の分母膨張で、分母膨張の局面7件・回復3件（伊藤忠FY2017・鹿島FY2023・住友商事FY2005）。表・【考察】・共通構造3・限界・訂正表・結論3を修正。訂正記録C-ALL-GF3-001（corrects C-ALL-GF-001）。記録訂正の対：C-ALL-GF-001→C-ALL-GF3-001。結論1〜6の向きは不変。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-03",
+  "status": "fixed",
+  "resolution": "03_CHUBUの訂正済み（AUD-GEN-CHUBU-01 resolved）、AUD-GEN-EXEO-S-01 resolved（AUDIT-general-RS-W7 confirmed）、第2修正版の再確認済み（pass_with_minor）を反映し、反例の状態を2026-12-06時点の台帳（総合105件すべてrevalidated、K-SANKI-GR-002・K-TAKENAKA-GR-001はV-KRV3-G-001 mixed・V-KRV3-G-002 contradicts）に改めた。台帳の規模の他の件数は旧版作成時の概数と明記。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-04",
+  "status": "fixed",
+  "resolution": "H-XG-01の検証集計を9件（支持1・mixed 4・判定不能3・contradicts 1）とし、V-ALL-G-011とV-KRV-G-008を明記。H-XG-01→H-ALL-G-05の置換の説明、採算式の注記、【限界】に『専門工事の反発（k=2）の例外』（エクシオ都市インフラFY2021 8.47%→FY2025 6.63%、C-KRV-G-011）を追加。H-ALL-G-05は未検証のまま。"
+ },
+ {
+  "issue_id": "AUD-GEN-ALL-RS-01",
+  "status": "fixed",
+  "resolution": "結論5の引用をRUN-ALL-GF2-01とC-ALL-GF-007→C-ALL-GF2-003の併記に、結論6をC-ALL-GF2-002（最大約0.10）に、【限界】小標本をRUN-ALL-GF2-01に改めた。RUN-ALL-GF2-03 READMEの入力行（validations.csv 442件＝原記録431件＋訂正記録11件、訂正の対10件の自動抽出）と主結果行（最大0.10、旧値約0.13は元のランの記述）を書き直した版をoutputsで置き換える。"
+ }
+]
