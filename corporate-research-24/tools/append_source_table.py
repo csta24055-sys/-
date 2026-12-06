@@ -7,11 +7,19 @@ writers never hand-type URLs (prevents fabricated or mistyped locators).
 Usage: python3 tools/append_source_table.py reports/general/01_TEPCO.md [...] | --all
 """
 from pathlib import Path
-import sys
+import re, sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, KINDS, TEXT_ID_RE, read_jsonl, csvrows
 
 START, END = '<!-- AUTO-SOURCES-START -->', '<!-- AUTO-SOURCES-END -->'
+
+
+def clip(s, n):
+    """truncate without leaving a partial record ID at the cut (it would be read as an unresolved citation)"""
+    if len(s) <= n:
+        return s
+    cut = s[:n]
+    return re.sub(r'[SRCMHVXK]-[A-Z0-9_\-]*$', '', cut) + '…'
 
 
 def esc(s):
@@ -48,7 +56,7 @@ def build(text, led):
                 continue
             st = r.get('status') or r.get('verdict') or ''
             summ = r.get('statement') or r.get('result') or r.get('description') or r.get('notes') or ''
-            lines.append(f'| {i} | {k} | {esc(st)} | {esc(str(summ)[:120])} |')
+            lines.append(f'| {i} | {k} | {esc(st)} | {esc(clip(str(summ), 120))} |')
     if unresolved:
         lines += ['', f'**未解決ID（要修正）**: {", ".join(unresolved)}']
     lines += ['', END, '']
