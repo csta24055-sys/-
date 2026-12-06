@@ -1,0 +1,37 @@
+{
+ "task_id": "SANKI-general-W1",
+ "namespace": "SANKI-G",
+ "extra_namespaces": [],
+ "company_id": "SANKI",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "SANKI-general-history",
+  "SANKI-general-market",
+  "SANKI-general-finance",
+  "SANKI-general-leaders",
+  "SANKI-general-governance",
+  "SANKI-general-business",
+  "SANKI-general-young",
+  "SANKI-general-mid",
+  "SANKI-general-senior",
+  "SANKI-general-employment",
+  "SANKI-general-culture",
+  "SANKI-general-external",
+  "SANKI-general-technology",
+  "SANKI-general-supplement",
+  "SANKI-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "公正取引委員会 www.jftc.go.jp はAccess Deniedで本文取得不能（S-012は not_retrieved）",
+  "三機工業の公式サイト /company/history/ は404、統合報告書・決算説明資料・社史本文は未取得",
+  "FY2015（第92期）の三機工業有報はEDINET上のIDが特定できず、FY2014（第91期）・FY2019（第96期）で代替。20年前の有報は未取得",
+  "採用サイトの数値グラフは動的描画で未取得、口コミ・独立報道・学術論文・特許は未調査",
+  "FY2012（2013年3月期）赤字の原因、法人番号は未確認"
+ ]
+}

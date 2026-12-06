@@ -1,0 +1,87 @@
+{
+ "company_id": "SANKI",
+ "role": "proposal",
+ "legal_name": "三機工業株式会社",
+ "legal_name_en": "SANKI ENGINEERING CO., LTD.",
+ "corporate_number": null,
+ "securities_code": "1961",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場（2022-04〜）",
+  "旧：東証第一部（1950上場）、大証（1957〜2010）、名証（1961〜2010）"
+ ],
+ "established": "1949-08（旧三機工業の第二会社として設立、創立は1925年とされる）",
+ "headquarters": "東京都中央区明石町8-1",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行（信託口）",
+   "share": "10.84%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "明治安田生命保険",
+   "share": "9.90%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "三機共栄会",
+   "share": "6.02%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "大樹生命保険",
+   "share": "5.70%",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "旧三機工業株式会社",
+   "period": "1925（創立）〜1949-08解散",
+   "relation": "企業再建整備法に基づく第二会社として現法人が設立"
+  },
+  {
+   "name": "三井物産機械部",
+   "period": "1925",
+   "relation": "創立の母体とする二次解説あり（要一次確認）"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1925〜1949",
+   "entity": "旧三機工業株式会社",
+   "relation": "predecessor",
+   "scope_note": "1943年に東洋鋼材が合併し商号変更との二次情報あり（未確認）",
+   "source_ids": [
+    "S-SANKI-G-001",
+    "S-SANKI-G-007"
+   ]
+  },
+  {
+   "period": "1949-08〜現在",
+   "entity": "三機工業株式会社",
+   "relation": "self",
+   "scope_note": "連結子会社8社（2026年3月末）。2008年に東和興産を吸収合併、2010年に三機食品設備を吸収合併",
+   "source_ids": [
+    "S-SANKI-G-001"
+   ]
+  },
+  {
+   "period": "FY2010〜FY2025",
+   "entity": "三機工業株式会社連結",
+   "relation": "self",
+   "scope_note": "J-GAAP連結。セグメント：建築設備・機械システム・環境システム・不動産（その他）。2026-05-01に1:3株式分割",
+   "source_ids": [
+    "S-SANKI-G-001",
+    "S-SANKI-G-002",
+    "S-SANKI-G-003"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結と提出会社（単体）を区別。事業名称は旧『建設設備』から『建築設備』へ、『プラント設備』は機械・環境の総称として使用。三井系との境界：資本関係はなく（最大株主は信託・生保）、人的・歴史的接続のみ。搬送（機械システム）・水処理等（環境システム）は同一法人内の事業部で、別法人の境界ではない。法人番号は未確認。",
+ "source_ids": [
+  "S-SANKI-G-001",
+  "S-SANKI-G-002",
+  "S-SANKI-G-007"
+ ]
+}
