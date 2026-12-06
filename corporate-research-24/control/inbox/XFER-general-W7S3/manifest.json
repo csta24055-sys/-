@@ -1,0 +1,46 @@
+{
+ "task_id": "XFER-general-W7S3",
+ "namespace": "SUC3G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "auditor",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/JPOWER_successor.md",
+   "dest": "audit/findings/general_JPOWER_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/ITOCHU_successor.md",
+   "dest": "audit/findings/general_ITOCHU_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/KEPCO_successor.md",
+   "dest": "audit/findings/general_KEPCO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/KANEMATSU_successor.md",
+   "dest": "audit/findings/general_KANEMATSU_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/TAKENAKA_successor.md",
+   "dest": "audit/findings/general_TAKENAKA_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/TAISEI_successor.md",
+   "dest": "audit/findings/general_TAISEI_successor.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}

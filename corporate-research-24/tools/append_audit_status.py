@@ -43,7 +43,7 @@ def block(layer, cid):
     a_p = ROOT / f'audit/reviews/{rid}.md'
     if not a_p.is_file():
         return None
-    owners = {f'{cid}-{layer}-W5', f'{cid}-{layer}-W7FIX', f'ALL-{layer}-W7'} if cid != 'ALL' else {f'ALL-{layer}-W7'}
+    owners = {f'{cid}-{layer}-W5', f'{cid}-{layer}-W7FIX', f'{cid}-{layer}-W7FIX2'} if cid != 'ALL' else {f'ALL-{layer}-W7', f'ALL-{layer}-W7FIX'}
     iss = [r for r in csvrows('audit/issues.csv') if r['owner'] in owners and (cid == 'ALL' or not r['owner'].startswith('ALL-'))]
     cnt = collections.Counter((r['severity'], r['status']) for r in iss)
     sev = ['critical', 'major', 'minor']
