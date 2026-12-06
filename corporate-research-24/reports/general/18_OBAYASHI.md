@@ -415,7 +415,7 @@ c(t)↑ → [R：固定価格の手持ち工事B] → 引当金の計上（即�
 |---|---|---|---|---|---|---|
 | S-OBAYASHI-G2-009 | 法人番号公表サイト 株式会社大林組の情報 | 国税庁 |  | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010401088742 | full | S-OBAYASHI-E-024 |
 | S-OBAYASHI-G2-010 | 国土交通省ネガティブ情報等検索サイト 株式会社大林組（2026年7月24日処分） | 国土交通省 | 2026-07-24 | https://www.mlit.go.jp/nega-inf/cgi-bin/search.cgi?EID=search&jigyoubunya=kensetugyousya&no=1949 | full |  |
-| S-OBAYASHI-G-001 | 株式会社大林組 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（関東財務局提出） | 2026-06-24 | https://data.swcms.net/file/obayashi-ir/dam/jcr:f180e467-5834-4ba0-ab54-c456f6181cc6/S100YITC.pdf（大林組IR掲載、EDINET書類番号S100YITC） | partial |  |
+| S-OBAYASHI-G-001 | 株式会社大林組 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（関東財務局提出） | 2026-06-24 | https://data.swcms.net/file/obayashi-ir/dam/jcr:f180e467-5834-4ba0-ab54-c456f6181cc6/S100YITC.pdf（大林組IR掲載、EDINET書類番号S100YITC） | partial | S-OBAYASHI-E-001 |
 | S-OBAYASHI-G2-002 | 有価証券報告書 第112期（2015年4月1日〜2016年3月31日） | 株式会社大林組（EDINET提出） | 2016-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZDM.pdf | full | S-OBAYASHI-E-009 |
 | S-OBAYASHI-G2-001 | 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | full | S-OBAYASHI-E-001 |
 | S-OBAYASHI-G2-006 | 半期報告書 第123期中（2026年4月1日〜2026年9月30日） | 株式会社大林組（EDINET提出） | 2026-11-13 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZGCH.pdf | full | S-OBAYASHI-G-002 |
@@ -427,7 +427,7 @@ c(t)↑ → [R：固定価格の手持ち工事B] → 引当金の計上（即�
 | S-OBAYASHI-G2-011 | JR東海が発注する中央新幹線建設工事の受注調整に係る刑事告発に対する指名停止措置等について | 国土交通省 | 2018-03-29 | https://www.mlit.go.jp/common/001228567.pdf | full | S-SHIMIZU-E-004 |
 | S-OBAYASHI-G-005 | 大林組 アニュアルレポート2008（和文） | 株式会社大林組 | 2008 | https://ir.obayashi.co.jp/ja/ir/data/report/main/00/teaserItems3/0/linkList/0111/link/ar08_J.pdf | partial |  |
 | S-OBAYASHI-GF-001 | 大林組 アニュアルレポート2010（和文） | 株式会社大林組 | 2010 | https://ir.obayashi.co.jp/ja/ir/data/report/main/00/teaserItems3/0/linkList/015/link/ar10_J.pdf | partial |  |
-| S-OBAYASHI-G-003 | 株式会社大林組 有価証券報告書 第112期（平成27年4月1日〜平成28年3月31日） | 株式会社大林組（関東財務局提出） | 2016-06 | https://ir.obayashi.co.jp/ja/ir/data/fsa/main/08/teaserItems3/0/linkList/0/link/112_20160331.pdf | partial |  |
+| S-OBAYASHI-G-003 | 株式会社大林組 有価証券報告書 第112期（平成27年4月1日〜平成28年3月31日） | 株式会社大林組（関東財務局提出） | 2016-06 | https://ir.obayashi.co.jp/ja/ir/data/fsa/main/08/teaserItems3/0/linkList/0/link/112_20160331.pdf | partial | S-OBAYASHI-E-009 |
 | S-OBAYASHI-G2-004 | 有価証券報告書 第109期（2012年4月1日〜2013年3月31日） | 株式会社大林組（EDINET提出） | 2013-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000DRN9.pdf | full |  |
 | S-OBAYASHI-G2-003 | 有価証券報告書 第110期（2013年4月1日〜2014年3月31日） | 株式会社大林組（EDINET提出） | 2014-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100251J.pdf | full |  |
 | S-CORE-015 | Yahoo Finance chart API 月次株価 1802.T (Obayashi Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1802.T?range=max&interval=1mo&events=div,split | full |  |

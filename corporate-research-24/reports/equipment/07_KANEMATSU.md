@@ -791,7 +791,7 @@
 | K-KANEMATSU-ER-001 | counterexamples | revalidated | 兼松は2025年9月にインドネシアで屋根置き太陽光のレンタル事業を営むPT Alam Energy Indonesiaへ出資し、事業拡大と脱炭素ソリューション提供を推進すると述べる。性能（発電量）に依存する物理的エネルギーサービスを資本で取… |
 | H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
 | H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
-| V-KANEMATSU-ER-013 | validations | mixed | 兼松で年5%超のScope1+2変化はFY2022→FY2023（−6.2%）の1回のみで、その主因はScope2原単位の低下（−1,153t）とScope1の減少（−726t）であり、同年度に資産売却・算定定義変更・再エネ調達切替の開示は… |
+| V-KANEMATSU-ER-013 | validations | mixed | ［記録訂正あり：下表］兼松で年5%超のScope1+2変化はFY2022→FY2023（−6.2%）の1回のみで、その主因はScope2原単位の低下（−1,153t）とScope1の減少（−726t）であり、同年度に資産売却・算定定義変更・再エネ調達切替の開示は… |
 | H-MISI-E-01 | hypotheses | candidate | MISIの設備・環境への接続は直接の設備事業ではなく、鋼材調達を通じた建築躯体エンベディドカーボンの上流という潜在リンクに限られる。 |
 | X-TRS-E-005 | transfers | partially_supported | 素材上流（鋼材・木材）接続と設備事業の不在は兼松でも成立。ただし兼松はJCM冷凍設備・省エネ診断の非施工型関与を持つため『限られる』は不適用。 |
 | H-MISI-E-02 | hypotheses | candidate | MISIの収益は市況と需要の変動に連動し、設備投資・環境投資の意思決定よりも在庫・マージン管理が支配的である。 |
@@ -811,5 +811,7 @@
 | 引用ID | 問題 | 訂正記録 |
 |---|---|---|
 | S-KANEMATSU-E-002 | 資料表題の「第117期」は誤記。EDINET S100531W は第121期（2015年3月期）有価証券報告書（数値の誤りはない）（AUD-EQU-KANEMATSU-04） | C-KANEMATSU-EF-005 |
+| C-KANEMATSU-ER-010 | FY2022→FY2023のScope2原単位低下を「電力事業者の排出係数の年次更新」に帰した推定は撤回。係数要因と構成要因は分離できない（AUD-EQU-KANEMATSU-01） | C-KANEMATSU-EF-001, V-KANEMATSU-EF-001 |
+| V-KANEMATSU-ER-013 | FY2022→FY2023のScope2原単位低下を「電力事業者の排出係数の年次更新」に帰した推定は撤回。係数要因と構成要因は分離できない（AUD-EQU-KANEMATSU-01） | C-KANEMATSU-EF-001, V-KANEMATSU-EF-001 |
 
 <!-- AUTO-SOURCES-END -->

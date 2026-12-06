@@ -493,7 +493,7 @@ W1B（collection_addendum_W1B.md）が挙げた6点の矛盾に、本報告で�
 | S-EXEO-G-004 | 株式会社協和エクシオ 有価証券報告書 第65期（2018年4月〜2019年3月） | 株式会社協和エクシオ | 2019 | https://www.exeo.co.jp/wp-content/uploads/2020/03/yuuhou201903.pdf | partial |  |
 | S-EXEO-GR-001 | エクシオグループ株式会社 半期報告書 第73期中（2026年4月1日〜2026年9月30日） | エクシオグループ株式会社 | 2026-11-06 | https://www.exeo.co.jp/wp-content/uploads/2026/11/2qhoukoku202609.pdf | partial |  |
 | S-EXEO-GR-002 | EXEO Group ファクトブック2026（FACT BOOK 2026） | エクシオグループ株式会社 | 2026-06 | https://www.exeo.co.jp/wp-content/uploads/2026/06/exeo_factbook_2026.pdf | partial |  |
-| S-EXEO-G2-009 | 公正取引委員会 審決 平成3年（判）第4号 （株）協和エクシオに対する件（課徴金の納付を命ずる審決） | 公正取引委員会 | 1994-03-30 | https://snk.jftc.go.jp/DC005/H060330H03J01000004_ | partial |  |
+| S-EXEO-G2-009 | 公正取引委員会 審決 平成3年（判）第4号 （株）協和エクシオに対する件（課徴金の納付を命ずる審決） | 公正取引委員会 | 1994-03-30 | https://snk.jftc.go.jp/DC005/H060330H03J01000004_ | not_retrieved |  |
 | S-EXEO-G-002 | 株式会社協和エクシオ 有価証券報告書 第60期（平成25年4月〜平成26年3月） | 株式会社協和エクシオ | 2014 | https://www.exeo.co.jp/wp-content/uploads/2020/03/yuuhou2603.pdf | partial |  |
 | S-EIC-G-020 | エクシオグループ株式会社 有価証券報告書 第69期（2022年4月〜2023年3月） | エクシオグループ株式会社（旧 協和エクシオ） | 2023-06 | https://www.exeo.co.jp/wp-content/uploads/2023/06/yuuhou202303.pdf | partial |  |
 | S-EXEO-G-009 | 国会会議録 決算委員会（1981-05-28）小川国彦委員発言（電電公社OB役員） | 国立国会図書館 国会会議録検索システム | 1981-05-28 | https://kokkai.ndl.go.jp/txt/109404103X01319810528/94 | partial |  |

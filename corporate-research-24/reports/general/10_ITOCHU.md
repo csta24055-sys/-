@@ -259,7 +259,7 @@
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|
 | S-ITOCHU-G2-010 | 国税庁 法人番号公表サイト 伊藤忠商事株式会社の情報（法人番号7120001077358） | 国税庁 | 2026-12-07 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7120001077358 | full |  |
-| S-ITOCHU-G2-001 | 伊藤忠商事 有価証券報告書 第102期（2025年4月1日〜2026年3月31日）EDINET S100YA6H | 伊藤忠商事株式会社（金融庁EDINET提出） | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YA6H.pdf | partial |  |
+| S-ITOCHU-G2-001 | 伊藤忠商事 有価証券報告書 第102期（2025年4月1日〜2026年3月31日）EDINET S100YA6H | 伊藤忠商事株式会社（金融庁EDINET提出） | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YA6H.pdf | partial | S-ITOCHU-E-002 |
 | S-ITOCHU-G-001 | 伊藤忠商事 歴史・沿革（会社情報） | 伊藤忠商事株式会社 |  | https://www.itochu.co.jp/ja/about/history/index.html | full |  |
 | S-ITOCHU-G2-002 | 伊藤忠商事 有価証券報告書 第92期（平成27年4月1日〜平成28年3月31日）EDINET S1007UDI | 伊藤忠商事株式会社（金融庁EDINET提出） | 2016-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007UDI.pdf | partial |  |
 | S-ITOCHU-G2-003 | 伊藤忠商事 有価証券報告書 第85期（平成20年4月1日〜平成21年3月31日）（会社サイト掲載・EDINET提出書類の印刷版） | 伊藤忠商事株式会社 | 2009 | https://www.itochu.co.jp/ja/files/security_85.pdf | partial |  |

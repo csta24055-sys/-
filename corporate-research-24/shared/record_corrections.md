@@ -26,3 +26,8 @@
 | S-KANEMATSU-E-002 | 資料表題の「第117期」は誤記。EDINET S100531W は第121期（2015年3月期）有価証券報告書（数値の誤りはない）（AUD-EQU-KANEMATSU-04） | C-KANEMATSU-EF-005 | KANEMATSU-equipment-W7FIX |
 | C-OBAYASHI-G-051 | 大林組の月次株価系列を「分割・配当調整後」としたのは誤り。系列は分割調整済み・配当調整なしの月末終値（AUD-GEN-OBAYASHI-02） | C-OBAYASHI-GF-007 | OBAYASHI-general-W7FIX |
 | K-TAKENAKA-ER-001, V-TAKENAKA-ER-007 | 「元請の自社排出には施工活動量の項が支配的」の施工活動量は現場燃料投入（施工量×燃料原単位）を指す。施工量（延べ床面積）との相関はr=0.44と弱く、2023年は逆方向（反例の核心である活動量項の存在は不変） | C-TAKENAKA-EF-007 | TAKENAKA-equipment-W7FIX |
+| C-TEPCO-ER-008, V-TEPCO-ER-002, V-TEPCO-ER-009 | 「2007〜2010年の沿革に同種の株式譲渡の記載がない」は誤り（2007年8月に通信系2社を全数譲渡、2015〜2024年にも4件）。資本面の論拠に使った V-TEPCO-ER-002・009 の判定は予測2に限定して読む（AUD-EQU-TEPCO-01） | C-TEPCO-EF-001, V-TEPCO-EF-001 | TEPCO-equipment-W7FIX |
+| C-KANEMATSU-ER-010, V-KANEMATSU-ER-013 | FY2022→FY2023のScope2原単位低下を「電力事業者の排出係数の年次更新」に帰した推定は撤回。係数要因と構成要因は分離できない（AUD-EQU-KANEMATSU-01） | C-KANEMATSU-EF-001, V-KANEMATSU-EF-001 | KANEMATSU-equipment-W7FIX |
+| K-KAJIMA-ER-001, V-KAJIMA-ER-006 | 「総合建設のScope1+2は施工の活動量が支配する」の根拠はScope1と現場燃料（構成要素どうし）の連動で、燃料と完成工事高・売上はFY2023〜FY2025で逆方向の年がある。欠ける項は現場燃料消費＝活動量×燃料原単位（AUD-EQU-KAJIMA-01） | C-KAJIMA-EF-002 | KAJIMA-equipment-W7FIX |
+| C-SOJITZ-GR-013, M-SOJITZ-GR-020 | 執行役員の兼任者は8名ではなく9名（欧州総支配人兼双日欧州会社社長の漏れ）（AUD-GEN-SOJITZ-04） | C-SOJITZ-GF-005 | SOJITZ-general-W7FIX |
+| V-SOJITZ-GR-006, K-SOJITZ-GR-01 | FY2020の「実態主導」判定は条件付き：持分法△101億円のうち92億円以上が一過性なら判定は逆転する。反例K-SOJITZ-GR-01は確定扱いしない（AUD-GEN-SOJITZ-01） | V-SOJITZ-GF-001 | SOJITZ-general-W7FIX |
