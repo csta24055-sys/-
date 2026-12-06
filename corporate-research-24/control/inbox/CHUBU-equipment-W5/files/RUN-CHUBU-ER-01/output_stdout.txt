@@ -1,0 +1,18 @@
+{'fy': 'FY2015', 'item': 'capex', 'network_mjpy': 101944, 'share_post_elim': 0.347, 'share_pre_elim': 0.347, 'demand_side_share': '', 'thermal_in_consolidation': 'yes'}
+{'fy': 'FY2019', 'item': 'capex', 'network_mjpy': 118361, 'share_post_elim': 0.4878, 'share_pre_elim': 0.4754, 'demand_side_share': 0.0624, 'thermal_in_consolidation': 'no(2019-04 JERA承継)'}
+{'fy': 'FY2020', 'item': 'capex', 'network_mjpy': 154639, 'share_post_elim': 0.6042, 'share_pre_elim': 0.5886, 'demand_side_share': 0.0442, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2021', 'item': 'capex', 'network_mjpy': 127902, 'share_post_elim': 0.5597, 'share_pre_elim': 0.5452, 'demand_side_share': 0.0502, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2023', 'item': 'capex', 'network_mjpy': 150065, 'share_post_elim': 0.6158, 'share_pre_elim': 0.596, 'demand_side_share': 0.0907, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2024', 'item': 'capex', 'network_mjpy': 165728, 'share_post_elim': 0.6084, 'share_pre_elim': 0.5924, 'demand_side_share': 0.1141, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2025', 'item': 'capex', 'network_mjpy': 226382, 'share_post_elim': 0.6902, 'share_pre_elim': 0.6683, 'demand_side_share': 0.105, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2019', 'item': 'rd', 'network_mjpy': 4608, 'share_post_elim': 0.4925, 'share_pre_elim': 0.4925, 'demand_side_share': 0.0717, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2020', 'item': 'rd', 'network_mjpy': 6381, 'share_post_elim': 0.7274, 'share_pre_elim': 0.7274, 'demand_side_share': 0.0967, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2021', 'item': 'rd', 'network_mjpy': 5973, 'share_post_elim': 0.6652, 'share_pre_elim': 0.6652, 'demand_side_share': 0.0878, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2023', 'item': 'rd', 'network_mjpy': 6886, 'share_post_elim': 0.7228, 'share_pre_elim': 0.7228, 'demand_side_share': 0.0823, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2024', 'item': 'rd', 'network_mjpy': 6207, 'share_post_elim': 0.6645, 'share_pre_elim': 0.6645, 'demand_side_share': 0.1046, 'thermal_in_consolidation': 'no'}
+{'fy': 'FY2025', 'item': 'rd', 'network_mjpy': 6046, 'share_post_elim': 0.6843, 'share_pre_elim': 0.6843, 'demand_side_share': 0.1047, 'thermal_in_consolidation': 'no'}
+H-PWR-E-09 pred1 (FY2015 share < FY2024-25 share): True
+falsifier (FY2015 share >= 0.60): False
+post-transfer years below 0.50 (pre-elim basis): ['FY2019']
+R&D network share >0.60 since split (FY2020-): True
+R&D demand-side share <=0.11 all years: True
