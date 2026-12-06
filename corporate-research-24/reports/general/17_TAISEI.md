@@ -430,3 +430,130 @@ W1Bの補充記録は、凍結スナップショットとの矛盾・欠落を6�
   - FY2026は上期実績と予想である。
   - 株価は二次データで、公式値との照合はしていない。
 - **独立監査**：W7で別担当が実施（結果は追記）。
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 223 件、解決された資料 61 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TAISEI-G2-004 | 国税庁 法人番号公表サイト 大成建設株式会社の情報（法人番号4011101011880） | 国税庁 | 2026-12-07 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011101011880 | full |  |
+| S-TAISEI-G2-001 | 有価証券報告書－第166期(2025/04/01－2026/03/31)（EDINET書類ID S100YBGF） | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | full | S-TAISEI-E-001 |
+| S-TAISEI-G-004 | 大成建設の歩み（沿革・社名の由来・年表） | 大成建設株式会社 |  | https://www.taisei.co.jp/corp/ayumi/ | full |  |
+| S-TAISEI-G-006 | コーポレート・ガバナンス報告書（最終更新2026年6月24日） | 大成建設株式会社 | 2026-06-24 | https://www.taisei.co.jp/corp/pdf/corporate_governance.pdf | partial |  |
+| S-TAISEI-G-002 | 「【TAISEI VISION 2030】達成計画」及び「中期経営計画(2024-2026)」の策定について | 大成建設株式会社 | 2024-05-13 | https://www.taisei.co.jp/ir/management-policy/plan/pdf/2024051301.pdf | partial |  |
+| S-TAISEI-G2-003 | 有価証券報告書－第156期(2015/04/01－2016/03/31)（EDINET書類ID S1007XPB） | 大成建設株式会社（EDINET提出） | 2016-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007XPB.pdf | full |  |
+| S-TAISEI-GR-001 | 大成建設 半期報告書 第167期中（2026-04-01〜2026-09-30）（同社IRサイト一括ZIP収録「2027年3月期 半期報告書.pdf」） | 大成建設株式会社 | 2026-11-12 | https://www.taisei.co.jp/ir/zip/ir_20261124.zip?member=2027年3月期_半期報告書.pdf | partial |  |
+| S-KAJIMA-G-008 | 建設業者に対する監督処分について（令和8年10月23日） | 国土交通省関東地方整備局建政部 | 2026-10-23 | https://www.ktr.mlit.go.jp/kisha/kisha_03814.pdf | full |  |
+| S-GCN-G-009 | 大成建設 有価証券報告書 第154期（EDINET S10029VC） | 大成建設（EDINET提出） | 2014-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10029VC.pdf | partial | S-TAISEI-E-008 |
+| S-TAISEI-G-001 | DATABOOK 2026年3月（連結・個別 5期データ） | 大成建設株式会社 | 2026 | https://www.taisei.co.jp/ir/data/databook/pdf/databook.pdf | partial |  |
+| S-TAISEI-G-003 | 資本コストや株価を意識した経営の実現に向けた対応 | 大成建設株式会社 | 2024-05-13 | https://www.taisei.co.jp/ir/management-policy/plan/pdf/2024051302.pdf | partial |  |
+| S-TAISEI-G-016 | 標準機構図（2026年12月1日現在） | 大成建設株式会社 | 2026-12-01 | https://www.taisei.co.jp/corp/pdf/organization.pdf | full |  |
+| S-TAISEI-G-012 | 採用サイト：人材育成について | 大成建設株式会社 |  | https://www.taisei-saiyo-new.jp/environment/career.html | full |  |
+| S-TAISEI-G-017 | 採用サイト：仕事と仲間（建築）職種一覧 | 大成建設株式会社 |  | https://www.taisei-saiyo-new.jp/work/building/index.html | partial |  |
+| S-TAISEI-G-007 | 第196回国会 参議院 国土交通委員会 2018-03-23 石井啓一国務大臣発言（リニア関連・告発） | 国立国会図書館 国会会議録検索システム | 2018-03-23 | https://kokkai.ndl.go.jp/txt/119614319X00320180323/54 | partial |  |
+| S-TAISEI-G2-006 | 大成、鹿島元幹部に有罪 リニア談合 地裁判決 | 日本経済新聞 | 2021-03-01 | https://www.nikkei.com/article/DGXZQODG2743U0X20C21A2000000/ | partial |  |
+| S-TAISEI-G2-007 | リニア新幹線談合 大成建設と鹿島に罰金2億5千万円 | テレビ朝日 | 2021-03-01 | https://news.tv-asahi.co.jp/news_society/articles/000208482.html | full |  |
+| S-CORE-014 | Yahoo Finance chart API 月次株価 1801.T (Taisei Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1801.T?range=max&interval=1mo&events=div,split | full |  |
+| S-GCN-G-012 | 大成建設 有価証券報告書 第161期（EDINET S100LMW1） | 大成建設（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LMW1.pdf | partial | S-GCN-E-019 |
+| S-TAISEI-G-008 | 衆議院 国土交通委員会 2018-03-06 石井国務大臣発言（リニア関連・逮捕） | 国立国会図書館 国会会議録検索システム | 2018-03-06 | https://kokkai.ndl.go.jp/txt/119604319X00220180306/133 | partial |  |
+| S-TAISEI-G2-005 | 独占禁止法違反容疑事件に係る判決等について（適時開示） | 大成建設株式会社（日本取引所グループ適時開示） | 2021-03-01 | https://www2.jpx.co.jp/disc/18010/140120210301471542.pdf | partial |  |
+| S-TAISEI-G-005 | 会社概要 | 大成建設株式会社 |  | https://www.taisei.co.jp/corp/profile.html | full |  |
+| S-GCN-G-010 | 大成建設 有価証券報告書 第157期（EDINET S100AMTW） | 大成建設（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AMTW.pdf | partial | S-GCN-E-018 |
+| S-GCN-G-013 | 大成建設 有価証券報告書 第163期（EDINET S100R0RE） | 大成建設（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R0RE.pdf | partial | S-TAISEI-E-004 |
+| S-SHIMIZU-G-001 | 清水建設 有価証券報告書 第124期（EDINET S100YDXD） | 関東財務局長提出（EDINET） | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf | partial |  |
+| S-KAJIMA-G-001 | 鹿島建設 有価証券報告書 第129期（2025年4月〜2026年3月） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial | S-KAJIMA-E-001 |
+| S-OBAYASHI-G2-001 | 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | full | S-OBAYASHI-E-001 |
+| S-TAKENAKA-G2-001 | 有価証券報告書 第88期(2025年12月期) 株式会社竹中工務店 (EDINET S100XU22) | 株式会社竹中工務店 / 金融庁EDINET | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | full | S-TAKENAKA-G-001 |
+| S-TAISEI-G-010 | 大成建設150年史（書誌） | CiNii Research（書誌） | 2024 | https://cir.nii.ac.jp/crid/1971149384831669148 | metadata_only |  |
+| S-TAISEI-G-011 | 大成建設140年史（書誌） | CiNii Research（書誌） | 2013 | https://cir.nii.ac.jp/crid/1971430859771253159 | metadata_only |  |
+| S-TAISEI-GR-002 | 2027年3月期 第2四半期 決算説明会資料（解説付） | 大成建設株式会社 | 2026-11-11 | https://www.taisei.co.jp/ir/zip/ir_20261124.zip?member=2027年3月期_第2四半期決算説明会資料（解説付）.pdf | partial |  |
+| S-TAISEI-GR-004 | 2027年3月期 第2四半期 決算説明会 補足資料 | 大成建設株式会社 | 2026-11-11 | https://www.taisei.co.jp/ir/zip/ir_20261124.zip?member=2027年3月期_第2四半期補足資料.pdf | partial |  |
+| S-TAISEI-GR-003 | アナリスト向け説明会 社長スピーチの要約・主な質疑応答（2027年3月期 第2四半期 決算説明会） | 大成建設株式会社 | 2026-11 | https://www.taisei.co.jp/ir/zip/ir_20261124.zip?member=アナリスト向け説明会_社長スピーチの要約・主な質疑応答.pdf | full |  |
+| S-GCN-G-002 | 清水建設 有価証券報告書 第115期（EDINET S100AJAY） | 清水建設（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AJAY.pdf | partial |  |
+| S-SHIMIZU-G-003 | 清水建設 有価証券報告書 第117期（EDINET S100G7RN） | 関東財務局長提出（EDINET） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G7RN.pdf | partial |  |
+| S-GCN-G-003 | 清水建設 有価証券報告書 第119期（EDINET S100LSED） | 清水建設（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LSED.pdf | partial |  |
+| S-GCN-G-004 | 清水建設 有価証券報告書 第121期（EDINET S100R7BX） | 清水建設（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7BX.pdf | partial | S-SHIMIZU-E-003 |
+| S-XG-001 | 建設工事費デフレーター（2020年度基準）年度次 | 国土交通省 総合政策局 情報政策課 建設経済統計調査室 | 2026-11-13 | https://www.mlit.go.jp/statistics/details/content/defnendo_261113.xlsx | full |  |
+| S-TAKASAGO-G-001 | 高砂熱学工業 有価証券報告書 第146期 | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full | S-TAKASAGO-E-001 |
+| S-SANKI-G-001 | 有価証券報告書 第102期（三機工業株式会社） | 三機工業株式会社（EDINET提出） | 2026-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH3A.pdf | partial |  |
+| S-EIC-G-001 | 株式会社関電工 有価証券報告書 第91期（2004年4月〜2005年3月） | 株式会社関電工 | 2005-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/91_yukasyoken.pdf | partial |  |
+| S-EXEO-G2-003 | 株式会社協和エクシオ 有価証券報告書 第66期（2019年4月〜2020年3月） | 株式会社協和エクシオ | 2020 | https://www.exeo.co.jp/wp-content/uploads/2020/06/yuuhou202003.pdf | partial |  |
+| S-TAISEI-G-013 | 採用サイト：採用情報・募集要項（コース別採用） | 大成建設株式会社 |  | https://www.taisei-saiyo-new.jp/recruit/requirements.html | full |  |
+| S-TAISEI-G-018 | 採用サイト：仕事と仲間（土木）職種一覧 | 大成建設株式会社 |  | https://www.taisei-saiyo-new.jp/work/civil/index.html | partial |  |
+| S-TAISEI-G-019 | 採用サイト：仕事と仲間（事務）職種一覧 | 大成建設株式会社 |  | https://www.taisei-saiyo-new.jp/work/administration/index.html | partial |  |
+| S-TAISEI-G-014 | キャリア採用情報 | 大成建設株式会社 |  | https://www.taisei.co.jp/saiyo/career/ | full |  |
+| S-TAISEI-G-015 | 採用サイト：ワークライフバランスについて | 大成建設株式会社 |  | https://www.taisei-saiyo-new.jp/environment/work-life-balance.html | partial |  |
+| S-SHIMIZU-G-002 | 清水建設 有価証券報告書 第122期（EDINET S100TSMP） | 関東財務局長提出（EDINET） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSMP.pdf | partial | S-SHIMIZU-E-002 |
+| S-KAJIMA-G-005 | 鹿島建設 有価証券報告書 第127期（2023年4月〜2024年3月） | 鹿島建設株式会社（EDINET提出） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP3I.pdf | partial | S-KAJIMA-E-008 |
+| S-GCN-G-014 | 大成建設 有価証券報告書 第164期（EDINET S100TL7V） | 大成建設（EDINET提出） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TL7V.pdf | partial | S-TAISEI-E-003 |
+| S-GCN-G-018 | 大林組 有価証券報告書 第121期（EDINET S100W0FJ） | 大林組（EDINET提出） | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0FJ.pdf | partial | S-OBAYASHI-E-002 |
+| S-GCN-G-021 | 竹中工務店 有価証券報告書 第86期（EDINET S100T4OE） | 竹中工務店（EDINET提出） | 2024-03 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T4OE.pdf | partial | S-GCN-E-009 |
+| S-TAISEI-G-009 | 衆議院 決算行政監視委員会 2020-04-13 本村伸子・赤羽一嘉国務大臣発言（社外監査役とリニア有識者会議） | 国立国会図書館 国会会議録検索システム | 2020-04-13 | https://kokkai.ndl.go.jp/txt/120104127X00220200413/138 | partial |  |
+| S-GCN-G-011 | 大成建設 有価証券報告書 第159期（EDINET S100G3FX） | 大成建設（EDINET提出） | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G3FX.pdf | partial |  |
+| S-OBAYASHI-G2-012 | 建設業に基づく営業停止処分のお知らせ | 株式会社大林組 | 2019-01-29 | https://ir.obayashi.co.jp/ja/ir/ir-news/news20190129103072.html | full |  |
+| S-OBAYASHI-G2-013 | リニア談合で罰金判決　大林2億円、清水1.8億円 | 日本経済新聞 | 2018-10-22 | https://www.nikkei.com/article/DGXMZO36759630S8A021C1CC1000/ | full |  |
+| S-TAISEI-G2-002 | 訂正有価証券報告書－第166期（EDINET書類ID S100YDJC） | 大成建設株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDJC.pdf | partial |  |
+| S-GCN-G-022 | IRBANK 決算まとめ（1803清水建設・1812鹿島建設・1801大成建設・1802大林組・E00169竹中工務店）書類ID一覧 | IRBANK（第三者集約サイト） |  | https://irbank.net/1801/results | partial |  |
+| S-TAISEI-G2-010 | 大成建設株式会社（1801）の有価証券報告書（第三者EDINET索引：書類ID所在確認のみに使用） | 有価証券報告書データベース（yuhodb、第三者） | 2026-10-22 | https://yuhodb.com/company/taisei-construction/disclosures | metadata_only |  |
+| S-TAISEI-G2-008 | (令和2年12月22日)リニア中央新幹線に係る品川駅及び名古屋駅新設工事の指名競争見積の参加業者に対する排除措置命令及び課徴金納付命令について | 公正取引委員会 | 2020-12-22 | https://www.jftc.go.jp/houdou/pressrelease/2020/dec/201222.html | not_retrieved | S-SHIMIZU-E-017 |
+| S-TAISEI-G2-009 | 大成建設㈱及び鹿島建設㈱による排除措置命令取消請求事件 判決（東京地裁令和3年(行ウ)第83号等） | 公正取引委員会審決等データベース（東京地方裁判所判決） | 2024-06-27 | https://snk.jftc.go.jp/DC005/R060627R03G01000083K | not_retrieved |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-TAISEI-GR-001 | validations | contradicts | 棄却を維持。(1)FY2022–23の建築粗利率の崩落（8.5%→▲1.0%、▲9.5pt）の前3期の単体建築受注は最大+9.9%で急増がなく（C-GCN-G-012）、崩落は受注量なしで起きた。(2)逆に、FY2024に単体建築受注が+3… |
+| V-TAISEI-GR-006 | validations | inconclusive | 判定不能（未検証のまま）。予測期間（2027–2030）は未到来。仮説形成に使われたリニア事件は、国交省の処分文書では営業停止の範囲が「民間工事」と定義され、発注者の東海旅客鉄道は建設業法上の民間発注者に当たる（… |
+| H-TAISEI-GR-01 | hypotheses | registered | 総合建設（元請）の建築採算の急落は、投入コストの急騰局面で、価格改定条項（物価スライド・不可抗力条項）を欠く固定価格の手持ち建築工事を元請として抱えるときに生じ、深さは手持ち残高の厚さではなく「未改定の固定価格残高の比率」に比例する。大成で… |
+| H-TAISEI-GR-02 | hypotheses | registered | リニア中央新幹線事件のような刑事告発を伴う建設談合では、建設業法上の営業停止（同法28条1項2・3号）は刑事判決の確定を要件とするため、処分までの時間遅れは事後対応（有罪受入れ＝約1年、無罪主張・係争＝約8年半）で分岐し、確定から約1か月で… |
+| X-GCN-G-010 | transfers | partially_supported | 連結利益の方向が建設（建築＋土木）利益で決まる点は大成FY2022–25で成立。開発利益は単調増加で、清水の逆相関（売却時期の裁量）とは機構が異なる。±10%予測は2/4で不成立。 |
+| V-GCN-G-004 | validations | inconclusive | 支店長（本店長）経験を経たトップは清水・大成・鹿島・竹中で共通に観察され（大林は未確認）、昇進経路はクラスタ内で変動がなく、清水固有の構造や企業間の差を説明できない。後半命題は観測可能な予測・反証条件を持たない。予測1（歴代社長の過半が支店… |
+| H-GCN-G-010 | hypotheses | untestable | （検証不能として記録）経営陣が内部昇進で再生産されるため、危機の認識から是正施策の発動までに数年の時間遅れが生じる。 |
+| V-GCN-G-010 | validations | inconclusive | 5社とも内部昇進・支店長経験型で、外部・管理部門登用型の対照がクラスタ内に存在しない。是正の遅れ（悪化から改革開示まで1〜2年）は清水（FY2023損失→2025年社長交代）・大林でも同程度に見えるが、中計サイクルという制度的競合仮説と識別… |
+| V-TAISEI-GR-009 | validations | mixed | 一部成立。FY2023は連結+12.6%に対し提出会社+1.2%で予測帯内。FY2025は連結+12.9%に対し提出会社+5.8%で、±5%の帯をわずかに外れた（C-TAISEI-GR-013）。反証条件（M&A年に本体+10%以上が2件以… |
+| X-GCN-G-019 | transfers | supported | 大成FY2025の研究開発費/売上1.04%、開発設備投資552億円が研究開発費218億円を上回る。 |
+| V-TAISEI-GR-002 | validations | contradicts | 反例は大成にも当てはまる。FY2024の受注急増年は建築特命比率が27.9%（FY2023 37.0%）と低く、元仮説が危険とみなす「競争受注の大型工事の積み増し」の条件に近かった（M-GCN-G-243）が、2期後のFY2026に採算は改… |
+| H-TAISEI-G-01 | hypotheses | candidate | 大成建設の連結利益は、粗利が安定して高い土木・開発と、受注時の価格判断と生産能力（要員・消化体制）に遅れて反応する建築の粗利率との差で決まり、建築粗利率の悪化は受注急増と資材高騰期の低採算大型工事の受注から1〜3期遅れて表れる。 |
+| H-GCN-G-008 | hypotheses | rejected | （棄却として記録）建築受注の前年比+20%超の急増の2〜3期後に建築粗利率が3ポイント以上低下する（受注量急増による低採算大型工事の受注が原因）。 |
+| V-GCN-G-009 | validations | contradicts | 判定可能な7事例中、予測どおり3pt以上低下したのは清水2021の1件のみ（14%）。大成自身の2022–23年の採算崩落の前3期に受注急増はなく（最大+9.9%）、主要事例を説明しない（K-GCN-G-003）。分布ラグ相関もk=0〜3で… |
+| H-TAISEI-G-02 | hypotheses | candidate | 大成建設の経営陣は、建築・土木の技術系出身者が執行役員→支店長→本部長→取締役と昇進する内部経路で再生産され、このため危機（品質・採算悪化）の認識から是正施策の発動までに数年の時間遅れが生じる（内部昇進による意思決定の慣性）。 |
+| H-TAISEI-G-03 | hypotheses | candidate | 業績危機後の大成建設の資本配分は、財務保守（現預金・内部留保）から、政策保有株式の売却を原資とした株主還元と成長投資へ段階的に移行しており、実際の配当・自己株式取得の増加は公式方針の宣言より先行または同期する。 |
+| V-GCN-G-011 | validations | inconclusive | 大成のFY2026末の比率・配当は未観測。同業の清水は20%目標を期限に未達（24.4%）で、目標の期限内達成は保証されない（K-GCN-G-012）。予測は観測可能・反証条件は明確で、仮説は原文のまま登録し、FY2026有報（2027年6… |
+| V-TAISEI-GR-003 | validations | supports | 途中経過は仮説を支持。政策保有株式の連結純資産比はFY2024末29.4%→FY2025末28.0%→2026年9月末21.8%（残高2,208億円、上期売却▲417億円）と低下し、売却応諾済・未売却分（約502億円）を残す（… |
+| H-GCN-G-009 | hypotheses | registered | 建築採算の急落（2021〜2024年の5社のトラフ）は、資材・労務費の急騰局面で、固定価格の手持ち工事残高（とくに競争受注で取った大型建築）が厚い企業ほど深く、手持ち工事の消化に応じて1〜3年の時期差で現れる。受注量の増減そのものは原因では… |
+| V-XG-005 | validations | contradicts | 総合建設5社はコスト+14.1%の局面で−0.1〜−8.2pt低下（仮説と整合）。しかし受注残が売上の0.7〜1.6年分ある空調設備2社は+0.5・+4.1pt、関電工+1.4pt、エクシオ−0.8ptで、固定価格の手持ち工事という条件だけ… |
+| V-TAISEI-GR-004 | validations | contradicts | 原版の機構（手持ち残高の厚さ→トラフの深さ）は大成単体でも成り立たない。2026年9月末の国内建築繰越高は2兆2,227億円で、FY2029以降に完了する工事だけで9,323億円あり（C-TAISEI-GR-011）。これは連結建築セグメン… |
+| H-GCN-G-006 | hypotheses | registered | リニア中央新幹線事件では、処分の内容（民間土木の営業停止120日等）は4社でほぼ同じで、処分までの時間遅れは事件の性質でなく事後対応（減免申請・有罪受入れ vs 無罪主張・係争）で決まり、係争企業は約8年遅れて同じ処分を受ける。民間土木の営… |
+| V-XG-015 | validations | mixed | 係争を選んだ中部電力・同ミライズも命令は2023年3月30日で、他の違反事業者と同日。係争は命令後の取消訴訟として進み、処分時期は分岐しなかった。「事後対応で遅れが決まる」は刑事確定を処分要件とする経路に固有（H-XG-05）。 |
+| V-TAISEI-GR-005 | validations | mixed | 中核は成立するが、条件の追加が必要。(1)大成の営業停止の根拠は建設業法28条1項2・3号で、刑の確定（2026-09-19）が要件であり、処分は確定の34日後（2026-10-23）に出された（C-TAISEI-GR-001）。起訴（20… |
+| H-GCN-G-004 | hypotheses | registered | 総合建設5社の利益率は業界共通の需給・コスト局面で大半（分散の約8割）が決まり、企業固有成分は大型工事の損失計上（工事損失引当の急増）が集中する年に限られる。鹿島のFY2014→FY2016の利益急増は共通局面とFY2014損失計上の反動の… |
+| V-XG-006 | validations | mixed | 全社共通の年次成分53.5%、クラスタ×年17.6%、企業残差28.9%。共通局面は層をまたいで存在する（クラスタ平均の相関GCN–HVC 0.53、GCN–EIC 0.58、HVC–EIC 0.81）が、総合建設内部の79.2%より小さく… |
+| H-GCN-G-007 | hypotheses | registered | 総合建設5社の研究開発費は売上高の0.5〜1.5%に収まり、年次の不動産・開発投資額を下回る。技術重視の公式発信は研究開発費の絶対額の増加とは一致するが、年次資本配分の比重は不動産・開発に置かれる。 |
+| V-XG-019 | validations | mixed | 電気通信工事は関電工0.18〜0.45%、エクシオ0.02〜0.16%（定義変更前）と帯の下限を下回る。空調設備の高砂は研究開発1,133〜2,971百万円で単体売上比0.5〜1.1%と帯内、設備投資が研究開発を上回る（FY2021〜FY2… |
+| H-GCN-G-011 | hypotheses | registered | 総合建設の単体利益率の変化は、同期および1〜3期前の建築受注量の変化ではほとんど予測できず（業界共通成分を除いた相関／r／<0.25）、受注の急減年にも同期の利益率は低下しない。利益率は手持ち工事の採算と業界共通局面で決まる。 |
+| V-XG-008 | validations | supports | 高砂FY2013〜FY2020でカバレッジと粗利率の相関r=0.45（n=7）と弱く、FY2021〜FY2025の+11ptはカバレッジ変化（0.90→1.05年）に不釣り合い。三機はカバレッジ0.72〜0.85年でほぼ一定のまま+6.4p… |
+| H-GCN-G-012 | hypotheses | registered | 総合建設5社で公表される法令違反（談合・虚偽報告・安全関係）の事案は、官公庁・準公共発注の大型土木（JV代表を含む）に偏って発生する。 |
+| H-GCN-G-016 | hypotheses | registered | 建築の特命比率は企業固有の採算先行指標ではなく、需給逼迫局面に5社で同時に上昇する共通指標である（2020–23年の38〜41%から2025年55%へ）。 |
+| V-TAISEI-GR-007 | validations | inconclusive | 判定不能（未検証のまま）。大成単独では、FY2023→FY2024に建築特命比率が37.0%→27.9%（▲9.1pt）と下がる一方、単体経常利益率は0.99%→5.32%と上昇し、逆向きだった。FY2024→FY2025（27.9%→41… |
+| H-XG-01 | hypotheses | registered | 建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化に… |
+| V-TAISEI-GR-008 | validations | inconclusive | 判定不能（未検証のまま）。建築工事費デフレーターの2年連続+5%以上の局面は本タスク時点で確認していない。大成は「ほとんどの受注工事にスライド条項」「不可抗力の上昇も転嫁できる契約条件」と説明しており（C-TAISEI-GR-008）、これ… |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
+| H-XG-05 | hypotheses | registered | 違反事件の処分時期が企業の事後対応（係争か受入れか）で分岐するのは、処分が刑事判決の確定を要件とする経路（建設業法の営業停止など）に限られ、公取委の行政処分が先行する経路では係争企業も他社と同日に命令を受け、係争は命令後の取消訴訟として進む… |
+| V-TAISEI-GR-010 | validations | supports | 予測2は大成で成立。無罪を主張して係争した大成の建設業法上の営業停止は、2021-03-01の一審判決から5年以上行われず、刑確定（2026-09-19）の34日後の2026-10-23に、刑の確定を処分理由として命じられた（… |
+| K-GCN-G-003 | counterexamples | revalidated | 大成自身の建築採算崩落（建築粗利率FY2022 3.6%、FY2023 ▲1.0%）の前3期に単体建築受注の+20%超の急増はなく（最大+9.9%）、受注量急増→2〜3期後の採算悪化という機構は大成の主要事例を説明しない。 |
+| K-GCN-G-004 | counterexamples | revalidated | 鹿島は単体建築受注が+21〜+27%増えた4事例のいずれでも2〜3期後に3pt以上の利益率低下が起きなかった（5社平均差引で+1.7〜−2.8pt）。 |
+| K-GCN-G-012 | counterexamples | revalidated | 同業の清水は政策保有株式を2026年3月末に連結純資産比20%以下とする目標に対し24.4%で未達（売却合意済みを除くと9.1%）。売却目標の期限内達成は同業でも保証されない。 |
+| K-XG-001 | counterexamples | revalidated | 手持ち工事残高が売上の0.7〜1.6年分ある空調設備工事会社でも、建築工事費+14.1%（FY2020→FY2023）の局面で粗利率は低下せず（三機+0.5pt、高砂単体+4.1pt）、関電工も営業利益率+1.4pt。固定価格の手持ち工事の… |
+| K-XG-007 | counterexamples | revalidated | 係争（取消訴訟）を選んだ中部電力・同ミライズも、命令は減免を受けなかった他社と同じ2023年3月30日に受けた。処分時期が事後対応で分岐するという機構は、処分が刑事確定を要件とする経路（建設業法の営業停止）に固有である。… |
+| X-GCN-G-003 | transfers | refuted | 大成単独はlag1 r=−0.44、lag2 r=−0.46で逆符号。特命50%超のFY2017–19の後に利益率は横ばい〜低下。 |
+| V-GCN-G-015 | validations | contradicts | 特命比率と翌期・翌々期の利益率変化の相関はプールr=+0.09/+0.02、年次・企業効果除去後−0.11/+0.03、特命>50%年の翌期改善率0.60対0.58で差なし。竹中単独でもr=+0.13/+0.24（n=14/13）と弱い。反… |
+| X-GCN-G-011 | transfers | supported | 大成は鹿島と同じく無罪主張・係争を選び、2026-10-23に同一の営業停止処分を受けた（C-GCN-G-018）。 |
+| X-GCN-G-014 | transfers | testing | 大成もFY2025に政策保有株式828億円売却と大規模な自己株式取得・消却を同時に行っており機構は類似。年度別の売却額系列がなく相関検定は未実施。 |
+| X-GCN-G-005 | transfers | partially_supported | 清水FY2021の建築受注+40%の2期後（FY2023）に単体経常利益率−5.8pt（5社平均差引−3.7pt）で予測に合致する唯一の事例。ただし同期は資材高騰と重なり受注量の寄与は識別不能。 |
+| X-GCN-G-006 | transfers | refuted | 鹿島の受注+21〜27%の4事例で3pt以上の低下なし（K-GCN-G-004）。 |
+| X-GCN-G-007 | transfers | refuted | 竹中2013年受注+24.5%の2〜3期後に利益率は上昇（+3.4/+6.6pt、平均差引でも−1.4pt程度）。2025年+77.8%の事例は未到来で今後の検証対象。 |
+| X-GCN-G-015 | transfers | partially_supported | 清水でも政策保有株式売却と還元・成長投資の同時進行は観察されるが、縮減目標（20%）は期限に未達（K-GCN-G-012）。目標達成の予測部分は同業で不成立。 |
+| X-GCN-G-022 | transfers | not_applicable | 清水も内部昇進・支店長経験型で対照にならず、昇進経路と是正ラグの関係は同クラスタ内で検証できない。 |
+
+<!-- AUTO-SOURCES-END -->
