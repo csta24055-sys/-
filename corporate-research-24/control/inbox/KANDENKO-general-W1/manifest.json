@@ -1,0 +1,40 @@
+{
+ "task_id": "KANDENKO-general-W1",
+ "namespace": "KANDENKO-G",
+ "extra_namespaces": [],
+ "company_id": "KANDENKO",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "KANDENKO-general-history",
+  "KANDENKO-general-market",
+  "KANDENKO-general-finance",
+  "KANDENKO-general-leaders",
+  "KANDENKO-general-governance",
+  "KANDENKO-general-business",
+  "KANDENKO-general-young",
+  "KANDENKO-general-mid",
+  "KANDENKO-general-senior",
+  "KANDENKO-general-employment",
+  "KANDENKO-general-culture",
+  "KANDENKO-general-external",
+  "KANDENKO-general-technology",
+  "KANDENKO-general-supplement",
+  "KANDENKO-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "公正取引委員会サイト（jftc.go.jp）はAccess Deniedで取得不能、独禁法・営業停止は二次情報（the-shashi.com）のみで暫定",
+  "www.kandenko.co.jp/recruit/ はWebFetchで403（採用・研修ページは一部URLのみcurlで取得）",
+  "第112期有価証券報告書（FY2025、2026-06提出）は書類IDを特定できず未取得。FY2025は決算短信サマリーで代替",
+  "約20年前（FY2005前後）の有報・社史本文は未取得（第98期=FY2011以降の主要指標のみ）",
+  "東京電力側の有報（関電工の連結／持分法区分）は未確認",
+  "採用人数・離職率・年齢分布・労災度数率は未取得",
+  "法人番号は未確認（identity.jsonではnull）",
+  "国会会議録はAPI抽出の1〜2発言のみ（excerpt）"
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "company_id": "KANDENKO",
+ "role": "proposal",
+ "legal_name": "株式会社関電工",
+ "legal_name_en": "KANDENKO CO.,LTD.",
+ "corporate_number": null,
+ "securities_code": "1942",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場（2022-04〜、それ以前は市場第一部）"
+ ],
+ "established": "1944-09（関東電気工事株式会社として設立。1984-09に商号変更）",
+ "headquarters": "東京都港区芝浦4丁目8番33号",
+ "parent_or_major_shareholders": [
+  {
+   "name": "東京電力パワーグリッド株式会社",
+   "share": "46.35%（自己株式除く。直接46.4%＋間接0.3%と関連当事者注記）",
+   "as_of": "2025-03-31"
+  },
+  {
+   "name": "東京電力ホールディングス株式会社",
+   "share": "間接47.2%（関連当事者情報注記）",
+   "as_of": "2025-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "関東電気工事株式会社",
+   "period": "1944-09〜1984-09",
+   "relation": "同一法人の旧商号（商号変更）"
+  },
+  {
+   "name": "株式会社協立興業社ほか7社および関東配電株式会社（参加）",
+   "period": "1944",
+   "relation": "電気工事業整備要綱による統合・参加による設立"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1944-09〜1984-09",
+   "entity": "関東電気工事株式会社",
+   "relation": "predecessor",
+   "scope_note": "旧商号。同一法人",
+   "source_ids": [
+    "S-KANDENKO-G-001"
+   ]
+  },
+  {
+   "period": "1984-09〜",
+   "entity": "株式会社関電工（単体）",
+   "relation": "self",
+   "scope_note": "単体（提出会社）",
+   "source_ids": [
+    "S-KANDENKO-G-001",
+    "S-KANDENKO-G-003"
+   ]
+  },
+  {
+   "period": "2015-04〜2026-03",
+   "entity": "関電工グループ（連結、連結子会社30社＋提出会社。持分法投資損益『－』）",
+   "relation": "self",
+   "scope_note": "連結。持分法適用会社は短信上認識されず（持分法投資損益『－』）。川崎設備工業は50.1%の連結子会社",
+   "source_ids": [
+    "S-KANDENKO-G-001",
+    "S-KANDENKO-G-006"
+   ]
+  },
+  {
+   "period": "2016-03以前",
+   "entity": "東京電力株式会社（現・東京電力ホールディングス）",
+   "relation": "parent",
+   "scope_note": "46.15%保有。有価証券報告書上は『その他の関係会社』。2016-04の持株会社移行に伴い保有株は東京電力パワーグリッドへ承継",
+   "source_ids": [
+    "S-KANDENKO-G-003"
+   ]
+  },
+  {
+   "period": "2016-04〜",
+   "entity": "東京電力パワーグリッド株式会社",
+   "relation": "parent",
+   "scope_note": "直接46.4%・間接0.3%。『その他の関係会社』（HDは間接47.2%）。東電側が関電工を連結・持分法のどちらに区分しているかは東電側資料未確認",
+   "source_ids": [
+    "S-KANDENKO-G-001",
+    "S-KANDENKO-G-006"
+   ]
+  }
+ ],
+ "consolidation_notes": "関電工は東京電力グループの持分法関連会社ではなく、東電グループが議決権の約46〜47%を保有する『その他の関係会社』関係にある上場会社として開示されている。関電工の連結持分法投資損益は『－』。東電側の会計区分（子会社／持分法適用）は本タスクで未確認であり、東電の有価証券報告書での確認が必要。法人番号は未確認。",
+ "source_ids": [
+  "S-KANDENKO-G-001",
+  "S-KANDENKO-G-003",
+  "S-KANDENKO-G-006"
+ ]
+}
