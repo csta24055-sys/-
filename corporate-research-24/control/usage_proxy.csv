@@ -8,7 +8,10 @@ wf_15eff6d8-ab2,W7,"W7 audit general B1 (KEPCO,CHUBU,KANEMATSU,TOYOTA_TSUSHO)",1
 wf_172797c0-d21,W2,W2 GCN-equipment,1,claude-opus-5-5,148,126621,288596,14556414,415365,2449639
 wf_1c2747c2-399,W2,"W2 PWR-general, HVC-general, HVC-equipment",3,claude-opus-5-5,490,372690,869680,45363783,1242860,7487418
 wf_20044021-fef,W5,"W5 general batch 6 (ITOCHU,TOBU_REAL_ESTATE,MEC,MJD)",4,claude-opus-5-5,350,368893,948624,32943564,1317867,6324951
+wf_228be3d2-af3,W7,W7K2 equipment: independent re-validation of K-ALL-E-001 + corrected V-KRV-E-009/012 (site fuel) + H-TRG-E-04 rejection re-check,1,claude-opus-5-5,94,60944,246713,7346263,307751,1347832
+wf_254486e6-27b,W7,"W7FIX2 equipment B: 25_ALL equipment (recheck minors + EQU-10, W7K2/W7S context), then independent recheck (AUDIT-equipment-RSB-W7)",2,claude-opus-5-5,98,50236,254328,6002709,304662,1169459
 wf_295ed919-060,W5,"W5 general batch 3 (CHUBU,KANEMATSU,TAISEI,SANKI)",4,claude-opus-5-5,428,367434,952770,40632154,1320632,7091776
+wf_2d11b3dd-2f0,W7,"W7FIX3 equipment: final-audit minors (ALL, SOJITZ, TAKENAKA, MARUBENI, JPOWER, MISI, SHINRYO), then independent recheck AUDIT-equipment-RSF-W7",2,claude-opus-5-5,32,3955,122091,1207643,126078,293185
 wf_2fd184db-cd1,W4,W4 cross-industry equipment,1,claude-opus-5-5,144,123311,387404,14212593,510859,2522213
 wf_318957c7-ce8,W5,"W5 general batch 4 (JPOWER,TOYOTA_TSUSHO,OBAYASHI,KANDENKO)",4,claude-opus-5-5,304,380031,933323,25718440,1313658,5638957
 wf_35970990-1ec,W4,W4 cross-industry general,1,claude-opus-5-5,142,128065,349094,14672405,477301,2544075
@@ -19,19 +22,24 @@ wf_3aec4ba9-b4f,W7,"W7 audit equipment B5 (MEC,KAJIMA,TAKENAKA,TAKASAGO)",1,clau
 wf_3bd62445-e59,W5,"W5 equipment batch 6 (ITOCHU,TOBU_REAL_ESTATE,MEC,MJD)",4,claude-opus-5-5,364,399234,991469,34599036,1391067,6695774
 wf_44d7dac0-215,W0,W0-audit (2 independent auditors),2,claude-opus-5-5,40,36606,195741,1874764,232387,615223
 wf_4a191d76-c3d,W7,"W7K independent re-validation of 27 counterexamples re-tested only by their raising task (general 10, equipment 17)",2,claude-opus-5-5,266,160504,521679,23619704,682449,3816855
+wf_4e9af3be-50d,W7,"W7FIX2 equipment A: KEPCO + TAKASAGO successor-impact fixes, then independent recheck (AUDIT-equipment-RSA-W7)",3,claude-opus-5-5,96,57530,274867,5238662,332493,1155196
 wf_5323a4fa-e4a,W7,"W7 audit equipment B4 (MJD,SHIMIZU,TAISEI,OBAYASHI)",1,claude-opus-5-5,220,114994,450982,23367462,566196,3475664
-wf_53b6620a-2ca,W7,"W7S successor-version check general (24 reports, 63 pairs, 4 batches)",4,claude-opus-5-5,214,146364,614613,14594968,761191,2959797
+wf_53b6620a-2ca,W7,"W7S successor-version check general (24 reports, 63 pairs, 4 batches)",4,claude-opus-5-5,216,147951,615459,14833150,763626,2992610
 wf_57e10312-f33,W7,W7 integration general (25_ALL) + integration audit,2,claude-opus-5-5,328,296427,930155,32882300,1226910,5933387
 wf_587d77a8-0f6,W5,"W5 equipment batch 2 (KEPCO,MARUBENI,KAJIMA,SHINRYO)",4,claude-opus-5-5,374,421125,1023800,36719531,1445299,7057702
 wf_62c0b876-6ce,W7,"W7 audit general B4 (MEC,TAISEI,OBAYASHI,KANDENKO)",1,claude-opus-5-5,134,89023,364410,16144141,453567,2515176
 wf_67596dcc-a7c,W5,"W5 general batch 2 (KEPCO,MARUBENI,KAJIMA,SHINRYO)",4,claude-opus-5-5,382,399248,984931,36154312,1384561,6843217
-wf_6a89c0b7-3de,W7,"W7S successor-version check equipment (24 reports, 90 pairs, 4 batches)",2,claude-opus-5-5,52,13461,156952,2377869,170465,501334
+wf_6a89c0b7-3de,W7,"W7S successor-version check equipment (24 reports, 90 pairs, 4 batches)",4,claude-opus-5-5,220,178890,555120,14182012,734230,3006771
 wf_6d65e83b-5ba,W7,"W7 audit equipment B1 (MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,MISI)",1,claude-opus-5-5,162,103067,368180,17160567,471409,2691779
 wf_7208f3b8-aff,W7,W7FIX general F1-F3 (14 reports with major issues) + rechecks R1-R3,17,claude-opus-5-5,1208,636207,2479726,84859665,3117141,14767867
+wf_7904e692-564,W7,W7S equipment ALL: independent successor-version check of 25_ALL equipment (XFER-equipment-W7S5),1,claude-opus-5-5,24,15366,137044,1198257,152434,367985
 wf_7b4a35c1-e59,W1,"W1 equipment batch (SHIMIZU,SOJITZ,KAJIMA,MARUBENI,TAISEI,KANEMATSU,OBAYASHI,TOYOTA_TSUSHO,TAKENAKA,SUMITOMO_CORP,ITOCHU,MISI)",12,claude-sonnet-5-5,834,541384,1627627,52970882,2169845,10039376
+wf_81262bfe-87f,W7,W7K3 general: independent re-validation of K-SANKI-GR-002 and K-TAKENAKA-GR-001 (registered as revalidated by the raiser; AUD-FIN-GEN-01),1,claude-opus-5-5,76,45505,182598,4643217,228179,920170
+wf_8b6154cb-1e4,W7,"W7FIX3 general: final-audit fixes (ALL major GEN-02 + minors; CHUBU, SANKI, TOYOTA_TSUSHO, TAKENAKA incl. W7K3 routing), then independent recheck AUDIT-general-RSF-W7",2,claude-opus-5-5,26,4111,158236,934369,162373,311813
 wf_8bea585f-8bc,W7,"W7 audit equipment B6 (SHINRYO,SANKI,KANDENKO,EXEO)",1,claude-opus-5-5,240,121395,432983,22663731,554618,3414817
 wf_93d4e302-50b,W2,W2 EIC-general,1,claude-opus-5-5,214,151303,300422,20728818,451939,3205138
 wf_96d2fc78-75d,W5,"W5 general batch 1 (TEPCO,SOJITZ,SHIMIZU,TAKASAGO)",4,claude-opus-5-5,388,419904,1081503,38615222,1501795,7313309
+wf_9d49af7f-865,W7,"Final independent audit: FINAL-general-W7, FINAL-equipment-W7 (Opus/xhigh), then AUDIT-final synthesis",3,claude-opus-5-5,474,256888,911083,50795069,1168445,7503275
 wf_a8473e20-7f4,W5,"W5 equipment batch 1 (TEPCO,SOJITZ,SHIMIZU,TAKASAGO)",4,claude-opus-5-5,378,401804,964315,33882732,1366497,6603065
 wf_a8d33518-50e,W1,W1 general batch (TEPCO..TOBU_REAL_ESTATE),12,claude-sonnet-5-5,856,581438,1752567,55271694,2334861,10625924
 wf_af6fec3e-120,W5,"W5 equipment batch 3 (CHUBU,KANEMATSU,TAISEI,SANKI)",4,claude-opus-5-5,422,422402,1034130,40756609,1456954,7480755
@@ -57,6 +65,7 @@ wf_f3d18adb-9cd,W7,"W7 audit equipment B3 (KEPCO,SOJITZ,ITOCHU,TOBU_REAL_ESTATE)
 wf_f3f7d14d-15e,W6,"W6V general (independent validation of W5-revised hypotheses, branches, K routing)",1,claude-opus-5-5,80,90810,278651,6612093,369541,1463653
 wf_f43ead52-cb9,W2,W2 PWR-equipment,1,claude-opus-5-5,160,123888,283986,16130132,408034,2587596
 wf_f4a3d62e-045,W7,"W7 audit general B5 (MJD,KAJIMA,TAKENAKA,SHINRYO)",1,claude-opus-5-5,232,123008,493287,23569049,616527,3588786
+wf_f5d11a38-680,W7,"W7FIX2 general: EXEO successor-impact fix + ALL-general recheck minors, then independent recheck",3,claude-opus-5-5,178,105111,546029,13374643,651318,2545734
 wf_f75ea188-7de,W2,W2 EIC-equipment,1,claude-opus-5-5,178,126393,278458,16996179,405029,2679833
-wf_f822c617-a70,W7,W7FIX integration equipment (25_ALL) + recheck,2,claude-opus-5-5,194,169238,540357,16756660,709789,3197496
+wf_f822c617-a70,W7,W7FIX integration equipment (25_ALL) + recheck,2,claude-opus-5-5,238,207496,605441,21636705,813175,3958190
 wf_fcb202f7-b7d,W7,"W7 audit equipment B2 (TEPCO,CHUBU,JPOWER,KANEMATSU)",1,claude-opus-5-5,150,92946,306697,16797078,399793,2527959
