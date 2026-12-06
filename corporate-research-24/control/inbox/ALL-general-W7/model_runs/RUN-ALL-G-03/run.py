@@ -2,7 +2,7 @@
 入力: input/hypotheses.csv, validations.csv（総合層の全V）, ref_sources.csv（data_refs→資料IDの解決、主張の重み）, sources.csv
 判定の点数: supports=+1, mixed=0, contradicts=-1, inconclusive=除外。支持指数 S=Σw·d/Σw（|S|≥0.33で支持/反する、未満は混合）。
 フィルタ: A=全V / P=一次（自社の法定・適時開示等）に到達できるVのみ / I=自社以外の独立原典（官公庁・統計・国会・司法・学術・報道）に到達できるVのみ
-          / U=未確認資料（metadata_only・not_retrieved・二重登録）だけに依拠するVを除外 / O=事後（is_out_of_sample=true）のみ / W=主張の重み（信頼性+独立性+直接性）で加重
+          / U=未確認資料（metadata_only・not_retrieved）だけに依拠するVを除外（二重登録は到達可能として扱い、系統数では1と数える） / O=事後（is_out_of_sample=true）のみ / W=主張の重み（信頼性+独立性+直接性）で加重
 手順: python3 run.py > output.txt"""
 import csv, collections
 from pathlib import Path
@@ -42,12 +42,12 @@ def profile(v):
             srcs.append(s)
             try: ws.append(sum(int(r[k]) for k in ('w_reliability', 'w_independence', 'w_directness')))
             except ValueError: pass
-    acc = [s for s in srcs if s['access_status'] not in UNVER and not s['duplicate_of']]
+    acc = [s for s in srcs if s['access_status'] not in UNVER]  # 二重登録（duplicate_of）は到達可能だが独立系統には数えない
     return {'n_src': len({s['id'] for s in srcs}),
             'P': any(s['kind'] in PRIMARY for s in acc), 'I': any(s['kind'] in INDEP for s in acc),
             'U': bool(srcs) and not acc, 'none': not srcs,
             'w': (sum(ws) / len(ws)) if ws else 4.5,
-            'families': {s['origin_family'] or s['id'] for s in acc}}
+            'families': {s['duplicate_of'] or s['origin_family'] or s['id'] for s in acc}}
 def idx(pairs):
     tw = sum(w for w, d in pairs)
     return None if not pairs or tw == 0 else sum(w * d for w, d in pairs) / tw
