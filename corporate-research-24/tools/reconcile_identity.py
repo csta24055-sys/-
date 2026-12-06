@@ -20,6 +20,7 @@ def norm_name(s):
     s = re.sub(r'[\s　]', '', str(s))
     # drop annotations such as （英訳名 ...） / (通称 ...) appended by workers
     s = re.sub(r'[（(][^）)]*[）)]', '', s)
+    s = re.split(r'[。、，,；;]', s)[0]  # drop trailing explanatory sentences
     s = s.replace('株式会社', '').replace('(株)', '').replace('（株）', '')
     return s
 
@@ -54,13 +55,29 @@ def reconcile(cid, sources):
             if prop.get(k) in (None, '', []) and check.get(k) not in (None, '', []):
                 out[k] = check[k]
                 single.append(k)
-    out['single_source_fields'] = single  # stated by only one W1 task; not cross-checked
+    # gap-fill supplements (role=supplement, e.g. <ID>-<layer>-W1B) fill fields still missing
+    for k2, v2 in sorted(cands.items()):
+        if v2.get('role') == 'supplement':
+            for k in ('legal_name_en', 'corporate_number', 'securities_code', 'established', 'headquarters'):
+                if out.get(k) in (None, '', []) and v2.get(k) not in (None, '', []):
+                    out[k] = v2[k]
+                    single.append(f'{k} ({k2})')
+            if norm_name(v2.get('legal_name')) and norm_name(v2.get('legal_name')) != norm_name(prop.get('legal_name')):
+                issues.append(f'legal_name differs (supplement {k2}): {prop.get("legal_name")} / {v2.get("legal_name")}')
+            for k in ('corporate_number', 'securities_code'):
+                a, b = norm_num(prop.get(k)) or norm_num((check or {}).get(k)), norm_num(v2.get(k))
+                if a and b and a != b:
+                    issues.append(f'{k} differs (supplement {k2}): {a} / {b}')
+    out['single_source_fields'] = single  # stated by only one task; not cross-checked
     srcs = [s for s in (prop.get('source_ids') or []) if s in sources]
     missing = [s for s in (prop.get('source_ids') or []) if s not in sources]
     if missing:
         issues.append(f'unresolved source_ids {missing}')
     if check:
         srcs += [s for s in (check.get('source_ids') or []) if s in sources and s not in srcs]
+    for k2, v2 in sorted(cands.items()):
+        if v2.get('role') == 'supplement':
+            srcs += [x for x in (v2.get('source_ids') or []) if x in sources and x not in srcs]
     out['source_ids'] = srcs
     if not prop.get('legal_name') or not srcs:
         issues.append('proposal lacks legal_name or resolvable sources')

@@ -52,3 +52,10 @@
 - 改定エンベロープ（cost_weighted、合計 ≈110M）：W1 ≈ 39M（35%）／W2–W4 ≤ 14M（13%）／W5–W6 ≤ 30M（27%）／W7 ≥ 27M（25%、留保）。停止条件：累計が 99M（90%）に達した時点で新規起動を止め checkpoint を保存。
 - 効率化：W5 前に統括が会社×層ごとの証拠パック（`shared/packs/<ID>_<layer>.md`、正本台帳からの機械生成）を作り、執筆者のツール呼出し回数を削減する。
 - 薄い単位（資料数 < 10：MARUBENI-general 6、SUMITOMO_CORP-general 7、SUMITOMO_CORP-equipment 6、KANEMATSU-equipment 4、KEPCO-equipment 7、CHUBU-general 8、KANEMATSU-general 8、SOJITZ-general 9、SANKI-equipment 9、TOYOTA_TSUSHO-equipment 9）：独立した補充収集波は設けず、W2 クラスタ検証者の追加証拠と、W5 執筆時の限定補充（上限 25 呼出し、W1 の blockers を明示）で対応する。初期考察は凍結済みのため、補充証拠は凍結後の別記録として扱う。
+
+## 5b. W1B 補充収集波（2026-12-06 追加）
+- 原因：W1 後半で WebSearch の共有利用枠が枯渇し（ワーカー申告「200回/ターン」）、12単位で最新/約10年前の有報または外部独立資料が欠落（audit/issues.csv W1-ACC-01）。
+- 対応：W1B（Sonnet/medium、`<ID>-<layer>-W1B`、名前空間 `<ID>-G2`/`<ID>-E2`）。凍結済み初期考察は変更せず、凍結後の証拠追加のみ。WebSearch は1体12回まで、Exa 検索を代替手段とし、検索要約は出典にしない（原本を開いて登録）。第三者の EDINET 索引（yuhodb 等）は書類ID探索にのみ使い、引用は EDINET 原本 PDF。
+- 対象：MISI-E, KANEMATSU-E, EXEO-G, TAISEI-G, SUMITOMO_CORP-E, KEPCO-E, ITOCHU-G, MEC-E, MJD-E, TAKENAKA-E, MARUBENI-G, SUMITOMO_CORP-G。W5 の限定補充（THIN）は W1B 対象外の薄い単位（CHUBU-G, KANEMATSU-G, SOJITZ-G, SANKI-E, TOYOTA_TSUSHO-E）に限定。
+- W2 の順序：W1B 対象が属するクラスタ層（TRS-E, TRG-E, EIC-G, GCN-G, RED-E）は W1B マージ後に起動。既に起動済みの W2（PWR-E, TRG-G）が参照できなかった補充証拠は W4 横断検証と W5 の起点再検証で扱う。
+- 層独立性の露出（正本台帳の全文grepで他層の表題行が表示された3件）は audit/issues.csv W1-IND-01〜03 に記録。以後は層別証拠パックで正本の全文grepを不要化。
