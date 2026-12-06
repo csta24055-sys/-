@@ -1,6 +1,6 @@
 # TAKASAGO｜equipment｜企業構造モデル
 
-作成：TAKASAGO-equipment-W5（2026-12-06）。状態：W5草稿（W7で独立監査）。正式報告書は reports/equipment/20_TAKASAGO.md。
+作成：TAKASAGO-equipment-W5（2026-12-06）。状態：W7修正版（独立監査 AUDIT-equipment-B5-W7 の指摘対応・再検証待ち、修正 TAKASAGO-equipment-W7FIX・2026-12-06）。正式報告書は reports/equipment/20_TAKASAGO.md。
 
 ## 1. 目的と型
 - **何を表すか**：高砂熱学工業の設備・環境工学上の構造を、少数の変数・関係・遅れで表した等価構造モデル。
@@ -19,13 +19,13 @@
 | s | 産業設備比率 | 24.9%→53.7%（FY2014→FY2025）。上期の売上分解では65.5%→54.6% | C-HVC-E-001、C-TAKASAGO-ER-002 |
 | m | 完成工事総利益率 | 7.3%（FY2012）→25.2%（FY2025） | C-HVC-E-001 |
 | m_common | 同業同期成分 | FY2022→FY2025：高砂+11.3pt、三機+8.7pt、新菱+7.9pt。上期は三機+4.1pt、ダイダン+4.4pt | C-HVC-E-006、C-TAKASAGO-ER-005 |
-| m_idio | 個社成分 | FY2026上期は同業比で約−5pt | C-TAKASAGO-ER-005、C-TAKASAGO-ER-006 |
+| m_idio | 個社成分 | FY2026上期は同業比で約−5pt（高砂・三機は連結売上総利益率、ダイダンは連結完成工事総利益率で定義が異なる。変化幅の目安） | C-TAKASAGO-ER-005、C-TAKASAGO-ER-006 |
 | N | 提出会社の要員（可変の抵抗） | 1,858→2,469人。1人当たり完工は±15%程度動く | C-TAKASAGO-E-038、C-TAKASAGO-ER-008 |
 | r | 施工の抵抗（暑熱・人手不足・資機材） | 定性的。T-Base/BIMで低減を図る | C-TAKASAGO-E-042、C-TAKASAGO-E-046 |
 | k | 保守売上比 | 7.39〜8.79%（FY2013〜FY2025） | C-TAKASAGO-ER-007 |
 | A | 買収による運用期事業 | タイのEMS・運用保守（取得原価1,968百万円、60%） | C-TAKASAGO-ER-004 |
 | K | 技術知識の蓄積（研究費・論文） | 研究費3,931百万円。J-STAGEは本体211、ピーマック20、TMES11 | C-TAKASAGO-E-006、C-TAKASAGO-ER-010 |
-| E12, E3 | Scope1+2、Scope3 | 8.2千t、5,402.5千t（FY2025速報） | C-TAKASAGO-E-030 |
+| E12, E3 | Scope1+2、Scope3 | 8.2千t、5,402.5千t（FY2025速報）。E3原単位は連結売上百万円あたり約12.7t（1億円あたり約1,274t） | C-TAKASAGO-E-030、C-TAKASAGO-EF-001 |
 | L | WLC/LCAの算定・開示 | 検討段階。制度は2028年度目途 | C-TAKASAGO-E-033、C-HVC-E-022 |
 
 ## 3. 関係（テキスト図）
@@ -48,7 +48,7 @@
 ## 4. パラメータと根拠
 - **遅れ τ**
   - 受注から完工まで1〜2期。繰越は約1.0〜1.2年分（C-HVC-E-009）。
-  - FY2025の産業受注減が、FY2026上期の売上構成（s）に約0.5〜1年で現れた（C-TAKASAGO-E-018、C-TAKASAGO-ER-002）。
+  - FY2025の産業受注減（提出会社単体）とFY2026上期の売上構成（s、連結）の低下は、時期の順序として整合する（C-TAKASAGO-E-018、C-TAKASAGO-ER-002）。ただし基準が異なり、前年同期の大型半導体案件の完工集中の反動（完工時期の偏り）でも説明できるため、遅れ約0.5〜1年は未検定の仮置き値である（W7修正、AUD-EQU-TAKASAGO-03）。
 - **ミックス寄与の上限**
   - 区分の粗利差を20ptと仮定した場合、ミックスで説明できるのはFY2011→FY2025の上昇の32%以下、FY2022→FY2025の14%以下（C-HVC-E-003、RUN-HVC-E-01）。
   - FY2026上期は最大−2.2pt（C-TAKASAGO-ER-006）。
@@ -58,13 +58,13 @@
 - **繰越比の先行性**：高砂単体では、利益率の上昇開始（FY2023）が繰越比の上昇（FY2024〜）に先行した（C-TAKASAGO-ER-009）。
 - **要員の弾性**：FY2016→FY2018に要員+5.2%、完工+22.0%（C-TAKASAGO-ER-008）。FY2022→FY2024の三機など、同業にも同型の例がある（K-HVC-E-003）。
 - **保守比率 k**：7.39〜8.79%（C-TAKASAGO-ER-007）。FY2026上期の保守受注比率は10.5%で、買収した会社の損益を初めて取り込んだ期にあたる（C-TAKASAGO-ER-001、C-TAKASAGO-ER-004）。
-- **排出**：E12/E3 ≈ 0.15%（C-TAKASAGO-E-030）。E3の原単位は約12.7t/億円（C-HVC-E-015）。
+- **排出**：E12/E3 ≈ 0.15%（C-TAKASAGO-E-030）。E3の原単位は約12.7t/百万円（約1,274t/億円、C-TAKASAGO-EF-001、M-TAKASAGO-EF-001）。W5版の「約12.7t/億円」は C-HVC-E-015 の単位誤り（100倍）に由来し、W7で訂正した（AUD-EQU-TAKASAGO-01）。
 
 ## 5. 検証状態
 
 | 関係 | 対応する仮説 | 状態 |
 |---|---|---|
-| m = m_common + m_idio | H-TAKASAGO-ER-01（v3、本タスク作成） | 未検証（FY2026有報で判定） |
+| m = m_common + m_idio | H-TAKASAGO-ER-01（v3、W5作成） | 別担当W6Vは inconclusive（V-VAL-E-051）。判定期日2027-07-31（FY2026有報）、予測3は2028-07-31 |
 | s が m を牽引 | H-TAKASAGO-E-01 | 棄却（V-HVC-E-001、V-HVC-E-012、V-TAKASAGO-ER-001、V-TAKASAGO-ER-002） |
 | 区分共通の採算改善が主因 | H-HVC-E-02 | mixed（V-TAKASAGO-ER-006）。H-TAKASAGO-ER-01へ置換 |
 | 容量逼迫が価格に出る | H-HVC-E-01 | mixed（V-XE-007、V-XE-008、V-TAKASAGO-ER-005） |
@@ -72,13 +72,13 @@
 | N は硬い上限 | H-SANKI-E-01 | 棄却（V-HVC-E-008、V-TAKASAGO-ER-003） |
 | k は約8%で安定、動かすのは A | H-HVC-E-04 | 中間点検は inconclusive（V-TAKASAGO-ER-008）。旧版H-TAKASAGO-E-03は棄却（V-TAKASAGO-ER-004） |
 | 運用便益は所有・運転者に帰属 | H-XE-05 | supports（V-TAKASAGO-ER-012） |
-| 知識は役割ごとの法人名義に現れる | H-XE-01 | supports・弱（V-TAKASAGO-ER-009） |
+| 知識は役割ごとの法人名義に現れる | H-XE-01 | supports・弱（V-TAKASAGO-ER-009）。本体名義（211件）にも方式開発・実証があり、保守子会社に偏るのは運転段階の検証の種類に限る |
 | L は制度後に現れる | H-HVC-E-03 | inconclusive（V-TAKASAGO-ER-007） |
 | E3の変動は構成で決まる | H-HVC-E-05 | 高砂では未検証（データなし） |
 | 会計回路 | H-XE-03 | inconclusive（V-TAKASAGO-ER-011） |
 
 ## 6. 適用限界
-- **基準の差**：上期の連結値は、通期の単体 m の代理である。設備機器セグメントを含み、季節性もある。
+- **基準の差**：上期の連結値は、通期の単体 m の代理である。設備機器セグメントを含み、季節性もある。同業比較では売上総利益率（高砂・三機）と完成工事総利益率（ダイダン）が混在する。
 - **欠けているデータ**：区分別の粗利が非開示で、m_idio の内訳（構成・時期・連結範囲）は分離できない。
 - **比喩が破綻する点**
   - 資金・知識・排出には保存則がない。
