@@ -176,7 +176,7 @@
 | H-SUMITOMO_CORP-G-03（v1） | 単体小・出向1/3・権限は戦略単位へ集約 | V-TRG-G-015（mixed）、V-SUMITOMO_CORP-GR-002（mixed） | 出向比率は山型。v2 H-TRG-G-12へ。権限は検証不能 |
 | H-TRG-G-03（v2） | 損失年は一過性主導（非対称） | V-XG-012（電力へ転用で contradicts）、V-SUMITOMO_CORP-GR-005（mixed） | v3 H-SUMITOMO_CORP-GR-002（外乱の型で条件付け）に改訂 |
 | H-TRG-G-04（v2） | 持分比率は1〜3年で主に利益蓄積で回復 | V-XG-011（mixed）、V-SUMITOMO_CORP-GR-004（mixed） | 時定数は支持、経路は比率では不成立の回あり。v3へ |
-| H-TRG-G-05（v2） | 減損は市況ピーク取得・ショック期顕在化で同期 | V-XG-013（mixed） | 本タスクでは再検証せず（住友商事の損失年はFY2014・FY2019・FY2020・FY2023で、うち3年が市況ショック期） |
+| H-TRG-G-05（v2） | 減損は市況ピーク取得・ショック期顕在化で同期 | V-XG-013（mixed） | 本タスクでは再検証せず（住友商事の損失・大幅減益年はFY2014・FY2019・FY2020・FY2023で、うちFY2023を除く3年が市況ショック期） |
 | H-TRG-G-10（v1） | 本体人員は連結に非弾性（<0.2） | V-XG-001（mixed）、V-XG-002（contradicts：他業種）、V-SUMITOMO_CORP-GR-003（supports） | 住友商事では推定法によらず成立。他業種への転用は不成立（X-XG-001・002・004・005はrefuted） |
 | H-TRG-G-12（v2） | 単体4,700〜5,300人・出向30〜36% | V-SUMITOMO_CORP-GR-006（mixed） | 過去適合は概ね良好、「緩やかに低下」は2018年以降に限る。予測は前向き**未検証** |
 | H-XG-02（v1） | 人員弾性は成長経路で決まる | V-SUMITOMO_CORP-GR-007（supports） | 子会社層の成長への非反応は支持。内部成長側は住友商事では検定対象なし |
@@ -220,7 +220,7 @@
 | 役割 | 変数 | 住友商事での観測 | 証拠 |
 |---|---|---|---|
 | 駆動差 | 資源価格・需要の外乱 m | 石炭・鉄鉱石・ニッケル価格、コロナ、中東 | C-SUMITOMO_CORP-G-017、C-SUMITOMO_CORP-GR-006、C-SUMITOMO_CORP-G-038 |
-| 容量（額） | 持分額 E | 1.35〜4.6兆円台、ショック後1〜3年で回復 | C-SUMITOMO_CORP-GR-005、C-SUMITOMO_CORP-GR-010 |
+| 容量（額） | 持分額 E | 0.73兆円（FY2003）→約4.6兆円（FY2025、推計）、ショック後1〜3年で回復 | C-SUMITOMO_CORP-GR-005、C-SUMITOMO_CORP-GR-010 |
 | 容量（比） | 持分比率 ER＝E／TA | 総資産の膨張・縮小で額と独立に変動 | C-SUMITOMO_CORP-GR-001、C-SUMITOMO_CORP-GR-010 |
 | 流入 | 当期利益 g、OCI | FY2021〜22のOCI寄与約33% | C-SUMITOMO_CORP-GR-010 |
 | 抵抗・遅れ τ | 出資の評価確定までの時間 | アンバトビーで10年以上・4回の計上 | C-SUMITOMO_CORP-G2-003、C-SUMITOMO_CORP-GR-007 |
