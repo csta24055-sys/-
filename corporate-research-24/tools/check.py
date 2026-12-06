@@ -186,11 +186,13 @@ def inspect(mode='scaffold'):
             errors.append(f'bad hypothesis status {r["id"]}')
     hmap = {h['id']: h for h in data['hypotheses']}
     superseded = set()
+    successors = {}
     for r in data['hypotheses']:
         if r.get('supersedes'):
             if r['supersedes'] not in hids:
                 errors.append(f'supersedes unresolved {r["id"]}')
             superseded.add(r['supersedes'])
+            successors.setdefault(r['supersedes'], set()).add(r['id'])
     for r in data['validations'] + data['transfers']:
         if r['hypothesis_id'] not in hids:
             errors.append('orphan hypothesis ' + r['id'])
@@ -279,7 +281,9 @@ def inspect(mode='scaffold'):
                     errors.append(f'empty section {r["report_id"]}: {h}')
             if r.get('author') and r['reviewer'] and r['author'] == r['reviewer']:
                 errors.append(f'self-review {r["report_id"]}')
-            stale = sorted(x for x in cited if x in superseded)
+            # citing a superseded version is allowed only together with a successor (honest history);
+            # citing it alone means the report relies on a stale hypothesis version
+            stale = sorted(x for x in cited if x in superseded and not (successors.get(x, set()) & cited))
             if stale:
                 errors.append(f'report cites superseded hypotheses {r["report_id"]}: {stale[:5]}')
     if mode == 'final':
