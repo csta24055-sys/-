@@ -294,5 +294,136 @@
    "V-SOJITZ-GF-001"
   ],
   "found_by": "SOJITZ-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-003"
+  ],
+  "problem": "豊田通商のOCI約3,343億円は少数株主分を含む値（C-TOYOTA_TSUSHO-GF-001）。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-001"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-004"
+  ],
+  "problem": "「作成者外で7件中7件」は集合が違い、予測1の比は判別力が低く、予測2は交絡。mixed→inconclusive（標本内）（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-002"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-002"
+  ],
+  "problem": "補足『回復時間を決めるのは比』は判別力のない比較による。判定contradictsは不変（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-003"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-006"
+  ],
+  "problem": "不等式の向きが逆（持分法を全額一過性とすると一過性が実態を上回る）。mixed→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-004"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-010"
+  ],
+  "problem": "三機FY2023・FY2024の欠落。受注残の厚い局面の売上/人は混在。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-005"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-013"
+  ],
+  "problem": "会社定義は揃っておらず値は暫定。contradicts→mixed（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-006"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-014"
+  ],
+  "problem": "標本内の整合確認をsupportsとした。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-007"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-015"
+  ],
+  "problem": "標本内の整合確認をsupportsとした。双日FY2020の分類は条件付き。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-008"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "V-ALL-G-005"
+  ],
+  "problem": "双日FY2020を実態主導に数えた。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "V-ALL-GF-009"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "C-ALL-G-001"
+  ],
+  "problem": "推論を観測事実として扱い、事例の集合と判別力を誤った（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "C-ALL-GF-001"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "C-ALL-G-002"
+  ],
+  "problem": "鹿島FY2022の要因を『未確認』（実際は総資産+18.5%の分母膨張）、大成の低下を『自発的』とした（分母膨張と自己株式取得の混在）（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "C-ALL-GF-002",
+   "C-ALL-GF-003"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "C-ALL-G-003"
+  ],
+  "problem": "『定義を揃えると』は誤り（会社定義は不揃いで値は暫定）（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "C-ALL-GF-004"
+  ],
+  "found_by": "ALL-general-W7FIX"
+ },
+ {
+  "ids": [
+   "C-ALL-G-004"
+  ],
+  "problem": "三機FY2023・FY2024を使わず『売上/人は上がらず』とした（FY2023 +14.9%、FY2024 +14.3%）（統合監査 AUDIT-ALL-general-W7 の指摘）",
+  "correct_ids": [
+   "C-ALL-GF-005"
+  ],
+  "found_by": "ALL-general-W7FIX"
  }
 ]

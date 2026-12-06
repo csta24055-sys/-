@@ -31,3 +31,16 @@
 | K-KAJIMA-ER-001, V-KAJIMA-ER-006 | 「総合建設のScope1+2は施工の活動量が支配する」の根拠はScope1と現場燃料（構成要素どうし）の連動で、燃料と完成工事高・売上はFY2023〜FY2025で逆方向の年がある。欠ける項は現場燃料消費＝活動量×燃料原単位（AUD-EQU-KAJIMA-01） | C-KAJIMA-EF-002 | KAJIMA-equipment-W7FIX |
 | C-SOJITZ-GR-013, M-SOJITZ-GR-020 | 執行役員の兼任者は8名ではなく9名（欧州総支配人兼双日欧州会社社長の漏れ）（AUD-GEN-SOJITZ-04） | C-SOJITZ-GF-005 | SOJITZ-general-W7FIX |
 | V-SOJITZ-GR-006, K-SOJITZ-GR-01 | FY2020の「実態主導」判定は条件付き：持分法△101億円のうち92億円以上が一過性なら判定は逆転する。反例K-SOJITZ-GR-01は確定扱いしない（AUD-GEN-SOJITZ-01） | V-SOJITZ-GF-001 | SOJITZ-general-W7FIX |
+| V-ALL-G-003 | 豊田通商のOCI約3,343億円は少数株主分を含む値（C-TOYOTA_TSUSHO-GF-001）。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-001 | ALL-general-W7FIX |
+| V-ALL-G-004 | 「作成者外で7件中7件」は集合が違い、予測1の比は判別力が低く、予測2は交絡。mixed→inconclusive（標本内）（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-002 | ALL-general-W7FIX |
+| V-ALL-G-002 | 補足『回復時間を決めるのは比』は判別力のない比較による。判定contradictsは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-003 | ALL-general-W7FIX |
+| V-ALL-G-006 | 不等式の向きが逆（持分法を全額一過性とすると一過性が実態を上回る）。mixed→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-004 | ALL-general-W7FIX |
+| V-ALL-G-010 | 三機FY2023・FY2024の欠落。受注残の厚い局面の売上/人は混在。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-005 | ALL-general-W7FIX |
+| V-ALL-G-013 | 会社定義は揃っておらず値は暫定。contradicts→mixed（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-006 | ALL-general-W7FIX |
+| V-ALL-G-014 | 標本内の整合確認をsupportsとした。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-007 | ALL-general-W7FIX |
+| V-ALL-G-015 | 標本内の整合確認をsupportsとした。双日FY2020の分類は条件付き。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-008 | ALL-general-W7FIX |
+| V-ALL-G-005 | 双日FY2020を実態主導に数えた。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-009 | ALL-general-W7FIX |
+| C-ALL-G-001 | 推論を観測事実として扱い、事例の集合と判別力を誤った（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-001 | ALL-general-W7FIX |
+| C-ALL-G-002 | 鹿島FY2022の要因を『未確認』（実際は総資産+18.5%の分母膨張）、大成の低下を『自発的』とした（分母膨張と自己株式取得の混在）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-002, C-ALL-GF-003 | ALL-general-W7FIX |
+| C-ALL-G-003 | 『定義を揃えると』は誤り（会社定義は不揃いで値は暫定）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-004 | ALL-general-W7FIX |
+| C-ALL-G-004 | 三機FY2023・FY2024を使わず『売上/人は上がらず』とした（FY2023 +14.9%、FY2024 +14.3%）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-005 | ALL-general-W7FIX |
