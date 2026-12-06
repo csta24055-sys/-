@@ -1,0 +1,98 @@
+{
+ "task_id": "XFER-equipment-PWR-W2",
+ "namespace": "PWR-E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "TEPCO-equipment-hypotheses",
+  "KEPCO-equipment-hypotheses",
+  "CHUBU-equipment-hypotheses",
+  "JPOWER-equipment-hypotheses",
+  "XFER-equipment-PWR"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/TEPCO_hypotheses.md",
+   "dest": "companies/TEPCO/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TEPCO_validation.md",
+   "dest": "companies/TEPCO/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KEPCO_hypotheses.md",
+   "dest": "companies/KEPCO/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KEPCO_validation.md",
+   "dest": "companies/KEPCO/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/CHUBU_hypotheses.md",
+   "dest": "companies/CHUBU/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/CHUBU_validation.md",
+   "dest": "companies/CHUBU/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/JPOWER_hypotheses.md",
+   "dest": "companies/JPOWER/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/JPOWER_validation.md",
+   "dest": "companies/JPOWER/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/equipment_PWR.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-PWR-E-01",
+   "dest": "evidence/model_runs/RUN-PWR-E-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-PWR-E-02",
+   "dest": "evidence/model_runs/RUN-PWR-E-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-PWR-E-03",
+   "dest": "evidence/model_runs/RUN-PWR-E-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-PWR-E-04",
+   "dest": "evidence/model_runs/RUN-PWR-E-04",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-PWR-E-05",
+   "dest": "evidence/model_runs/RUN-PWR-E-05",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "tepco.co.jp・kepco.co.jp 403、chuden.co.jp 応答なし：統合報告書・ESGデータ集・FY2025有報（TEPCO・KEPCO）は未取得（H-TEPCO-E-04はinconclusive）",
+  "J-STAGEは所属メタデータのみ（本文未読）。affil検索は子会社・共著者を区別できない",
+  "トーエネック第100〜107期と中部電力・東京電力のJERA承継前のセグメント別設備投資は未取得（H-PWR-E-09は未検証）",
+  "J-POWER FY2019〜2021の環境補足PDFは404",
+  "改訂・新規仮説H-PWR-E-01〜12は独立性規則により本タスクで検証していない（横断段階で検証）"
+ ]
+}
