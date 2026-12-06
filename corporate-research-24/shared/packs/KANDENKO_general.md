@@ -4,27 +4,101 @@
 
 ```json
 {
- "status": "unverified",
- "legal_name": null,
- "legal_name_en": null,
+ "status": "verified",
+ "legal_name": "株式会社関電工",
+ "legal_name_en": "KANDENKO CO.,LTD.",
  "corporate_number": null,
- "securities_code": null,
- "listed": null,
- "established": null,
- "headquarters": null,
- "boundaries": [],
- "consolidation_notes": null,
- "single_source_fields": null,
- "verification_issues": null,
- "source_ids": []
+ "securities_code": "1942",
+ "listed": true,
+ "established": "1944-09（関東電気工事株式会社として設立。1984-09に商号変更）",
+ "headquarters": "東京都港区芝浦4丁目8番33号",
+ "boundaries": [
+  {
+   "period": "1944-09〜1984-09",
+   "entity": "関東電気工事株式会社",
+   "relation": "predecessor",
+   "scope_note": "旧商号。同一法人",
+   "source_ids": [
+    "S-KANDENKO-G-001"
+   ]
+  },
+  {
+   "period": "1984-09〜",
+   "entity": "株式会社関電工（単体）",
+   "relation": "self",
+   "scope_note": "単体（提出会社）",
+   "source_ids": [
+    "S-KANDENKO-G-001",
+    "S-KANDENKO-G-003"
+   ]
+  },
+  {
+   "period": "2015-04〜2026-03",
+   "entity": "関電工グループ（連結、連結子会社30社＋提出会社。持分法投資損益『－』）",
+   "relation": "self",
+   "scope_note": "連結。持分法適用会社は短信上認識されず（持分法投資損益『－』）。川崎設備工業は50.1%の連結子会社",
+   "source_ids": [
+    "S-KANDENKO-G-001",
+    "S-KANDENKO-G-006"
+   ]
+  },
+  {
+   "period": "2016-03以前",
+   "entity": "東京電力株式会社（現・東京電力ホールディングス）",
+   "relation": "parent",
+   "scope_note": "46.15%保有。有価証券報告書上は『その他の関係会社』。2016-04の持株会社移行に伴い保有株は東京電力パワーグリッドへ承継",
+   "source_ids": [
+    "S-KANDENKO-G-003"
+   ]
+  },
+  {
+   "period": "2016-04〜",
+   "entity": "東京電力パワーグリッド株式会社",
+   "relation": "parent",
+   "scope_note": "直接46.4%・間接0.3%。『その他の関係会社』（HDは間接47.2%）。東電側が関電工を連結・持分法のどちらに区分しているかは東電側資料未確認",
+   "source_ids": [
+    "S-KANDENKO-G-001",
+    "S-KANDENKO-G-006"
+   ]
+  }
+ ],
+ "consolidation_notes": "関電工は東京電力グループの持分法関連会社ではなく、東電グループが議決権の約46〜47%を保有する『その他の関係会社』関係にある上場会社として開示されている。関電工の連結持分法投資損益は『－』。東電側の会計区分（子会社／持分法適用）は本タスクで未確認であり、東電の有価証券報告書での確認が必要。法人番号は未確認。",
+ "single_source_fields": [],
+ "verification_issues": [],
+ "source_ids": [
+  "S-KANDENKO-G-001",
+  "S-KANDENKO-G-003",
+  "S-KANDENKO-G-006",
+  "S-KANDENKO-E-001",
+  "S-KANDENKO-E-009",
+  "S-KANDENKO-E-017"
+ ]
 }
 ```
 
-## 資料（16）
+## 資料（34）
 
 | ID | 種別 | 発行者 | 発行日 | 対象期 | アクセス | 重複元 | 表題 | 所在 |
 |---|---|---|---|---|---|---|---|---|
 | S-CORE-018 | market_data_aggregator | Yahoo Finance (二次集約データ) | None | 2000-12-31〜2026-12-04 | full |  | Yahoo Finance chart API 月次株価 1942.T (Kandenko Co.,Ltd.) | https://query1.finance.yahoo.com/v8/finance/chart/1942.T?range=max&interval=1mo&events=div,split |
+| S-EIC-G-001 | securities_report | 株式会社関電工 | 2005-06 | FY2004 (2004-04-01〜2005-03-31) | partial |  | 株式会社関電工 有価証券報告書 第91期（2004年4月〜2005年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/91_yukasyoken.pdf |
+| S-EIC-G-002 | securities_report | 株式会社関電工 | 2006-06 | FY2005 | partial |  | 株式会社関電工 有価証券報告書 第92期（2005年4月〜2006年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/92_yukasyoken.pdf |
+| S-EIC-G-003 | securities_report | 株式会社関電工 | 2007-06 | FY2006 | partial |  | 株式会社関電工 有価証券報告書 第93期（2006年4月〜2007年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/93_yukasyoken.pdf |
+| S-EIC-G-004 | securities_report | 株式会社関電工 | 2009-06 | FY2008（前期欄FY2007、主要指標FY2004–FY2008） | partial |  | 株式会社関電工 有価証券報告書 第95期（2008年4月〜2009年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/95_yukasyoken.pdf |
+| S-EIC-G-005 | securities_report | 株式会社関電工 | 2010-06 | FY2009 | partial |  | 株式会社関電工 有価証券報告書 第96期（2009年4月〜2010年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/96_yukasyoken.pdf |
+| S-EIC-G-006 | securities_report | 株式会社関電工 | 2011-06 | FY2010 | partial |  | 株式会社関電工 有価証券報告書 第97期（2010年4月〜2011年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/97_yukasyoken.pdf |
+| S-EIC-G-007 | securities_report | 株式会社関電工 | 2012-06 | FY2011 | partial |  | 株式会社関電工 有価証券報告書 第98期（2011年4月〜2012年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/98_yukasyoken.pdf |
+| S-EIC-G-008 | securities_report | 株式会社関電工 | 2013-06 | FY2012 | partial |  | 株式会社関電工 有価証券報告書 第99期（2012年4月〜2013年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/99_yukasyoken.pdf |
+| S-EIC-G-009 | securities_report | 株式会社関電工 | 2014-06 | FY2013（主要指標FY2009–FY2013） | partial |  | 株式会社関電工 有価証券報告書 第100期（2013年4月〜2014年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/100_yukasyoken.pdf |
+| S-EIC-G-010 | securities_report | 株式会社関電工 | 2015-06 | FY2014 | partial |  | 株式会社関電工 有価証券報告書 第101期（2014年4月〜2015年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/101_yukasyoken.pdf |
+| S-EIC-G-011 | securities_report | 株式会社関電工 | 2017-06 | FY2016 | partial | S-EIC-E-001 | 株式会社関電工 有価証券報告書 第103期（2016年4月〜2017年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ANLF.pdf |
+| S-EIC-G-012 | securities_report | 株式会社関電工 | 2019-06 | FY2018 | partial |  | 株式会社関電工 有価証券報告書 第105期（2018年4月〜2019年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/105_yukasyokeni86xvafyfkkv67p3a0wj.pdf |
+| S-EIC-G-013 | securities_report | 株式会社関電工 | 2020-06 | FY2019（主要指標FY2015–FY2019） | partial | S-KANDENKO-E-005 | 株式会社関電工 有価証券報告書 第106期（2019年4月〜2020年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IWCB.pdf |
+| S-EIC-G-014 | securities_report | 株式会社関電工 | 2022-06 | FY2021（収益認識会計基準の適用初年度） | partial | S-KANDENKO-E-003 | 株式会社関電工 有価証券報告書 第108期（2021年4月〜2022年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OAUS.pdf |
+| S-EIC-G-015 | securities_report | 株式会社関電工 | 2023-06 | FY2022 | partial | S-KANDENKO-E-002 | 株式会社関電工 有価証券報告書 第109期（2022年4月〜2023年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QZP5.pdf |
+| S-EIC-G-016 | securities_report | 株式会社関電工 | 2024-06 | FY2023 | partial | S-KANDENKO-E-004 | 株式会社関電工 有価証券報告書 第110期（2023年4月〜2024年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TPUR.pdf |
+| S-EIC-G-017 | securities_report | 株式会社関電工 | 2026-06 | FY2025（主要指標FY2021–FY2025） | partial |  | 株式会社関電工 有価証券報告書 第112期（2025年4月〜2026年3月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/1ae156d299d975e3cc7c46053e558d9f921bd0a6.pdf |
+| S-EIC-G-018 | semiannual_report | 株式会社関電工 | 2026-11 | 2026-04-01〜2026-09-30（前年同期比較付） | partial |  | 株式会社関電工 半期報告書 第113期中（2026年4月〜2026年9月） | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/c8b5cb12ed51c6b159c85dfd76c6324cd05b680b.pdf |
 | S-KANDENKO-G-001 | securities_report | 株式会社関電工（EDINET提出） | 2025-06-23 | FY2024 (2024-04-01〜2025-03-31, 第111期) | partial | S-KANDENKO-E-001 | 株式会社関電工 有価証券報告書 第111期（2024年4月〜2025年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0RO.pdf |
 | S-KANDENKO-G-002 | securities_report | 株式会社関電工（EDINET提出） | 2025-07-30 | FY2024 (2024-04-01〜2025-03-31, 第111期) 訂正 | full |  | 株式会社関電工 有価証券報告書の訂正報告書 第111期 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WEYP.pdf |
 | S-KANDENKO-G-003 | securities_report | 株式会社関電工（EDINET提出） | 2016-06-29 | FY2015 (2015-04-01〜2016-03-31, 第102期)；主要 | partial | S-KANDENKO-E-008 | 株式会社関電工 有価証券報告書 第102期（平成27年4月〜平成28年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZR3.pdf |
@@ -41,7 +115,7 @@
 | S-KANDENKO-G-014 | government | 公正取引委員会 | 2014 | 平成25年度 | not_retrieved |  | 公正取引委員会 平成25年度年次報告 第2部第2章（関電工関連記載を確認する目的） | https://www.jftc.go.jp/info/nenpou/h25/div02/div_02_02.html |
 | S-KANDENKO-G-015 | corporate_history | CiNii Research（書誌）／発行：関電工 | 1996 | 1944〜1994 | metadata_only |  | 関電工50年史 : 1944-1994（書誌） | https://cir.nii.ac.jp/crid/1970586434866044174 |
 
-## 査読記録の範囲と限界（15）
+## 査読記録の範囲と限界（33）
 
 | ID | 資料 | 範囲 | 限界 |
 |---|---|---|---|
@@ -60,8 +134,26 @@
 | R-KANDENKO-G-013 | S-KANDENKO-G-013 | excerpt | 第三者サイトの二次情報で、WebFetch（小型モデル要約）経由のため転記誤りの可能性がある。課徴金額は記載なし。一次資料（公取委命令、国交省処分）は未取得。本情報は他の一次資料で裏付けるまで暫定扱い。 |
 | R-KANDENKO-G-014 | S-KANDENKO-G-014 | metadata | アクセス制限を回避していない。公取委一次資料は未確認。 |
 | R-KANDENKO-G-015 | S-KANDENKO-G-015 | metadata | 本文は未読。所蔵館・頁数は未確認。社史由来の創業期情報は取得できていない。 |
+| R-EIC-G-001 | S-EIC-G-001 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-002 | S-EIC-G-002 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-003 | S-EIC-G-003 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-004 | S-EIC-G-004 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-005 | S-EIC-G-005 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-006 | S-EIC-G-006 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-007 | S-EIC-G-007 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-008 | S-EIC-G-008 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-009 | S-EIC-G-009 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-010 | S-EIC-G-010 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-011 | S-EIC-G-011 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-012 | S-EIC-G-012 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-013 | S-EIC-G-013 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-014 | S-EIC-G-014 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-015 | S-EIC-G-015 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-016 | S-EIC-G-016 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-017 | S-EIC-G-017 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
+| R-EIC-G-018 | S-EIC-G-018 | partial | pdftotext抽出で表の列が崩れる箇所は前期欄・当期欄を翌期報告書の前期欄と照合した。上記以外の章は未通読。自社開示で独立性は低い。 |
 
-## 主張（65）
+## 主張（80）
 
 | ID | 種別 | 期間 | タグ | 主張 | 証拠 | 限界 |
 |---|---|---|---|---|---|---|
@@ -130,8 +222,23 @@
 | C-KANDENKO-G-063 | fact | 1944-1994 | history,supplement | 1944〜1994年を対象とする『関電工50年史』（1996年、関電工発行）が存在する（CiNii書誌）。本文は未読で、創業期〜1994年の詳細は本研究で未確認である。 | S-KANDENKO-G-015@CiNii書誌(support) | 本文未読。 |
 | C-KANDENKO-G-064 | fact | FY2024 | employment | 連結会社の労使関係について有価証券報告書には『特に記載すべき事項はない』と記載されている。一方、国会答弁では関電工の労組を含む10社の労組が電力総連電工部会を構成していると言及された。 | S-KANDENKO-G-001@【従業員の状況】(3) p.10(support); S-KANDENKO-G-007@浜野議員発言(support) |  |
 | C-KANDENKO-G-065 | interpretation | FY2024 | business | FY2024の有報で、東京電力グループ向け受注の約87%が配電線工事、民間その他の受注では屋内線・環境設備工事が342,829百万円と大半を占め、事業は『電力会社向けの配電線・送配電関連』と『民間建築設備（屋内線・環境設備）』の二本柱に整理できる。 | S-KANDENKO-G-001@【受注工事高】(support) | 工種別の利益率は開示なし。 |
+| C-EIC-G-001 | fact | FY2004〜FY2014 | customer_concentration,out_of_sample | 東京電力向け連結売上比率は、FY2004 42.7%、FY2005 44.8%、FY2006 45.6%、FY2007 41.6%、FY2008 40.0%、FY2009 41.5%、FY2010 44.3%、FY2011 39.8%、FY2012 42.8%、FY2013 37.8%、FY2014 35.7%で、金額はFY2010の205,083百万円からFY2014の155,986百万円へ約24%減少した（各期「主要な相手先別の販売実績」、当期欄）。 | S-EIC-G-001@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-002@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-003@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-004@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-005@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-006@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-007@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-008@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-009@主要な相手先別の販売実績（連結）当期欄(support); S-EIC-G-010@主要な相手先別の販売実績（連結）当期欄(support) | FY2015まで相手先は東京電力㈱単体表記（2016年4月以降は東京電力グループ）。FY2007は第95期の前期欄。 |
+| C-EIC-G-002 | fact | FY2004〜FY2014 | profitability,out_of_sample | 連結営業利益はFY2004 10,109、FY2005 10,741、FY2006 4,350、FY2007 6,457、FY2008 8,858、FY2009 9,477、FY2010 10,735、FY2011 8,034、FY2012 7,364、FY2013 8,284、FY2014 9,388百万円で、営業利益率は1.0%（FY2006）〜2.5%（FY2005）に留まった。 | S-EIC-G-001@連結損益計算書（営業利益）(support); S-EIC-G-002@連結損益計算書（営業利益）(support); S-EIC-G-003@連結損益計算書（営業利益）(support); S-EIC-G-004@連結損益計算書（営業利益）(support); S-EIC-G-005@連結損益計算書（営業利益）(support); S-EIC-G-006@連結損益計算書（営業利益）(support); S-EIC-G-007@連結損益計算書（営業利益）(support); S-EIC-G-008@連結損益計算書（営業利益）(support); S-EIC-G-009@連結損益計算書（営業利益）(support); S-EIC-G-010@連結損益計算書（営業利益）(support) | 営業利益率は本タスクの算術（営業利益/連結売上）。 |
+| C-EIC-G-003 | fact | FY2020〜FY2025 | accounting_regime,customer_concentration | FY2021に収益認識会計基準を適用し、有償支給取引の収益を純額（請負金額から有償支給材料代を控除）に変更した結果、連結売上高が44,464百万円減少した（損益への影響なし）。関連当事者注記の東京電力パワーグリッドからの有償支給材料の購入はFY2020 34,003、FY2021 42,578、FY2022 43,036、FY2023 48,877、FY2024 49,989、FY2025 50,572百万円である。 | S-EIC-G-014@会計方針の変更（有償支給取引に係る収益認識）／経営成績の概況(support); S-KANDENKO-G-005@関連当事者情報（当連結会計年度）(support); S-EIC-G-015@関連当事者情報(support); S-EIC-G-016@関連当事者情報(support); S-KANDENKO-G-001@関連当事者情報(support); S-EIC-G-017@関連当事者情報(support) | 純額化された額のうち東電PG向け取引に帰属する額は開示されない（有償支給材料購入額で代理）。 |
+| C-EIC-G-004 | inference | FY2015〜FY2025 | accounting_regime,customer_concentration,RUN-EIC-G-01 | FY2021以降の東電向け売上と連結売上に東電PGの有償支給材料購入額を加えて総額近似すると、東電向け比率はFY2024で30.1%（報告値24.9%）、FY2025で29.2%（報告値24.4%）となり、FY2015（37.0%）からの低下12.0ptのうち約5.2ptは会計基準変更による。東電向け取引は総額近似でFY2015 165,459→FY2024 217,466百万円（+31%）と増加しており、「金額は横ばい・比率低下は非東電売上の増加」とする読み（C-KANDENKO-G-015）は会計要因を除くと過大である。 | S-EIC-G-014@会計方針の変更(support); S-EIC-G-017@関連当事者情報・主要な相手先別(support); S-KANDENKO-G-001@主要な相手先別・関連当事者情報(support) | 有償支給材料購入額＝純額化額という仮定に依存（FY2021は全体の純額化44,464に対し東電PG分42,578）。RUN-EIC-G-01。 |
+| C-EIC-G-005 | fact | FY2014〜FY2015 | counterexample,profitability | FY2015は東京電力向け比率が35.7%から37.0%へ上昇（+1.3pt、金額155,986→165,459百万円）した一方、連結営業利益は9,388→16,416百万円（営業利益率2.15→3.67%、+1.52pt）へ急増した。 | S-KANDENKO-G-003@主要な相手先別の販売実績（前期・当期）／連結損益計算書(support) | 同年は独禁法事案・営業停止（2013-14）の後の年であり、他要因が重なる。 |
+| C-EIC-G-006 | fact | 2025-04〜2026-09 | counterexample,out_of_sample | 2026年4–9月（未使用期間）の東京電力グループ向け売上は94,204百万円で連結売上351,534百万円の26.8%（前年同期87,369/340,638＝25.6%）に上昇し、営業利益は37,900→43,920百万円（営業利益率11.1→12.5%）に増加した。 | S-EIC-G-018@セグメント情報（東京電力グループ向け売上）・中間連結損益計算書(support) | 半期のみ。比率・利益率は本タスクの算術。経営成績の概況の文中値（942億3千8百万円）とセグメント表値（94,204）に差がある。 |
+| C-EIC-G-007 | fact | 2026-01〜2026-03 | ownership,capital_allocation,regime_change | 東京電力パワーグリッドは2026年2月に保有する関電工株式の売出しを実施し、保有は94,753千株から68,596千株（34.46%）に低下した。関電工は2026年1月29日の取締役会決議に基づき2026年2月2日にToSTNeT-3で自己株式5,392,700株（29,999百万円）を取得し、関連当事者注記はこれを東京電力パワーグリッドとの取引として記載している。FY2025の財務CFは自己株式取得30,001百万円と配当20,644百万円を含む。 | S-EIC-G-017@経営方針（本年2月の売出し）／【大株主の状況】／【自己株式の取得等の状況】／関連当事者情報／連結CF計算書(support) | 売出しの株数内訳（引受人分）は本タスクでは未確認。 |
+| C-EIC-G-008 | inference | FY2004〜FY2025 | capital_allocation,RUN-EIC-G-02 | 連結CF計算書の累計では、FY2004–FY2014の有形固定資産取得50,908百万円に対し配当27,599百万円、FY2015–FY2024は同95,620百万円に対し配当55,771百万円で、この間に重要な自己株式取得はない（還元/設備投資≈0.54–0.58）。FY2025のみ還元50,645百万円が設備投資15,781百万円を上回るが、東電PGからの自己株式取得を除けば配当20,644百万円で1.31倍である。 | S-EIC-G-017@連結CF計算書(support); S-KANDENKO-G-001@連結CF計算書(support); S-EIC-G-009@連結CF計算書(support) | 研究開発費・M&A・人件費は集計外。各年の値はRUN-EIC-G-02の入力CSVに出典文書名を付記。 |
+| C-EIC-G-009 | fact | 2004-06〜2026-06 | governance,out_of_sample | 社長は平井貞雄（1999–2003、東京電力出身）、尾崎之孝（2003–2005、同）、山口学（2005–2012、同）と東電出身が続き、2012年6月以降は社内昇進者（水江博・森戸義美・仲摩俊男・田母神博文）に替わった。会長はFY2004–FY2025の各期とも東電出身者で、FY2025報告書（2026年6月）では文挾誠一会長（元東電HD代表執行役副社長）が2026年6月総会議案でも再任対象、東電出身の上田裕司取締役は再任されない予定である。 | S-EIC-G-001@【役員の状況】(support); S-EIC-G-006@【役員の状況】(support); S-EIC-G-007@【役員の状況】(support); S-EIC-G-017@【役員の状況】／コーポレート・ガバナンスの概要（総会議案注記）(support) | 2026年2月10日提出の代表取締役の異動に関する臨時報告書の本文は未読。 |
+| C-EIC-G-010 | fact | FY2004〜FY2025 | personnel | 提出会社の従業員は5,916人（FY2004）→6,604人（FY2014）→7,856人（FY2024）→8,110人（FY2025）、平均年齢39.2→41.9→42.4→42.4歳、平均年間給与は6,808千円（FY2004）→7,431千円（FY2010）→5,728千円（FY2014）→9,060千円（FY2024）→10,123千円（FY2025）であった。 | S-EIC-G-001@【従業員の状況】提出会社(support); S-EIC-G-006@【従業員の状況】(support); S-EIC-G-010@【従業員の状況】(support); S-KANDENKO-G-001@【従業員の状況】(support); S-EIC-G-017@【従業員の状況】(support) | FY2007は欠測。給与は賞与・基準外賃金を含む。 |
+| C-EIC-G-011 | fact | FY2004〜FY2025 | personnel,subcontracting | 提出会社の完成工事原価に占める外注費の比率は、FY2004 44.9%、FY2005 45.9%、FY2012 40.4%、FY2016–17 43.1%、FY2019–20 39.9%、FY2021 44.4%、FY2025 41.0%で、売上拡大期（FY2017→FY2020、FY2023→FY2025）に上昇していない。 | S-EIC-G-001@完成工事原価報告書(support); S-EIC-G-008@完成工事原価報告書(support); S-EIC-G-013@完成工事原価報告書(support); S-EIC-G-014@完成工事原価報告書(support); S-EIC-G-017@完成工事原価報告書(support) | FY2021の上昇は有償支給材料の純額化で材料費が減った影響を含む。グループ会社への発注と外部協力会社の区分はない。 |
+| C-EIC-G-012 | inference | FY2004〜FY2025 | personnel,RUN-EIC-G-03 | 形成に未使用のFY2004→FY2014は単体人員+11.6%に対し連結売上+1.3%（連結売上/連結人員は55.7→49.4百万円）で人員は需要に先行して増え、FY2014→FY2024は+19.0%対+53.9%で人員が売上に遅れた。給与変化率は連結売上/単体人員の変化率と同年ρ=0.71・1年遅れρ=0.66（営業利益率変化とはρ=0.37）、外注費比率の変化は売上成長率と逆相関（ρ=−0.31）である。 | S-EIC-G-001@【従業員の状況】・主要指標(support); S-EIC-G-010@【従業員の状況】・主要指標(support); S-KANDENKO-G-001@【従業員の状況】・主要指標(support) | n=15–20の年次順位相関で、共通要因（業績連動賞与）を排除できない。RUN-EIC-G-03。 |
+| C-EIC-G-013 | inference | FY2004〜FY2025 | RUN-EIC-G-01,customer_concentration | 東電向け比率の変化と営業利益率の変化の順位相関は、未使用期間FY2005–FY2014で同年ρ=−0.31・翌年ρ=−0.41（n=10、有意水準に届かず）、FY2016–FY2025（FY2021除く）で+0.12・+0.31と逆符号である。比率が上昇した8年度のうちFY2005・FY2009・FY2010・FY2015で利益率も上昇した。 | S-EIC-G-009@主要な相手先別・連結損益計算書(support); S-EIC-G-017@主要な相手先別・連結損益計算書(support) | 年次少標本。FY2021は会計基準変更で除外。RUN-EIC-G-01。 |
+| C-EIC-G-014 | inference | FY2004〜FY2024 | customer_concentration,RUN-EIC-G-04 | 東電向け比率の低下は期間で経路が異なる：FY2004→FY2014（42.7→35.7%）は東電向け売上の減少（Δln=−0.166、分母寄与7%）が主因、FY2015→FY2024（総額近似37.0→30.1%）は東電向け売上が増えつつ連結売上がより速く増えた分母主導である。 | S-EIC-G-001@主要な相手先別(support); S-EIC-G-010@主要な相手先別(support); S-KANDENKO-G-001@主要な相手先別(support) | RUN-EIC-G-04。2011–14年の東電向け減少の原因（東電の調達削減）は本タスクでは東電側資料を未確認。 |
+| C-EIC-G-015 | fact | FY2004〜FY2025 | rd | 研究開発費はFY2004 972百万円、FY2010 841百万円、FY2025 3,327百万円（連結売上の約0.45%）である。 | S-EIC-G-001@【研究開発活動】(support); S-EIC-G-006@【研究開発活動】(support); S-EIC-G-017@【研究開発活動】(support) | 売上比は本タスクの算術。 |
 
-## 数値（85）
+## 数値（292）
 
 | ID | 指標 | 期間 | 値 | 単位 | 範囲 | 資料@所在 | 基準 |
 |---|---|---|---|---|---|---|---|
@@ -220,8 +327,215 @@
 | M-KANDENKO-G-079 | professional_qualification_holders | FY2024 (2024-04-01〜2025-03-31) | 8421 | 人 | 単体（推定） | S-KANDENKO-G-001@p.23 人的資本KPI | 延べ／実人数不明。目標8,550人 |
 | M-KANDENKO-G-080 | tsr_5yr_index | FY2024 (2024-04-01〜2025-03-31) | 335.7 | % | 単体 | S-KANDENKO-G-001@p.3 (2) | 5年前=100、配当込みTOPIXは213.4 |
 | M-KANDENKO-G-081 | diet_survey_recognition_of_period_standard | 2021-08〜2021-10 | 14.5 | % | 電力総連電工部会10社（回答3,300件余） | S-KANDENKO-G-007@浜野議員発言 | 議員引用の組合調査。『よく知っている』割合 |
+| M-EIC-G-001 | tepco_group_sales_amount | FY2004 (2004-04-01〜2005-03-31) | 184081 | 百万円 | 連結 | S-EIC-G-001@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-002 | tepco_group_sales_ratio | FY2004 (2004-04-01〜2005-03-31) | 42.7 | % | 連結 | S-EIC-G-001@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-003 | consolidated_operating_income | FY2004 (2004-04-01〜2005-03-31) | 10109 | 百万円 | 連結 | S-EIC-G-001@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-004 | consolidated_net_sales | FY2004 (2004-04-01〜2005-03-31) | 430906 | 百万円 | 連結 | S-EIC-G-001@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-005 | operating_cash_flow | FY2004 (2004-04-01〜2005-03-31) | 20292 | 百万円 | 連結 | S-EIC-G-001@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-006 | ppe_acquisition_cash | FY2004 (2004-04-01〜2005-03-31) | 3841 | 百万円 | 連結 | S-EIC-G-001@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-007 | dividends_paid_cash | FY2004 (2004-04-01〜2005-03-31) | 2446 | 百万円 | 連結 | S-EIC-G-001@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-008 | employees_parent | FY2004 (2004-04-01〜2005-03-31) | 5916 | 人 | 提出会社 | S-EIC-G-001@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-009 | average_annual_salary | FY2004 (2004-04-01〜2005-03-31) | 6807.6 | 千円 | 提出会社 | S-EIC-G-001@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-010 | average_age | FY2004 (2004-04-01〜2005-03-31) | 39.2 | 歳 | 提出会社 | S-EIC-G-001@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-011 | subcontract_cost_ratio_of_completed_work_cost | FY2004 (2004-04-01〜2005-03-31) | 44.9 | % | 提出会社 | S-EIC-G-001@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-012 | tepco_group_sales_amount | FY2005 (2005-04-01〜2006-03-31) | 195974 | 百万円 | 連結 | S-EIC-G-002@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-013 | tepco_group_sales_ratio | FY2005 (2005-04-01〜2006-03-31) | 44.8 | % | 連結 | S-EIC-G-002@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-014 | consolidated_operating_income | FY2005 (2005-04-01〜2006-03-31) | 10741 | 百万円 | 連結 | S-EIC-G-002@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-015 | consolidated_net_sales | FY2005 (2005-04-01〜2006-03-31) | 436979 | 百万円 | 連結 | S-EIC-G-002@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-016 | operating_cash_flow | FY2005 (2005-04-01〜2006-03-31) | 15924 | 百万円 | 連結 | S-EIC-G-002@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-017 | ppe_acquisition_cash | FY2005 (2005-04-01〜2006-03-31) | 5791 | 百万円 | 連結 | S-EIC-G-002@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-018 | dividends_paid_cash | FY2005 (2005-04-01〜2006-03-31) | 2253 | 百万円 | 連結 | S-EIC-G-002@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-019 | employees_parent | FY2005 (2005-04-01〜2006-03-31) | 5919 | 人 | 提出会社 | S-EIC-G-002@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-020 | average_annual_salary | FY2005 (2005-04-01〜2006-03-31) | 7106.5 | 千円 | 提出会社 | S-EIC-G-002@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-021 | average_age | FY2005 (2005-04-01〜2006-03-31) | 39 | 歳 | 提出会社 | S-EIC-G-002@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-022 | subcontract_cost_ratio_of_completed_work_cost | FY2005 (2005-04-01〜2006-03-31) | 45.9 | % | 提出会社 | S-EIC-G-002@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-023 | tepco_group_sales_amount | FY2006 (2006-04-01〜2007-03-31) | 206274 | 百万円 | 連結 | S-EIC-G-003@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-024 | tepco_group_sales_ratio | FY2006 (2006-04-01〜2007-03-31) | 45.6 | % | 連結 | S-EIC-G-003@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-025 | consolidated_operating_income | FY2006 (2006-04-01〜2007-03-31) | 4350 | 百万円 | 連結 | S-EIC-G-003@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-026 | consolidated_net_sales | FY2006 (2006-04-01〜2007-03-31) | 452645 | 百万円 | 連結 | S-EIC-G-003@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-027 | operating_cash_flow | FY2006 (2006-04-01〜2007-03-31) | -13008 | 百万円 | 連結 | S-EIC-G-003@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-028 | ppe_acquisition_cash | FY2006 (2006-04-01〜2007-03-31) | 4440 | 百万円 | 連結 | S-EIC-G-003@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-029 | dividends_paid_cash | FY2006 (2006-04-01〜2007-03-31) | 2457 | 百万円 | 連結 | S-EIC-G-003@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-030 | employees_parent | FY2006 (2006-04-01〜2007-03-31) | 5987 | 人 | 提出会社 | S-EIC-G-003@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-031 | average_annual_salary | FY2006 (2006-04-01〜2007-03-31) | 7302 | 千円 | 提出会社 | S-EIC-G-003@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-032 | average_age | FY2006 (2006-04-01〜2007-03-31) | 39.9 | 歳 | 提出会社 | S-EIC-G-003@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-033 | subcontract_cost_ratio_of_completed_work_cost | FY2006 (2006-04-01〜2007-03-31) | 44.1 | % | 提出会社 | S-EIC-G-003@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-034 | tepco_group_sales_amount | FY2007 (2007-04-01〜2008-03-31) | 194731 | 百万円 | 連結 | S-EIC-G-004@主要な相手先別の販売実績（前期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-035 | tepco_group_sales_ratio | FY2007 (2007-04-01〜2008-03-31) | 41.6 | % | 連結 | S-EIC-G-004@主要な相手先別の販売実績（前期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-036 | consolidated_operating_income | FY2007 (2007-04-01〜2008-03-31) | 6457 | 百万円 | 連結 | S-EIC-G-004@連結損益計算書（前期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-037 | consolidated_net_sales | FY2007 (2007-04-01〜2008-03-31) | 468608 | 百万円 | 連結 | S-EIC-G-004@主要な経営指標等の推移（前期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-038 | operating_cash_flow | FY2007 (2007-04-01〜2008-03-31) | 23153 | 百万円 | 連結 | S-EIC-G-004@連結キャッシュ・フロー計算書（前期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-039 | ppe_acquisition_cash | FY2007 (2007-04-01〜2008-03-31) | 4250 | 百万円 | 連結 | S-EIC-G-004@連結CF計算書 有形固定資産の取得による支出（前期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-040 | dividends_paid_cash | FY2007 (2007-04-01〜2008-03-31) | 2456 | 百万円 | 連結 | S-EIC-G-004@連結CF計算書 配当金の支払額（前期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-041 | subcontract_cost_ratio_of_completed_work_cost | FY2007 (2007-04-01〜2008-03-31) | 43 | % | 提出会社 | S-EIC-G-004@完成工事原価報告書 外注費（前期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-042 | tepco_group_sales_amount | FY2008 (2008-04-01〜2009-03-31) | 189298 | 百万円 | 連結 | S-EIC-G-004@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-043 | tepco_group_sales_ratio | FY2008 (2008-04-01〜2009-03-31) | 40 | % | 連結 | S-EIC-G-004@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-044 | consolidated_operating_income | FY2008 (2008-04-01〜2009-03-31) | 8858 | 百万円 | 連結 | S-EIC-G-004@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-045 | consolidated_net_sales | FY2008 (2008-04-01〜2009-03-31) | 473804 | 百万円 | 連結 | S-EIC-G-004@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-046 | operating_cash_flow | FY2008 (2008-04-01〜2009-03-31) | 16947 | 百万円 | 連結 | S-EIC-G-004@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-047 | ppe_acquisition_cash | FY2008 (2008-04-01〜2009-03-31) | 4384 | 百万円 | 連結 | S-EIC-G-004@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-048 | dividends_paid_cash | FY2008 (2008-04-01〜2009-03-31) | 2455 | 百万円 | 連結 | S-EIC-G-004@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-049 | employees_parent | FY2008 (2008-04-01〜2009-03-31) | 6323 | 人 | 提出会社 | S-EIC-G-004@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-050 | average_annual_salary | FY2008 (2008-04-01〜2009-03-31) | 7301.5 | 千円 | 提出会社 | S-EIC-G-004@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-051 | average_age | FY2008 (2008-04-01〜2009-03-31) | 40.4 | 歳 | 提出会社 | S-EIC-G-004@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-052 | subcontract_cost_ratio_of_completed_work_cost | FY2008 (2008-04-01〜2009-03-31) | 43.1 | % | 提出会社 | S-EIC-G-004@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-053 | tepco_group_sales_amount | FY2009 (2009-04-01〜2010-03-31) | 188381 | 百万円 | 連結 | S-EIC-G-005@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-054 | tepco_group_sales_ratio | FY2009 (2009-04-01〜2010-03-31) | 41.5 | % | 連結 | S-EIC-G-005@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-055 | consolidated_operating_income | FY2009 (2009-04-01〜2010-03-31) | 9477 | 百万円 | 連結 | S-EIC-G-005@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-056 | consolidated_net_sales | FY2009 (2009-04-01〜2010-03-31) | 453623 | 百万円 | 連結 | S-EIC-G-005@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-057 | operating_cash_flow | FY2009 (2009-04-01〜2010-03-31) | 12236 | 百万円 | 連結 | S-EIC-G-005@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-058 | ppe_acquisition_cash | FY2009 (2009-04-01〜2010-03-31) | 4165 | 百万円 | 連結 | S-EIC-G-005@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-059 | dividends_paid_cash | FY2009 (2009-04-01〜2010-03-31) | 2863 | 百万円 | 連結 | S-EIC-G-005@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-060 | employees_parent | FY2009 (2009-04-01〜2010-03-31) | 6390 | 人 | 提出会社 | S-EIC-G-005@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-061 | average_annual_salary | FY2009 (2009-04-01〜2010-03-31) | 7337.4 | 千円 | 提出会社 | S-EIC-G-005@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-062 | average_age | FY2009 (2009-04-01〜2010-03-31) | 40.6 | 歳 | 提出会社 | S-EIC-G-005@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-063 | subcontract_cost_ratio_of_completed_work_cost | FY2009 (2009-04-01〜2010-03-31) | 43.8 | % | 提出会社 | S-EIC-G-005@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-064 | tepco_group_sales_amount | FY2010 (2010-04-01〜2011-03-31) | 205083 | 百万円 | 連結 | S-EIC-G-006@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-065 | tepco_group_sales_ratio | FY2010 (2010-04-01〜2011-03-31) | 44.3 | % | 連結 | S-EIC-G-006@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-066 | consolidated_operating_income | FY2010 (2010-04-01〜2011-03-31) | 10735 | 百万円 | 連結 | S-EIC-G-006@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-067 | consolidated_net_sales | FY2010 (2010-04-01〜2011-03-31) | 462482 | 百万円 | 連結 | S-EIC-G-006@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-068 | operating_cash_flow | FY2010 (2010-04-01〜2011-03-31) | 10257 | 百万円 | 連結 | S-EIC-G-006@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-069 | ppe_acquisition_cash | FY2010 (2010-04-01〜2011-03-31) | 4180 | 百万円 | 連結 | S-EIC-G-006@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-070 | dividends_paid_cash | FY2010 (2010-04-01〜2011-03-31) | 2453 | 百万円 | 連結 | S-EIC-G-006@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-071 | employees_parent | FY2010 (2010-04-01〜2011-03-31) | 6451 | 人 | 提出会社 | S-EIC-G-006@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-072 | average_annual_salary | FY2010 (2010-04-01〜2011-03-31) | 7431.3 | 千円 | 提出会社 | S-EIC-G-006@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-073 | average_age | FY2010 (2010-04-01〜2011-03-31) | 40.9 | 歳 | 提出会社 | S-EIC-G-006@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-074 | subcontract_cost_ratio_of_completed_work_cost | FY2010 (2010-04-01〜2011-03-31) | 42.3 | % | 提出会社 | S-EIC-G-006@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-075 | tepco_group_sales_amount | FY2011 (2011-04-01〜2012-03-31) | 176012 | 百万円 | 連結 | S-EIC-G-007@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-076 | tepco_group_sales_ratio | FY2011 (2011-04-01〜2012-03-31) | 39.8 | % | 連結 | S-EIC-G-007@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-077 | consolidated_operating_income | FY2011 (2011-04-01〜2012-03-31) | 8034 | 百万円 | 連結 | S-EIC-G-007@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-078 | consolidated_net_sales | FY2011 (2011-04-01〜2012-03-31) | 441786 | 百万円 | 連結 | S-EIC-G-007@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-079 | operating_cash_flow | FY2011 (2011-04-01〜2012-03-31) | 13035 | 百万円 | 連結 | S-EIC-G-007@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-080 | ppe_acquisition_cash | FY2011 (2011-04-01〜2012-03-31) | 1802 | 百万円 | 連結 | S-EIC-G-007@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-081 | dividends_paid_cash | FY2011 (2011-04-01〜2012-03-31) | 2452 | 百万円 | 連結 | S-EIC-G-007@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-082 | employees_parent | FY2011 (2011-04-01〜2012-03-31) | 6477 | 人 | 提出会社 | S-EIC-G-007@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-083 | average_annual_salary | FY2011 (2011-04-01〜2012-03-31) | 6957.3 | 千円 | 提出会社 | S-EIC-G-007@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-084 | average_age | FY2011 (2011-04-01〜2012-03-31) | 41 | 歳 | 提出会社 | S-EIC-G-007@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-085 | subcontract_cost_ratio_of_completed_work_cost | FY2011 (2011-04-01〜2012-03-31) | 41.4 | % | 提出会社 | S-EIC-G-007@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-086 | tepco_group_sales_amount | FY2012 (2012-04-01〜2013-03-31) | 191459 | 百万円 | 連結 | S-EIC-G-008@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-087 | tepco_group_sales_ratio | FY2012 (2012-04-01〜2013-03-31) | 42.8 | % | 連結 | S-EIC-G-008@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-088 | consolidated_operating_income | FY2012 (2012-04-01〜2013-03-31) | 7364 | 百万円 | 連結 | S-EIC-G-008@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-089 | consolidated_net_sales | FY2012 (2012-04-01〜2013-03-31) | 447741 | 百万円 | 連結 | S-EIC-G-008@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-090 | operating_cash_flow | FY2012 (2012-04-01〜2013-03-31) | 15401 | 百万円 | 連結 | S-EIC-G-008@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-091 | ppe_acquisition_cash | FY2012 (2012-04-01〜2013-03-31) | 3702 | 百万円 | 連結 | S-EIC-G-008@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-092 | dividends_paid_cash | FY2012 (2012-04-01〜2013-03-31) | 2452 | 百万円 | 連結 | S-EIC-G-008@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-093 | employees_parent | FY2012 (2012-04-01〜2013-03-31) | 6504 | 人 | 提出会社 | S-EIC-G-008@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-094 | average_annual_salary | FY2012 (2012-04-01〜2013-03-31) | 6769.6 | 千円 | 提出会社 | S-EIC-G-008@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-095 | average_age | FY2012 (2012-04-01〜2013-03-31) | 40.8 | 歳 | 提出会社 | S-EIC-G-008@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-096 | subcontract_cost_ratio_of_completed_work_cost | FY2012 (2012-04-01〜2013-03-31) | 40.4 | % | 提出会社 | S-EIC-G-008@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-097 | tepco_group_sales_amount | FY2013 (2013-04-01〜2014-03-31) | 165452 | 百万円 | 連結 | S-EIC-G-009@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-098 | tepco_group_sales_ratio | FY2013 (2013-04-01〜2014-03-31) | 37.8 | % | 連結 | S-EIC-G-009@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-099 | consolidated_operating_income | FY2013 (2013-04-01〜2014-03-31) | 8284 | 百万円 | 連結 | S-EIC-G-009@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-100 | consolidated_net_sales | FY2013 (2013-04-01〜2014-03-31) | 437930 | 百万円 | 連結 | S-EIC-G-009@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-101 | operating_cash_flow | FY2013 (2013-04-01〜2014-03-31) | -2218 | 百万円 | 連結 | S-EIC-G-009@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-102 | ppe_acquisition_cash | FY2013 (2013-04-01〜2014-03-31) | 6963 | 百万円 | 連結 | S-EIC-G-009@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-103 | dividends_paid_cash | FY2013 (2013-04-01〜2014-03-31) | 2452 | 百万円 | 連結 | S-EIC-G-009@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-104 | employees_parent | FY2013 (2013-04-01〜2014-03-31) | 6599 | 人 | 提出会社 | S-EIC-G-009@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-105 | average_annual_salary | FY2013 (2013-04-01〜2014-03-31) | 5783.9 | 千円 | 提出会社 | S-EIC-G-009@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-106 | average_age | FY2013 (2013-04-01〜2014-03-31) | 41.2 | 歳 | 提出会社 | S-EIC-G-009@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-107 | subcontract_cost_ratio_of_completed_work_cost | FY2013 (2013-04-01〜2014-03-31) | 42.3 | % | 提出会社 | S-EIC-G-009@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-108 | tepco_group_sales_amount | FY2014 (2014-04-01〜2015-03-31) | 155986 | 百万円 | 連結 | S-EIC-G-010@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-109 | tepco_group_sales_ratio | FY2014 (2014-04-01〜2015-03-31) | 35.7 | % | 連結 | S-EIC-G-010@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-110 | consolidated_operating_income | FY2014 (2014-04-01〜2015-03-31) | 9388 | 百万円 | 連結 | S-EIC-G-010@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-111 | consolidated_net_sales | FY2014 (2014-04-01〜2015-03-31) | 436682 | 百万円 | 連結 | S-EIC-G-010@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-112 | operating_cash_flow | FY2014 (2014-04-01〜2015-03-31) | 2921 | 百万円 | 連結 | S-EIC-G-010@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-113 | ppe_acquisition_cash | FY2014 (2014-04-01〜2015-03-31) | 7390 | 百万円 | 連結 | S-EIC-G-010@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-114 | dividends_paid_cash | FY2014 (2014-04-01〜2015-03-31) | 2860 | 百万円 | 連結 | S-EIC-G-010@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-115 | employees_parent | FY2014 (2014-04-01〜2015-03-31) | 6604 | 人 | 提出会社 | S-EIC-G-010@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-116 | average_annual_salary | FY2014 (2014-04-01〜2015-03-31) | 5728.4 | 千円 | 提出会社 | S-EIC-G-010@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-117 | average_age | FY2014 (2014-04-01〜2015-03-31) | 41.9 | 歳 | 提出会社 | S-EIC-G-010@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-118 | subcontract_cost_ratio_of_completed_work_cost | FY2014 (2014-04-01〜2015-03-31) | 41.1 | % | 提出会社 | S-EIC-G-010@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-119 | tepco_group_sales_amount | FY2016 (2016-04-01〜2017-03-31) | 172871 | 百万円 | 連結 | S-EIC-G-011@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-120 | tepco_group_sales_ratio | FY2016 (2016-04-01〜2017-03-31) | 36.7 | % | 連結 | S-EIC-G-011@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-121 | consolidated_operating_income | FY2016 (2016-04-01〜2017-03-31) | 26397 | 百万円 | 連結 | S-EIC-G-011@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-122 | consolidated_net_sales | FY2016 (2016-04-01〜2017-03-31) | 470943 | 百万円 | 連結 | S-EIC-G-011@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-123 | operating_cash_flow | FY2016 (2016-04-01〜2017-03-31) | 6751 | 百万円 | 連結 | S-EIC-G-011@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-124 | ppe_acquisition_cash | FY2016 (2016-04-01〜2017-03-31) | 7290 | 百万円 | 連結 | S-EIC-G-011@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-125 | dividends_paid_cash | FY2016 (2016-04-01〜2017-03-31) | 3268 | 百万円 | 連結 | S-EIC-G-011@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-126 | employees_parent | FY2016 (2016-04-01〜2017-03-31) | 6729 | 人 | 提出会社 | S-EIC-G-011@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-127 | average_annual_salary | FY2016 (2016-04-01〜2017-03-31) | 5943.4 | 千円 | 提出会社 | S-EIC-G-011@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-128 | average_age | FY2016 (2016-04-01〜2017-03-31) | 41.5 | 歳 | 提出会社 | S-EIC-G-011@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-129 | subcontract_cost_ratio_of_completed_work_cost | FY2016 (2016-04-01〜2017-03-31) | 43.1 | % | 提出会社 | S-EIC-G-011@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-130 | tepco_group_sales_amount | FY2018 (2018-04-01〜2019-03-31) | 172851 | 百万円 | 連結 | S-EIC-G-012@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-131 | tepco_group_sales_ratio | FY2018 (2018-04-01〜2019-03-31) | 30.7 | % | 連結 | S-EIC-G-012@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-132 | consolidated_operating_income | FY2018 (2018-04-01〜2019-03-31) | 30012 | 百万円 | 連結 | S-EIC-G-012@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-133 | consolidated_net_sales | FY2018 (2018-04-01〜2019-03-31) | 563550 | 百万円 | 連結 | S-EIC-G-012@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-134 | operating_cash_flow | FY2018 (2018-04-01〜2019-03-31) | 28251 | 百万円 | 連結 | S-EIC-G-012@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-135 | ppe_acquisition_cash | FY2018 (2018-04-01〜2019-03-31) | 8660 | 百万円 | 連結 | S-EIC-G-012@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-136 | dividends_paid_cash | FY2018 (2018-04-01〜2019-03-31) | 5106 | 百万円 | 連結 | S-EIC-G-012@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-137 | employees_parent | FY2018 (2018-04-01〜2019-03-31) | 7202 | 人 | 提出会社 | S-EIC-G-012@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-138 | average_annual_salary | FY2018 (2018-04-01〜2019-03-31) | 7411.1 | 千円 | 提出会社 | S-EIC-G-012@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-139 | average_age | FY2018 (2018-04-01〜2019-03-31) | 41.5 | 歳 | 提出会社 | S-EIC-G-012@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-140 | subcontract_cost_ratio_of_completed_work_cost | FY2018 (2018-04-01〜2019-03-31) | 40.5 | % | 提出会社 | S-EIC-G-012@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-141 | tepco_group_sales_amount | FY2019 (2019-04-01〜2020-03-31) | 182471 | 百万円 | 連結 | S-EIC-G-013@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-142 | tepco_group_sales_ratio | FY2019 (2019-04-01〜2020-03-31) | 29.6 | % | 連結 | S-EIC-G-013@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-143 | consolidated_operating_income | FY2019 (2019-04-01〜2020-03-31) | 34693 | 百万円 | 連結 | S-EIC-G-013@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-144 | consolidated_net_sales | FY2019 (2019-04-01〜2020-03-31) | 616143 | 百万円 | 連結 | S-EIC-G-013@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-145 | operating_cash_flow | FY2019 (2019-04-01〜2020-03-31) | 29155 | 百万円 | 連結 | S-EIC-G-013@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-146 | ppe_acquisition_cash | FY2019 (2019-04-01〜2020-03-31) | 10570 | 百万円 | 連結 | S-EIC-G-013@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-147 | dividends_paid_cash | FY2019 (2019-04-01〜2020-03-31) | 5719 | 百万円 | 連結 | S-EIC-G-013@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-148 | employees_parent | FY2019 (2019-04-01〜2020-03-31) | 7350 | 人 | 提出会社 | S-EIC-G-013@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-149 | average_annual_salary | FY2019 (2019-04-01〜2020-03-31) | 7644.6 | 千円 | 提出会社 | S-EIC-G-013@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-150 | average_age | FY2019 (2019-04-01〜2020-03-31) | 41.6 | 歳 | 提出会社 | S-EIC-G-013@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-151 | subcontract_cost_ratio_of_completed_work_cost | FY2019 (2019-04-01〜2020-03-31) | 39.9 | % | 提出会社 | S-EIC-G-013@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-152 | tepco_group_sales_amount | FY2021 (2021-04-01〜2022-03-31) | 131840 | 百万円 | 連結 | S-EIC-G-014@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-153 | tepco_group_sales_ratio | FY2021 (2021-04-01〜2022-03-31) | 26.6 | % | 連結 | S-EIC-G-014@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-154 | consolidated_operating_income | FY2021 (2021-04-01〜2022-03-31) | 30643 | 百万円 | 連結 | S-EIC-G-014@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-155 | consolidated_net_sales | FY2021 (2021-04-01〜2022-03-31) | 495567 | 百万円 | 連結 | S-EIC-G-014@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-156 | operating_cash_flow | FY2021 (2021-04-01〜2022-03-31) | 27150 | 百万円 | 連結 | S-EIC-G-014@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-157 | ppe_acquisition_cash | FY2021 (2021-04-01〜2022-03-31) | 7241 | 百万円 | 連結 | S-EIC-G-014@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-158 | dividends_paid_cash | FY2021 (2021-04-01〜2022-03-31) | 5719 | 百万円 | 連結 | S-EIC-G-014@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-159 | employees_parent | FY2021 (2021-04-01〜2022-03-31) | 7619 | 人 | 提出会社 | S-EIC-G-014@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-160 | average_annual_salary | FY2021 (2021-04-01〜2022-03-31) | 7451.8 | 千円 | 提出会社 | S-EIC-G-014@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-161 | average_age | FY2021 (2021-04-01〜2022-03-31) | 41.9 | 歳 | 提出会社 | S-EIC-G-014@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-162 | subcontract_cost_ratio_of_completed_work_cost | FY2021 (2021-04-01〜2022-03-31) | 44.4 | % | 提出会社 | S-EIC-G-014@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-163 | tepco_group_sales_amount | FY2022 (2022-04-01〜2023-03-31) | 145962 | 百万円 | 連結 | S-EIC-G-015@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-164 | tepco_group_sales_ratio | FY2022 (2022-04-01〜2023-03-31) | 27 | % | 連結 | S-EIC-G-015@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-165 | consolidated_operating_income | FY2022 (2022-04-01〜2023-03-31) | 32748 | 百万円 | 連結 | S-EIC-G-015@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-166 | consolidated_net_sales | FY2022 (2022-04-01〜2023-03-31) | 541579 | 百万円 | 連結 | S-EIC-G-015@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-167 | operating_cash_flow | FY2022 (2022-04-01〜2023-03-31) | 7455 | 百万円 | 連結 | S-EIC-G-015@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-168 | ppe_acquisition_cash | FY2022 (2022-04-01〜2023-03-31) | 5460 | 百万円 | 連結 | S-EIC-G-015@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-169 | dividends_paid_cash | FY2022 (2022-04-01〜2023-03-31) | 5925 | 百万円 | 連結 | S-EIC-G-015@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-170 | employees_parent | FY2022 (2022-04-01〜2023-03-31) | 7682 | 人 | 提出会社 | S-EIC-G-015@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-171 | average_annual_salary | FY2022 (2022-04-01〜2023-03-31) | 7479.9 | 千円 | 提出会社 | S-EIC-G-015@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-172 | average_age | FY2022 (2022-04-01〜2023-03-31) | 42.1 | 歳 | 提出会社 | S-EIC-G-015@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-173 | subcontract_cost_ratio_of_completed_work_cost | FY2022 (2022-04-01〜2023-03-31) | 43.5 | % | 提出会社 | S-EIC-G-015@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-174 | tepco_group_sales_amount | FY2023 (2023-04-01〜2024-03-31) | 150730 | 百万円 | 連結 | S-EIC-G-016@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-175 | tepco_group_sales_ratio | FY2023 (2023-04-01〜2024-03-31) | 25.2 | % | 連結 | S-EIC-G-016@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-176 | consolidated_operating_income | FY2023 (2023-04-01〜2024-03-31) | 40934 | 百万円 | 連結 | S-EIC-G-016@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-177 | consolidated_net_sales | FY2023 (2023-04-01〜2024-03-31) | 598427 | 百万円 | 連結 | S-EIC-G-016@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-178 | operating_cash_flow | FY2023 (2023-04-01〜2024-03-31) | 19841 | 百万円 | 連結 | S-EIC-G-016@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-179 | ppe_acquisition_cash | FY2023 (2023-04-01〜2024-03-31) | 18270 | 百万円 | 連結 | S-EIC-G-016@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-180 | dividends_paid_cash | FY2023 (2023-04-01〜2024-03-31) | 6948 | 百万円 | 連結 | S-EIC-G-016@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-181 | employees_parent | FY2023 (2023-04-01〜2024-03-31) | 7769 | 人 | 提出会社 | S-EIC-G-016@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-182 | average_annual_salary | FY2023 (2023-04-01〜2024-03-31) | 8185.4 | 千円 | 提出会社 | S-EIC-G-016@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-183 | average_age | FY2023 (2023-04-01〜2024-03-31) | 42.3 | 歳 | 提出会社 | S-EIC-G-016@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-184 | subcontract_cost_ratio_of_completed_work_cost | FY2023 (2023-04-01〜2024-03-31) | 42.8 | % | 提出会社 | S-EIC-G-016@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-185 | tepco_group_sales_amount | FY2025 (2025-04-01〜2026-03-31) | 181094 | 百万円 | 連結 | S-EIC-G-017@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-186 | tepco_group_sales_ratio | FY2025 (2025-04-01〜2026-03-31) | 24.4 | % | 連結 | S-EIC-G-017@主要な相手先別の販売実績（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-187 | consolidated_operating_income | FY2025 (2025-04-01〜2026-03-31) | 83140 | 百万円 | 連結 | S-EIC-G-017@連結損益計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-188 | consolidated_net_sales | FY2025 (2025-04-01〜2026-03-31) | 742022 | 百万円 | 連結 | S-EIC-G-017@主要な経営指標等の推移（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-189 | operating_cash_flow | FY2025 (2025-04-01〜2026-03-31) | 89451 | 百万円 | 連結 | S-EIC-G-017@連結キャッシュ・フロー計算書（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-190 | ppe_acquisition_cash | FY2025 (2025-04-01〜2026-03-31) | 15781 | 百万円 | 連結 | S-EIC-G-017@連結CF計算書 有形固定資産の取得による支出（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-191 | dividends_paid_cash | FY2025 (2025-04-01〜2026-03-31) | 20644 | 百万円 | 連結 | S-EIC-G-017@連結CF計算書 配当金の支払額（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-192 | employees_parent | FY2025 (2025-04-01〜2026-03-31) | 8110 | 人 | 提出会社 | S-EIC-G-017@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-193 | average_annual_salary | FY2025 (2025-04-01〜2026-03-31) | 10123.3 | 千円 | 提出会社 | S-EIC-G-017@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-194 | average_age | FY2025 (2025-04-01〜2026-03-31) | 42.4 | 歳 | 提出会社 | S-EIC-G-017@【従業員の状況】（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-195 | subcontract_cost_ratio_of_completed_work_cost | FY2025 (2025-04-01〜2026-03-31) | 41 | % | 提出会社 | S-EIC-G-017@完成工事原価報告書 外注費（当期欄） | 有価証券報告書から転記（pdftotext）。名目・J-GAAP。FY2021以降の売上は収益認識基準（有償支給純額）。 |
+| M-EIC-G-196 | treasury_stock_acquisition_cash | FY2025 (2025-04-01〜2026-03-31) | 30001 | 百万円 | 連結 | S-EIC-G-017@連結CF計算書 自己株式の取得による支出 | 東京電力パワーグリッドからのToSTNeT-3取得（関連当事者注記）を含む |
+| M-EIC-G-197 | rd_expense | FY2004 (2004-04-01〜2005-03-31) | 972 | 百万円 | 連結 | S-EIC-G-001@【研究開発活動】 | 有価証券報告書から転記 |
+| M-EIC-G-198 | rd_expense | FY2010 (2010-04-01〜2011-03-31) | 841 | 百万円 | 連結 | S-EIC-G-006@【研究開発活動】 | 有価証券報告書から転記 |
+| M-EIC-G-199 | rd_expense | FY2025 (2025-04-01〜2026-03-31) | 3327 | 百万円 | 連結 | S-EIC-G-017@【研究開発活動】 | 有価証券報告書から転記 |
+| M-EIC-G-200 | paid_supply_material_purchase_from_tepco_pg | FY2020 (2020-04-01〜2021-03-31) | 34003 | 百万円 | 連結（関連当事者取引） | S-KANDENKO-G-005@関連当事者情報（東京電力パワーグリッド）当連結会計年度 | 関連当事者注記の取引金額（消費税除く） |
+| M-EIC-G-201 | paid_supply_material_purchase_from_tepco_pg | FY2021 (2021-04-01〜2022-03-31) | 42578 | 百万円 | 連結（関連当事者取引） | S-EIC-G-014@関連当事者情報（東京電力パワーグリッド）当連結会計年度 | 関連当事者注記の取引金額（消費税除く） |
+| M-EIC-G-202 | paid_supply_material_purchase_from_tepco_pg | FY2022 (2022-04-01〜2023-03-31) | 43036 | 百万円 | 連結（関連当事者取引） | S-EIC-G-015@関連当事者情報（東京電力パワーグリッド）当連結会計年度 | 関連当事者注記の取引金額（消費税除く） |
+| M-EIC-G-203 | paid_supply_material_purchase_from_tepco_pg | FY2023 (2023-04-01〜2024-03-31) | 48877 | 百万円 | 連結（関連当事者取引） | S-EIC-G-016@関連当事者情報（東京電力パワーグリッド）当連結会計年度 | 関連当事者注記の取引金額（消費税除く） |
+| M-EIC-G-204 | paid_supply_material_purchase_from_tepco_pg | FY2024 (2024-04-01〜2025-03-31) | 49989 | 百万円 | 連結（関連当事者取引） | S-KANDENKO-G-001@関連当事者情報（東京電力パワーグリッド）当連結会計年度 | 関連当事者注記の取引金額（消費税除く） |
+| M-EIC-G-205 | paid_supply_material_purchase_from_tepco_pg | FY2025 (2025-04-01〜2026-03-31) | 50572 | 百万円 | 連結（関連当事者取引） | S-EIC-G-017@関連当事者情報（東京電力パワーグリッド）当連結会計年度 | 関連当事者注記の取引金額（消費税除く） |
+| M-EIC-G-206 | revenue_recognition_adoption_sales_reduction | FY2021 (2021-04-01〜2022-03-31) | 44464 | 百万円 | 連結 | S-EIC-G-014@会計方針の変更（収益認識会計基準等の適用） | FY2021の完成工事高の減少額。損益影響なし |
+| M-EIC-G-207 | tepco_pg_shareholding_ratio | FY2025 (2025-04-01〜2026-03-31) | 34.46 | % | 提出会社（大株主の状況） | S-EIC-G-017@【大株主の状況】（2026-03-31） | 東電PGによる2026年2月の売出し後 |
 
-## 仮説（全版・全状態 4）
+## 仮説（全版・全状態 12）
 
 - **H-KANDENKO-G-01** v1 状態=candidate 置換元=- 作成=KANDENKO-general-W1 企業=KANDENKO
   - 主張：関電工の収益性は、電力会社（東京電力グループ）発注の価格・数量上の抵抗から、民間設備工事（屋内線・環境設備）という需要チャネルへ受注を配分する度合いで決まる。東電向け売上の金額が横ばいでも比率が低下する局面で、営業利益率が上昇する。
@@ -235,18 +549,79 @@
 - **H-KANDENKO-G-04** v1 状態=candidate 置換元=- 作成=KANDENKO-general-W1 企業=KANDENKO
   - 主張：経営の最上位の人事（会長・副社長）は筆頭株主・主要顧客である東京電力側から供給され、社長・執行の中核は営業本部長・地域統括を経た社内昇進者から選ばれるという分業が、2012年以降安定している。
   - 予測：次期以降の社長は社内（営業統轄・営業本部・社会インフラ統轄）出身である; 会長または副社長に東電グループ出身者が1名以上存在し続ける ／ 反証条件：次期社長が東京電力グループ出身者となる、または東電出身役員がゼロになること（持分比率不変の下で）
+- **H-EIC-G-001** v2 状態=rejected 置換元=H-KANDENKO-G-01 作成=XFER-general-EIC-W2 企業=KANDENKO
+  - 主張：（棄却版）関電工の収益性は東京電力グループ向けから民間設備工事へ受注を配分する度合いで決まり、東電向け比率が低下する局面で営業利益率が上昇する。
+  - 予測：（原仮説の予測：比率低下年の0〜1年後に利益率上昇） ／ 反証条件：東電比率が上昇した年度にも営業利益率が同程度上昇する（原仮説の反証条件）
+  - 改訂理由：事前登録の反証条件が形成外のFY2015（比率+1.24pt・利益率+1.52pt）と未使用の2026年4–9月（+1.15pt・+1.37pt）で成立。未使用期間FY2005–14の順位相関は有意でなく（ρ=−0.31/−0.41, n=10）、FY2016–25は逆符号。比率低下12ptのうち約5ptは収益認識基準による会計要因（V-EIC-G-001, RUN-EIC-G-01）。EXEOへの転用でも逆符号（V-EIC-G-009）。
+- **H-EIC-G-002** v2 状態=registered 置換元=H-KANDENKO-G-02 作成=XFER-general-EIC-W2 企業=KANDENKO
+  - 主張：関電工はFY2004–FY2024を通じて営業CFの増分を主に内部留保（自己資本比率の上昇）と設備投資に回し、株主還元は配当のみ（配当/有形固定資産取得≈0.5–0.6、自己株式取得なし）であった。FY2025の還元急増（自己株式300億円）は筆頭株主・東電PGの持分売却（46.35→34.46%）の受け皿という親会社側事象に起因し、自律的な還元優先への転換を示すものではない。
+  - 予測：FY2026・FY2027に東電PGを相手方としない自己株式取得は各年100億円未満にとどまる; 配当/親会社株主純利益は35〜45%の帯に入る（中計の配当性向40%程度）; 有形固定資産取得/連結売上は1.5〜3.5%に入る ／ 反証条件：東電PGの持分変動を伴わない年度に200億円以上の自己株式取得が行われる、または配当/純利益が30%未満に下がる（自律的な還元優先・方針外の配分）。
+  - 改訂理由：原仮説の中心命題（低収益期以降の利益増は投資より還元へ）はFY2015–24累計で設備投資95,620＞配当55,771百万円となり不成立。FY2025の自己株式取得は関連当事者注記で東電PGからの取得と判明（V-EIC-G-002, K-EIC-G-004）。
+- **H-EIC-G-003** v2 状態=registered 置換元=H-KANDENKO-G-03 作成=XFER-general-EIC-W2 企業=KANDENKO
+  - 主張：関電工の人員容量制約は局面依存である。需要停滞期（FY2004–FY2014）には単体人員が売上より速く増え（余剰）、需要拡大期（FY2015〜）に制約が顕在化する。制約下の調整は外注費比率の上昇ではなく、単体人員の漸増、1人当たり売上の上昇、同年〜1年遅れの給与上昇で吸収される。
+  - 予測：FY2026に連結売上が前年比+3%以上なら、単体人員の伸びは売上の伸びを下回り、平均年間給与は前年比+3%以上となる; 売上拡大年に単体外注費比率は前年比+1.5pt超上昇しない; 売上が前年比減少に転じた年には単体人員は減らず、連結売上/単体人員が低下する（採用の慣性） ／ 反証条件：売上+5%以上の年に単体外注費比率が+2pt以上上昇し単体人員の伸びが1%未満となる、または1人当たり売上が+5%以上伸びた年に平均給与が低下する。
+  - 改訂理由：無条件の容量制約は形成外FY2004–14（人員+11.6%・売上+1.3%）で不成立、外注経由の吸収は外注費比率が拡大期に低下して不成立。給与の時間遅れ部分のみ支持（V-EIC-G-003, K-EIC-G-005）。
+- **H-EIC-G-004** v2 状態=registered 置換元=H-KANDENKO-G-04 作成=XFER-general-EIC-W2 企業=KANDENKO
+  - 主張：関電工の「東電出身の会長＋社内昇進の社長」という分業は、2012年の東電経営危機（国の資本注入）を境に成立した局面依存の構造であり、それ以前（少なくとも1999–2012）は社長も東電出身であった。東電出身役員の存続は持分比率よりも東電との取引関係（東電向け売上約25〜30%、配電工事の大半）に条件づけられる。
+  - 予測：2027年6月総会後も会長（または代表取締役）に東電出身者が在任する（持分34%水準でも）; 次期社長は社内昇進者である; 東電PG持分が20%未満となった場合でも、東電向け比率が20%以上である限り東電出身の取締役が1名以上残る ／ 反証条件：東電出身者が社長に就任する（2012年以前の型への回帰）、または持分34%水準・東電向け比率20%以上のまま東電出身の取締役がゼロになる。
+  - 改訂理由：2012年以降の予測は2026年6月総会議案まで支持されたが、形成外の1999–2012年は社長も東電出身で「安定した分業」は2012年以降の局面に限られる。2026年2月の持分売却で原仮説の条件「持分比率不変」が崩れた。EXEOでは持分なしでNTT系社長が続き、持分を説明変数とする読みに反例（V-EIC-G-004, V-EIC-G-012）。
+- **H-EIC-G-009** v1 状態=registered 置換元=- 作成=XFER-general-EIC-W2 企業=KANDENKO,EXEO
+  - 主張：電気・情報通信工事の2社では、主要顧客（親会社系インフラ事業者：東京電力グループ／NTTグループ）向け比率の推移は「顧客の設備投資局面による分子」と「非顧客需要・買収による分母」の二経路に分解でき、顧客の危機・投資抑制期は分子主導（関電工FY2004–14、EXEO FY2019–23）、成長・買収期は分母主導（関電工FY2015–24、EXEO FY2017–19）となる。比率そのものは営業利益率の年次変化の説明変数にならない。
+  - 予測：両社とも、今後8年以上の窓でΔ比率とΔ営業利益率の順位相関の絶対値は0.5未満; 顧客の投資抑制が報告された年度には顧客向け絶対額が減少し、比率低下の分子寄与が50%を超える; 関電工の比率比較は有償支給を総額に戻すと低下幅が縮む（会計要因は今後も約5pt） ／ 反証条件：FY2026–FY2033のいずれかの社でΔ比率とΔ営業利益率の順位相関が−0.6以下となる、または顧客の投資拡大期に比率低下が分子主導で起きる。
+- **H-EIC-G-010** v1 状態=registered 置換元=- 作成=XFER-general-EIC-W2 企業=KANDENKO,EXEO
+  - 主張：主要顧客（インフラ事業者）からの経営トップ人材の供給は、持分関係ではなく取引依存で維持される：EXEOはNTT系法人が上位株主にいないまま社長4代がNTTグループ副社長経験者、関電工は東電PG持分が46%→34%に低下しても東電出身の会長が続く。顧客の経営危機（2011年の東電）は供給する職位を変える（社長→会長）が、供給自体は止めない。
+  - 予測：EXEOの次期社長（交代時）はNTTグループの役員経験者である; 関電工では2027年総会後も東電出身の会長または代表取締役が在任する; 両社とも顧客向け比率が20%以上である限り顧客出身の取締役が1名以上いる ／ 反証条件：EXEOがNTTグループ経験のない社長を選ぶ（NTT3社向け比率25%以上のまま）、または関電工で東電出身の取締役がゼロになる（東電向け比率20%以上のまま）。
+- **H-XG-01** v1 状態=registered 置換元=- 作成=XFER-general-CROSS-W4 企業=SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SANKI,SHINRYO,KANDENKO,EXEO
+  - 主張：建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化には層をまたぐ共通成分（約5割）があるが、コスト急騰期には層ごとに位相がずれる（リスク配分の層構造）。
+  - 予測：次に建築工事費デフレーターが2年連続で年+5%以上上昇する局面では、総合建設5社の利益率中央値が2年累計で1pt以上低下し、空調設備・電気通信工事の上場大手（高砂・三機・関電工）の利益率は同期間に低下しない（−1pt以内）; HVC・EICの利益率変化とデフレーター上昇率の相関は2年遅れ（k=2）で正、総合建設では同年（k=0）で負となる関係がFY2026〜FY2030を加えても維持される; コストが落ち着いた局面（デフレーター上昇率が年2%未満）では、層間の位相差が消え、3クラスタの利益率変化は同方向に動く ／ 反証条件：FY2026〜FY2030のコスト上昇局面で、専門工事層（高砂・三機・関電工の2社以上）の利益率が総合建設と同時に1pt以上低下する、または総合建設の利益率がコスト上昇年に専門工事層より大きく上昇する場合。HVC・EICのk=2相関が負に転じる場合。
+- **H-XG-02** v1 状態=registered 置換元=- 作成=XFER-general-CROSS-W4 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SANKI,KANDENKO,EXEO,MEC,KEPCO,CHUBU,JPOWER,TEPCO
+  - 主張：本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連結が保存され本体が段差で減る。総合商社・エクシオの非弾性（<0.2）は、成長の大半が子会社層・M&Aで起きることの帰結である。
+  - 予測：FY2026〜FY2028に連結+10%以上のM&Aがあった年は、業種を問わず本体人員の変化が±5%以内; 総合建設・空調設備・関電工の長期弾性（境界変更を除く5年以上の窓）は0.3以上を維持; グループ内分社では連結人員の変化が±3%以内（電力・不動産以外の業種を含む） ／ 反証条件：M&A年に本体人員が+10%以上増える例が2件以上出る、または内部成長が主の企業（総合建設・関電工）で長期弾性が0.2未満となる場合。
 
-## 検証（0）
+## 検証（13）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
+| V-EIC-G-001 | H-KANDENKO-G-01 | contradicts | True | FY2004–FY2025, 2025-04〜2026-09 | XFER-general-EIC-W2 (opus/high) | 事前登録の反証条件（比率上昇年に利益率も上昇）を、形成に使われていないFY2004–FY2014（第91〜101期有報）と未使用の2026年4–9月（半期報告書）で判定。Δ比率×ΔOPMの順位相関（同年・1年遅れ）、FY2021収益認識基準変更の会計調整、競合仮説（売上成長・東電向け絶対額）を比較。 | 判定：棄却（H-EIC-G-001）。反証条件はFY2015（比率+1.24pt、営業利益率+1.52pt）と2026年4–9月（+1.15pt、+1.37pt）で成立。未使用期間FY2005–14の順位相関はρ=−0.31（同年）/−0.41（翌年）、n=10で有意水準に届かず、FY2016–25はρ=+0.12/+0.31（逆符号）。さらにFY2015→24の比率低下12.0ptのうち約5.2ptは有償支給の純額化（FY2021、売上△44,464百万円）による会計要因で、東電向け取引は総額近似で+31%増。利益率は比率ではなくFY2015とFY2023–25の段差で動き、売上成長・東電向 | K-EIC-G-001,K-EIC-G-002,K-EIC-G-003 |
+| V-EIC-G-002 | H-KANDENKO-G-02 | contradicts | True | FY2004–FY2025 | XFER-general-EIC-W2 (opus/high) | FY2004–FY2025の連結CF計算書（配当・自己株式・有形固定資産取得・営業CF）を期間集計（形成外FY2004–14を含む）。事前登録予測（設備投資/売上1〜3%、配当性向約40%固定、利益急増年に還元の伸び＞投資の伸び）を年次判定。FY2025の自己株式取得の相手方を関連当事者注記で確認（ | 判定：改訂（H-EIC-G-002）。中心命題「低収益期以降の利益増は投資より還元へ多く配分」はFY2015–24累計で設備投資95,620＞配当55,771百万円（還元/設備投資0.58）、自己株式取得なしで不成立（FY2004–14も0.54）。予測1（設備投資/売上1〜3%）は概ね成立（0.4〜3.1%）、予測「配当性向約40%に固定」はFY2015–23の配当/営業利益12〜19%で、40%は中計（FY2024〜）以降の方針。予測2はFY2016・FY2024・FY2025で成立、FY2017で不成立。FY2025の還元急増（自己株式30,001百万円）は東電PGの株式売出し（46.3 | K-EIC-G-004 |
+| V-EIC-G-003 | H-KANDENKO-G-03 | mixed | True | FY2004–FY2025 | XFER-general-EIC-W2 (opus/high) | 単体人員・平均給与・外注費比率・連結売上をFY2004–FY2025で系列化（形成外FY2004–14を含む）。期間成長率の比較、Δ給与とΔ(売上/人)の0–2年遅れ順位相関、Δ外注費比率と売上成長率の相関で予測を判定。競合仮説（業績連動賞与＝ΔOPM）と比較。 | 判定：改訂（H-EIC-G-003）。予測1（受注/人の上昇に給与が0〜3年遅れ）は支持：給与変化は1人当たり売上と同年ρ=0.71、1年遅れρ=0.66（ΔOPMとはρ=0.37）。予測2の前半（拡大期に単体人員の伸び＜売上の伸び）はFY2014→24で+19.0% vs +53.9%と支持、後半（関係会社・協力会社への発注比率上昇）は外注費比率が拡大期に低下（ρ=−0.31、39.9%@FY2019–20、41.0%@FY2025）で不支持。形成外FY2004–14は人員+11.6%・売上+1.3%で制約は存在せず、容量制約は局面依存。 | K-EIC-G-005 |
+| V-EIC-G-004 | H-KANDENKO-G-04 | mixed | True | 1999–2026 | XFER-general-EIC-W2 (opus/high) | 1999–2026年の社長・会長の出身を各期有報の役員の状況で追跡（形成外の2012年以前を含む）。事後予測（次期社長は社内、東電出身の会長/副社長が残る）を2026年6月総会議案で判定。2026年2月の東電PG持分売却（条件変化）とEXEO（持分なし）を比較。 | 判定：改訂（H-EIC-G-004）。2012年以降の予測は2026年6月総会議案まで成立（田母神社長は社内昇進、文挾会長〔元東電HD〕は再任対象）。ただし東電出身の副社長職は失われ（上田取締役は再任されず）、形成外の1999–2012年は社長3代も東電出身で、「分業」は2012年の東電経営危機後の局面に限られる。原仮説の反証条件は「持分比率不変」を前提とするが、2026年2月に持分が34.46%へ低下し前提が崩れた。持分なしで顧客出身社長が続くEXEOは、持分を説明変数とする解釈への反例。 | K-EIC-G-006 |
+| V-EIC-G-009 | H-KANDENKO-G-01 | contradicts | True | FY2012–FY2025 | XFER-general-EIC-W2 (opus/high) | 転用（関電工→EXEO）：NTT東＋ドコモ向け比率（毎年開示）の変化と営業利益率の変化の順位相関（FY2013–FY2025）と期間比較。セグメント利益率で機構を点検。 | 転用不成立：EXEOではρ=+0.49（n=13、仮説と逆符号）、比率43.4→16.1%（FY2017→25）の間に営業利益率は8.19→6.60%へ低下。FY2025のセグメント利益率は通信キャリア9.1%＞都市インフラ6.6%＞システム4.3%で、主要顧客から離れるほど利益率が下がる構造。 | K-EIC-G-010 |
+| V-EIC-G-010 | H-KANDENKO-G-02 | mixed | True | FY2012–FY2025 | XFER-general-EIC-W2 (opus/high) | 転用（関電工→EXEO）：EXEOの配当・自己株式・有形固定資産取得をFY2012–FY2025で期間集計。 | 部分的に成立：EXEOは親会社なしで還元/設備投資=1.18（FY2012–17）・1.29（FY2018–25）、自己株式取得を毎年継続しており、「還元＞設備投資」は関電工より明瞭。ただし最大の成長投資（2018年の3社子会社化）は株式交換で現金を使わないため、CFベースの比較は成長投資を過小評価する。関電工の還元はFY2025の親会社持分売却まで配当のみで、両社の資本配分は異なる機構による。 |  |
+| V-EIC-G-011 | H-KANDENKO-G-03 | mixed | True | FY2009–FY2025 | XFER-general-EIC-W2 (opus/high) | 転用（関電工→EXEO）：EXEOの単体・連結人員、1人当たり売上、外注費比率を比較。 | 部分的に成立：EXEOでも人員容量の兆候（単体平均年齢の上昇、単体人員の減少）はあるが、調整は単体の給与・採用ではなく買収による人員取り込みで、連結1人当たり売上はFY2009–24に32〜42百万円で横ばい（FY2025に44.4）。関電工型の「単体人員の漸増と1人当たり売上上昇」は観察されない。外注比率が拡大期に上がらない点は両社共通。 |  |
+| V-EIC-G-012 | H-KANDENKO-G-04 | contradicts | True | 2008–2026 | XFER-general-EIC-W2 (opus/high) | 転用（関電工→EXEO）：EXEOの社長・役員出身（2008年以降）と上位株主（NTT系の有無）を照合。 | 転用不成立（機構が異なる）：EXEOではNTT系法人が上位株主にいないまま、社長4代がNTTグループ副社長経験者で、他の取締役にもNTT出身者がいる。顧客出身者は「会長」でなく「社長」を占め、関電工の「顧客出身の会長＋社内昇進の社長」という分業も、持分比率を変数とする説明も成り立たない。共通項は持分ではなく取引依存（H-EIC-G-010へ一般化）。 | K-EIC-G-006 |
+| V-EIC-G-014 | H-EXEO-G-02 | contradicts | True | FY2015–FY2025 | XFER-general-EIC-W2 (opus/high) | 転用（EXEO→関電工）：関電工の単体人員と連結人員の伸び、子会社化の有無を比較。 | 転用不成立：関電工はFY2015→FY2025で単体人員+21.8%（6,660→8,110）、連結人員+21.7%（8,915→10,850）と同率で、成長の主体は提出会社。大型買収はなく、EXEO型の「子会社層での成長」は当てはまらない。 |  |
+| V-EIC-G-016 | H-EXEO-G-04 | supports | True | FY2004–FY2025 | XFER-general-EIC-W2 (opus/high) | 転用（EXEO→関電工）：関電工の研究開発費/売上を比較。 | 記述部分は成立：関電工の研究開発費は0.22%（FY2004）→0.18%（FY2010）→0.45%（FY2025）と低水準で、成長投資・技術を掲げる発信に比べ配分が小さい点はEXEOと共通（クラスタ共通の低研究開発強度）。ただし原仮説の判定部分は検証不能のまま。 |  |
+| V-XG-017 | H-EIC-G-010 | inconclusive | True | 2015〜2026 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：顧客・取引先出身の経営人材の有無と持分関係を、空調設備（三機の三井物産出身社長）、総合商社（豊田通商のトヨタ出身会長）、不動産・設計（三菱地所設計）で点検。 | 三機の社長は三井物産出身だが、三井物産は大株主上位になく（旧三井生命は2019年に大樹生命へ商号変更、C-XG-011）、三井物産が三機の主要顧客かは未確認で、「取引依存」を判定できない。豊田通商はトヨタとの持分と取引の両方があり識別できない。三菱地所設計は親会社の完全子会社で持分経路。いずれも持分と取引を分離できず判定不能。 |  |
+| V-XG-018 | H-EIC-G-009 | supports | True | FY2004〜FY2025 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：主要顧客（親会社・系列）向け比率が顧客の数量や利益率の構造変数にならないかを、豊田通商（トヨタグループ向け比率）と三菱地所設計（グループ内売上）で点検。 | 豊田通商のトヨタグループ向け比率はトヨタの生産−2.9%の2024年度に17.4→18.6%へ上昇（K-TRG-G-02）し、比率が顧客の数量と別の経路（価格・取引範囲・連結範囲）で動く。三菱地所設計のグループ内売上比率24.6〜40.3%は親会社投資の年次変動と連動しない（1階差分ρ≦0.29）。比率は分子・分母の合成量で構造変数ではないという主張は他業種でも成立。 |  |
+| V-XG-023 | H-EIC-G-003 | supports | True | FY2018〜FY2025 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：売上拡大年（+3%以上）に本体人員の伸びが売上の伸びを下回るかを、空調設備（高砂単体・三機連結、RUN-HVC-G-03入力）で点検。 | 高砂FY2023（売上+10.0%、人員+3.0%）、FY2025（+7.4%、+4.4%）、三機FY2023（+16.3%、+1.2%）、FY2024（+14.1%、−0.2%）で人員の伸びは売上を下回り、予測の人員部分は成立。平均給与の上昇（予測の後半）は空調設備のデータが無く未検定。 |  |
 
-## 転用（0）
+## 転用（13）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
+| X-EIC-G-001 | H-KANDENKO-G-01 | KANDENKO | EXEO | refuted | V-EIC-G-009 | EXEOでは主要顧客比率の低下と利益率の低下が同方向。顧客向け工事の利益率が高い構造では機構が逆転する。 |
+| X-EIC-G-002 | H-KANDENKO-G-02 | KANDENKO | EXEO | partially_supported | V-EIC-G-010 | EXEOは親会社を持たず還元＞設備投資が恒常。関電工は親会社持分売却という別機構。成長投資が株式交換で行われる場合CF比較は不完全。 |
+| X-EIC-G-003 | H-KANDENKO-G-03 | KANDENKO | EXEO | partially_supported | V-EIC-G-011 | 容量制約の兆候は共通、調整経路が異なる（関電工＝単体採用・給与、EXEO＝買収）。 |
+| X-EIC-G-004 | H-KANDENKO-G-04 | KANDENKO | EXEO | refuted | V-EIC-G-012 | EXEOは持分なしで顧客出身の社長。分業の型も持分を変数とする説明も成立せず、取引依存に一般化（H-EIC-G-010）。 |
+| X-EIC-G-005 | H-EXEO-G-01 | EXEO | KANDENKO | partially_supported | V-EIC-G-013 | 分母主導は関電工FY2015–24にも当てはまるが、買収でなく内部成長。顧客危機期（FY2004–14）は分子主導。FY2021の会計基準変更の調整が必要。 |
+| X-EIC-G-006 | H-EXEO-G-02 | EXEO | KANDENKO | refuted | V-EIC-G-014 | 関電工は単体が成長の主体で、単体・連結人員が同率で増加。 |
+| X-EIC-G-007 | H-EXEO-G-03 | EXEO | KANDENKO | partially_supported | V-EIC-G-015 | 拡大期の人員制約は共通、外部調達（買収）による吸収と高齢化はEXEO固有。 |
+| X-EIC-G-008 | H-EXEO-G-04 | EXEO | KANDENKO | partially_supported | V-EIC-G-016 | 研究開発の低強度（売上比0.2〜0.5%）はクラスタ共通の記述的事実。発信と配分の乖離の判定部分は将来期間で検証。 |
+| X-XG-032 | H-EIC-G-010 | EIC | HVC | testing | V-XG-017 | 三井物産と三機の取引関係が未確認。 |
+| X-XG-033 | H-EIC-G-010 | EIC | TRG | testing | V-XG-017 | 持分と取引が併存し識別不能。 |
+| X-XG-034 | H-EIC-G-009 | EIC | TRG | supported | V-XG-018 | 比率は顧客の数量と逆行しうる。 |
+| X-XG-035 | H-EIC-G-009 | EIC | RED | supported | V-XG-018 | グループ内比率は親の投資と連動しない。 |
+| X-XG-042 | H-EIC-G-003 | EIC | HVC | partially_supported | V-XG-023 | 人員部分は成立、給与部分は未検定。 |
 
-## 反例（0）
+## 反例（7）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
+| K-EIC-G-001 | H-KANDENKO-G-01 | KANDENKO（第102期有報 FY2015, S-KANDENKO-G-003） | KANDENKO | returned | KANDENKO-general-validation | 東電向け比率が上昇（35.7→37.0%）した年に営業利益率が2.15→3.67%へ急上昇。事前登録の反証条件が成立。 |
+| K-EIC-G-002 | H-KANDENKO-G-01 | KANDENKO（半期報告書 2026年4–9月, S-EIC-G-018） | KANDENKO | returned | KANDENKO-general-validation | 未使用期間で東電向け比率25.6→26.8%と利益率11.1→12.5%が同時に上昇。 |
+| K-EIC-G-003 | H-KANDENKO-G-01 | KANDENKO（第108期有報 FY2021, S-EIC-G-014） | KANDENKO | returned | KANDENKO-general-validation | FY2015→24の東電向け比率低下12ptのうち約5ptは収益認識基準による有償支給の純額化（会計要因）。C-KANDENKO-G-015の「金額横ばい・比率低下は非東電売上の増加」は総額近似で東電向け+31%となり再検討を要する。 |
+| K-EIC-G-004 | H-KANDENKO-G-02 | KANDENKO（第112期有報 FY2025, S-EIC-G-017） | KANDENKO | returned | KANDENKO-general-validation | FY2025の自己株式取得30,001百万円は東電PGの株式売出しに伴うToSTNeT-3取得（関連当事者取引）で、自律的な還元方針の表れとする読み（C-KANDENKO-G-025/028の文脈）への反例。FY2015–24は設備投資＞配当。 |
+| K-EIC-G-005 | H-KANDENKO-G-03 | KANDENKO（FY2004–FY2014、第91〜101期有報） | KANDENKO | returned | KANDENKO-general-validation | 形成外の10年間は単体人員+11.6%・売上+1.3%で人員は制約でなく余剰。拡大期にも外注費比率は上昇せず（39.9%@FY2019–20）、外注による吸収の予測に反する。 |
+| K-EIC-G-006 | H-KANDENKO-G-04 | EXEO（S-EXEO-G-004ほか、C-EXEO-G-015） | KANDENKO | returned | KANDENKO-general-validation | 主要顧客（NTT）が上位株主にいないまま社長4代を供給。経営トップ人材の供給を持分（筆頭株主）で説明する読みへの反例で、供給職位も会長でなく社長。 |
+| K-EIC-G-010 | H-KANDENKO-G-01 | EXEO（FY2012–FY2025） | KANDENKO,EXEO | returned | KANDENKO-general-validation,EXEO-general-validation | 主要顧客比率の低下と営業利益率の低下が同方向（ρ=+0.49）。主要顧客向け工事が高利益率である構造では「顧客分散→利益率上昇」は成り立たない。 |

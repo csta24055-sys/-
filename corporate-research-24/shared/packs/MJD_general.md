@@ -4,26 +4,86 @@
 
 ```json
 {
- "status": "unverified",
- "legal_name": null,
- "legal_name_en": null,
- "corporate_number": null,
+ "status": "verified",
+ "legal_name": "株式会社三菱地所設計",
+ "legal_name_en": "Mitsubishi Jisho Design Inc.",
+ "corporate_number": "4010001081968",
  "securities_code": null,
- "listed": null,
- "established": null,
- "headquarters": null,
- "boundaries": [],
- "consolidation_notes": null,
- "single_source_fields": null,
- "verification_issues": null,
- "source_ids": []
+ "listed": false,
+ "established": "2001-03（会社分割による設立）。2001-06に設計監理事業本部を分社して営業開始。創業は1890-09（丸ノ内建築所）とする自社表記",
+ "headquarters": "東京都千代田区丸の内2-5-1 丸の内二丁目ビル",
+ "boundaries": [
+  {
+   "period": "1890-1937",
+   "entity": "三菱社・三菱合資会社の建築部門",
+   "relation": "predecessor",
+   "scope_note": "組織史上の起点、法人は別",
+   "source_ids": [
+    "S-MJD-G-002"
+   ]
+  },
+  {
+   "period": "1937-2001",
+   "entity": "三菱地所 社内設計部門",
+   "relation": "predecessor",
+   "scope_note": "親会社の社内組織。独立した財務なし",
+   "source_ids": [
+    "S-MJD-G-002",
+    "S-MJD-G-004"
+   ]
+  },
+  {
+   "period": "2001-03〜",
+   "entity": "株式会社三菱地所設計",
+   "relation": "self",
+   "scope_note": "単体（決算公告）。連結子会社あり(海外現地法人)だが連結開示なし",
+   "source_ids": [
+    "S-MJD-G-001",
+    "S-MJD-G-006"
+   ]
+  },
+  {
+   "period": "2001-〜",
+   "entity": "三菱地所株式会社",
+   "relation": "parent",
+   "scope_note": "連結セグメント「設計監理・不動産サービス」に含まれるが単独分離不能",
+   "source_ids": [
+    "S-MJD-G-009",
+    "S-MJD-G-010"
+   ]
+  }
+ ],
+ "consolidation_notes": "非上場・100%子会社。単体の損益計算書は未公表（決算公告は貸借対照表と注記）。親会社有報のセグメント（旧：設計監理事業、現：設計監理・不動産サービス事業）にはMEC Design International等・不動産サービス事業が含まれ、三菱地所設計単独値ではない。2025年3月期以降のセグメント再編で系列に断絶。法人番号は未取得（国税庁サイト未確認）。",
+ "single_source_fields": [
+  "corporate_number (MJD-equipment-W1B)"
+ ],
+ "verification_issues": [],
+ "source_ids": [
+  "S-MJD-G-001",
+  "S-MJD-G-002",
+  "S-MJD-G-006",
+  "S-MJD-G-009",
+  "S-MJD-E-001",
+  "S-MJD-E-002",
+  "S-MJD-E-004",
+  "S-MJD-E-005",
+  "S-MJD-E-006",
+  "S-MJD-E-007",
+  "S-MJD-E2-002",
+  "S-MJD-E2-001",
+  "S-MJD-E2-003"
+ ]
 }
 ```
 
-## 資料（20）
+## 資料（50）
 
 | ID | 種別 | 発行者 | 発行日 | 対象期 | アクセス | 重複元 | 表題 | 所在 |
 |---|---|---|---|---|---|---|---|---|
+| S-MEC-G-001 | securities_report | 三菱地所株式会社（EDINET提出） | 2026-06-24 | FY2025 (2025-04-01〜2026-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第122期（2025年度） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBLA.pdf |
+| S-MEC-G-002 | securities_report | 三菱地所株式会社（EDINET提出） | 2016-06-29 | FY2015 (2015-04-01〜2016-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第112期（平成27年度） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10081J2.pdf |
+| S-MEC-G-003 | securities_report | 三菱地所株式会社（EDINET提出） | 2015-06-26 | FY2014 (2014-04-01〜2015-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第111期（平成26年度） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10057IB.pdf |
+| S-MEC-G-004 | securities_report | 三菱地所株式会社（EDINET提出） | 2019-06-27 | FY2018 (2018-04-01〜2019-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第115期（2018年度） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GBG0.pdf |
 | S-MJD-G-001 | company_web | 株式会社三菱地所設計 | None | 2026-04-01時点 | full |  | 三菱地所設計 会社概要 | https://www.mjd.co.jp/about/company/ |
 | S-MJD-G-002 | corporate_history | 株式会社三菱地所設計 | None | 1890〜2026 | full |  | 三菱地所設計 沿革 | https://www.mjd.co.jp/about/history/ |
 | S-MJD-G-003 | company_web | 株式会社三菱地所設計 | 2026-04-01 | 2026-04-01時点 | full |  | 三菱地所設計 役員一覧（2026年4月1日付） | https://www.mjd.co.jp/about/officer/ |
@@ -44,11 +104,41 @@
 | S-MJD-G-018 | diet_record | 国立国会図書館 国会会議録検索システム | 2009-03-11 | 2009-03-11 | partial |  | 第171回国会 衆議院法務委員会 会議録（2009-03-11）日本郵政の設計発注に関する質疑 | https://kokkai.ndl.go.jp/txt/117105206X00220090311/252 |
 | S-MJD-G-019 | academic_paper | CiNii Research（書誌） | 2002 | 2002 | metadata_only |  | 設計会社紹介 環境・文化・未来のグランドデザイナー--三菱地所設計（日本地域冷暖房協会、2002） | https://cir.nii.ac.jp/crid/1520291856135476608 |
 | S-MJD-G-020 | securities_report | 三菱地所株式会社 | 2026-06-24 | FY2025 (2025-04〜2026-03) | not_retrieved | S-MEC-G-001 | 三菱地所株式会社 有価証券報告書 第122期（FY2025、2026-06-24提出） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBLA.pdf |
+| S-RED-G-001 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2000-06 | FY1999 (1999-04-01〜2000-03-31) | partial | S-MEC-E-002 | 三菱地所株式会社 有価証券報告書 第96期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2000/4Q/mec96y_0.pdf |
+| S-RED-G-002 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2001-06 | FY2000 (2000-04-01〜2001-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第97期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2001/4Q/mec97y_0.pdf |
+| S-RED-G-003 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2002-06 | FY2001 (2001-04-01〜2002-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第98期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2002/4Q/mec98y_0.pdf |
+| S-RED-G-004 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2005-06 | FY2004 (2004-04-01〜2005-03-31) | partial | S-MEC-E-003 | 三菱地所株式会社 有価証券報告書 第101期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2005/4Q/mec101y_0.pdf |
+| S-RED-G-005 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2006-06 | FY2005 (2005-04-01〜2006-03-31)、前期FY2004比 | partial |  | 三菱地所株式会社 有価証券報告書 第102期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2006/4Q/mec102y_0.pdf |
+| S-RED-G-006 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2007-06 | FY2006 (2006-04-01〜2007-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第103期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2007/4Q/mec103y_0.pdf |
+| S-RED-G-007 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2008-06 | FY2007 (2007-04-01〜2008-03-31)、前期FY2006比 | partial |  | 三菱地所株式会社 有価証券報告書 第104期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2008/4Q/mec104y_0.pdf |
+| S-RED-G-008 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2009-06 | FY2008 (2008-04-01〜2009-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第105期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2009/4Q/mec105y_0.pdf |
+| S-RED-G-009 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2010-06 | FY2009 (2009-04-01〜2010-03-31)、前期FY2008比 | partial | S-MEC-E2-004 | 三菱地所株式会社 有価証券報告書 第106期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2010/4Q/mec106y_0.pdf |
+| S-RED-G-010 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2011-06 | FY2010 (2010-04-01〜2011-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第107期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2011/4Q/mec107y_0.pdf |
+| S-RED-G-011 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2012-06 | FY2011 (2011-04-01〜2012-03-31)、前期FY2010組 | partial | S-MEC-E2-005 | 三菱地所株式会社 有価証券報告書 第108期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2012/4Q/mec108y_0.pdf |
+| S-RED-G-012 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2013-06 | FY2012 (2012-04-01〜2013-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第109期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2013/4Q/mec109y_0.pdf |
+| S-RED-G-013 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2014-06 | FY2013 (2013-04-01〜2014-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第110期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2014/4Q/mec110y_0.pdf |
+| S-RED-G-014 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2017-06 | FY2016 (2016-04-01〜2017-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第113期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2017/4Q/mec113y_0.pdf |
+| S-RED-G-015 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2018-06 | FY2017 (2017-04-01〜2018-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第114期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2018/4Q/mec114y_0.pdf |
+| S-RED-G-016 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2020-06 | FY2019 (2019-04-01〜2020-03-31) | partial | S-MEC-E2-007 | 三菱地所株式会社 有価証券報告書 第116期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2020/4Q/mec116y_0.pdf |
+| S-RED-G-017 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2021-06 | FY2020 (2020-04-01〜2021-03-31)、前期FY2019組 | partial |  | 三菱地所株式会社 有価証券報告書 第117期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2021/4Q/mec117y_0.pdf |
+| S-RED-G-018 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2022-06 | FY2021 (2021-04-01〜2022-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第118期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2022/4Q/mec118y_0.pdf |
+| S-RED-G-019 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2023-06 | FY2022 (2022-04-01〜2023-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第119期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2023/4Q/2022%E5%B9%B4%E5%BA%A6%20%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A |
+| S-RED-G-020 | financial_results | 株式会社三菱地所設計 | 2018-06-29 | FY2017 (2017-04〜2018-03) | full |  | 三菱地所設計 決算公告（FY2017 (2017-04〜2018-03)） | https://www.mjd.co.jp/about/publicnotice/20180629.pdf |
+| S-RED-G-021 | financial_results | 株式会社三菱地所設計 | 2019-06-27 | FY2018 (2018-04〜2019-03) | full |  | 三菱地所設計 決算公告（FY2018 (2018-04〜2019-03)） | https://www.mjd.co.jp/about/publicnotice/20190627.pdf |
+| S-RED-G-022 | financial_results | 株式会社三菱地所設計 | 2020-06-26 | FY2019 (2019-04〜2020-03) | full | S-MJD-E-006 | 三菱地所設計 決算公告（FY2019 (2019-04〜2020-03)） | https://www.mjd.co.jp/about/publicnotice/20200626.pdf |
+| S-RED-G-023 | financial_results | 株式会社三菱地所設計 | 2022-06-29 | FY2021 (2021-04〜2022-03) | full |  | 三菱地所設計 決算公告（FY2021 (2021-04〜2022-03)） | https://www.mjd.co.jp/about/publicnotice/20220629.pdf |
+| S-RED-G-024 | financial_results | 株式会社三菱地所設計 | 2023-06-29 | FY2022 (2022-04〜2023-03) | full |  | 三菱地所設計 決算公告（FY2022 (2022-04〜2023-03)） | https://www.mjd.co.jp/about/publicnotice/20230629.pdf |
+| S-RED-G-025 | financial_results | 株式会社三菱地所設計 | 2024-06-27 | FY2023 (2023-04〜2024-03) | full |  | 三菱地所設計 決算公告（FY2023 (2023-04〜2024-03)） | https://www.mjd.co.jp/about/publicnotice/20240627.pdf |
+| S-RED-G-026 | financial_results | 株式会社三菱地所設計 | 2025-06-27 | FY2024 (2024-04〜2025-03) | full | S-MJD-E-005 | 三菱地所設計 決算公告（FY2024 (2024-04〜2025-03)） | https://www.mjd.co.jp/about/publicnotice/20250627.pdf |
 
-## 査読記録の範囲と限界（20）
+## 査読記録の範囲と限界（50）
 
 | ID | 資料 | 範囲 | 限界 |
 |---|---|---|---|
+| R-MEC-G-001 | S-MEC-G-001 | partial | 全197頁のうち未読の節（リスク詳細、財務諸表注記、子会社一覧全体等）あり。表は列が分解して抽出され、一部（セグメント別従業員数）は対応づけ不能のため不採用。役員経歴表は氏名と略歴の対応が崩れる箇所があり、対応が明確な者のみ採用。書中に指示文の混入は認めず。 |
+| R-MEC-G-002 | S-MEC-G-002 | partial | 140頁超のうち限定節のみ。表の列分解あり、ROE・株価収益率のFY2015値は対応づけ未確定のため不採用。 |
+| R-MEC-G-003 | S-MEC-G-003 | partial | FY2010の経常・純利益は列崩れで確定できず不採用。他節未読。 |
+| R-MEC-G-004 | S-MEC-G-004 | partial | 当該箇所以外未読。 |
 | R-MJD-G-001 | S-MJD-G-001 | full | HTMLをテキスト化。組織図PDFは未取得。 |
 | R-MJD-G-002 | S-MJD-G-002 | full | 社内年表であり公式発信。失敗・危機の記載は無い（公式沿革の性質）。 |
 | R-MJD-G-003 | S-MJD-G-003 | full | 経歴(出身部門)は記載無し。 |
@@ -69,8 +159,34 @@
 | R-MJD-G-018 | S-MJD-G-018 | partial | API検索結果の2発言のみ。会議録全体は未通読。疑惑の追及者の主張は未確認であり事実認定しない。 |
 | R-MJD-G-019 | S-MJD-G-019 | metadata | 本文未取得。掲載誌名・頁は未確認。 |
 | R-MJD-G-020 | S-MJD-G-020 | metadata | 内容は未読。FY2025の親会社開示は未確認。 |
+| R-RED-G-001 | S-RED-G-001 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-002 | S-RED-G-002 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-003 | S-RED-G-003 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-004 | S-RED-G-004 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-005 | S-RED-G-005 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-006 | S-RED-G-006 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-007 | S-RED-G-007 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-008 | S-RED-G-008 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-009 | S-RED-G-009 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-010 | S-RED-G-010 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-011 | S-RED-G-011 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-012 | S-RED-G-012 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-013 | S-RED-G-013 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-014 | S-RED-G-014 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-015 | S-RED-G-015 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-016 | S-RED-G-016 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-017 | S-RED-G-017 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-018 | S-RED-G-018 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-019 | S-RED-G-019 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-020 | S-RED-G-020 | full | 損益計算書・株主資本等変動計算書は公告に含まれず、売上高と配当額は直接得られない。 |
+| R-RED-G-021 | S-RED-G-021 | full | 損益計算書・株主資本等変動計算書は公告に含まれず、売上高と配当額は直接得られない。 |
+| R-RED-G-022 | S-RED-G-022 | full | 損益計算書・株主資本等変動計算書は公告に含まれず、売上高と配当額は直接得られない。 |
+| R-RED-G-023 | S-RED-G-023 | full | 損益計算書・株主資本等変動計算書は公告に含まれず、売上高と配当額は直接得られない。 |
+| R-RED-G-024 | S-RED-G-024 | full | 損益計算書・株主資本等変動計算書は公告に含まれず、売上高と配当額は直接得られない。 |
+| R-RED-G-025 | S-RED-G-025 | full | 損益計算書・株主資本等変動計算書は公告に含まれず、売上高と配当額は直接得られない。 |
+| R-RED-G-026 | S-RED-G-026 | full | 損益計算書・株主資本等変動計算書は公告に含まれず、売上高と配当額は直接得られない。 |
 
-## 主張（58）
+## 主張（67）
 
 | ID | 種別 | 期間 | タグ | 主張 | 証拠 | 限界 |
 |---|---|---|---|---|---|---|
@@ -132,8 +248,17 @@
 | C-MJD-G-056 | fact | 2026-04 | governance | 三菱地所設計の2026年4月の取締役のうち2名は三菱地所のコマーシャル不動産業務企画部長・営業企画部長、1名は代表執行役副社長であり、親会社の事業企画・営業企画部門の責任者が取締役として関与している。 | S-MJD-G-003@役員一覧 取締役(support) | 役員の役割分担（監督か業務執行か）は未確認。 |
 | C-MJD-G-057 | fact | 2026-12 | culture,mid,business | 三菱地所設計は「組織設計事務所」を自称し、専門スキルに「＋α」を加える「総合設計力」を人材像・キャリア形成の中心概念として掲げている。 | S-MJD-G-015@キャリアパス冒頭(support); S-MJD-G-004@ご挨拶 第8段落(support) | 概念の定義は採用ページ上のもの。 |
 | C-MJD-G-058 | inference | 2026 | governance,senior | 三菱地所設計の管理職層（部長・執行役員）は採用ページで社員に向けて語る役割を担い、執行役員の担当に建築設計一部長・工務部長・経営企画部長など設計系の部門長が多数含まれる。 | S-MJD-G-013@求める人財像の語り手の役職(support); S-MJD-G-003@役員一覧(support) | 役職名のみに基づく推論。出身職能の比率は経歴データが無く未確認。 |
+| C-RED-G-010 | inference | FY2004〜FY2019 | business | 三菱地所の設計監理事業セグメントでは、FY2004〜FY2019の16年すべてで外部顧客（連結外）向け売上が過半を占め、セグメント間（連結グループ内）売上の比率は24.6〜40.3%（平均34.8%）だった。 | S-RED-G-005@事業の種類別セグメント情報(support); S-RED-G-009@同(support); S-MEC-G-003@セグメント情報(support); S-RED-G-016@セグメント情報(support) | セグメントには三菱地所設計以外の子会社が含まれ得る。外部顧客には親会社が組成するSPC・共同事業など連結外の発注者を含み得る。FY2020以降は不動産サービスと統合され系列が切れる。 |
+| C-RED-G-011 | fact | FY2016〜FY2025 | business,finance | 三菱地所設計の三菱地所向け設計監理売上はFY2016〜FY2025の10期で4,739〜6,572百万円（FY2016 5,104、FY2017 4,896、FY2018 4,739、FY2019 5,368、FY2020 6,342、FY2021 6,446、FY2022 6,041、FY2023 6,329、FY2024 6,273、FY2025 6,572）であった。 | S-RED-G-020@関連当事者注記(support); S-RED-G-023@関連当事者注記(support); S-RED-G-026@関連当事者注記(support); S-MJD-G-006@関連当事者注記(support) | 親会社以外のグループ会社向け売上は開示基準に満たないと載らない。 |
+| C-RED-G-012 | inference | FY2021〜FY2025 | business,finance | 三菱地所設計で一定期間にわたり認識した売上（進捗度計上額）はFY2021 10,070→FY2025 16,278百万円に増え、親会社向け売上のこれに対する比率（総売上に対する比率の上限）はFY2021 64.0%、FY2022 50.8%、FY2023 42.8%、FY2024 41.7%、FY2025 40.4%に下がった。 | S-RED-G-023@会計上の見積りに関する注記・関連当事者注記(support); S-RED-G-026@同(support); S-MJD-G-006@同(support) | 進捗度計上額は総売上の下限で、完成時認識分を含まない。FY2020の8,824百万円は旧基準（工事進行基準）の値で比較に使わない。親会社グループ会社向けの総額は不明。 |
+| C-RED-G-013 | inference | FY2016〜FY2017 | finance,governance | 三菱地所設計の資本剰余金の減少（3,112,939→316,169千円）はFY2017に起き、同年の純資産は19,243,498→17,606,473千円で、当期純利益1,955,567千円を差し引くと約3,592,592千円が流出した。利益剰余金は15,830,559千円の黒字なので欠損填補ではなく、株主（三菱地所）への分配と整合する。 | S-MJD-G-007@貸借対照表 純資産の部(support); S-RED-G-020@貸借対照表 純資産の部・個別注記表 当期純利益(support) | 株主資本等変動計算書は公告に含まれず、分配の形式（その他資本剰余金からの配当など）は未確認。 |
+| C-RED-G-014 | inference | FY2016〜FY2025 | finance | 三菱地所設計のCMS預け金は10期すべてで現金預金を上回り（3.4〜18.5倍）、純資産増減から推定する分配はFY2018〜FY2025に当期純利益の51〜98%であった。 | S-RED-G-021@貸借対照表(support); S-RED-G-026@貸借対照表(support); S-MJD-G-006@貸借対照表(support) | 分配率は推定値（評価差額等の変動を無視）。 |
+| C-RED-G-015 | fact | FY2016〜FY2025 | employment,governance | 三菱地所設計の決算公告には、FY2016〜FY2025の10期すべてで親会社との取引として「出向者に係る賞与負担金負担額」（487〜788百万円）が注記されている。 | S-MJD-G-007@関連当事者注記 注3(support); S-RED-G-022@関連当事者注記(support); S-MJD-G-006@関連当事者注記 注3(support) | 出向の方向（親→設計か設計→親か）と人数は注記から確定できない。 |
+| C-RED-G-016 | fact | FY2016、FY2025 | business | C-MJD-G-015の兄弟会社向け売上の対応は逆である。決算公告では、FY2016（2017年3月期）の丸の内熱供給向けが293,994千円、FY2025（2026年3月期）のサンシャインシティ向けが548,527千円である。 | S-MJD-G-007@関連当事者注記(2)兄弟会社(support); S-MJD-G-006@関連当事者注記(2)兄弟会社(support) | W1の主張の訂正。 |
+| C-RED-G-017 | fact | FY2005〜FY2025 | leaders,governance | 三菱地所の役員構成で三菱地所設計との結びつきは時代で異なる。FY2005は三菱地所設計の社長が三菱地所の専務執行役員（設計監理事業部門担当）、FY2010は三菱地所設計の副社長・専務が三菱地所の役員を兼ねていた。FY2024・FY2025の有報では、当社入社の役員略歴37件のうち三菱地所設計の役職歴があるのは1名（2017年に同社代表取締役専務執行役員）だけである。 | S-RED-G-005@【役員の状況】(support); S-RED-G-010@【役員の状況】・執行役員一覧(support); S-MJD-G-009@【役員の状況】(support); S-MEC-G-001@【役員の状況】(support) | 略歴の計数は「当社入社」の記載数による近似。FY2025で海外関係の経歴がある役員は約8名、住宅子会社は約4名（自動計数、要目視確認）。 |
+| C-RED-G-018 | inference | FY2025 | employment,finance | FY2025に三菱地所設計は、三菱地所の設計監理・不動産サービス事業セグメントの人員の53.9%（892/1,654人）を占める一方、売上は18.4%以上（下限）、固定資産はセグメント資産の3.9%である（人員＞売上＞固定資産）。 | S-MJD-G-006@貸借対照表・見積り注記(support); S-MEC-G-001@セグメント情報・従業員の状況(support); S-MJD-G-001@会社概要 社員数(support) | 人員は2026年4月1日、セグメントは2026年3月末で時点がずれる。売上は進捗度計上額による下限。 |
 
-## 数値（49）
+## 数値（187）
 
 | ID | 指標 | 期間 | 値 | 単位 | 範囲 | 資料@所在 | 基準 |
 |---|---|---|---|---|---|---|---|
@@ -186,8 +311,146 @@
 | M-MJD-G-047 | related_company_short_term_receivables | FY2025末 | 10618.411 | 百万円 | 単体 | S-MJD-G-006@個別注記表 3(2) | J-GAAP、千円→百万円 |
 | M-MJD-G-048 | other_capital_surplus | FY2016末 | 3100.939 | 百万円 | 単体 | S-MJD-G-007@貸借対照表 | J-GAAP |
 | M-MJD-G-049 | other_capital_surplus | FY2025末 | 304.169 | 百万円 | 単体 | S-MJD-G-006@貸借対照表 | J-GAAP |
+| M-RED-G-206 | parent_design_segment_revenue_external | FY2004 (2004-04-01〜2005-03-31) | 10488 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-005@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-207 | parent_design_segment_revenue_total | FY2004 (2004-04-01〜2005-03-31) | 17103 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-005@セグメント情報 計 | J-GAAP |
+| M-RED-G-208 | parent_design_segment_revenue_external | FY2005 (2005-04-01〜2006-03-31) | 12435 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-005@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-209 | parent_design_segment_revenue_total | FY2005 (2005-04-01〜2006-03-31) | 18859 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-005@セグメント情報 計 | J-GAAP |
+| M-RED-G-210 | parent_design_segment_operating_profit | FY2005 (2005-04-01〜2006-03-31) | 227 | 百万円 | 同上 | S-RED-G-005@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-211 | parent_design_segment_revenue_external | FY2006 (2006-04-01〜2007-03-31) | 11802 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-007@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-212 | parent_design_segment_revenue_total | FY2006 (2006-04-01〜2007-03-31) | 17790 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-007@セグメント情報 計 | J-GAAP |
+| M-RED-G-213 | parent_design_segment_operating_profit | FY2006 (2006-04-01〜2007-03-31) | 1181 | 百万円 | 同上 | S-RED-G-007@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-214 | parent_design_segment_revenue_external | FY2007 (2007-04-01〜2008-03-31) | 11569 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-007@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-215 | parent_design_segment_revenue_total | FY2007 (2007-04-01〜2008-03-31) | 19086 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-007@セグメント情報 計 | J-GAAP |
+| M-RED-G-216 | parent_design_segment_operating_profit | FY2007 (2007-04-01〜2008-03-31) | 2324 | 百万円 | 同上 | S-RED-G-007@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-217 | parent_design_segment_revenue_external | FY2008 (2008-04-01〜2009-03-31) | 15114 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-009@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-218 | parent_design_segment_revenue_total | FY2008 (2008-04-01〜2009-03-31) | 20058 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-009@セグメント情報 計 | J-GAAP |
+| M-RED-G-219 | parent_design_segment_operating_profit | FY2008 (2008-04-01〜2009-03-31) | 2178 | 百万円 | 同上 | S-RED-G-009@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-220 | parent_design_segment_revenue_external | FY2009 (2009-04-01〜2010-03-31) | 12636 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-009@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-221 | parent_design_segment_revenue_total | FY2009 (2009-04-01〜2010-03-31) | 19466 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-009@セグメント情報 計 | J-GAAP |
+| M-RED-G-222 | parent_design_segment_operating_profit | FY2009 (2009-04-01〜2010-03-31) | 1392 | 百万円 | 同上 | S-RED-G-009@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-223 | parent_design_segment_revenue_external | FY2010 (2010-04-01〜2011-03-31) | 12904 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-010@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-224 | parent_design_segment_revenue_total | FY2010 (2010-04-01〜2011-03-31) | 18584 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-010@セグメント情報 計 | J-GAAP |
+| M-RED-G-225 | parent_design_segment_operating_profit | FY2010 (2010-04-01〜2011-03-31) | 590 | 百万円 | 同上 | S-RED-G-010@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-226 | parent_design_segment_revenue_external | FY2011 (2011-04-01〜2012-03-31) | 13502 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-011@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-227 | parent_design_segment_revenue_total | FY2011 (2011-04-01〜2012-03-31) | 19932 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-011@セグメント情報 計 | J-GAAP |
+| M-RED-G-228 | parent_design_segment_operating_profit | FY2011 (2011-04-01〜2012-03-31) | 1190 | 百万円 | 同上 | S-RED-G-011@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-229 | parent_design_segment_revenue_external | FY2012 (2012-04-01〜2013-03-31) | 12582 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-012@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-230 | parent_design_segment_revenue_total | FY2012 (2012-04-01〜2013-03-31) | 19568 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-012@セグメント情報 計 | J-GAAP |
+| M-RED-G-231 | parent_design_segment_operating_profit | FY2012 (2012-04-01〜2013-03-31) | 1234 | 百万円 | 同上 | S-RED-G-012@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-232 | parent_design_segment_revenue_external | FY2013 (2013-04-01〜2014-03-31) | 12981 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-013@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-233 | parent_design_segment_revenue_total | FY2013 (2013-04-01〜2014-03-31) | 19946 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-013@セグメント情報 計 | J-GAAP |
+| M-RED-G-234 | parent_design_segment_operating_profit | FY2013 (2013-04-01〜2014-03-31) | 1252 | 百万円 | 同上 | S-RED-G-013@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-235 | parent_design_segment_revenue_external | FY2014 (2014-04-01〜2015-03-31) | 11628 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-MEC-G-003@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-236 | parent_design_segment_revenue_total | FY2014 (2014-04-01〜2015-03-31) | 19467 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-MEC-G-003@セグメント情報 計 | J-GAAP |
+| M-RED-G-237 | parent_design_segment_operating_profit | FY2014 (2014-04-01〜2015-03-31) | 663 | 百万円 | 同上 | S-MEC-G-003@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-238 | parent_design_segment_revenue_external | FY2015 (2015-04-01〜2016-03-31) | 13020 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-MEC-G-002@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-239 | parent_design_segment_revenue_total | FY2015 (2015-04-01〜2016-03-31) | 21279 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-MEC-G-002@セグメント情報 計 | J-GAAP |
+| M-RED-G-240 | parent_design_segment_operating_profit | FY2015 (2015-04-01〜2016-03-31) | 1754 | 百万円 | 同上 | S-MEC-G-002@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-241 | parent_design_segment_revenue_external | FY2016 (2016-04-01〜2017-03-31) | 12064 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-014@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-242 | parent_design_segment_revenue_total | FY2016 (2016-04-01〜2017-03-31) | 19309 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-014@セグメント情報 計 | J-GAAP |
+| M-RED-G-243 | parent_design_segment_operating_profit | FY2016 (2016-04-01〜2017-03-31) | 445 | 百万円 | 同上 | S-RED-G-014@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-244 | parent_design_segment_revenue_external | FY2017 (2017-04-01〜2018-03-31) | 13900 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-015@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-245 | parent_design_segment_revenue_total | FY2017 (2017-04-01〜2018-03-31) | 21613 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-015@セグメント情報 計 | J-GAAP |
+| M-RED-G-246 | parent_design_segment_operating_profit | FY2017 (2017-04-01〜2018-03-31) | 1724 | 百万円 | 同上 | S-RED-G-015@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-247 | parent_design_segment_revenue_external | FY2018 (2018-04-01〜2019-03-31) | 16969 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-MEC-G-004@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-248 | parent_design_segment_revenue_total | FY2018 (2018-04-01〜2019-03-31) | 24671 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-MEC-G-004@セグメント情報 計 | J-GAAP |
+| M-RED-G-249 | parent_design_segment_operating_profit | FY2018 (2018-04-01〜2019-03-31) | 2021 | 百万円 | 同上 | S-MEC-G-004@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-250 | parent_design_segment_revenue_external | FY2019 (2019-04-01〜2020-03-31) | 14064 | 百万円 | 三菱地所連結の設計監理事業セグメント（三菱地所設計以外を含み | S-RED-G-016@セグメント情報 外部顧客への営業収益 | J-GAAP |
+| M-RED-G-251 | parent_design_segment_revenue_total | FY2019 (2019-04-01〜2020-03-31) | 21589 | 百万円 | 同上（セグメント間内部営業収益を含む計） | S-RED-G-016@セグメント情報 計 | J-GAAP |
+| M-RED-G-252 | parent_design_segment_operating_profit | FY2019 (2019-04-01〜2020-03-31) | 1268 | 百万円 | 同上 | S-RED-G-016@セグメント情報 セグメント利益/営業利益 | J-GAAP |
+| M-RED-G-253 | accounts_receivable_from_parent | FY2016 (2016-04-01〜2017-03-31) | 4366.034 | 百万円 | 単体 | S-MJD-G-007@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-254 | cash_and_deposits | FY2016 (2016-04-01〜2017-03-31) | 1376.72 | 百万円 | 単体 | S-MJD-G-007@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-255 | secondee_bonus_burden_to_parent | FY2016 (2016-04-01〜2017-03-31) | 665.717 | 百万円 | 単体 | S-MJD-G-007@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-256 | sales_to_parent_design_supervision | FY2017 (2017-04-01〜2018-03-31) | 4895.824 | 百万円 | 単体 | S-RED-G-020@関連当事者注記 親会社 取引金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-257 | accounts_receivable_from_parent | FY2017 (2017-04-01〜2018-03-31) | 2674.821 | 百万円 | 単体 | S-RED-G-020@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-258 | deposit_with_parent_cms | FY2017 (2017-04-01〜2018-03-31) | 6312.895 | 百万円 | 単体 | S-RED-G-020@貸借対照表 預け金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-259 | cash_and_deposits | FY2017 (2017-04-01〜2018-03-31) | 1855.755 | 百万円 | 単体 | S-RED-G-020@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-260 | net_income | FY2017 (2017-04-01〜2018-03-31) | 1955.567 | 百万円 | 単体 | S-RED-G-020@個別注記表 当期純利益 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-261 | net_assets | FY2017 (2017-04-01〜2018-03-31) | 17606.473 | 百万円 | 単体 | S-RED-G-020@貸借対照表 純資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-262 | trade_receivables | FY2017 (2017-04-01〜2018-03-31) | 8378.58 | 百万円 | 単体 | S-RED-G-020@貸借対照表 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-263 | total_assets | FY2017 (2017-04-01〜2018-03-31) | 24826.465 | 百万円 | 単体 | S-RED-G-020@貸借対照表 資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-264 | secondee_bonus_burden_to_parent | FY2017 (2017-04-01〜2018-03-31) | 739.453 | 百万円 | 単体 | S-RED-G-020@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-265 | capital_surplus | FY2017 (2017-04-01〜2018-03-31) | 316.169 | 百万円 | 単体 | S-RED-G-020@貸借対照表 資本剰余金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-266 | sales_to_parent_design_supervision | FY2018 (2018-04-01〜2019-03-31) | 4739.004 | 百万円 | 単体 | S-RED-G-021@関連当事者注記 親会社 取引金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-267 | accounts_receivable_from_parent | FY2018 (2018-04-01〜2019-03-31) | 2830.874 | 百万円 | 単体 | S-RED-G-021@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-268 | deposit_with_parent_cms | FY2018 (2018-04-01〜2019-03-31) | 7584.007 | 百万円 | 単体 | S-RED-G-021@貸借対照表 預け金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-269 | cash_and_deposits | FY2018 (2018-04-01〜2019-03-31) | 776.472 | 百万円 | 単体 | S-RED-G-021@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-270 | net_income | FY2018 (2018-04-01〜2019-03-31) | 2374.945 | 百万円 | 単体 | S-RED-G-021@個別注記表 当期純利益 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-271 | net_assets | FY2018 (2018-04-01〜2019-03-31) | 18677.687 | 百万円 | 単体 | S-RED-G-021@貸借対照表 純資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-272 | trade_receivables | FY2018 (2018-04-01〜2019-03-31) | 10205.08 | 百万円 | 単体 | S-RED-G-021@貸借対照表 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-273 | total_assets | FY2018 (2018-04-01〜2019-03-31) | 25859.054 | 百万円 | 単体 | S-RED-G-021@貸借対照表 資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-274 | secondee_bonus_burden_to_parent | FY2018 (2018-04-01〜2019-03-31) | 787.903 | 百万円 | 単体 | S-RED-G-021@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-275 | capital_surplus | FY2018 (2018-04-01〜2019-03-31) | 316.169 | 百万円 | 単体 | S-RED-G-021@貸借対照表 資本剰余金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-276 | sales_to_parent_design_supervision | FY2019 (2019-04-01〜2020-03-31) | 5368.29 | 百万円 | 単体 | S-RED-G-022@関連当事者注記 親会社 取引金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-277 | accounts_receivable_from_parent | FY2019 (2019-04-01〜2020-03-31) | 4816.953 | 百万円 | 単体 | S-RED-G-022@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-278 | deposit_with_parent_cms | FY2019 (2019-04-01〜2020-03-31) | 4314.04 | 百万円 | 単体 | S-RED-G-022@貸借対照表 預け金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-279 | cash_and_deposits | FY2019 (2019-04-01〜2020-03-31) | 729.592 | 百万円 | 単体 | S-RED-G-022@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-280 | net_income | FY2019 (2019-04-01〜2020-03-31) | 1617.379 | 百万円 | 単体 | S-RED-G-022@個別注記表 当期純利益 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-281 | net_assets | FY2019 (2019-04-01〜2020-03-31) | 18711.77 | 百万円 | 単体 | S-RED-G-022@貸借対照表 純資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-282 | trade_receivables | FY2019 (2019-04-01〜2020-03-31) | 12550.389 | 百万円 | 単体 | S-RED-G-022@貸借対照表 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-283 | total_assets | FY2019 (2019-04-01〜2020-03-31) | 25053.512 | 百万円 | 単体 | S-RED-G-022@貸借対照表 資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-284 | secondee_bonus_burden_to_parent | FY2019 (2019-04-01〜2020-03-31) | 584.989 | 百万円 | 単体 | S-RED-G-022@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-285 | capital_surplus | FY2019 (2019-04-01〜2020-03-31) | 316.169 | 百万円 | 単体 | S-RED-G-022@貸借対照表 資本剰余金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-286 | sales_to_parent_design_supervision | FY2020 (2020-04-01〜2021-03-31) | 6342.127 | 百万円 | 単体 | S-MJD-G-008@関連当事者注記 親会社 取引金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-287 | accounts_receivable_from_parent | FY2020 (2020-04-01〜2021-03-31) | 7064.378 | 百万円 | 単体 | S-MJD-G-008@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-288 | cash_and_deposits | FY2020 (2020-04-01〜2021-03-31) | 1057.725 | 百万円 | 単体 | S-MJD-G-008@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-289 | net_assets | FY2020 (2020-04-01〜2021-03-31) | 19744.338 | 百万円 | 単体 | S-MJD-G-008@貸借対照表 純資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-290 | revenue_recognized_over_time_progress | FY2020 (2020-04-01〜2021-03-31) | 8823.786 | 百万円 | 単体 | S-MJD-G-008@会計上の見積りに関する注記 計上した金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-291 | secondee_bonus_burden_to_parent | FY2020 (2020-04-01〜2021-03-31) | 615.279 | 百万円 | 単体 | S-MJD-G-008@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-292 | sales_to_parent_design_supervision | FY2021 (2021-04-01〜2022-03-31) | 6445.599 | 百万円 | 単体 | S-RED-G-023@関連当事者注記 親会社 取引金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-293 | accounts_receivable_from_parent | FY2021 (2021-04-01〜2022-03-31) | 5392.595 | 百万円 | 単体 | S-RED-G-023@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-294 | deposit_with_parent_cms | FY2021 (2021-04-01〜2022-03-31) | 6951.878 | 百万円 | 単体 | S-RED-G-023@貸借対照表 預け金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-295 | cash_and_deposits | FY2021 (2021-04-01〜2022-03-31) | 803.517 | 百万円 | 単体 | S-RED-G-023@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-296 | net_income | FY2021 (2021-04-01〜2022-03-31) | 1945.231 | 百万円 | 単体 | S-RED-G-023@個別注記表 当期純利益 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-297 | net_assets | FY2021 (2021-04-01〜2022-03-31) | 20341.081 | 百万円 | 単体 | S-RED-G-023@貸借対照表 純資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-298 | trade_receivables | FY2021 (2021-04-01〜2022-03-31) | 13075.52 | 百万円 | 単体 | S-RED-G-023@貸借対照表 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-299 | total_assets | FY2021 (2021-04-01〜2022-03-31) | 27273.709 | 百万円 | 単体 | S-RED-G-023@貸借対照表 資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-300 | revenue_recognized_over_time_progress | FY2021 (2021-04-01〜2022-03-31) | 10070.018 | 百万円 | 単体 | S-RED-G-023@会計上の見積りに関する注記 計上した金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-301 | secondee_bonus_burden_to_parent | FY2021 (2021-04-01〜2022-03-31) | 530.453 | 百万円 | 単体 | S-RED-G-023@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-302 | capital_surplus | FY2021 (2021-04-01〜2022-03-31) | 316.169 | 百万円 | 単体 | S-RED-G-023@貸借対照表 資本剰余金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-303 | sales_to_parent_design_supervision | FY2022 (2022-04-01〜2023-03-31) | 6041.075 | 百万円 | 単体 | S-RED-G-024@関連当事者注記 親会社 取引金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-304 | accounts_receivable_from_parent | FY2022 (2022-04-01〜2023-03-31) | 5374.217 | 百万円 | 単体 | S-RED-G-024@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-305 | deposit_with_parent_cms | FY2022 (2022-04-01〜2023-03-31) | 6297.557 | 百万円 | 単体 | S-RED-G-024@貸借対照表 預け金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-306 | cash_and_deposits | FY2022 (2022-04-01〜2023-03-31) | 1017.514 | 百万円 | 単体 | S-RED-G-024@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-307 | net_income | FY2022 (2022-04-01〜2023-03-31) | 1927.373 | 百万円 | 単体 | S-RED-G-024@個別注記表 当期純利益 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-308 | net_assets | FY2022 (2022-04-01〜2023-03-31) | 20969.854 | 百万円 | 単体 | S-RED-G-024@貸借対照表 純資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-309 | trade_receivables | FY2022 (2022-04-01〜2023-03-31) | 14107.566 | 百万円 | 単体 | S-RED-G-024@貸借対照表 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-310 | total_assets | FY2022 (2022-04-01〜2023-03-31) | 28478.136 | 百万円 | 単体 | S-RED-G-024@貸借対照表 資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-311 | revenue_recognized_over_time_progress | FY2022 (2022-04-01〜2023-03-31) | 11888.745 | 百万円 | 単体 | S-RED-G-024@会計上の見積りに関する注記 計上した金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-312 | secondee_bonus_burden_to_parent | FY2022 (2022-04-01〜2023-03-31) | 593.459 | 百万円 | 単体 | S-RED-G-024@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-313 | capital_surplus | FY2022 (2022-04-01〜2023-03-31) | 316.169 | 百万円 | 単体 | S-RED-G-024@貸借対照表 資本剰余金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-314 | sales_to_parent_design_supervision | FY2023 (2023-04-01〜2024-03-31) | 6329.071 | 百万円 | 単体 | S-RED-G-025@関連当事者注記 親会社 取引金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-315 | accounts_receivable_from_parent | FY2023 (2023-04-01〜2024-03-31) | 4021.094 | 百万円 | 単体 | S-RED-G-025@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-316 | deposit_with_parent_cms | FY2023 (2023-04-01〜2024-03-31) | 6643.923 | 百万円 | 単体 | S-RED-G-025@貸借対照表 預け金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-317 | cash_and_deposits | FY2023 (2023-04-01〜2024-03-31) | 999.281 | 百万円 | 単体 | S-RED-G-025@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-318 | net_income | FY2023 (2023-04-01〜2024-03-31) | 2352.537 | 百万円 | 単体 | S-RED-G-025@個別注記表 当期純利益 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-319 | net_assets | FY2023 (2023-04-01〜2024-03-31) | 22034.007 | 百万円 | 単体 | S-RED-G-025@貸借対照表 純資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-320 | trade_receivables | FY2023 (2023-04-01〜2024-03-31) | 16324.374 | 百万円 | 単体 | S-RED-G-025@貸借対照表 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-321 | total_assets | FY2023 (2023-04-01〜2024-03-31) | 31363.071 | 百万円 | 単体 | S-RED-G-025@貸借対照表 資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-322 | revenue_recognized_over_time_progress | FY2023 (2023-04-01〜2024-03-31) | 14780.705 | 百万円 | 単体 | S-RED-G-025@会計上の見積りに関する注記 計上した金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-323 | secondee_bonus_burden_to_parent | FY2023 (2023-04-01〜2024-03-31) | 726.419 | 百万円 | 単体 | S-RED-G-025@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-324 | capital_surplus | FY2023 (2023-04-01〜2024-03-31) | 316.169 | 百万円 | 単体 | S-RED-G-025@貸借対照表 資本剰余金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-325 | sales_to_parent_design_supervision | FY2024 (2024-04-01〜2025-03-31) | 6272.669 | 百万円 | 単体 | S-RED-G-026@関連当事者注記 親会社 取引金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-326 | accounts_receivable_from_parent | FY2024 (2024-04-01〜2025-03-31) | 6104.52 | 百万円 | 単体 | S-RED-G-026@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-327 | deposit_with_parent_cms | FY2024 (2024-04-01〜2025-03-31) | 6448.556 | 百万円 | 単体 | S-RED-G-026@貸借対照表 預け金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-328 | cash_and_deposits | FY2024 (2024-04-01〜2025-03-31) | 349.035 | 百万円 | 単体 | S-RED-G-026@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-329 | net_income | FY2024 (2024-04-01〜2025-03-31) | 2690.971 | 百万円 | 単体 | S-RED-G-026@個別注記表 当期純利益 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-330 | net_assets | FY2024 (2024-04-01〜2025-03-31) | 22965.844 | 百万円 | 単体 | S-RED-G-026@貸借対照表 純資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-331 | trade_receivables | FY2024 (2024-04-01〜2025-03-31) | 17435.309 | 百万円 | 単体 | S-RED-G-026@貸借対照表 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-332 | total_assets | FY2024 (2024-04-01〜2025-03-31) | 32446.709 | 百万円 | 単体 | S-RED-G-026@貸借対照表 資産合計 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-333 | revenue_recognized_over_time_progress | FY2024 (2024-04-01〜2025-03-31) | 15033.703 | 百万円 | 単体 | S-RED-G-026@会計上の見積りに関する注記 計上した金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-334 | secondee_bonus_burden_to_parent | FY2024 (2024-04-01〜2025-03-31) | 627.641 | 百万円 | 単体 | S-RED-G-026@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-335 | capital_surplus | FY2024 (2024-04-01〜2025-03-31) | 316.169 | 百万円 | 単体 | S-RED-G-026@貸借対照表 資本剰余金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-336 | accounts_receivable_from_parent | FY2025 (2025-04-01〜2026-03-31) | 7062.129 | 百万円 | 単体 | S-MJD-G-006@関連当事者注記 親会社 期末残高 売掛金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-337 | cash_and_deposits | FY2025 (2025-04-01〜2026-03-31) | 897.352 | 百万円 | 単体 | S-MJD-G-006@貸借対照表 現金預金 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-338 | revenue_recognized_over_time_progress | FY2025 (2025-04-01〜2026-03-31) | 16277.547 | 百万円 | 単体 | S-MJD-G-006@会計上の見積りに関する注記 計上した金額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-339 | secondee_bonus_burden_to_parent | FY2025 (2025-04-01〜2026-03-31) | 487.13 | 百万円 | 単体 | S-MJD-G-006@関連当事者注記 出向者に係る賞与負担金負担額 | J-GAAP、決算公告（千円表示を百万円に換算） |
+| M-RED-G-413 | design_realestate_services_segment_employees_PARENT_MEC | FY2025 (2025-04-01〜2026-03-31) | 1654 | 人 | 三菱地所連結 設計監理・不動産サービス事業セグメント | S-MEC-G-001@【従業員の状況】 | 就業人員（臨時1,718人外数） |
+| M-RED-G-414 | design_realestate_services_segment_assets_PARENT_MEC | FY2025 (2025-04-01〜2026-03-31) | 83554 | 百万円 | 同上 | S-MEC-G-001@セグメント情報 セグメント資産 | J-GAAP |
+| M-RED-G-415 | design_realestate_services_segment_revenue_total_PARENT_MEC | FY2025 (2025-04-01〜2026-03-31) | 88412 | 百万円 | 同上（内部含む計） | S-MEC-G-001@セグメント情報 計 | J-GAAP |
+| M-RED-G-416 | fixed_assets_total | FY2025 (2025-04-01〜2026-03-31) | 3246.489 | 百万円 | 単体 | S-MJD-G-006@貸借対照表 固定資産 | J-GAAP |
 
-## 仮説（全版・全状態 4）
+## 仮説（全版・全状態 9）
 
 - **H-MJD-G-01** v1 状態=candidate 置換元=- 作成=MJD-general-W1 企業=MJD
   - 主張：三菱地所設計の収益は親会社グループの大型開発案件の進行に強く依存する受託構造であり、親会社向け設計監理売上は親会社開発の着工時期に連動する。
@@ -201,18 +464,57 @@
 - **H-MJD-G-04** v1 状態=candidate 置換元=- 作成=MJD-general-W1 企業=MJD
   - 主張：三菱地所設計の人材形成は専門職能の初期固定（入社約5年）と5年目以降のローテーションで、専門家と全体調整者の二系統に分岐する設計であり、経営層には設備・エンジニアリング系部長も一定数含まれる。
   - 予測：執行役員・部長級の経歴に複数職能（意匠・構造・設備・CM等）の出身者が存在する; ローテーション経験者がエキスパート路線とオールラウンダー路線に分岐する ／ 反証条件：執行役員経歴を確認して意匠系が圧倒的多数（例：9割以上）で設備・構造系がほぼ不在と判明する、またはローテーション実施率が採用ページ記載と大きく乖離する。
+- **H-RED-G-003** v2 状態=registered 置換元=H-MJD-G-01 作成=XFER-general-RED-W2 企業=MJD
+  - 主張：三菱地所設計の売上では、親会社（と連結グループ）が「アンカー顧客」として3〜4割を安定して占め、残りの過半は連結外の顧客から得る。親会社向けの年次売上は、親会社投資の年次変動には連動しない（平準化された受託）。
+  - 予測：FY2026〜FY2028の決算公告で、親会社向け売上/進捗度計上額は毎期50%未満である; 同期間に、親会社向け売上の前年比変化率の絶対値は、三菱地所のストック系投資の変化率の絶対値より小さい; 三菱地所設計の主要実績の発注者を調べると、連結外の発注者の過半は三菱地所の連結子会社ではない ／ 反証条件：親会社向け売上/進捗度計上額が2期連続で50%を超える。または、親会社向け売上と親会社投資の変化率の順位相関が0.6を超える（5期以上）。
+  - 改訂理由：V-RED-G-004：設計監理セグメントの外部顧客売上はFY2004〜FY2019の16年すべてで過半（グループ内比率24.6〜40.3%）で、元の反証条件「外部顧客向け売上が過半」に該当する（K-RED-G-003）。親会社比率の上限は64%→40%に下がった。1階差分ではグループ内売上と投資の年次連動は検出されない（ρ=−0.36〜0.29）。
+- **H-RED-G-004** v2 状態=registered 置換元=H-MJD-G-02 作成=XFER-general-RED-W2 企業=MJD,MEC
+  - 主張：三菱地所と三菱地所設計の人材往来では、親会社から設計への出向・兼務（役員兼務、出向者賞与負担金）という下向きの経路が恒常的で、設計から親会社経営層への上向きの移動は例外的である。役員兼務の濃さは時期で変わり、FY2005・FY2010には設計の社長・副社長が親会社の執行役員を兼ねたが、FY2024・FY2025に三菱地所設計の役職歴がある親会社役員は37名中1名である。
+  - 予測：出向者賞与負担金はFY2026以降も毎期注記される; 三菱地所設計の取締役の3割以上が親会社の役職を兼ねる状態が続く（2026年4月は8名中3名）; 親会社の役員略歴に占める三菱地所設計の役職経験者は1割未満にとどまる ／ 反証条件：出向者賞与負担金の注記がなくなる。または、親会社役員の1割以上が三菱地所設計の役職経験者になる。
+  - 改訂理由：V-RED-G-005：「親会社経営層の相当部分が設計出向経験を持つ」は、FY2024・FY2025に約1/37（約3%）で、元の反証条件「数%以下」に該当する（K-RED-G-004）。下向きの経路（出向者賞与負担金の10期連続注記、取締役の兼務）は支持された。
+- **H-RED-G-005** v1 状態=registered 置換元=- 作成=XFER-general-RED-W2 企業=MJD
+  - 主張：三菱地所設計の余剰資金は、CMS預け金と親会社向け売掛金という二つの形で親会社にとどまり、片方が増えると他方が減る（合計の変動は各成分より小さい）。
+  - 予測：FY2026〜FY2030に、預け金と親会社向け売掛金の合計の変動係数は各成分の変動係数より小さい; 同期間に両者の順位相関は負になる; 預け金は毎期、現金預金を上回る ／ 反証条件：新しい期間（FY2026〜）に両者の順位相関が正になる、または合計の変動係数が成分の小さい方以上になる。
+  - 改訂理由：新規。FY2016〜FY2025の公告（RUN-RED-G-02）から作った仮説で、形成データでは順位相関−0.35（p=0.33、有意でない）、合計CV 0.123＜成分CV 0.191・0.295。形成データで検証したとは数えない。
+- **H-RED-G-007** v2 状態=registered 置換元=H-TOBU_REAL_ESTATE-G-02 作成=XFER-general-RED-W2 企業=TOBU_REAL_ESTATE,MJD
+  - 主張：親会社セグメントの指標が子会社の代わりになるかは指標によって異なる。人員は子会社がセグメントの過半を占め代理になりうる（東武不動産約69%、三菱地所設計約54%）が、売上（約14%、18%以上）と固定資産（約2%、約4%）では代理にならない。
+  - 予測：今後3時点以上で、東武不動産の社員数の増減の方向は不動産セグメント従業員数の増減の方向と一致する; 三菱地所設計の進捗度計上額の変化と設計監理・不動産サービスセグメント売上の変化の順位相関は0.5未満（FY2026〜FY2030）; 東武鉄道の不動産セグメント設備投資の増減と東武不動産の所有簿価の増減は一致しない年が半分以上ある ／ 反証条件：東武不動産の社員数がセグメント従業員数と逆方向に動く年が過半になる。または、子会社の売上がセグメント売上の過半を占めると判明する。
+  - 改訂理由：V-RED-G-009：売上と投資について親会社セグメントが代理にならないことは支持された。一方、人員では東武不動産がセグメントの約69%（226/329人）を占め、元の主張「人員も代理変数にならない」は成立しない（K-RED-G-006）。三菱地所設計でも同じ形（人員54%・売上18%以上・固定資産4%）が見られたため、クラスタの命題に一般化した。
+- **H-RED-G-010** v1 状態=registered 置換元=- 作成=XFER-general-RED-W2 企業=MEC,MJD,TOBU_REAL_ESTATE
+  - 主張：不動産・設計クラスタの企業集団では、資本（土地・建物）は親会社本体に、労働（設計・管理・運営の人員）は子会社に置かれる。子会社は親のセグメント内で「人員シェア＞売上シェア＞固定資産シェア」となり、親会社本体は連結内でその逆順（固定資産＞売上＞人員）になる。
+  - 予測：他の不動産会社集団（三井不動産、東急不動産HD、鉄道各社の不動産子会社）の主要な運営・設計・管理子会社でも、セグメント内の順序は人員＞売上＞固定資産となる; 三菱地所本体の人員/連結は15%未満、有形固定資産/連結は50%超が続く（FY2026〜FY2030）; 自社保有ビルを多く持つ子会社（例：保有型の子会社）では人員シェアが売上シェアを下回り、順序が崩れる ／ 反証条件：同業の集団で、運営・設計・管理子会社の固定資産シェアが人員シェアを上回る例が過半になる。または、三菱地所本体の人員比率が固定資産比率を上回る。
+  - 改訂理由：新規（クラスタ等価構造の候補）。H-MEC-G-03を東武不動産・三菱地所設計へ転用した検定（V-RED-G-013、RUN-RED-G-03）で、3社とも予測した順序だった。同じ断面で作った仮説なので、他集団・他年度で検定する必要がある。
 
-## 検証（0）
+## 検証（5）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
+| V-RED-G-004 | H-MJD-G-01 | contradicts | True | FY2004〜FY2025 | XFER-general-RED-W2 (opus/high) | 反証条件（外部顧客向け売上が過半）を、未使用の三菱地所有報16期（FY2004〜FY2019）の設計監理セグメント内訳で検定。予測1（着工時期と連動）を水準と1階差分のSpearman相関（並べ替え検定）で検定。三菱地所設計の公告10期で親会社比率の上限を算出（RUN-RED-G-02）。 | セグメントのグループ内比率は24.6〜40.3%で、16年すべて外部顧客売上が過半。反証条件に該当する。親会社向け売上/進捗度計上額（総売上に対する上限）は64.0%（FY2021）→40.4%（FY2025）に下がった。グループ内売上と連結投資は水準ではρ=0.58〜0.68（p≦0.02）だが、1階差分ではρ=−0.36〜0.29（p≧0.19）で、共通の増加トレンドを除くと年次連動は検出されない。三菱地所設計の親会社向け売上とストック系投資もρ≦0.50（p≧0.14）。予測2（親会社向け売上が数十億円規模で続く）は成立（4,739〜6,572百万円）。→「親会社依存の受託構造」はアンカ | K-RED-G-003 |
+| V-RED-G-005 | H-MJD-G-02 | mixed | True | FY2005〜FY2025 | XFER-general-RED-W2 (opus/high) | 予測1（親会社役員に三菱地所設計経験者が複数世代にわたり存在）と反証条件（例外的、数%以下）を、未使用の有報（FY2005・FY2010・FY2015・FY2020・FY2024・FY2025）の役員略歴で検定。予測2（出向関連費用の毎期注記）を公告10期で検定。 | 予測2は成立（出向者賞与負担金はFY2016〜FY2025の10期すべてで注記、487〜788百万円）。予測1は時期で異なる。FY2005は三菱地所設計の社長が親会社の専務執行役員を、FY2010は同社の副社長・専務が親会社の役員を兼ねたが、FY2024・FY2025の親会社役員略歴（当社入社37件）で三菱地所設計の役職歴があるのは1名（約3%）。「親会社経営層の相当部分が設計出向経験を持つ」は反証条件（数%以下）に該当する。比較すると海外関係の経歴は約8名、住宅子会社は約4名。→ 下向きの経路と時期変化に限定して改訂（H-RED-G-004）。 | K-RED-G-004 |
+| V-RED-G-006 | H-MJD-G-03 | supports | True | FY2016〜FY2025 | XFER-general-RED-W2 (opus/high) | 予測1（資本剰余金・預け金が減資・配当等の事象に合わせて変動）と反証条件（欠損填補、預け金≦現預金の長期化）を、未使用の公告FY2017〜FY2024で検定。純資産の増減と当期純利益から暗黙の分配を推定（RUN-RED-G-02）。 | 資本剰余金の減少（3,112,939→316,169千円）はFY2017に起き、同年の純資産は当期純利益を差し引いて約3,592,592千円流出した。利益剰余金は黒字（15,830,559千円）で欠損填補ではなく、分配と整合する（反証条件に該当しない）。預け金は10期すべて現金預金を上回る（3.4〜18.5倍）。FY2018〜FY2025の暗黙の分配は当期純利益の51〜98%。予測2（純資産は利益蓄積で増加）はFY2017の減少を除いて成立。追加の観察として、預け金と親会社向け売掛金は逆方向に動く傾向（ρ=−0.35、有意でない）があり、別の仮説（H-RED-G-005）として登録した。 |  |
+| V-RED-G-007 | H-MJD-G-04 | inconclusive | False | 2026-04（形成時点のみ） | XFER-general-RED-W2 (opus/high) | 未使用期間の三菱地所設計の役員一覧を探索（自社サイトの過去版はWeb Archiveが接続不可）。親会社有報で三菱地所設計の役員を兼ねる人物の記載を点検。 | 過去の執行役員一覧は取得できず、職能別の比率を未使用期間で再集計できなかった。親会社有報の記載はFY2005・FY2010の兼務役員の職位だけで、職能は分からない。予測・反証条件のいずれも判定できない。仮説は反証可能な形のまま変更せずに登録を維持する。 |  |
+| V-XG-004 | H-RED-G-010 | mixed | True | FY2025 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：本体人員/連結人員（FY2025）を9業種横断で比較し、「労働は子会社、資本は親」の人員側の予測（本体人員シェアが小さい）を検定（RUN-XG-01 [A][D]）。 | 本体人員シェアは総合商社3〜8%、兼松10%、三菱地所11%、エクシオ21%、電力（分社後）26〜28%で「労働は子会社」と整合するが、総合建設42〜57%、三機79%、高砂34%、関電工75%では労働が本体に置かれる。人員シェアの順序は業態（資産保有・投資持株か施工か）で分かれ、企業集団一般の構造ではない。 | K-XG-008 |
 
-## 転用（0）
+## 転用（10）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
+| X-RED-G-002 | H-MEC-G-01 | MEC | MJD | not_applicable |  | 三菱地所設計は資産を持たない受託会社（固定資産は総資産の約10%）で、容量（保有資産）と流量の区別が当てはまらない。親会社の投資との関係はH-MJD-G-01/H-RED-G-003で扱う。 |
+| X-RED-G-004 | H-MEC-G-03 | MEC | MJD | supported | V-RED-G-013,V-RED-G-003 | 三菱地所設計は2001年に本体から分社され（本体人員502人減）、FY2025にセグメント人員の約54%、固定資産は約4%を占める。H-MEC-G-03の「実務は子会社」を最もよく示す例。 |
+| X-RED-G-005 | H-TOBU_REAL_ESTATE-G-02 | TOBU_REAL_ESTATE | MJD | partially_supported | V-RED-G-009 | 三菱地所の設計監理・不動産サービスセグメントでも、三菱地所設計は人員の過半（約54%）を占めるが、売上（18%以上）と固定資産（約4%）では少数。売上・投資の非代用は当てはまり、人員の非代用は当てはまらない（東武と同じ形）。FY2019以前の旧設計監理セグメントでは、三菱地所設計が中心だった可能性が高く、時期で代理可能性が変わる。 |
+| X-RED-G-006 | H-MJD-G-01 | MJD | TOBU_REAL_ESTATE | partially_supported | V-RED-G-008 | 東武不動産では、街づくり・宿泊・団地再生は親会社の沿線資産・沿線価値向上と連動する。一方、回転型開発は沿線外の首都圏で自ら取得・売却しており、親会社の開発パイプラインに依存しない。親会社向け売上のような依存の量的指標は東武不動産には得られていない。 |
+| X-RED-G-007 | H-MJD-G-03 | MJD | TOBU_REAL_ESTATE | proposed |  | 東武鉄道の有報は東武不動産について「資金援助：無」と記すが、CMSの有無と東武不動産の決算公告は未取得で、資金の親会社近接管理は検定できない。決算公告（官報・電子公告）の取得が次の作業。 |
+| X-RED-G-008 | H-TOBU_REAL_ESTATE-G-03 | TOBU_REAL_ESTATE | MJD | not_applicable |  | 三菱地所設計は職能別採用・入社約5年の職能固定・専門職位をとる専門家集団（C-MJD-G-039/043/048）で、総合職一括採用・汎用人材で専門人材が薄いという前提が逆。人材形成の対照例として扱う（H-MJD-G-04）。 |
+| X-XG-009 | H-RED-G-010 | RED | GCN | refuted | V-XG-004 | 総合建設の本体人員シェア42〜57%。 |
+| X-XG-010 | H-RED-G-010 | RED | HVC | refuted | V-XG-004 | 三機79%、高砂34%（海外子会社連結化後）。 |
+| X-XG-011 | H-RED-G-010 | RED | EIC | partially_supported | V-XG-004 | エクシオ21%（成立）、関電工75%（不成立）。 |
+| X-XG-012 | H-RED-G-010 | RED | TRG | partially_supported | V-XG-004 | 人員側は3〜8%で成立。資本（投資・固定資産）側のシェアは未検定。 |
 
-## 反例（0）
+## 反例（4）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
+| K-RED-G-003 | H-MJD-G-01 | MEC（三菱地所有報 設計監理セグメント FY2004〜FY2019） | MJD | returned | MJD-general-validation | 設計監理セグメントの外部顧客（連結外）売上は16年すべてで過半（グループ内比率24.6〜40.3%）。三菱地所設計の親会社向け売上は進捗度計上額の40.4%以下（FY2025）に下がった。元の反証条件「外部顧客向け売上が過半」に該当する。 |
+| K-RED-G-004 | H-MJD-G-02 | MEC（三菱地所有報 役員の状況 FY2024・FY2025） | MJD,MEC | returned | MJD-general-validation | 親会社役員の略歴（当社入社37件）のうち三菱地所設計の役職歴があるのは1名（約3%）で、「親会社経営層の相当部分が設計出向経験を持つ」の反証条件（数%以下）に該当する。FY2005・FY2010の兼務は濃かったため、時期で異なる。あわせてC-MJD-G-015の兄弟会社売上の対応の誤り（C-RED-G-016）を発見元へ戻す。 |
+| K-RED-G-006 | H-TOBU_REAL_ESTATE-G-02 | TOBU_REAL_ESTATE | TOBU_REAL_ESTATE,MJD | returned | TOBU_REAL_ESTATE-general-validation,MJD-general-validation | 人員では東武不動産が親会社不動産セグメントの約69%（226/329人）を占め、セグメント人員は東武不動産の人員の代理になりうる。三菱地所設計も設計監理・不動産サービスセグメントの約54%で、同じ形。 |
+| K-XG-008 | H-RED-G-010 | 総合建設5社・空調設備2社・関電工（RUN-XG-01） | MEC,MJD,TOBU_REAL_ESTATE | returned | MEC-general-validation,MJD-general-validation,TOBU_REAL_ESTATE-general-validation | 施工を担う業種では本体人員が連結の34〜79%（総合建設42〜57%、三機79%、関電工75%）を占め、労働は本体に置かれる。「資本は親、労働は子」は企業集団一般の構造ではなく、不動産（資産保有）と商社（投資持株）型の集団に限られる。H-RED-G-010の予測（他の不動産集団）の範囲を不動産業に限定して明記すること。 |

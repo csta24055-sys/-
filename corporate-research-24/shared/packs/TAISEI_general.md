@@ -4,27 +4,83 @@
 
 ```json
 {
- "status": "unverified",
- "legal_name": null,
- "legal_name_en": null,
- "corporate_number": null,
- "securities_code": null,
- "listed": null,
- "established": null,
- "headquarters": null,
- "boundaries": [],
- "consolidation_notes": null,
- "single_source_fields": null,
- "verification_issues": null,
- "source_ids": []
+ "status": "verified",
+ "legal_name": "大成建設株式会社",
+ "legal_name_en": "TAISEI CORPORATION",
+ "corporate_number": "4011101011880",
+ "securities_code": "1801",
+ "listed": true,
+ "established": "1917-12-28（設立）／1873-10（創業）",
+ "headquarters": "東京都新宿区西新宿一丁目25番1号 新宿センタービル",
+ "boundaries": [
+  {
+   "period": "1873-1917",
+   "entity": "大倉組商会・大倉土木組等",
+   "relation": "predecessor",
+   "scope_note": "個人・組織単位の事業。連続性は沿革記載に基づく",
+   "source_ids": [
+    "S-TAISEI-G-004"
+   ]
+  },
+  {
+   "period": "1917-1946",
+   "entity": "株式会社大倉土木組（大倉土木株式会社）",
+   "relation": "predecessor",
+   "scope_note": "法人格の連続（1917設立）",
+   "source_ids": [
+    "S-TAISEI-G-004",
+    "S-TAISEI-G-005"
+   ]
+  },
+  {
+   "period": "1946-現在",
+   "entity": "大成建設株式会社",
+   "relation": "self",
+   "scope_note": "連結（databook・計画）と単体（個別指標・受注）を区別。連結従業員18,503人、個別9,518人（FY2025）",
+   "source_ids": [
+    "S-TAISEI-G-001",
+    "S-TAISEI-G-005"
+   ]
+  },
+  {
+   "period": "FY2021〜FY2023",
+   "entity": "佐藤秀、ピーエス三菱",
+   "relation": "subsidiary",
+   "scope_note": "M&A成立と中計総括に記載。取得時期・比率は未確認",
+   "source_ids": [
+    "S-TAISEI-G-002"
+   ]
+  }
+ ],
+ "consolidation_notes": "databook・中計は連結（日本基準と推定）と個別を併記。セグメントは土木・建築・開発・その他。FY2025の建築セグメントで内部売上高振替が増加しており区分変更の可能性を未確認。法人番号は本タスクでは未確認（nullとする）。",
+ "single_source_fields": [],
+ "verification_issues": [],
+ "source_ids": [
+  "S-TAISEI-G-001",
+  "S-TAISEI-G-004",
+  "S-TAISEI-G-005",
+  "S-TAISEI-G-006",
+  "S-TAISEI-E-001",
+  "S-TAISEI-E-017",
+  "S-TAISEI-G2-001",
+  "S-TAISEI-G2-004"
+ ]
 }
 ```
 
-## 資料（20）
+## 資料（38）
 
 | ID | 種別 | 発行者 | 発行日 | 対象期 | アクセス | 重複元 | 表題 | 所在 |
 |---|---|---|---|---|---|---|---|---|
 | S-CORE-014 | market_data_aggregator | Yahoo Finance (二次集約データ) | None | 2000-01-31〜2026-12-04 | full |  | Yahoo Finance chart API 月次株価 1801.T (Taisei Corporation) | https://query1.finance.yahoo.com/v8/finance/chart/1801.T?range=max&interval=1mo&events=div,split |
+| S-GCN-G-009 | securities_report | 大成建設（EDINET提出） | 2014-06 | FY2013 (2013-04-01〜2014-03-31) | partial | S-TAISEI-E-008 | 大成建設 有価証券報告書 第154期（EDINET S10029VC） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10029VC.pdf |
+| S-GCN-G-010 | securities_report | 大成建設（EDINET提出） | 2017-06 | FY2016 (2016-04-01〜2017-03-31) | partial | S-GCN-E-018 | 大成建設 有価証券報告書 第157期（EDINET S100AMTW） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AMTW.pdf |
+| S-GCN-G-011 | securities_report | 大成建設（EDINET提出） | 2019-06 | FY2018 (2018-04-01〜2019-03-31) | partial |  | 大成建設 有価証券報告書 第159期（EDINET S100G3FX） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G3FX.pdf |
+| S-GCN-G-012 | securities_report | 大成建設（EDINET提出） | 2021-06 | FY2020 (2020-04-01〜2021-03-31) | partial | S-GCN-E-019 | 大成建設 有価証券報告書 第161期（EDINET S100LMW1） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LMW1.pdf |
+| S-GCN-G-013 | securities_report | 大成建設（EDINET提出） | 2023-06 | FY2022 (2022-04-01〜2023-03-31) | partial | S-TAISEI-E-004 | 大成建設 有価証券報告書 第163期（EDINET S100R0RE） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R0RE.pdf |
+| S-GCN-G-014 | securities_report | 大成建設（EDINET提出） | 2024-06 | FY2023 (2023-04-01〜2024-03-31) | partial | S-TAISEI-E-003 | 大成建設 有価証券報告書 第164期（EDINET S100TL7V） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TL7V.pdf |
+| S-GCN-G-022 | secondary_index | IRBANK（第三者集約サイト） | None | 2009〜2026年の有報提出一覧 | partial |  | IRBANK 決算まとめ（1803清水建設・1812鹿島建設・1801大成建設・1802大林組・E00169竹中工務店）書類ID一覧 | https://irbank.net/1801/results |
+| S-KAJIMA-G-008 | government | 国土交通省関東地方整備局建政部 | 2026-10-23 | 2026-10〜2027-03 | full |  | 建設業者に対する監督処分について（令和8年10月23日） | https://www.ktr.mlit.go.jp/kisha/kisha_03814.pdf |
 | S-TAISEI-G-001 | financial_results | 大成建設株式会社 | 2026 | FY2021〜FY2025（2022.3〜2026.3）5期 | partial |  | DATABOOK 2026年3月（連結・個別 5期データ） | https://www.taisei.co.jp/ir/data/databook/pdf/databook.pdf |
 | S-TAISEI-G-002 | mid_term_plan | 大成建設株式会社 | 2024-05-13 | 中計2021-2023総括／中計2024-2026／VISION2030 | partial |  | 「【TAISEI VISION 2030】達成計画」及び「中期経営計画(2024-2026)」の策定について | https://www.taisei.co.jp/ir/management-policy/plan/pdf/2024051301.pdf |
 | S-TAISEI-G-003 | mid_term_plan | 大成建設株式会社 | 2024-05-13 | 2018〜2023年度の指標推移と対応方針 | partial |  | 資本コストや株価を意識した経営の実現に向けた対応 | https://www.taisei.co.jp/ir/management-policy/plan/pdf/2024051302.pdf |
@@ -44,11 +100,22 @@
 | S-TAISEI-G-017 | recruitment | 大成建設株式会社 | None | 2026年時点の掲載 | partial |  | 採用サイト：仕事と仲間（建築）職種一覧 | https://www.taisei-saiyo-new.jp/work/building/index.html |
 | S-TAISEI-G-018 | recruitment | 大成建設株式会社 | None | 2026年時点の掲載 | partial |  | 採用サイト：仕事と仲間（土木）職種一覧 | https://www.taisei-saiyo-new.jp/work/civil/index.html |
 | S-TAISEI-G-019 | recruitment | 大成建設株式会社 | None | 2026年時点の掲載 | partial |  | 採用サイト：仕事と仲間（事務）職種一覧 | https://www.taisei-saiyo-new.jp/work/administration/index.html |
+| S-TAISEI-G2-001 | securities_report | 大成建設株式会社（EDINET提出） | 2026-06-16 | FY2025（2025-04-01〜2026-03-31） | full | S-TAISEI-E-001 | 有価証券報告書－第166期(2025/04/01－2026/03/31)（EDINET書類ID S100YBGF） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf |
+| S-TAISEI-G2-002 | securities_report | 大成建設株式会社（EDINET提出） | 2026-06-18 | FY2025（訂正：役員報酬方針） | partial |  | 訂正有価証券報告書－第166期（EDINET書類ID S100YDJC） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDJC.pdf |
+| S-TAISEI-G2-003 | securities_report | 大成建設株式会社（EDINET提出） | 2016-06-30 | FY2015（2015-04-01〜2016-03-31）、5期推移はFY201 | full |  | 有価証券報告書－第156期(2015/04/01－2016/03/31)（EDINET書類ID S1007XPB） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007XPB.pdf |
+| S-TAISEI-G2-004 | government | 国税庁 | 2026-12-07 | 2026-12-07時点の登録情報 | full |  | 国税庁 法人番号公表サイト 大成建設株式会社の情報（法人番号4011101011880） | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011101011880 |
+| S-TAISEI-G2-005 | company_web | 大成建設株式会社（日本取引所グループ適時開示） | 2021-03-01 | 2021-03-01 | partial |  | 独占禁止法違反容疑事件に係る判決等について（適時開示） | https://www2.jpx.co.jp/disc/18010/140120210301471542.pdf |
+| S-TAISEI-G2-006 | news | 日本経済新聞 | 2021-03-01 | 2021-03-01（東京地裁判決） | partial |  | 大成、鹿島元幹部に有罪 リニア談合 地裁判決 | https://www.nikkei.com/article/DGXZQODG2743U0X20C21A2000000/ |
+| S-TAISEI-G2-007 | news | テレビ朝日 | 2021-03-01 | 2021-03-01（東京地裁判決） | full |  | リニア新幹線談合 大成建設と鹿島に罰金2億5千万円 | https://news.tv-asahi.co.jp/news_society/articles/000208482.html |
+| S-TAISEI-G2-008 | government | 公正取引委員会 | 2020-12-22 | 2020-12-22 | not_retrieved | S-SHIMIZU-E-017 | (令和2年12月22日)リニア中央新幹線に係る品川駅及び名古屋駅新設工事の指名競争見積の参加業者に対する排除措置命令及び課徴金納付命令について | https://www.jftc.go.jp/houdou/pressrelease/2020/dec/201222.html |
+| S-TAISEI-G2-009 | court | 公正取引委員会審決等データベース（東京地方裁判所判決） | 2024-06-27 | 2024-06-27 | not_retrieved |  | 大成建設㈱及び鹿島建設㈱による排除措置命令取消請求事件 判決（東京地裁令和3年(行ウ)第83号等） | https://snk.jftc.go.jp/DC005/R060627R03G01000083K |
+| S-TAISEI-G2-010 | other | 有価証券報告書データベース（yuhodb、第三者） | 2026-10-22 | 2009-2026年3月期の提出一覧 | metadata_only |  | 大成建設株式会社（1801）の有価証券報告書（第三者EDINET索引：書類ID所在確認のみに使用） | https://yuhodb.com/company/taisei-construction/disclosures |
 
-## 査読記録の範囲と限界（19）
+## 査読記録の範囲と限界（38）
 
 | ID | 資料 | 範囲 | 限界 |
 |---|---|---|---|
+| R-KAJIMA-G-008 | S-KAJIMA-G-008 | full | 取引・受注への影響額は記載なし。 |
 | R-TAISEI-G-001 | S-TAISEI-G-001 | partial | CF計算書・損益計算書詳細・用途別/産業別受注・売上高・繰越高の頁（p.6-9,12-15,18-21）は未精読。会計基準は日本基準（開示資料の記載による）。 |
 | R-TAISEI-G-002 | S-TAISEI-G-002 | partial | 約2,000行のうち事業戦略各論（海外・開発・エンジニアリング）や図表中の数値は全てを精読していない。図中の数値は文字化けにより系列対応が曖昧なものは採用しなかった。 |
 | R-TAISEI-G-003 | S-TAISEI-G-003 | excerpt | 後半のPER向上・開示方針は未精読。 |
@@ -68,8 +135,26 @@
 | R-TAISEI-G-017 | S-TAISEI-G-017 | partial | 個人紹介の内容は未精読・非記録。 |
 | R-TAISEI-G-018 | S-TAISEI-G-018 | partial | 同上。 |
 | R-TAISEI-G-019 | S-TAISEI-G-019 | partial | 同上。 |
+| R-TAISEI-G2-001 | S-TAISEI-G2-001 | partial | 関係会社一覧の後半（持分法適用会社等）、役員の全員の略歴、サステナビリティ章全体、財務諸表注記の大半は精査していない。表レイアウトは抽出で崩れ得るため数値は主要表で再確認した。 |
+| R-TAISEI-G2-002 | S-TAISEI-G2-002 | excerpt | 訂正後の報酬計算式の中身は精査していない。 |
+| R-TAISEI-G2-003 | S-TAISEI-G2-003 | partial | 関係会社の状況、役員全員の略歴、財務諸表本体は精査していない。株式併合前の1株当たり指標が含まれ、現行値と直接比較できない。 |
+| R-TAISEI-G2-004 | S-TAISEI-G2-004 | full | 閲覧時点はページ記載で令和8年12月7日2時33分。 |
+| R-TAISEI-G2-005 | S-TAISEI-G2-005 | partial | PDFのフォント対応により文字化けがあり、読み取れた部分（罰金額、控訴検討、取消訴訟提起、課徴金なし）に限定される。 |
+| R-TAISEI-G2-006 | S-TAISEI-G2-006 | excerpt | 有料記事で公開部分のみ。報道の二次情報。 |
+| R-TAISEI-G2-007 | S-TAISEI-G2-007 | full | 速報で短文。 |
+| R-TAISEI-G2-008 | S-TAISEI-G2-008 | metadata | アクセス制限を迂回せず、本文未読。主張には使用しない。 |
+| R-TAISEI-G2-009 | S-TAISEI-G2-009 | metadata | 本文未読。要確認の手がかりとしてのみaddendumに記載。 |
+| R-TAISEI-G2-010 | S-TAISEI-G2-010 | metadata | 第三者索引。DOCIDはEDINET原本の取得・表紙記載（提出日・期）と照合して確認した。 |
+| R-GCN-G-009 | S-GCN-G-009 | partial | pdftotextの機械抽出をスクリプトで解析し、一部を目視照合。全文通読ではない。表の改ページ・様式差で取りこぼしがあり得る。 |
+| R-GCN-G-010 | S-GCN-G-010 | partial | pdftotextの機械抽出をスクリプトで解析し、一部を目視照合。全文通読ではない。表の改ページ・様式差で取りこぼしがあり得る。 |
+| R-GCN-G-011 | S-GCN-G-011 | partial | pdftotextの機械抽出をスクリプトで解析し、一部を目視照合。全文通読ではない。表の改ページ・様式差で取りこぼしがあり得る。 |
+| R-GCN-G-012 | S-GCN-G-012 | partial | pdftotextの機械抽出をスクリプトで解析し、一部を目視照合。全文通読ではない。表の改ページ・様式差で取りこぼしがあり得る。 |
+| R-GCN-G-013 | S-GCN-G-013 | partial | pdftotextの機械抽出をスクリプトで解析し、一部を目視照合。全文通読ではない。表の改ページ・様式差で取りこぼしがあり得る。 |
+| R-GCN-G-014 | S-GCN-G-014 | partial | pdftotextの機械抽出をスクリプトで解析し、一部を目視照合。全文通読ではない。表の改ページ・様式差で取りこぼしがあり得る。 |
+| R-GCN-G-022 | S-GCN-G-022 | partial | 二次サイト。書類IDはEDINET原本ダウンロードで正しい会社・期であることを表紙・回次で確認済み。 |
+| R-GCN-G-023 | S-KAJIMA-G-008 | full | 処分理由の詳細頁は要点のみ照合 |
 
-## 主張（61）
+## 主張（89）
 
 | ID | 種別 | 期間 | タグ | 主張 | 証拠 | 限界 |
 |---|---|---|---|---|---|---|
@@ -134,8 +219,36 @@
 | C-TAISEI-G-059 | fact | 2024- | external,business | 同社は外部環境として、建設投資意欲は堅調な一方、就業者数の減少と供給能力の制約により需給ギャップが拡大し、建設物価に持続的な上昇圧力がかかる、また2024年度の時間外労働上限規制の適用を認識している。 | S-TAISEI-G-002@Ⅱ-2 外部環境(support) | 同社の認識であり、統計による外部検証は未実施。 |
 | C-TAISEI-G-060 | fact | 2024-2026 | business,external | 同社は国内建築事業について、半導体工場等の将来性が高い分野、リニューアル、エンジニアリング、市街地再開発に資源を配分し、物価高騰を前提とした受注活動へ転換する方針を示している。 | S-TAISEI-G-002@Ⅲ-5 グループ国内建築事業(support) | 実際の受注構成との照合はC-TAISEI-G-026が一部示唆するのみ。 |
 | C-TAISEI-G-061 | interpretation | FY2021-FY2023 | finance,culture,business | 同社の2023年度の最終年度目標未達について、公式な認識は『厳しい競争の中で受注した複数の低採算大型工事』と『価格転嫁の遅れ』であり、受注時点の価格判断が主因と位置付けている。 | S-TAISEI-G-002@冒頭文(support) | 自己診断であり、別の独立情報（有報のリスク情報、報道）で補強が必要。 |
+| C-TAISEI-G2-001 | fact | 2025-08〜2025-12 | business,finance,history | 2025年9月30日に東洋建設株式会社を公開買付けで連結子会社化（取得後議決権61.81%）し、その後の株式併合と前田建設工業等保有株の自己株式取得により2025年12月に完全子会社とした。取得原価は現金131,684百万円で、のれん73,558百万円と顧客関連無形資産14,946百万円（税効果後）を計上した（のれんは7年均等償却）。 | S-TAISEI-G2-001@p.46 重要な契約等、p.146 企業結合等関係(support) | 同社の記載のみ。独立報道による確認は今回未実施。 |
+| C-TAISEI-G2-002 | inference | FY2024-FY2025 | finance,business | 連結無形固定資産は前期末27,538百万円から当期末116,200百万円へ、のれんは8,054百万円から75,945百万円へ増加しており、東洋建設の取得に伴うのれん・顧客関連無形資産の計上が増加の主因と読める。 | S-TAISEI-G2-001@p.107 連結貸借対照表、p.146 企業結合等関係(support) | 注記上の内訳（無形固定資産の増加要因別）は全文確認しておらず、推論。収集側が未確認としていた無形固定資産増の理由に対応する。 |
+| C-TAISEI-G2-003 | fact | FY2025 | finance | 2025年度の連結投資活動によるキャッシュ・フローは▲195,895百万円（前期+10,531百万円）で、同社は悪化の主因を東洋建設の連結子会社化等による支出増と説明している。 | S-TAISEI-G2-001@p.2 連結経営指標等、p.42 キャッシュ・フローの状況(support) | 同社の説明。 |
+| C-TAISEI-G2-004 | fact | FY2024-FY2025 | finance,business | 2025年度の建築セグメントのセグメント間内部売上高又は振替高は25,882百万円で、前期の27,439百万円から減少しており、収集側が懸念した「FY2025の建築の内部売上高振替の急増」は連結有報のセグメント表では観察されない。土木は33,294→40,486百万円（東洋建設の連結化期間を含む）、開発は9,199→10,094百万円。 | S-TAISEI-G2-001@p.152 セグメント情報（前期・当期）(contradict) | FY2023以前の比較は本有報からは取れない。databookのどの数値が「急増」と見えたかは未特定。個別ベースの振替は本表の対象外。 |
+| C-TAISEI-G2-005 | fact | FY2024-FY2025 | finance,business | 2025年度の建築セグメント営業利益（セグメント利益）は78,370百万円で前期の11,348百万円から大幅増となり、同社はその要因を不採算工事の減少に伴う利益率好転と説明している。工事損失引当金は建築で27,593百万円の戻入（減少）となった。 | S-TAISEI-G2-001@p.41 MD&A、p.152 セグメント情報(support) | セグメント利益はのれん償却前ベース。 |
+| C-TAISEI-G2-006 | fact | FY2025 | employment,mid,senior | 提出会社（単体）の2026年3月31日現在の従業員は9,518人（臨時1,466人は外書き）、平均年齢42.3歳、平均勤続年数17.0年、平均年間給与11,910,134円（前年度比+12.6%）である。 | S-TAISEI-G2-001@p.104 従業員の状況(support) | 平均年間給与は賞与・基準外賃金を含み、職種・年齢構成の差は反映されない。 |
+| C-TAISEI-G2-007 | inference | FY2015-FY2025 | employment,mid,senior,young | FY2015（2016年3月末）の提出会社は従業員8,072人、平均年齢42.8歳、平均勤続年数18.8年、平均年間給与9,175,176円であり、FY2025と比べ平均年齢は0.5歳低下、平均勤続は1.8年短縮、平均年間給与は名目で約30%（9.18百万円から11.91百万円）高くなっている。 | S-TAISEI-G2-003@p.9 従業員の状況(support); S-TAISEI-G2-001@p.104 従業員の状況(support) | 名目値の比較で、賃金水準・年齢構成・給与算定の差は未調整。差分は算術による。 |
+| C-TAISEI-G2-008 | inference | FY2015-FY2025 | employment,business | 提出会社の従業員数は8,072人（FY2015）から9,518人（FY2025）へ約18%増、連結は13,748人から18,503人へ約35%増で、連結の増加が単体より大きい。 | S-TAISEI-G2-003@p.2, p.9(support); S-TAISEI-G2-001@p.2, p.104(support) | 連結増には2023年のPS三菱、2025年の東洋建設の連結化が含まれる。寄与の分解は未実施。 |
+| C-TAISEI-G2-009 | fact | FY2025 | employment,culture,mid | 2025年度の提出会社の女性管理職比率は2.1%（人事制度改革による管理職定義変更後）で、前年の公表値7.5%とは基準が異なり、従来基準の参考値は7.9%である。男性の育児休業取得率は123.4%、男女賃金差異は全労働者で59.0%（正規60.2%、パート・有期51.1%）と開示された。 | S-TAISEI-G2-001@p.104 管理職に占める女性労働者の割合等(support) | 年度間の連続性なし（定義変更）。男性育休率は算定方式により100%超となる。 |
+| C-TAISEI-G2-010 | fact | FY2022-FY2025 | culture,employment | 2025年12月実施のエンゲージメントサーベイでスコアはA 59.6に向上した（2022年度当初B 50.0）。同社は2026年度目標をA 60へ上方修正している。 | S-TAISEI-G2-001@p.28-29 人的資本 指標及び目標(support) | 自社開示のみ。評価はリンクアンドモチベーション社の算定。 |
+| C-TAISEI-G2-011 | fact | FY2025 | employment,culture,business | 2025年度の4週8閉所実施率は建築49.9%、土木82.7%（目標は2030年度に各100%）、重大品質関連トラブル件数は単体0件と同社は開示している。 | S-TAISEI-G2-001@p.18 KPI表(support) | 建築の閉所率が半分未満である点は、労働時間規制対応の進捗を示す一方、定義と算定方法は未精査。 |
+| C-TAISEI-G2-012 | fact | FY2025 | business,governance,external | FY2025の有報「事業等のリスク」は事業環境リスク（建設市場、資材価格、金利、サステナビリティ、人的基盤の確保、地政学、先端技術活用）と事業活動リスク（独占禁止法違反、不適切な財務報告、労働環境等）に体系化され、人的基盤の確保（担い手不足）と独占禁止法違反リスクが独立項目として記載されている。 | S-TAISEI-G2-001@p.34-37 事業等のリスク(support) | リスク項目の網羅的列挙ではなく主要部分。 |
+| C-TAISEI-G2-013 | fact | FY2015 | business,governance,external | FY2015の有報「事業等のリスク」は12項目（建設・不動産市場、海外事業、取引先信用、資材価格、資産保有、退職給付債務、金利、瑕疵、付帯事業、法的規制、重大事故、自然災害）で、独占禁止法は法的規制項目の中の語としてのみ現れ、人的資源の確保や労働環境は独立項目として存在しない。 | S-TAISEI-G2-003@p.16-17 事業等のリスク(support) | 独占禁止法違反の独立項目化はリニア事件（2018年起訴）後のFY2025にあたり、リスク構成の変化と読めるが、因果の証拠は無い。 |
+| C-TAISEI-G2-014 | inference | FY2015-FY2025 | technology,finance | 連結研究開発費はFY2015の109億円からFY2025の218億円へ約2倍になった。 | S-TAISEI-G2-003@p.17 研究開発活動(support); S-TAISEI-G2-001@p.47 研究開発活動(support) | 名目比較。売上高（1.55兆円→2.09兆円）の増加を考慮すると売上高比は約0.7%から約1.0%。連結範囲の変化は未調整。 |
+| C-TAISEI-G2-015 | fact | FY2015,FY2025 | finance,business,technology | FY2025の設備投資は土木・建築228億円、開発552億円（主に千葉県市川市の物流施設用地の取得）で、FY2015の61億円（土木・建築）、37億円（開発、賃貸ビルの取得・改修等）と比べ、投資の中心が開発事業の不動産取得へ移っている。 | S-TAISEI-G2-001@p.52 設備投資等の概要(support); S-TAISEI-G2-003@p.20 設備投資等の概要(support) | どちらも無形固定資産投資を含む。 |
+| C-TAISEI-G2-016 | fact | 2016-06,2026-06 | governance,leaders | 2026年6月16日現在の役員は男性14名・女性2名（女性比率13%）で、FY2015（2016年6月時点）は男性16名・女性0名であった。 | S-TAISEI-G2-001@p.71 役員の状況(support); S-TAISEI-G2-003@p.28 役員の状況(support) | 役員の範囲（取締役・監査役の合計か）は表記に従う。 |
+| C-TAISEI-G2-017 | fact | 2026-04 | leaders,governance | 2026年4月に笠原淳一氏（総務部長、2020年執行役員、2024年専務執行役員・取締役）が代表取締役に就任し、岡田正彦氏は代表取締役から取締役に移った。代表取締役は会長・社長（相川善郎氏、2020年6月社長就任）と合わせて3名体制である。 | S-TAISEI-G2-001@p.71-72 役員一覧(support) | 「代表取締役が3名」は提出日時点の一覧から読んだ。 |
+| C-TAISEI-G2-018 | fact | 2016-06 | leaders,history | FY2015（2016年6月提出）当時の代表取締役会長は山内隆司氏（建築出身、2007年4月社長就任、2015年4月会長）、代表取締役社長は村田誉之氏で、社長の出身学部は東京大学工学部建築学科であった。 | S-TAISEI-G2-003@p.28 役員の状況(support) | 社長交代の経過は同社年表（既存資料）と整合するが、他経営者の略歴は未読。 |
+| C-TAISEI-G2-019 | fact | 2021-03-01 | external,governance,culture | 2018年3月に起訴されたリニア中央新幹線駅新設工事の談合事件で、東京地裁は2021年3月1日、法人としての大成建設に罰金2億5000万円（求刑3億円）、同社元常務執行役員の大川孝被告に懲役1年6月・執行猶予3年（求刑2年）を言い渡した。 | S-TAISEI-G2-006@記事本文(support); S-TAISEI-G2-007@記事全文(support); S-TAISEI-G2-005@本文(support) | 報道は判決当日の速報。控訴審（2023-03棄却）以降の確定結果は未確認で、今回の資料では扱っていない。 |
+| C-TAISEI-G2-020 | fact | 2021-03-01 | external,governance,culture | 同社は2021年3月1日の適時開示で、起訴事実は独占禁止法違反に該当しないとして一貫して無罪を主張してきたこと、判決に遺憾の意を示し控訴を検討すること、公正取引委員会の2020年12月22日の排除措置命令の取消訴訟を同日提起したこと、本件対象工事を受注していないため課徴金納付命令は受けていないことを表明した。 | S-TAISEI-G2-005@本文(support); S-TAISEI-G2-006@記事本文(context) | PDFに文字化けがあり、読み取れた部分に基づく。その後の訴訟の経過は未確認。 |
+| C-TAISEI-G2-021 | interpretation | 2021-2026 | external,governance,culture | 同社に対する刑事判決は、元幹部の個人責任に加え、法人に罰金刑が科されたという意味で、同社が有報等で示す「担当者の錯誤等による独占禁止法違反」という表現（FY2025のリスク項目）とは、事件の組織性という点で距離がある。 | S-TAISEI-G2-006@記事本文（判決理由）(contradict); S-TAISEI-G2-001@p.36-37 独占禁止法違反リスク(context) | 有報のリスク項目は一般的な想定の記述であり、本件への言及を意図したものとは限らない。解釈であり、判決文原本は未読。 |
+| C-TAISEI-G2-022 | fact | 2026-12 | governance,history | 大成建設株式会社の法人番号は4011101011880で、国税庁法人番号公表サイトでは本店所在地は東京都新宿区西新宿1丁目25番1号、法人番号指定年月日は平成27年10月5日、最終更新は平成30年4月26日と表示されている。 | S-TAISEI-G2-004@法人番号詳細ページ(support); S-TAISEI-G2-001@表紙（本店の所在の場所）(support) | 登録情報の閲覧のみ。 |
+| C-TAISEI-G2-023 | fact | 2016,2026 | history,supplement | EDINET上、同社の有価証券報告書は第166期（FY2025）がS100YBGF（2026-06-16提出）、第156期（FY2015）がS1007XPB（2016-06-30提出）であり、第166期については2026-06-18に役員報酬方針に関する訂正報告書（S100YDJC）が提出されている。 | S-TAISEI-G2-001@表紙(support); S-TAISEI-G2-003@表紙(support); S-TAISEI-G2-002@p.1-2(support) | EDINETで約20年前（FY2005前後）の報告書は、書類IDの原本が取得できず入手不可。 |
+| C-TAISEI-G2-024 | fact | FY2011-FY2015 | finance,history | 連結経営指標のFY2011〜FY2015推移では、売上高は1,323,503百万円（FY2011）から1,545,889百万円（FY2015）、親会社株主に帰属する当期純利益は1,181百万円から77,045百万円へ増加し、ROEは0.4%から15.3%、自己資本比率は19.5%から31.2%へ上昇している。 | S-TAISEI-G2-003@p.2 連結経営指標等(support) | 当時は日本基準。FY2015のROE15.3%は2024年度13.8%、2025年度18.7%と並ぶ水準で、直近の高収益が史上唯一ではない。 |
+| C-TAISEI-G2-025 | interpretation | FY2015-FY2025 | finance,history | FY2015のROE15.3%・純利益770億円という高収益は、FY2016以降の長期推移（FY2021 8.4%、FY2022 5.6%、FY2023 4.6%）を挟んで、FY2024-FY2025の高収益と再び並んでおり、収益性は周期的に大きく変動してきたと読める。ただし中間年度の長期系列は今回未収集。 | S-TAISEI-G2-003@p.2(support); S-TAISEI-G2-001@p.2(support) | FY2016-FY2021の6期が未取得のため、周期性の主張は暫定。 |
+| C-GCN-G-003 | estimate | FY2011–FY2025 | margin,panel,out_of_sample | 連結経常利益率（経常利益/売上高、算出値）は FY2011 2.3%、FY2012 2.5%、FY2013 3.7%、FY2014 4.7%、FY2015 7.6%、FY2016 9.7%、FY2017 11.7%、FY2018 9.6%、FY2019 9.9%、FY2020 9.2%、FY2021 6.7%、FY2022 3.8%、FY2023 2.2%、FY2024 6.2%、FY2025 9.4% と推移した。 | S-TAISEI-G2-003@主要な経営指標等の推移（連結）(support); S-GCN-G-012@主要な経営指標等の推移（連結）(support); S-TAISEI-G2-001@主要な経営指標等の推移（連結）(support) | 有報5期表の経常利益と売上高からの算出値。会計方針変更（収益認識基準FY2021〜）・連結範囲の変化を調整していない。竹中は12月決算。 |
+| C-GCN-G-012 | fact | FY2018–FY2022 | orders,counterexample | 大成の単体建築受注高は2018年度1,033,442、2019年度1,012,479、2020年度956,893、2021年度926,458、2022年度1,051,446百万円で、建築粗利率が3.6%（FY2022）・▲1.0%（FY2023）に落ち込む前の3期に前年比+20%超の受注急増はなかった（最大+9.9%、2022年度）。 | S-GCN-G-011@受注工事高、完成工事高、次期繰越工事高及び施工高（建築）(support); S-GCN-G-012@受注工事高、完成工事高、次期繰越工事高及び施工高（建築）(support); S-GCN-G-013@受注工事高、完成工事高、次期繰越工事高及び施工高（建築）(support) | 単体・契約変更増減を含む受注高。受注の価格水準（採算）は開示されない。 |
+| C-GCN-G-018 | fact | 2018–2026 | compliance,sanction | 2026-10-23、国交省関東地方整備局は鹿島建設と大成建設の2社に対し、建設業法第28条第3項に基づき全国の民間土木工事業の営業停止を命じた（リニア事件）。大成は2021年3月の東京地裁有罪判決に控訴し、排除措置命令の取消訴訟は2024年6月地裁・2025年5月高裁で棄却され上告していた。 | S-KAJIMA-G-008@本文 処分対象業者（2）・処分内容(support); S-GCN-G-012@（3）その他経営方針に関する事項(support); S-TAISEI-G2-001@（3）その他経営方針に関する事項(support) | 大成の営業停止期間の詳細は鹿島と同一様式の別紙で確認したが、日付は要点のみ照合。 |
 
-## 数値（99）
+## 数値（233）
 
 | ID | 指標 | 期間 | 値 | 単位 | 範囲 | 資料@所在 | 基準 |
 |---|---|---|---|---|---|---|---|
@@ -238,8 +351,142 @@
 | M-TAISEI-G-093 | target_net_income_fy2026 | FY2026目標 | 800 | 億円 | グループ | S-TAISEI-G-002@Ⅳ-1 | 計画値 |
 | M-TAISEI-G-094 | employees_profile_page | 2026-03-31 | 9518 | 人 | 単体 | S-TAISEI-G-005@従業員 | 会社概要掲載値 |
 | M-TAISEI-G-095 | major_shareholder_top_trust_share | 2026-03-31 | 15.47 | % | 提出会社 | S-TAISEI-G-006@大株主の状況 | 日本マスタートラスト信託銀行（信託口） |
+| M-TAISEI-G2-001 | employee_count_nonconsolidated | FY2025 (2025-04-01〜2026-03-31) | 9518 | 人 | 単体 | S-TAISEI-G2-001@p.104 従業員の状況 | 就業人員、臨時1,466人は外書き、出向者等含む在籍者数は9,652人 |
+| M-TAISEI-G2-002 | average_age | FY2025 (2025-04-01〜2026-03-31) | 42.3 | 歳 | 単体 | S-TAISEI-G2-001@p.104 提出会社の状況 | 2026-03-31現在 |
+| M-TAISEI-G2-003 | average_tenure_years | FY2025 (2025-04-01〜2026-03-31) | 17.0 | 年 | 単体 | S-TAISEI-G2-001@p.104 提出会社の状況 | 2026-03-31現在 |
+| M-TAISEI-G2-004 | average_annual_salary | FY2025 (2025-04-01〜2026-03-31) | 11910.134 | 千円 | 単体 | S-TAISEI-G2-001@p.104 提出会社の状況 | 11,910,134円。賞与・基準外賃金を含む。対前年増減率12.6% |
+| M-TAISEI-G2-005 | average_annual_salary_yoy | FY2025 (2025-04-01〜2026-03-31) | 12.6 | % | 単体 | S-TAISEI-G2-001@p.104 提出会社の状況 | 対前事業年度増減率 |
+| M-TAISEI-G2-006 | employee_count_consolidated | FY2025 (2025-04-01〜2026-03-31) | 18503 | 人 | 連結 | S-TAISEI-G2-001@p.2 連結経営指標等 / p.104 | 臨時雇用者5,085人は外書き |
+| M-TAISEI-G2-007 | temporary_employee_count_consolidated | FY2025 (2025-04-01〜2026-03-31) | 5085 | 人 | 連結 | S-TAISEI-G2-001@p.2 連結経営指標等 | 年間平均 |
+| M-TAISEI-G2-008 | female_manager_ratio | FY2025 (2025-04-01〜2026-03-31) | 2.1 | % | 単体 | S-TAISEI-G2-001@p.104 ④イ | 当事業年度に管理職定義の等級区分を見直したため前年（公表値7.5%）と基準が異なる。従来基準での参考値は7.9% |
+| M-TAISEI-G2-009 | male_childcare_leave_rate | FY2025 (2025-04-01〜2026-03-31) | 123.4 | % | 単体 | S-TAISEI-G2-001@p.104 ④イ | 育児休業等及び育児目的休暇の取得割合の算出による。100%超となり得る算定方式 |
+| M-TAISEI-G2-010 | gender_pay_gap_all_workers | FY2025 (2025-04-01〜2026-03-31) | 59.0 | % | 単体 | S-TAISEI-G2-001@p.104 ④イ | 男性賃金に対する女性賃金の割合。正規雇用60.2%、パート・有期51.1% |
+| M-TAISEI-G2-011 | engagement_score | FY2025 (2025-04-01〜2026-03-31) | 59.6 | 点 | 単体 | S-TAISEI-G2-001@p.18 / p.29 指標及び目標 | リンクアンドモチベーション社の調査で評価A。2025年12月実施。2022年度当初B50.0 |
+| M-TAISEI-G2-012 | new_graduate_female_hiring_ratio | FY2025 (2025-04-01〜2026-03-31) | 22 | % | 単体 | S-TAISEI-G2-001@p.29 指標及び目標 | 2026年度目標27%、2030年度目標30% |
+| M-TAISEI-G2-013 | four_weeks_eight_closure_rate_building | FY2025 (2025-04-01〜2026-03-31) | 49.9 | % | 単体（建築） | S-TAISEI-G2-001@p.18 KPI表 | 4週8閉所実施率。目標100%（2030年度） |
+| M-TAISEI-G2-014 | four_weeks_eight_closure_rate_civil | FY2025 (2025-04-01〜2026-03-31) | 82.7 | % | 単体（土木） | S-TAISEI-G2-001@p.18 KPI表 | 4週8閉所実施率 |
+| M-TAISEI-G2-015 | serious_quality_trouble_count | FY2025 (2025-04-01〜2026-03-31) | 0 | 件 | 単体 | S-TAISEI-G2-001@p.18 KPI表 | 重大品質関連トラブル件数。実績0件と記載（脚注の定義は未精査） |
+| M-TAISEI-G2-016 | segment_internal_sales_building | FY2025 (2025-04-01〜2026-03-31) | 25882 | 百万円 | 連結（建築） | S-TAISEI-G2-001@p.152 セグメント情報 | セグメント間の内部売上高又は振替高 |
+| M-TAISEI-G2-017 | segment_internal_sales_building | FY2024 (2024-04-01〜2025-03-31) | 27439 | 百万円 | 連結（建築） | S-TAISEI-G2-001@p.152 セグメント情報（前期欄） | セグメント間の内部売上高又は振替高 |
+| M-TAISEI-G2-018 | segment_internal_sales_civil | FY2025 (2025-04-01〜2026-03-31) | 40486 | 百万円 | 連結（土木） | S-TAISEI-G2-001@p.152 セグメント情報 | セグメント間の内部売上高又は振替高 |
+| M-TAISEI-G2-019 | segment_internal_sales_civil | FY2024 (2024-04-01〜2025-03-31) | 33294 | 百万円 | 連結（土木） | S-TAISEI-G2-001@p.152 セグメント情報（前期欄） | セグメント間の内部売上高又は振替高 |
+| M-TAISEI-G2-020 | segment_internal_sales_development | FY2025 (2025-04-01〜2026-03-31) | 10094 | 百万円 | 連結（開発） | S-TAISEI-G2-001@p.152 セグメント情報 | セグメント間の内部売上高又は振替高 |
+| M-TAISEI-G2-021 | operating_income_consolidated | FY2025 (2025-04-01〜2026-03-31) | 187973 | 百万円 | 連結 | S-TAISEI-G2-001@p.152 セグメント情報 | 連結財務諸表計上額（セグメント利益調整後） |
+| M-TAISEI-G2-022 | goodwill_balance | FY2025 (2025-04-01〜2026-03-31) | 75945 | 百万円 | 連結 | S-TAISEI-G2-001@p.107 連結貸借対照表 | 期末。前期末は8,054 |
+| M-TAISEI-G2-023 | goodwill_balance | FY2024 (2024-04-01〜2025-03-31) | 8054 | 百万円 | 連結 | S-TAISEI-G2-001@p.107 連結貸借対照表 | 期末 |
+| M-TAISEI-G2-024 | intangible_assets_total | FY2025 (2025-04-01〜2026-03-31) | 116200 | 百万円 | 連結 | S-TAISEI-G2-001@p.107 連結貸借対照表 | 無形固定資産合計 |
+| M-TAISEI-G2-025 | intangible_assets_total | FY2024 (2024-04-01〜2025-03-31) | 27538 | 百万円 | 連結 | S-TAISEI-G2-001@p.107 連結貸借対照表 | 無形固定資産合計 |
+| M-TAISEI-G2-026 | toyo_construction_acquisition_cost | FY2025 (2025-04-01〜2026-03-31) | 131684 | 百万円 | 連結 | S-TAISEI-G2-001@p.146 企業結合等関係 | 現金対価、2025-09-30企業結合日。取得原価 |
+| M-TAISEI-G2-027 | toyo_construction_goodwill_recognized | FY2025 (2025-04-01〜2026-03-31) | 73558 | 百万円 | 連結 | S-TAISEI-G2-001@p.146 企業結合等関係 | 7年均等償却。別途顧客関連無形資産14,946百万円（税効果考慮後） |
+| M-TAISEI-G2-028 | toyo_construction_customer_intangible_after_tax | FY2025 (2025-04-01〜2026-03-31) | 14946 | 百万円 | 連結 | S-TAISEI-G2-001@p.146 企業結合等関係 | 取得原価配分による |
+| M-TAISEI-G2-029 | toyo_construction_advisory_cost | FY2025 (2025-04-01〜2026-03-31) | 920 | 百万円 | 連結 | S-TAISEI-G2-001@p.146 企業結合等関係 | アドバイザリー費用等 |
+| M-TAISEI-G2-030 | goodwill_amortization | FY2025 (2025-04-01〜2026-03-31) | 5796 | 百万円 | 連結 | S-TAISEI-G2-001@p.108 連結キャッシュ・フロー計算書 | のれん償却額。前期は529 |
+| M-TAISEI-G2-031 | cash_flow_investing | FY2025 (2025-04-01〜2026-03-31) | -195895 | 百万円 | 連結 | S-TAISEI-G2-001@p.2 連結経営指標等 | 前期は+10,531 |
+| M-TAISEI-G2-032 | capex_civil_building | FY2025 (2025-04-01〜2026-03-31) | 228 | 億円 | 連結（土木・建築） | S-TAISEI-G2-001@p.52 設備投資等の概要 | 無形固定資産への投資を含む |
+| M-TAISEI-G2-033 | capex_development | FY2025 (2025-04-01〜2026-03-31) | 552 | 億円 | 連結（開発） | S-TAISEI-G2-001@p.52 設備投資等の概要 | 主に千葉県市川市の物流施設用地 |
+| M-TAISEI-G2-034 | rd_expenses_consolidated | FY2025 (2025-04-01〜2026-03-31) | 218 | 億円 | 連結 | S-TAISEI-G2-001@p.47 研究開発活動 |  |
+| M-TAISEI-G2-035 | interest_bearing_debt | FY2025 (2025-04-01〜2026-03-31) | 4634 | 億円 | 連結 | S-TAISEI-G2-001@p.42 キャッシュ・フローの状況 | 前期比1,479億円増 |
+| M-TAISEI-G2-036 | consolidated_subsidiaries_count | FY2025 (2025-04-01〜2026-03-31) | 75 | 社 | 連結 | S-TAISEI-G2-001@p.5 事業の内容 | 持分法適用会社77社（うち関連会社62社） |
+| M-TAISEI-G2-037 | officers_total_male | FY2025 (2025-04-01〜2026-03-31) | 14 | 人 | 提出会社 | S-TAISEI-G2-001@p.71 役員の状況 | 2026-06-16現在、女性2名（13%） |
+| M-TAISEI-G2-038 | employee_count_nonconsolidated | FY2015 (2015-04-01〜2016-03-31) | 8072 | 人 | 単体 | S-TAISEI-G2-003@p.9 従業員の状況 | 出向者等含む在籍者数8,095人。臨時1,317人は外書き |
+| M-TAISEI-G2-039 | average_age | FY2015 (2015-04-01〜2016-03-31) | 42.8 | 歳 | 単体 | S-TAISEI-G2-003@p.9 従業員の状況 | 2016-03-31現在 |
+| M-TAISEI-G2-040 | average_tenure_years | FY2015 (2015-04-01〜2016-03-31) | 18.8 | 年 | 単体 | S-TAISEI-G2-003@p.9 従業員の状況 | 2016-03-31現在 |
+| M-TAISEI-G2-041 | average_annual_salary | FY2015 (2015-04-01〜2016-03-31) | 9175.176 | 千円 | 単体 | S-TAISEI-G2-003@p.9 従業員の状況 | 9,175,176円。賞与・基準外賃金を含む |
+| M-TAISEI-G2-042 | employee_count_consolidated | FY2015 (2015-04-01〜2016-03-31) | 13748 | 人 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 臨時4,011人は外書き |
+| M-TAISEI-G2-043 | net_sales_consolidated | FY2015 (2015-04-01〜2016-03-31) | 1545889 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 当時の会計基準（日本基準） |
+| M-TAISEI-G2-044 | ordinary_income_consolidated | FY2015 (2015-04-01〜2016-03-31) | 117703 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 |  |
+| M-TAISEI-G2-045 | net_income_attributable_consolidated | FY2015 (2015-04-01〜2016-03-31) | 77045 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 親会社株主に帰属する当期純利益 |
+| M-TAISEI-G2-046 | roe_consolidated | FY2015 (2015-04-01〜2016-03-31) | 15.3 | % | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 |  |
+| M-TAISEI-G2-047 | equity_ratio_consolidated | FY2015 (2015-04-01〜2016-03-31) | 31.2 | % | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 |  |
+| M-TAISEI-G2-048 | net_assets_consolidated | FY2015 (2015-04-01〜2016-03-31) | 521277 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 |  |
+| M-TAISEI-G2-049 | rd_expenses_consolidated | FY2015 (2015-04-01〜2016-03-31) | 109 | 億円 | 連結 | S-TAISEI-G2-003@p.17 研究開発活動 |  |
+| M-TAISEI-G2-050 | capex_civil_building | FY2015 (2015-04-01〜2016-03-31) | 61 | 億円 | 連結（土木・建築） | S-TAISEI-G2-003@p.20 設備投資等の概要 | 無形固定資産への投資を含む |
+| M-TAISEI-G2-051 | capex_development | FY2015 (2015-04-01〜2016-03-31) | 37 | 億円 | 連結（開発） | S-TAISEI-G2-003@p.20 設備投資等の概要 | 賃貸用ビルの取得及び改修等 |
+| M-TAISEI-G2-052 | dividend_per_share | FY2015 (2015-04-01〜2016-03-31) | 16.0 | 円 | 単体 | S-TAISEI-G2-003@p.3 提出会社の経営指標等 | 中間5円。2017年前後の株式併合前の株数基準で、FY2025の310円と直接比較できない |
+| M-TAISEI-G2-053 | shares_issued | FY2015 (2015-04-01〜2016-03-31) | 1171268860 | 株 | 単体 | S-TAISEI-G2-003@p.3 提出会社の経営指標等 | 期末発行済株式総数。FY2025末は163,185,872株で、株式併合を挟むため比較に注意 |
+| M-TAISEI-G2-054 | net_sales_consolidated | FY2014 (2014-04-01〜2015-03-31) | 1573270 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 第155期 |
+| M-TAISEI-G2-055 | net_sales_consolidated | FY2013 (2013-04-01〜2014-03-31) | 1533473 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 第154期 |
+| M-TAISEI-G2-056 | net_sales_consolidated | FY2012 (2012-04-01〜2013-03-31) | 1416495 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 第153期 |
+| M-TAISEI-G2-057 | net_sales_consolidated | FY2011 (2011-04-01〜2012-03-31) | 1323503 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 第152期 |
+| M-TAISEI-G2-058 | net_income_attributable_consolidated | FY2014 (2014-04-01〜2015-03-31) | 38177 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 第155期 |
+| M-TAISEI-G2-059 | net_income_attributable_consolidated | FY2013 (2013-04-01〜2014-03-31) | 32089 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 第154期 |
+| M-TAISEI-G2-060 | net_income_attributable_consolidated | FY2012 (2012-04-01〜2013-03-31) | 20050 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 第153期 |
+| M-TAISEI-G2-061 | net_income_attributable_consolidated | FY2011 (2011-04-01〜2012-03-31) | 1181 | 百万円 | 連結 | S-TAISEI-G2-003@p.2 連結経営指標等 | 第152期 |
+| M-TAISEI-G2-062 | officers_female_count | FY2015 (2015-04-01〜2016-03-31) | 0 | 人 | 提出会社 | S-TAISEI-G2-003@p.28 役員の状況 | 男性16名・女性0名（提出日時点）。0は記載された実数 |
+| M-GCN-G-187 | ordinary_margin_consolidated_calc | FY2009 | 1.92 | % | 連結 | S-GCN-G-009@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益27739.0百万円/売上高1441975.0百万円から算出 |
+| M-GCN-G-188 | ordinary_margin_standalone_calc | FY2009 | 2.22 | % | 単体(提出会社) | S-GCN-G-009@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益25072.0百万円/売上高1130401.0百万円から算出 |
+| M-GCN-G-189 | ordinary_margin_consolidated_calc | FY2010 | 1.97 | % | 連結 | S-GCN-G-009@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益24043.0百万円/売上高1218118.0百万円から算出 |
+| M-GCN-G-190 | ordinary_margin_standalone_calc | FY2010 | 2.35 | % | 単体(提出会社) | S-GCN-G-009@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益22086.0百万円/売上高938487.0百万円から算出 |
+| M-GCN-G-191 | ordinary_margin_consolidated_calc | FY2011 | 2.28 | % | 連結 | S-TAISEI-G2-003@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益30242.0百万円/売上高1323503.0百万円から算出 |
+| M-GCN-G-192 | ordinary_margin_standalone_calc | FY2011 | 2.4 | % | 単体(提出会社) | S-TAISEI-G2-003@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益24597.0百万円/売上高1025100.0百万円から算出 |
+| M-GCN-G-193 | ordinary_margin_consolidated_calc | FY2012 | 2.48 | % | 連結 | S-GCN-G-010@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益35063.0百万円/売上高1416495.0百万円から算出 |
+| M-GCN-G-194 | ordinary_margin_standalone_calc | FY2012 | 2.07 | % | 単体(提出会社) | S-GCN-G-010@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益22431.0百万円/売上高1085624.0百万円から算出 |
+| M-GCN-G-195 | tokumei_ratio_building | FY2012 | 31.2 | % | 単体(提出会社)・建築工事 | S-GCN-G-009@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-196 | orders_received_building_standalone | FY2012 | 773966.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-009@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-197 | ordinary_margin_consolidated_calc | FY2013 | 3.7 | % | 連結 | S-GCN-G-010@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益56756.0百万円/売上高1533473.0百万円から算出 |
+| M-GCN-G-198 | ordinary_margin_standalone_calc | FY2013 | 2.98 | % | 単体(提出会社) | S-GCN-G-010@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益35671.0百万円/売上高1196176.0百万円から算出 |
+| M-GCN-G-199 | tokumei_ratio_building | FY2013 | 32.8 | % | 単体(提出会社)・建築工事 | S-GCN-G-009@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-200 | orders_received_building_standalone | FY2013 | 861588.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-009@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-201 | ordinary_margin_consolidated_calc | FY2014 | 4.73 | % | 連結 | S-GCN-G-011@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益74467.0百万円/売上高1573270.0百万円から算出 |
+| M-GCN-G-202 | ordinary_margin_standalone_calc | FY2014 | 4.29 | % | 単体(提出会社) | S-GCN-G-011@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益53645.0百万円/売上高1250536.0百万円から算出 |
+| M-GCN-G-203 | tokumei_ratio_building | FY2014 | 34.7 | % | 単体(提出会社)・建築工事 | S-TAISEI-G2-003@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-204 | orders_received_building_standalone | FY2014 | 945480.0 | 百万円 | 単体(提出会社)・建築 | S-TAISEI-G2-003@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-205 | ordinary_margin_consolidated_calc | FY2015 | 7.61 | % | 連結 | S-GCN-G-011@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益117703.0百万円/売上高1545889.0百万円から算出 |
+| M-GCN-G-206 | ordinary_margin_standalone_calc | FY2015 | 7.51 | % | 単体(提出会社) | S-GCN-G-011@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益91778.0百万円/売上高1221932.0百万円から算出 |
+| M-GCN-G-207 | tokumei_ratio_building | FY2015 | 43.1 | % | 単体(提出会社)・建築工事 | S-GCN-G-010@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-208 | orders_received_building_standalone | FY2015 | 1006974.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-010@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-209 | ordinary_margin_consolidated_calc | FY2016 | 9.72 | % | 連結 | S-GCN-G-012@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益144591.0百万円/売上高1487252.0百万円から算出 |
+| M-GCN-G-210 | ordinary_margin_standalone_calc | FY2016 | 10.76 | % | 単体(提出会社) | S-GCN-G-012@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益126638.0百万円/売上高1176711.0百万円から算出 |
+| M-GCN-G-211 | tokumei_ratio_building | FY2016 | 43.9 | % | 単体(提出会社)・建築工事 | S-GCN-G-010@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-212 | orders_received_building_standalone | FY2016 | 1008847.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-010@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-213 | ordinary_margin_consolidated_calc | FY2017 | 11.69 | % | 連結 | S-GCN-G-012@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益185349.0百万円/売上高1585497.0百万円から算出 |
+| M-GCN-G-214 | ordinary_margin_standalone_calc | FY2017 | 12.65 | % | 単体(提出会社) | S-GCN-G-012@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益161134.0百万円/売上高1273316.0百万円から算出 |
+| M-GCN-G-215 | tokumei_ratio_building | FY2017 | 56.2 | % | 単体(提出会社)・建築工事 | S-GCN-G-011@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-216 | orders_received_building_standalone | FY2017 | 1004938.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-011@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-217 | ordinary_margin_consolidated_calc | FY2018 | 9.57 | % | 連結 | S-GCN-G-013@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益157936.0百万円/売上高1650877.0百万円から算出 |
+| M-GCN-G-218 | ordinary_margin_standalone_calc | FY2018 | 10.37 | % | 単体(提出会社) | S-GCN-G-013@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益137817.0百万円/売上高1328425.0百万円から算出 |
+| M-GCN-G-219 | tokumei_ratio_building | FY2018 | 51.2 | % | 単体(提出会社)・建築工事 | S-GCN-G-011@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-220 | orders_received_building_standalone | FY2018 | 1033442.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-011@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-221 | ordinary_margin_consolidated_calc | FY2019 | 9.9 | % | 連結 | S-GCN-G-014@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益173347.0百万円/売上高1751330.0百万円から算出 |
+| M-GCN-G-222 | ordinary_margin_standalone_calc | FY2019 | 10.4 | % | 単体(提出会社) | S-GCN-G-014@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益146553.0百万円/売上高1409523.0百万円から算出 |
+| M-GCN-G-223 | tokumei_ratio_building | FY2019 | 50.5 | % | 単体(提出会社)・建築工事 | S-GCN-G-012@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-224 | orders_received_building_standalone | FY2019 | 1012479.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-012@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-225 | ordinary_margin_consolidated_calc | FY2020 | 9.18 | % | 連結 | S-GCN-G-014@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益135937.0百万円/売上高1480141.0百万円から算出 |
+| M-GCN-G-226 | ordinary_margin_standalone_calc | FY2020 | 10.11 | % | 単体(提出会社) | S-GCN-G-014@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益115720.0百万円/売上高1144940.0百万円から算出 |
+| M-GCN-G-227 | tokumei_ratio_building | FY2020 | 39.9 | % | 単体(提出会社)・建築工事 | S-GCN-G-012@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-228 | orders_received_building_standalone | FY2020 | 956893.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-012@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-229 | ordinary_margin_consolidated_calc | FY2021 | 6.69 | % | 連結 | S-TAISEI-G2-001@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益103247.0百万円/売上高1543240.0百万円から算出 |
+| M-GCN-G-230 | ordinary_margin_standalone_calc | FY2021 | 6.71 | % | 単体(提出会社) | S-TAISEI-G2-001@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益81856.0百万円/売上高1219267.0百万円から算出 |
+| M-GCN-G-231 | tokumei_ratio_building | FY2021 | 39.7 | % | 単体(提出会社)・建築工事 | S-GCN-G-013@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-232 | orders_received_building_standalone | FY2021 | 926458.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-013@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-233 | ordinary_margin_consolidated_calc | FY2022 | 3.84 | % | 連結 | S-TAISEI-G2-001@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益63125.0百万円/売上高1642712.0百万円から算出 |
+| M-GCN-G-234 | ordinary_margin_standalone_calc | FY2022 | 3.75 | % | 単体(提出会社) | S-TAISEI-G2-001@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益49691.0百万円/売上高1325598.0百万円から算出 |
+| M-GCN-G-235 | tokumei_ratio_building | FY2022 | 38.0 | % | 単体(提出会社)・建築工事 | S-GCN-G-014@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-236 | orders_received_building_standalone | FY2022 | 1051446.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-014@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-237 | ordinary_margin_consolidated_calc | FY2023 | 2.2 | % | 連結 | S-TAISEI-G2-001@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益38910.0百万円/売上高1765023.0百万円から算出 |
+| M-GCN-G-238 | ordinary_margin_standalone_calc | FY2023 | 0.99 | % | 単体(提出会社) | S-TAISEI-G2-001@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益13784.0百万円/売上高1393667.0百万円から算出 |
+| M-GCN-G-239 | tokumei_ratio_building | FY2023 | 37.0 | % | 単体(提出会社)・建築工事 | S-GCN-G-014@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-240 | orders_received_building_standalone | FY2023 | 1024206.0 | 百万円 | 単体(提出会社)・建築 | S-GCN-G-014@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-241 | ordinary_margin_consolidated_calc | FY2024 | 6.24 | % | 連結 | S-TAISEI-G2-001@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益134505.0百万円/売上高2154223.0百万円から算出 |
+| M-GCN-G-242 | ordinary_margin_standalone_calc | FY2024 | 5.32 | % | 単体(提出会社) | S-TAISEI-G2-001@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益87104.0百万円/売上高1637823.0百万円から算出 |
+| M-GCN-G-243 | tokumei_ratio_building | FY2024 | 27.9 | % | 単体(提出会社)・建築工事 | S-TAISEI-G2-001@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-244 | orders_received_building_standalone | FY2024 | 1377412.0 | 百万円 | 単体(提出会社)・建築 | S-TAISEI-G2-001@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-245 | ordinary_margin_consolidated_calc | FY2025 | 9.37 | % | 連結 | S-TAISEI-G2-001@主要な経営指標等の推移（連結）売上高・経常利益 | 経常利益195777.0百万円/売上高2089091.0百万円から算出 |
+| M-GCN-G-246 | ordinary_margin_standalone_calc | FY2025 | 10.27 | % | 単体(提出会社) | S-TAISEI-G2-001@主要な経営指標等の推移（提出会社）売上高・経常利益 | 経常利益149080.0百万円/売上高1452294.0百万円から算出 |
+| M-GCN-G-247 | tokumei_ratio_building | FY2025 | 41.6 | % | 単体(提出会社)・建築工事 | S-TAISEI-G2-001@受注工事高の受注方法別比率 | 請負金額比。有報の前期・当期2期表から抽出 |
+| M-GCN-G-248 | orders_received_building_standalone | FY2025 | 1318818.0 | 百万円 | 単体(提出会社)・建築 | S-TAISEI-G2-001@受注工事高表（建築・当期受注高） | 契約変更増減を含む当期受注高 |
+| M-GCN-G-335 | construction_segment_profit | FY2021 | 817.51 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 建築338.44+土木479.07（既存指標） |
+| M-GCN-G-336 | construction_segment_profit | FY2022 | 411.64 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 建築-66.70+土木478.34 |
+| M-GCN-G-337 | construction_segment_profit | FY2023 | 53.11 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 建築-561.43+土木614.54 |
+| M-GCN-G-338 | construction_segment_profit | FY2024 | 989.28 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 建築113.48+土木875.80 |
+| M-GCN-G-339 | construction_segment_profit | FY2025 | 1739.27 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 建築783.70+土木955.57 |
+| M-GCN-G-340 | invdev_segment_profit | FY2021 | 133.05 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 開発（既存指標） |
+| M-GCN-G-341 | invdev_segment_profit | FY2022 | 169.68 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 開発 |
+| M-GCN-G-342 | invdev_segment_profit | FY2023 | 233.69 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 開発 |
+| M-GCN-G-343 | invdev_segment_profit | FY2024 | 234.87 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 開発 |
+| M-GCN-G-344 | invdev_segment_profit | FY2025 | 239.52 | 億円 | 連結セグメント | S-TAISEI-G-001@経営成績等の状況（セグメント別） | 開発 |
 
-## 仮説（全版・全状態 3）
+## 仮説（全版・全状態 15）
 
 - **H-TAISEI-G-01** v1 状態=candidate 置換元=- 作成=TAISEI-general-W1 企業=TAISEI
   - 主張：大成建設の連結利益は、粗利が安定して高い土木・開発と、受注時の価格判断と生産能力（要員・消化体制）に遅れて反応する建築の粗利率との差で決まり、建築粗利率の悪化は受注急増と資材高騰期の低採算大型工事の受注から1〜3期遅れて表れる。
@@ -250,18 +497,98 @@
 - **H-TAISEI-G-03** v1 状態=candidate 置換元=- 作成=TAISEI-general-W1 企業=TAISEI
   - 主張：業績危機後の大成建設の資本配分は、財務保守（現預金・内部留保）から、政策保有株式の売却を原資とした株主還元と成長投資へ段階的に移行しており、実際の配当・自己株式取得の増加は公式方針の宣言より先行または同期する。
   - 予測：政策保有株式残高は2026年度末までに連結純資産の20%未満へ低下する; FY2026以降も配当は下限付き配当性向40%を守り、営業CFの変動に連動しない ／ 反証条件：売却が停滞して残高比率が28%近傍に留まる、または減益年度に配当性向40%の下限が守られない。
+- **H-GCN-G-004** v2 状態=registered 置換元=H-KAJIMA-G-01 作成=XFER-general-GCN-W2 企業=SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA
+  - 主張：総合建設5社の利益率は業界共通の需給・コスト局面で大半（分散の約8割）が決まり、企業固有成分は大型工事の損失計上（工事損失引当の急増）が集中する年に限られる。鹿島のFY2014→FY2016の利益急増は共通局面とFY2014損失計上の反動の合成である。
+  - 予測：FY2026–FY2028を加えた5社パネルでも年次共通成分は分散の60%以上; 残差が−1.5pt以下となる企業×年では、当該年度の有報に工事損失引当金の大幅増または大型工事の採算悪化の記載がある; FY2000–FY2010（未使用期間）でも年次共通成分は50%以上 ／ 反証条件：未使用期間（FY2000–FY2010またはFY2026–FY2030）で年次共通成分が分散の50%未満となる、または残差−1.5pt以下の年の過半で損失計上の記載がない。
+  - 改訂理由：原版の鹿島固有の「受注採算の構造改善」は、同期の同業4社の同幅上昇と年次共通成分79%により識別できず、起点FY2014は損失計上年だったため、クラスタ共通因子＋企業固有の損失年に再定式化。
+- **H-GCN-G-006** v2 状態=registered 置換元=H-KAJIMA-G-03 作成=XFER-general-GCN-W2 企業=KAJIMA,TAISEI,OBAYASHI,SHIMIZU
+  - 主張：リニア中央新幹線事件では、処分の内容（民間土木の営業停止120日等）は4社でほぼ同じで、処分までの時間遅れは事件の性質でなく事後対応（減免申請・有罪受入れ vs 無罪主張・係争）で決まり、係争企業は約8年遅れて同じ処分を受ける。民間土木の営業停止は連結利益率に可視の影響を残さない。
+  - 予測：鹿島・大成のFY2026–FY2027の連結経常利益率の5社平均からの残差は、営業停止を理由として−1.5pt以下に落ちない; 両社の土木セグメント利益の減少が会社説明で営業停止に帰属される年は生じない（あっても前年比−10%以内） ／ 反証条件：鹿島または大成で、営業停止期間を含む年度に土木セグメント利益が前年比−20%以上減少し、会社が主因を営業停止と説明する。
+  - 改訂理由：同じ事件で大林・清水が約1年で処分を終えたため、時間遅れを係争選択に帰属し4社比較の形に再定式化。
+- **H-GCN-G-007** v2 状態=registered 置換元=H-KAJIMA-G-04 作成=XFER-general-GCN-W2 企業=SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA
+  - 主張：総合建設5社の研究開発費は売上高の0.5〜1.5%に収まり、年次の不動産・開発投資額を下回る。技術重視の公式発信は研究開発費の絶対額の増加とは一致するが、年次資本配分の比重は不動産・開発に置かれる。
+  - 予測：FY2026–FY2027の各社の研究開発費/売上高は0.5〜1.5%; 同期間の各社で年次の不動産・開発の設備投資額（または開発投資実績）が研究開発費を上回る ／ 反証条件：いずれかの社で研究開発費が年次の不動産・開発投資を上回る、または研究開発費/売上高が2%を超える。
+  - 改訂理由：費用（R&D）と3年投資計画の比較という定義上の問題を年次フロー比較に修正し、同業4社でも同じ構造が観察されたためクラスタ仮説化。
+- **H-GCN-G-008** v2 状態=rejected 置換元=H-TAISEI-G-01 作成=XFER-general-GCN-W2 企業=TAISEI
+  - 主張：（棄却として記録）建築受注の前年比+20%超の急増の2〜3期後に建築粗利率が3ポイント以上低下する（受注量急増による低採算大型工事の受注が原因）。
+  - 予測：建築受注+20%超の年の2〜3期後に建築粗利率が3pt以上低下する ／ 反証条件：受注急増期の後に採算が低下しない、または低下が受注急増を伴わずに起こる。
+  - 改訂理由：5社パネルで7事例中1件のみ成立、大成自身の2022–23年の採算崩落は受注急増を伴わず（K-GCN-G-003）、反証条件が成立したため棄却。
+- **H-GCN-G-009** v1 状態=registered 置換元=- 作成=XFER-general-GCN-W2 企業=SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA
+  - 主張：建築採算の急落（2021〜2024年の5社のトラフ）は、資材・労務費の急騰局面で、固定価格の手持ち工事残高（とくに競争受注で取った大型建築）が厚い企業ほど深く、手持ち工事の消化に応じて1〜3年の時期差で現れる。受注量の増減そのものは原因ではない。
+  - 予測：FY2020末の建築繰越高/建築完成工事高が大きい社ほど、FY2020–25のトラフの深さが大きい（5社で順位相関>0）; FY2019–FY2021の建築競争受注比率（100−特命）が高い社ほどトラフが深い; トラフ後の回復期（FY2024–25）は5社同時に起こる ／ 反証条件：手持ち工事残高比率・競争受注比率のいずれもトラフの深さと負または無相関（順位相関≤0）、またはトラフの時期が手持ち工事の消化と無関係（残高の薄い社が先に深い損失を出す）。
+  - 改訂理由：H-TAISEI-G-01（受注量急増説）の棄却後の代替説。受注急増を伴わない大成の採算崩落と、トラフの時期・深さが社ごとに異なる事実（C-GCN-G-026）を説明する候補として新規登録。本タスクでは検証しない。
+- **H-GCN-G-010** v2 状態=untestable 置換元=H-TAISEI-G-02 作成=XFER-general-GCN-W2 企業=TAISEI
+  - 主張：（検証不能として記録）経営陣が内部昇進で再生産されるため、危機の認識から是正施策の発動までに数年の時間遅れが生じる。
+  - 予測：悪化から是正開示まで1〜2年以上の遅れ ／ 反証条件：外部・管理部門登用型の経営陣で同程度の遅れが観察される、または悪化期内に是正が開示される。
+  - 改訂理由：クラスタ5社がすべて内部昇進・支店長経験型で対照群がなく、中計サイクルという制度的説明と識別できないため検証不能として記録。
+- **H-GCN-G-011** v2 状態=registered 置換元=H-OBAYASHI-G-01 作成=XFER-general-GCN-W2 企業=OBAYASHI,SHIMIZU,KAJIMA,TAISEI,TAKENAKA
+  - 主張：総合建設の単体利益率の変化は、同期および1〜3期前の建築受注量の変化ではほとんど予測できず（業界共通成分を除いた相関／r／<0.25）、受注の急減年にも同期の利益率は低下しない。利益率は手持ち工事の採算と業界共通局面で決まる。
+  - 予測：FY2026–FY2028を加えた5社パネルで、受注伸び率と共通成分除去後の利益率変化の相関はk=0〜3のすべてで／r／<0.25; 次に単体建築受注が−20%超減少する事例の過半で、同期の単体経常利益率は前年以上 ／ 反証条件：延長パネルで受注伸び率と1〜2期後の利益率変化の相関が／r／≥0.4（同符号で安定）となる、または受注急減年の過半で同期の利益率が1pt以上低下する。
+  - 改訂理由：原版のうち「受注は1〜2期遅れて利益に反映」は分布ラグ相関で支持されず、大林FY2021の急落は受注変化を伴わなかったため、受注と利益率の切り離しのみを残して再定式化。
+- **H-GCN-G-012** v2 状態=registered 置換元=H-OBAYASHI-G-03 作成=XFER-general-GCN-W2 企業=OBAYASHI,SHIMIZU,KAJIMA,TAISEI,TAKENAKA
+  - 主張：総合建設5社で公表される法令違反（談合・虚偽報告・安全関係）の事案は、官公庁・準公共発注の大型土木（JV代表を含む）に偏って発生する。
+  - 予測：2027–2030年に5社で新たに公表される法令違反・行政処分の過半が、官公庁・準公共発注の土木案件に関するもの ／ 反証条件：2027–2030年の新規事案の過半が民間建築案件（単独施工を含む）に関するもの。
+  - 改訂理由：原版の「圧力が閾値を決める」は観測量を持たず、リニア事件の4社同時発生は業界慣行説とも同等に整合して識別できない。竹中の民間建築での労災隠し（K-GCN-G-007）もあり、案件類型別の発生頻度を予測する形に変更。
+- **H-GCN-G-016** v1 状態=registered 置換元=- 作成=XFER-general-GCN-W2 企業=SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA
+  - 主張：建築の特命比率は企業固有の採算先行指標ではなく、需給逼迫局面に5社で同時に上昇する共通指標である（2020–23年の38〜41%から2025年55%へ）。
+  - 予測：FY2026–FY2027の5社平均建築特命比率は45%以上を維持; 5社平均特命比率の年次変化と5社平均利益率の年次変化は同符号の年が多い（同期） ／ 反証条件：需給逼迫が続く（5社平均利益率が上昇する）年に5社平均特命比率が5pt以上低下する、または企業固有の特命比率変化が企業固有の利益率変化を1〜2期先行する（年次効果除去後r≥0.4）。
+  - 改訂理由：H-TAKENAKA-G-01の棄却（H-GCN-G-013）に伴い、観察された特命比率の5社同時上昇を説明する代替の最小仮説として新規登録。本タスクでは検証しない。
+- **H-XG-01** v1 状態=registered 置換元=- 作成=XFER-general-CROSS-W4 企業=SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SANKI,SHINRYO,KANDENKO,EXEO
+  - 主張：建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化には層をまたぐ共通成分（約5割）があるが、コスト急騰期には層ごとに位相がずれる（リスク配分の層構造）。
+  - 予測：次に建築工事費デフレーターが2年連続で年+5%以上上昇する局面では、総合建設5社の利益率中央値が2年累計で1pt以上低下し、空調設備・電気通信工事の上場大手（高砂・三機・関電工）の利益率は同期間に低下しない（−1pt以内）; HVC・EICの利益率変化とデフレーター上昇率の相関は2年遅れ（k=2）で正、総合建設では同年（k=0）で負となる関係がFY2026〜FY2030を加えても維持される; コストが落ち着いた局面（デフレーター上昇率が年2%未満）では、層間の位相差が消え、3クラスタの利益率変化は同方向に動く ／ 反証条件：FY2026〜FY2030のコスト上昇局面で、専門工事層（高砂・三機・関電工の2社以上）の利益率が総合建設と同時に1pt以上低下する、または総合建設の利益率がコスト上昇年に専門工事層より大きく上昇する場合。HVC・EICのk=2相関が負に転じる場合。
+- **H-XG-02** v1 状態=registered 置換元=- 作成=XFER-general-CROSS-W4 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SANKI,KANDENKO,EXEO,MEC,KEPCO,CHUBU,JPOWER,TEPCO
+  - 主張：本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連結が保存され本体が段差で減る。総合商社・エクシオの非弾性（<0.2）は、成長の大半が子会社層・M&Aで起きることの帰結である。
+  - 予測：FY2026〜FY2028に連結+10%以上のM&Aがあった年は、業種を問わず本体人員の変化が±5%以内; 総合建設・空調設備・関電工の長期弾性（境界変更を除く5年以上の窓）は0.3以上を維持; グループ内分社では連結人員の変化が±3%以内（電力・不動産以外の業種を含む） ／ 反証条件：M&A年に本体人員が+10%以上増える例が2件以上出る、または内部成長が主の企業（総合建設・関電工）で長期弾性が0.2未満となる場合。
+- **H-XG-05** v1 状態=registered 置換元=- 作成=XFER-general-CROSS-W4 企業=KAJIMA,TAISEI,OBAYASHI,SHIMIZU,CHUBU,KEPCO
+  - 主張：違反事件の処分時期が企業の事後対応（係争か受入れか）で分岐するのは、処分が刑事判決の確定を要件とする経路（建設業法の営業停止など）に限られ、公取委の行政処分が先行する経路では係争企業も他社と同日に命令を受け、係争は命令後の取消訴訟として進む。
+  - 予測：今後の独禁法事件で、刑事告発を伴わない行政処分では、係争を表明した企業の命令日は受入れ企業と同日になる; 刑事告発を伴う建設談合で無罪を主張した企業の建設業法上の処分は、刑事確定まで行われない ／ 反証条件：行政処分先行の事件で、係争を表明した企業だけ命令が1年以上遅れる例が出る、または刑事事件の係争企業が確定前に建設業法上の営業停止を受ける例が出る場合。
 
-## 検証（0）
+## 検証（11）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
+| V-GCN-G-001 | H-SHIMIZU-G-01 | mixed | True | FY2015–FY2025 | XFER-general-GCN-W2 (opus/high) | 未使用期間（FY2015–FY2022、有報4本の本文セグメント記述から逆算を含む系列）で予測1（±30%年の投資開発±10%以内）と連結利益の符号一致を判定。大成FY2021–25へ転用し、Δ建設とΔ開発の相関・相殺率を算出。 | 連結経常利益の増減方向は建設利益の方向と一致（清水FY2020・FY2021・FY2024・FY2025、大成FY2022–25）し、「建設採算が連結利益を支配する」中核は成立。しかし事前登録の数値予測（±10%以内）はFY2021で不成立（投資開発+221%）、大成でも2/4で不成立。非建設利益は受動的に横ばいではなく逆相関（清水r=−0.67、相殺率0.32）。仮説を「逆方向の緩衝（売却時期の裁量）」として改訂（H-GCN-G-001）。 | K-GCN-G-008 |
+| V-GCN-G-004 | H-SHIMIZU-G-04 | inconclusive | True | 2005–2026 | XFER-general-GCN-W2 (opus/high) | 昇進経路仮説を同クラスタ4社の現経営トップの経歴（有報・CG報告書）に転用し、清水固有か業界共通かを判定。後半の命題（経営判断が営業採算と技術本部の両方に依存）の反証可能性を点検。 | 支店長（本店長）経験を経たトップは清水・大成・鹿島・竹中で共通に観察され（大林は未確認）、昇進経路はクラスタ内で変動がなく、清水固有の構造や企業間の差を説明できない。後半命題は観測可能な予測・反証条件を持たない。予測1（歴代社長の過半が支店長経験）は社史・過去有報未取得で未検定。現形では検証不能として扱う（H-GCN-G-003）。 |  |
+| V-GCN-G-009 | H-TAISEI-G-01 | contradicts | True | FY2012–FY2025 | XFER-general-GCN-W2 (opus/high) | 事前登録の予測1（建築受注+20%超→2〜3期後に3pt以上の採算悪化）を5社×FY2012–FY2025の単体建築受注と単体経常利益率で検定（RUN-GCN-G-03）。大成自身の危機前の受注推移を確認。 | 判定可能な7事例中、予測どおり3pt以上低下したのは清水2021の1件のみ（14%）。大成自身の2022–23年の採算崩落の前3期に受注急増はなく（最大+9.9%）、主要事例を説明しない（K-GCN-G-003）。分布ラグ相関もk=0〜3で／r／≤0.18。受注量急増を原因とする部分は棄却。予測2（選別後に受注横ばいでも回復）はFY2024–25で成立するが、5社同時の回復で共通局面と識別不能。棄却（H-GCN-G-008）し、固定価格の手持ち工事×コスト急騰の代替仮説を別途登録（H-GCN-G-009、未検証）。 | K-GCN-G-003,K-GCN-G-004 |
+| V-GCN-G-010 | H-TAISEI-G-02 | inconclusive | False | 2011–2026 | XFER-general-GCN-W2 (opus/high) | 内部昇進型の経営陣と是正の時間遅れの関係を、同クラスタ内で説明変数（昇進経路）に変動があるかで点検。 | 5社とも内部昇進・支店長経験型で、外部・管理部門登用型の対照がクラスタ内に存在しない。是正の遅れ（悪化から改革開示まで1〜2年）は清水（FY2023損失→2025年社長交代）・大林でも同程度に見えるが、中計サイクルという制度的競合仮説と識別できない。現データでは検証不能（H-GCN-G-010）。 |  |
+| V-GCN-G-011 | H-TAISEI-G-03 | inconclusive | False | FY2025–FY2026 | XFER-general-GCN-W2 (opus/high) | 未使用期間（FY2026）は未到来のため、同業の類似目標の達成状況（清水の政策保有縮減目標）を転用比較し、予測の実現可能性と反証条件の妥当性を点検。 | 大成のFY2026末の比率・配当は未観測。同業の清水は20%目標を期限に未達（24.4%）で、目標の期限内達成は保証されない（K-GCN-G-012）。予測は観測可能・反証条件は明確で、仮説は原文のまま登録し、FY2026有報（2027年6月）で判定する。 | K-GCN-G-012 |
+| V-GCN-G-013 | H-OBAYASHI-G-02 | inconclusive | False | FY2025 | XFER-general-GCN-W2 (opus/high) | FY2026以降の予測は未到来。同業のセグメント構成で「非国内建設比率」の定義差を点検（清水・大成）。 | FY2025の非建設（非当社建設）セグメント比率は清水（投資開発・道路・その他）で約39%、大成（開発）で約12%と、定義により大きく異なる。大林の予測（30%未満）は観測可能で反証条件も明確だが、比較には定義の統一が必要。仮説は原文のまま登録し、FY2026有報で判定。 |  |
+| V-XG-005 | H-GCN-G-009 | contradicts | True | FY2011〜FY2025（局面比較はFY2020〜FY20 | XFER-general-CROSS-W4 (opus/high) | 異業種（層）転用：国交省の建築工事費デフレーター（S-XG-001、各クラスタ検証が未使用）を局面変数として、空調設備2社・電気通信工事2社の利益率をFY2020→FY2023のコスト急騰局面で比較（RUN-XG-02 [1][2]）。 | 総合建設5社はコスト+14.1%の局面で−0.1〜−8.2pt低下（仮説と整合）。しかし受注残が売上の0.7〜1.6年分ある空調設備2社は+0.5・+4.1pt、関電工+1.4pt、エクシオ−0.8ptで、固定価格の手持ち工事という条件だけでは採算崩落は再現しない。総合建設のプールでは同年の相関がr=−0.21（傾き−0.20pt/1%）と弱く、専門工事層では2年後に正（r=+0.43〜+0.46）。元請という位置と専門工事層の価格改定力が必要条件とみられる（H-XG-01）。 | K-XG-001 |
+| V-XG-006 | H-GCN-G-004 | mixed | True | 2014〜2025 | XFER-general-CROSS-W4 (opus/high) | 異業種（層）転用：9社（GCN5・HVC2・EIC2）の利益率変化を企業ごとに標準化し、全社共通の年次成分・クラスタ×年成分・企業残差に分解（2014〜2025年の共通10年、RUN-XG-02 [3]）。 | 全社共通の年次成分53.5%、クラスタ×年17.6%、企業残差28.9%。共通局面は層をまたいで存在する（クラスタ平均の相関GCN–HVC 0.53、GCN–EIC 0.58、HVC–EIC 0.81）が、総合建設内部の79.2%より小さく、2021〜2023年は層で位相がずれる。「局面支配」は同一層内では強く、層をまたぐと約半分に下がる。 |  |
+| V-XG-008 | H-GCN-G-011 | supports | True | FY2013〜FY2025 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：空調設備の受注残カバレッジ・受注成長と粗利率の関係（HVC-W2の記録、GCN-W2は未使用）で、受注量と利益率の切り離しを検定。 | 高砂FY2013〜FY2020でカバレッジと粗利率の相関r=0.45（n=7）と弱く、FY2021〜FY2025の+11ptはカバレッジ変化（0.90→1.05年）に不釣り合い。三機はカバレッジ0.72〜0.85年でほぼ一定のまま+6.4pt。受注量・残高は利益率を決めないという切り離しは空調設備でも成立。 |  |
+| V-XG-015 | H-GCN-G-006 | mixed | True | 2021〜2023 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：電力カルテル（公取委の行政処分、2023年）で、係争企業と受入れ企業の処分時期を比較（S-XG-003、新規取得）。 | 係争を選んだ中部電力・同ミライズも命令は2023年3月30日で、他の違反事業者と同日。係争は命令後の取消訴訟として進み、処分時期は分岐しなかった。「事後対応で遅れが決まる」は刑事確定を処分要件とする経路に固有（H-XG-05）。 | K-XG-007 |
+| V-XG-019 | H-GCN-G-007 | mixed | True | FY2004〜FY2025 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：研究開発費/売上高の帯（0.5〜1.5%）と「研究開発<不動産・開発投資」を電気通信工事・空調設備で点検。 | 電気通信工事は関電工0.18〜0.45%、エクシオ0.02〜0.16%（定義変更前）と帯の下限を下回る。空調設備の高砂は研究開発1,133〜2,971百万円で単体売上比0.5〜1.1%と帯内、設備投資が研究開発を上回る（FY2021〜FY2024）。帯は総合建設と空調設備に共通だが電気通信工事には当てはまらない。 |  |
 
-## 転用（0）
+## 転用（19）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
+| X-GCN-G-003 | H-TAKENAKA-G-01 | TAKENAKA | TAISEI | refuted | V-GCN-G-015 | 大成単独はlag1 r=−0.44、lag2 r=−0.46で逆符号。特命50%超のFY2017–19の後に利益率は横ばい〜低下。 |
+| X-GCN-G-005 | H-TAISEI-G-01 | TAISEI | SHIMIZU | partially_supported | V-GCN-G-009 | 清水FY2021の建築受注+40%の2期後（FY2023）に単体経常利益率−5.8pt（5社平均差引−3.7pt）で予測に合致する唯一の事例。ただし同期は資材高騰と重なり受注量の寄与は識別不能。 |
+| X-GCN-G-006 | H-TAISEI-G-01 | TAISEI | KAJIMA | refuted | V-GCN-G-009 | 鹿島の受注+21〜27%の4事例で3pt以上の低下なし（K-GCN-G-004）。 |
+| X-GCN-G-007 | H-TAISEI-G-01 | TAISEI | TAKENAKA | refuted | V-GCN-G-009 | 竹中2013年受注+24.5%の2〜3期後に利益率は上昇（+3.4/+6.6pt、平均差引でも−1.4pt程度）。2025年+77.8%の事例は未到来で今後の検証対象。 |
+| X-GCN-G-010 | H-SHIMIZU-G-01 | SHIMIZU | TAISEI | partially_supported | V-GCN-G-001 | 連結利益の方向が建設（建築＋土木）利益で決まる点は大成FY2022–25で成立。開発利益は単調増加で、清水の逆相関（売却時期の裁量）とは機構が異なる。±10%予測は2/4で不成立。 |
+| X-GCN-G-011 | H-KAJIMA-G-03 | KAJIMA | TAISEI | supported | V-GCN-G-007 | 大成は鹿島と同じく無罪主張・係争を選び、2026-10-23に同一の営業停止処分を受けた（C-GCN-G-018）。 |
+| X-GCN-G-014 | H-SHIMIZU-G-03 | SHIMIZU | TAISEI | testing | V-GCN-G-003 | 大成もFY2025に政策保有株式828億円売却と大規模な自己株式取得・消却を同時に行っており機構は類似。年度別の売却額系列がなく相関検定は未実施。 |
+| X-GCN-G-015 | H-TAISEI-G-03 | TAISEI | SHIMIZU | partially_supported | V-GCN-G-011 | 清水でも政策保有株式売却と還元・成長投資の同時進行は観察されるが、縮減目標（20%）は期限に未達（K-GCN-G-012）。目標達成の予測部分は同業で不成立。 |
+| X-GCN-G-019 | H-KAJIMA-G-04 | KAJIMA | TAISEI | supported | V-GCN-G-008 | 大成FY2025の研究開発費/売上1.04%、開発設備投資552億円が研究開発費218億円を上回る。 |
+| X-GCN-G-022 | H-TAISEI-G-02 | TAISEI | SHIMIZU | not_applicable | V-GCN-G-010 | 清水も内部昇進・支店長経験型で対照にならず、昇進経路と是正ラグの関係は同クラスタ内で検証できない。 |
+| X-GCN-G-023 | H-KAJIMA-G-01 | KAJIMA | TAISEI | supported | V-GCN-G-005 | 大成もFY2013→FY2016で+6.0pt（受注採算の改善）。ただし共通局面であり鹿島固有の機構の転用成功を意味しない。 |
+| X-XG-013 | H-GCN-G-009 | GCN | HVC | refuted | V-XG-005 | 受注残0.7〜1.6年でもFY2020→FY2023に粗利率は低下せず。 |
+| X-XG-014 | H-GCN-G-009 | GCN | EIC | refuted | V-XG-005 | 関電工+1.4pt、エクシオ−0.8pt（FY2022の一時低下はFY2021の高水準からの反落）。 |
+| X-XG-015 | H-GCN-G-004 | GCN | HVC | partially_supported | V-XG-006 | 共通成分はあるが2021〜2023年は逆位相。 |
+| X-XG-016 | H-GCN-G-004 | GCN | EIC | partially_supported | V-XG-006 | GCN–EICのクラスタ平均相関0.58。 |
+| X-XG-019 | H-GCN-G-011 | GCN | HVC | supported | V-XG-008 | 受注残の厚さは粗利率上昇を説明しない。 |
+| X-XG-030 | H-GCN-G-006 | GCN | PWR | not_applicable | V-XG-015 | 行政処分先行の経路では処分日が分岐しない。 |
+| X-XG-036 | H-GCN-G-007 | GCN | EIC | refuted | V-XG-019 | 0.5%未満。 |
+| X-XG-037 | H-GCN-G-007 | GCN | HVC | partially_supported | V-XG-019 | 高砂は帯内。不動産開発投資は無く比較対象は設備投資。 |
 
-## 反例（0）
+## 反例（5）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
+| K-GCN-G-003 | H-TAISEI-G-01 | TAISEI（FY2018–FY2022） | TAISEI | returned | TAISEI-general-validation | 大成自身の建築採算崩落（建築粗利率FY2022 3.6%、FY2023 ▲1.0%）の前3期に単体建築受注の+20%超の急増はなく（最大+9.9%）、受注量急増→2〜3期後の採算悪化という機構は大成の主要事例を説明しない。 |
+| K-GCN-G-004 | H-TAISEI-G-01 | KAJIMA（FY2015・FY2018・FY2022・FY2023） | TAISEI | returned | TAISEI-general-validation | 鹿島は単体建築受注が+21〜+27%増えた4事例のいずれでも2〜3期後に3pt以上の利益率低下が起きなかった（5社平均差引で+1.7〜−2.8pt）。 |
+| K-GCN-G-012 | H-TAISEI-G-03 | SHIMIZU（2026-03） | TAISEI | returned | TAISEI-general-validation | 同業の清水は政策保有株式を2026年3月末に連結純資産比20%以下とする目標に対し24.4%で未達（売却合意済みを除くと9.1%）。売却目標の期限内達成は同業でも保証されない。 |
+| K-XG-001 | H-GCN-G-009 | 空調設備（高砂・三機）・電気通信工事（関電工・エクシオ）FY2020→FY2023（RUN-XG-02） | SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA | returned | SHIMIZU-general-validation,KAJIMA-general-validation,TAISEI-general-validation,OBAYASHI-general-validation,TAKENAKA-general-validation | 手持ち工事残高が売上の0.7〜1.6年分ある空調設備工事会社でも、建築工事費+14.1%（FY2020→FY2023）の局面で粗利率は低下せず（三機+0.5pt、高砂単体+4.1pt）、関電工も営業利益率+1.4pt。固定価格の手持ち工事の厚さだけでは採算急落は生じず、元請という契約上の位置（コスト上昇の最終負担者）と専門工事層の価格決定力が条件として必要。H-GCN-G-009の機構（残高の厚さ→トラフの深さ）を検定する際は、層の位置と残高の価格改定条項を統制すること。 |
+| K-XG-007 | H-GCN-G-006 | 電力カルテル（中部電力・中部電力ミライズ、2023-03-30） | KAJIMA,TAISEI,OBAYASHI,SHIMIZU | returned | KAJIMA-general-validation,TAISEI-general-validation,OBAYASHI-general-validation,SHIMIZU-general-validation | 係争（取消訴訟）を選んだ中部電力・同ミライズも、命令は減免を受けなかった他社と同じ2023年3月30日に受けた。処分時期が事後対応で分岐するという機構は、処分が刑事確定を要件とする経路（建設業法の営業停止）に固有である。H-GCN-G-006の時間遅れの説明に、法的経路（刑事確定要件）を条件として加えること。 |

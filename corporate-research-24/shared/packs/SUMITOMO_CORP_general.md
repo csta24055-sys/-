@@ -4,23 +4,64 @@
 
 ```json
 {
- "status": "unverified",
- "legal_name": null,
- "legal_name_en": null,
- "corporate_number": null,
- "securities_code": null,
- "listed": null,
- "established": null,
- "headquarters": null,
- "boundaries": [],
- "consolidation_notes": null,
- "single_source_fields": null,
- "verification_issues": null,
- "source_ids": []
+ "status": "verified",
+ "legal_name": "住友商事株式会社",
+ "legal_name_en": "Sumitomo Corporation",
+ "corporate_number": "1010001008692",
+ "securities_code": "8053",
+ "listed": true,
+ "established": "1919-12-24（大阪北港株式会社として設立。1952年に住友商事へ改称）",
+ "headquarters": "東京都千代田区（2018年9月に中央区から本店移転）",
+ "boundaries": [
+  {
+   "period": "1919-1952",
+   "entity": "大阪北港→住友土地工務→日本建設産業→住友商事",
+   "relation": "predecessor",
+   "scope_note": "同一法人の商号変更。1950年に設計監理部門を日建設計として分離",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001"
+   ]
+  },
+  {
+   "period": "FY2014-FY2025",
+   "entity": "住友商事株式会社連結",
+   "relation": "self",
+   "scope_note": "IFRS連結。単体（提出会社）は別指標。SCSK・サミット等の子会社と持分法適用会社（JCOM、三井住友ファイナンス＆リース等）を含む／含まない範囲に注意",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001",
+    "S-SUMITOMO_CORP-G-002"
+   ]
+  },
+  {
+   "period": "2026-03",
+   "entity": "SCSK株式会社",
+   "relation": "subsidiary",
+   "scope_note": "公開買付けにより上場廃止、完全子会社化の方向",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結IFRS（FY2014以降確認）。1株指標は2026年7月1日の4分割前基準。法人番号は未取得（国税庁サイト未確認）のためnull。",
+ "single_source_fields": [
+  "corporate_number (SUMITOMO_CORP-equipment-W1B)"
+ ],
+ "verification_issues": [],
+ "source_ids": [
+  "S-SUMITOMO_CORP-G-001",
+  "S-SUMITOMO_CORP-G-002",
+  "S-SUMITOMO_CORP-E-001",
+  "S-SUMITOMO_CORP-E-003",
+  "S-CORE-009",
+  "S-SUMITOMO_CORP-E2-014",
+  "S-SUMITOMO_CORP-E2-001",
+  "S-SUMITOMO_CORP-G2-005",
+  "S-SUMITOMO_CORP-G2-004"
+ ]
 }
 ```
 
-## 資料（8）
+## 資料（24）
 
 | ID | 種別 | 発行者 | 発行日 | 対象期 | アクセス | 重複元 | 表題 | 所在 |
 |---|---|---|---|---|---|---|---|---|
@@ -32,8 +73,24 @@
 | S-SUMITOMO_CORP-G-005 | diet_record | 国立国会図書館 国会会議録検索システム | 2017-02-08 | 2017年2月（資源事業の損失への言及） | partial |  | 参議院 資源エネルギーに関する調査会 会議録（2017年2月8日） | https://kokkai.ndl.go.jp/txt/119314396X00120170208/12 |
 | S-SUMITOMO_CORP-G-006 | diet_record | 国立国会図書館 国会会議録検索システム | 2001-11-27 | 2001年11月 | partial |  | 衆議院 法務委員会 会議録（2001年11月27日）住友商事銅不正取引事件・代表訴訟への言及 | https://kokkai.ndl.go.jp/txt/115305206X01320011127/30 |
 | S-SUMITOMO_CORP-G-007 | recruitment | 住友商事 | None | 現行 | not_retrieved |  | 住友商事 採用情報ページ（取得試行） | https://www.sumitomocorp.com/ja/jp/careers |
+| S-SUMITOMO_CORP-G2-001 | securities_report | 関東財務局提出（EDINET） | 2016-06-24 | FY2015 (2015-04-01〜2016-03-31); 5年指標はFY2 | partial |  | 住友商事株式会社 有価証券報告書 第148期（2015年4月〜2016年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007V4T.pdf |
+| S-SUMITOMO_CORP-G2-002 | securities_report | 住友商事（EDINET提出データの出力版） | 2008-06-20 | FY2007 (2007-04-01〜2008-03-31); 5年指標はFY2 | partial |  | 住友商事株式会社 有価証券報告書 第140期（2007年4月〜2008年3月）（会社IRサイト掲載の提出データ出力版） | https://www.sumitomocorp.com/-/media/Files/hq/ir/report/yuho/2007/yuho140.pdf |
+| S-SUMITOMO_CORP-G2-003 | securities_report | 関東財務局提出（EDINET） | 2026-06-12 | FY2025 (2025-04-01〜2026-03-31) | partial | S-SUMITOMO_CORP-G-001 | 住友商事株式会社 有価証券報告書 第158期（2025年4月〜2026年3月）（W1B追加読了：人財・リスク・沿革） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YARD.pdf |
+| S-SUMITOMO_CORP-G2-004 | integrated_report | 住友商事 | 2025 | FY2024 (2024-04-01〜2025-03-31)、一部2025年4月 | partial |  | 住友商事 統合報告書2025（全体版PDF） | https://www.sumitomocorp.com/jp/-/media/Files/hq/ir/report/investors-guide/2025/ar2025jp_all.pdf |
+| S-SUMITOMO_CORP-G2-005 | government | 国税庁 | 2018-09-20 | 2026-12時点の公表情報（最終更新2018-09-20） | full |  | 国税庁 法人番号公表サイト 住友商事株式会社（変更履歴情報） | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010001008692 |
+| S-SUMITOMO_CORP-G2-006 | recruitment | 住友商事 | 2026-01 | 2027年度入社新卒採用（2026年1月現在） | full |  | 住友商事 新卒採用 募集要項（2027年度入社） | https://sumitomocorp-recruiting.com/recruit/new-graduate/description/ |
+| S-SUMITOMO_CORP-G2-007 | diet_record | 国立国会図書館 国会会議録検索システム | 2022-04-14 | 2022年4月（住友商事の気候変動方針改定への言及） | partial |  | 参議院 外交防衛委員会 会議録（2022年4月14日）マタバリ石炭火力・住友商事の方針改定への質疑 | https://kokkai.ndl.go.jp/txt/120813950X00920220414/92 |
+| S-SUMITOMO_CORP-G2-008 | diet_record | 国立国会図書館 国会会議録検索システム | 2025-05-27 | 2025年5月（2019年の就職活動中の事件への議員言及） | partial |  | 参議院 厚生労働委員会 会議録（2025年5月27日）就職活動中のハラスメントに関する質疑 | https://kokkai.ndl.go.jp/txt/121714260X01520250527/76 |
+| S-SUMITOMO_CORP-G2-009 | diet_record | 国立国会図書館 国会会議録検索システム | 2023-11-10 | 2023年11月 | partial |  | 衆議院 環境委員会 会議録（2023年11月10日）輸入木質バイオマス発電と商社の関与 | https://kokkai.ndl.go.jp/txt/121204006X00220231110/80 |
+| S-SUMITOMO_CORP-G2-010 | news | ロイター | 2024-05-02 | 2024年1〜3月期（FY2023 Q4） | full |  | ロイター「住商、マダガスカルのニッケル事業で減損 あらゆる選択肢検討」 | https://jp.reuters.com/markets/world-indices/5LHWO336TZL2BDCHSS4U5D7UNQ-2024-05-02/ |
+| S-SUMITOMO_CORP-G2-011 | news | Reuters | 2026-06-08 | 2026年5〜6月 | partial |  | Reuters "Sumitomo finances Ambatovy stake sale to exit project, sources say" | https://www.reuters.com/world/africa/sumitomo-finances-ambatovy-stake-sale-exit-project-sources-say-2026-06-08/ |
+| S-SUMITOMO_CORP-G2-012 | news | 日本経済新聞 | 2026-05-02 | 2026年5月 | partial |  | 日本経済新聞「住商、マダガスカルのニッケル事業撤退 今期損失700億円 英資源投資会社に売却」 | https://www.nikkei.com/article/DGKKZO96033700R00C26A5TB0000/ |
+| S-SUMITOMO_CORP-G2-013 | news | 日本経済新聞 | 2020-07-20 | 2020年4〜6月期 | partial |  | 日本経済新聞「住友商事、4～6月期 ニッケル鉱山減損550億円」 | https://www.nikkei.com/article/DGXMZO61732420Q0A720C2DTA000/ |
+| S-SUMITOMO_CORP-G2-014 | academic_paper | CiNii Research（国立情報学研究所） | 2014-11-22 | 2014年11月（FY2014赤字決算の時期） | metadata_only |  | CiNii Research 記録「4番手総合商社の苦衷 住友商事：資源大敗の研究」週刊東洋経済 2014-11-22 | https://cir.nii.ac.jp/crid/1522825130813276928 |
+| S-SUMITOMO_CORP-G2-015 | company_web | 住友商事 | 2016 | FY2001〜FY2015 | partial |  | 住友商事 2001年度〜2015年度：有価証券報告書（IRライブラリ索引） | https://www.sumitomocorp.com/ja/jp/ir/report/yuka/20012015 |
+| S-TRG-G-002 | statutory_filing | 住友商事株式会社（EDINET提出） | 2021-06-18 | FY2020（2017年3月期〜2021年3月期） | partial |  | 住友商事株式会社 有価証券報告書 第153期（2020年4月1日〜2021年3月31日） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJW1.pdf |
 
-## 査読記録の範囲と限界（7）
+## 査読記録の範囲と限界（23）
 
 | ID | 資料 | 範囲 | 限界 |
 |---|---|---|---|
@@ -44,8 +101,24 @@
 | R-SUMITOMO_CORP-G-005 | S-SUMITOMO_CORP-G-005 | excerpt | 議員による報道引用であり、損失の内訳・事業名は未確認。独立検証は未了。 |
 | R-SUMITOMO_CORP-G-006 | S-SUMITOMO_CORP-G-006 | excerpt | 発言の一部のみ。裁判記録自体は未取得。 |
 | R-SUMITOMO_CORP-G-007 | S-SUMITOMO_CORP-G-007 | metadata | 採用区分・初期配属・研修の公式記述は取得できず。有報の人的資本記述で代替。 |
+| R-TRG-G-002 | S-TRG-G-002 | partial | 減損の案件別内訳は未読。 |
+| R-SUMITOMO_CORP-G2-001 | S-SUMITOMO_CORP-G2-001 | partial | 関係会社の状況の一覧表、リスク本文、役員全員の略歴、財務諸表注記は未読。表はpdftotext -layoutの抽出で、数値は目視で原表と照合したが全桁の機械照合は未実施。 |
+| R-SUMITOMO_CORP-G2-002 | S-SUMITOMO_CORP-G2-002 | partial | 会計基準が米国会計基準でIFRS（FY2015以降）と非連続。沿革・役員・関係会社の本文は未読。EDINET上の原本DOCIDは未特定で、会社IRサイトのEDINET提出データ出力版を引用。 |
+| R-SUMITOMO_CORP-G2-003 | S-SUMITOMO_CORP-G2-003 | partial | キャッシュ・フロー・アロケーション図（p.21付近）は画像で数値未取得。288頁中の大半は既存レビューまたは未読。 |
+| R-SUMITOMO_CORP-G2-004 | S-SUMITOMO_CORP-G2-004 | partial | 対象期間はFY2024（2025年3月期）で、有報FY2025より1年古い。他の章（社長メッセージ、ガバナンス座談会等）は未読。離職率の開示は確認できず。 |
+| R-SUMITOMO_CORP-G2-005 | S-SUMITOMO_CORP-G2-005 | full | 登記簿（履歴事項全部証明書）そのものではない。 |
+| R-SUMITOMO_CORP-G2-006 | S-SUMITOMO_CORP-G2-006 | full | 旧URL(/ja/jp/careers)は404のため別ドメインの採用サイトを使用。過去の採用実績ページは未取得。 |
+| R-SUMITOMO_CORP-G2-007 | S-SUMITOMO_CORP-G2-007 | excerpt | 政府答弁の一部。企業の判断理由は政府が説明する立場にないとされ、動機は未確認。API検索結果の当該発言のみ。 |
+| R-SUMITOMO_CORP-G2-008 | S-SUMITOMO_CORP-G2-008 | excerpt | 議員の発言であり、事実認定（裁判・行政記録）は未確認。個人の氏名は記録しない。 |
+| R-SUMITOMO_CORP-G2-009 | S-SUMITOMO_CORP-G2-009 | excerpt | 議員の発言であり、資本関係は有報（関係会社の状況）との照合が必要。 |
+| R-SUMITOMO_CORP-G2-010 | S-SUMITOMO_CORP-G2-010 | full | 記事の文言のみ。エリオットの出資は匿名の関係者談で未確認。 |
+| R-SUMITOMO_CORP-G2-011 | S-SUMITOMO_CORP-G2-011 | partial | 記事の途中までの取得。金額は記事中の記述（匿名の関係者を含む）で、有報・適時開示との照合は未了。 |
+| R-SUMITOMO_CORP-G2-012 | S-SUMITOMO_CORP-G2-012 | excerpt | 会員限定記事で本文は未読。 |
+| R-SUMITOMO_CORP-G2-013 | S-SUMITOMO_CORP-G2-013 | excerpt | 記事の範囲のみ。19年3月期の「約150億円」は有報の104億円と差があり、定義差の可能性。 |
+| R-SUMITOMO_CORP-G2-014 | S-SUMITOMO_CORP-G2-014 | metadata | 記事本文は未読。題名が示す内容の裏付けにはならない。 |
+| R-SUMITOMO_CORP-G2-015 | S-SUMITOMO_CORP-G2-015 | partial | 索引のみ。 |
 
-## 主張（50）
+## 主張（83）
 
 | ID | 種別 | 期間 | タグ | 主張 | 証拠 | 限界 |
 |---|---|---|---|---|---|---|
@@ -99,8 +172,41 @@
 | C-SUMITOMO_CORP-G-048 | inference | FY2014-FY2025 | history,finance,business | 【推論】FY2014赤字（△732億円）、FY2017のインドネシア銀行減損（151億円）、FY2018のマダガスカルニッケル減損（104億円）、2025年度のアンバトビー譲渡契約は、大型・海外・資源/金融系出資の評価時点の遅れが損益に現れる傾向を示唆する。 | S-SUMITOMO_CORP-G-001@p.13, p.2(support); S-SUMITOMO_CORP-G-002@業績説明(support) | 各案件の個別原因は未確認で、単一原因とは断定できない。 |
 | C-SUMITOMO_CORP-G-049 | inference | 2014-2024 | governance,history | 【推論】2014年以降、国内ブロック制廃止（2014）、グループ制から担当役員制（2015）、SBU再編（2024）と、組織階層を簡素化し戦略単位へ権限を寄せる方向の再編が続いている。 | S-SUMITOMO_CORP-G-001@【沿革】p.4(support) | 組織図・権限規程は未取得。 |
 | C-SUMITOMO_CORP-G-050 | interpretation | FY2025 | finance | 2025年度は自己資本比率が低下した一方で営業CFは過去5期で最大の8,135億円であり、財務健全性の低下を営業CFが補う構図が同時に観察される。 | S-SUMITOMO_CORP-G-001@p.2(support) | 営業CFと配当・投資の対応は未分解。 |
+| C-TRG-G-008 | fact | FY2018-FY2025 |  | 提出会社従業員のうち他社への出向者は2019年3月期1,836人（従業員5,126人）、2021年3月期1,754人（5,240人）、2026年3月期1,639人（4,938人）で、出向比率は35.8%→33.5%→33.2%と緩やかに低下した。 | S-SUMITOMO_CORP-G-002@【従業員の状況】(2)提出会社 注1 p.12(support); S-TRG-G-002@【従業員の状況】(2)提出会社 注1 p.12(support); S-SUMITOMO_CORP-G-001@【従業員の状況】(2)提出会社 注1 p.177(support) | 2024年SBU再編直前（2024年3月期）の値は未取得。 |
+| C-TRG-G-014 | fact | FY2018-FY2022 |  | 持分比率は2019年3月期35.0%から2020年3月期31.3%（親会社帰属包括損益△694億円）に低下し、2021年3月期も31.3%（当期損失△1,531億円）、2022年3月期33.4%、2023年3月期37.4%へ回復した。この間の投資CFは△2,034億円、△1,201億円、＋490億円、△915億円であった。 | S-TRG-G-002@p.1-2 主要な経営指標等の推移(support); S-SUMITOMO_CORP-G-001@p.2 主要な経営指標等の推移(support) | 損失の案件別内訳は未読。 |
+| C-TRG-G-015 | fact | FY2025 |  | 2026年3月期の持分比率低下（40.0%→33.9%）について、会社は資産合計の増加＋2兆72億円の要因に営業資産の増加（貴金属リース取引に係る時価評価等）・円安・現金の増加を、株主資本の減少△199億円の要因にSCSK株式の追加取得による減少と配当・自己株式取得を挙げ、ネットDERは0.57→0.68倍となった。SCSK株式の追加取得は財務CFに区分され、投資CFは△1,559億円にとどまった。米国航空機リース会社の買収は2026年4月に完了した。 | S-SUMITOMO_CORP-G-001@p.87 (7)資産及び負債・資本, (8)キャッシュ・フロー; p.13 ②事業ポートフォリオ変革(support) | 各要因の金額内訳は開示されていない。 |
+| C-SUMITOMO_CORP-G2-001 | fact | FY2014 | history,finance,business | FY2015（2016年3月期）有報は、2014年度に大型減損損失が発生したと明記し、前期（FY2014）には資源・化学品事業部門で米国タイトオイル開発・ブラジル鉄鉱石・米国シェールガス・豪州石炭等に計2,278億円、海外現地法人・海外支店で米国タイトオイル・米国タイヤ等に計750億円の減損損失及び引当金を計上したと記載している。 | S-SUMITOMO_CORP-G2-001@経営方針（BBBO2017）／資源・化学品事業部門・海外現地法人・海外支店の業績説明(support) | 前期比較の記述であり、FY2014有報本体（第147期）は未取得。2セグメント分の合計であり、全社の減損総額ではない。 |
+| C-SUMITOMO_CORP-G2-002 | fact | FY2015 | history,finance,business | FY2015は減損損失計1,951億円（連結純利益への影響額ベース）を計上し、連結純利益は目標2,300億円に対し745億円となった。主な内訳はマダガスカルニッケル△770億円、南アフリカ鉄鉱石△183億円、Edgen Group△181億円、ブラジル鉄鉱石△146億円、チリ銅・モリブデン△140億円、豪州石炭△121億円、豪州穀物△114億円。 | S-SUMITOMO_CORP-G2-001@経営方針・中期経営計画「BBBO2017」・2015年度減損の主な事業の表(support) | 金額は連結純利益への影響額と記載されている。減損の個別の測定前提は注記を未読。 |
+| C-SUMITOMO_CORP-G2-003 | fact | 2015-2026 | history,finance,business,external | マダガスカルニッケル（アンバトビー）事業の減損は、FY2015（有報記載の純利益影響△770億円）、FY2018（有報記載約104億円、凍結スナップショットC-012）、FY2023 Q4（ロイター報道約890億円）と複数回に及び、2026年5月に全持分売却が発表された。スナップショットが挙げる2018年度の約104億円のみでは累積の規模を表さない。 | S-SUMITOMO_CORP-G2-001@2015年度減損の主な事業の表(support); S-SUMITOMO_CORP-G2-010@記事全文(support); S-SUMITOMO_CORP-G2-012@リード(support) | 各年の金額は集計基準（税引後影響額か減損損失額か）が異なる可能性がある。 |
+| C-SUMITOMO_CORP-G2-004 | fact | FY2015-FY2018 | finance,external | 日本経済新聞（2020-07-20）は、アンバトビーで16年3月期に770億円、19年3月期にも約150億円の損失を計上したと報じており、19年3月期の金額は有報記載（約104億円、スナップショットC-012）と一致しない。 | S-SUMITOMO_CORP-G2-013@記事本文(contradict); S-SUMITOMO_CORP-G2-001@2015年度減損の主な事業の表(support) | 差が減損損失と持分法損益等の定義差によるのか未確認。FY2018有報側の再確認が必要。 |
+| C-SUMITOMO_CORP-G2-005 | fact | FY2023 | history,finance,external | 2024年5月2日、社長は記者会見でアンバトビーについて「実質全損」と述べ、2024年1〜3月期に約890億円の減損損失を計上し、ミャンマー通信事業の引当やグローバル青果事業の減損等を含む一過性損失は計約1,500億円に達した（ロイター）。 | S-SUMITOMO_CORP-G2-010@記事本文(support) | 会見発言の報道による引用で、適時開示本文は未取得。 |
+| C-SUMITOMO_CORP-G2-006 | fact | 2026 | finance,external | 住友商事はアンバトビーの全持分（約54%）を2026年9月末までに売却し、報道によれば2027年3月期に約700億円（ロイターは4.18億ドル）の損失を計上する。ロイターによれば売却に際し買い手へ金融支援を行い、累計投資額は約30億ドル、累計損失は約25億ドルとされる。 | S-SUMITOMO_CORP-G2-012@リード(support); S-SUMITOMO_CORP-G2-011@冒頭要約(support) | 日経とロイターは損失の定義・換算が異なる。ロイターの融資記述は匿名情報源。 |
+| C-SUMITOMO_CORP-G2-007 | fact | FY2007-FY2015 | finance,history | FY2007（2008年3月期、米国会計基準）の連結純利益は2,389億円、FY2015（IFRS）は745億円、FY2014は△731.7億円で、FY2011〜FY2013（IFRS）は2,231〜2,507億円であり、純利益水準は期間を通じて大きく変動している。 | S-SUMITOMO_CORP-G2-002@主要な経営指標等の推移 p.1(support); S-SUMITOMO_CORP-G2-001@主要な経営指標等の推移 p.2(support) | FY2007は米国会計基準、FY2011以降はIFRSで連続しない。 |
+| C-SUMITOMO_CORP-G2-008 | fact | FY2015 | finance | FY2015は営業CF5,997億円、投資CF△854億円、財務CF△5,072億円で、親会社所有者帰属持分比率は28.8%（FY2014は27.5%）であった。 | S-SUMITOMO_CORP-G2-001@主要な経営指標等の推移 p.2(support) |  |
+| C-SUMITOMO_CORP-G2-009 | fact | FY2007-FY2025 | employment,mid,senior | 提出会社の従業員数は、FY2007 4,795人（平均42才、平均年間給与14,029,374円、他社出向1,562人）、FY2015 5,204人（42.9才、12,556,251円、出向1,814人）、FY2025 4,938人（43.3歳、18,402,971円、出向1,639人）で、出向者の比率は約33%（FY2007）、約35%（FY2015）、約33%（FY2025）と概ね3分の1で推移している。 | S-SUMITOMO_CORP-G2-002@従業員の状況 p.10(support); S-SUMITOMO_CORP-G2-001@従業員の状況 p.12(support) | FY2025の数値は既存資料S-SUMITOMO_CORP-G-001を参照（W1Bでは再計算せず）。出向者比率は筆者による計算。 |
+| C-SUMITOMO_CORP-G2-010 | fact | FY2007-FY2025 | employment,mid,senior | 単体の平均年間給与は、FY2007の14.03百万円からFY2015の12.56百万円へ低下した後、FY2018の13.90百万円（既存資料）、FY2025の18.40百万円（既存資料）へ上昇しており、スナップショットが示す約32%増（FY2018→FY2025）は2015年前後の低水準からの回復局面を含む。 | S-SUMITOMO_CORP-G2-002@従業員の状況 p.10(support); S-SUMITOMO_CORP-G2-001@従業員の状況 p.12(support) | 給与は賞与・時間外手当を含み、年齢・人員構成の影響を受ける。FY2015の低下は赤字（減損）の影響を含む可能性があるが因果は未検証。 |
+| C-SUMITOMO_CORP-G2-011 | fact | FY2015 | leaders,governance | FY2015有報の役員は男性18名・女性1名（女性比率5%）で、FY2025（役員15名中女性3名、20%）と比べ、女性比率は上昇している。FY2015の社外取締役の構成は抜粋範囲では未確認。 | S-SUMITOMO_CORP-G2-001@【役員の状況】冒頭 (男性18名 女性1名)(support) | FY2025側は既存資料を参照。FY2015の社外取締役人数は未取得。 |
+| C-SUMITOMO_CORP-G2-012 | fact | FY2015 | leaders,governance | FY2015有報の役員欄は、代表取締役社長が1974年入社、取締役会長が1971年入社、輸送機・建機担当の副社長が1976年入社であり、通商産業省出身で2010年に当社執行役員に就いた者が資源・化学品事業部門長（取締役専務執行役員）を務める。 | S-SUMITOMO_CORP-G2-001@【役員の状況】(support) | 本人の氏名は記載しない（役員だが略歴情報のみ記録）。抜粋範囲は役員冒頭の5名のみ。 |
+| C-SUMITOMO_CORP-G2-013 | fact | FY2015-FY2025 | governance,business,finance | FY2015有報の事業等のリスクは(1)期間損益変動、(2)中期経営計画未達、(3)事業環境変化、(4)競争関係、(5)取引先の信用、(6)投資等、(7)鉱物資源・石油・ガス開発・生産、(8)金利・為替・商品市況、(9)不動産等固定資産の価値下落など、事項列挙型であった。FY2025有報は、リスクマネジメントの基本方針・体制から始まり、事業投資に係るリスク管理（新規投資時の投資案件選定指針（2021年策定）、100日プラン、撤退候補の洗い出し、AIプラットフォーム）を詳述する構成へ変わっている。 | S-SUMITOMO_CORP-G2-001@【事業等のリスク】項目見出し(support); S-SUMITOMO_CORP-G2-003@【事業等のリスク】(2)事業投資に係るリスク p.73(support) | FY2015のリスク本文、FY2025のリスク全項目は未読。構成変化の因果（減損の経験）は有報自体には明記を確認していない。 |
+| C-SUMITOMO_CORP-G2-014 | fact | 2021 | governance,history | FY2025有報は、2021年に過去の大型投資案件の計画未達・損失の要因を網羅的に分析して投資案件選定指針を設定したと記載している。 | S-SUMITOMO_CORP-G2-003@【事業等のリスク】(2)事業投資に係るリスク (a)新規投資実行時 p.73(support) | 指針の内容・適用結果は未確認。 |
+| C-SUMITOMO_CORP-G2-015 | fact | FY2007,FY2015 | finance,business | FY2015有報の設備投資等の概要は「米国オフィスビルの一部を売却」のみで、FY2007有報は「重要な設備投資及び重要な設備の除却、売却等はありません」であり、設備投資の記述は両期とも軽微である。 | S-SUMITOMO_CORP-G2-001@【設備投資等の概要】(support); S-SUMITOMO_CORP-G2-002@設備投資等の概要 p.40(support) | 投資事業（持分法・事業投資）の規模は設備投資等の概要には現れない。 |
+| C-SUMITOMO_CORP-G2-016 | fact | 2001-2018 | history | 住友商事の本店は、FY2015有報では東京都中央区晴海1丁目8番11号であり、FY2025有報の沿革は2018年9月に東京都千代田区（現在地）へ本店を移転したと記載し、法人番号公表サイトも2018年9月18日の所在地変更（晴海→大手町二丁目3番2号）を記録している。 | S-SUMITOMO_CORP-G2-001@表紙(support); S-SUMITOMO_CORP-G2-003@【沿革】p.4／表紙(support); S-SUMITOMO_CORP-G2-005@変更履歴情報(support) |  |
+| C-SUMITOMO_CORP-G2-017 | fact | 2026 | supplement | 住友商事株式会社の法人番号は1010001008692、2015年10月5日指定で、本店所在地は東京都千代田区大手町二丁目3番2号である。 | S-SUMITOMO_CORP-G2-005@法人番号・変更履歴(support) | 登記簿本体は未取得。 |
+| C-SUMITOMO_CORP-G2-018 | fact | FY2003-FY2007 | employment,business,history | FY2007有報（米国会計基準）では連結従業員は68,633人（臨時19,300人）で、FY2003の33,799人から約2倍に増え、増加の主な理由としてバナナ事業関連の事業拡大が注記されている。 | S-SUMITOMO_CORP-G2-002@主要な経営指標等の推移 p.1／従業員の状況 p.10(support) | 従業員数の増加はFY2004以降の連結範囲拡大も含み、増加要因の全体は未分解。 |
+| C-SUMITOMO_CORP-G2-019 | fact | FY2022-FY2024 | young,employment,culture | 統合報告書2025によれば、新卒採用者数は2022〜2024年度で101名（男72・女29）、100名（63・37）、98名（62・36）、キャリア採用者数は75名、88名、64名で、新入社員に占めるWILL選考経由は約30%、WILL選考導入前比でエントリー者数は19%増とされる。 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー／人的資本（WILL選考）(support) | 対象は単体。離職者数・離職率は確認できず。 |
+| C-SUMITOMO_CORP-G2-020 | fact | 2027年度入社 | young,employment | 採用サイトの募集要項（2026年1月現在）は、2027年度入社の新卒採用を「プロフェッショナル職」、採用予定数「100名程度」、初任給学卒335,000円・院了375,000円とし、変更の範囲は会社の定める全ての所属・業務としている。 | S-SUMITOMO_CORP-G2-006@募集要項(support) | 公式の採用ページのみで第三者検証は未実施。 |
+| C-SUMITOMO_CORP-G2-021 | fact | FY2024-FY2026 | young,culture,employment | 住友商事は新卒採用で、内定時に初期配属先を確約するWILL選考（2025年4月入社から）と、確約しないOPEN選考を併設している。 | S-SUMITOMO_CORP-G2-004@人的資本（WILL選考比率）(support); S-SUMITOMO_CORP-G2-006@募集要項（採用サイト）(context) | WILL選考の実際の配属・定着の結果は未確認。 |
+| C-SUMITOMO_CORP-G2-022 | fact | FY2024 | employment,mid,senior,culture | 統合報告書2025（FY2024）の人員データは、単体従業員5,086人、平均年齢43.2歳、平均勤続18年4カ月、女性管理職数306名（比率10.4%）、男女間賃金差異61.4%、男性育児休業取得率78.6%である。 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー(support) | FY2025有報（女性管理職比率11.3%等）とは年度が異なる。 |
+| C-SUMITOMO_CORP-G2-023 | fact | FY2024-FY2025 | employment,mid,senior,culture | FY2025有報によれば、全管理職に占めるキャリア採用比率は2024年度13.7%、2025年度14.6%、女性管理職比率は10.4%から11.3%（単体）、女性部長級比率は2.6%で横ばい（目標10%以上）である。 | S-SUMITOMO_CORP-G2-003@人的資本 モニタリング指標 p.59-60(support) | FY2025有報の他の個所の「11.2%」（既存主張）との差は算定時点または定義の違いの可能性があり未確認。 |
+| C-SUMITOMO_CORP-G2-024 | fact | FY2025 | employment,young,mid | FY2025有報は人財獲得を明示的なリスクとして挙げ、デジタル・AIやGXの進展に伴う高度専門人財の獲得競争の中で採用・育成が想定通り進まない場合の戦略停滞を記載している。 | S-SUMITOMO_CORP-G2-003@人的資本 リスク・機会 p.57付近(support) | リスクの顕在化度合いは未検証。 |
+| C-SUMITOMO_CORP-G2-025 | fact | FY2024-FY2025 | business,governance | 連結子会社数は2025年3月末で315社（日本92社・海外223社）、持分法適用会社192社（合計507社）で、FY2025有報の事業等のリスクは連結子会社327社・持分法適用会社192社（期末）と記載している。 | S-SUMITOMO_CORP-G2-004@p.79 企業情報(support); S-SUMITOMO_CORP-G2-003@【事業等のリスク】(2)事業投資に係るリスク p.73(support) | 年度が異なる（FY2024末とFY2025末）。連結範囲の増減要因は未分解。 |
+| C-SUMITOMO_CORP-G2-026 | fact | 2022 | external,business,governance | 国会会議録（2022-04-14）で外務省担当者は、住友商事が2022年2月28日に気候変動方針を改定し、バングラデシュ・マタバリ石炭火力のフェーズ2に実質参画しない旨を明らかにしたことを承知していると答弁した。 | S-SUMITOMO_CORP-G2-007@発言092(support) | 企業側の一次資料（方針改定の開示）は未取得。 |
+| C-SUMITOMO_CORP-G2-027 | fact | 2023 | external,business | 国会会議録（2023-11-10）で議員は、酒田バイオマス及びサミット半田パワーを住友商事の100%出資の発電所として例示し、輸入木質バイオマス発電で商社の関与を問うた。 | S-SUMITOMO_CORP-G2-009@発言080(context) | 議員の発言のみ。出資関係の事実確認は有報の関係会社の状況が必要。 |
+| C-SUMITOMO_CORP-G2-028 | fact | 2019,2025 | external,young,culture | 国会会議録（2025-05-27）で議員は、2019年に住友商事等で就職活動中の学生に対する事件が起きたと発言した。 | S-SUMITOMO_CORP-G2-008@発言076(context) | 事実認定は裁判・行政記録で確認していない。会社の対応は未確認。 |
+| C-SUMITOMO_CORP-G2-029 | fact | 2014 | external,history | CiNii Researchに「4番手総合商社の苦衷 住友商事：資源大敗の研究」（週刊東洋経済、2014-11-22）の記録があり、FY2014赤字（2015年3月期）の時期に外部の経済誌が資源投資の失敗を特集していたことを示す。 | S-SUMITOMO_CORP-G2-014@書誌メタデータ(context) | 題名のみで内容は未読。 |
+| C-SUMITOMO_CORP-G2-030 | inference | FY2014-FY2026 | history,finance,business | 【推論】FY2014赤字とFY2015の大型減損、FY2023 Q4の「実質全損」、2026年の売却決定は、資源上流の大型出資で損失の確定が複数年にわたり繰り返された点で共通しており、FY2015有報が示す減損の主な事業にアンバトビーが含まれることから、同事業の損失計上は10年以上続いた。 | S-SUMITOMO_CORP-G2-001@2015年度減損の主な事業の表(support); S-SUMITOMO_CORP-G2-010@記事(support); S-SUMITOMO_CORP-G2-012@リード(support) | 資源以外の損失要因（ミャンマー通信、米国タイヤ、鋼管等）を含む一般化は別途の検証が必要。 |
 
-## 数値（70）
+## 数値（124）
 
 | ID | 指標 | 期間 | 値 | 単位 | 範囲 | 資料@所在 | 基準 |
 |---|---|---|---|---|---|---|---|
@@ -174,8 +280,62 @@
 | M-SUMITOMO_CORP-G-064 | treasury_stock_buyback_cap | 2026-05-01決議 | 800 | 億円 | 連結 | S-SUMITOMO_CORP-G-001@p.22 | 上限額 |
 | M-SUMITOMO_CORP-G-065 | top_shareholder_ratio_master_trust | 2026-03-31 | 15.83 | % | 大株主 | S-SUMITOMO_CORP-G-001@【大株主の状況】 | 自己株式除く発行済株式総数に対する割合 |
 | M-SUMITOMO_CORP-G-066 | total_shareholder_return_5y_index | FY2025 | 406.5 | % | 提出会社 | S-SUMITOMO_CORP-G-001@p.3 | 会社開示、比較指標TOPIX 202.2% |
+| M-TRG-G-008 | employees_seconded_out_parent | FY2018 (2019-03-31) | 1836 | 人 | 提出会社 | S-SUMITOMO_CORP-G-002@p.12 従業員の状況(2)注1 | 有報記載値 |
+| M-TRG-G-009 | employees_seconded_out_parent | FY2020 (2021-03-31) | 1754 | 人 | 提出会社 | S-TRG-G-002@p.12 従業員の状況(2)注1 | 有報記載値 |
+| M-TRG-G-010 | employees_seconded_out_parent | FY2025 (2026-03-31) | 1639 | 人 | 提出会社 | S-SUMITOMO_CORP-G-001@p.177 従業員の状況(2)注1 | 有報記載値 |
+| M-TRG-G-016 | net_income_attributable | FY2020 (2020-04-01〜2021-03-31) | -153067 | 百万円 | 連結IFRS | S-TRG-G-002@p.1-2 主要な経営指標等の推移 | 有報記載値 |
+| M-SUMITOMO_CORP-G2-001 | revenue | FY2015 (2015-04-01〜2016-03-31) | 4010808 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-002 | net_income_attributable_to_owners | FY2015 (2015-04-01〜2016-03-31) | 74546 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-003 | net_income_attributable_to_owners | FY2014 (2014-04-01〜2015-03-31) | -73170 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-004 | total_assets | FY2015 (2015-04-01〜2016-03-31) | 7817818 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-005 | equity_ratio_attributable_to_owners | FY2015 (2015-04-01〜2016-03-31) | 28.8 | % | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-006 | operating_cash_flow | FY2015 (2015-04-01〜2016-03-31) | 599708 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-007 | investing_cash_flow | FY2015 (2015-04-01〜2016-03-31) | -85448 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-008 | financing_cash_flow | FY2015 (2015-04-01〜2016-03-31) | -507157 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-009 | operating_cash_flow | FY2014 (2014-04-01〜2015-03-31) | 243695 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-010 | investing_cash_flow | FY2014 (2014-04-01〜2015-03-31) | -399586 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | IFRS・原値 |
+| M-SUMITOMO_CORP-G2-011 | employees_consolidated | FY2015 (2015-04-01〜2016-03-31) | 66860 | 人 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等／p.12 | 就業人員。臨時雇用者20,313人は外数 |
+| M-SUMITOMO_CORP-G2-012 | employees_consolidated | FY2014 (2014-04-01〜2015-03-31) | 75448 | 人 | 連結 | S-SUMITOMO_CORP-G2-001@p.2 連結経営指標等 | 就業人員。臨時雇用者21,347人は外数 |
+| M-SUMITOMO_CORP-G2-013 | impairment_loss_net_income_impact | FY2015 (2015-04-01〜2016-03-31) | 195100 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@経営方針 2015年度減損の主な事業の表 | 連結純利益への影響額合計（1,951億円）。表の値を百万円換算 |
+| M-SUMITOMO_CORP-G2-014 | impairment_madagascar_nickel_net_income_impact | FY2015 (2015-04-01〜2016-03-31) | 77000 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-001@経営方針 2015年度減損の主な事業の表 | 連結純利益への影響額（△770億円）。表の値を百万円換算 |
+| M-SUMITOMO_CORP-G2-015 | employees_standalone | FY2015 (2015-04-01〜2016-03-31) | 5204 | 人 | 単体 | S-SUMITOMO_CORP-G2-001@p.12 提出会社の状況 | 就業人員 |
+| M-SUMITOMO_CORP-G2-016 | average_age_standalone | FY2015 (2015-04-01〜2016-03-31) | 42.9 | 歳 | 単体 | S-SUMITOMO_CORP-G2-001@p.12 提出会社の状況 | 有報記載は「42.9才」 |
+| M-SUMITOMO_CORP-G2-017 | average_annual_salary_standalone | FY2015 (2015-04-01〜2016-03-31) | 12556251 | 円 | 単体 | S-SUMITOMO_CORP-G2-001@p.12 提出会社の状況 | 賞与・時間外手当含む |
+| M-SUMITOMO_CORP-G2-018 | seconded_out_employees_standalone | FY2015 (2015-04-01〜2016-03-31) | 1814 | 人 | 単体 | S-SUMITOMO_CORP-G2-001@p.12 提出会社の状況 注1 | 他社への出向者 |
+| M-SUMITOMO_CORP-G2-019 | net_income | FY2007 (2007-04-01〜2008-03-31) | 238928 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-002@p.1 連結経営指標等 | 米国会計基準・当期純利益。IFRS期間と非連続 |
+| M-SUMITOMO_CORP-G2-020 | revenue | FY2007 (2007-04-01〜2008-03-31) | 3670896 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-002@p.1 連結経営指標等 | 米国会計基準 |
+| M-SUMITOMO_CORP-G2-021 | total_assets | FY2007 (2007-04-01〜2008-03-31) | 7571399 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-002@p.1 連結経営指標等 | 米国会計基準 |
+| M-SUMITOMO_CORP-G2-022 | operating_cash_flow | FY2007 (2007-04-01〜2008-03-31) | 320651 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-002@p.1 連結経営指標等 | 米国会計基準 |
+| M-SUMITOMO_CORP-G2-023 | employees_consolidated | FY2007 (2007-04-01〜2008-03-31) | 68633 | 人 | 連結 | S-SUMITOMO_CORP-G2-002@p.1／p.10 従業員の状況 | 就業人員。臨時19,300人は外数 |
+| M-SUMITOMO_CORP-G2-024 | employees_consolidated | FY2003 (2003-04-01〜2004-03-31) | 33799 | 人 | 連結 | S-SUMITOMO_CORP-G2-002@p.1 連結経営指標等 | 就業人員。米国会計基準期 |
+| M-SUMITOMO_CORP-G2-025 | employees_standalone | FY2007 (2007-04-01〜2008-03-31) | 4795 | 人 | 単体 | S-SUMITOMO_CORP-G2-002@p.10 提出会社の状況 | 就業人員 |
+| M-SUMITOMO_CORP-G2-026 | average_age_standalone | FY2007 (2007-04-01〜2008-03-31) | 42 | 歳 | 単体 | S-SUMITOMO_CORP-G2-002@p.10 提出会社の状況 | 有報記載は「42才」（小数点以下なし） |
+| M-SUMITOMO_CORP-G2-027 | average_annual_salary_standalone | FY2007 (2007-04-01〜2008-03-31) | 14029374 | 円 | 単体 | S-SUMITOMO_CORP-G2-002@p.10 提出会社の状況 | 賞与・時間外手当含む |
+| M-SUMITOMO_CORP-G2-028 | seconded_out_employees_standalone | FY2007 (2007-04-01〜2008-03-31) | 1562 | 人 | 単体 | S-SUMITOMO_CORP-G2-002@p.10 提出会社の状況 注1 | 他社への出向者 |
+| M-SUMITOMO_CORP-G2-029 | new_graduate_hires_standalone | FY2022 (2022-04-01〜2023-03-31) | 101 | 人 | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | 男72・女29 |
+| M-SUMITOMO_CORP-G2-030 | new_graduate_hires_standalone | FY2023 (2023-04-01〜2024-03-31) | 100 | 人 | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | 男63・女37 |
+| M-SUMITOMO_CORP-G2-031 | new_graduate_hires_standalone | FY2024 (2024-04-01〜2025-03-31) | 98 | 人 | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | 男62・女36 |
+| M-SUMITOMO_CORP-G2-032 | mid_career_hires_standalone | FY2022 (2022-04-01〜2023-03-31) | 75 | 人 | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | キャリア採用者数 |
+| M-SUMITOMO_CORP-G2-033 | mid_career_hires_standalone | FY2023 (2023-04-01〜2024-03-31) | 88 | 人 | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | キャリア採用者数 |
+| M-SUMITOMO_CORP-G2-034 | mid_career_hires_standalone | FY2024 (2024-04-01〜2025-03-31) | 64 | 人 | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | キャリア採用者数 |
+| M-SUMITOMO_CORP-G2-035 | employees_standalone | FY2024 (2024-04-01〜2025-03-31) | 5086 | 人 | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | 海外支店等が現地で雇用する従業員を含む（注*1） |
+| M-SUMITOMO_CORP-G2-036 | female_manager_ratio_standalone | FY2024 (2024-04-01〜2025-03-31) | 10.4 | % | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | 翌年度4月1日時点（注*3） |
+| M-SUMITOMO_CORP-G2-037 | gender_pay_gap_all_workers | FY2024 (2024-04-01〜2025-03-31) | 61.4 | % | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | 男性賃金に対する女性賃金の割合 |
+| M-SUMITOMO_CORP-G2-038 | male_childcare_leave_rate | FY2024 (2024-04-01〜2025-03-31) | 78.6 | % | 単体 | S-SUMITOMO_CORP-G2-004@p.78 非財務指標サマリー | 注*5の算定方法 |
+| M-SUMITOMO_CORP-G2-039 | will_selection_share_of_new_hires | FY2024入社相当（統合報告書2025記載） | 30 | % | 単体 | S-SUMITOMO_CORP-G2-004@人的資本（WILL選考） | 「約30%」の記述。分母は新入社員 |
+| M-SUMITOMO_CORP-G2-040 | consolidated_subsidiaries_count | FY2024末 (2025-03-31) | 315 | 社 | 連結 | S-SUMITOMO_CORP-G2-004@p.79 企業情報 | 日本92社・海外223社 |
+| M-SUMITOMO_CORP-G2-041 | equity_method_affiliates_count | FY2024末 (2025-03-31) | 192 | 社 | 連結 | S-SUMITOMO_CORP-G2-004@p.79 企業情報 | 日本46社・海外146社 |
+| M-SUMITOMO_CORP-G2-042 | consolidated_subsidiaries_count | FY2025末 (2026-03-31) | 327 | 社 | 連結 | S-SUMITOMO_CORP-G2-003@p.73 事業等のリスク(2)① | 有報本文記載（連結子会社が保有する関係会社346社等は除く） |
+| M-SUMITOMO_CORP-G2-043 | equity_method_affiliates_count | FY2025末 (2026-03-31) | 192 | 社 | 連結 | S-SUMITOMO_CORP-G2-003@p.73 事業等のリスク(2)① | 有報本文記載 |
+| M-SUMITOMO_CORP-G2-044 | mid_career_share_of_managers_standalone | FY2025 (2025-04-01〜2026-03-31) | 14.6 | % | 単体 | S-SUMITOMO_CORP-G2-003@人的資本 モニタリング指標 p.59-60 | 全管理職に占めるキャリア採用比率。2024年度は13.7% |
+| M-SUMITOMO_CORP-G2-045 | female_manager_ratio_standalone | FY2025 (2025-04-01〜2026-03-31) | 11.3 | % | 単体 | S-SUMITOMO_CORP-G2-003@人的資本 モニタリング指標 p.59-60 | 指標表の値 |
+| M-SUMITOMO_CORP-G2-046 | starting_salary_new_graduate_bachelor | 2026年1月現在 | 335000 | 円 | 単体 | S-SUMITOMO_CORP-G2-006@募集要項 処遇 | 月額（初任給）。2027年度入社 |
+| M-SUMITOMO_CORP-G2-047 | starting_salary_new_graduate_master | 2026年1月現在 | 375000 | 円 | 単体 | S-SUMITOMO_CORP-G2-006@募集要項 処遇 | 月額（初任給）。院了 |
+| M-SUMITOMO_CORP-G2-048 | new_graduate_hiring_target | 2027年度入社 | 100 | 人 | 単体 | S-SUMITOMO_CORP-G2-006@募集要項 採用予定数 | 「100名程度」 |
+| M-SUMITOMO_CORP-G2-049 | ambatovy_impairment_q4_fy2023 | FY2023 Q4 (2024-01-01〜2024-03-31) | 89000 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-010@記事本文 | 報道記載の「約890億円」。百万円換算 |
+| M-SUMITOMO_CORP-G2-050 | one_off_losses_q4_fy2023 | FY2023 Q4 (2024-01-01〜2024-03-31) | 150000 | 百万円 | 連結 | S-SUMITOMO_CORP-G2-010@記事本文 | 報道記載の「計1,500億円」。百万円換算 |
 
-## 仮説（全版・全状態 3）
+## 仮説（全版・全状態 10）
 
 - **H-SUMITOMO_CORP-G-01** v1 状態=candidate 置換元=- 作成=SUMITOMO_CORP-general-W1 企業=SUMITOMO_CORP
   - 主張：住友商事の資本配分は『大型投資で自己資本比率が低下→資産入替で回復』の循環で動き、回復には2〜3年の時間遅れがある（投資が先行し、売却益が後追いする）。
@@ -186,18 +346,72 @@
 - **H-SUMITOMO_CORP-G-03** v1 状態=candidate 置換元=- 作成=SUMITOMO_CORP-general-W1 企業=SUMITOMO_CORP
   - 主張：単体の人員は小さく（約4,900人）で約3分の1が出向中であり、収益と人材形成の実質的な場は子会社・関連会社にあるため、本社の権限は組織再編（SBU化等）で戦略単位へ集約される方向に動く。
   - 予測：単体人員は連結の伸びに比べ横ばい（5,126→4,938）; 再編後も出向比率は低下しない; SBU単位のROIC管理が強まる ／ 反証条件：出向比率が低下し連結従業員に占める単体比率が上昇する、またはSBU再編後に権限規程が分散化する場合
+- **H-TRG-G-03** v2 状態=registered 置換元=H-MARUBENI-G-01 作成=XFER-general-TRG-W2 企業=MARUBENI,ITOCHU,SUMITOMO_CORP,TOYOTA_TSUSHO,SOJITZ
+  - 主張：総合商社の利益変動は非対称である：損失・大幅減益（前年比−30%以下）年は減損等の一過性損益が主導し、増益年は実態（市況・事業）損益が主導することが多い。
+  - 予測：5社のFY2026以降で前年比−30%以下の減益年が生じた場合、その年の一過性損益の悪化額は実態損益の悪化額を上回る; 増益年では一過性の寄与が実態を上回る年は半数未満 ／ 反証条件：減益・損失年の過半で実態損益の悪化が一過性の悪化を上回る場合、または増益年の過半で一過性が主導する場合。
+  - 改訂理由：原仮説「年変動は少数の大型案件の一過性損益が主導」は伊藤忠への転用で10年中4年のみ一過性主導（C-TRG-G-020）となり一般形としては不成立。ただし伊藤忠の減益2年（FY2020・FY2022）はともに一過性主導、丸紅の損失・大幅減益年（FY2014、FY2019）も減損主導で、非対称形に限定して再登録。原仮説後半（GC2027の資本配分規律）は別仮説として未検証のまま分離。
+- **H-TRG-G-04** v2 状態=registered 置換元=H-SUMITOMO_CORP-G-01 作成=XFER-general-TRG-W2 企業=SUMITOMO_CORP,ITOCHU,MARUBENI,TOYOTA_TSUSHO,SOJITZ
+  - 主張：総合商社の持分比率は、損失・包括損益マイナス・資産膨張・大型取得のいずれかによる1〜6ptのショックを受けても、主に利益蓄積によって1〜3年で回復する（自己修復的な資本の時定数）。大型投資は主因の一つにすぎず、回復に資産入替が必須ではない。
+  - 予測：住友商事の2026年3月期ショック（40.0→33.9%）は2029年3月期末までに40%前後へ戻る（会社計画と同方向）が、その主因は利益蓄積で、資産入替益の寄与は持分増加額の半分未満; 次に5社のいずれかで−1pt以上のショックが起きた場合、3年以内に回復する ／ 反証条件：−1pt以上のショックのうち回復に4年以上を要する例が出る、または回復が利益蓄積ではなく増資・資産大幅圧縮でしか達成されない例が出る場合。
+  - 改訂理由：原仮説の「大型投資で低下→資産入替で回復（2〜3年）」は、回復年数（1〜3年、中央値2年）は5社10件のイベントで支持されたが、低下原因は投資関与3/10にとどまり（C-TRG-G-019）、住友商事自身の過去の低下（2020年3月期）は包括損益マイナス、2026年3月期の低下も資産膨張（貴金属リース時価評価・円安・現金）とSCSK資本取引が主で投資CFは小さい（C-TRG-G-015）。原因と回復機構を一般化して再登録。
+- **H-TRG-G-05** v2 状態=registered 置換元=H-SUMITOMO_CORP-G-02 作成=XFER-general-TRG-W2 企業=SUMITOMO_CORP,MARUBENI,ITOCHU,TOYOTA_TSUSHO,SOJITZ
+  - 主張：総合商社の大型出資の減損は、取得が市況ピーク期に集中し、顕在化が商品価格下落・外部需要ショック期に複数社で同期して起きる。取得から顕在化までの5〜10年の遅れは独立の変数ではなく、この二つの時期の時間差として現れる。
+  - 予測：次の商品価格急落年または外部需要ショック年には5社中2社以上が同年に損失または前年比−30%以下の減益を計上する; 市況が安定した年に単独で大型減損（純利益の30%超）を計上する例は少数（観測期間の半数未満の年）にとどまる ／ 反証条件：大型減損の過半が、他社に同期せず市況下落もない年に単独で発生する場合、または減損までの年数が取得時期の市況と無関係に一定である場合。
+  - 改訂理由：原仮説の「大型出資後5〜10年で減損」は丸紅FY2019の減損（2010年代の大型投資）にも転用可能だが、損失年が5社で資源価格下落期とコロナ期に集中した（C-TRG-G-021）ため、遅れは市況サイクルと交絡しており独立の構造とは言えない。1996年の不正事案は別系統として本仮説から分離。
+- **H-TRG-G-10** v1 状態=registered 置換元=- 作成=XFER-general-TRG-W2 企業=SOJITZ,MARUBENI,SUMITOMO_CORP,TOYOTA_TSUSHO,ITOCHU
+  - 主張：総合商社5社では、提出会社（本体）人員は連結人員の変化とM&Aに対して非弾性（年次対数変化の弾性値<0.2）であり、本体人員の長期変化は連結規模ではなく各社固有の人事方針（採用・出向定義・再雇用）で決まる。
+  - 予測：FY2026〜FY2028に5社いずれかで連結が前年比+10%以上増える年、提出会社人員の変化は±3%以内; 5社の弾性値はFY2026以降を加えても0.2未満にとどまる ／ 反証条件：連結+10%以上の年に提出会社人員が±5%を超えて変化する例が2件以上出る、または弾性値が0.2以上となる社が出る場合。
+- **H-TRG-G-12** v2 状態=registered 置換元=H-SUMITOMO_CORP-G-03 作成=XFER-general-TRG-W2 企業=SUMITOMO_CORP
+  - 主張：住友商事の単体人員は連結の伸びと無関係に約4,900〜5,300人で推移し、単体の出向比率は30%台前半で緩やかに低下している。2024年SBU再編が権限を戦略単位へ集約したかは人員指標からは判定できない。
+  - 予測：FY2026〜FY2028の単体人員は4,700〜5,300人; 出向比率は30〜36%の範囲にとどまる ／ 反証条件：単体人員が範囲外、または出向比率が30%未満/36%超となる場合。権限集約については権限規程・決裁基準の開示比較が得られない限り判定しない。
+  - 改訂理由：原予測「再編後も出向比率は低下しない」に対し、出向比率は35.8%（2019年3月期）→33.5%（2021年3月期）→33.2%（2026年3月期）と緩やかに低下した（C-TRG-G-008）。権限集約の主張は人員データでは検証不能なため分離。
+- **H-XG-02** v1 状態=registered 置換元=- 作成=XFER-general-CROSS-W4 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SANKI,KANDENKO,EXEO,MEC,KEPCO,CHUBU,JPOWER,TEPCO
+  - 主張：本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連結が保存され本体が段差で減る。総合商社・エクシオの非弾性（<0.2）は、成長の大半が子会社層・M&Aで起きることの帰結である。
+  - 予測：FY2026〜FY2028に連結+10%以上のM&Aがあった年は、業種を問わず本体人員の変化が±5%以内; 総合建設・空調設備・関電工の長期弾性（境界変更を除く5年以上の窓）は0.3以上を維持; グループ内分社では連結人員の変化が±3%以内（電力・不動産以外の業種を含む） ／ 反証条件：M&A年に本体人員が+10%以上増える例が2件以上出る、または内部成長が主の企業（総合建設・関電工）で長期弾性が0.2未満となる場合。
+- **H-XG-04** v1 状態=registered 置換元=- 作成=XFER-general-CROSS-W4 企業=TEPCO,CHUBU,KEPCO,JPOWER,SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU
+  - 主張：自己資本比率がショック後に戻る時定数は業種に固有ではなく、ショック後の利益率（内部留保の速度）と外部資本の注入で決まる。利益が数期続けて負の規制業種では、1〜3年での回復は公的資本の注入なしには起きず、注入後の回復は利益の回復と規制上の料金改定に依存する。
+  - 予測：次に電力会社で自己資本比率が3pt以上低下した場合、増資なしで3年以内に戻るのは低下後に経常利益が黒字の社に限られる; 総合商社で回復が3年を超える例は、損失が2期以上続いた場合に限られる ／ 反証条件：損失が2期以上続いたのに増資なしで3年以内に自己資本比率が戻る例、または黒字が続いたのに4年以上戻らない例が出る場合。
 
-## 検証（0）
+## 検証（8）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
+| V-TRG-G-013 | H-SUMITOMO_CORP-G-01 | mixed | True | FY2005-FY2025 | XFER-general-TRG-W2 (opus/high) | 5社の持分比率イベントスタディ（同一会計基準内で−1pt以下の低下、原因分類と回復年数、RUN-TRG-G-02）と、住友商事2026年3月期の低下要因の分解（有報の資産・資本増減説明）。 | 回復済み8件の回復年数は1〜3年（中央値2）で「2〜3年」の時間遅れは概ね支持。だが低下原因は投資関与3/10、損失/包括損益4/10、資産膨張4/10。住友商事自身の2020年3月期低下は包括損益マイナス（投資CFは前期総資産比−2.6%）、2026年3月期は総資産+2.0兆円（貴金属リース時価評価・円安・現金）とSCSK資本取引で、投資CFは△1,559億円にとどまる。回復の担い手は利益蓄積で、資産入替が主因であった例は確認できない。 | K-TRG-G-04 |
+| V-TRG-G-014 | H-SUMITOMO_CORP-G-02 | mixed | True | FY2014-FY2025 | XFER-general-TRG-W2 (opus/high) | 丸紅（転用）の2020年3月期減損の内容確認と、5社の損失・大幅減益年の同期性（RUN-TRG-G-03）。 | 丸紅2020年3月期の減損は2010年代の大型投資（石油・ガス、穀物、銅、航空機リース）で、出資から数年後の顕在化という原仮説の形と整合。しかし損失・大幅減益7件中6件が資源価格下落期・コロナ期に集中し、顕在化の時期は市況ショックで説明できる。「評価遅れ」と「市況サイクル」を分離できていない。 |  |
+| V-TRG-G-015 | H-SUMITOMO_CORP-G-03 | mixed | True | FY2014-FY2025 | XFER-general-TRG-W2 (opus/high) | 未使用時点（2021年3月期）を加えた3時点の出向者数と単体/連結比で予測を照合（RUN-TRG-G-01）。 | 単体は5,208→4,938人（−5.2%）で横ばい予測と整合、単体/連結は7.8%→6.0%に低下。予測「出向比率は低下しない」に対し35.8%→33.5%→33.2%と緩やかに低下（反証条件は「出向比率低下かつ単体比率上昇」の同時成立のため不成立）。権限集約は人員データでは検証不能。 | K-TRG-G-06 |
+| V-XG-001 | H-TRG-G-10 | mixed | False | FY2004〜FY2025 | XFER-general-CROSS-W4 (opus/high) | 推定法の感度：RUN-TRG-G-01と同じ5社パネルで、年次回帰の弾性に加え、境界変更を含まない最長窓の長期差分弾性を計算（RUN-XG-01 [A][B]）。 | 年次回帰の傾きは−0.02〜+0.12で登録版の予測（<0.2）と一致し、連結+10%超の年の本体変化は±3%以内。一方、長期差分では丸紅0.26、双日0.39と0.2を超え、伊藤忠0.03、住友商事0.16、豊田通商−0.12。本体人員の長期の伸び（双日+21%）は連結の伸びと一部同方向で、反証条件の判定が推定法に依存する。 | K-XG-003 |
+| V-XG-002 | H-TRG-G-10 | contradicts | True | FY2007〜FY2025 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：総合建設5社・空調設備2社・電気通信工事2社・三菱地所・MISIの有報人員（他クラスタの入力と台帳の数値）で、境界変更を含まない窓の長期弾性とM&A年の反応を計算（RUN-XG-01）。 | 非弾性（<0.2）が成り立ったのはエクシオ（0.07、年次0.11）のみ。総合建設0.43〜0.74、空調設備0.56・0.58、関電工1.03（年次0.68）、三菱地所1.16、MISI（2022→2026年4月）約1.8。ただしM&A年（エクシオFY2018、高砂FY2025）は本体の反応がほぼゼロ（0.03・0.20）で、非弾性は業種ではなく成長経路（M&A・子会社層）の性質とみられる（H-XG-02）。 | K-XG-003 |
+| V-XG-011 | H-TRG-G-04 | mixed | True | FY2010〜FY2015 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：電力の自己資本比率ショック（東京電力FY2011、中部電力FY2013）と回復を、新規取得の東京電力第91期有報（S-XG-002）と台帳値で検定（RUN-XG-03 [B]）。 | 中部電力は−2.6ptのショックから2年で利益により回復し、時定数1〜3年と整合。東京電力は5.1%から2年でFY2010水準（10.5%）に戻ったが、FY2012の回復は当期純損失△6,853億円の下での機構の1兆円出資によるもので、仮説の反証条件（回復が増資でしか達成されない例）に当たる型。時定数は業種でなく利益の符号と外部資本で決まる（H-XG-04）。 | K-XG-004 |
+| V-XG-012 | H-TRG-G-03 | contradicts | True | FY2011〜FY2022 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：電力の損失・大幅減益年（FY2011〜FY2014、FY2021〜FY2022）と回復年（FY2015）の主因を、PWR-W2の記録とRUN-PWR-G-01で点検。 | 電力の損失・回復は燃料費・期ずれ・調整力費用という経常費用の変化で生じ（関電FY2015の回復は経常費用−5,131億円、順位相関−0.56〜−0.65）、一過性損益が主導していない。損失年の一過性主導という非対称性は電力に転用できない。 | K-XG-005 |
+| V-XG-013 | H-TRG-G-05 | mixed | True | FY2011〜FY2025 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：外部ショック期の損失の同期性を、電力（燃料・原子力停止）と総合建設（資材・労務費）で点検。 | 電力ではFY2011〜FY2012に東電・関電・中部が同時に経常損失（外部ショックへの同期）で同期性は成立。総合建設のトラフはFY2021〜FY2024に分散（大林FY2021、竹中FY2022、清水・大成FY2023、鹿島FY2024）し、同じコスト局面でも時期は社で1〜3年ずれた。同期性は外部ショックの種類（価格の即時転嫁か固定価格の消化か）で変わる。 |  |
 
-## 転用（0）
+## 転用（16）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
+| X-TRG-G-002 | H-SUMITOMO_CORP-G-01 | SUMITOMO_CORP | ITOCHU | partially_supported | V-TRG-G-013 | 伊藤忠の低下2件（FY2008、FY2015）は包括損益マイナスと投資を伴い翌年回復。回復の遅れは住友商事より短い（1年）。 |
+| X-TRG-G-003 | H-SUMITOMO_CORP-G-01 | SUMITOMO_CORP | MARUBENI | partially_supported | V-TRG-G-013 | 丸紅FY2019の低下（−5.1pt）は当期損失・包括損益マイナスが原因で、投資ではない。回復は3年。 |
+| X-TRG-G-004 | H-SUMITOMO_CORP-G-01 | SUMITOMO_CORP | TOYOTA_TSUSHO | supported | V-TRG-G-013 | CFAO取得年（FY2012）は投資CF/前期総資産−11.4%で低下−1.4pt、翌年回復。原仮説の投資起因の形に最も近い唯一の例（日本基準期）。 |
+| X-TRG-G-005 | H-SUMITOMO_CORP-G-01 | SUMITOMO_CORP | SOJITZ | testing | V-TRG-G-013 | 双日FY2025の低下（31.4→29.9%）は総資産+18%の膨張で、回復は未到来（前向き検証）。 |
+| X-TRG-G-007 | H-MARUBENI-G-02 | MARUBENI | SUMITOMO_CORP | partially_supported | V-TRG-G-019 | 本体非弾性は成立、出向比率は35.8→33.2%で低下。連結人員の伸び自体が小さい（+9%）ため検定力が低い。 |
+| X-TRG-G-011 | H-SUMITOMO_CORP-G-02 | SUMITOMO_CORP | MARUBENI | partially_supported | V-TRG-G-014 | 丸紅FY2019の減損は2010年代の大型投資で形は一致。ただし市況ショック年への同期が強く、遅れの独立性は未確認。 |
+| X-TRG-G-012 | H-ITOCHU-G-02 | ITOCHU | SUMITOMO_CORP | partially_supported | V-TRG-G-013 | 住友商事のSCSK完全子会社化はネットDER0.57→0.68の局面で実行（閾値内）。ただし資本取引で投資CFに現れず、「投資額」の定義を揃える必要がある。 |
+| X-XG-001 | H-TRG-G-10 | TRG | GCN | refuted | V-XG-002 | 総合建設5社の長期弾性0.43〜0.74。本体が施工主体で、内部成長に本体人員が追随する。 |
+| X-XG-002 | H-TRG-G-10 | TRG | HVC | refuted | V-XG-002 | 三機0.56、高砂0.58。ただし高砂のM&A年（FY2025）は0.20で、M&A分には非弾性。 |
+| X-XG-003 | H-TRG-G-10 | TRG | EIC | partially_supported | V-XG-002 | エクシオ0.07（M&A・子会社層成長）は成立、関電工1.03（本体主導の内部成長）は不成立。 |
+| X-XG-004 | H-TRG-G-10 | TRG | RED | refuted | V-XG-002 | 三菱地所FY2007→FY2025で1.16（本体就業人員の伸びが連結を上回る）。 |
+| X-XG-005 | H-TRG-G-10 | TRG | TRS | refuted | V-XG-002 | MISIは2022→2026年4月で連結+7.5%、単体+13.6%（約1.8）。兼松は連結がほぼ横ばいで判定不能。 |
+| X-XG-024 | H-TRG-G-04 | TRG | PWR | partially_supported | V-XG-011 | 中部は成立、東京電力は公的資本注入による回復。 |
+| X-XG-025 | H-TRG-G-03 | TRG | PWR | refuted | V-XG-012 | 損失は経常費用（燃料）主導。 |
+| X-XG-026 | H-TRG-G-05 | TRG | PWR | partially_supported | V-XG-013 | 同期性は成立、減損主導ではない。 |
+| X-XG-027 | H-TRG-G-05 | TRG | GCN | partially_supported | V-XG-013 | 同一局面だが時期は1〜3年分散。 |
 
-## 反例（0）
+## 反例（5）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
+| K-TRG-G-04 | H-SUMITOMO_CORP-G-01 | SUMITOMO_CORP | SUMITOMO_CORP | returned | SUMITOMO_CORP-general-validation | 住友商事自身の2020年3月期の持分比率低下（35.0→31.3%）は包括損益マイナスによるもので大型投資ではなく、2026年3月期の低下も資産膨張（貴金属リース時価評価・円安・現金）とSCSK資本取引が主で投資CFは△1,559億円。丸紅FY2019の低下も損失起因。 |
+| K-TRG-G-06 | H-SUMITOMO_CORP-G-03 | SUMITOMO_CORP | SUMITOMO_CORP | returned | SUMITOMO_CORP-general-validation | 出向比率が35.8%→33.5%→33.2%と緩やかに低下し、予測「再編後も出向比率は低下しない」に反する方向。 |
+| K-XG-003 | H-TRG-G-10 | 丸紅・双日の長期差分（RUN-XG-01）と他クラスタ | SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU | returned | SOJITZ-general-validation,MARUBENI-general-validation,TOYOTA_TSUSHO-general-validation,SUMITOMO_CORP-general-validation,ITOCHU-general-validation | 年次回帰の弾性は5社とも0.2未満だが、長期差分（FY2005→FY2025、FY2010→FY2025）では丸紅0.26、双日0.39と0.2を超える。登録版の反証条件「弾性値が0.2以上となる社が出る」は推定法（年次か長期か）で結論が変わる。加えて、総合建設・空調設備・関電工・三菱地所では弾性0.43〜1.16で、非弾性は商社に固有の成長経路（M&A・子会社層）の帰結である。反証条件の推定法を固定し、M&A年と内部成長年を分けて再検定すること。 |
+| K-XG-004 | H-TRG-G-04 | 東京電力FY2010〜FY2013（S-XG-002） | SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU | returned | SOJITZ-general-validation,MARUBENI-general-validation,TOYOTA_TSUSHO-general-validation,SUMITOMO_CORP-general-validation,ITOCHU-general-validation | 東京電力の連結自己資本比率は10.5%→5.1%（FY2011）から2年でFY2010水準に戻ったが、FY2012の純資産増加は当期純損失△6,853億円の下で機構の1兆円出資（増資）により生じた。「回復は主に利益蓄積」という機構は、損失が続く規制業種では成り立たず、回復の時定数は業種固有ではなく利益の符号と外部資本で決まる（H-XG-04）。商社の回復事例でも、回復期の市況（利益率）を条件として明示すること。 |
+| K-XG-005 | H-TRG-G-03 | 旧一電の損失・回復年（FY2011〜FY2015、FY2021〜FY2022） | SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU | returned | SOJITZ-general-validation,MARUBENI-general-validation,TOYOTA_TSUSHO-general-validation,SUMITOMO_CORP-general-validation,ITOCHU-general-validation | 電力の大幅減益・損失年は燃料費・期ずれ・調整力費用という経常費用の変化で生じ、一過性損益が主導していない（関電FY2015の回復は経常費用−5,131億円）。損失の一過性主導という非対称性は、資産（出資）の評価損が損益変動の主経路である業態に限られる適用条件付きの仮説であることを明示すること。 |

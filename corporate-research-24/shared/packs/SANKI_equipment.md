@@ -4,27 +4,81 @@
 
 ```json
 {
- "status": "unverified",
- "legal_name": null,
- "legal_name_en": null,
+ "status": "verified",
+ "legal_name": "三機工業株式会社",
+ "legal_name_en": "SANKI ENGINEERING CO., LTD.",
  "corporate_number": null,
- "securities_code": null,
- "listed": null,
- "established": null,
- "headquarters": null,
- "boundaries": [],
- "consolidation_notes": null,
- "single_source_fields": null,
- "verification_issues": null,
- "source_ids": []
+ "securities_code": "1961",
+ "listed": true,
+ "established": "1949-08（旧三機工業の第二会社として設立、創立は1925年とされる）",
+ "headquarters": "東京都中央区明石町8-1",
+ "boundaries": [
+  {
+   "period": "1925〜1949",
+   "entity": "旧三機工業株式会社",
+   "relation": "predecessor",
+   "scope_note": "1943年に東洋鋼材が合併し商号変更との二次情報あり（未確認）",
+   "source_ids": [
+    "S-SANKI-G-001",
+    "S-SANKI-G-007"
+   ]
+  },
+  {
+   "period": "1949-08〜現在",
+   "entity": "三機工業株式会社",
+   "relation": "self",
+   "scope_note": "連結子会社8社（2026年3月末）。2008年に東和興産を吸収合併、2010年に三機食品設備を吸収合併",
+   "source_ids": [
+    "S-SANKI-G-001"
+   ]
+  },
+  {
+   "period": "FY2010〜FY2025",
+   "entity": "三機工業株式会社連結",
+   "relation": "self",
+   "scope_note": "J-GAAP連結。セグメント：建築設備・機械システム・環境システム・不動産（その他）。2026-05-01に1:3株式分割",
+   "source_ids": [
+    "S-SANKI-G-001",
+    "S-SANKI-G-002",
+    "S-SANKI-G-003"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結と提出会社（単体）を区別。事業名称は旧『建設設備』から『建築設備』へ、『プラント設備』は機械・環境の総称として使用。三井系との境界：資本関係はなく（最大株主は信託・生保）、人的・歴史的接続のみ。搬送（機械システム）・水処理等（環境システム）は同一法人内の事業部で、別法人の境界ではない。法人番号は未確認。",
+ "single_source_fields": [],
+ "verification_issues": [],
+ "source_ids": [
+  "S-SANKI-G-001",
+  "S-SANKI-G-002",
+  "S-SANKI-G-007",
+  "S-SANKI-E-001",
+  "S-SANKI-E-002",
+  "S-SANKI-E-003",
+  "S-SANKI-E-005"
+ ]
 }
 ```
 
-## 資料（10）
+## 資料（25）
 
 | ID | 種別 | 発行者 | 発行日 | 対象期 | アクセス | 重複元 | 表題 | 所在 |
 |---|---|---|---|---|---|---|---|---|
 | S-CORE-017 | market_data_aggregator | Yahoo Finance (二次集約データ) | None | 2000-12-31〜2026-12-04 | full |  | Yahoo Finance chart API 月次株価 1961.T (Sanki Engineering Co., Ltd.) | https://query1.finance.yahoo.com/v8/finance/chart/1961.T?range=max&interval=1mo&events=div,split |
+| S-HVC-E-013 | document_index | IRBANK（二次集約） | None | 2008〜2026 | full |  | IRBANK 三機工業 有価証券報告書一覧（EDINET書類ID一覧） | https://irbank.net/E00107/edinet |
+| S-HVC-E-014 | company_web | 三機工業株式会社 | None | 2026時点掲載 | full |  | 三機工業 サステナビリティ TCFD（2026年版ページ） | https://www.sanki.co.jp/sustainability/environment/tcfd/2026/ |
+| S-HVC-E-016 | securities_report | 三機工業株式会社（EDINET提出） | 2013-06 | FY2012 (2012-04〜2013-03) | partial |  | 三機工業 有価証券報告書 第89期（2012年4月1日〜2013年3月31日）EDINET書類 S000DPUO | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000DPUO.pdf |
+| S-HVC-E-017 | securities_report | 三機工業株式会社（EDINET提出） | 2014-06 | FY2013 (2013-04〜2014-03) | partial |  | 三機工業 有価証券報告書 第90期（2013年4月1日〜2014年3月31日）EDINET書類 S1002BVO | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1002BVO.pdf |
+| S-HVC-E-018 | securities_report | 三機工業株式会社（EDINET提出） | 2016-06 | FY2015 (2015-04〜2016-03) | partial |  | 三機工業 有価証券報告書 第92期（2015年4月1日〜2016年3月31日）EDINET書類 S10082AL | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10082AL.pdf |
+| S-HVC-E-019 | securities_report | 三機工業株式会社（EDINET提出） | 2017-06 | FY2016 (2016-04〜2017-03) | partial | S-HVC-G-005 | 三機工業 有価証券報告書 第93期（2016年4月1日〜2017年3月31日）EDINET書類 S100AM49 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AM49.pdf |
+| S-HVC-E-020 | securities_report | 三機工業株式会社（EDINET提出） | 2018-06 | FY2017 (2017-04〜2018-03) | partial |  | 三機工業 有価証券報告書 第94期（2017年4月1日〜2018年3月31日）EDINET書類 S100DETC | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100DETC.pdf |
+| S-HVC-E-021 | securities_report | 三機工業株式会社（EDINET提出） | 2019-06 | FY2018 (2018-04〜2019-03) | partial |  | 三機工業 有価証券報告書 第95期（2018年4月1日〜2019年3月31日）EDINET書類 S100G952 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G952.pdf |
+| S-HVC-E-022 | securities_report | 三機工業株式会社（EDINET提出） | 2020-06 | FY2019 (2019-04〜2020-03) | partial | S-SANKI-G-003 | 三機工業 有価証券報告書 第96期（2019年4月1日〜2020年3月31日）EDINET書類 S100IS9R | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IS9R.pdf |
+| S-HVC-E-023 | securities_report | 三機工業株式会社（EDINET提出） | 2021-06 | FY2020 (2020-04〜2021-03) | partial | S-HVC-G-006 | 三機工業 有価証券報告書 第97期（2020年4月1日〜2021年3月31日）EDINET書類 S100LKCW | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LKCW.pdf |
+| S-HVC-E-024 | securities_report | 三機工業株式会社（EDINET提出） | 2022-06 | FY2021 (2021-04〜2022-03) | partial | S-HVC-G-007 | 三機工業 有価証券報告書 第98期（2021年4月1日〜2022年3月31日）EDINET書類 S100OCLF | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OCLF.pdf |
+| S-HVC-E-025 | securities_report | 三機工業株式会社（EDINET提出） | 2023-06 | FY2022 (2022-04〜2023-03) | partial | S-HVC-G-008 | 三機工業 有価証券報告書 第99期（2022年4月1日〜2023年3月31日）EDINET書類 S100R2EJ | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R2EJ.pdf |
+| S-HVC-E-026 | securities_report | 三機工業株式会社（EDINET提出） | 2025-06 | FY2024 (2024-04〜2025-03) | partial |  | 三機工業 有価証券報告書 第101期（2024年4月1日〜2025年3月31日）EDINET書類 S100W3GT | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W3GT.pdf |
+| S-HVC-E-027 | securities_report | 三機工業株式会社（EDINET提出） | 2026-06 | FY2025 (2025-04〜2026-03) | partial | S-SANKI-G-001 | 三機工業 有価証券報告書 第102期（2025年4月1日〜2026年3月31日）EDINET書類 S100YH3A | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH3A.pdf |
+| S-HVC-E-031 | company_web | 三機工業株式会社 | None | 2020年度（基準）・2022〜2025年度 | full |  | 三機工業 脱炭素社会への貢献（2026年版ページ：温室効果ガス排出量データ・CO2削減提案実績） | https://www.sanki.co.jp/sustainability/environment/decarbonization/2026/ |
 | S-SANKI-E-001 | securities_report | 三機工業株式会社（EDINET提出） | 2024 | FY2023 (2023-04〜2024-03) | partial |  | 三機工業 有価証券報告書 第100期（2023-04〜2024-03）EDINET書類 S100TP39 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP39.pdf |
 | S-SANKI-E-002 | securities_report | 三機工業株式会社（EDINET提出） | 2015 | FY2014 (2014-04〜2015-03) | partial |  | 三機工業 有価証券報告書 第91期（2014-04〜2015-03）EDINET書類 S1005613 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005613.pdf |
 | S-SANKI-E-003 | securities_report | EDINET DB（有報テキストの二次転載） | 2025 | FY2024 (2024-04〜2025-03) | partial |  | 三機工業 有価証券報告書 第101期（2024-04〜2025-03）全文テキスト（EDINET DB による転載ミラー） | https://edinetdb.jp/company/E00107/text?fy=2025 |
@@ -35,7 +89,7 @@
 | S-SANKI-E-008 | recruitment | careermap（求人媒体） | None | 2028年卒向け等 | metadata_only |  | 三機工業株式会社 関西支社 求人（careermap。検索結果要約のみ） | https://www.careermap.jp/jobs/343405 |
 | S-SANKI-E-009 | patent | ipforce（特許DB集約） | None | 2012〜2026 | metadata_only |  | 三機工業株式会社 特許出願人一覧（ipforce。検索結果要約のみ） | https://ipforce.jp/applicant-6902 |
 
-## 査読記録の範囲と限界（9）
+## 査読記録の範囲と限界（26）
 
 | ID | 資料 | 範囲 | 限界 |
 |---|---|---|---|
@@ -48,8 +102,25 @@
 | R-SANKI-E-007 | S-SANKI-E-007 | metadata | curlでPDFを取得したがHTML（非PDF）が返り本文未読。数値は要約経由のため未検証。 |
 | R-SANKI-E-008 | S-SANKI-E-008 | metadata | 求人票本文未開封。個人情報なし。 |
 | R-SANKI-E-009 | S-SANKI-E-009 | metadata | 一覧ページ未開封。電気集じん関連の出願は確認できず（未確認≠無）。 |
+| R-HVC-E-012 | S-HVC-E-016 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-013 | S-HVC-E-017 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-014 | S-HVC-E-018 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-015 | S-HVC-E-019 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-016 | S-HVC-E-020 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-017 | S-HVC-E-021 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-018 | S-HVC-E-022 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-019 | S-HVC-E-023 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-020 | S-HVC-E-024 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-021 | S-HVC-E-025 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-022 | S-HVC-E-026 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-023 | S-HVC-E-027 | partial | 全文は未通読。GHG実績値は画像で抽出不能（FY2025）。 |
+| R-HVC-E-032 | S-HVC-E-013 | full | 自社/行政ウェブページ。版更新で内容が変わり得る（取得日2026-12-06）。 |
+| R-HVC-E-033 | S-HVC-E-014 | full | 自社/行政ウェブページ。版更新で内容が変わり得る（取得日2026-12-06）。 |
+| R-HVC-E-035 | S-HVC-E-031 | full | 自社/行政ウェブページ。版更新で内容が変わり得る（取得日2026-12-06）。 |
+| R-HVC-E-039 | S-SANKI-E-001 | partial | 該当箇所のみ。 |
+| R-HVC-E-040 | S-SANKI-E-002 | partial | 該当箇所のみ。 |
 
-## 主張（39）
+## 主張（48）
 
 | ID | 種別 | 期間 | タグ | 主張 | 証拠 | 限界 |
 |---|---|---|---|---|---|---|
@@ -92,8 +163,17 @@
 | C-SANKI-E-037 | fact | FY2023 | wlc,hvac_air,connections | 有報（第100期）の確認範囲では、ホールライフカーボン、LCA、ZEB、電気集じん、地域冷暖房の語は事業説明・R&Dに見当たらず、これらは自社事業としては確認できなかった（未確認であり存在しない証明ではない）。 | S-SANKI-E-001@全文grep（ZEB/LCA/ホールライフ/集じん/地域冷暖房）(context) | 統合報告書・技報・案件事例ページは未精読のためWLC/ZEB実績の有無は未確定。 |
 | C-SANKI-E-038 | fact | FY2012 | connections,energy | 2012年度に当期純損失4,992百万円（ROE-6.4%）を計上し、2005年末〜2012年8月に月次株価の最大下落が約-66%（二次データ）となったが、当時の原因は未確認である。 | S-SANKI-E-002@p.2 主要経営指標(support); S-CORE-017@summary.csv(context) | 損失原因（工事採算悪化か、評価損か）は未確認。 |
 | C-SANKI-E-039 | fact | FY2022〜FY2024 | energy,connections | 2024年度の成長投資累計107億円は人的投資・IT投資・省エネ設備投資等に充てられたが、うち省エネ設備投資の金額は未確認であり、空調分野でのESCOや自社保有設備型の投資は有報では確認できない。 | S-SANKI-E-003@MD&A(support) | 内訳が開示されていない。 |
+| C-HVC-E-005 | fact | FY2011〜FY2025 | hvac_air,connections | 三機工業（提出会社）の完成工事高に対する産業空調売上の比率はFY2011 27.2%→FY2018 38.0%→FY2023 39.2%→FY2025 39.6%で、完成工事総利益率はFY2011 11.1%→FY2014 9.0%→FY2023 14.7%→FY2025 22.0%。FY2023→FY2025は比率がほぼ横ばい（+0.4pt）のまま粗利率が+7.3pt上昇した。 | S-HVC-E-016@提出会社 部門別受注高・売上高表および提出会社PL(support); S-HVC-E-017@提出会社 部門別受注高・売上高表および提出会社PL(support); S-SANKI-E-001@提出会社 部門別受注高・売上高表および提出会社PL(support); S-HVC-E-026@提出会社 部門別受注高・売上高表および提出会社PL(support); S-HVC-E-027@提出会社 部門別受注高・売上高表および提出会社PL(support) | 産業空調は部門表の売上高、分母は個別PLの完成工事高（プラント設備含む）。 |
+| C-HVC-E-007 | fact | FY2016〜FY2018 | people_roles | 三機工業（提出会社）はFY2016→FY2018に従業員数が1,933人→1,967人（+1.8%）とほぼ横ばいで繰越高が3期連続増加したが、完成工事高は149,053→190,256百万円（+27.6%）と受注高（+25.5%）と同率以上に伸び、完成工事総利益は+44%増加した。FY2018単年の従業員1人当たり完成工事高は+27.1%。 | S-HVC-E-019@提出会社 部門別受注高・売上高表および提出会社PL・主要な経営指標等の推移(support); S-HVC-E-020@提出会社 部門別受注高・売上高表および提出会社PL(support); S-HVC-E-021@提出会社 部門別受注高・売上高表および提出会社PL・主要な経営指標等の推移(support) | 協力会社の工事量は非開示。従業員数は単体。 |
+| C-HVC-E-008 | fact | FY2015〜FY2025 | people_roles | 三機工業では従業員横ばい（±2%）かつ繰越高増加の2年窓のうち、FY2020→FY2022（受注+19.2%、売上+0.1%）とFY2023→FY2025（受注+29.4%、売上+13.2%）は売上が受注に遅れたが、FY2022→FY2024は売上+33.3%が受注+13.1%を上回った。繰越高/完成工事高はFY2015 0.60年→FY2025 1.04年に上昇した。 | S-HVC-E-023@提出会社 部門別受注高・売上高表および提出会社PL(support); S-HVC-E-025@提出会社 部門別受注高・売上高表および提出会社PL(support); S-HVC-E-026@提出会社 部門別受注高・売上高表および提出会社PL(support); S-HVC-E-027@提出会社 部門別受注高・売上高表および提出会社PL(support) | 繰越高は不動産を除く全部門合計、売上は完成工事高。 |
+| C-HVC-E-011 | fact | FY2025 | hvac_air,wlc | 三機工業のFY2025有報（2026-03期）の当期施策には、マイナス80℃露点クラスの極低湿度環境試験室の本格運用開始、GXスチール（NSCarbolex Neutral）の空調ダクト・配管への採用、ES Matrix社（マレーシア、半導体・データセンター向け電気通信設備）株式40%取得が記載されるが、極低湿度案件の受注実績の記載はない。 | S-HVC-E-027@【経営方針】当期の施策（建築設備事業）(support) | 受注の不記載は不存在の証明ではない（統合報告書等は未確認）。 |
+| C-HVC-E-012 | fact | 2020〜2025年度 | wlc,energy | 三機工業グループのScope3は2020年度6,404,525→2022年度4,007,899→2023年度4,081,954→2024年度3,087,739→2025年度2,403,295 t-CO2で、カテゴリ11は6,027,209→1,911,064 t（-68%）、Scope3に占める比率は94.1%→79.5%に低下した。カテゴリ1（購入した製品・サービス）は349,779→469,438 t（+34%）。 | S-HVC-E-031@温室効果ガス排出量データ表(support); S-SANKI-E-004@Scope3・Cat11（二次要約）(support) | 算定方法・排出係数・使用年数の注記は未取得。2021年度値は表に無い。 |
+| C-HVC-E-013 | fact | 2020〜2030 | wlc | 三機工業は2025年度策定の経営ビジョン「MIRAI 2030」でScope3を2030年に2020年度比25%削減と掲げる一方、自社公表の2025年度実績は2020年度比62%減であり、既に達成済みの水準を下回る目標が維持されている。 | S-HVC-E-027@気候関連 指標と目標(support); S-HVC-E-014@温室効果ガス削減目標(support); S-HVC-E-031@温室効果ガス排出量データ表(support) | 目標はSBT認定（2024年10月）に基づき基準年再計算を前提としない可能性がある。目標を据え置く理由は開示なし。 |
+| C-HVC-E-014 | inference | 2020〜2025年度 | wlc,energy | 三機工業のCat11を売上（連結）で割った原単位は2020→2025年度に-76%（対数差-1.44）で、売上量は+34%。電力排出係数が30%低下したと仮定しても原単位低下の約25%しか説明できない（10%低下なら約7%）。カテゴリ1は売上とほぼ同率（+34%）で増え、金額ベース算定と整合する（RUN-HVC-E-04）。 | S-HVC-E-031@温室効果ガス排出量データ表(support); S-HVC-E-027@主要な経営指標等の推移(support); S-HVC-E-023@主要な経営指標等の推移(support) | 排出係数の実測値は取得しておらず10/20/30%は感度仮定。Cat11は引渡設備の生涯排出であり売上は代理変数。 |
+| C-HVC-E-020 | fact | 2013-03〜2026-03 | connections | 三機工業の大株主上位10位に三井系事業会社は、2013年3月末（三井生命9.00%が筆頭、明治安田8.06%、日本生命7.84%、三機共栄会3.68%）にも2026年3月末（信託口10.84%、明治安田9.90%、三機共栄会6.02%、大樹生命5.70%、日本生命4.23%）にも現れない。三井不動産株式は2026年3月末に841,200株（前期1,682,400株から一部売却）で、相手方の当社株式保有は「無」と記載される。 | S-HVC-E-016@【大株主の状況】(support); S-HVC-E-027@【大株主の状況】・特定投資株式(support) | 三井生命は2016年に日本生命グループ入りし2019年に大樹生命へ改称（本検証では一次資料未確認の一般知識であり、判断には用いない）。 |
+| C-HVC-E-024 | fact | FY2011〜FY2025 | connections | 三機工業（単体）のファシリティシステム部門の売上高はFY2011 3,127→FY2015 7,041→FY2018 10,284→FY2023 13,911→FY2025 12,655百万円で、完成工事高に対する比率は約2.4%→4.4%→5.4%→7.1%→5.7%。 | S-HVC-E-016@部門別表(support); S-HVC-E-018@部門別表(support); S-HVC-E-021@部門別表(support); S-SANKI-E-001@部門別表(support); S-HVC-E-027@部門別表(support) | 部門の業務内容（保守・FM・改修のどれか）は本検証で精査していない。高砂の「保守・メンテナンス」と定義が一致しない。 |
 
-## 数値（27）
+## 数値（189）
 
 | ID | 指標 | 期間 | 値 | 単位 | 範囲 | 資料@所在 | 基準 |
 |---|---|---|---|---|---|---|---|
@@ -124,8 +204,170 @@
 | M-SANKI-E-021 | scope12_reduction_vs_2020 | FY2024 (2024-04-01〜2025-03-31) | 41 | % | グループ | S-SANKI-E-004@Scope1,2 | 2020年度比削減率。絶対量なし。二次要約 |
 | M-SANKI-E-022 | scope3_reduction_vs_2020 | FY2025 (2025-04-01〜2026-03-31) | 62 | % | グループ | S-SANKI-E-004@Scope3 | 2020年度比削減率。二次要約。Cat11が約8割 |
 | M-SANKI-E-023 | policy_holding_mitsui_fudosan_book_value | 2024-03-31 | 2771 | 百万円 | 単体 | S-SANKI-E-001@政策保有株式表 | 保有1,682,400株、受注先との関係維持目的 |
+| M-HVC-E-001 | completed_works_parent | FY2011 (2011-04-01〜2012-03-31) | 132083 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-016@前期欄 提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-002 | gross_profit_on_completed_works_parent | FY2011 (2011-04-01〜2012-03-31) | 14597 | 百万円 | 単体 完成工事総利益 | S-HVC-E-016@前期欄 提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-003 | industrial_completed_works_parent | FY2011 (2011-04-01〜2012-03-31) | 35854 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-016@前期欄 受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-004 | industrial_orders_parent | FY2011 (2011-04-01〜2012-03-31) | 44228 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-016@前期欄 受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-005 | orders_parent | FY2011 (2011-04-01〜2012-03-31) | 157111 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-016@前期欄 受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-006 | backlog_parent | FY2011 (2011-04-01〜2012-03-31) | 93505 | 百万円 | 単体 次期繰越高 | S-HVC-E-016@前期欄 受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-007 | completed_works_parent | FY2012 (2012-04-01〜2013-03-31) | 138158 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-016@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-008 | gross_profit_on_completed_works_parent | FY2012 (2012-04-01〜2013-03-31) | 13809 | 百万円 | 単体 完成工事総利益 | S-HVC-E-016@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-009 | industrial_completed_works_parent | FY2012 (2012-04-01〜2013-03-31) | 39180 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-016@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-010 | industrial_orders_parent | FY2012 (2012-04-01〜2013-03-31) | 39173 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-016@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-011 | orders_parent | FY2012 (2012-04-01〜2013-03-31) | 152276 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-016@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-012 | backlog_parent | FY2012 (2012-04-01〜2013-03-31) | 104875 | 百万円 | 単体 次期繰越高 | S-HVC-E-016@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-013 | employees_parent | FY2012 (2012-04-01〜2013-03-31) | 1918 | 人 | 単体 従業員数 | S-HVC-E-016@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-014 | net_sales_consolidated | FY2012 (2012-04-01〜2013-03-31) | 154658 | 百万円 | 連結 売上高 | S-HVC-E-016@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-015 | ordinary_income_consolidated | FY2012 (2012-04-01〜2013-03-31) | 2680 | 百万円 | 連結 経常利益 | S-HVC-E-016@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-016 | completed_works_parent | FY2013 (2013-04-01〜2014-03-31) | 154930 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-017@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-017 | gross_profit_on_completed_works_parent | FY2013 (2013-04-01〜2014-03-31) | 15064 | 百万円 | 単体 完成工事総利益 | S-HVC-E-017@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-018 | industrial_completed_works_parent | FY2013 (2013-04-01〜2014-03-31) | 38341 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-017@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-019 | industrial_orders_parent | FY2013 (2013-04-01〜2014-03-31) | 38334 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-017@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-020 | orders_parent | FY2013 (2013-04-01〜2014-03-31) | 152628 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-017@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-021 | backlog_parent | FY2013 (2013-04-01〜2014-03-31) | 101495 | 百万円 | 単体 次期繰越高 | S-HVC-E-017@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-022 | employees_parent | FY2013 (2013-04-01〜2014-03-31) | 1908 | 人 | 単体 従業員数 | S-HVC-E-017@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-023 | net_sales_consolidated | FY2013 (2013-04-01〜2014-03-31) | 171496 | 百万円 | 連結 売上高 | S-HVC-E-017@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-024 | ordinary_income_consolidated | FY2013 (2013-04-01〜2014-03-31) | 3146 | 百万円 | 連結 経常利益 | S-HVC-E-017@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-025 | completed_works_parent | FY2014 (2014-04-01〜2015-03-31) | 162721 | 百万円 | 単体（提出会社）完成工事高 | S-SANKI-E-002@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-026 | gross_profit_on_completed_works_parent | FY2014 (2014-04-01〜2015-03-31) | 14600 | 百万円 | 単体 完成工事総利益 | S-SANKI-E-002@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-027 | industrial_completed_works_parent | FY2014 (2014-04-01〜2015-03-31) | 45307 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-SANKI-E-002@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-028 | industrial_orders_parent | FY2014 (2014-04-01〜2015-03-31) | 45169 | 百万円 | 単体 産業設備/産業空調 受注高 | S-SANKI-E-002@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-029 | orders_parent | FY2014 (2014-04-01〜2015-03-31) | 159197 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-SANKI-E-002@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-030 | backlog_parent | FY2014 (2014-04-01〜2015-03-31) | 96685 | 百万円 | 単体 次期繰越高 | S-SANKI-E-002@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-031 | employees_parent | FY2014 (2014-04-01〜2015-03-31) | 1908 | 人 | 単体 従業員数 | S-SANKI-E-002@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-032 | net_sales_consolidated | FY2014 (2014-04-01〜2015-03-31) | 179598 | 百万円 | 連結 売上高 | S-SANKI-E-002@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-033 | ordinary_income_consolidated | FY2014 (2014-04-01〜2015-03-31) | 3809 | 百万円 | 連結 経常利益 | S-SANKI-E-002@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-034 | completed_works_parent | FY2015 (2015-04-01〜2016-03-31) | 160845 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-018@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-035 | gross_profit_on_completed_works_parent | FY2015 (2015-04-01〜2016-03-31) | 19299 | 百万円 | 単体 完成工事総利益 | S-HVC-E-018@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-036 | industrial_completed_works_parent | FY2015 (2015-04-01〜2016-03-31) | 50832 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-018@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-037 | industrial_orders_parent | FY2015 (2015-04-01〜2016-03-31) | 51320 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-018@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-038 | orders_parent | FY2015 (2015-04-01〜2016-03-31) | 162122 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-018@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-039 | backlog_parent | FY2015 (2015-04-01〜2016-03-31) | 96429 | 百万円 | 単体 次期繰越高 | S-HVC-E-018@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-040 | employees_parent | FY2015 (2015-04-01〜2016-03-31) | 1926 | 人 | 単体 従業員数 | S-HVC-E-018@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-041 | net_sales_consolidated | FY2015 (2015-04-01〜2016-03-31) | 178901 | 百万円 | 連結 売上高 | S-HVC-E-018@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-042 | ordinary_income_consolidated | FY2015 (2015-04-01〜2016-03-31) | 8135 | 百万円 | 連結 経常利益 | S-HVC-E-018@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-043 | completed_works_parent | FY2016 (2016-04-01〜2017-03-31) | 149053 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-019@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-044 | gross_profit_on_completed_works_parent | FY2016 (2016-04-01〜2017-03-31) | 18599 | 百万円 | 単体 完成工事総利益 | S-HVC-E-019@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-045 | industrial_completed_works_parent | FY2016 (2016-04-01〜2017-03-31) | 48114 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-019@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-046 | industrial_orders_parent | FY2016 (2016-04-01〜2017-03-31) | 48533 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-019@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-047 | orders_parent | FY2016 (2016-04-01〜2017-03-31) | 158772 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-019@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-048 | backlog_parent | FY2016 (2016-04-01〜2017-03-31) | 104555 | 百万円 | 単体 次期繰越高 | S-HVC-E-019@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-049 | employees_parent | FY2016 (2016-04-01〜2017-03-31) | 1933 | 人 | 単体 従業員数 | S-HVC-E-019@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-050 | net_sales_consolidated | FY2016 (2016-04-01〜2017-03-31) | 168512 | 百万円 | 連結 売上高 | S-HVC-E-019@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-051 | ordinary_income_consolidated | FY2016 (2016-04-01〜2017-03-31) | 6880 | 百万円 | 連結 経常利益 | S-HVC-E-019@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-052 | completed_works_parent | FY2017 (2017-04-01〜2018-03-31) | 149828 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-020@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-053 | gross_profit_on_completed_works_parent | FY2017 (2017-04-01〜2018-03-31) | 20263 | 百万円 | 単体 完成工事総利益 | S-HVC-E-020@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-054 | industrial_completed_works_parent | FY2017 (2017-04-01〜2018-03-31) | 45507 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-020@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-055 | industrial_orders_parent | FY2017 (2017-04-01〜2018-03-31) | 58060 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-020@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-056 | orders_parent | FY2017 (2017-04-01〜2018-03-31) | 174724 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-020@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-057 | backlog_parent | FY2017 (2017-04-01〜2018-03-31) | 127695 | 百万円 | 単体 次期繰越高 | S-HVC-E-020@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-058 | employees_parent | FY2017 (2017-04-01〜2018-03-31) | 1969 | 人 | 単体 従業員数 | S-HVC-E-020@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-059 | net_sales_consolidated | FY2017 (2017-04-01〜2018-03-31) | 170157 | 百万円 | 連結 売上高 | S-HVC-E-020@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-060 | ordinary_income_consolidated | FY2017 (2017-04-01〜2018-03-31) | 7434 | 百万円 | 連結 経常利益 | S-HVC-E-020@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-061 | completed_works_parent | FY2018 (2018-04-01〜2019-03-31) | 190256 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-021@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-062 | gross_profit_on_completed_works_parent | FY2018 (2018-04-01〜2019-03-31) | 26795 | 百万円 | 単体 完成工事総利益 | S-HVC-E-021@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-063 | industrial_completed_works_parent | FY2018 (2018-04-01〜2019-03-31) | 72215 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-021@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-064 | industrial_orders_parent | FY2018 (2018-04-01〜2019-03-31) | 81336 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-021@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-065 | orders_parent | FY2018 (2018-04-01〜2019-03-31) | 199329 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-021@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-066 | backlog_parent | FY2018 (2018-04-01〜2019-03-31) | 134842 | 百万円 | 単体 次期繰越高 | S-HVC-E-021@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-067 | employees_parent | FY2018 (2018-04-01〜2019-03-31) | 1967 | 人 | 単体 従業員数 | S-HVC-E-021@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-068 | net_sales_consolidated | FY2018 (2018-04-01〜2019-03-31) | 212314 | 百万円 | 連結 売上高 | S-HVC-E-021@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-069 | ordinary_income_consolidated | FY2018 (2018-04-01〜2019-03-31) | 11204 | 百万円 | 連結 経常利益 | S-HVC-E-021@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-070 | completed_works_parent | FY2019 (2019-04-01〜2020-03-31) | 183881 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-022@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-071 | gross_profit_on_completed_works_parent | FY2019 (2019-04-01〜2020-03-31) | 27205 | 百万円 | 単体 完成工事総利益 | S-HVC-E-022@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-072 | industrial_completed_works_parent | FY2019 (2019-04-01〜2020-03-31) | 65131 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-022@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-073 | industrial_orders_parent | FY2019 (2019-04-01〜2020-03-31) | 55131 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-022@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-074 | orders_parent | FY2019 (2019-04-01〜2020-03-31) | 171546 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-022@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-075 | backlog_parent | FY2019 (2019-04-01〜2020-03-31) | 120297 | 百万円 | 単体 次期繰越高 | S-HVC-E-022@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-076 | employees_parent | FY2019 (2019-04-01〜2020-03-31) | 1992 | 人 | 単体 従業員数 | S-HVC-E-022@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-077 | net_sales_consolidated | FY2019 (2019-04-01〜2020-03-31) | 207684 | 百万円 | 連結 売上高 | S-HVC-E-022@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-078 | ordinary_income_consolidated | FY2019 (2019-04-01〜2020-03-31) | 11224 | 百万円 | 連結 経常利益 | S-HVC-E-022@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-079 | completed_works_parent | FY2020 (2020-04-01〜2021-03-31) | 166503 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-023@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-080 | gross_profit_on_completed_works_parent | FY2020 (2020-04-01〜2021-03-31) | 23659 | 百万円 | 単体 完成工事総利益 | S-HVC-E-023@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-081 | industrial_completed_works_parent | FY2020 (2020-04-01〜2021-03-31) | 61450 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-023@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-082 | industrial_orders_parent | FY2020 (2020-04-01〜2021-03-31) | 57111 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-023@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-083 | orders_parent | FY2020 (2020-04-01〜2021-03-31) | 175555 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-023@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-084 | backlog_parent | FY2020 (2020-04-01〜2021-03-31) | 126973 | 百万円 | 単体 次期繰越高 | S-HVC-E-023@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-085 | employees_parent | FY2020 (2020-04-01〜2021-03-31) | 2048 | 人 | 単体 従業員数 | S-HVC-E-023@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-086 | net_sales_consolidated | FY2020 (2020-04-01〜2021-03-31) | 190067 | 百万円 | 連結 売上高 | S-HVC-E-023@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-087 | ordinary_income_consolidated | FY2020 (2020-04-01〜2021-03-31) | 8196 | 百万円 | 連結 経常利益 | S-HVC-E-023@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-088 | completed_works_parent | FY2021 (2021-04-01〜2022-03-31) | 171134 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-024@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-089 | gross_profit_on_completed_works_parent | FY2021 (2021-04-01〜2022-03-31) | 25552 | 百万円 | 単体 完成工事総利益 | S-HVC-E-024@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-090 | industrial_completed_works_parent | FY2021 (2021-04-01〜2022-03-31) | 55176 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-024@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-091 | industrial_orders_parent | FY2021 (2021-04-01〜2022-03-31) | 59915 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-024@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-092 | orders_parent | FY2021 (2021-04-01〜2022-03-31) | 177179 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-024@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-093 | backlog_parent | FY2021 (2021-04-01〜2022-03-31) | 130607 | 百万円 | 単体 次期繰越高 | S-HVC-E-024@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-094 | employees_parent | FY2021 (2021-04-01〜2022-03-31) | 2096 | 人 | 単体 従業員数 | S-HVC-E-024@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-095 | net_sales_consolidated | FY2021 (2021-04-01〜2022-03-31) | 193189 | 百万円 | 連結 売上高 | S-HVC-E-024@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-096 | ordinary_income_consolidated | FY2021 (2021-04-01〜2022-03-31) | 9817 | 百万円 | 連結 経常利益 | S-HVC-E-024@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-097 | completed_works_parent | FY2022 (2022-04-01〜2023-03-31) | 166644 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-025@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-098 | gross_profit_on_completed_works_parent | FY2022 (2022-04-01〜2023-03-31) | 22263 | 百万円 | 単体 完成工事総利益 | S-HVC-E-025@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-099 | industrial_completed_works_parent | FY2022 (2022-04-01〜2023-03-31) | 56159 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-025@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-100 | industrial_orders_parent | FY2022 (2022-04-01〜2023-03-31) | 75548 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-025@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-101 | orders_parent | FY2022 (2022-04-01〜2023-03-31) | 209263 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-025@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-102 | backlog_parent | FY2022 (2022-04-01〜2023-03-31) | 170754 | 百万円 | 単体 次期繰越高 | S-HVC-E-025@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-103 | employees_parent | FY2022 (2022-04-01〜2023-03-31) | 2073 | 人 | 単体 従業員数 | S-HVC-E-025@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-104 | net_sales_consolidated | FY2022 (2022-04-01〜2023-03-31) | 190865 | 百万円 | 連結 売上高 | S-HVC-E-025@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-105 | ordinary_income_consolidated | FY2022 (2022-04-01〜2023-03-31) | 6247 | 百万円 | 連結 経常利益 | S-HVC-E-025@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-106 | completed_works_parent | FY2023 (2023-04-01〜2024-03-31) | 194604 | 百万円 | 単体（提出会社）完成工事高 | S-SANKI-E-001@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-107 | gross_profit_on_completed_works_parent | FY2023 (2023-04-01〜2024-03-31) | 28599 | 百万円 | 単体 完成工事総利益 | S-SANKI-E-001@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-108 | industrial_completed_works_parent | FY2023 (2023-04-01〜2024-03-31) | 76264 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-SANKI-E-001@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-109 | industrial_orders_parent | FY2023 (2023-04-01〜2024-03-31) | 87605 | 百万円 | 単体 産業設備/産業空調 受注高 | S-SANKI-E-001@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-110 | orders_parent | FY2023 (2023-04-01〜2024-03-31) | 203583 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-SANKI-E-001@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-111 | backlog_parent | FY2023 (2023-04-01〜2024-03-31) | 177253 | 百万円 | 単体 次期繰越高 | S-SANKI-E-001@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-112 | employees_parent | FY2023 (2023-04-01〜2024-03-31) | 2100 | 人 | 単体 従業員数 | S-SANKI-E-001@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-113 | net_sales_consolidated | FY2023 (2023-04-01〜2024-03-31) | 221920 | 百万円 | 連結 売上高 | S-SANKI-E-001@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-114 | ordinary_income_consolidated | FY2023 (2023-04-01〜2024-03-31) | 12750 | 百万円 | 連結 経常利益 | S-SANKI-E-001@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-115 | completed_works_parent | FY2024 (2024-04-01〜2025-03-31) | 222211 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-026@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-116 | gross_profit_on_completed_works_parent | FY2024 (2024-04-01〜2025-03-31) | 40890 | 百万円 | 単体 完成工事総利益 | S-HVC-E-026@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-117 | industrial_completed_works_parent | FY2024 (2024-04-01〜2025-03-31) | 87663 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-026@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-118 | industrial_orders_parent | FY2024 (2024-04-01〜2025-03-31) | 90658 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-026@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-119 | orders_parent | FY2024 (2024-04-01〜2025-03-31) | 236768 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-026@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-120 | backlog_parent | FY2024 (2024-04-01〜2025-03-31) | 189271 | 百万円 | 単体 次期繰越高 | S-HVC-E-026@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-121 | employees_parent | FY2024 (2024-04-01〜2025-03-31) | 2102 | 人 | 単体 従業員数 | S-HVC-E-026@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-122 | net_sales_consolidated | FY2024 (2024-04-01〜2025-03-31) | 253136 | 百万円 | 連結 売上高 | S-HVC-E-026@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-123 | ordinary_income_consolidated | FY2024 (2024-04-01〜2025-03-31) | 23071 | 百万円 | 連結 経常利益 | S-HVC-E-026@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-124 | completed_works_parent | FY2025 (2025-04-01〜2026-03-31) | 220235 | 百万円 | 単体（提出会社）完成工事高 | S-HVC-E-027@提出会社損益計算書／工事高表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-125 | gross_profit_on_completed_works_parent | FY2025 (2025-04-01〜2026-03-31) | 48535 | 百万円 | 単体 完成工事総利益 | S-HVC-E-027@提出会社損益計算書 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-126 | industrial_completed_works_parent | FY2025 (2025-04-01〜2026-03-31) | 87159 | 百万円 | 単体 産業設備/産業空調 完成工事高・売上高 | S-HVC-E-027@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-127 | industrial_orders_parent | FY2025 (2025-04-01〜2026-03-31) | 86175 | 百万円 | 単体 産業設備/産業空調 受注高 | S-HVC-E-027@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-128 | orders_parent | FY2025 (2025-04-01〜2026-03-31) | 263512 | 百万円 | 単体 受注高（SANKIは不動産含む合計） | S-HVC-E-027@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-129 | backlog_parent | FY2025 (2025-04-01〜2026-03-31) | 229956 | 百万円 | 単体 次期繰越高 | S-HVC-E-027@受注・完成工事高（部門別）表 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-130 | employees_parent | FY2025 (2025-04-01〜2026-03-31) | 2128 | 人 | 単体 従業員数 | S-HVC-E-027@【主要な経営指標等の推移】提出会社 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-131 | net_sales_consolidated | FY2025 (2025-04-01〜2026-03-31) | 254674 | 百万円 | 連結 売上高 | S-HVC-E-027@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-132 | ordinary_income_consolidated | FY2025 (2025-04-01〜2026-03-31) | 29287 | 百万円 | 連結 経常利益 | S-HVC-E-027@【主要な経営指標等の推移】連結 | 有報原本PDFからpdftotext -layoutで機械抽出（RUN-HVC-E-01〜03入力）。名目値。 |
+| M-HVC-E-278 | facility_systems_sales_parent | FY2011 (2011-04-01〜2012-03-31) | 3127 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-016@前期欄 提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-279 | facility_systems_sales_parent | FY2012 (2012-04-01〜2013-03-31) | 4369 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-016@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-280 | facility_systems_sales_parent | FY2013 (2013-04-01〜2014-03-31) | 4722 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-017@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-281 | facility_systems_sales_parent | FY2014 (2014-04-01〜2015-03-31) | 5497 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-SANKI-E-002@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-282 | facility_systems_sales_parent | FY2015 (2015-04-01〜2016-03-31) | 7041 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-018@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-283 | facility_systems_sales_parent | FY2016 (2016-04-01〜2017-03-31) | 9240 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-019@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-284 | facility_systems_sales_parent | FY2017 (2017-04-01〜2018-03-31) | 8026 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-020@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-285 | facility_systems_sales_parent | FY2018 (2018-04-01〜2019-03-31) | 10284 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-021@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-286 | facility_systems_sales_parent | FY2019 (2019-04-01〜2020-03-31) | 10350 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-022@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-287 | facility_systems_sales_parent | FY2020 (2020-04-01〜2021-03-31) | 10437 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-023@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-288 | facility_systems_sales_parent | FY2021 (2021-04-01〜2022-03-31) | 10436 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-024@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-289 | facility_systems_sales_parent | FY2022 (2022-04-01〜2023-03-31) | 10986 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-025@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-290 | facility_systems_sales_parent | FY2023 (2023-04-01〜2024-03-31) | 13911 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-SANKI-E-001@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-291 | facility_systems_sales_parent | FY2024 (2024-04-01〜2025-03-31) | 12614 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-026@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-292 | facility_systems_sales_parent | FY2025 (2025-04-01〜2026-03-31) | 12655 | 百万円 | 単体 ファシリティシステム部門 売上高 | S-HVC-E-027@提出会社 受注高、売上高及び繰越高（部門別）表 | 有報原本から抽出。FY2016の前期欄(9,565)とFY2015当期欄(7,041)は組替で不一致、各期当期欄を採用。 |
+| M-HVC-E-293 | scope3_emissions | 2020年度 | 6404525 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-294 | scope3_cat11_emissions | 2020年度 | 6027209 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-295 | scope3_cat1_emissions | 2020年度 | 349779 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-296 | scope3_emissions | 2022年度 | 4007899 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-297 | scope3_cat11_emissions | 2022年度 | 3621085 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-298 | scope3_cat1_emissions | 2022年度 | 362454 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-299 | scope3_emissions | 2023年度 | 4081954 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-300 | scope3_cat11_emissions | 2023年度 | 3584779 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-301 | scope3_cat1_emissions | 2023年度 | 474682 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-302 | scope3_emissions | 2024年度 | 3087739 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-303 | scope3_cat11_emissions | 2024年度 | 2568384 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-304 | scope3_cat1_emissions | 2024年度 | 497693 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-305 | scope3_emissions | 2025年度 | 2403295 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-306 | scope3_cat11_emissions | 2025年度 | 1911064 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
+| M-HVC-E-307 | scope3_cat1_emissions | 2025年度 | 469438 | t-CO2 | 三機工業グループ | S-HVC-E-031@温室効果ガス排出量データ表 | 自社公表（第三者保証報告あり・本文未読） |
 
-## 仮説（全版・全状態 4）
+## 仮説（全版・全状態 8）
 
 - **H-SANKI-E-01** v1 状態=candidate 置換元=- 作成=SANKI-equipment-W1 企業=SANKI
   - 主張：三機工業の建築設備事業の収益機会は需要ではなく施工・調整の人的容量（施工要員・技術者・協力会社）で上限が決まり、省力化技術（測定ロボット、BIM/CAD自動化、研修）と案件選別がその上限と粗利率を動かす。
@@ -139,18 +381,54 @@
 - **H-SANKI-E-04** v1 状態=candidate 置換元=- 作成=SANKI-equipment-W1 企業=SANKI
   - 主張：三井系との関係は資本支配ではなく、受注先（三井不動産）・取引金融機関・社外役員の出自を通じた顧客・資金・人材の関係であり、事業境界を三井グループに拡張しても設備技術上の意思決定権は得られない。
   - 予測：三井系企業の議決権保有割合は上位に現れず、受注関係は個別工事単位で発生する; 三井不動産案件の売上比率は有報で個別開示されない ／ 反証条件：三井系事業会社の合計保有比率が20%超、または役員派遣・技術契約が確認されれば棄却。
+- **H-HVC-E-01** v2 状態=registered 置換元=H-SANKI-E-01 作成=XFER-equipment-HVC-W2 企業=TAKASAGO,SANKI,SHINRYO
+  - 主張：空調設備工事会社の粗利率は、個社の要員数の上限ではなく業界共通の施工容量逼迫（受注が完成工事を上回り繰越高/完成工事高が上昇する局面）に連動し、容量制約は数量の上限より価格・採算（受注選別）として現れる。
+  - 予測：未使用の同業（新日本空調・大気社・ダイダン・朝日工業社・日比谷総合設備）でもFY2022→FY2025に完成工事総利益率が+5pt以上上昇し、その年差分は高砂・三機と正相関（r>0.4）する; FY2000〜FY2010（未使用期間）でも、2社以上で繰越高/完成工事高が上昇した局面の1〜2期後に粗利率が上昇し、繰越高/完成工事高が低下した局面（例：2008〜2010年度）に粗利率が低下する; 従業員数横ばいでも1人当たり完成工事高は年±25%程度変動し得る（数量上限は硬直的でない） ／ 反証条件：同業他社の過半でFY2022→FY2025の粗利率上昇が+2pt未満、または繰越高/完成工事高が複数社で低下している期に粗利率が複数社同時に2pt以上上昇する場合は棄却。
+  - 改訂理由：H-SANKI-E-01の「人的容量が上限」はFY2016→FY2018（従業員+1.8%で売上+27.6%）とFY2022→FY2024で反証条件に該当し、強い形は支持されない（V-HVC-E-008、K-HVC-E-003）。一方で3社の粗利率が同時に上昇し（C-HVC-E-006）、容量逼迫が価格として現れる形に修正。
+- **H-HVC-E-03** v2 状態=registered 置換元=H-TAKASAGO-E-02 作成=XFER-equipment-HVC-W2 企業=TAKASAGO,SANKI,SHINRYO
+  - 主張：空調設備工事3社は、自社施工建物の建物LCA/ホールライフカーボン算定結果（算定境界・機能単位を明示した定量値）を、2028年度目途の建築物LCA制度開始より前には開示しない。
+  - 予測：2028年3月末までに3社いずれも自社施工物件のLCA算定結果（A1〜C4等の段階別値）を統合報告書・ウェブで公表しない; 先行する動きは個別資材の採用（例：三機のGXスチール採用、C-HVC-E-011）や算定ツール整備の発表に留まる ／ 反証条件：2028年3月末までに3社のいずれかが自社施工（または設計施工）建物1件以上のLCA算定結果を算定境界とともに公表した場合は棄却。
+  - 改訂理由：H-TAKASAGO-E-02はScope3構造・設備投資配分・LCA開示時期の3命題を束ねており最小でない。検証可能かつ同業へ転用可能なLCA開示時期のみに縮約し、制度スケジュールを行政資料（C-HVC-E-022）で確認した。Scope3構造はH-HVC-E-05へ分離。
+- **H-HVC-E-04** v2 状態=registered 置換元=H-TAKASAGO-E-03 作成=XFER-equipment-HVC-W2 企業=TAKASAGO,SANKI
+  - 主張：高砂熱学の運用期収益（保守・メンテナンス）は施工高にほぼ比例し、連結売上比は約8%で構造的に安定している。運用期への事業転換は売上構成にはまだ現れておらず、比率を動かすのは買収である。
+  - 予測：FY2026〜FY2028の保守・メンテナンス売上比は、買収寄与を除けば7.5〜8.5%に留まる; 比率が9%を超える期があれば、その増分の過半は新規連結子会社による ／ 反証条件：買収寄与を除いた保守・メンテナンス売上比が9.0%以上となる期がFY2026〜FY2028に1期でもある、または有機的な保守売上成長率が施工売上成長率を3期連続で上回る場合は棄却。
+  - 改訂理由：H-TAKASAGO-E-03の反証条件「保守売上比が3期以上横ばい」は未使用期間FY2014〜FY2025の12年間で既に成立（C-HVC-E-023）。将来予測（10%接近）だけを残すと過去の基準率を無視するため、基準率を明示した対立仮説形に修正。
+- **H-HVC-E-05** v2 状態=registered 置換元=H-SANKI-E-03 作成=XFER-equipment-HVC-W2 企業=SANKI,SHINRYO,TAKASAGO
+  - 主張：空調設備工事会社のScope3カテゴリ11（販売した製品の使用）の年次変動は、電力排出係数の変化や機器効率よりも、当該年度に引き渡した設備の構成（大型のエネルギー消費設備の有無）と算定範囲に支配され、Cat11の売上原単位は単調に推移しない。
+  - 予測：三機が算定注記を開示した場合、排出係数を2020年度値に固定した再計算でもCat11削減（2020→2025年度、-68%）の75%以上が残る; FY2026〜FY2028に3社のうち少なくとも1社でCat11（またはScope3）原単位が前年比+20%以上となる年がある; カテゴリ1の売上原単位は±20%の範囲で推移する（金額ベース算定） ／ 反証条件：算定注記で2020→2025年度のCat11減少の50%超が排出係数・使用年数等の前提変更によると示される場合、または3社のCat11原単位がFY2026〜FY2028に全社とも単調減少し、それが納入設備の効率実績で説明される場合は棄却。
+  - 改訂理由：H-SANKI-E-03の「排出係数依存」は感度評価で否定的（係数30%低下でも原単位低下の約25%、C-HVC-E-014）。一方、Cat1が売上と同率で動きCat11だけが急減すること、新菱でも原単位が非単調であること（C-HVC-E-016）から、構成・算定範囲の主因仮説に絞って転用可能な形に修正。
 
-## 検証（0）
+## 検証（7）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
+| V-HVC-E-008 | H-SANKI-E-01 | mixed | True | FY2012〜FY2025 | XFER-equipment-HVC-W2 (opus/high) | 未使用期間FY2012〜FY2022を含む14期で、従業員横ばい（±2%）かつ繰越高2期連続増の窓を抽出し、売上・粗利の伸びを受注と比較（RUN-HVC-E-02） | 該当6窓のうちFY2020→22・FY2023→25は売上が受注に遅れ予測どおりだが、FY2016→18（売上+27.6%、受注+25.5%、粗利+44%）とFY2022→24（売上+33.3%＞受注+13.1%）は反証条件（従業員横ばいでも売上・粗利が受注と同率以上で増加）に該当。従業員1人当たり完成工事高はFY2018に単年+27%動き、人的容量は硬直的上限ではない。繰越高/完成工事高はFY2015 0.60→FY2025 1.04年に上昇しており、逼迫自体は観測される。 |  |
+| V-HVC-E-009 | H-SANKI-E-02 | mixed | True | FY2011〜FY2025 | XFER-equipment-HVC-W2 (opus/high) | 産業空調受注の変動幅を非産業受注と比較し、同業（高砂）産業受注との同期性を確認（RUN-HVC-E-03）。FY2025有報で極低湿度案件の受注記載を確認 | 産業空調受注の変動幅は非産業の1.86倍（高砂1.43倍）、2社の産業受注は相関0.69で同期し、共通の設備投資循環への感応は支持される。ただし受注構成の一方向的な産業シフトは見られず（産業受注比率FY2023 43.0%→FY2025 32.7%）、需要指標（半導体・電池投資）とは未照合。極低湿度案件はFY2025有報に受注記載なし（予測の判定期限は2〜3期後で未到来）。 |  |
+| V-HVC-E-010 | H-SANKI-E-03 | mixed | True | 2020〜2025年度 | XFER-equipment-HVC-W2 (opus/high) | 三機公表の2020〜2025年度カテゴリ別排出量でCat11を売上量と原単位に分解し、排出係数変化の感度上限を評価（RUN-HVC-E-04）。目標値との整合を確認 | Cat11は-68%、売上は+34%で原単位-76%。係数が30%低下と仮定しても原単位低下の約25%しか説明できず、予測1（係数固定で削減率が大幅縮小）は支持されない。Cat1は売上と同率で増え、Cat11だけが急減しているため、物理的排出の減少でもない。2030年目標（25%減）が達成済み実績（62%減）より緩いまま維持されており、会社自身が水準の持続を前提としていないことと整合。「算定前提への依存」のうち係数部分は反証、製品構成・算定範囲部分は未決。 |  |
+| V-HVC-E-011 | H-SANKI-E-04 | supports | True | 2013-03〜2026-03 | XFER-equipment-HVC-W2 (opus/high) | 未使用時点（2013年3月末）と最新（2026年3月末）の大株主・政策保有株式による反証条件の照合 | 2013年3月末は三井生命9.00%が筆頭だが三井系事業会社は上位10位になく、2026年3月末も同様。三井不動産株式は半減し相互保有は無。反証条件（三井系事業会社合計20%超、役員派遣・技術契約）に該当する証拠なし。 |  |
+| V-HVC-E-013 | H-SANKI-E-01 | mixed | True | FY2012〜FY2025 | XFER-equipment-HVC-W2 (opus/high) | 転用検定：高砂熱学の受注・繰越・従業員・粗利（FY2012〜FY2025）（RUN-HVC-E-02） | 高砂は従業員をFY2020→25に+16.7%増やしたが繰越高/完成工事高は0.96→1.21年に上昇し、受注が完成工事を上回る逼迫は同様に観測される。従業員横ばい窓FY2020→22では売上+15%・受注+19%で同率に近く、硬直的上限の証拠は弱い。 |  |
+| V-HVC-E-015 | H-SANKI-E-03 | supports | True | 2020〜2024年度 | XFER-equipment-HVC-W2 (opus/high) | 転用検定：新菱冷熱のScope3売上原単位（2020〜2024年度）（RUN-HVC-E-04） | 新菱の原単位は32→46→32→20→18千t/十億円と非単調で、2021年度に+45%。排出係数の緩やかな変化では説明できない年次変動があり、構成・算定範囲依存の方向と整合。 |  |
+| V-HVC-E-017 | H-SANKI-E-02 | mixed | True | FY2011〜FY2025 | XFER-equipment-HVC-W2 (opus/high) | 転用検定：高砂熱学の産業設備受注の変動性（RUN-HVC-E-03） | 高砂でも産業設備受注の変動幅は一般設備の1.43倍。ただしFY2025は産業受注が-13%減の一方で一般設備受注が+34%増え、総受注は増加しており、産業比率上昇が全社の受注変動を拡大するとは限らない。 |  |
 
-## 転用（0）
+## 転用（9）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
+| X-HVC-E-001 | H-TAKASAGO-E-01 | TAKASAGO | SANKI | refuted | V-HVC-E-012 | 三機は産業空調部門を開示しており同型の検定が可能。区分定義は異なる（高砂は一般/産業設備、三機は部門）。転用先でも反例（K-HVC-E-002）。 |
+| X-HVC-E-003 | H-SANKI-E-01 | SANKI | TAKASAGO | partially_supported | V-HVC-E-013 | 高砂は増員しつつ繰越が積み上がる。逼迫は観測されるが要員数の硬直的上限は支持されない。修正版はH-HVC-E-01（3社）。 |
+| X-HVC-E-004 | H-SANKI-E-01 | SANKI | SHINRYO | not_applicable |  | 新菱は受注残・従業員の時系列（FY2020〜2023）が不足。粗利率の同期性のみH-HVC-E-01の材料。 |
+| X-HVC-E-005 | H-TAKASAGO-E-03 | TAKASAGO | SANKI | partially_supported | V-HVC-E-014 | 三機のファシリティシステム部門は2011〜2023年に比率上昇、その後低下。部門定義の差に注意。 |
+| X-HVC-E-006 | H-SANKI-E-03 | SANKI | SHINRYO | supported | V-HVC-E-015 | 原単位の非単調性は支持。ただし係数・範囲の分解は未実施。 |
+| X-HVC-E-007 | H-SHINRYO-E-03 | SHINRYO | SANKI | refuted | V-HVC-E-016 | Cat11比率の恒常性は三機で不成立（K-HVC-E-005）。 |
+| X-HVC-E-008 | H-SANKI-E-02 | SANKI | TAKASAGO | partially_supported | V-HVC-E-017 | 産業受注の高変動・同期性は共通。全社受注の変動拡大は高砂では一般設備が相殺。 |
+| X-HVC-E-009 | H-SANKI-E-04 | SANKI | TAKASAGO | not_applicable |  | 三井系に固有の命題。高砂は親会社なし・生保＋共栄会＋従業員持株会という類似の株主構造（C-HVC-E-021）を持つが、旧財閥グループとの関係という命題自体は移転しない。 |
+| X-HVC-E-011 | H-SHINRYO-E-04 | SHINRYO | SANKI | not_applicable |  | 三機は不動産事業を部門として保持（部門表）。分離の証拠なし。 |
 
-## 反例（0）
+## 反例（4）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
+| K-HVC-E-002 | H-TAKASAGO-E-01 | SANKI | TAKASAGO,SANKI | open | TAKASAGO-equipment-validation,SANKI-equipment-validation | 三機でFY2023→FY2025に産業空調比率が横ばいのまま粗利率が+7.3pt上昇。 |
+| K-HVC-E-003 | H-SANKI-E-01 | SANKI | SANKI,TAKASAGO | open | SANKI-equipment-validation,TAKASAGO-equipment-validation | FY2016→FY2018に従業員+1.8%で完成工事高+27.6%・粗利+44%（受注+25.5%）。人的容量が硬直的上限という形の反例。 |
+| K-HVC-E-004 | H-SANKI-E-03 | SANKI | SANKI | open | SANKI-equipment-validation | Cat11原単位-76%に対し排出係数の感度上限は約25%（30%低下仮定）。係数依存の部分の反例。 |
+| K-HVC-E-005 | H-SHINRYO-E-03 | SANKI | SHINRYO | open | SHINRYO-equipment-validation | 三機のCat11比率が94.1%→79.5%へ低下。Cat11比率9割超は同業の構造的定数ではない。 |

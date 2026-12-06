@@ -4,23 +4,64 @@
 
 ```json
 {
- "status": "unverified",
- "legal_name": null,
- "legal_name_en": null,
- "corporate_number": null,
- "securities_code": null,
- "listed": null,
- "established": null,
- "headquarters": null,
- "boundaries": [],
- "consolidation_notes": null,
- "single_source_fields": null,
- "verification_issues": null,
- "source_ids": []
+ "status": "verified",
+ "legal_name": "住友商事株式会社",
+ "legal_name_en": "Sumitomo Corporation",
+ "corporate_number": "1010001008692",
+ "securities_code": "8053",
+ "listed": true,
+ "established": "1919-12-24（大阪北港株式会社として設立。1952年に住友商事へ改称）",
+ "headquarters": "東京都千代田区（2018年9月に中央区から本店移転）",
+ "boundaries": [
+  {
+   "period": "1919-1952",
+   "entity": "大阪北港→住友土地工務→日本建設産業→住友商事",
+   "relation": "predecessor",
+   "scope_note": "同一法人の商号変更。1950年に設計監理部門を日建設計として分離",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001"
+   ]
+  },
+  {
+   "period": "FY2014-FY2025",
+   "entity": "住友商事株式会社連結",
+   "relation": "self",
+   "scope_note": "IFRS連結。単体（提出会社）は別指標。SCSK・サミット等の子会社と持分法適用会社（JCOM、三井住友ファイナンス＆リース等）を含む／含まない範囲に注意",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001",
+    "S-SUMITOMO_CORP-G-002"
+   ]
+  },
+  {
+   "period": "2026-03",
+   "entity": "SCSK株式会社",
+   "relation": "subsidiary",
+   "scope_note": "公開買付けにより上場廃止、完全子会社化の方向",
+   "source_ids": [
+    "S-SUMITOMO_CORP-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結IFRS（FY2014以降確認）。1株指標は2026年7月1日の4分割前基準。法人番号は未取得（国税庁サイト未確認）のためnull。",
+ "single_source_fields": [
+  "corporate_number (SUMITOMO_CORP-equipment-W1B)"
+ ],
+ "verification_issues": [],
+ "source_ids": [
+  "S-SUMITOMO_CORP-G-001",
+  "S-SUMITOMO_CORP-G-002",
+  "S-SUMITOMO_CORP-E-001",
+  "S-SUMITOMO_CORP-E-003",
+  "S-CORE-009",
+  "S-SUMITOMO_CORP-E2-014",
+  "S-SUMITOMO_CORP-E2-001",
+  "S-SUMITOMO_CORP-G2-005",
+  "S-SUMITOMO_CORP-G2-004"
+ ]
 }
 ```
 
-## 資料（7）
+## 資料（25）
 
 | ID | 種別 | 発行者 | 発行日 | 対象期 | アクセス | 重複元 | 表題 | 所在 |
 |---|---|---|---|---|---|---|---|---|
@@ -31,8 +72,26 @@
 | S-SUMITOMO_CORP-E-004 | company_web | 住友商事株式会社 | None | FY2024実績・2035/2050目標 | full |  | 住友商事グループのカーボンニュートラル化（気候関連資料・2026年2月目標更新） | https://www.sumitomocorp.com/-/media/Files/hq/sustainability/climate/climate_ja |
 | S-SUMITOMO_CORP-E-005 | company_web | 住友商事株式会社 | 2026-12 | 2026-12時点の組織・ニュース一覧 | full |  | 住友商事 事業紹介：都市総合開発グループ（公式サイト） | https://www.sumitomocorp.com/ja/jp/business/business04 |
 | S-SUMITOMO_CORP-E-006 | company_web | 住友商事株式会社 | 2026-12 | 2001〜2026年度の有報掲載リスト | partial |  | 住友商事 IR 有価証券報告書一覧ページ（2001-2015 / 2016-2020 / 2021-2025 / 2026-2030） | https://www.sumitomocorp.com/ja/jp/ir/report/yuka |
+| S-SUMITOMO_CORP-E2-001 | securities_report | 住友商事株式会社（EDINET提出） | 2026-06-12 | FY2025 (2025-04-01〜2026-03-31) | partial | S-SUMITOMO_CORP-G-001 | 住友商事 有価証券報告書 第158期（2025年4月〜2026年3月） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YARD.pdf |
+| S-SUMITOMO_CORP-E2-002 | company_web | 住友商事株式会社 | 2026 | FY2024・FY2025 | full |  | ESGデータ GHG排出量（Scope 3） | https://sumitomocorp.disclosure.site/ja/themes/53 |
+| S-SUMITOMO_CORP-E2-003 | company_web | 住友商事株式会社 | 2026 | FY2024・FY2025 | partial |  | 気候変動 ／ 環境 ／ サステナビリティ（取り組み事例：八重洲通フィルテラスZEB Ready、国内不動産のGHG削減） | https://sumitomocorp.disclosure.site/ja/themes/24 |
+| S-SUMITOMO_CORP-E2-004 | company_web | 住友商事株式会社 | 2026 | FY2021〜FY2025 | full |  | ESGデータ 環境関連データ（Scope1・2、エネルギー使用量・電力使用量） | https://sumitomocorp.disclosure.site/ja/themes/18 |
+| S-SUMITOMO_CORP-E2-005 | company_web | エス・シー・ビルサービス株式会社 | 2026 | 2026-12時点 | full |  | 設備管理業務（エス・シー・ビルサービス） | https://www.scb.co.jp/services/equipment |
+| S-SUMITOMO_CORP-E2-006 | company_web | エス・シー・ビルサービス株式会社 | 2026 | 2026-12時点 | full |  | 会社概要・関連会社（エス・シー・ビルサービス） | https://www.scb.co.jp/company/about |
+| S-SUMITOMO_CORP-E2-007 | recruitment | エス・シー・ビルサービス株式会社 | 2026 | 2026-12時点 | full |  | 育成システム・業種に適した資格（エス・シー・ビルサービス） | https://www.scb.co.jp/staff/teaching |
+| S-SUMITOMO_CORP-E2-008 | company_web | 住友商事株式会社 | 2026 | 2026-12時点 | full |  | 都市総合開発：主要グループ会社（営業グループから探す） | https://www.sumitomocorp.com/ja/jp/about/company/scgroup/business/business04 |
+| S-SUMITOMO_CORP-E2-009 | company_web | 北海道地域暖房株式会社 | 2026 | 2026-06時点（従業員）・第56期（売上高） | full |  | 会社概要（北海道地域暖房株式会社） | https://www.chidan.co.jp/web/company/index.php |
+| S-SUMITOMO_CORP-E2-010 | company_web | 北海道地域暖房株式会社 | 2026 | 2026-12時点 | full |  | 熱供給システム（北海道地域暖房株式会社） | https://www.chidan.co.jp/web/district-heat/ |
+| S-SUMITOMO_CORP-E2-011 | corporate_history | 北海道地域暖房株式会社 | 2026 | 1970〜2015の沿革 | full |  | 会社沿革（北海道地域暖房株式会社） | https://www.chidan.co.jp/web/company/history.php |
+| S-SUMITOMO_CORP-E2-012 | company_web | 住商建物株式会社 | 2026 | 1964〜2025沿革 | full |  | 私たちについて（住商建物株式会社 会社案内・沿革） | https://www.sumisho-tatemono.co.jp/company/ |
+| S-SUMITOMO_CORP-E2-013 | recruitment | 住商建物株式会社 | 2026 | 2026-07時点管理実績 | full |  | キャリア採用 募集職種一覧（住商建物） | https://www.sumisho-tatemono.co.jp/recruit/career/ |
+| S-SUMITOMO_CORP-E2-014 | government | 経済産業省（gBizINFO） | 2026-12-05 | 2026-12時点 | full |  | 住友商事株式会社 基本情報（gBizINFO） | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1010001008692 |
+| S-SUMITOMO_CORP-E2-015 | diet_record | 国立国会図書館（国会会議録検索システム） | 1978-04-12 | 1978 | partial |  | 国会会議録 第84回国会 物価等対策特別委員会 第3号（1978-04-12）北海道地域暖房への言及 | https://kokkai.ndl.go.jp/txt/108415061X00319780412/170 |
+| S-SUMITOMO_CORP-E2-016 | diet_record | 国立国会図書館 | 2026-12-06 | 検索実施日2026-12-06 | metadata_only |  | 国会会議録検索API 検索「住友商事 空調」(1件・無関連) | https://kokkai.ndl.go.jp/api/speech?any=%E4%BD%8F%E5%8F%8B%E5%95%86%E4%BA%8B%20%E7%A9%BA%E8%AA%BF&maximumRecords=5&recor |
+| S-SUMITOMO_CORP-E2-017 | academic_paper | 国立情報学研究所 | 2026-12-06 | 検索実施日2026-12-06 | metadata_only |  | CiNii Research 検索「住友商事 空調」(0件) | https://cir.nii.ac.jp/opensearch/all?q=%E4%BD%8F%E5%8F%8B%E5%95%86%E4%BA%8B+%E7%A9%BA%E8%AA%BF&format=json&count=5 |
+| S-TRG-E-007 | news_article | 株式会社インプレス（クラウド Watch） | 2014-12-20 | 2014-12〜2015-02 | partial |  | クラウド Watch データセンターサービスガイド：SCSK netXDC 千葉第2センター（2014-12-20） | https://cloud.watch.impress.co.jp/docs/cdc/dcguide/1110965.html |
 
-## 査読記録の範囲と限界（6）
+## 査読記録の範囲と限界（26）
 
 | ID | 資料 | 範囲 | 限界 |
 |---|---|---|---|
@@ -42,8 +101,28 @@
 | R-SUMITOMO_CORP-E-004 | S-SUMITOMO_CORP-E-004 | partial | pdftotextの文字化け・字間スペースにより一部数値表を完全には検証していない。日付は文書メタデータ(2026-09作成)と本文中の2026年2月設定からの推定で公表日は未確認。 |
 | R-SUMITOMO_CORP-E-005 | S-SUMITOMO_CORP-E-005 | full | 本文は概要と見出しのみ。個別事業（ビル運営、熱源、設備）の技術情報なし。ニュースは見出しのみで本文は未読。 |
 | R-SUMITOMO_CORP-E-006 | S-SUMITOMO_CORP-E-006 | metadata | 2025年度(2026-03期)有報リンク(202603yuho.pdf, 202503yuho.pdf, 2023/20250618.pdf)はHTTP 200だが本文は「Not Found」HTMLで取得不能。最新通期有報の本文は未取得。 |
+| R-SUMITOMO_CORP-E2-001 | S-SUMITOMO_CORP-E2-001 | partial | 連結財務諸表注記、セグメント詳細の大半、関係会社一覧の大半、監査報告は未読。ヒットなしは非存在の証明ではない。pdftotext由来の頁は印字フッタ(N/288)基準。 |
+| R-SUMITOMO_CORP-E2-002 | S-SUMITOMO_CORP-E2-002 | full | 自社開示のみ。第三者保証報告書本体は未取得。Cat11の内訳(製品別)は非開示。 |
+| R-SUMITOMO_CORP-E2-003 | S-SUMITOMO_CORP-E2-003 | partial | 本ページは約5万字のうちZEB・不動産GHG・排出量表付近を抽出。BEI以外の設備仕様・竣工年月以外の詳細は未確認。住友商事自己申告。 |
+| R-SUMITOMO_CORP-E2-004 | S-SUMITOMO_CORP-E2-004 | full | 単体(国内)のビル別エネルギー原単位は未取得。エネルギー使用量はバイオマス燃料を含み発電事業が支配的と解されるが内訳は未確認。 |
+| R-SUMITOMO_CORP-E2-005 | S-SUMITOMO_CORP-E2-005 | full | 営業資料的記述。実績数値や有資格者数は非掲載。 |
+| R-SUMITOMO_CORP-E2-006 | S-SUMITOMO_CORP-E2-006 | full | 従業員数は『約』。決算数値は掲載なし。 |
+| R-SUMITOMO_CORP-E2-007 | S-SUMITOMO_CORP-E2-007 | full | 保有者数は非開示。 |
+| R-SUMITOMO_CORP-E2-008 | S-SUMITOMO_CORP-E2-008 | full | 一覧の最終更新日は未表示。出資比率は本頁では不明。 |
+| R-SUMITOMO_CORP-E2-009 | S-SUMITOMO_CORP-E2-009 | full | 住友商事の出資比率は『出資額順』のみで%は不明。 |
+| R-SUMITOMO_CORP-E2-010 | S-SUMITOMO_CORP-E2-010 | full | 供給熱量・CO2排出係数の数値は本頁に無い。 |
+| R-SUMITOMO_CORP-E2-011 | S-SUMITOMO_CORP-E2-011 | full | 沿革は2015年付近まで抽出。住友商事の資本参加時期は不明。 |
+| R-SUMITOMO_CORP-E2-012 | S-SUMITOMO_CORP-E2-012 | full | 本社設備技術の記述は乏しい。 |
+| R-SUMITOMO_CORP-E2-013 | S-SUMITOMO_CORP-E2-013 | full | 建築設備士等の設備系職種の募集は本ページに無い。 |
+| R-SUMITOMO_CORP-E2-014 | S-SUMITOMO_CORP-E2-014 | full | gBizINFOは法人番号公表サイト・EDINET等の集約。国税庁サイト本体は未照会。従業員4,829人は職場情報総合サイト由来で有報(単体4,938人)と時点・定義が異なる。 |
+| R-SUMITOMO_CORP-E2-015 | S-SUMITOMO_CORP-E2-015 | excerpt | 1978年の質疑で、住友商事との関係は記載なし。文脈情報のみ。 |
+| R-SUMITOMO_CORP-E2-016 | S-SUMITOMO_CORP-E2-016 | metadata | 全文検索の網羅性は保証されない。 |
+| R-SUMITOMO_CORP-E2-017 | S-SUMITOMO_CORP-E2-017 | metadata | CiNii上の論文著者所属表記が『住友商事』でない場合は拾えない。J-STAGE本体・特許(J-PlatPat)は未検索。 |
+| R-TRG-E-007 | S-TRG-E-007 | excerpt | WebFetch要約経由の抜粋。実績PUEではなく目標値。SCSK一次資料は未取得。 |
+| R-TRG-E-015 | S-SUMITOMO_CORP-E-004 | full | Scope3全カテゴリの合計値は本資料にない（サステナビリティサイト未取得）。 |
+| R-TRG-E-016 | S-SUMITOMO_CORP-E-001 | partial | W1で通読済みの資料を検証用に再読。 |
 
-## 主張（38）
+## 主張（68）
 
 | ID | 種別 | 期間 | タグ | 主張 | 証拠 | 限界 |
 |---|---|---|---|---|---|---|
@@ -85,8 +164,38 @@
 | C-SUMITOMO_CORP-E-036 | interpretation | 2024 | w,l,c | 建築物の埋込炭素（鉄鋼・セメント等）やビル運用段階のエネルギー消費原単位に関する数値は、読んだ有報・気候資料の範囲では確認できず、WLCの算定境界は発電・化石権益中心で設計されていると解釈できる。 | S-SUMITOMO_CORP-E-004@Scope1・2・3定義とカテゴリ別排出要因(support) | 資料範囲外のサステナビリティ詳細サイト(Scope3カテゴリ別表)を未取得 |
 | C-SUMITOMO_CORP-E-037 | inference | 1996-2002 | c,o,n,n,e,c,t,i,o,n,s | 1996年銅地金取引事件は、読んだ範囲では建築設備・環境工学上の技術的・制度的接続が確認できず、設備層との関係は「非関連」と分類する。 | S-SUMITOMO_CORP-E-003@経営方針・損益計算書(support) | 事件が全社の統治・内部統制・人事に与えた影響経由の間接接続（リスク管理文化）は別途検討対象 |
 | C-SUMITOMO_CORP-E-038 | inference | 2024 | p,e,o,p,l,e,_,r,o,l,e,s | 提出会社に建築設備士・管工事施工管理技士・エネルギー管理士等の保有者数や設備系専門職の人員配置を示す開示は、読んだ有報・公式事業ページの範囲では確認できなかった。 | S-SUMITOMO_CORP-E-001@【従業員の状況】(context) | 採用ページ・人的資本資料・社員インタビューは未取得のため、存在しないことの証明ではない |
+| C-SUMITOMO_CORP-E2-001 | fact | FY2025 | hvac_air,people_roles | FY2025(2026年3月期)有価証券報告書の【研究開発活動】は『特記事項はありません』であり、FY2023版と同じである。 | S-SUMITOMO_CORP-E2-001@p.92 【研究開発活動】(support) | 単体の研究開発開示のみ。子会社や出資先の技術開発は対象外。 |
+| C-SUMITOMO_CORP-E2-002 | fact | FY2025 | connections,energy | FY2025有報の【設備投資等の概要】は、都市総合開発グループが国内オフィスビルを売却し、国内オフィスビルの土地・建物を取得した旨のみで、金額・設備仕様は記載がない。 | S-SUMITOMO_CORP-E2-001@p.93 【設備投資等の概要】(support) | 連結CF注記には投資不動産取得等の金額があるが設備仕様は不明。 |
+| C-SUMITOMO_CORP-E2-003 | fact | 2026-03-31 | hvac_air,connections | FY2025有報の政策保有株式表に、都市総合開発グループが『空調設備等の取引』を行う東テク株(946,500株、前期末2,308百万円、当期末3,445百万円)が掲載されており、同表(読んだ範囲)にダイキン工業は見当たらない。 | S-SUMITOMO_CORP-E2-001@p.172 政策保有株式表(support) | 表全体ではなく全文grep結果に基づく。ダイキンは売却・基準以下への縮小等の可能性があり理由は不明。期間は2026-03-31。 |
+| C-SUMITOMO_CORP-E2-004 | fact | 2026-03-31 | people_roles | FY2025有報の【従業員の状況】では、連結従業員82,488人(臨時22,032人)のうち都市総合開発セグメントは4,924人(臨時2,428人)で、提出会社は4,938人・平均年齢43.3歳(うち都市総合開発593人)である。 | S-SUMITOMO_CORP-E2-001@p.177 従業員の状況(support) | 職種別・資格別の内訳は非開示。提出会社人数は出向者を含む定義(FY2023の注記に基づく推定、FY2025では注記未確認)。 |
+| C-SUMITOMO_CORP-E2-005 | fact | FY2025 | connections | 住友商事の事業の内容に、都市総合開発グループが『不動産・工業団地・サステナブルシティ・基幹インフラ・デジタルインフラの開発・運営・アセットマネジメント、建設資材の製造・販売、機電設備関連事業』を担う旨が記載され、主要関係会社にアイジー工業・住友商事マシネックス等が挙がる。 | S-SUMITOMO_CORP-E2-001@p.5 【事業の内容】(support) | 個別会社の設備事業の中身は本節では不明。 |
+| C-SUMITOMO_CORP-E2-006 | fact | 2026-12 | hvac_air,connections,people_roles | 住友商事は、ビル設備管理を担うエス・シー・ビルサービス(従業員約1,600名、住商ビルマネージメント100%出資、住商ビルマネージメントは住友商事100%出資)を介して、空調設備管理・電気・給排水・消防設備管理・空気環境測定を事業として行っている。 | S-SUMITOMO_CORP-E2-005@設備管理業務(support); S-SUMITOMO_CORP-E2-006@会社概要表(support); S-SUMITOMO_CORP-E2-008@国内表(support) | 『約1,600名』は同社公表、住友商事の連結有報では10.0=従業員規模区分のみ。いずれも自己申告。 |
+| C-SUMITOMO_CORP-E2-007 | fact | 2026-12 | hvac_air,connections | エス・シー・ビルサービスは、空調設備管理で建築物衛生法・フロン排出抑制法を遵守した冷却塔の清掃・水質管理、フィルター清掃、空気環境測定を行い、神田周辺・大阪淀屋橋周辺の2か所のエリアセンターで運営情報をデータベース管理するとしている。 | S-SUMITOMO_CORP-E2-005@空調設備管理・空気環境測定・エリアセンター(support) | サービス説明であり実績・品質は検証していない。 |
+| C-SUMITOMO_CORP-E2-008 | fact | 2026-12 | people_roles,hvac_air | エス・シー・ビルサービスは、建築物環境衛生総合管理業の登録(東京都2総第492号、大阪府8総第4-31号)を有し、設備管理要員に第3種電気主任技術者・建築物環境衛生管理技術者の取得を働きかけ、エネルギー管理士の取得も推奨している。 | S-SUMITOMO_CORP-E2-006@登録・認定番号(support); S-SUMITOMO_CORP-E2-007@設備管理業務 資格(support) | 取得者数は非開示。『働きかけている』であり全員保有ではない。 |
+| C-SUMITOMO_CORP-E2-009 | fact | 2026-12 | thermal,connections | 北海道地域暖房株式会社(1970年設立、札幌市厚別・真駒内地区で熱供給事業)の株主は出資額順で住友商事が筆頭と同社サイトに記載され、住友商事の主要グループ会社一覧(都市総合開発)にも『熱供給業』として掲載されている。 | S-SUMITOMO_CORP-E2-009@株主(support); S-SUMITOMO_CORP-E2-008@国内表(support); S-SUMITOMO_CORP-E2-011@沿革(context) | 出資比率(%)・連結/持分法区分は不明。FY2025有報の主要関係会社には出現せず(全文検索で未ヒット)、重要性は小さいと推測される。 |
+| C-SUMITOMO_CORP-E2-010 | fact | 2026-12 | thermal,energy,hvac_air | 北海道地域暖房の熱供給は、140℃の高温水を導管で供給し、厚別地区はRDF(紙・木・廃プラ由来)、真駒内地区は札幌市清掃工場の焼却廃熱を熱源とし、商業・業務・公共施設では吸収式冷凍機による冷房にも利用される。 | S-SUMITOMO_CORP-E2-010@熱供給システム(support) | 熱供給量・CO2排出原単位の数値は未取得。 |
+| C-SUMITOMO_CORP-E2-011 | fact | 1988 | thermal,hvac_air | 北海道地域暖房は1988年に真駒内メインプラントの廃熱利用で空気調和・衛生工学会の第2回振興賞を受賞したと自社沿革に記載している。 | S-SUMITOMO_CORP-E2-011@沿革 1988(support) | 受賞を学会側資料で未照合。住友商事本体の関与の程度は不明。 |
+| C-SUMITOMO_CORP-E2-012 | fact | 令和7年度 | thermal | 北海道地域暖房の従業員は52人(2026年6月)、売上高は12億84百万円(第56期・令和7年度)、資本金は8億円である。 | S-SUMITOMO_CORP-E2-009@会社概要(support) | 監査済財務ではない。連結会計上の位置づけ不明。 |
+| C-SUMITOMO_CORP-E2-013 | fact | 1978 | thermal | 1978年の国会審議で、札幌市下野幌の北海道地域暖房は熱供給事業の赤字と金利負担(営業収入に対する支払利息比率の議論)の文脈で言及されており、同社が1970年代から熱供給事業者として存在したことが国会会議録上も確認できる。 | S-SUMITOMO_CORP-E2-015@物価等対策特別委員会 第3号 発言170(context) | 議員の調査に基づく発言であり数値は未検証。住友商事の関与は同記録では不明。 |
+| C-SUMITOMO_CORP-E2-014 | fact | 2026-12 | connections,hvac_air | 住商ビルマネージメントは、住友商事サイト上でオフィスビル・物流施設等の運営管理に加え『建築・設備・電気各種工事の施行・管理および請負』を事業内容とすると記載されている。 | S-SUMITOMO_CORP-E2-008@国内表 住商ビルマネージメント(support) | 同社自社サイトの業務ページ(sumisho-bm.co.jp)は本調査で内容未確認(トップのみ取得)。 |
+| C-SUMITOMO_CORP-E2-015 | fact | 2026-07 | people_roles,connections | 住商建物は2025年1月にマンション管理事業を承継した住友商事100%出資のマンション管理専業会社で、管理実績は344組合・34,388戸(2026年7月)、募集職種は大規模修繕の建築技術者(一級建築施工管理技士等)で、設備系(建築設備士等)の募集は掲載がない。 | S-SUMITOMO_CORP-E2-012@沿革(support); S-SUMITOMO_CORP-E2-013@募集職種(support) | 掲載求人は時点依存。空調更新等の設備技術業務を行わないことの証明ではない。 |
+| C-SUMITOMO_CORP-E2-016 | fact | 2025-01 | energy,hvac_air | 住友商事が開発したオフィスビル『八重洲通フィルテラス』(2025年1月竣工、共同事業)は同社開発オフィスとして初のZEB Ready認証を取得し、BEI0.48(基準比52%削減)で、Low-Eガラス・ライトシェルフ・空調高効率化・照明制御等を採用したと同社が記載している。 | S-SUMITOMO_CORP-E2-003@取り組み事例 ZEB Ready(support) | 第三者認証書(BELS等)は未取得。共同事業者の持分比率不明。 |
+| C-SUMITOMO_CORP-E2-017 | fact | 2026 | energy,hvac_air | 住友商事は、ZEB認証を9棟のオフィスビル(開発中含む)で取得しており、今後開発する物件でもZEB認証を取得する予定と記載している。 | S-SUMITOMO_CORP-E2-003@取り組み事例 ZEB Ready(support) | 『9棟』の棟名・規模・認証区分(Ready/Oriented等)の内訳は未確認。 |
+| C-SUMITOMO_CORP-E2-018 | fact | 2026 | wlc,energy | 住友商事は、中古オフィスビルのリノベーションによるEmbodied Carbon(EC)削減に取り組み、WORK VILLA MITOSHIRO/KYOBASHI/HIRAKAWACHOが竣工済みで、MITOSHIROはZEB Oriented水準の省エネ化によりOperational Carbonを削減したと記載している。 | S-SUMITOMO_CORP-E2-003@国内不動産事業におけるGHG削減(support); S-SUMITOMO_CORP-E2-001@p.93 主要設備(WORK VILLA KYOBASHI/MITOSHIRO計上)(context) | EC削減量の数値・算定手法(LCAツール)は非開示。HIRAKAWACHOは有報主要設備表に不掲載。 |
+| C-SUMITOMO_CORP-E2-019 | fact | FY2024-FY2025 | energy,wlc | 住友商事の2025年度Scope3(全15カテゴリ・第三者保証)は110,169千t-CO2eで、最大はカテゴリ11『販売した製品の使用』33,273千t(2024年度38,015千t)、次いでカテゴリ1が31,807千t、カテゴリ13が18,707千t、カテゴリ15が16,305千tである。 | S-SUMITOMO_CORP-E2-002@§5排出量実績(support) | 自社開示。ビル由来(入居テナントの運用エネルギー)のカテゴリ13内訳は非開示。 |
+| C-SUMITOMO_CORP-E2-020 | fact | FY2025 | wlc,energy | 住友商事のScope3カテゴリ11は『販売した製品の物量』と『合理的な仮定に基づく使用シナリオ』で算定され、カテゴリ1・10はEcoinvent LCAデータベース(カテゴリ3はIDEA)を排出原単位に利用する。 | S-SUMITOMO_CORP-E2-002@§4主要な算定方法(support) | 使用シナリオの具体(製品別年数・負荷)は非開示。建築LCAツールの使用は確認できず。 |
+| C-SUMITOMO_CORP-E2-021 | fact | FY2025 | energy | 2025年度のScope1・2は合計7,284千t-CO2e(Scope1 6,799、Scope2 485)で、うち発電事業が6,626千t、発電事業以外が659千tであり、エネルギー使用量は90,478千GJ、電力使用量は1,297,936MWhである。 | S-SUMITOMO_CORP-E2-004@GHG排出量表・エネルギー使用量表(support) | 単体オフィス・賃貸ビルのエネルギー使用量は別建てで未取得。エネルギー使用量は2025年度から高位発熱量へ変更あり。 |
+| C-SUMITOMO_CORP-E2-022 | fact | 2026-03-31 | connections,wlc | FY2025有報の主要設備の状況では、都市総合開発の賃貸用オフィスビルとして神田スクエア(建物・構築物49,736百万円)、住友商事竹橋ビル(39,881百万円)、学士会館開発事業(61,756百万円)、淀屋橋ゲートタワー(20,697百万円)等が計上され、本社は賃借面積50,028㎡・従業員2,952人である。 | S-SUMITOMO_CORP-E2-001@p.93 主要な設備の状況(support) | MEP比率や設備仕様は帳簿から不明。 |
+| C-SUMITOMO_CORP-E2-023 | inference | 2026-12-06 | hvac_air,people_roles | 国会会議録検索(「住友商事 空調」)は1件で無関係、CiNii Research(「住友商事 空調」)は0件であり、住友商事本体を主体とする空調・建築設備の国会審議・学術論文は本調査の検索語では確認できなかった。 | S-SUMITOMO_CORP-E2-016@検索結果(support); S-SUMITOMO_CORP-E2-017@検索結果(support) | 検索語が限定的。J-STAGE・特許(J-PlatPat)は未検索。ヒットなしは非存在の証明ではない。 |
+| C-SUMITOMO_CORP-E2-024 | interpretation | 2026-12 | connections,hvac_air,thermal | 住友商事のグループは、本体が研究開発を持たない一方、設備管理(エス・シー・ビルサービス)、熱供給(北海道地域暖房)、建築設備機器販売(住友商事マシネックス)を子会社・関連会社に持つため、建築設備との接続は『本体には無く、グループ会社に分散する』と解釈できる。 | S-SUMITOMO_CORP-E2-001@p.92 研究開発/ p.5 事業の内容(context); S-SUMITOMO_CORP-E2-008@国内表(support); S-SUMITOMO_CORP-E2-005@設備管理業務(support); S-SUMITOMO_CORP-E2-009@会社概要(support) | 各社の連結会計上の重要性・売上規模・出資比率は未確認。解釈であり確定ではない。 |
+| C-SUMITOMO_CORP-E2-025 | fact | 2026-12-05 | connections | gBizINFOは住友商事株式会社の法人番号を1010001008692、本店を東京都千代田区大手町二丁目3番2号、資本金を221,650,000,000円と表示し、代表者は代表取締役社長執行役員CEO上野真吾である(出典表記EDINET)。 | S-SUMITOMO_CORP-E2-014@基本情報(support) | 国税庁法人番号公表サイト本体では未照合。 |
+| C-SUMITOMO_CORP-E2-026 | fact | FY2025 | connections | FY2025有報の表紙は提出日2026年6月12日・第158期・EDINETコードE02528で、株価情報は東京証券取引所プライム市場のものと記載されている。 | S-SUMITOMO_CORP-E2-001@表紙・p.1 主要経営指標等(support) | 証券コード8053は本PDFでは未確認。 |
+| C-TRG-E-016 | fact | FY2019〜FY2024 | energy,wlc | 住友商事は2024年度Scope1・2を7.2百万t（2019年度1.5百万t）とし、約6百万tの増加は100%保有のVan Phong火力の稼働開始によるもので、同発電所は持分50%譲渡が決定しておりその後はScope3カテゴリ15で認識する予定と説明する。Scope2は主に連結子会社の製造・保管設備および店舗の電力使用とされ、目標範囲（Scope1・2＋Cat13・15、Cat13・15基準値38百万t）にCat1・11（トレーディング）は含めない。 | S-SUMITOMO_CORP-E-004@p.5 2024年度実績の排出要因、p.4 対象範囲の移行、p.7 更新後目標(support) | Scope3全カテゴリ合計は未取得。 |
+| C-TRG-E-017 | inference | FY2024 | energy | 台帳の M-SUMITOMO_CORP-E-013（metric名 scope3_total_baseline、38百万t）は、出典上はScope3全体ではなく目標範囲のCategory13および15の基準値であり、Scope3全体との比較には使えない。 | S-SUMITOMO_CORP-E-004@p.7 「Scope3（Category13および15）」基準年度2024年度38百万t(contradict) | Scope3全カテゴリ合計はサステナビリティサイトで未取得。 |
+| C-TRG-E-018 | fact | 2014-12 | hvac_air,energy,connections | 住友商事の連結子会社SCSK（議決権50.60%、FY2023有報）が運営するnetXDC千葉第2センター（2015年2月開設予定）は、開設前の2014年12月時点で外気冷却の導入とPUE1.3の目標値を公表していた。 | S-SUMITOMO_CORP-E-001@p.9 関係会社の状況（SCSK）(support); S-TRG-E-007@記事本文(support) | 目標値で実績ではない。資本関係はFY2023時点で、2014年時点の比率は本タスクで未確認。SCSK一次資料は未取得。 |
+| C-TRG-E-019 | fact | 2023-03〜2024-03 | connections | 住友商事のダイキン工業株式保有は2023年3月末・2024年3月末とも284,600株で増減がなく、貸借対照表計上額は6,732→5,863百万円で、保有目的は主にインフラ事業部門の取引関係（空調設備等の取引）の維持・強化である。 | S-SUMITOMO_CORP-E-001@p.136 特定投資株式（ダイキン工業）(support) | 取引高・収益は非開示。 |
 
-## 数値（23）
+## 数値（59）
 
 | ID | 指標 | 期間 | 値 | 単位 | 範囲 | 資料@所在 | 基準 |
 |---|---|---|---|---|---|---|---|
@@ -113,8 +222,44 @@
 | M-SUMITOMO_CORP-E-017 | hq_leased_floor_area | 2024-03-31 | 49381 | ㎡ | 単体 | S-SUMITOMO_CORP-E-001@【主要な設備の状況】本社 | 賃借面積 |
 | M-SUMITOMO_CORP-E-018 | revenue_consolidated_jgaap | FY2001 (平成13年4月〜平成14年3月) | 9665486 | 百万円 | 連結(売上高) | S-SUMITOMO_CORP-E-003@経営指標推移 第134期 | J-GAAP。IFRSのFY2023収益とは定義が異なり比較不可 |
 | M-SUMITOMO_CORP-E-019 | jpmorgan_copper_settlement_receipt | 2002-03頃 | 125 | 百万米ドル | グループ | S-SUMITOMO_CORP-E-003@経営方針 銅地金取引問題記述 | 有報本文に「約167億円」と併記。受取額 |
+| M-SUMITOMO_CORP-E2-001 | scope3_cat1_purchased_goods | FY2025 (2025-04-01〜2026-03-31) | 31807 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-002 | scope3_cat2_capital_goods | FY2025 (2025-04-01〜2026-03-31) | 590 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-003 | scope3_cat3_fuel_energy_related | FY2025 (2025-04-01〜2026-03-31) | 4115 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-004 | scope3_cat4_upstream_transport | FY2025 (2025-04-01〜2026-03-31) | 2304 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-005 | scope3_cat9_downstream_transport | FY2025 (2025-04-01〜2026-03-31) | 124 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-006 | scope3_cat10_processing_sold_products | FY2025 (2025-04-01〜2026-03-31) | 2539 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-007 | scope3_cat11_use_of_sold_products | FY2024 (2024-04-01〜2025-03-31) | 38015 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-008 | scope3_cat11_use_of_sold_products | FY2025 (2025-04-01〜2026-03-31) | 33273 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-009 | scope3_cat12_eol_sold_products | FY2025 (2025-04-01〜2026-03-31) | 332 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-010 | scope3_cat13_downstream_leased_assets | FY2024 (2024-04-01〜2025-03-31) | 20052 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-011 | scope3_cat13_downstream_leased_assets | FY2025 (2025-04-01〜2026-03-31) | 18707 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-012 | scope3_cat15_investments | FY2025 (2025-04-01〜2026-03-31) | 16305 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-013 | scope3_total | FY2024 (2024-04-01〜2025-03-31) | 117688 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-014 | scope3_total | FY2025 (2025-04-01〜2026-03-31) | 110169 | t-CO2e | 連結(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-002@§5 排出量実績 | 原表は千t-CO2e。第三者保証あり。値は千t単位のまま記録 |
+| M-SUMITOMO_CORP-E2-015 | scope1_scope2_total | FY2025 (2025-04-01〜2026-03-31) | 7284 | t-CO2e | 連結・経営支配力基準(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-004@環境(気候変動) GHG排出量(Scope1,2) | 原表は千t-CO2e。第三者保証★ |
+| M-SUMITOMO_CORP-E2-016 | scope1_total | FY2025 (2025-04-01〜2026-03-31) | 6799 | t-CO2e | 連結・経営支配力基準(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-004@同上 | 原表は千t-CO2e |
+| M-SUMITOMO_CORP-E2-017 | scope2_total | FY2025 (2025-04-01〜2026-03-31) | 485 | t-CO2e | 連結・経営支配力基準(千t-CO2e単位の値) | S-SUMITOMO_CORP-E2-004@同上 | 原表は千t-CO2e |
+| M-SUMITOMO_CORP-E2-018 | energy_use_total | FY2025 (2025-04-01〜2026-03-31) | 90478 | GJ | 連結(千GJ単位の値) | S-SUMITOMO_CORP-E2-004@エネルギー使用量・電力使用量 | 原表は千GJ。2025年度から高位発熱量。バイオマス含む |
+| M-SUMITOMO_CORP-E2-019 | electricity_use | FY2025 (2025-04-01〜2026-03-31) | 1297936 | MWh | 連結 | S-SUMITOMO_CORP-E2-004@同上 | 原表MWh |
+| M-SUMITOMO_CORP-E2-020 | employees_consolidated | FY2025 (2025-04-01〜2026-03-31) | 82488 | 人 | 連結 | S-SUMITOMO_CORP-E2-001@p.177 従業員の状況(1) | 就業人員。臨時22,032人は外数 |
+| M-SUMITOMO_CORP-E2-021 | employees_urban_development_segment | FY2025 (2025-04-01〜2026-03-31) | 4924 | 人 | 都市総合開発セグメント | S-SUMITOMO_CORP-E2-001@p.177 従業員の状況(1) | 就業人員。臨時2,428人は外数 |
+| M-SUMITOMO_CORP-E2-022 | employees_parent_company | FY2025 (2025-04-01〜2026-03-31) | 4938 | 人 | 単体 | S-SUMITOMO_CORP-E2-001@p.177 従業員の状況(2) | 平均年齢43.3歳、平均勤続18年3ヶ月 |
+| M-SUMITOMO_CORP-E2-023 | employees_parent_company_avg_age | FY2025 (2025-04-01〜2026-03-31) | 43.3 | 歳 | 単体 | S-SUMITOMO_CORP-E2-001@p.177 従業員の状況(2) | 平均年齢 |
+| M-SUMITOMO_CORP-E2-024 | employees_parent_company_urban_development | FY2025 (2025-04-01〜2026-03-31) | 593 | 人 | 単体・都市総合開発 | S-SUMITOMO_CORP-E2-001@p.177-178 従業員の状況(2) | セグメント別就業人員 |
+| M-SUMITOMO_CORP-E2-025 | toteku_shares_book_value | 2026-03-31 | 3445 | 百万円 | 単体 | S-SUMITOMO_CORP-E2-001@p.172 政策保有株式表 | 貸借対照表計上額。保有株数946,500株、前期末2,308百万円 |
+| M-SUMITOMO_CORP-E2-026 | hq_leased_floor_area | 2026-03-31 | 50028 | ㎡ | 単体 | S-SUMITOMO_CORP-E2-001@p.93 主要な設備の状況 本社 | 賃借面積 |
+| M-SUMITOMO_CORP-E2-027 | kanda_square_building_book_value | 2026-03-31 | 49736 | 百万円 | 単体 | S-SUMITOMO_CORP-E2-001@p.93 主要な設備の状況 | 建物・構築物帳簿価額 |
+| M-SUMITOMO_CORP-E2-028 | sc_building_service_employees | 2026-12 | 1600 | 人 | エス・シー・ビルサービス | S-SUMITOMO_CORP-E2-006@会社概要 従業員数 | 『約1,600名』の概数 |
+| M-SUMITOMO_CORP-E2-029 | hokkaido_chiiki_danbo_employees | 2026-06 | 52 | 人 | 北海道地域暖房 | S-SUMITOMO_CORP-E2-009@会社概要 社員数 |  |
+| M-SUMITOMO_CORP-E2-030 | hokkaido_chiiki_danbo_revenue | 第56期(令和7年度) | 1284 | 百万円 | 北海道地域暖房 | S-SUMITOMO_CORP-E2-009@会社概要 売上高 | 自社サイト表記『12億84百万円』 |
+| M-SUMITOMO_CORP-E2-031 | hokkaido_chiiki_danbo_capital | 2026-12 | 800 | 百万円 | 北海道地域暖房 | S-SUMITOMO_CORP-E2-009@会社概要 資本金 | 『8億円』 |
+| M-SUMITOMO_CORP-E2-032 | sumisho_tatemono_managed_units | 2026-07 | 34388 | 戸 | 住商建物(首都圏・近畿圏・仙台) | S-SUMITOMO_CORP-E2-013@募集職種 管理実績 | 管理組合数344 |
+| M-SUMITOMO_CORP-E2-033 | yaesudori_philtera_bei | 2025-01竣工時 | 0.48 | 比率 | 八重洲通フィルテラス | S-SUMITOMO_CORP-E2-003@ZEB Ready認証 | BEI値。基準比52%削減と記載。自社記述 |
+| M-SUMITOMO_CORP-E2-034 | zeb_certified_office_buildings_count | 2026 | 9 | 件 | 開発中含む | S-SUMITOMO_CORP-E2-003@ZEB Ready認証取得 | 自社記述。内訳未確認 |
+| M-TRG-E-024 | scope1_2_total | FY2019 (2019-04〜2020-03) | 1500000 | t-CO2e | 連結 | S-SUMITOMO_CORP-E-004@p.7 Scope1・2注記 | 百万t表記（1.5） |
+| M-TRG-E-033 | daikin_shares_held_book_value | 2023-03-31 | 6732 | 百万円 | 単体（284,600株） | S-SUMITOMO_CORP-E-001@p.136 特定投資株式 | 前期末値 |
 
-## 仮説（全版・全状態 3）
+## 仮説（全版・全状態 7）
 
 - **H-SUMITOMO_CORP-E-01** v1 状態=candidate 置換元=- 作成=SUMITOMO_CORP-equipment-W1 企業=SUMITOMO_CORP
   - 主張：住友商事において建築設備・空調性能の価値は、自社設計・製造ではなく、不動産資産の所有・投資(資本配分)を通じて収益・減損リスクとして現れ、設備技術の判断は外部の設計者・施工者・PM会社・テナントに委ねられる。
@@ -125,18 +270,45 @@
 - **H-SUMITOMO_CORP-E-03** v1 状態=candidate 置換元=- 作成=SUMITOMO_CORP-equipment-W1 企業=SUMITOMO_CORP
   - 主張：設備・環境工学上の実質的な接点は『資材・機器のトレーディングと取引先関係』(ダイキン保有、建材・鋼材、機電設備)に在り、技術的付加価値ではなく調達・金融・販売網機能を通じて価値を生む。
   - 予測：空調機器メーカー等との取引は政策保有株式の保有目的欄に現れる; 研究開発欄は長期にわたり特記事項なしで推移する; 設備関連の収益は取引高・手数料型で技術開発投資を伴わない ／ 反証条件：提出会社または子会社が空調・熱源・設備サービスで自社技術・特許・保守契約を持ち、収益の主要部分を占めることが示されれば棄却
+- **H-TRG-E-08** v2 状態=registered 置換元=H-SUMITOMO_CORP-E-02 作成=XFER-equipment-TRG-W2 企業=SUMITOMO_CORP
+  - 主張：住友商事のGHG算定境界は、連結子会社が保有・運営する建物（店舗・製造・保管設備）の運用段階の電力をScope2として捕捉するが、建物種別ごとの運用原単位と、建物の埋込炭素（建設・改修の資材）を区分せず、カーボンニュートラル目標の境界（Scope1・2＋Cat13・15）では建物設備はScope2の一部としてのみ扱われる。
+  - 予測：今後の開示でもScope2の施設種別内訳（店舗・倉庫・オフィス）や賃貸ビルの運用原単位は示されない; 不動産開発の埋込炭素は目標範囲外で、数値開示されない; Scope2の変化は店舗・倉庫事業の連結範囲変化と同じ方向に動く ／ 反証条件：住友商事がScope2の施設種別内訳、賃貸ビルの運用エネルギー原単位、または開発物件の埋込炭素（建築LCA）を数値開示した場合に棄却。
+  - 改訂理由：検証（V-TRG-E-012）で、Scope2は「主に連結子会社の製造・保管設備および店舗の電力」と明示されており、旧版の「運用エネルギーなどWLC的指標は組織的に把握されていない」は運用段階については誤り（把握されているが区分されない）だった。埋込炭素の不在は維持。台帳の M-SUMITOMO_CORP-E-013 がScope3全体ではなくCat13+15である点も修正した（C-TRG-E-017）。
+- **H-TRG-E-09** v1 状態=registered 置換元=- 作成=XFER-equipment-TRG-W2 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU
+  - 主張：【クラスタ仮説：運転責任所在＝性能指標の開示所在】総合商社グループでは、施設の物理性能指標（冷却方式・PUE・エネルギー原単位・冷媒）は、その施設の設備運転責任を持つ法人の開示にのみ現れ、商社本体の開示では資本（のれん・投資額）、電力量・電源属性、算定境界区分（Scope1・2/Cat13・14・15）へ変換される。本体の研究開発欄は「特記事項なし」で、技術判断は運転法人・提携先に置かれる。
+  - 予測：5社の今後のDC・地域冷暖房・熱供給案件で、PUE・冷却方式・供給熱量が開示されるのは運転法人の資料（または運転法人を引用した本体資料）に限られる; 本体が運転責任を持たない案件の本体リリースは、MW・再エネ比率・投資額・パートナー名を記載し、冷却・熱性能を記載しない; 運転責任が本体の連結子会社にある場合でも、本体の有報・統合報告書には子会社の性能指標は数値として現れない ／ 反証条件：本体が運転責任を持たない施設について、本体が自らPUE・熱性能を目標や経営指標として開示する事例、または運転法人が性能指標を持たないまま性能で価値を訴求する事例が、5社のうち2社以上で確認された場合に棄却。
+- **H-TRG-E-10** v1 状態=registered 置換元=- 作成=XFER-equipment-TRG-W2 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU
+  - 主張：【クラスタ等価構造モデル：排出の段差】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 運用効率項 で表され、前2項が支配的で、建物設備を含む運用効率項は年1〜2%程度以下にとどまる。本体（単体）の建物運用はScope1+2の0.2%未満である。
+  - 予測：5社で今後3年間に生じるScope1+2の±5%超の年度変化の大半（3分の2以上）は、資産イベントまたは算定定義の変更が同年度に開示される; 単体/本社のScope1+2はいずれの社でもグループの0.2%未満のまま; 運用効率のみで年5%超の削減を同一境界で示す開示は出ない ／ 反証条件：±5%超の年度変化の過半が資産イベント・定義変更のいずれも伴わずに起きる、または同一境界の運用効率改善が年5%超の削減を説明すると定量開示される場合に棄却。
+- **H-TRG-E-11** v1 状態=registered 置換元=- 作成=XFER-equipment-TRG-W2 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU
+  - 主張：【クラスタ仮説：建物設備排出の境界外化】総合商社グループでは、建物設備（空調・冷凍冷蔵・照明）を起源とする運用排出の所在が算定境界の選択で決まる：直営・連結施設はScope2（住友商事の店舗・倉庫、伊藤忠の国内グループ会社）、加盟店舗はScope3カテゴリ14（伊藤忠）、賃貸先のテナント消費はカテゴリ13または算定外となり、本社建物（0.1%台）だけを見ると建物設備の比重を2桁過小評価する。
+  - 予測：小売・店舗網を連結する商社では建物設備起因の電力がScope2の主要部分になる（住友商事・伊藤忠）; 加盟店モデルを持つ商社ではカテゴリ14が本社建物の100倍以上になる; 小売・店舗網を持たない商社（丸紅はCat14該当なし、双日はCat14該当なし）ではこの構造は現れない ／ 反証条件：店舗網を持つ社でScope2の主因が店舗・倉庫以外（例：製造の動力）と開示される、または加盟店の建物設備エネルギーがScope1+2に含まれると開示される場合に棄却。
 
-## 検証（0）
+## 検証（7）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
+| V-TRG-E-011 | H-SUMITOMO_CORP-E-01 | inconclusive | True | FY2023（再読）、2014（SCSK）、2026（伊藤忠 | XFER-equipment-TRG-W2 (opus/high) | FY2023有報を検証用に再読し（ZEB/BELS・設備改修方針の有無）、予測2（他社総合商社でも設備性能指標は投資評価資料に限られる）を伊藤忠グループREITの認証開示で点検。技術判断の所在をSCSK（連結子会社）のDC事例で点検。 | 判定：登録（原文のまま）。住友商事本体の開示に設備性能指標は見当たらず、伊藤忠ではグループREIT（投資家向け）がCASBEE・BELS等の認証比率を示すにとどまり、予測2と整合。一方、連結子会社SCSKはDCで外気冷却・PUE目標を自ら決めて公表しており、技術判断が「外部」ではなく連結子会社に在る場合がある。不動産に限れば反証条件（自社運営BEMS・ZEB体系開示・設備技術者の組織記載）は発動しない。 |  |
+| V-TRG-E-012 | H-SUMITOMO_CORP-E-02 | mixed | False | FY2019〜FY2024 | XFER-equipment-TRG-W2 (opus/high) | 気候資料（2026年2月）を全文再読し、Scope2の排出源定義、目標境界、Scope3の内訳を確認。台帳メトリクスの定義を出典と突合。 | 判定：改訂（H-TRG-E-08へ）。予測1（Scope3主要排出源は発電Cat13/15と取引Cat1/11）・予測2（建築関連の原単位・埋込炭素の個別開示なし）は成立。しかしScope2は「主に連結子会社の製造・保管設備および店舗の電力使用」と定義されており、建物の運用段階エネルギーは算定に入っている。旧版の「運用エネルギーなどWLC的指標は組織的に把握されていない」は運用段階について誤り（把握されているが区分されない）。また M-SUMITOMO_CORP-E-013（scope3_total_baseline=38百万t）は出典上Cat13+15の目標基準値であり、Scope3全体と誤 | K-TRG-E-007 |
+| V-TRG-E-013 | H-SUMITOMO_CORP-E-03 | supports | True | 2023-03〜2024-03（保有推移）、2014（SCS | XFER-equipment-TRG-W2 (opus/high) | 予測1（空調機器メーカーとの取引は政策保有株式欄に現れる）を前期末・当期末の保有推移で確認。反証条件（子会社が空調・熱源・設備サービスで主要収益）を連結子会社SCSKのDC事業で点検。 | 判定：登録（原文のまま）。ダイキン株は284,600株で不変、計上額6,732→5,863百万円、保有目的は空調設備等の取引関係で予測1と整合。研究開発欄は特記事項なし。SCSKはDCの冷却設計（外気冷却・PUE目標）を持つが、収益の主要部分が空調・熱源サービスであるとは言えず反証条件は発動しない。予測3（収益が取引高・手数料型）は取引高が非開示で未判定。 |  |
+| V-TRG-E-020 | H-SOJITZ-E-01 | mixed | False | 2014〜2024 | XFER-equipment-TRG-W2 (opus/high) | 転用（双日→住友商事）：設備技術を持つ事業会社の資本取込が住友商事でも見られるか。 | 住友商事ではDCの冷却設計を自ら決めるSCSK（50.60%）を連結し、空調機器メーカー（ダイキン）を政策保有するが、省エネ・設備工事の事業会社をM&Aで取り込む型は読んだ範囲で確認できない。型は「技術を持つ事業会社を連結」までは一致し、「省エネサービスの買収」は一致しない。 |  |
+| V-TRG-E-021 | H-MARUBENI-E-03 | supports | True | FY2019〜FY2024 | XFER-equipment-TRG-W2 (opus/high) | 転用（丸紅→住友商事）：Scope1+2の変化がポートフォリオ（資産の出入り）に駆動されるか。 | 住友商事のScope1+2は2019年度1.5→2024年度7.2百万tで、増加約6百万tはVan Phong火力（100%）の稼働開始という単一資産で説明され、50%譲渡後はCat15へ移る予定。2023年度の経営支配力基準適用で2,081→5,102千tの境界変更もあった。ポートフォリオ（と境界）駆動は強く支持されるが、丸紅版の「石炭容量」の機構ではなく「連結燃焼資産の出入り」の機構である。 |  |
+| V-TRG-E-029 | H-ITOCHU-E-02 | mixed | False | FY2024 | XFER-equipment-TRG-W2 (opus/high) | 転用（伊藤忠→住友商事）：建物設備の運用が炭素上小さいか。 | 住友商事ではScope2が「主に連結子会社の製造・保管設備および店舗の電力」と明示され、建物（店舗・倉庫）の運用エネルギーはScope1・2の内側にある。Scope2の絶対値は未取得のため比率は判定できないが、「建物運用は本社だけ」という見方は成り立たない。 |  |
+| V-TRG-E-031 | H-SUMITOMO_CORP-E-01 | supports | False | 2026年時点 | XFER-equipment-TRG-W2 (opus/high) | 転用（住友商事→伊藤忠）：不動産の設備性能指標が投資評価資料（REIT等）に限られるか。 | 伊藤忠ではグループ運営REITがCASBEE・BELS・DBJ認証の取得比率（床面積33.4%等）を示し、本体の有報には建物性能の実測値はない。施設管理はアーバンコミュニティ（100%子会社）。投資家向け資料に限られるという予測と整合。 |  |
 
-## 転用（0）
+## 転用（6）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
+| X-TRG-E-003 | H-SOJITZ-E-01 | SOJITZ | SUMITOMO_CORP | partially_supported | V-TRG-E-020 | 技術を持つ事業会社の連結（SCSK）は一致、省エネ・設備事業のM&Aは不一致。 |
+| X-TRG-E-004 | H-MARUBENI-E-03 | MARUBENI | SUMITOMO_CORP | supported | V-TRG-E-021 | ポートフォリオ駆動は単一資産（Van Phong）で強く成立。ただし機構は「連結燃焼資産の出入り」であり、丸紅版の石炭容量機構ではない（H-TRG-E-02・H-TRG-E-10へ）。 |
+| X-TRG-E-008 | H-TOYOTA_TSUSHO-E-03 | TOYOTA_TSUSHO | SUMITOMO_CORP | refuted | V-TRG-E-025 | SCSKは開設前にPUE目標を公表。差分：DC運営が本業のIT子会社。 |
+| X-TRG-E-011 | H-TOYOTA_TSUSHO-E-02 | TOYOTA_TSUSHO | SUMITOMO_CORP | not_applicable | V-TRG-E-027 | 大型火力の連結で比が1桁小さく、目標からCat1・11を除外しており適用条件を満たさない。 |
+| X-TRG-E-013 | H-ITOCHU-E-02 | ITOCHU | SUMITOMO_CORP | partially_supported | V-TRG-E-029 | 本社部分は推定上成立するが、店舗・倉庫の建物設備エネルギーはScope2内にあり、「建物運用＝本社」という見方は成り立たない。 |
+| X-TRG-E-015 | H-SUMITOMO_CORP-E-01 | SUMITOMO_CORP | ITOCHU | supported | V-TRG-E-031 | 建物性能はREITの認証比率として投資家向けに現れ、本体開示には実測値がない。 |
 
-## 反例（0）
+## 反例（1）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
+| K-TRG-E-007 | H-SUMITOMO_CORP-E-02 | SUMITOMO_CORP（気候資料2026 S-SUMITOMO_CORP-E-004） | SUMITOMO_CORP | open | SUMITOMO_CORP-equipment-validation | Scope2は主に連結子会社の店舗・製造・保管設備の電力と定義され、建物運用エネルギーは算定されている（区分されないだけ）。また台帳 M-SUMITOMO_CORP-E-013 はScope3全体ではなくCat13+15の目標基準値（誤ラベル）。 |

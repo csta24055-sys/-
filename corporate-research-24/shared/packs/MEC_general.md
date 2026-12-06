@@ -4,23 +4,72 @@
 
 ```json
 {
- "status": "unverified",
- "legal_name": null,
- "legal_name_en": null,
- "corporate_number": null,
- "securities_code": null,
- "listed": null,
- "established": null,
- "headquarters": null,
- "boundaries": [],
- "consolidation_notes": null,
- "single_source_fields": null,
- "verification_issues": null,
- "source_ids": []
+ "status": "verified",
+ "legal_name": "三菱地所株式会社",
+ "legal_name_en": "Mitsubishi Estate Co., Ltd.",
+ "corporate_number": "2010001008774",
+ "securities_code": "8802",
+ "listed": true,
+ "established": "1937-05-07",
+ "headquarters": "東京都（本店は大手町パークビルに移転と沿革に記載。所在地の詳細は表紙で未確認）",
+ "boundaries": [
+  {
+   "period": "1937〜",
+   "entity": "三菱地所株式会社",
+   "relation": "self",
+   "scope_note": "単体（提出会社）",
+   "source_ids": [
+    "S-MEC-G-001"
+   ]
+  },
+  {
+   "period": "2001〜",
+   "entity": "株式会社三菱地所設計",
+   "relation": "subsidiary",
+   "scope_note": "連結子会社（設計監理）。出資比率は未確認",
+   "source_ids": [
+    "S-MEC-G-001",
+    "S-MEC-G-002"
+   ]
+  },
+  {
+   "period": "1990〜",
+   "entity": "ロックフェラーグループ社（2020年にメックグループインターナショナル社へ改称）",
+   "relation": "subsidiary",
+   "scope_note": "連結子会社。1995年の撤退・再編の扱いは有報沿革に記載なし（未確認）",
+   "source_ids": [
+    "S-MEC-G-001",
+    "S-MEC-G-006"
+   ]
+  },
+  {
+   "period": "2008〜2009",
+   "entity": "藤和不動産",
+   "relation": "subsidiary",
+   "scope_note": "2008年連結子会社化、2009年完全子会社化。2011年住宅分譲を三菱地所レジデンスへ統合",
+   "source_ids": [
+    "S-MEC-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結財務諸表提出会社。連結従業員と提出会社従業員は定義が異なる（FY2025から提出会社の平均年齢等は正社員基準）。法人番号は未取得。",
+ "single_source_fields": [],
+ "verification_issues": [],
+ "source_ids": [
+  "S-MEC-G-001",
+  "S-MEC-G-002",
+  "S-MEC-E-001",
+  "S-MEC-E-002",
+  "S-MEC-E-003",
+  "S-MEC-E-009",
+  "S-CORE-011",
+  "S-MEC-E2-002",
+  "S-MEC-E2-003"
+ ]
 }
 ```
 
-## 資料（12）
+## 資料（32）
 
 | ID | 種別 | 発行者 | 発行日 | 対象期 | アクセス | 重複元 | 表題 | 所在 |
 |---|---|---|---|---|---|---|---|---|
@@ -36,8 +85,28 @@
 | S-MEC-G-009 | other | 国立情報学研究所 CiNii Research | None | 書誌検索 | metadata_only |  | CiNii Research OpenSearch「三菱地所 社史」検索結果 | https://cir.nii.ac.jp/opensearch/all?q=%E4%B8%89%E8%8F%B1%E5%9C%B0%E6%89%80+%E7%A4%BE%E5%8F%B2&format=json&count=8 |
 | S-MEC-G-010 | recruitment | 三菱地所株式会社 | None | 不明 | not_retrieved |  | 三菱地所 採用サイト（mec.co.jp/recruit/） | https://www.mec.co.jp/recruit/ |
 | S-MEC-G-011 | securities_report | 三菱地所株式会社（EDINET提出） | 2025-06-25 | FY2024 (2024-04-01〜2025-03-31) | metadata_only |  | 三菱地所株式会社 有価証券報告書 第121期（2024年度） | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYRJ.pdf |
+| S-MJD-G-009 | securities_report | 三菱地所株式会社 | 2025-06 | FY2024 (2024-04〜2025-03) | partial | S-MEC-G-011 | 三菱地所株式会社 有価証券報告書 第121期 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYRJ.pdf |
+| S-RED-G-001 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2000-06 | FY1999 (1999-04-01〜2000-03-31) | partial | S-MEC-E-002 | 三菱地所株式会社 有価証券報告書 第96期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2000/4Q/mec96y_0.pdf |
+| S-RED-G-002 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2001-06 | FY2000 (2000-04-01〜2001-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第97期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2001/4Q/mec97y_0.pdf |
+| S-RED-G-003 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2002-06 | FY2001 (2001-04-01〜2002-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第98期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2002/4Q/mec98y_0.pdf |
+| S-RED-G-004 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2005-06 | FY2004 (2004-04-01〜2005-03-31) | partial | S-MEC-E-003 | 三菱地所株式会社 有価証券報告書 第101期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2005/4Q/mec101y_0.pdf |
+| S-RED-G-005 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2006-06 | FY2005 (2005-04-01〜2006-03-31)、前期FY2004比 | partial |  | 三菱地所株式会社 有価証券報告書 第102期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2006/4Q/mec102y_0.pdf |
+| S-RED-G-006 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2007-06 | FY2006 (2006-04-01〜2007-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第103期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2007/4Q/mec103y_0.pdf |
+| S-RED-G-007 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2008-06 | FY2007 (2007-04-01〜2008-03-31)、前期FY2006比 | partial |  | 三菱地所株式会社 有価証券報告書 第104期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2008/4Q/mec104y_0.pdf |
+| S-RED-G-008 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2009-06 | FY2008 (2008-04-01〜2009-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第105期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2009/4Q/mec105y_0.pdf |
+| S-RED-G-009 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2010-06 | FY2009 (2009-04-01〜2010-03-31)、前期FY2008比 | partial | S-MEC-E2-004 | 三菱地所株式会社 有価証券報告書 第106期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2010/4Q/mec106y_0.pdf |
+| S-RED-G-010 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2011-06 | FY2010 (2010-04-01〜2011-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第107期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2011/4Q/mec107y_0.pdf |
+| S-RED-G-011 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2012-06 | FY2011 (2011-04-01〜2012-03-31)、前期FY2010組 | partial | S-MEC-E2-005 | 三菱地所株式会社 有価証券報告書 第108期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2012/4Q/mec108y_0.pdf |
+| S-RED-G-012 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2013-06 | FY2012 (2012-04-01〜2013-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第109期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2013/4Q/mec109y_0.pdf |
+| S-RED-G-013 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2014-06 | FY2013 (2013-04-01〜2014-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第110期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2014/4Q/mec110y_0.pdf |
+| S-RED-G-014 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2017-06 | FY2016 (2016-04-01〜2017-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第113期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2017/4Q/mec113y_0.pdf |
+| S-RED-G-015 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2018-06 | FY2017 (2017-04-01〜2018-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第114期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2018/4Q/mec114y_0.pdf |
+| S-RED-G-016 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2020-06 | FY2019 (2019-04-01〜2020-03-31) | partial | S-MEC-E2-007 | 三菱地所株式会社 有価証券報告書 第116期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2020/4Q/mec116y_0.pdf |
+| S-RED-G-017 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2021-06 | FY2020 (2020-04-01〜2021-03-31)、前期FY2019組 | partial |  | 三菱地所株式会社 有価証券報告書 第117期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2021/4Q/mec117y_0.pdf |
+| S-RED-G-018 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2022-06 | FY2021 (2021-04-01〜2022-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第118期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2022/4Q/mec118y_0.pdf |
+| S-RED-G-019 | securities_report | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2023-06 | FY2022 (2022-04-01〜2023-03-31) | partial |  | 三菱地所株式会社 有価証券報告書 第119期（自社IRライブラリ掲載PDF） | https://www.mec.co.jp/ir/library/2023/4Q/2022%E5%B9%B4%E5%BA%A6%20%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A |
 
-## 査読記録の範囲と限界（11）
+## 査読記録の範囲と限界（31）
 
 | ID | 資料 | 範囲 | 限界 |
 |---|---|---|---|
@@ -52,8 +121,28 @@
 | R-MEC-G-009 | S-MEC-G-009 | metadata | 社史の特定・所蔵確認は未了。 |
 | R-MEC-G-010 | S-MEC-G-010 | metadata | 親会社の採用情報（職種区分・初期配属・研修）は未取得。子会社の採用票がWeb検索に出たが未開封のため使用せず。 |
 | R-MEC-G-011 | S-MEC-G-011 | metadata | 本文未読。主張には使用しない。 |
+| R-MJD-G-009 | S-MJD-G-009 | partial | 195頁中の関連節のみ。pdftotext出力で表の列位置が曖昧な箇所あり。 |
+| R-RED-G-001 | S-RED-G-001 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-002 | S-RED-G-002 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-003 | S-RED-G-003 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-004 | S-RED-G-004 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-005 | S-RED-G-005 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-006 | S-RED-G-006 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-007 | S-RED-G-007 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-008 | S-RED-G-008 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-009 | S-RED-G-009 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-010 | S-RED-G-010 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-011 | S-RED-G-011 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-012 | S-RED-G-012 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-013 | S-RED-G-013 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-014 | S-RED-G-014 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-015 | S-RED-G-015 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-016 | S-RED-G-016 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-017 | S-RED-G-017 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-018 | S-RED-G-018 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
+| R-RED-G-019 | S-RED-G-019 | partial | pdftotext -layoutの表は列ずれがあり、合計行・前年組替値と照合できた数値のみ使用。本文の他章は精読していない。 |
 
-## 主張（61）
+## 主張（70）
 
 | ID | 種別 | 期間 | タグ | 主張 | 証拠 | 限界 |
 |---|---|---|---|---|---|---|
@@ -118,8 +207,17 @@
 | C-MEC-G-059 | inference | FY2015〜FY2025 | mid | 提出会社の平均勤続年数は2015年度の17年1か月から2025年度の16年4か月へ短縮し、平均年齢は40歳9か月から42歳6か月へ上昇した（ただし2025年度から集計基準が変更）。 | S-MEC-G-001@【従業員の状況】(support); S-MEC-G-002@【従業員の状況】(support) | 基準変更（就業人員→正社員・出向者含む）により比較可能性は限定的。 |
 | C-MEC-G-060 | inference | FY2025 | governance,business | 2025年度の連結従業員11,659人のうち提出会社の就業人員は1,286人（約11%）であり、グループの人員の大半は連結子会社・海外子会社に所在する。 | S-MEC-G-001@【従業員の状況】①②(support) | 連結従業員の定義（就業人員）と提出会社の定義の差は小さいと解釈するが未検証。 |
 | C-MEC-G-061 | interpretation | FY2025 | business | コマーシャル不動産は2025年度に土地帳簿価額を含む有形資産の大宗を占め、丸の内事業は設備投資53,591百万円でも営業利益97,534百万円と、設備投資額に比して営業利益が大きい（投資額の大半が既存物件の更新で、営業利益は過去の蓄積資産に由来することを示唆）。 | S-MEC-G-001@【設備投資等の概要】【経営成績】(support) | 年度の設備投資と営業利益の対応は単年比較で、減価償却や開発中資産は反映しない。 |
+| C-RED-G-001 | fact | FY2007〜FY2009 | finance,business | 世界金融危機期に、三菱地所のビル事業営業利益はFY2007 114,490→FY2008 119,204→FY2009 149,836百万円と増加した一方、海外事業は27,544→12,526→10,496百万円（FY2007比−61.9%）、住宅事業は24,326→△15,460→△35,730百万円と赤字化した。 | S-RED-G-007@事業の種類別セグメント情報 FY2007(support); S-RED-G-009@事業の種類別セグメント情報 FY2008・FY2009(support) | FY2008の住宅事業には棚卸資産評価基準の適用（営業利益−19,280百万円）と藤和不動産の連結化が重なる。ビル事業は丸の内以外の賃貸ビル・商業施設を含む。 |
+| C-RED-G-002 | inference | FY2005〜FY2025 | finance | FY2005〜FY2025の21年でみると、三菱地所のストック系セグメント（ビル→コマーシャル＋丸の内）の営業利益は変動係数0.259（トレンド除去後0.097）で、海外0.638（0.420）、住宅0.979（0.720）より小さい（RUN-RED-G-01）。 | S-RED-G-005@セグメント情報(support); S-RED-G-017@セグメント情報(support); S-MEC-G-001@セグメント情報(support) | セグメント定義が7回変わり、系列は接続値。丸の内単独はFY2023以降しか分離されない。ストック系の最大下落（−28%）はFY2012で、危機年ではない。 |
+| C-RED-G-003 | fact | FY2007〜FY2009、FY2019〜FY2020 | finance,business | 危機年の投資配分では、海外の投資が先に大きく削られ、ストック系の投資比率が上がった。FY2007→FY2009で海外の投資は44,857→8,222百万円（−81.7%、FY2008は70,829へ一旦増加）、ストック系は122,149→79,748百万円（−34.7%）、ストック系比率は43.4%→65.5%。FY2019→FY2020は海外135,137→71,341百万円（−47.2%）、ストック系171,254→196,728百万円（+14.9%）。 | S-RED-G-009@事業の種類別セグメント情報 資本的支出(support); S-RED-G-007@事業の種類別セグメント情報 資本的支出(support); S-RED-G-017@セグメント情報 有形固定資産及び無形固定資産の増加額(support) | FY2009以前は「資本的支出」、FY2010以降は「有形固定資産及び無形固定資産の増加額」で定義が異なる。投資の削減が意思決定か案件の竣工時期によるかは区別できない。 |
+| C-RED-G-004 | fact | FY2023〜FY2025 | finance,business | 丸の内事業がセグメントとして分離されたFY2023〜FY2025に、丸の内への投資は54,913・31,228・54,796百万円で、セグメント基準の投資合計に占める比率は11.6%・6.7%・9.9%であり、海外（36.9%・41.2%・31.9%）とコマーシャル不動産（35.0%・32.8%・37.7%）を下回る。 | S-MJD-G-009@セグメント情報 FY2023（組替後）(support); S-MEC-G-001@セグメント情報 FY2024・FY2025(support) | 投資額が小さいのは既存資産の更新段階のためで、優先度が低いことを意味しない可能性がある（C-MEC-G-061の解釈と整合）。常盤橋（TOKYO TORCH）がどのセグメントに入るかは未確認。 |
+| C-RED-G-005 | fact | 2005〜2026 | leaders,governance | 三菱地所の社長は、木村惠司（2005年6月〜2011年3月、直前の2004年に専務執行役員海外事業部門担当）、杉山博孝（2011年4月〜2017年3月、経理部長・総務部長・経営企画担当を歴任）、吉田淳一（2017年4月〜2023年3月）、中島篤（2023年4月〜、2015年にロックフェラーグループ社長）と続いた。海外子会社社長の経験者が社長になったのは2005年以降で中島のみ。 | S-RED-G-005@【役員の状況】木村惠司略歴(support); S-RED-G-010@【役員の状況】木村惠司・杉山博孝略歴(support); S-MEC-G-002@【役員の状況】(support); S-MEC-G-001@【役員の状況】吉田淳一・中島篤略歴(support) | 略歴は有報に載る範囲に限られ、短期の海外駐在は載らないことがある。副社長・専務には各期に海外担当がいる。 |
+| C-RED-G-006 | fact | 2005〜2011 | leaders | C-MEC-G-018の「杉山博孝が2005年6月に取締役社長に就任」は誤りで、有報では2005年6月の社長就任者は木村惠司、杉山博孝の社長就任は2011年4月である。 | S-RED-G-010@【役員の状況】杉山博孝「平成23年４月 取締役社長」、木村惠司「平成17年６月 取締役社長」(support); S-RED-G-005@【代表者の役職氏名】取締役社長 木村惠司(support) | W1の主張（C-MEC-G-018）の訂正。 |
+| C-RED-G-007 | fact | FY2011〜FY2025 | business,leaders | 海外投資は海外子会社社長の経験がない社長（吉田、FY2017〜FY2022）のもとで拡大した。海外の投資はFY2017 90,423、FY2019 135,137、FY2021 123,234、FY2022 97,581百万円で、海外セグメント資産が総資産に占める比率はFY2011 7.5%→FY2020 15.3%→FY2025 23.8%に上がった。 | S-RED-G-015@セグメント情報(support); S-RED-G-017@セグメント情報(support); S-RED-G-019@セグメント情報(support); S-RED-G-011@セグメント資産(support); S-MEC-G-001@セグメント資産(support) | 投資は取締役会・執行役の組織判断で、社長個人の経歴との因果は識別できない。リスク指標（レバレッジ）の系列は作成していない。 |
+| C-RED-G-008 | fact | FY1999〜FY2025 | employment,governance | 三菱地所の本体就業人員/連結従業員はFY1999 11.2%、FY2000 10.1%、FY2001 6.8%、FY2004 4.7%、FY2007 10.3%、FY2010 7.8%、FY2013 8.7%、FY2016 8.7%、FY2019 9.4%、FY2022 10.2%、FY2025 11.0%で、15%を超えた年はない。FY2001には三菱地所設計の分社で本体が502人減った旨が有報に注記されている。 | S-RED-G-001@【従業員の状況】(support); S-RED-G-003@【従業員の状況】注記２(support); S-RED-G-010@【従業員の状況】(support); S-RED-G-019@【従業員の状況】(support); S-MEC-G-001@【従業員の状況】(support) | 連結範囲と集計基準が年度で変わる（FY2007の連結人員減、FY2025の基準変更）。FY2010以降は比率が緩やかに上がっている。 |
+| C-RED-G-009 | inference | FY2025 | finance,employment | FY2025に三菱地所本体（提出会社）は、連結の有形固定資産の59.7%、営業収益の41.5%を持つ一方、人員は11.0%である（固定資産＞売上＞人員）。 | S-MEC-G-001@提出会社の経営指標等・単体貸借対照表・連結貸借対照表・従業員の状況(support) | 単体と連結の比で、内部取引の消去を調整していない。 |
 
-## 数値（76）
+## 数値（266）
 
 | ID | 指標 | 期間 | 値 | 単位 | 範囲 | 資料@所在 | 基準 |
 |---|---|---|---|---|---|---|---|
@@ -199,8 +297,198 @@
 | M-MEC-G-070 | parent_headcount_by_segment_overseas | FY2015 (2015-04-01〜2016-03-31) | 20 | 人 | 単体（提出会社） | S-MEC-G-002@従業員の状況(2)セグメント別 | 就業人員。合計737で検算一致 |
 | M-MEC-G-071 | parent_headcount_by_segment_investment_mgmt | FY2015 (2015-04-01〜2016-03-31) | 14 | 人 | 単体（提出会社） | S-MEC-G-002@従業員の状況(2)セグメント別 | 就業人員。合計737で検算一致 |
 | M-MEC-G-072 | parent_headcount_by_segment_corporate_common | FY2015 (2015-04-01〜2016-03-31) | 245 | 人 | 単体（提出会社） | S-MEC-G-002@従業員の状況(2)セグメント別 | 就業人員。合計737で検算一致 |
+| M-RED-G-001 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2005 (2005-04-01〜2006-03-31) | 89492 | 百万円 | 連結・セグメント | S-RED-G-005@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-002 | segment_operating_profit_residential | FY2005 (2005-04-01〜2006-03-31) | 17736 | 百万円 | 連結・セグメント | S-RED-G-005@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-003 | segment_operating_profit_overseas | FY2005 (2005-04-01〜2006-03-31) | 23199 | 百万円 | 連結・セグメント | S-RED-G-005@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-004 | segment_capex_stock_rental | FY2005 (2005-04-01〜2006-03-31) | 43432 | 百万円 | 連結・セグメント | S-RED-G-005@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-005 | segment_capex_residential | FY2005 (2005-04-01〜2006-03-31) | 977 | 百万円 | 連結・セグメント | S-RED-G-005@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-006 | segment_capex_overseas | FY2005 (2005-04-01〜2006-03-31) | 7345 | 百万円 | 連結・セグメント | S-RED-G-005@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-007 | capex_total_segment_basis | FY2005 (2005-04-01〜2006-03-31) | 64753 | 百万円 | 連結・セグメント | S-RED-G-005@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-008 | segment_operating_profit_asset_or_urban_development | FY2005 (2005-04-01〜2006-03-31) | 14169 | 百万円 | 連結・セグメント | S-RED-G-005@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-009 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2006 (2006-04-01〜2007-03-31) | 100214 | 百万円 | 連結・セグメント | S-RED-G-006@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-010 | segment_operating_profit_residential | FY2006 (2006-04-01〜2007-03-31) | 23979 | 百万円 | 連結・セグメント | S-RED-G-006@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-011 | segment_operating_profit_overseas | FY2006 (2006-04-01〜2007-03-31) | 22005 | 百万円 | 連結・セグメント | S-RED-G-006@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-012 | segment_capex_stock_rental | FY2006 (2006-04-01〜2007-03-31) | 93906 | 百万円 | 連結・セグメント | S-RED-G-006@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-013 | segment_capex_residential | FY2006 (2006-04-01〜2007-03-31) | 816 | 百万円 | 連結・セグメント | S-RED-G-006@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-014 | segment_capex_overseas | FY2006 (2006-04-01〜2007-03-31) | 26816 | 百万円 | 連結・セグメント | S-RED-G-006@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-015 | capex_total_segment_basis | FY2006 (2006-04-01〜2007-03-31) | 146958 | 百万円 | 連結・セグメント | S-RED-G-006@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-016 | segment_operating_profit_asset_or_urban_development | FY2006 (2006-04-01〜2007-03-31) | 23520 | 百万円 | 連結・セグメント | S-RED-G-006@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-017 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2007 (2007-04-01〜2008-03-31) | 114490 | 百万円 | 連結・セグメント | S-RED-G-007@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-018 | segment_operating_profit_residential | FY2007 (2007-04-01〜2008-03-31) | 24326 | 百万円 | 連結・セグメント | S-RED-G-007@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-019 | segment_operating_profit_overseas | FY2007 (2007-04-01〜2008-03-31) | 27544 | 百万円 | 連結・セグメント | S-RED-G-007@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-020 | segment_capex_stock_rental | FY2007 (2007-04-01〜2008-03-31) | 122149 | 百万円 | 連結・セグメント | S-RED-G-007@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-021 | segment_capex_residential | FY2007 (2007-04-01〜2008-03-31) | 1835 | 百万円 | 連結・セグメント | S-RED-G-007@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-022 | segment_capex_overseas | FY2007 (2007-04-01〜2008-03-31) | 44857 | 百万円 | 連結・セグメント | S-RED-G-007@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-023 | capex_total_segment_basis | FY2007 (2007-04-01〜2008-03-31) | 281597 | 百万円 | 連結・セグメント | S-RED-G-007@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-024 | segment_operating_profit_asset_or_urban_development | FY2007 (2007-04-01〜2008-03-31) | 16863 | 百万円 | 連結・セグメント | S-RED-G-007@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-025 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2008 (2008-04-01〜2009-03-31) | 119204 | 百万円 | 連結・セグメント | S-RED-G-008@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：住宅は棚卸資産評価基準適用で-19280・藤和連結化。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-026 | segment_operating_profit_residential | FY2008 (2008-04-01〜2009-03-31) | -15460 | 百万円 | 連結・セグメント | S-RED-G-008@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：住宅は棚卸資産評価基準適用で-19280・藤和連結化。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-027 | segment_operating_profit_overseas | FY2008 (2008-04-01〜2009-03-31) | 12526 | 百万円 | 連結・セグメント | S-RED-G-008@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：住宅は棚卸資産評価基準適用で-19280・藤和連結化。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-028 | segment_capex_stock_rental | FY2008 (2008-04-01〜2009-03-31) | 111413 | 百万円 | 連結・セグメント | S-RED-G-008@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：住宅は棚卸資産評価基準適用で-19280・藤和連結化。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-029 | segment_capex_residential | FY2008 (2008-04-01〜2009-03-31) | 11475 | 百万円 | 連結・セグメント | S-RED-G-008@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：住宅は棚卸資産評価基準適用で-19280・藤和連結化。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-030 | segment_capex_overseas | FY2008 (2008-04-01〜2009-03-31) | 70829 | 百万円 | 連結・セグメント | S-RED-G-008@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：住宅は棚卸資産評価基準適用で-19280・藤和連結化。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-031 | capex_total_segment_basis | FY2008 (2008-04-01〜2009-03-31) | 206681 | 百万円 | 連結・セグメント | S-RED-G-008@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：住宅は棚卸資産評価基準適用で-19280・藤和連結化。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-032 | segment_operating_profit_asset_or_urban_development | FY2008 (2008-04-01〜2009-03-31) | 33504 | 百万円 | 連結・セグメント | S-RED-G-008@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：住宅は棚卸資産評価基準適用で-19280・藤和連結化。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-033 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2009 (2009-04-01〜2010-03-31) | 149836 | 百万円 | 連結・セグメント | S-RED-G-009@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-034 | segment_operating_profit_residential | FY2009 (2009-04-01〜2010-03-31) | -35730 | 百万円 | 連結・セグメント | S-RED-G-009@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-035 | segment_operating_profit_overseas | FY2009 (2009-04-01〜2010-03-31) | 10496 | 百万円 | 連結・セグメント | S-RED-G-009@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-036 | segment_capex_stock_rental | FY2009 (2009-04-01〜2010-03-31) | 79748 | 百万円 | 連結・セグメント | S-RED-G-009@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-037 | segment_capex_residential | FY2009 (2009-04-01〜2010-03-31) | 6502 | 百万円 | 連結・セグメント | S-RED-G-009@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-038 | segment_capex_overseas | FY2009 (2009-04-01〜2010-03-31) | 8222 | 百万円 | 連結・セグメント | S-RED-G-009@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-039 | capex_total_segment_basis | FY2009 (2009-04-01〜2010-03-31) | 121775 | 百万円 | 連結・セグメント | S-RED-G-009@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-040 | segment_operating_profit_asset_or_urban_development | FY2009 (2009-04-01〜2010-03-31) | 40259 | 百万円 | 連結・セグメント | S-RED-G-009@セグメント情報（事業の種類別セグメント情報） | J-GAAP。定義区分A_business_type：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形固定 |
+| M-RED-G-041 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2010 (2010-04-01〜2011-03-31) | 141823 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業（FY2011有報の組替後）。設備投資はFY2009以前「資本的支出」、FY |
+| M-RED-G-042 | segment_operating_profit_residential | FY2010 (2010-04-01〜2011-03-31) | 12234 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業（FY2011有報の組替後）。設備投資はFY2009以前「資本的支出」、FY |
+| M-RED-G-043 | segment_operating_profit_overseas | FY2010 (2010-04-01〜2011-03-31) | 10015 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業（FY2011有報の組替後）。設備投資はFY2009以前「資本的支出」、FY |
+| M-RED-G-044 | segment_capex_stock_rental | FY2010 (2010-04-01〜2011-03-31) | 55853 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業（FY2011有報の組替後）。設備投資はFY2009以前「資本的支出」、FY |
+| M-RED-G-045 | segment_capex_residential | FY2010 (2010-04-01〜2011-03-31) | 8644 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業（FY2011有報の組替後）。設備投資はFY2009以前「資本的支出」、FY |
+| M-RED-G-046 | segment_capex_overseas | FY2010 (2010-04-01〜2011-03-31) | 7594 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業（FY2011有報の組替後）。設備投資はFY2009以前「資本的支出」、FY |
+| M-RED-G-047 | capex_total_segment_basis | FY2010 (2010-04-01〜2011-03-31) | 79350 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業（FY2011有報の組替後）。設備投資はFY2009以前「資本的支出」、FY |
+| M-RED-G-048 | segment_operating_profit_asset_or_urban_development | FY2010 (2010-04-01〜2011-03-31) | 5674 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業（FY2011有報の組替後）。設備投資はFY2009以前「資本的支出」、FY |
+| M-RED-G-049 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2011 (2011-04-01〜2012-03-31) | 146007 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-050 | segment_operating_profit_residential | FY2011 (2011-04-01〜2012-03-31) | 4792 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-051 | segment_operating_profit_overseas | FY2011 (2011-04-01〜2012-03-31) | 8020 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-052 | segment_capex_stock_rental | FY2011 (2011-04-01〜2012-03-31) | 143767 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-053 | segment_capex_residential | FY2011 (2011-04-01〜2012-03-31) | 8511 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-054 | segment_capex_overseas | FY2011 (2011-04-01〜2012-03-31) | 57330 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-055 | capex_total_segment_basis | FY2011 (2011-04-01〜2012-03-31) | 292671 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-056 | segment_operating_profit_asset_or_urban_development | FY2011 (2011-04-01〜2012-03-31) | 1609 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-057 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2012 (2012-04-01〜2013-03-31) | 107667 | 百万円 | 連結・セグメント | S-RED-G-012@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-058 | segment_operating_profit_residential | FY2012 (2012-04-01〜2013-03-31) | 2317 | 百万円 | 連結・セグメント | S-RED-G-012@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-059 | segment_operating_profit_overseas | FY2012 (2012-04-01〜2013-03-31) | 8371 | 百万円 | 連結・セグメント | S-RED-G-012@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-060 | segment_capex_stock_rental | FY2012 (2012-04-01〜2013-03-31) | 128016 | 百万円 | 連結・セグメント | S-RED-G-012@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-061 | segment_capex_residential | FY2012 (2012-04-01〜2013-03-31) | 32254 | 百万円 | 連結・セグメント | S-RED-G-012@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-062 | segment_capex_overseas | FY2012 (2012-04-01〜2013-03-31) | 5196 | 百万円 | 連結・セグメント | S-RED-G-012@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-063 | capex_total_segment_basis | FY2012 (2012-04-01〜2013-03-31) | 214481 | 百万円 | 連結・セグメント | S-RED-G-012@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-064 | segment_operating_profit_asset_or_urban_development | FY2012 (2012-04-01〜2013-03-31) | 11180 | 百万円 | 連結・セグメント | S-RED-G-012@セグメント情報（報告セグメント） | J-GAAP。定義区分B_mgmt_approach：assetdev=都市開発事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及 |
+| M-RED-G-065 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2013 (2013-04-01〜2014-03-31) | 116277 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：都市開発をビルへ統合（FY2014有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-066 | segment_operating_profit_residential | FY2013 (2013-04-01〜2014-03-31) | 27778 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：都市開発をビルへ統合（FY2014有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-067 | segment_operating_profit_overseas | FY2013 (2013-04-01〜2014-03-31) | 25579 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：都市開発をビルへ統合（FY2014有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-068 | segment_capex_stock_rental | FY2013 (2013-04-01〜2014-03-31) | 96149 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：都市開発をビルへ統合（FY2014有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-069 | segment_capex_residential | FY2013 (2013-04-01〜2014-03-31) | 18380 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：都市開発をビルへ統合（FY2014有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-070 | segment_capex_overseas | FY2013 (2013-04-01〜2014-03-31) | 48394 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：都市開発をビルへ統合（FY2014有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-071 | capex_total_segment_basis | FY2013 (2013-04-01〜2014-03-31) | 172579 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：都市開発をビルへ統合（FY2014有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-072 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2014 (2014-04-01〜2015-03-31) | 128982 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-073 | segment_operating_profit_residential | FY2014 (2014-04-01〜2015-03-31) | 11605 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-074 | segment_operating_profit_overseas | FY2014 (2014-04-01〜2015-03-31) | 26068 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-075 | segment_capex_stock_rental | FY2014 (2014-04-01〜2015-03-31) | 120704 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-076 | segment_capex_residential | FY2014 (2014-04-01〜2015-03-31) | 22108 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-077 | segment_capex_overseas | FY2014 (2014-04-01〜2015-03-31) | 45947 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-078 | capex_total_segment_basis | FY2014 (2014-04-01〜2015-03-31) | 191457 | 百万円 | 連結・セグメント | S-MEC-G-003@セグメント情報（報告セグメント） | J-GAAP。定義区分C_urbandev_merged：stock=ビル事業。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-079 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2015 (2015-04-01〜2016-03-31) | 134782 | 百万円 | 連結・セグメント | S-MEC-G-002@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定 |
+| M-RED-G-080 | segment_operating_profit_residential | FY2015 (2015-04-01〜2016-03-31) | 18035 | 百万円 | 連結・セグメント | S-MEC-G-002@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定 |
+| M-RED-G-081 | segment_operating_profit_overseas | FY2015 (2015-04-01〜2016-03-31) | 19421 | 百万円 | 連結・セグメント | S-MEC-G-002@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定 |
+| M-RED-G-082 | segment_capex_stock_rental | FY2015 (2015-04-01〜2016-03-31) | 216176 | 百万円 | 連結・セグメント | S-MEC-G-002@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定 |
+| M-RED-G-083 | segment_capex_residential | FY2015 (2015-04-01〜2016-03-31) | 29144 | 百万円 | 連結・セグメント | S-MEC-G-002@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定 |
+| M-RED-G-084 | segment_capex_overseas | FY2015 (2015-04-01〜2016-03-31) | 35472 | 百万円 | 連結・セグメント | S-MEC-G-002@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定 |
+| M-RED-G-085 | capex_total_segment_basis | FY2015 (2015-04-01〜2016-03-31) | 283416 | 百万円 | 連結・セグメント | S-MEC-G-002@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定 |
+| M-RED-G-086 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2016 (2016-04-01〜2017-03-31) | 159377 | 百万円 | 連結・セグメント | S-RED-G-014@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（FY2017有報）。設備投資はFY2009以前「資本的支出」、FY2 |
+| M-RED-G-087 | segment_operating_profit_residential | FY2016 (2016-04-01〜2017-03-31) | 19253 | 百万円 | 連結・セグメント | S-RED-G-014@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（FY2017有報）。設備投資はFY2009以前「資本的支出」、FY2 |
+| M-RED-G-088 | segment_operating_profit_overseas | FY2016 (2016-04-01〜2017-03-31) | 26313 | 百万円 | 連結・セグメント | S-RED-G-014@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（FY2017有報）。設備投資はFY2009以前「資本的支出」、FY2 |
+| M-RED-G-089 | segment_capex_stock_rental | FY2016 (2016-04-01〜2017-03-31) | 221705 | 百万円 | 連結・セグメント | S-RED-G-014@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（FY2017有報）。設備投資はFY2009以前「資本的支出」、FY2 |
+| M-RED-G-090 | segment_capex_residential | FY2016 (2016-04-01〜2017-03-31) | 27267 | 百万円 | 連結・セグメント | S-RED-G-014@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（FY2017有報）。設備投資はFY2009以前「資本的支出」、FY2 |
+| M-RED-G-091 | segment_capex_overseas | FY2016 (2016-04-01〜2017-03-31) | 39724 | 百万円 | 連結・セグメント | S-RED-G-014@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（FY2017有報）。設備投資はFY2009以前「資本的支出」、FY2 |
+| M-RED-G-092 | capex_total_segment_basis | FY2016 (2016-04-01〜2017-03-31) | 293716 | 百万円 | 連結・セグメント | S-RED-G-014@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（FY2017有報）。設備投資はFY2009以前「資本的支出」、FY2 |
+| M-RED-G-093 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2017 (2017-04-01〜2018-03-31) | 178427 | 百万円 | 連結・セグメント | S-RED-G-015@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（ホテル分離前）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-094 | segment_operating_profit_residential | FY2017 (2017-04-01〜2018-03-31) | 23860 | 百万円 | 連結・セグメント | S-RED-G-015@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（ホテル分離前）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-095 | segment_operating_profit_overseas | FY2017 (2017-04-01〜2018-03-31) | 24147 | 百万円 | 連結・セグメント | S-RED-G-015@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（ホテル分離前）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-096 | segment_capex_stock_rental | FY2017 (2017-04-01〜2018-03-31) | 164835 | 百万円 | 連結・セグメント | S-RED-G-015@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（ホテル分離前）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-097 | segment_capex_residential | FY2017 (2017-04-01〜2018-03-31) | 24085 | 百万円 | 連結・セグメント | S-RED-G-015@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（ホテル分離前）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-098 | segment_capex_overseas | FY2017 (2017-04-01〜2018-03-31) | 90423 | 百万円 | 連結・セグメント | S-RED-G-015@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（ホテル分離前）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-099 | capex_total_segment_basis | FY2017 (2017-04-01〜2018-03-31) | 304833 | 百万円 | 連結・セグメント | S-RED-G-015@セグメント情報（報告セグメント） | J-GAAP。定義区分D_lifestyle_split：stock=ビル+生活産業不動産（ホテル分離前）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-100 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2018 (2018-04-01〜2019-03-31) | 180251 | 百万円 | 連結・セグメント | S-MEC-G-004@セグメント情報（報告セグメント） | J-GAAP。定義区分E_hotel_split：stock=ビル+生活産業不動産（ホテル・空港分離後）。設備投資はFY2009以前「資本的支出」、FY2010 |
+| M-RED-G-101 | segment_operating_profit_residential | FY2018 (2018-04-01〜2019-03-31) | 30428 | 百万円 | 連結・セグメント | S-MEC-G-004@セグメント情報（報告セグメント） | J-GAAP。定義区分E_hotel_split：stock=ビル+生活産業不動産（ホテル・空港分離後）。設備投資はFY2009以前「資本的支出」、FY2010 |
+| M-RED-G-102 | segment_operating_profit_overseas | FY2018 (2018-04-01〜2019-03-31) | 26927 | 百万円 | 連結・セグメント | S-MEC-G-004@セグメント情報（報告セグメント） | J-GAAP。定義区分E_hotel_split：stock=ビル+生活産業不動産（ホテル・空港分離後）。設備投資はFY2009以前「資本的支出」、FY2010 |
+| M-RED-G-103 | segment_capex_stock_rental | FY2018 (2018-04-01〜2019-03-31) | 154647 | 百万円 | 連結・セグメント | S-MEC-G-004@セグメント情報（報告セグメント） | J-GAAP。定義区分E_hotel_split：stock=ビル+生活産業不動産（ホテル・空港分離後）。設備投資はFY2009以前「資本的支出」、FY2010 |
+| M-RED-G-104 | segment_capex_residential | FY2018 (2018-04-01〜2019-03-31) | 41568 | 百万円 | 連結・セグメント | S-MEC-G-004@セグメント情報（報告セグメント） | J-GAAP。定義区分E_hotel_split：stock=ビル+生活産業不動産（ホテル・空港分離後）。設備投資はFY2009以前「資本的支出」、FY2010 |
+| M-RED-G-105 | segment_capex_overseas | FY2018 (2018-04-01〜2019-03-31) | 76412 | 百万円 | 連結・セグメント | S-MEC-G-004@セグメント情報（報告セグメント） | J-GAAP。定義区分E_hotel_split：stock=ビル+生活産業不動産（ホテル・空港分離後）。設備投資はFY2009以前「資本的支出」、FY2010 |
+| M-RED-G-106 | capex_total_segment_basis | FY2018 (2018-04-01〜2019-03-31) | 312324 | 百万円 | 連結・セグメント | S-MEC-G-004@セグメント情報（報告セグメント） | J-GAAP。定義区分E_hotel_split：stock=ビル+生活産業不動産（ホテル・空港分離後）。設備投資はFY2009以前「資本的支出」、FY2010 |
+| M-RED-G-107 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2019 (2019-04-01〜2020-03-31) | 187855 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産（FY2020有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-108 | segment_operating_profit_residential | FY2019 (2019-04-01〜2020-03-31) | 24320 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産（FY2020有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-109 | segment_operating_profit_overseas | FY2019 (2019-04-01〜2020-03-31) | 46156 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産（FY2020有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-110 | segment_capex_stock_rental | FY2019 (2019-04-01〜2020-03-31) | 171254 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産（FY2020有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-111 | segment_capex_residential | FY2019 (2019-04-01〜2020-03-31) | 56665 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産（FY2020有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-112 | segment_capex_overseas | FY2019 (2019-04-01〜2020-03-31) | 135137 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産（FY2020有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-113 | capex_total_segment_basis | FY2019 (2019-04-01〜2020-03-31) | 374633 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産（FY2020有報の組替後）。設備投資はFY2009以前「資本的支出」、FY201 |
+| M-RED-G-114 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2020 (2020-04-01〜2021-03-31) | 180775 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-115 | segment_operating_profit_residential | FY2020 (2020-04-01〜2021-03-31) | 24068 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-116 | segment_operating_profit_overseas | FY2020 (2020-04-01〜2021-03-31) | 37932 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-117 | segment_capex_stock_rental | FY2020 (2020-04-01〜2021-03-31) | 196728 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-118 | segment_capex_residential | FY2020 (2020-04-01〜2021-03-31) | 73169 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-119 | segment_capex_overseas | FY2020 (2020-04-01〜2021-03-31) | 71341 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-120 | capex_total_segment_basis | FY2020 (2020-04-01〜2021-03-31) | 353631 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-121 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2021 (2021-04-01〜2022-03-31) | 189909 | 百万円 | 連結・セグメント | S-RED-G-018@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-122 | segment_operating_profit_residential | FY2021 (2021-04-01〜2022-03-31) | 30173 | 百万円 | 連結・セグメント | S-RED-G-018@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-123 | segment_operating_profit_overseas | FY2021 (2021-04-01〜2022-03-31) | 55816 | 百万円 | 連結・セグメント | S-RED-G-018@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-124 | segment_capex_stock_rental | FY2021 (2021-04-01〜2022-03-31) | 169453 | 百万円 | 連結・セグメント | S-RED-G-018@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-125 | segment_capex_residential | FY2021 (2021-04-01〜2022-03-31) | 53410 | 百万円 | 連結・セグメント | S-RED-G-018@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-126 | segment_capex_overseas | FY2021 (2021-04-01〜2022-03-31) | 123234 | 百万円 | 連結・セグメント | S-RED-G-018@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-127 | capex_total_segment_basis | FY2021 (2021-04-01〜2022-03-31) | 347694 | 百万円 | 連結・セグメント | S-RED-G-018@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-128 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2022 (2022-04-01〜2023-03-31) | 188852 | 百万円 | 連結・セグメント | S-RED-G-019@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-129 | segment_operating_profit_residential | FY2022 (2022-04-01〜2023-03-31) | 35037 | 百万円 | 連結・セグメント | S-RED-G-019@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-130 | segment_operating_profit_overseas | FY2022 (2022-04-01〜2023-03-31) | 89400 | 百万円 | 連結・セグメント | S-RED-G-019@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-131 | segment_capex_stock_rental | FY2022 (2022-04-01〜2023-03-31) | 136938 | 百万円 | 連結・セグメント | S-RED-G-019@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-132 | segment_capex_residential | FY2022 (2022-04-01〜2023-03-31) | 60284 | 百万円 | 連結・セグメント | S-RED-G-019@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-133 | segment_capex_overseas | FY2022 (2022-04-01〜2023-03-31) | 97581 | 百万円 | 連結・セグメント | S-RED-G-019@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-134 | capex_total_segment_basis | FY2022 (2022-04-01〜2023-03-31) | 298439 | 百万円 | 連結・セグメント | S-RED-G-019@セグメント情報（報告セグメント） | J-GAAP。定義区分F_commercial：stock=コマーシャル不動産。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固定資産及び無形 |
+| M-RED-G-135 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2023 (2023-04-01〜2024-03-31) | 211812 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-136 | segment_operating_profit_residential | FY2023 (2023-04-01〜2024-03-31) | 38888 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-137 | segment_operating_profit_overseas | FY2023 (2023-04-01〜2024-03-31) | 51448 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-138 | segment_capex_stock_rental | FY2023 (2023-04-01〜2024-03-31) | 221100 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-139 | segment_capex_residential | FY2023 (2023-04-01〜2024-03-31) | 73687 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-140 | segment_capex_overseas | FY2023 (2023-04-01〜2024-03-31) | 174855 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-141 | capex_total_segment_basis | FY2023 (2023-04-01〜2024-03-31) | 474260 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-142 | segment_operating_profit_marunouchi | FY2023 (2023-04-01〜2024-03-31) | 97082 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-143 | segment_capex_marunouchi | FY2023 (2023-04-01〜2024-03-31) | 54913 | 百万円 | 連結・セグメント | S-MJD-G-009@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（FY2024有報の組替後）。設備投資はFY2009以前「資本的支出 |
+| M-RED-G-144 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2024 (2024-04-01〜2025-03-31) | 220833 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-145 | segment_operating_profit_residential | FY2024 (2024-04-01〜2025-03-31) | 48026 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-146 | segment_operating_profit_overseas | FY2024 (2024-04-01〜2025-03-31) | 45823 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-147 | segment_capex_stock_rental | FY2024 (2024-04-01〜2025-03-31) | 183375 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-148 | segment_capex_residential | FY2024 (2024-04-01〜2025-03-31) | 78799 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-149 | segment_capex_overseas | FY2024 (2024-04-01〜2025-03-31) | 191106 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-150 | capex_total_segment_basis | FY2024 (2024-04-01〜2025-03-31) | 463898 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-151 | segment_operating_profit_marunouchi | FY2024 (2024-04-01〜2025-03-31) | 96173 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-152 | segment_capex_marunouchi | FY2024 (2024-04-01〜2025-03-31) | 31228 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内。設備投資はFY2009以前「資本的支出」、FY2010以降「有形固 |
+| M-RED-G-153 | segment_operating_profit_stock_rental (ビル系/コマーシャル系) | FY2025 (2025-04-01〜2026-03-31) | 233211 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-154 | segment_operating_profit_residential | FY2025 (2025-04-01〜2026-03-31) | 57287 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-155 | segment_operating_profit_overseas | FY2025 (2025-04-01〜2026-03-31) | 57111 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-156 | segment_capex_stock_rental | FY2025 (2025-04-01〜2026-03-31) | 262677 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-157 | segment_capex_residential | FY2025 (2025-04-01〜2026-03-31) | 87317 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-158 | segment_capex_overseas | FY2025 (2025-04-01〜2026-03-31) | 175970 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-159 | capex_total_segment_basis | FY2025 (2025-04-01〜2026-03-31) | 551611 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-160 | segment_operating_profit_marunouchi | FY2025 (2025-04-01〜2026-03-31) | 97534 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-161 | segment_capex_marunouchi | FY2025 (2025-04-01〜2026-03-31) | 54796 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報（報告セグメント） | J-GAAP。定義区分G_marunouchi_split：stock=コマーシャル+丸の内（設備投資はセグメント情報の有形・無形固定資産増加額）。設備投資はF |
+| M-RED-G-389 | employees_parent_working_headcount | FY1999 (1999-04-01〜2000-03-31) | 1592 | 人 | 提出会社 | S-RED-G-001@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-390 | employees_consolidated | FY1999 (1999-04-01〜2000-03-31) | 14257 | 人 | 連結 | S-RED-G-001@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-391 | employees_parent_working_headcount | FY2000 (2000-04-01〜2001-03-31) | 1519 | 人 | 提出会社 | S-RED-G-002@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-392 | employees_consolidated | FY2000 (2000-04-01〜2001-03-31) | 15062 | 人 | 連結 | S-RED-G-002@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-393 | employees_parent_working_headcount | FY2001 (2001-04-01〜2002-03-31) | 1017 | 人 | 提出会社 | S-RED-G-003@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-394 | employees_consolidated | FY2001 (2001-04-01〜2002-03-31) | 14992 | 人 | 連結 | S-RED-G-003@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-395 | employees_parent_working_headcount | FY2004 (2004-04-01〜2005-03-31) | 756 | 人 | 提出会社 | S-RED-G-004@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-396 | employees_consolidated | FY2004 (2004-04-01〜2005-03-31) | 15941 | 人 | 連結 | S-RED-G-004@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-397 | employees_parent_working_headcount | FY2007 (2007-04-01〜2008-03-31) | 786 | 人 | 提出会社 | S-RED-G-007@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-398 | employees_consolidated | FY2007 (2007-04-01〜2008-03-31) | 7617 | 人 | 連結 | S-RED-G-007@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-399 | employees_parent_working_headcount | FY2010 (2010-04-01〜2011-03-31) | 624 | 人 | 提出会社 | S-RED-G-010@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-400 | employees_consolidated | FY2010 (2010-04-01〜2011-03-31) | 8001 | 人 | 連結 | S-RED-G-010@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-401 | employees_parent_working_headcount | FY2013 (2013-04-01〜2014-03-31) | 690 | 人 | 提出会社 | S-RED-G-013@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-402 | employees_consolidated | FY2013 (2013-04-01〜2014-03-31) | 7952 | 人 | 連結 | S-RED-G-013@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-403 | employees_parent_working_headcount | FY2016 (2016-04-01〜2017-03-31) | 755 | 人 | 提出会社 | S-RED-G-014@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-404 | employees_consolidated | FY2016 (2016-04-01〜2017-03-31) | 8642 | 人 | 連結 | S-RED-G-014@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-405 | employees_parent_working_headcount | FY2019 (2019-04-01〜2020-03-31) | 903 | 人 | 提出会社 | S-RED-G-016@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-406 | employees_consolidated | FY2019 (2019-04-01〜2020-03-31) | 9619 | 人 | 連結 | S-RED-G-016@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-407 | employees_parent_working_headcount | FY2022 (2022-04-01〜2023-03-31) | 1091 | 人 | 提出会社 | S-RED-G-019@【従業員の状況】提出会社 | 就業人員 |
+| M-RED-G-408 | employees_consolidated | FY2022 (2022-04-01〜2023-03-31) | 10655 | 人 | 連結 | S-RED-G-019@【従業員の状況】連結会社 | 就業人員（臨時外数） |
+| M-RED-G-409 | tangible_fixed_assets_parent_only | FY2025 (2025-04-01〜2026-03-31) | 3056349 | 百万円 | 提出会社 | S-MEC-G-001@貸借対照表（単体） 有形固定資産合計 | J-GAAP |
+| M-RED-G-410 | tangible_fixed_assets_consolidated | FY2025 (2025-04-01〜2026-03-31) | 5117578 | 百万円 | 連結 | S-MEC-G-001@連結貸借対照表 有形固定資産合計 | J-GAAP |
+| M-RED-G-411 | operating_revenue_parent_only | FY2025 (2025-04-01〜2026-03-31) | 723782 | 百万円 | 提出会社 | S-MEC-G-001@提出会社の経営指標等 | J-GAAP |
+| M-RED-G-412 | total_assets_parent_only | FY2025 (2025-04-01〜2026-03-31) | 6492508 | 百万円 | 提出会社 | S-MEC-G-001@提出会社の経営指標等 | J-GAAP |
+| M-RED-G-417 | overseas_segment_assets | FY2011 (2011-04-01〜2012-03-31) | 328935 | 百万円 | 連結・セグメント | S-RED-G-011@セグメント情報 セグメント資産 | J-GAAP |
+| M-RED-G-418 | overseas_segment_assets | FY2020 (2020-04-01〜2021-03-31) | 929869 | 百万円 | 連結・セグメント | S-RED-G-017@セグメント情報 セグメント資産 | J-GAAP |
+| M-RED-G-419 | overseas_segment_assets | FY2025 (2025-04-01〜2026-03-31) | 2036319 | 百万円 | 連結・セグメント | S-MEC-G-001@セグメント情報 セグメント資産 | J-GAAP |
+| M-RED-G-420 | total_assets_consolidated | FY2011 (2011-04-01〜2012-03-31) | 4387015 | 百万円 | 連結 | S-RED-G-011@セグメント情報 連結財務諸表計上額 | J-GAAP |
+| M-RED-G-421 | total_assets_consolidated | FY2020 (2020-04-01〜2021-03-31) | 6072519 | 百万円 | 連結 | S-RED-G-017@セグメント情報 連結財務諸表計上額 | J-GAAP |
 
-## 仮説（全版・全状態 3）
+## 仮説（全版・全状態 9）
 
 - **H-MEC-G-01** v1 状態=candidate 置換元=- 作成=MEC-general-W1 企業=MEC
   - 主張：三菱地所の利益と信用の「容量」は丸の内地区の長期保有資産と賃料改定（時間遅れつき）であり、海外・住宅・売却益は変動を担う「流量」である。再開発投資は市況悪化期にも丸の内に優先配分され、レバレッジ（格付制約）が配分の抵抗として働く。
@@ -211,18 +499,63 @@
 - **H-MEC-G-03** v1 状態=candidate 置換元=- 作成=MEC-general-W1 企業=MEC
   - 主張：提出会社は企画・資本配分・開発PMに特化した少数組織であり、設計・管理・サービス・住宅販売等の実務は連結子会社に分社して担わせる構造をとる。そのため連結人員が増えても提出会社人員の比率は低位（約1割）に留まる。
   - 予測：提出会社就業人員/連結従業員は今後も15%未満で推移; 全社（共通）部門の人員比率は約3割で安定（FY2015 33%、FY2025 32%）; 新規事業の人員は連結子会社側で先に増える ／ 反証条件：提出会社比率が15%超へ上昇し、かつ子会社から本体への機能回帰（設計・管理の内製化）が有報で確認されれば棄却。
+- **H-RED-G-001** v2 状態=registered 置換元=H-MEC-G-01 作成=XFER-general-RED-W2 企業=MEC
+  - 主張：三菱地所の利益は、賃貸ストック（ビル→コマーシャル＋丸の内）を変動の小さい基盤とし、住宅・海外を変動の大きい部分とする二層構造をとる。景気悪化時の投資調整は海外（約1年遅れ）と住宅で大きく、ストック系の投資比率はむしろ上がる。
+  - 予測：FY2026以降に最初に来る景気後退年（実質GDP前年比マイナス、またはTOPIX不動産業指数の年間下落30%超）に、ストック系セグメント利益の前年比下落率は海外・住宅のいずれよりも小さい; その年度または翌年度に海外の投資は前年比30%以上減り、ストック系の投資が総投資に占める比率は上昇する; FY2026〜FY2035の系列でも、トレンド除去後の変動係数はストック系＜海外・住宅となる ／ 反証条件：次の景気後退で、ストック系の利益下落率が海外または住宅を上回る。あるいは、海外投資を維持・増加したままストック系の投資を先に（または大きく）削る。
+  - 改訂理由：V-RED-G-001：予測1（変動係数）と予測2（危機年の投資比率）は、仮説形成に使われていないFY2005〜FY2022でストック系を代理変数として成立した。ただし丸の内はFY2023以降しかセグメント分離されず、「丸の内」を主語にした長期検定はできない。平時（FY2023〜FY2025）の丸の内投資比率は6.7〜11.6%で「優先配分」は成立しない（K-RED-G-001）。レバレッジの予測は系列未作成で未検定。そこで主語を検定できるストック系に置き換え、未検定部分を除いた。
+- **H-RED-G-002** v2 状態=registered 置換元=H-MEC-G-02 作成=XFER-general-RED-W2 企業=MEC
+  - 主張：1990年代のロックフェラーセンター投資の失敗の後、三菱地所は海外を「景気悪化時に最初に絞る可変部分」として扱いながら、資産に占める比率を段階的に広げてきた（海外セグメント資産/総資産 FY2011 7.5%→FY2025 23.8%）。リスク制御は社長個人の海外経歴ではなく、危機時に海外投資を先に削る配分の仕組みとして現れる。
+  - 予測：次の景気後退年に、海外の投資は他のセグメントより大きく（前年比30%以上）減る; 海外資産比率は、後退年の翌年度に前年比で低下するか横ばいになる; 社長の交代（海外経歴の有無）と海外投資比率の変化の間に一貫した関係は現れない（FY2026以降の交代でも検定） ／ 反証条件：景気後退年に海外投資が維持・増加し、海外資産比率も上昇を続ける場合。または、海外経歴のある社長の在任期間にだけ海外投資の先行削減が起きる場合。
+  - 改訂理由：V-RED-G-002：2005年以降の社長4人のうち海外子会社社長の経験者は中島氏だけで、海外の大幅拡大期（FY2017〜FY2022）の社長に海外子会社経験の記載がない。予測2と反証条件の前半に該当する（K-RED-G-002）。危機時に海外投資を先に削る挙動（FY2009に−81.7%、FY2020に−47.2%）は観察された。1990年前後の案件集中度は資料未取得で未検定。人物の経歴による説明を、制度的な配分の挙動に置き換えた。
+- **H-RED-G-004** v2 状態=registered 置換元=H-MJD-G-02 作成=XFER-general-RED-W2 企業=MJD,MEC
+  - 主張：三菱地所と三菱地所設計の人材往来では、親会社から設計への出向・兼務（役員兼務、出向者賞与負担金）という下向きの経路が恒常的で、設計から親会社経営層への上向きの移動は例外的である。役員兼務の濃さは時期で変わり、FY2005・FY2010には設計の社長・副社長が親会社の執行役員を兼ねたが、FY2024・FY2025に三菱地所設計の役職歴がある親会社役員は37名中1名である。
+  - 予測：出向者賞与負担金はFY2026以降も毎期注記される; 三菱地所設計の取締役の3割以上が親会社の役職を兼ねる状態が続く（2026年4月は8名中3名）; 親会社の役員略歴に占める三菱地所設計の役職経験者は1割未満にとどまる ／ 反証条件：出向者賞与負担金の注記がなくなる。または、親会社役員の1割以上が三菱地所設計の役職経験者になる。
+  - 改訂理由：V-RED-G-005：「親会社経営層の相当部分が設計出向経験を持つ」は、FY2024・FY2025に約1/37（約3%）で、元の反証条件「数%以下」に該当する（K-RED-G-004）。下向きの経路（出向者賞与負担金の10期連続注記、取締役の兼務）は支持された。
+- **H-RED-G-010** v1 状態=registered 置換元=- 作成=XFER-general-RED-W2 企業=MEC,MJD,TOBU_REAL_ESTATE
+  - 主張：不動産・設計クラスタの企業集団では、資本（土地・建物）は親会社本体に、労働（設計・管理・運営の人員）は子会社に置かれる。子会社は親のセグメント内で「人員シェア＞売上シェア＞固定資産シェア」となり、親会社本体は連結内でその逆順（固定資産＞売上＞人員）になる。
+  - 予測：他の不動産会社集団（三井不動産、東急不動産HD、鉄道各社の不動産子会社）の主要な運営・設計・管理子会社でも、セグメント内の順序は人員＞売上＞固定資産となる; 三菱地所本体の人員/連結は15%未満、有形固定資産/連結は50%超が続く（FY2026〜FY2030）; 自社保有ビルを多く持つ子会社（例：保有型の子会社）では人員シェアが売上シェアを下回り、順序が崩れる ／ 反証条件：同業の集団で、運営・設計・管理子会社の固定資産シェアが人員シェアを上回る例が過半になる。または、三菱地所本体の人員比率が固定資産比率を上回る。
+  - 改訂理由：新規（クラスタ等価構造の候補）。H-MEC-G-03を東武不動産・三菱地所設計へ転用した検定（V-RED-G-013、RUN-RED-G-03）で、3社とも予測した順序だった。同じ断面で作った仮説なので、他集団・他年度で検定する必要がある。
+- **H-RED-G-011** v1 状態=registered 置換元=- 作成=XFER-general-RED-W2 企業=MEC,TOBU_REAL_ESTATE
+  - 主張：不動産企業集団の利益は、賃貸ストック（変動が小さい）と、回転・海外・住宅（変動が大きい）に分かれる。景気ショックの時は変動の大きい部分が利益を落とし、投資の削減もそこから始まる。東武グループでは、ストックを親会社本体の不動産セグメントが持ち、回転型を子会社（東武不動産）が担うため、同じ二層構造が法人境界をまたいで現れる。
+  - 予測：次の景気ショックで、東武鉄道の不動産セグメント利益の下落率は運輸・レジャーより小さい; 同じショックで、東武不動産の所有簿価（回転型を含む）は減る（売却先行）か、増加が止まる; 同時期に三菱地所でも海外投資が先に減る ／ 反証条件：次のショックで東武の不動産セグメント利益の下落率がレジャー・運輸と同程度以上になる。または、東武不動産がショックの年度に所有簿価を前年比20%以上増やす。
+  - 改訂理由：新規（クラスタ横断）。H-MEC-G-01を東武へ転用した結果（V-RED-G-012）から一般化した。COVID期の東武は形成に使ったデータなので、検定は次のショックで行う。
+- **H-XG-02** v1 状態=registered 置換元=- 作成=XFER-general-CROSS-W4 企業=SOJITZ,MARUBENI,TOYOTA_TSUSHO,SUMITOMO_CORP,ITOCHU,SHIMIZU,KAJIMA,TAISEI,OBAYASHI,TAKENAKA,TAKASAGO,SANKI,KANDENKO,EXEO,MEC,KEPCO,CHUBU,JPOWER,TEPCO
+  - 主張：本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連結が保存され本体が段差で減る。総合商社・エクシオの非弾性（<0.2）は、成長の大半が子会社層・M&Aで起きることの帰結である。
+  - 予測：FY2026〜FY2028に連結+10%以上のM&Aがあった年は、業種を問わず本体人員の変化が±5%以内; 総合建設・空調設備・関電工の長期弾性（境界変更を除く5年以上の窓）は0.3以上を維持; グループ内分社では連結人員の変化が±3%以内（電力・不動産以外の業種を含む） ／ 反証条件：M&A年に本体人員が+10%以上増える例が2件以上出る、または内部成長が主の企業（総合建設・関電工）で長期弾性が0.2未満となる場合。
 
-## 検証（0）
+## 検証（7）
 
 | ID | 仮説 | 判定 | 標本外 | 期間 | 検証者 | 方法 | 結果 | 反例 |
 |---|---|---|---|---|---|---|---|---|
+| V-RED-G-001 | H-MEC-G-01 | mixed | True | FY2005〜FY2025（形成に使われたのはFY2021〜 | XFER-general-RED-W2 (opus/high) | 事前登録予測1・2を未使用期間で検定。有報19期分からセグメント営業利益・投資の系列を作り、変動係数（トレンド除去を含む）と危機年（GFC：FY2007→FY2009、COVID：FY2019→FY2020）の投資構成を算出（RUN-RED-G-01）。丸の内単独の投資比率をFY2023〜FY202 | 予測1（変動係数 ストック系＜海外・住宅）：成立。FY2005〜FY2025でストック系CV0.259（トレンド除去0.097）、海外0.638（0.420）、住宅0.979（0.720）。FY2010〜FY2025でも同順位。GFCではストック系の利益が+30.9%、海外は−61.9%、住宅は赤字化。予測2（悪化年に丸の内の投資比率が下がらない）：ストック系の代理変数では成立（43.4%→65.5%、45.7%→55.6%）。ただし丸の内単独の系列はFY2023以降にしかなく、主語どおりの検定はできない。平時の丸の内投資比率は6.7〜11.6%で、文中の「再開発投資は丸の内に優先配分」は成立 | K-RED-G-001 |
+| V-RED-G-002 | H-MEC-G-02 | contradicts | True | FY2005〜FY2025 | XFER-general-RED-W2 (opus/high) | 予測2（社長・副社長級の海外子会社社長経験）を未使用期間（FY2005〜FY2016の有報の役員略歴）で検定。社長交代と海外投資・海外資産比率の推移を照合して反証条件の前半を点検（RUN-RED-G-01の投資系列を使用）。C-MEC-G-018の原資料を確認。 | 2005年以降の社長は木村（2004年に海外事業部門担当の専務、海外子会社社長の記載なし）、杉山（経理・総務・経営企画）、吉田（ビルアセット）、中島（ロックフェラーグループ社長）で、海外子会社社長の経験者は4人中1人。FY2015〜FY2016の社長（杉山）も該当しない。予測2の「高率で継続」は成立しない。海外投資は吉田社長期（FY2017〜FY2022）に年71〜135十億円へ拡大し、海外資産比率は7.5%（FY2011）→15.3%（FY2020）→23.8%（FY2025）に上がった。反証条件「海外経験の少ない社長のもとで海外投資が拡大」は該当し、「リスク指標の悪化」は未検定。危機時の海 | K-RED-G-002 |
+| V-RED-G-003 | H-MEC-G-03 | supports | True | FY1999〜FY2025 | XFER-general-RED-W2 (opus/high) | 予測1（本体人員/連結が15%未満）をFY1999〜FY2022の未使用の有報11期で検定。2001年の分社が本体人員に与えた影響を有報注記で確認。競合仮説（本体回帰）は比率の傾向で点検（RUN-RED-G-03）。 | 本体/連結の人員比率は4.7%〜11.2%で、15%を超えた年はない（予測1は成立、反証条件は該当しない）。FY2001に三菱地所設計の分社で本体が502人減った旨の注記があり、「実務を子会社に分社する」構造の直接の証拠。資本は本体に残り、FY2025の本体は有形固定資産の59.7%・営業収益の41.5%を持つ。一方、比率はFY2010の7.8%からFY2025の11.0%へ緩やかに上がり、競合仮説（本体回帰）を否定はできない。予測2（全社共通約3割）・予測3（新規事業の人員は子会社で先に増える）は追加検定していない。 |  |
+| V-RED-G-012 | H-MEC-G-01 | supports | True | FY2015〜FY2025 | XFER-general-RED-W2 (opus/high) | 転用検定（MEC→東武グループ）：東武鉄道の報告セグメント利益（FY2015〜FY2025、FY2018〜FY2023は未使用の有報）で、賃貸ストック型の不動産セグメントの変動が他セグメントより小さく、COVID期に維持されるかを算出（RUN-RED-G-01）。 | 東武鉄道の不動産セグメント利益はCV0.070で、運輸0.491、レジャー1.375、流通1.907より小さく、FY2020も前年比−5.3%にとどまった（運輸・レジャー・流通は赤字）。賃貸ストック＝変動の小さい基盤という構造は東武グループにも当てはまる。ただしストックは東武鉄道本体が持ち、東武不動産は回転型（フロー）を担う。そのため東武不動産単体へは「フロー側の子会社」として部分的にしか当てはまらない（H-RED-G-011に一般化）。 |  |
+| V-RED-G-013 | H-MEC-G-03 | supports | True | FY2025 | XFER-general-RED-W2 (opus/high) | 転用検定（MEC→東武不動産・三菱地所設計）：資本（固定資産）と労働（人員）の配置を、FY2025の断面で3単位（三菱地所本体、三菱地所設計、東武不動産）について算出（RUN-RED-G-03）。 | 三菱地所本体は固定資産59.7%＞売上41.5%＞人員11.0%。子会社の三菱地所設計は人員53.9%＞売上18.4%以上＞固定資産3.9%、東武不動産は人員68.7%＞売上13.9%＞固定資産2.2%。本体は資本と資本配分、子会社は労働集約の実務、という配置は東武グループにも当てはまる。ただし東武では「本体」が鉄道会社で、不動産の資本は本体の不動産セグメントにある。クラスタの命題H-RED-G-010として登録した。 |  |
+| V-XG-004 | H-RED-G-010 | mixed | True | FY2025 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：本体人員/連結人員（FY2025）を9業種横断で比較し、「労働は子会社、資本は親」の人員側の予測（本体人員シェアが小さい）を検定（RUN-XG-01 [A][D]）。 | 本体人員シェアは総合商社3〜8%、兼松10%、三菱地所11%、エクシオ21%、電力（分社後）26〜28%で「労働は子会社」と整合するが、総合建設42〜57%、三機79%、高砂34%、関電工75%では労働が本体に置かれる。人員シェアの順序は業態（資産保有・投資持株か施工か）で分かれ、企業集団一般の構造ではない。 | K-XG-008 |
+| V-XG-020 | H-RED-G-011 | contradicts | True | FY2020〜FY2021 | XFER-general-CROSS-W4 (opus/high) | 異業種転用：規制料金で回収するストック型事業（送配電）が低変動かを、中部電力パワーグリッドのFY2021で点検。 | 送配電は資産保有型のストック事業だが、FY2021に需給調整市場の調整力費用が交付金を超えて△148億円の損失（前年度比736億円悪化）となり、ストック型＝低変動は費用側の制度外乱で崩れる。 | K-XG-009 |
 
-## 転用（0）
+## 転用（10）
 
 | ID | 仮説 | 発 | 着 | 状態 | 検証 | 注記 |
 |---|---|---|---|---|---|---|
+| X-RED-G-001 | H-MEC-G-01 | MEC | TOBU_REAL_ESTATE | partially_supported | V-RED-G-012 | 東武鉄道の不動産セグメントは変動が小さく（CV0.070）、COVID期も−5.3%で、賃貸ストック＝基盤は成立する。ただしストックは親会社本体が持ち、東武不動産は短期回転型（フロー）を担うため、東武不動産単体には「フロー側の子会社」としてしか当てはまらない。法人境界をまたぐ二層構造としてH-RED-G-011に一般化した。 |
+| X-RED-G-002 | H-MEC-G-01 | MEC | MJD | not_applicable |  | 三菱地所設計は資産を持たない受託会社（固定資産は総資産の約10%）で、容量（保有資産）と流量の区別が当てはまらない。親会社の投資との関係はH-MJD-G-01/H-RED-G-003で扱う。 |
+| X-RED-G-003 | H-MEC-G-03 | MEC | TOBU_REAL_ESTATE | supported | V-RED-G-013 | 東武不動産は親会社の不動産セグメントで人員約69%・売上約14%・固定資産約2%で、資本は東武鉄道本体、労働は子会社という配置が当てはまる。違い：本体が鉄道会社で、不動産の資本は本体の一セグメント。東武不動産は分社ではなく、2009年設立の別法人に事業を集約した経緯（旧法人との連続性は未確認）。 |
+| X-RED-G-004 | H-MEC-G-03 | MEC | MJD | supported | V-RED-G-013,V-RED-G-003 | 三菱地所設計は2001年に本体から分社され（本体人員502人減）、FY2025にセグメント人員の約54%、固定資産は約4%を占める。H-MEC-G-03の「実務は子会社」を最もよく示す例。 |
+| X-RED-G-009 | H-MEC-G-02 | MEC | TOBU_REAL_ESTATE | not_applicable |  | 東武不動産に海外事業はなく、海外投資の失敗・制度化の経路は存在しない。 |
+| X-XG-009 | H-RED-G-010 | RED | GCN | refuted | V-XG-004 | 総合建設の本体人員シェア42〜57%。 |
+| X-XG-010 | H-RED-G-010 | RED | HVC | refuted | V-XG-004 | 三機79%、高砂34%（海外子会社連結化後）。 |
+| X-XG-011 | H-RED-G-010 | RED | EIC | partially_supported | V-XG-004 | エクシオ21%（成立）、関電工75%（不成立）。 |
+| X-XG-012 | H-RED-G-010 | RED | TRG | partially_supported | V-XG-004 | 人員側は3〜8%で成立。資本（投資・固定資産）側のシェアは未検定。 |
+| X-XG-038 | H-RED-G-011 | RED | PWR | refuted | V-XG-020 | 送配電のFY2021損失。 |
 
-## 反例（0）
+## 反例（5）
 
 | ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |
 |---|---|---|---|---|---|---|
+| K-RED-G-001 | H-MEC-G-01 | MEC | MEC | returned | MEC-general-validation | 丸の内がセグメント分離されたFY2023〜FY2025に、丸の内への投資は総投資の11.6%・6.7%・9.9%で、海外（31.9〜41.2%）やコマーシャル不動産（32.8〜37.7%）より小さい。「再開発投資は丸の内に優先配分される」は平時の配分として成立しない。 |
+| K-RED-G-002 | H-MEC-G-02 | MEC | MEC | returned | MEC-general-validation | 2005年以降の社長4人のうち海外子会社社長の経験者は1人（2023年就任）だけで、海外投資が大きく拡大したFY2017〜FY2022の社長の略歴に海外子会社経験の記載はない（海外資産比率は7.5%→23.8%）。経営者個人の海外経験がリスク制御を担うという機構の反例。あわせてC-MEC-G-018の社長就任年の誤り（2005年→正しくは2011年）を発見元へ戻す。 |
+| K-RED-G-004 | H-MJD-G-02 | MEC（三菱地所有報 役員の状況 FY2024・FY2025） | MJD,MEC | returned | MJD-general-validation | 親会社役員の略歴（当社入社37件）のうち三菱地所設計の役職歴があるのは1名（約3%）で、「親会社経営層の相当部分が設計出向経験を持つ」の反証条件（数%以下）に該当する。FY2005・FY2010の兼務は濃かったため、時期で異なる。あわせてC-MJD-G-015の兄弟会社売上の対応の誤り（C-RED-G-016）を発見元へ戻す。 |
+| K-XG-008 | H-RED-G-010 | 総合建設5社・空調設備2社・関電工（RUN-XG-01） | MEC,MJD,TOBU_REAL_ESTATE | returned | MEC-general-validation,MJD-general-validation,TOBU_REAL_ESTATE-general-validation | 施工を担う業種では本体人員が連結の34〜79%（総合建設42〜57%、三機79%、関電工75%）を占め、労働は本体に置かれる。「資本は親、労働は子」は企業集団一般の構造ではなく、不動産（資産保有）と商社（投資持株）型の集団に限られる。H-RED-G-010の予測（他の不動産集団）の範囲を不動産業に限定して明記すること。 |
+| K-XG-009 | H-RED-G-011 | 中部電力パワーグリッド FY2021（C-PWR-G-013） | MEC,TOBU_REAL_ESTATE | returned | MEC-general-validation,TOBU_REAL_ESTATE-general-validation | 規制料金で回収される「ストック型」の送配電セグメントでも、需給調整市場の調整力費用が想定を超えてFY2021に損失（△148億円）を出した。ストック型の資産であることは低変動の十分条件ではなく、費用側の制度変更が変動源になる。H-RED-G-011の「賃貸ストック＝低変動」の根拠に、費用側（金利・修繕・制度）の外乱を統制した検定を加えること。 |
