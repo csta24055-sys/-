@@ -63,8 +63,31 @@ def block(layer, cid):
                  + '。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。')
     else:
         L.append('- 未解決の指摘：なし')
+    ks = returned_ks(layer, cid)
+    if ks:
+        L.append('- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：' + '、'.join(f'{k}（{s}）' for k, s in ks)
+                 + '。returned は独立再検証が未了であることを示す（control/plan.md §5g）。')
     L += ['', END]
     return '\n'.join(L)
+
+
+def returned_ks(layer, cid):
+    """counterexamples whose affected companies or return tasks include this company (layer from the challenged hypothesis)"""
+    H = {json.loads(l)['id']: json.loads(l) for l in (ROOT / 'evidence/hypotheses.jsonl').read_text(encoding='utf-8').splitlines() if l.strip()}
+    out = []
+    for l in (ROOT / 'shared/counterexamples.jsonl').read_text(encoding='utf-8').splitlines():
+        if not l.strip():
+            continue
+        k = json.loads(l)
+        if (H.get(k.get('hypothesis_id')) or {}).get('layer') != layer:
+            continue
+        if cid == 'ALL':
+            hit = any(str(t).startswith('ALL-') or 'CROSS' in str(t) for t in k.get('return_tasks') or [])
+        else:
+            hit = cid in (k.get('affected_companies') or []) or any(str(t).startswith(f'{cid}-{layer}') for t in k.get('return_tasks') or [])
+        if hit:
+            out.append((k['id'], k['status']))
+    return out
 
 
 def status_line(layer, cid):
