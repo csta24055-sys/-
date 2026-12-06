@@ -284,3 +284,118 @@ m(t)＋開発利益 ──▶ 純利益 ──▶ [K：資本容量] ──▶ �
 - FY2026は上期実績と会社予想のみで、営業停止の影響と改訂仮説の予測は未観測である。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 205 件、解決された資料 39 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-KAJIMA-G-001 | 鹿島建設 有価証券報告書 第129期（2025年4月〜2026年3月） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial | S-KAJIMA-E-001 |
+| S-KAJIMA-G-006 | 鹿島 沿革（企業情報） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/prof/history/ | full | S-KAJIMA-E-010 |
+| S-GCN-G-005 | 鹿島建設 有価証券報告書 第116期（EDINET S000DTOJ） | 鹿島建設（EDINET提出） | 2013-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S000DTOJ.pdf | partial |  |
+| S-GCN-G-006 | 鹿島建設 有価証券報告書 第118期（EDINET S1004YQZ） | 鹿島建設（EDINET提出） | 2015-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1004YQZ.pdf | partial |  |
+| S-KAJIMA-G-002 | 鹿島建設 有価証券報告書 第120期（平成28年4月〜平成29年3月） | 鹿島建設株式会社（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AF55.pdf | partial |  |
+| S-GCN-G-007 | 鹿島建設 有価証券報告書 第121期（EDINET S100D6JZ） | 鹿島建設（EDINET提出） | 2018-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100D6JZ.pdf | partial | S-KAJIMA-E-003 |
+| S-KAJIMA-G-004 | 鹿島建設 有価証券報告書 第122期（2018年4月〜2019年3月） | 鹿島建設株式会社（EDINET提出） | 2019-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G4O0.pdf | partial |  |
+| S-GCN-G-008 | 鹿島建設 有価証券報告書 第123期（EDINET S100J072） | 鹿島建設（EDINET提出） | 2020-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100J072.pdf | partial | S-KAJIMA-E-002 |
+| S-KAJIMA-G-003 | 鹿島建設 有価証券報告書 第125期（2021年4月〜2022年3月） | 鹿島建設株式会社（EDINET提出） | 2022-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OBLA.pdf | partial | S-KAJIMA-E-004 |
+| S-KAJIMA-G-005 | 鹿島建設 有価証券報告書 第127期（2023年4月〜2024年3月） | 鹿島建設株式会社（EDINET提出） | 2024-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP3I.pdf | partial | S-KAJIMA-E-008 |
+| S-KAJIMA-G-008 | 建設業者に対する監督処分について（令和8年10月23日） | 国土交通省関東地方整備局建政部 | 2026-10-23 | https://www.ktr.mlit.go.jp/kisha/kisha_03814.pdf | full |  |
+| S-KAJIMA-G-009 | 第196回国会 衆議院予算委員会 2018年2月8日 発言（リニア中央新幹線工事の談合疑惑） | 国立国会図書館 国会会議録検索システム | 2018-02-08 | https://kokkai.ndl.go.jp/txt/119605261X00820180208/398 | partial | S-SHIMIZU-G-006 |
+| S-KAJIMA-G-010 | 参議院 議院運営委員会 2018年1月30日 発言（スーパーゼネコン4社の談合疑惑への言及） | 国立国会図書館 国会会議録検索システム | 2018-01-30 | https://kokkai.ndl.go.jp/txt/119614024X00420180130/71 | partial | S-SHIMIZU-G-007 |
+| S-KAJIMA-G-011 | 【企業研究】鹿島の創業家物語 女系家族への大政奉還は「ジ・エンド」（前） | NetIB-News（データ・マックス） | 2021-03-16 | https://data-max.co.jp/article/40641 | partial |  |
+| S-CORE-013 | Yahoo Finance chart API 月次株価 1812.T (Kajima Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/1812.T?range=max&interval=1mo&events=div,split | full |  |
+| S-KAJIMA-GR-001 | 鹿島建設 半期報告書 第130期中（2026-04-01〜2026-09-30）（EDINET S100ZDXJ） | 鹿島建設株式会社（EDINET提出） | 2026-11-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZDXJ.pdf | partial |  |
+| S-KAJIMA-GR-002 | 鹿島建設 臨時報告書（代表取締役の異動）2026-01-29提出（EDINET S100XI0V） | 鹿島建設株式会社（EDINET提出） | 2026-01-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XI0V.pdf | full |  |
+| S-KAJIMA-GR-003 | 鹿島建設 臨時報告書（代表取締役の異動）2026-02-16提出（EDINET S100XKTH） | 鹿島建設株式会社（EDINET提出） | 2026-02-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XKTH.pdf | full |  |
+| S-KAJIMA-GR-004 | 鹿島建設 臨時報告書（株主総会における決議）2026-06-30提出（EDINET S100YMDE） | 鹿島建設株式会社（EDINET提出） | 2026-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YMDE.pdf | full |  |
+| S-KAJIMA-GR-005 | 鹿島建設 臨時報告書（親会社又は特定子会社の異動）2026-10-27提出（EDINET S100Z9RD） | 鹿島建設株式会社（EDINET提出） | 2026-10-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z9RD.pdf | full |  |
+| S-KAJIMA-G-012 | 鹿島建設社史2001年-2020年（書誌記録） | CiNii Research（鹿島建設 2022刊） | 2022 | https://cir.nii.ac.jp/crid/1970023484919926086 | metadata_only |  |
+| S-KAJIMA-G-014 | 公正取引委員会 排除措置命令・課徴金納付命令報道発表（2020-12-22） | 公正取引委員会 | 2020-12-22 | https://www.jftc.go.jp/houdou/pressrelease/2020/dec/201222.html | not_retrieved | S-SHIMIZU-E-017 |
+| S-KAJIMA-G-013 | 鹿島 社長急逝・後任人事に関する報道（検索結果で存在のみ確認） | coki.jp | 2026 | https://coki.jp/article/column/67577/ | metadata_only |  |
+| S-SHIMIZU-G-001 | 清水建設 有価証券報告書 第124期（EDINET S100YDXD） | 関東財務局長提出（EDINET） | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf | partial |  |
+| S-TAISEI-G2-001 | 有価証券報告書－第166期(2025/04/01－2026/03/31)（EDINET書類ID S100YBGF） | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | full | S-TAISEI-E-001 |
+| S-OBAYASHI-G2-001 | 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | full | S-OBAYASHI-E-001 |
+| S-TAKENAKA-G2-001 | 有価証券報告書 第88期(2025年12月期) 株式会社竹中工務店 (EDINET S100XU22) | 株式会社竹中工務店 / 金融庁EDINET | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | full | S-TAKENAKA-G-001 |
+| S-KAJIMA-G-007 | 鹿島 新卒採用サイト トップ（職種一覧） | 鹿島建設株式会社 |  | https://www.kajima.co.jp/prof/recruit/new/ | partial |  |
+| S-SHIMIZU-G-003 | 清水建設 有価証券報告書 第117期（EDINET S100G7RN） | 関東財務局長提出（EDINET） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G7RN.pdf | partial |  |
+| S-GCN-G-010 | 大成建設 有価証券報告書 第157期（EDINET S100AMTW） | 大成建設（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AMTW.pdf | partial | S-GCN-E-018 |
+| S-GCN-G-015 | 大林組 有価証券報告書 第114期（EDINET S100DD1L） | 大林組（EDINET提出） | 2018-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100DD1L.pdf | partial |  |
+| S-TAKENAKA-G2-004 | 有価証券報告書 第80期(2017年12月期) 株式会社竹中工務店 (EDINET S100CLF1) | 株式会社竹中工務店 / 金融庁EDINET | 2018-03-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100CLF1.pdf | full |  |
+| S-OBAYASHI-G2-012 | 建設業に基づく営業停止処分のお知らせ | 株式会社大林組 | 2019-01-29 | https://ir.obayashi.co.jp/ja/ir/ir-news/news20190129103072.html | full |  |
+| S-OBAYASHI-G2-013 | リニア談合で罰金判決　大林2億円、清水1.8億円 | 日本経済新聞 | 2018-10-22 | https://www.nikkei.com/article/DGXMZO36759630S8A021C1CC1000/ | full |  |
+| S-GCN-G-003 | 清水建設 有価証券報告書 第119期（EDINET S100LSED） | 清水建設（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LSED.pdf | partial |  |
+| S-OBAYASHI-G2-011 | JR東海が発注する中央新幹線建設工事の受注調整に係る刑事告発に対する指名停止措置等について | 国土交通省 | 2018-03-29 | https://www.mlit.go.jp/common/001228567.pdf | full | S-SHIMIZU-E-004 |
+| S-OBAYASHI-G2-014 | 公正取引委員会からの排除措置命令及び課徴金納付命令について | 株式会社大林組 | 2020-12-22 | https://ir.obayashi.co.jp/ja/ir/ir-news/news20201222103024/main/0/link/File70907560.pdf | full |  |
+| S-TAISEI-G2-005 | 独占禁止法違反容疑事件に係る判決等について（適時開示） | 大成建設株式会社（日本取引所グループ適時開示） | 2021-03-01 | https://www2.jpx.co.jp/disc/18010/140120210301471542.pdf | partial |  |
+| S-TAISEI-G2-006 | 大成、鹿島元幹部に有罪 リニア談合 地裁判決 | 日本経済新聞 | 2021-03-01 | https://www.nikkei.com/article/DGXZQODG2743U0X20C21A2000000/ | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| K-GCN-G-014 | counterexamples | returned | 鹿島は政策保有株式売却が小規模（FY2025 210億円）のまま配当性向を25.4%→46.5%へ引き上げた。同業では資産売却を原資としない還元拡大の経路も成立している。 |
+| X-GCN-G-013 | transfers | refuted | 鹿島は売却小規模のまま配当性向を引き上げ、売却原資の再配分という機構は鹿島の還元拡大を説明しない（K-GCN-G-014）。 |
+| X-GCN-G-021 | transfers | supported | 鹿島のトップも横浜・関西支店長経験者（C-GCN-G-027）。昇進経路は共通で企業差を説明しない（非識別性の根拠）。 |
+| V-KAJIMA-GR-010 | validations | supports | 対数変化での弾性はFY2016→FY2025で0.64（作成者と同値）、FY2016→FY2021で0.37（本体7,611→8,080、連結16,422→19,295）、FY2021→FY2025で1.11（本体→8,959、連結→21,… |
+| V-GCN-G-008 | validations | supports | 研究開発費/売上高は5社で0.63〜1.12%に収まり、不動産・開発投資が研究開発費を上回る構造は大林・大成・竹中でも観察され、鹿島固有ではなくクラスタ共通。予測1・3は記述として成立、反証条件は不成立。ただし費用（R&D）と3年投資計画の… |
+| H-GCN-G-007 | hypotheses | registered | 総合建設5社の研究開発費は売上高の0.5〜1.5%に収まり、年次の不動産・開発投資額を下回る。技術重視の公式発信は研究開発費の絶対額の増加とは一致するが、年次資本配分の比重は不動産・開発に置かれる。 |
+| V-XG-006 | validations | mixed | 全社共通の年次成分53.5%、クラスタ×年17.6%、企業残差28.9%。共通局面は層をまたいで存在する（クラスタ平均の相関GCN–HVC 0.53、GCN–EIC 0.58、HVC–EIC 0.81）が、総合建設内部の79.2%より小さく… |
+| V-KAJIMA-GR-004 | validations | mixed | (1) FY2019–21平均の競争受注比率は鹿島55.0%、大林55.8%、大成56.6%、清水61.0%、竹中64.2%（竹中は暦年）。連結経常利益率のピーク→トラフ低下幅（C-GCN-G-026：鹿島4.3、大林5.4、竹中6.0、清… |
+| H-XG-01 | hypotheses | registered | 建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化に… |
+| V-KAJIMA-GR-005 | validations | mixed | リニア事件で公取委の排除措置命令は、減免申請・有罪受入れの大林（C-OBAYASHI-G2-020）と、無罪を主張し係争した大成（C-TAISEI-G2-020）・鹿島（C-KAJIMA-G-042）に同じ2020-12-22に出されており… |
+| H-KAJIMA-G-01 | hypotheses | candidate | FY2014からFY2016の経常利益の急増は、売上量の増加ではなく受注採算（選別受注・価格転嫁）の構造的改善による。 |
+| V-GCN-G-005 | validations | mixed | 反証条件（粗利率改善が小さく一過性益で説明）は不成立：利益増は完成工事総利益の増加（連結476→2,050億円、FY2014→FY2016）による。予測2（同業も連動）は成立し、5社とも同期に+5〜+7pt。予測3（需給緩和期の低下）も成立… |
+| H-GCN-G-004 | hypotheses | registered | 総合建設5社の利益率は業界共通の需給・コスト局面で大半（分散の約8割）が決まり、企業固有成分は大型工事の損失計上（工事損失引当の急増）が集中する年に限られる。鹿島のFY2014→FY2016の利益急増は共通局面とFY2014損失計上の反動の… |
+| V-KAJIMA-GR-001 | validations | contradicts | K-GCN-G-005の内容を鹿島データで確認した。起点FY2014は単体経常利益率0.15%・単体完成工事総利益81.8億円の損失計上年で（M-GCN-G-020、C-GCN-G-007）、FY2015 7.0%・FY2016 10.68… |
+| K-GCN-G-005 | counterexamples | revalidated | FY2014→FY2016の利益急増の起点FY2014は単体完成工事総利益が81.8億円まで落ち込んだ損失計上年で、反動が含まれる。また同期間に同業4社も+5.0〜+6.4pt上昇しており、鹿島固有の「受注採算の構造改善」に帰属できる部分は… |
+| H-KAJIMA-G-02 | hypotheses | candidate | 海外・国内開発事業は「投資→共同事業化・売却による回収」の資本循環で運営され、売上構成は海外へ拡大する一方で利益寄与は売却時期に支配されて振れやすい。 |
+| V-GCN-G-006 | validations | mixed | 海外利益は変動が大きい（前年比絶対値中央値42%、利益率0.4〜4.2%）点は仮説と整合し反証条件（売上と同率で安定増加）は不成立。しかしFY2015→FY2025では利益3.55倍が売上2.97倍を上回り予測1は不成立。大きな変動7回のう… |
+| H-GCN-G-005 | hypotheses | registered | 鹿島の海外関係会社セグメントは売上拡大に対し低い利益率（概ね0.4〜4.5%）で推移し、年度利益は開発物件の売却と建設採算の双方で大きく振れる（前年比絶対値の中央値30%以上）。 |
+| V-KAJIMA-GR-002 | validations | mixed | 原版予測1（海外利益は売上比率ほど増えない）はFY2015→FY2025で不成立（K-GCN-G-009）のまま。FY2026上期も海外利益151億円の変動要因は米国倉庫売却増（開発）と大洋州・欧州の建設減の双方で（… |
+| K-GCN-G-009 | counterexamples | revalidated | 予測「海外売上比率の上昇ほど海外利益は増えない」に対し、FY2015→FY2025の海外営業利益は3.55倍で売上（2.97倍）を上回った。変動要因も開発売却（FY2014・FY2021・FY2023）と建設採算（FY2017・FY2019… |
+| H-KAJIMA-G-03 | hypotheses | candidate | 法令違反事件は、発覚から行政処分までに約8〜9年の時間遅れを持つ抵抗として作用し、公式の無罪主張・コンプライアンス方針と最終結果の乖離が業績ではなく受注制約（営業停止）として現れる。 |
+| V-GCN-G-007 | validations | mixed | 予測3（他社＝大成で同様の処分）は成立（2026-10-23に大成も同一処分）。予測2（約9年）は鹿島・大成で成立。しかし大林・清水は同じ事件で約1年で処分を終えており、時間遅れは事件の性質でなく係争選択で決まる（K-GCN-G-006）。… |
+| H-GCN-G-006 | hypotheses | registered | リニア中央新幹線事件では、処分の内容（民間土木の営業停止120日等）は4社でほぼ同じで、処分までの時間遅れは事件の性質でなく事後対応（減免申請・有罪受入れ vs 無罪主張・係争）で決まり、係争企業は約8年遅れて同じ処分を受ける。民間土木の営… |
+| V-KAJIMA-GR-003 | validations | mixed | 時間遅れが事件に内在するという部分は、同じ事件で大林・清水が約1年で処分を終えた事実（K-GCN-G-006、C-GCN-G-020）により不成立。鹿島では最高裁の上告棄却（2026-09-14）、刑確定（09-19）、取消訴訟の上告取下げ… |
+| K-GCN-G-006 | counterexamples | revalidated | 同じリニア事件で大林・清水は起訴から約1年で刑事・営業停止処分を終えた。8〜9年の時間遅れは法令違反事件に内在する性質ではなく、係争を選択した鹿島・大成に固有の経路である。 |
+| H-KAJIMA-G-04 | hypotheses | candidate | 「技術立社」「R&D強化」の公式発信は研究費の絶対額の増加と整合するが、資本配分上のR&D比重は小さく、成長投資の主力は不動産開発である。 |
+| V-XG-019 | validations | mixed | 電気通信工事は関電工0.18〜0.45%、エクシオ0.02〜0.16%（定義変更前）と帯の下限を下回る。空調設備の高砂は研究開発1,133〜2,971百万円で単体売上比0.5〜1.1%と帯内、設備投資が研究開発を上回る（FY2021〜FY2… |
+| X-XG-036 | transfers | refuted | 0.5%未満。 |
+| K-XG-001 | counterexamples | revalidated | 手持ち工事残高が売上の0.7〜1.6年分ある空調設備工事会社でも、建築工事費+14.1%（FY2020→FY2023）の局面で粗利率は低下せず（三機+0.5pt、高砂単体+4.1pt）、関電工も営業利益率+1.4pt。固定価格の手持ち工事の… |
+| H-GCN-G-009 | hypotheses | registered | 建築採算の急落（2021〜2024年の5社のトラフ）は、資材・労務費の急騰局面で、固定価格の手持ち工事残高（とくに競争受注で取った大型建築）が厚い企業ほど深く、手持ち工事の消化に応じて1〜3年の時期差で現れる。受注量の増減そのものは原因では… |
+| H-KAJIMA-GR-01 | hypotheses | registered | 総合建設（元請）の建築採算のトラフは、投入コストの急騰局面で、価格改定条項の乏しい固定価格の手持ち工事を元請がコスト上昇の最終負担者として抱える場合に生じ、その深さは急騰前に取った競争受注の比率が高いほど大きい。手持ち工事残高の厚さ単独では… |
+| K-XG-007 | counterexamples | revalidated | 係争（取消訴訟）を選んだ中部電力・同ミライズも、命令は減免を受けなかった他社と同じ2023年3月30日に受けた。処分時期が事後対応で分岐するという機構は、処分が刑事確定を要件とする経路（建設業法の営業停止）に固有である。… |
+| H-KAJIMA-GR-02 | hypotheses | registered | リニア中央新幹線事件では、公正取引委員会の排除措置命令は係争企業（鹿島・大成）にも受入れ企業（大林等）にも同日（2020-12-22）に出され、処分時期が事後対応（減免申請・有罪受入れか、無罪主張・係争か）で分岐したのは、刑事判決の確定を要… |
+| V-KAJIMA-GR-006 | validations | supports | FY2026上期の海外セグメント営業利益率は151/4,745億円＝3.2%で4.5%未満（予測1と整合）。前年同期比は−10.2%で30%超ではないが、予測2は3年内の1年以上を求めるため未判定。会社説明には米国流通倉庫の売却増（開発）と… |
+| H-GCN-G-012 | hypotheses | registered | 総合建設5社で公表される法令違反（談合・虚偽報告・安全関係）の事案は、官公庁・準公共発注の大型土木（JV代表を含む）に偏って発生する。 |
+| V-KAJIMA-GR-007 | validations | inconclusive | 予測期間（2027–2030）が未到来のため判定不能。後ろ向きの点検では、鹿島の主要事案（リニア中央新幹線）は大型土木であるが、発注者は東海旅客鉄道（民間企業）で、国交省の処分も「民間の土木工事業」の営業停止として行われた（… |
+| H-GCN-G-016 | hypotheses | registered | 建築の特命比率は企業固有の採算先行指標ではなく、需給逼迫局面に5社で同時に上昇する共通指標である（2020–23年の38〜41%から2025年55%へ）。 |
+| V-KAJIMA-GR-008 | validations | mixed | 鹿島単独では、年次の5社平均を除いた特命比率の変化が翌期の利益率変化と r=+0.69（n=12）、FY2014を除いてもr=+0.54で、反証条件の閾値0.4を超えた（C-KAJIMA-GR-014）。他方、同じ計算で翌期の相関は清水−0… |
+| K-KAJIMA-GR-001 | counterexamples | revalidated | H-GCN-G-016の反証条件「企業固有の特命比率変化が企業固有の利益率変化を1〜2期先行（年次効果除去後r≥0.4）」を企業ごとに計算すると、鹿島の翌期相関はr=+0.69（n=12、FY2014除外で+0.54）で閾値を超える。他4社… |
+| V-KAJIMA-GR-009 | validations | supports | 同局面で鹿島の建築セグメント営業利益率は−2.6pt（7.4%→4.8%）、国内関係会社は+2.1pt（4.5%→6.6%）と逆方向に動き、元請がコスト上昇を負担し専門工事側の採算が上がるという層構造の予測方向と整合した。FY2023→FY… |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
+| H-XG-05 | hypotheses | registered | 違反事件の処分時期が企業の事後対応（係争か受入れか）で分岐するのは、処分が刑事判決の確定を要件とする経路（建設業法の営業停止など）に限られ、公取委の行政処分が先行する経路では係争企業も他社と同日に命令を受け、係争は命令後の取消訴訟として進む… |
+| V-KAJIMA-GR-011 | validations | supports | リニア事件でも、公取委の排除措置命令は係争企業（鹿島・大成）と受入れ企業（大林）に同日（2020-12-22）出され、係争は取消訴訟として進んだ。建設業法上の営業停止は、受入れ企業では刑確定後の2019年、係争企業では刑確定（2026-09… |
+| H-TAISEI-G-01 | hypotheses | candidate | 大成建設の連結利益は、粗利が安定して高い土木・開発と、受注時の価格判断と生産能力（要員・消化体制）に遅れて反応する建築の粗利率との差で決まり、建築粗利率の悪化は受注急増と資材高騰期の低採算大型工事の受注から1〜3期遅れて表れる。 |
+| K-GCN-G-004 | counterexamples | revalidated | 鹿島は単体建築受注が+21〜+27%増えた4事例のいずれでも2〜3期後に3pt以上の利益率低下が起きなかった（5社平均差引で+1.7〜−2.8pt）。 |
+| X-GCN-G-006 | transfers | refuted | 鹿島の受注+21〜27%の4事例で3pt以上の低下なし（K-GCN-G-004）。 |
+| H-GCN-G-008 | hypotheses | rejected | （棄却として記録）建築受注の前年比+20%超の急増の2〜3期後に建築粗利率が3ポイント以上低下する（受注量急増による低採算大型工事の受注が原因）。 |
+| V-GCN-G-009 | validations | contradicts | 判定可能な7事例中、予測どおり3pt以上低下したのは清水2021の1件のみ（14%）。大成自身の2022–23年の採算崩落の前3期に受注急増はなく（最大+9.9%）、主要事例を説明しない（K-GCN-G-003）。分布ラグ相関もk=0〜3で… |
+| H-TAKENAKA-G-01 | hypotheses | candidate | 建築受注に占める特命比率の上昇（設計段階からの先行関与）は、受注残の積み上がりと工事採算の改善に1〜2年先行して現れる。需要の強さ（価格転嫁余地）と競争入札からの離脱が同時に作用する。 |
+| X-GCN-G-002 | transfers | partially_supported | 鹿島単独ではlag1 r=+0.55（n=14）と正だが、FY2014の特命59.6%後の改善は損失計上の反動と5社同時の局面を含み、年次効果を除くとプールでは無関係。 |
+| V-GCN-G-015 | validations | contradicts | 特命比率と翌期・翌々期の利益率変化の相関はプールr=+0.09/+0.02、年次・企業効果除去後−0.11/+0.03、特命>50%年の翌期改善率0.60対0.58で差なし。竹中単独でもr=+0.13/+0.24（n=14/13）と弱い。反… |
+| H-GCN-G-013 | hypotheses | rejected | （棄却として記録）建築受注に占める特命比率の上昇は、受注残の積み上がりと工事採算の改善に1〜2年先行する。 |
+| H-SHIMIZU-G-03 | hypotheses | candidate | 政策保有株式と賃貸不動産の売却で得た資金は、成長投資・M&Aと配当・自己株式取得に再配分され、その結果ROEと株主還元水準が2023年度を底に上昇した。 |
+| H-OBAYASHI-G-01 | hypotheses | candidate | 大林組の営業利益は、国内建築の採算（追加変更工事・案件ミックス）と手持ち工事の進捗に対する時間遅れを持つ関数であり、受注額の変化は1〜2期遅れて利益に反映され、同期の受注減少は同期の利益減を意味しない。 |
+| X-GCN-G-009 | transfers | partially_supported | 鹿島2019（受注−26%）は翌期売上−8.8%で合致、同期利益率は−1.1pt（5社平均−0.5）と弱く低下。 |
+| V-GCN-G-012 | validations | mixed | 「同期の受注減は同期の利益減を意味しない」は清水2019・2024で成立、鹿島2019は−1.1pt（平均−0.5）で弱い反例。翌期売上減は2/3。しかし「受注額の変化が1〜2期遅れて利益に反映」は分布ラグ相関／r／≤0.18で支持されず、… |
+| X-XG-013 | transfers | refuted | 受注残0.7〜1.6年でもFY2020→FY2023に粗利率は低下せず。 |
+| X-XG-014 | transfers | refuted | 関電工+1.4pt、エクシオ−0.8pt（FY2022の一時低下はFY2021の高水準からの反落）。 |
+| H-GCN-G-011 | hypotheses | registered | 総合建設の単体利益率の変化は、同期および1〜3期前の建築受注量の変化ではほとんど予測できず（業界共通成分を除いた相関／r／<0.25）、受注の急減年にも同期の利益率は低下しない。利益率は手持ち工事の採算と業界共通局面で決まる。 |
+| V-XG-005 | validations | contradicts | 総合建設5社はコスト+14.1%の局面で−0.1〜−8.2pt低下（仮説と整合）。しかし受注残が売上の0.7〜1.6年分ある空調設備2社は+0.5・+4.1pt、関電工+1.4pt、エクシオ−0.8ptで、固定価格の手持ち工事という条件だけ… |
+| V-XG-008 | validations | supports | 高砂FY2013〜FY2020でカバレッジと粗利率の相関r=0.45（n=7）と弱く、FY2021〜FY2025の+11ptはカバレッジ変化（0.90→1.05年）に不釣り合い。三機はカバレッジ0.72〜0.85年でほぼ一定のまま+6.4p… |
+| V-XG-015 | validations | mixed | 係争を選んだ中部電力・同ミライズも命令は2023年3月30日で、他の違反事業者と同日。係争は命令後の取消訴訟として進み、処分時期は分岐しなかった。「事後対応で遅れが決まる」は刑事確定を処分要件とする経路に固有（H-XG-05）。 |
+
+<!-- AUTO-SOURCES-END -->
