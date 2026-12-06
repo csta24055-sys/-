@@ -1,5 +1,5 @@
 # 伊藤忠丸紅鉄鋼｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B1-W7：needs_fix／修正 MISI-equipment-W7FIX／再検証 AUDIT-equipment-R2-W7：pass）・未解決の指摘は末尾「独立監査の状況」
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B1-W7：needs_fix／修正 MISI-equipment-W7FIX／再検証 AUDIT-equipment-R2-W7：pass／最終監査の修正 MISI-equipment-W7FIX3／再検証 AUDIT-equipment-RSF-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -18,7 +18,7 @@
 - 有価証券報告書の【設備の状況】【研究開発活動】に当たる情報は、本研究では得られていない。
 
 ### 研究方法
-- 本報告は設備層の独立研究である。総合層の報告・考察・仮説は参照していない。総合層のタスクが共有台帳に登録した原典（S-MISI-G-001・S-MISI-G-008・S-MISI-G-017）は用いているが、いずれも本研究のタスクが原典を自ら再読したうえで引用している（R-MISI-ER-008・R-MISI-ER-009）。根拠は次のとおり。
+- 本報告は設備層の独立研究である。総合層の報告・考察・仮説は参照していない。総合層のタスクが共有台帳に登録した原典のうち、S-MISI-G-008（決算資料）と S-MISI-G-017（グループ採用ページ）は、本研究のタスク（MISI-equipment-W5）が原典を自ら再読したうえで引用している（それぞれ R-MISI-ER-008・R-MISI-ER-009）。S-MISI-G-001（会社概要・役員・組織・沿革）には設備層の再読記録がなく、査読記録は総合層の R-MISI-G-001 だけである。このため S-MISI-G-001 は、会社同定の照合記録（companies/MISI/identity.json）が境界の根拠として挙げる資料としてのみ参照し、本報告の考察・仮説・検証の根拠には用いない。根拠は次のとおり。
   - 設備層の正本台帳：資料・主張・数値・仮説・検証・転用・反例
   - 独立初期考察 snapshot_v1（MISI-equipment-W1が凍結）と、W1B補充収集記録
   - 専門商社クラスタの検証（XFER-equipment-TRS-W2）と層横断の共通モデル（XFER-equipment-CROSS-W4）
@@ -61,7 +61,7 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
 ## 歴史的全期間
 
 ### 観測事実：前史と発足（〜2001）
-- MISIは、伊藤忠商事と丸紅の鉄鋼製品部門を分社型共同新設分割で統合して発足した（C-MISI-E-002、identity.json の境界記録 S-MISI-G-001）。
+- MISIは、伊藤忠商事と丸紅の鉄鋼製品部門を分社型共同新設分割で統合して発足した（C-MISI-E-002、identity.json の境界記録 S-MISI-G-001。同資料は設備層では再読しておらず、会社同定の記録としてのみ参照）。
 - 前身部門の設備・環境関連の活動は、本研究では未取得である。
 
 ### 観測事実：利益水準の長期推移（2010〜2025年度）
@@ -81,7 +81,7 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
 - 中間年度（2011〜13、15〜16、18〜19、21〜22年度）と2001〜2009年度は、本研究（設備層）では未取得である。
 
 ### 観測事実：境界の変化
-- 2013年4月以降のIFRS連結の境界と、2016年1月の伊藤忠丸紅テクノスチールと住商鉄鋼販売の統合（伊藤忠丸紅住商テクノスチール）が、identity.json に記録されている（S-MISI-G-001）。
+- 2013年4月以降のIFRS連結の境界と、2016年1月の伊藤忠丸紅テクノスチールと住商鉄鋼販売の統合（伊藤忠丸紅住商テクノスチール）が、identity.json に記録されている（同記録が根拠として挙げる S-MISI-G-001。設備層では原典を再読しておらず、境界の記録としてのみ参照する）。
 - 環境データの算定範囲は、基準年（2020年度）の81社から2025年度の99社・325拠点へ広がった（C-TRS-E-017、C-MISI-E2-004）。
 
 ### 観測事実：設備・環境に関わる転換点の年表
@@ -536,6 +536,7 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
   - 決算資料：2025年度（S-MISI-E2-007）、2026年度上期（S-MISI-G-008）
   - ニュースリリース（S-MISI-E2-006、S-MISI-ER-001〜004）
   - 採用ページ（S-MISI-G-017、S-MISI-ER-007、W7追加：S-MISI-EF-001〜004）
+  - 会社同定・境界の記録：companies/MISI/identity.json（根拠資料 S-MISI-G-001。査読は総合層の R-MISI-G-001 のみで、設備層の再読記録はないため、境界の参照にだけ用いる）
 - 外部資料：
   - 共同事業者の発表：東京ガス（S-MISI-ER-006）、NTTドコモビジネスの記事（S-MISI-ER-005）
   - 親会社の統合報告書（S-MISI-E-001、S-MISI-E-002）
@@ -560,17 +561,19 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
 10. Scope3カテゴリー1の原単位が汎用かサプライヤー別かは開示されておらず（C-MISI-EF-001）、WLCの節の考察1と構造モデルの抵抗の項は条件付きである。
 11. 利益の長期推移は、本研究（設備層）では7時点（2010・2014・2017・2020・2023・2024・2025年度）しか取得していない。
 
-独立監査：W7で別担当（AUDIT-equipment-B1-W7）が実施し、判定は needs_fix（major 1件、minor 6件。audit/reviews/equipment_MISI.md）。本版はその指摘に対応した修正版で（MISI-equipment-W7FIX、修正記録は audit/findings/equipment_MISI_fixlog.md）、再検証を待つ。
+独立監査：W7で別担当（AUDIT-equipment-B1-W7）が実施し、判定は needs_fix（major 1件、minor 6件。audit/reviews/equipment_MISI.md）。その指摘には修正版（MISI-equipment-W7FIX、修正記録は audit/findings/equipment_MISI_fixlog.md）で対応した。その後、最終監査（AUDIT-final、audit/reviews/final_audit.md）の指摘 AUD-FIN-ALL-03（S-MISI-G-001 の再読記録の欠如）に対応し、S-MISI-G-001 の用途を会社同定・境界の記録に限定した（MISI-equipment-W7FIX3、修正記録は audit/findings/equipment_MISI_fixlog3.md）。本版は再検証を待つ。
 
 <!-- AUDIT-STATUS-START -->
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-equipment-B1-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_MISI.md`
-- 指摘件数（重大度×状態）：major resolved 1、minor open 1・resolved 6
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 7
 - 修正：MISI-equipment-W7FIX／修正記録 `audit/findings/equipment_MISI_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R2-W7／判定 **pass**／記録 `audit/reviews/equipment_MISI_recheck.md`
 - 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘 1 件
-- 未解決の指摘（1件）：AUD-FIN-ALL-03（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 最終独立監査の指摘への修正：MISI-equipment-W7FIX3／修正記録 `audit/findings/equipment_MISI_fixlog3.md`
+- その修正の独立再検証：AUDIT-equipment-RSF-W7／判定 **pass**／記録 `audit/reviews/equipment_MISI_recheck3.md`
+- 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-TRS-E-007（revalidated）、K-TRS-E-008（revalidated）、K-TRS-E-009（revalidated）、K-XE-008（revalidated）、K-XE-009（revalidated）、K-KANEMATSU-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-KANEMATSU-ER-001：V-KRV-E-003 inconclusive（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 
@@ -580,7 +583,7 @@ W1の独立初期考察は、親会社資料2点だけで作られた（snapshot
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 175 件、解決された資料 36 件（同一原典は duplicate_of を表示）。
+本文引用ID 176 件、解決された資料 36 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|

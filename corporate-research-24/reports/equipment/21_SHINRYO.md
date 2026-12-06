@@ -1,5 +1,5 @@
 # 新菱冷熱工業｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B6-W7：needs_fix／修正 SHINRYO-equipment-W7FIX／再検証 AUDIT-equipment-R4-W7：pass）・未解決の指摘は末尾「独立監査の状況」
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B6-W7：needs_fix／修正 SHINRYO-equipment-W7FIX／再検証 AUDIT-equipment-R4-W7：pass／最終監査の修正 SHINRYO-equipment-W7FIX3／再検証 AUDIT-equipment-RSF-W7：pass_with_minor）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -246,7 +246,7 @@
 - 新菱神城ビルの設計・施工・検証には、三菱地所設計・芝浦工業大学とともに関わった（C-SHINRYO-E-024）。
 - イノベーションハブ本館は、三菱地所設計とカーボンニュートラル大賞を共同受賞した（C-SHINRYO-ER-012）。
 - アジアクエストとAI-CFDのデジタルツインを開発した（C-SHINRYO-ER-016）。
-- 新本社ビルでは、総合建設会社（清水建設）が建築を、新菱とグループ会社が設備を担った（C-SHINRYO-ER-013）。
+- 新本社ビルでは、総合建設会社（清水建設）が建築を、新菱とグループ会社（城口研究所との共同企業体が機械設備、大栄電気が電気設備）が設備を担った（C-SHINRYO-ER-013、グループ会社であることは C-SHINRYO-E-019）。
 - 熱供給事業者（名古屋栄四丁目、丸の内熱供給）に対しては、施工者・技術提供者の立場にある（C-SHINRYO-E-018、C-SHINRYO-E-020）。
 
 ### 観測事実：同業との比較
@@ -466,6 +466,7 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
   - SHINRYO Report 2025・2026：S-SHINRYO-E-012、S-SHINRYO-ER-001
   - 建築設備技術者協会の公開応募資料：S-SHINRYO-ER-003
   - 自社ニュース：S-SHINRYO-ER-002、S-SHINRYO-ER-004、S-SHINRYO-ER-005、S-SHINRYO-G-027
+  - 総合層が登録した資料の設備層での査読：新本社ビル竣工ニュース S-SHINRYO-G-027 は総合層（SHINRYO-general-W1）の登録資料で、当初の査読記録は総合層の R-SHINRYO-G-027（本文冒頭〜主要段落、部分）だけだった。これに依拠する設備層の主張 C-SHINRYO-ER-013・C-SHINRYO-ER-014・C-SHINRYO-EF-003 について、設備層で2026-12-06に原本を再取得し本文全文を読み、査読記録 R-SHINRYO-EF3-001 を追加した（範囲：リード文、認証、環境技術、建設工事、新本社ビルの概要の全節。図1〜3は画像のため数値を読んでいない）。3件の記述は原文と一致した。原文には、LCA・WLC・運用エネルギーの数値、新菱ホールディングスと新菱冷熱工業の資本関係、新菱ホールディングスが持株会社であるか、土地・建物の所有・賃貸関係、旧本社の土地の移転元・方式・時期は書かれていない。このため、主張の事実部分（施主名、所在地、認証、制御方式、施工体制）は設備層の査読で裏づけられた。不動産の移転先と資本関係は引き続き推論・未確認である（最終監査の指摘 AUD-FIN-ALL-04 への対応）。
   - 政府データ：S-SHINRYO-E-020
   - J-STAGE索引：S-SHINRYO-ER-006
   - 主要な主張：C-SHINRYO-ER-001〜021、C-SHINRYO-E-001〜055、C-HVC-E-017・019、C-TAKASAGO-ER-007
@@ -479,17 +480,19 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
   - METI認定の原本（S-SHINRYO-E-024）は not_retrieved で未読である。新菱ホールディングスが持株会社であること、不動産の移転先が同社であることは、そのため推論・未確認として扱った。登記・株主構成も未取得で、本修正でも解消できなかった。
   - 第71期の決算は未掲載である。
   - 電気集塵と室内空気質の実測は未確認である。
-- 独立監査：W7で別担当（AUDIT-equipment-B6-W7）が実施し、needs_fix（major 2／minor 3）と判定した（audit/reviews/equipment_SHINRYO.md）。統括の記録訂正照合（COORD-EQU-SHINRYO-01）とあわせ、SHINRYO-equipment-W7FIXが修正した。修正内容は audit/findings/equipment_SHINRYO_fixlog.md に記録した。修正版は再検証待ちである。
+- 独立監査：W7で別担当（AUDIT-equipment-B6-W7）が実施し、needs_fix（major 2／minor 3）と判定した（audit/reviews/equipment_SHINRYO.md）。統括の記録訂正照合（COORD-EQU-SHINRYO-01）とあわせ、SHINRYO-equipment-W7FIXが修正した。修正内容は audit/findings/equipment_SHINRYO_fixlog.md に記録した。修正版は再検証（AUDIT-equipment-R4-W7：pass）を経た。その後、全社統合の最終監査（AUDIT-final、audit/reviews/final_audit.md）が、S-SHINRYO-G-027 に設備層の査読記録がない点を指摘した（AUD-FIN-ALL-04、minor）。SHINRYO-equipment-W7FIX3 が上記の査読記録 R-SHINRYO-EF3-001 を追加して対応した（audit/findings/equipment_SHINRYO_fixlog3.md）。この修正は再検証待ちである。
 
 <!-- AUDIT-STATUS-START -->
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-equipment-B6-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_SHINRYO.md`
-- 指摘件数（重大度×状態）：major resolved 3、minor open 1・resolved 3
+- 指摘件数（重大度×状態）：major resolved 3、minor open 1・resolved 4
 - 修正：SHINRYO-equipment-W7FIX／修正記録 `audit/findings/equipment_SHINRYO_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R4-W7／判定 **pass**／記録 `audit/reviews/equipment_SHINRYO_recheck.md`
 - 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘 1 件
-- 未解決の指摘（1件）：AUD-FIN-ALL-04（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 最終独立監査の指摘への修正：SHINRYO-equipment-W7FIX3／修正記録 `audit/findings/equipment_SHINRYO_fixlog3.md`
+- その修正の独立再検証：AUDIT-equipment-RSF-W7／判定 **pass_with_minor**／記録 `audit/reviews/equipment_SHINRYO_recheck3.md`
+- 未解決の指摘（1件）：AUD-EQU-SHINRYO-RSF-01（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-HVC-E-005（revalidated）、K-HVC-E-007（revalidated）、K-XE-007（revalidated）、K-SANKI-ER-001（revalidated）、K-SHINRYO-ER-001（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-SANKI-ER-001：V-KRV-E-016 mixed（真の反例）；K-SHINRYO-ER-001：V-ALL-E-004 contradicts。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 
@@ -499,7 +502,7 @@ reports/equipment/21_SHINRYO.md の本文は、下表の仮説が他社の報告
 
 ### 出典表（自動生成：本文の引用IDから正本台帳で解決）
 
-本文引用ID 165 件、解決された資料 49 件（同一原典は duplicate_of を表示）。
+本文引用ID 167 件、解決された資料 49 件（同一原典は duplicate_of を表示）。
 
 | 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
 |---|---|---|---|---|---|---|

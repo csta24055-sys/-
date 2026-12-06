@@ -1,5 +1,5 @@
 # 電源開発株式会社（J-POWER）｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B2-W7：needs_fix／修正 JPOWER-equipment-W7FIX／再検証 AUDIT-equipment-R1-W7：pass）・未解決の指摘は末尾「独立監査の状況」
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B2-W7：needs_fix／修正 JPOWER-equipment-W7FIX／再検証 AUDIT-equipment-R1-W7：pass／最終監査の修正 JPOWER-equipment-W7FIX3／再検証 AUDIT-equipment-RSF-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -60,7 +60,7 @@ J-POWERの設備工学上の中心は、建物の空調・換気ではなく、�
 - 月次終値（分割調整・配当調整なし、二次データ）は、2004年10月の1,979.17円から2026年12月の4,150円となった。年率約3.4%、期間内最大下落は-76.5%（2007年1月〜2020年10月）である（C-JPOWER-E-041、M-CORE-013、M-CORE-014、M-CORE-015、M-CORE-016）。株価は設備工学的因果の証拠ではないため、ここでは時期区分の参照にとどめる。
 
 ### 考察
-- 全期間を通じ、J-POWERの設備工学は大型発電設備の建設・運転・更新を軸とし、建物設備が本体の技術判断の中心に現れたことはない（C-JPOWER-ER-001、C-JPOWER-ER-002）。
+- J-STAGE索引の件数と題名（所属の部分一致・本文未読の索引観測）の範囲では、所属=電源開発の技術発表（共著者所属を含む）は大型発電設備・土木（ダム・ボイラ・ガス化・揚水など）の語に集中し、本文語=空調のヒット15件のうち題名から建物の室内・設備環境を主題とするのは1992〜2020年の5件にとどまる（C-JPOWER-ER-001、C-JPOWER-ER-002。いずれも S-JPOWER-ER-001 の metadata_only の索引による）。ここから、建物設備が本体の技術判断の中心であった形跡は索引上見られない、と読む。これは全期間についての不存在の確認ではない。索引に現れない社内技術資料・部門史・発電所建屋の設計記録は本層で読んでおらず、本体が建物設備の技術判断をどの程度担ってきたかは未確認である。
 - 2004年の子会社集約（C-JPOWER-E-003）と2019〜2020年の送変電分離（C-JPOWER-E-004）により、施工・保守・設計・建物管理を本体外の法人に置く境界が固定された。建物設備の機能は、「ビル管理」（J-POWERビジネスサービス）や「一般建築施設の設計・監理」（J-POWER設計コンサルタント）として子会社に残った（C-JPOWER-E-030）。
 - 2018年以降、大型新設が停止するなかで改良工事費は増加傾向にある（C-JPOWER-ER-009、C-JPOWER-EF-003）。設備資産の「維持更新相」が長期化していることを示唆する。ただしFY2017の−18.1%（C-VAL-E-001）が示すとおり、単年では減少も起こり、単調な逓増ではない。
 
@@ -378,7 +378,7 @@ reports/equipment/04_JPOWER.md の本文は、下表の仮説が他社の報告�
 ## 結論
 
 ### 観測事実に基づく結論
-- J-POWERの設備・環境工学の中心は、大規模な燃焼・排煙処理・揚水・水力の設備群である。建物の空調・換気は、事業・部門・研究のいずれでも中心でない（C-JPOWER-E-027、C-JPOWER-E-039、C-JPOWER-ER-001、C-JPOWER-ER-002）。
+- J-POWERの設備・環境工学の中心は、大規模な燃焼・排煙処理・揚水・水力の設備群である。建物の空調・換気は、有報・公式事業ページ・採用ページの通読範囲とJ-STAGE索引の観測（本文未読）の範囲では、事業・部門・研究のいずれでも中心として現れない（C-JPOWER-E-027、C-JPOWER-E-039、C-JPOWER-ER-001、C-JPOWER-ER-002）。
 - 「空気清浄度」は排煙の粒子・NOx・SOx除去として実装されている。FY2025の石炭当たり排出には段差があり（C-JPOWER-ER-007）、W1の「安定」仮説は反証された（V-PWR-E-012、V-JPOWER-ER-001）。段差は設備群の構成変化（松島停止）と時期が一致する（同期）が、炭種・負荷配分・他所の設備更新・算定取扱いの変更という代替説明は排除できておらず、因果は未確定である（C-JPOWER-EF-004）。
 - 排出・WLCの開示値は、活動量と算定境界に強く支配され、物理的な設備性能や資材選択の差は写りにくい。根拠は、CO2/石炭がほぼ定数であること（C-PWR-E-014）、Scope2の揚水境界（C-JPOWER-E-019）、資本財の金額按分（C-PWR-E-013）、国内Scope1の稼働主導（C-JPOWER-ER-008）である。
 - 資本配分は、既存設備の維持更新（改良工事費：FY2018〜FY2025に年率約6.2%で増加、前年比の減少はFY2022のみ、同一窓の変動係数は総額より小さい）と、海外・送変電・移行の不連続投資からなる（C-JPOWER-ER-004、C-JPOWER-ER-009、C-JPOWER-EF-003）。FY2025の総額増の主因は海外と送変電である（C-JPOWER-EF-002）。この規則性を「逓増」と一般化する仮説は mixed（V-VAL-E-013）であり、改訂版（H-JPOWER-EF-001）は未検証である。
@@ -422,11 +422,13 @@ reports/equipment/04_JPOWER.md の本文は、下表の仮説が他社の報告�
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-equipment-B2-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_JPOWER.md`
-- 指摘件数（重大度×状態）：major resolved 1、minor open 1・resolved 3
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 4
 - 修正：JPOWER-equipment-W7FIX／修正記録 `audit/findings/equipment_JPOWER_fixlog.md`
 - 修正の独立再検証：AUDIT-equipment-R1-W7／判定 **pass**／記録 `audit/reviews/equipment_JPOWER_recheck.md`
 - 層の最終独立監査：FINAL-equipment-W7／層の判定 **pass_with_minor**／記録 `audit/reviews/final_equipment.md`／本報告への指摘 1 件
-- 未解決の指摘（1件）：AUD-FIN-EQU-08（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 最終独立監査の指摘への修正：JPOWER-equipment-W7FIX3／修正記録 `audit/findings/equipment_JPOWER_fixlog3.md`
+- その修正の独立再検証：AUDIT-equipment-RSF-W7／判定 **pass**／記録 `audit/reviews/equipment_JPOWER_recheck3.md`
+- 未解決の指摘：なし
 - 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-PWR-E-008（revalidated）、K-XE-002（revalidated）、K-JPOWER-ER-001（revalidated）、K-JPOWER-ER-002（revalidated）、K-CHUBU-ER-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
 - 反例の独立再検証（発見元以外による）：K-JPOWER-ER-001：V-ALL-E-006 mixed（訂正済→V-ALL-EF-003）・V-KRV-E-001 mixed・V-ALL-EF-003 mixed（真の反例）；K-JPOWER-ER-002：V-ALL-E-002 mixed（訂正済→V-ALL-EF-002）・V-KRV-E-002 mixed（真の反例）；K-CHUBU-ER-002：V-KRV-E-005 mixed（真の反例）。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 

@@ -228,3 +228,16 @@ FINAL-equipment-W7（audit/reviews/final_equipment.md）の判定は **pass_with
   3. §5i の規則で最終化すること。
 - minor（既存の 85 件と、本監査の AUD-FIN-ALL-01〜06）は、開示を続けることを条件に残しうる。
 - 最終化の前に、本記録を registry の artifact（audit/final_audit.md）に置く必要がある（AUD-FIN-ALL-06）。
+
+---
+## 統括による事後記録（2026-12-06T21:44Z。監査者の記載と判定は変更していない）
+本監査の判定（needs_fix）の根拠になった未解決の major 2 件と、本監査と層別の最終監査で出た minor は、次のように扱った。最終監査そのものは再実施していない。
+
+| 指摘 | 重大度 | 対応 | 確認 |
+|---|---|---|---|
+| AUD-FIN-GEN-01 | major | 両反例を returned に戻し、W7K3（XFER-general-K3-W7K）が独立に再検証した（V-KRV3-G-001 mixed、V-KRV3-G-002 contradicts）。check.py に独立 V の規則を追加した | check.py の通常検査で errors 0。結果は AUD-FIN-GEN-K3-01/02 として発見元の報告へ還元し、AUDIT-general-RSF-W7 で confirmed |
+| AUD-FIN-GEN-02 | major | ALL-general-W7FIX3 が RUN-ALL-GF3-01 で再実行し、表・考察・結論 3 を訂正した。訂正記録 C-ALL-GF-001→C-ALL-GF3-001 を登録した | AUDIT-general-RSF-W7 confirmed（再実行の出力が一致） |
+| AUD-FIN-GEN-03〜07、AUD-FIN-EQU-01〜08、AUD-FIN-ALL-03・04 | minor | W7FIX3（両層 12 報告）で修正した | AUDIT-general-RSF-W7・AUDIT-equipment-RSF-W7 で全件 confirmed |
+| AUD-FIN-EQU-09、AUD-FIN-ALL-01・02・05・06 | minor | 統括が対応した。docs/02 の追補、evidence の訂正の付記、最終監査の記録への注記、finalize_tasks の規則、artifact の変更 | audit/issues.csv の resolution に記録 |
+
+最終の再検証で新しく出た minor 5 件（AUD-GEN-ALL-RSF-01・02、AUD-GEN-TAKENAKA-RSF-01、AUD-EQU-MARUBENI-RSF-01、AUD-EQU-SHINRYO-RSF-01）は修正の回を重ねず、各報告の「独立監査の状況」に開示した（control/plan.md §5i）。

@@ -10,12 +10,12 @@
 |---|---|---|---|---|---|---|---|---|
 | TEPCO | AUDIT-general-B3-W7 | pass_with_minor | critical 0・major 0・minor 7 | （起動せず） | — | — | — | AUD-GEN-TEPCO-01（minor）、AUD-GEN-TEPCO-02（minor）、AUD-GEN-TEPCO-03（minor）、AUD-GEN-TEPCO-04（minor）、AUD-GEN-TEPCO-05（minor）、AUD-GEN-TEPCO-06（minor）、AUD-GEN-TEPCO-07（minor） |
 | KEPCO | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 4 | KEPCO-general-W7FIX | AUDIT-general-R1-W7：pass | — | — | なし |
-| CHUBU | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 2 | CHUBU-general-W7FIX | AUDIT-general-R1-W7：pass | — | — | AUD-FIN-GEN-05（minor） |
+| CHUBU | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 2 | CHUBU-general-W7FIX | AUDIT-general-R1-W7：pass | — | CHUBU-general-W7FIX3 → AUDIT-general-RSF-W7：pass | なし |
 | JPOWER | AUDIT-general-B2-W7 | needs_fix | critical 0・major 2・minor 4 | JPOWER-general-W7FIX | AUDIT-general-R1-W7：pass_with_minor | — | — | AUD-GEN-JPOWER-R-01（minor） |
 | SOJITZ | AUDIT-general-B3-W7 | needs_fix | critical 0・major 2・minor 4 | SOJITZ-general-W7FIX | AUDIT-general-R1-W7：pass_with_minor | — | — | AUD-GEN-SOJITZ-R-01（minor） |
 | MARUBENI | AUDIT-general-B2-W7 | needs_fix | critical 0・major 1・minor 3 | MARUBENI-general-W7FIX | AUDIT-general-R1-W7：pass | — | — | なし |
 | KANEMATSU | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 5 | KANEMATSU-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | なし |
-| TOYOTA_TSUSHO | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 3 | TOYOTA_TSUSHO-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | AUD-FIN-GEN-07（minor） |
+| TOYOTA_TSUSHO | AUDIT-general-B1-W7 | needs_fix | critical 0・major 1・minor 3 | TOYOTA_TSUSHO-general-W7FIX | AUDIT-general-R2-W7：pass | — | TOYOTA_TSUSHO-general-W7FIX3 → AUDIT-general-RSF-W7：pass | なし |
 | SUMITOMO_CORP | AUDIT-general-B3-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | — | AUD-GEN-SUMITOMO_CORP-01（minor）、AUD-GEN-SUMITOMO_CORP-02（minor）、AUD-GEN-SUMITOMO_CORP-03（minor）、AUD-GEN-SUMITOMO_CORP-04（minor） |
 | ITOCHU | AUDIT-general-B2-W7 | needs_fix | critical 0・major 1・minor 4 | ITOCHU-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | なし |
 | MISI | AUDIT-general-B3-W7 | needs_fix | critical 0・major 2・minor 4 | MISI-general-W7FIX | AUDIT-general-R2-W7：pass | — | — | なし |
@@ -26,10 +26,10 @@
 | KAJIMA | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 2 | （起動せず） | — | — | — | AUD-GEN-KAJIMA-01（minor）、AUD-GEN-KAJIMA-02（minor） |
 | TAISEI | AUDIT-general-B4-W7 | pass_with_minor | critical 0・major 0・minor 3 | （起動せず） | — | — | — | AUD-GEN-TAISEI-01（minor）、AUD-GEN-TAISEI-02（minor）、AUD-GEN-TAISEI-03（minor） |
 | OBAYASHI | AUDIT-general-B4-W7 | needs_fix | critical 0・major 1・minor 3 | OBAYASHI-general-W7FIX | AUDIT-general-R3-W7：pass | — | — | なし |
-| TAKENAKA | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 5 | （起動せず） | — | — | — | AUD-GEN-TAKENAKA-01（minor）、AUD-GEN-TAKENAKA-02（minor）、AUD-GEN-TAKENAKA-03（minor）、AUD-GEN-TAKENAKA-04（minor）、AUD-GEN-TAKENAKA-05（minor） |
+| TAKENAKA | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 1・minor 6 | （起動せず） | — | — | TAKENAKA-general-W7FIX3 → AUDIT-general-RSF-W7：pass_with_minor | AUD-GEN-TAKENAKA-04（minor）、AUD-GEN-TAKENAKA-RSF-01（minor） |
 | TAKASAGO | AUDIT-general-B6-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | — | AUD-GEN-TAKASAGO-01（minor）、AUD-GEN-TAKASAGO-02（minor）、AUD-GEN-TAKASAGO-03（minor）、AUD-GEN-TAKASAGO-04（minor） |
 | SHINRYO | AUDIT-general-B5-W7 | pass_with_minor | critical 0・major 0・minor 3 | （起動せず） | — | — | — | W2-ACC-03（minor）、AUD-GEN-SHINRYO-01（minor）、AUD-GEN-SHINRYO-02（minor） |
-| SANKI | AUDIT-general-B6-W7 | pass_with_minor | critical 0・major 0・minor 4 | （起動せず） | — | — | — | AUD-GEN-SANKI-01（minor）、AUD-GEN-SANKI-02（minor）、AUD-GEN-SANKI-03（minor）、AUD-FIN-GEN-06（minor） |
+| SANKI | AUDIT-general-B6-W7 | pass_with_minor | critical 0・major 0・minor 5 | （起動せず） | — | — | SANKI-general-W7FIX3 → AUDIT-general-RSF-W7：pass | AUD-GEN-SANKI-01（minor）、AUD-GEN-SANKI-03（minor） |
 | KANDENKO | AUDIT-general-B4-W7 | needs_fix | critical 0・major 1・minor 1 | KANDENKO-general-W7FIX | AUDIT-general-R3-W7：pass | — | — | なし |
 | EXEO | AUDIT-general-B6-W7 | needs_fix | critical 0・major 2・minor 6 | EXEO-general-W7FIX | AUDIT-general-R3-W7：pass_with_minor | EXEO-general-W7FIX2 → AUDIT-general-RS-W7：pass | — | なし |
 
@@ -39,13 +39,13 @@
 
 ## 指摘の集計（重大度×状態）
 
-| 重大度 | open | resolved |
-|---|---|---|
-| critical | 0 | 0 |
-| major | 0 | 20 |
-| minor | 44 | 53 |
+| 重大度 | fixed | open | resolved | wontfix |
+|---|---|---|---|---|
+| critical | 0 | 0 | 0 | 0 |
+| major | 0 | 0 | 21 | 0 |
+| minor | 4 | 37 | 57 | 1 |
 
-## 未解決の指摘（44件）
+## 未解決の指摘（37件）
 
 - TEPCO｜AUD-GEN-TEPCO-01（minor）：結論・知見2の「年次損益を外部価格が支配すること」を検証済みの構造として記すが、根拠の検証はmixed／交絡分離不能であり、検証状態より強い断定になっている。
 - TEPCO｜AUD-GEN-TEPCO-02（minor）：「境界の内外で人員の挙動が異なる」の支持として2件の検証を並べるが、同一の2事象に基づく二重計上で、独立した支持は事象2件分にとどまる。
@@ -54,10 +54,8 @@
 - TEPCO｜AUD-GEN-TEPCO-05（minor）：C-TEPCO-G-006の50.08%の所在がp.72とされているがp.73。媒体の自己申告人数との比較に使う38,074名がFY2024末の値であることが本文に示されず、同節のFY2025値38,341名と混同しうる。
 - TEPCO｜AUD-GEN-TEPCO-06（minor）：契約項目の長期歴史・歴代社長が薄い（1951〜2010年の財務・人事、2012年以前の社長が未収集）。限界として明記はあるが、既存有報の5年表・役員欄で補える範囲の補充か、結論の限界欄への欠測明記が必要。
 - TEPCO｜AUD-GEN-TEPCO-07（minor）：H-TEPCO-GR-01は「機構が過半を持つ間は単独の大型取得は起きない」と予測するが、報告書自身が記すFY2022の海外企業取得（子会社化）の扱い（「大型」の定義・取得額）が登録に無い。
-- CHUBU｜AUD-FIN-GEN-05（minor）：本文は『反例としての向きは変わらない』と発見者の判定のまま記し、独立再検証の『真の反例とは認めず』は自動生成の状況欄にしかない。本文で独立判定を併記すること。台帳のstatus=revalidatedは『偽』の判定を表さないため、統括が状態の扱い（§5hのK-MEC-ER-003と同様の判断記録）を示すことも望ましい。
 - JPOWER｜AUD-GEN-JPOWER-R-01（minor）：再検証中に見つけた既存の範囲表記漏れ（W7修正で生じたものではない）。本文の配当性向32.9%は提出会社（単体）の値だが範囲が書かれておらず、連結の値と誤読されうる。同じ有報が連結配当性向30.7%を併記し、会社の還元方針は総還元性向30%目安で示されている。姉妹報告で同型の指摘（AUD-GEN-KEPCO-03、AU
 - SOJITZ｜AUD-GEN-SOJITZ-R-01（minor）：再検証中に見つけた既存の範囲表記漏れ（W7修正で生じたものではない）。本文の配当性向106.4%・34.9%はいずれも提出会社（単体）の値だが範囲が書かれていない。連結EPSに対する比は約33.3%（165÷494.95、本再検証の算術）で、単体値と異なる。会社方針は配当性向ではなくDOE・還元率で示されるため論証への
-- TOYOTA_TSUSHO｜AUD-FIN-GEN-07（minor）：本文は『統合報告（ALL-general-W7）へ還元した（status returned）』と書くが、台帳の現在の状態は revalidated で、統合の独立判定（mixed／inconclusive）がある。時点を明記するか、現在の状態と独立判定を併記すること。
 - SUMITOMO_CORP｜AUD-GEN-SUMITOMO_CORP-01（minor）：見出しはFY2003〜FY2009だが、本文の33,799人→68,633人はFY2003→FY2007の値で、期間ラベルが合っていない（FY2007値は後年に遡及修正）。
 - SUMITOMO_CORP｜AUD-GEN-SUMITOMO_CORP-02（minor）：「持分額E 0.73兆円（FY2003）→約4.6兆円（FY2025、推計）」は米国基準の株主資本とIFRSの持分を一つの系列として並べ、開示値を「推計」と表記している。限界欄の「FY2016以降の持分額は推計値」も開示状況と合わない。
 - SUMITOMO_CORP｜AUD-GEN-SUMITOMO_CORP-03（minor）：「最も頑健な構造」の根拠として並べる2件の検証は同じデータ・同じ観測に基づき、独立した2件の支持ではない。「約3分の1の出向」の持続はmixedの判定（山型）を併記していない。
@@ -75,11 +73,8 @@
 - TAISEI｜AUD-GEN-TAISEI-01（minor）：構造の結論の第一要素「契約の価格条件（未改定比率）と建設物価で動く建築採算」は、観測できない変数uと会社自身の説明に依存する、自作で未検証の仮説（H-TAISEI-GR-01）の内容である。知見1では「未検証」と付記しているが、結論には付記がなく、確立した構造として読める。結論でも未検証・会社説明依存と明記すること。
 - TAISEI｜AUD-GEN-TAISEI-02（minor）：「建築について同社は、不採算工事の減少と工事損失引当金の戻入（275.9億円）で説明する」は、会社の説明と注記の数値を混同している。有報本文が要因に挙げるのは「不採算工事の減少に伴う利益率好転」だけで、27,593百万円はセグメント注記の引当金の増減額である（C-TAISEI-G2-005も両者を分けて記載）。会社の説
 - TAISEI｜AUD-GEN-TAISEI-03（minor）：(1)現況の株価として2026年12月4日の値と全期間の年率だけを示し、最新年度の値動き（2025年末比約−25%）を記していない。因果の主張は要らないが、最新時点と全期間を区別する契約上、年内の変化は記録しておくこと。(2)§出典が会社の適時開示S-TAISEI-G2-005を「行政・国会・報道」に分類しており、独立
-- TAKENAKA｜AUD-GEN-TAKENAKA-01（minor）：同じ2007年事案を、§仮説・検証・反例では「確認済み事案」と書き、他の2節では「二次報道に依存・一次未確認」と書いており、表記が不整合である。唯一の根拠がmetadata_onlyではない（引用ブログはpartialで読了）ためUNVERIFIED規則のmajorには当たらないが、事実として提示される箇所は「二次報道
-- TAKENAKA｜AUD-GEN-TAKENAKA-02（minor）：本文は131億円を単独営業利益622億円の注記としてのみ記す。しかし有報(6)は連結の営業利益にも含まれると明記している。連結経常利益率6.7%のうち約0.8pt（131／16,148億円）は一時要因であり、5社比較（C-GCN-G-005・026）とFY2017比較に使う連結の率は未調整のままである。FY2017＞F
-- TAKENAKA｜AUD-GEN-TAKENAKA-03（minor）：2008〜2012年に新卒で入った世代は、2025年には概ね30代半ば〜40歳前後である。この世代が薄ければ30代が薄く見えるはずだが、30代は最も増えている。40代の減少は、1990年代後半〜2000年代前半の採用世代の移動のほうと整合し、30代の増加にはキャリア採用の寄与もありうる。推論の世代の向きが合っていない。
 - TAKENAKA｜AUD-GEN-TAKENAKA-04（minor）：本文は「2013年以前の交代時期の根拠はWikipediaのみ」と限定する一方で、「創業家以外で初めて」という性質の主張には同じ限定を付けず、知見7（交代後の構造の連続性）の区切りとして使っている。一次未確認であることを知見7にも明記し、台帳にあるFY2018有報（S-TAKENAKA-G2-005）の役員略歴で201
-- TAKENAKA｜AUD-GEN-TAKENAKA-05（minor）：知見2は経常利益率2.2%未満の局面（FY2008〜2013）で「配当が40円台に下がり」と書くが、FY2008は50円で、40円はFY2009〜2013である。また値は40円ちょうどで「40円台」でもない。局面と配当水準の対応が1年ずれており、本文の配当一覧・反例記録と整合しない。
+- TAKENAKA｜AUD-GEN-TAKENAKA-RSF-01（minor）：修正版l.269の『減配の理由は有報に記載がなく、意図は未確認である』のうち、『有報に記載がない』は台帳のどの記録にも支えられていない（不在の主張で、根拠の資料・位置がない）。『減配の理由・意図は台帳の記録では未確認』に改めるか、該当する有報の位置を確認して記録すること。
 - TAKASAGO｜AUD-GEN-TAKASAGO-01（minor）：「中計策定時の利益目標（2026年度経常利益200億円）は、2年前倒しで大幅に超過された」とするが、既引用の最新有報の5年推移ではFY2023（中計初年度）に261億円で既に目標を超えている（3年前倒し）。数値の時期の誤り。
 - TAKASAGO｜AUD-GEN-TAKASAGO-02（minor）：会社定義の成長投資580億円（うち人的投資210億円は報酬体系改訂・人員純増という費用性支出）を根拠にH-TAKASAGO-G-02・H-HVC-G-009の高砂部分を「不成立」とし、K-TAKASAGO-GR-002としてH-XG-03へ返却している。分子・分母の定義を揃えた点は妥当だが、根拠は算定方法非開示の自己申
 - TAKASAGO｜AUD-GEN-TAKASAGO-03（minor）：知見5は債権約500億円減・現金約150億円増を単体の数値と明記せずに記述している（最新年度節では単体と明記）。知見1の「専門工事層（空調・電気通信）で同期している」は、電気通信のエクシオがFY2020→23に−0.8pt・FY2023→25に+1.0ptと弱く、電気通信層全体の同期を示すには過大。範囲と表現の精度の問
@@ -88,6 +83,22 @@
 - SHINRYO｜AUD-GEN-SHINRYO-01（minor）：K-SHINRYO-GR-001（単体−2.7pt）は2年窓では閾値を超えるが、層比較に使われた3年窓（FY2020→FY2023）では−0.9ptで閾値（−1pt以内）に収まる窓依存の反例である。V-SHINRYO-GR-008はこの−0.9ptを不成立側に併記しており、記述が矛盾している。本文は−2.7ptのみを示
 - SHINRYO｜AUD-GEN-SHINRYO-02（minor）：§企業境界は「経済産業省の事業再編計画認定（2024-09-19）の内容は…未確認として扱う」とし、内容は正しく未確認とする。しかし認定の存在・日付・対象（新菱ホールディングス）そのものを前提として書いており、その根拠は検索索引の要約とnot_retrievedの原典だけである。内容を未確認とする限定があるためmajo
 - SANKI｜AUD-GEN-SANKI-01（minor）：知見5は「還元目標は達成・超過している」、知見8は「会社が単独で決められる分配の目標は達成され、外部依存の目標は未達になりやすい」とするが、会社が単独で決められる自己株式取得はPhase3で計画の58%、MTP2027初年度も24%（経過按分33%）にとどまる。自社データ内の反例が記載されておらず、非対称の考察と「還元
-- SANKI｜AUD-GEN-SANKI-02（minor）：結論の検証結果で「受注残を介した1〜2年の遅れは、受注/売上比で検出された」と断定するが、指標は同一データ上で複数の仕様を試した後に選ばれ、需要循環の共通要因・逆因果を排除していない（本文の点検節で自認）。H-SANKI-GR-01は未検証。結論には「探索的な標本内相関」である旨を併記すべき。
 - SANKI｜AUD-GEN-SANKI-03（minor）：「三井系の資本接続は不成立（三井生命9.45%から大樹生命5.70%へ）」と判定するが、同一法人の持株比率低下は「弱化」を示すにとどまり、「不成立」には大樹生命の現在の系列（三井系でないこと）の確認が前提となる。その前提を報告書自身が未確認としており、判定語が根拠を超える。「弱化（系列帰属は未確認）」とすべき。
-- SANKI｜AUD-FIN-GEN-06（minor）：本文は『新しい反例K-SANKI-GR-001（open）として…返却した』と書くが、台帳の現在の状態は revalidated である。執筆時点の状態であることを明記するか、現在の状態に改めること。
+
+## 統括の所見
+
+- 最終独立監査（FINAL-general-W7）は needs_fix だった。major 2 件と minor 5 件で、AUDIT-final の統合判定も needs_fix である。
+  - major のうち 1 件は、反例 2 件の独立再検証の欠落（AUD-FIN-GEN-01）だった。統括が両件を returned に戻し、発見元以外の W7K3 が再検証した（V-KRV3-G-001 mixed、V-KRV3-G-002 contradicts）。再発を防ぐため、`tools/check.py` に規則を加えた。
+  - もう 1 件は、統合報告で欠測を「分母なし」と表示していたこと（AUD-FIN-GEN-02）。W7FIX3 が再実行（RUN-ALL-GF3-01）して訂正し、訂正記録 C-ALL-GF-001→C-ALL-GF3-001 を登録した。
+  - W7K3 の結果は、発見元の報告（19_TAKENAKA、22_SANKI）へ還元した（AUD-FIN-GEN-K3-01/02）。
+  - 修正 12 件は、別担当の再検証（AUDIT-general-RSF-W7）で 12 件とも confirmed になった。最終監査そのものは再実施していない。最終監査の判定は記録のとおり needs_fix のまま残し、その後の修正と再検証の結果を本表と各報告の「独立監査の状況」に示す。
+- 指摘の状態の読み方：
+  - resolved：別担当の再検証で確認したもの。
+  - fixed：修正担当が自らの指摘範囲の外で直したが、別担当の再検証は受けていないもの。
+  - wontfix：局所的でないため見送ったもの（AUD-GEN-TAKENAKA-02）。
+  - open：未修正で開示したもの。最終の再検証で出た minor 3 件（AUD-GEN-ALL-RSF-01・02、AUD-GEN-TAKENAKA-RSF-01）は、修正の回を重ねない規則（plan §5i）により、開示にとどめた。
+- 反例：第一層の 105 件は、すべて発見元以外の V 記録で再検証済み（revalidated）である。status は処理の段階を表し、反例の真偽は表さない。真偽は独立 V の verdict と各報告の状況欄で示す。
+- 未検証のまま残る主な事項：
+  - 統合で改訂した仮説 H-ALL-G-01〜06 は、いずれも独立の検証記録がない。
+  - 改訂版 H-TAKENAKA-GR-01 には、定義上の問題（増益の指標、下限の履歴）が残る。
+  - 予測窓が 2026〜2028 年に到来する仮説は、判定できていない（W6V の inconclusive）。
