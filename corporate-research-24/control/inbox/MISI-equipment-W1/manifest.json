@@ -1,0 +1,29 @@
+{
+ "task_id": "MISI-equipment-W1",
+ "namespace": "MISI-E",
+ "extra_namespaces": [],
+ "company_id": "MISI",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "MISI-equipment-hvac_air",
+  "MISI-equipment-thermal",
+  "MISI-equipment-energy",
+  "MISI-equipment-wlc",
+  "MISI-equipment-connections",
+  "MISI-equipment-people_roles",
+  "MISI-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearchの利用枠超過で検索不可（有報DOCID・自社サイト探索が未実施）",
+  "自社サイトのドメイン不明・推測先は接続失敗/DNS不可",
+  "gBizINFOはHTTP 405で法人番号未確認",
+  "伊藤忠側は統合レポートのみ、有価証券報告書・丸紅有報は未取得",
+  "証拠は2資料のみで目安（12-25資料）に大幅に不足"
+ ]
+}
