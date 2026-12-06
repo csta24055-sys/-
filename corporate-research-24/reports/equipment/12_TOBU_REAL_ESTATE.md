@@ -1,5 +1,5 @@
 # 東武不動産株式会社｜建築設備・環境工学視点の企業構造研究
-状態：W5草稿（独立監査前）・作成 TOBU_REAL_ESTATE-equipment-W5・2026-12-06
+状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 TOBU_REAL_ESTATE-equipment-W7FIX・2026-12-06
 
 ## 企業境界と研究方法
 
@@ -28,6 +28,7 @@
 - **補充収集**：W1Bの補充収集で、法人番号、親会社有報、PCF性能節の画像、地域熱供給の事例を追加した。
 - **独立検証**：クラスタ検証（XFER-equipment-RED-W2）と異業種横断（XFER-equipment-CROSS-W4）が行った。
 - **本タスク（W5）**：反例3件（K-RED-E-003、K-RED-E-007、K-XE-004）の発見元再検証と、未検証の登録仮説の検定を行った。作成者が使っていない資料として、新規開発第三弾の着工リリース（S-TOBU_REAL_ESTATE-ER-001、S-TOBU_REAL_ESTATE-ER-002）、J-STAGEの著者所属検索（S-TOBU_REAL_ESTATE-ER-003）、1年分のリリース一覧（S-TOBU_REAL_ESTATE-ER-004）を追加し、親会社の保証付き環境データ4年系列を全表再読した（R-TOBU_REAL_ESTATE-ER-005、R-TOBU_REAL_ESTATE-ER-006）。
+- **W7修正（TOBU_REAL_ESTATE-equipment-W7FIX）**：独立監査（AUDIT-equipment-B3-W7）の指摘5件に対応した。親会社有報第206期のp.6・p.36と、東京都の熱供給施設事例PDFを再取得・再読した（R-TOBU_REAL_ESTATE-EF-001、R-TOBU_REAL_ESTATE-EF-002）。W6V独立検証（V-VAL-E-011）の判定も反映した。
 - 総合層の資料と報告は読んでいない。
 
 ### 限界
@@ -51,13 +52,13 @@
 | 2026-09 | 第3号ヴィスタコート東長崎（仮称）を着工（設計・施工は生和コーポレーション） | 省エネ・ZEH等の語なし | C-TOBU_REAL_ESTATE-ER-001、C-TOBU_REAL_ESTATE-ER-002 |
 
 親会社グループ側の熱・エネルギー史（別系統）：
-- 2011年前後に東京スカイツリー地区の熱供給を事業化した（C-TOBU_REAL_ESTATE-E2-011）。ただし東武鉄道の100%子会社であったという点は、検索結果に依拠するもので未確認である。
+- 東京スカイツリー地区の地域熱供給施設は、サブプラントが2009年10月、メインプラントが2012年2月に竣工した。事業者・所有者・運営者はいずれも東武エネルギーマネジメントで、東武不動産とは別法人である（C-TOBU_REAL_ESTATE-EF-003、東京都事例PDFの建物諸元欄）。事業許可・供給開始の年月と、東武鉄道との資本関係（100%子会社か）は、取得した一次資料に記載が無く未確認である（W1B段階の「2011年前後に事業化」はDBJ 2011年ニュースの検索結果に依拠しており、C-TOBU_REAL_ESTATE-E2-011の根拠はrelation=contextにとどまるため、本報告では時期の典拠に用いない）。
 - 2018〜2023年に、熱供給子会社の所属で空調・衛生工学会の講演・論文が16件ある（C-TOBU_REAL_ESTATE-ER-004）。
 - 2022年に、SHASE技術賞の検証・評価者として東武エネルギーマネジメントが記載された（C-TOBU_REAL_ESTATE-E2-012）。
 
 ### 考察
 - 東武不動産の歴史上の転換点（2016、2018、2020、2021、2024、2026年）は、いずれも資産回転・街づくり・住宅再生の転換である。設備・環境技術を主題にした転換点は無い（snapshot_v1 §2、本タスクでも反証資料なし）。
-- 東武グループで設備・熱の技術が蓄積した系列は、東武不動産の系列と交わっていない。それは熱供給子会社の系列で、2011年以降のスカイツリー地区や錦糸町の熱源再構築にあたる。
+- 東武グループで設備・熱の技術が蓄積した系列は、東武不動産の系列と交わっていない。それは熱供給子会社の系列で、2009〜2012年竣工のスカイツリー地区熱供給施設（C-TOBU_REAL_ESTATE-EF-003）や錦糸町の熱源再構築にあたる。
 
 ### 限界
 - 2009年以前の旧東武不動産の設備関連史は資料が無く、空白である。「長期史」は実質的に2016年以降の約10年に限られる。
@@ -72,6 +73,7 @@
 - **自社保有資産**：親会社有報の主要設備表による。
   - 土地：9,193m²、簿価5,613百万円（M-TOBU_REAL_ESTATE-E2-001、M-TOBU_REAL_ESTATE-E2-002）。
   - 建物簿価：1,073百万円から2,634百万円に増えた（M-TOBU_REAL_ESTATE-E2-004、M-TOBU_REAL_ESTATE-E2-003、C-TOBU_REAL_ESTATE-E2-004）。
+- **賃借して運営する資産**：同じ主要設備表に、連結会社以外からの賃借土地41,768m²（外数）が記載されている。自社保有土地（9,193m²）の約4.5倍にあたる。主な賃借建物として四街道Ｍ２プラザ（千葉県四街道市、年間賃借料200百万円）が注記されている（C-TOBU_REAL_ESTATE-EF-001、M-TOBU_REAL_ESTATE-EF-001、M-TOBU_REAL_ESTATE-EF-002、親会社有報第206期p.36）。親会社有報p.6は、東武不動産を不動産事業の「不動産賃貸業」に区分している（C-TOBU_REAL_ESTATE-EF-001）。賃借土地・建物の用途（駐車場・マスターリース物件など）の内訳は記載が無く、未確認である。
 - **資本配分の方針**：親会社の統合報告書は「短期投資回転型不動産事業の強化による早期の資金回収と再投資」を掲げる（C-TOBU_REAL_ESTATE-E-014）。
 - **最新の開発**：第三弾ヴィスタコート東長崎（仮称）は壁式RC造3階・12戸、延床466.58m²で、2027年8月竣工予定（M-TOBU_REAL_ESTATE-ER-020、M-TOBU_REAL_ESTATE-ER-021、C-TOBU_REAL_ESTATE-ER-001）。
 - **環境発信**：
@@ -164,7 +166,7 @@
 | 使用（B6運用エネルギー） | 購入した投資家・入居者・テナント |
 | 更新（B4〜B5） | 売却後は買い手。PM受託の場合は所有者の発注で、東武グループが請け負う |
 
-- **短期回転の時間スケール**：回転の周期（竣工直後〜数年で売却。第1弾は完成後に全戸空室で売却、C-RED-E-016）は、設備の更新周期（15〜35年）よりはるかに短い。したがって東武不動産のLCC上の負担は、主に初期費用と短期の保有コストに限られる。運用・更新のLCCは、価格を通じて間接的に反映されるにとどまる。
+- **短期回転の時間スケール**：回転の周期（竣工直後〜数年で売却。第1弾は完成後に全戸空室で売却、C-RED-E-016）は、設備の更新周期（15〜35年）よりはるかに短い。したがって回転経路の物件では、東武不動産のLCC上の負担は主に初期費用と短期の保有コストに限られる。運用・更新のLCCは、価格を通じて間接的に反映されるにとどまる。ただし所有を移さずに賃借して運営する経路（賃借土地41,768m²・賃借建物、PMのマスターリース、駐車場運営）では、運営に伴う費用や設備の運用・管理責任の一部が自社に残りうる（C-TOBU_REAL_ESTATE-EF-001、C-TOBU_REAL_ESTATE-EF-002、推論）。契約上の修繕・更新費とエネルギー費の負担区分は未確認である。
 - **算定境界の効き方**：親会社グループがScope3カテゴリー11（販売物件の使用段階）を算定・目標化していないため、販売物件の運用排出は売主側の会計に現れない。この点がH-RED-E-07の分岐変数である。
 - **反例による限定**：同じ「便益が買い手に帰属する」構造でも、三菱地所レジデンスは環境仕様を標準化した（K-RED-E-003）。したがって、時間スケールの不一致だけで説明するのは誤りである。
 
@@ -172,16 +174,18 @@
 - 機能単位（m²・戸・年）、寿命、原単位、データ品質を示す個社のLCA資料は無い。
 - 自社保有の建物簿価の増加（1,073→2,634百万円）が、長期保有物件の増加を意味するかは不明である（C-TOBU_REAL_ESTATE-E2-004）。
 
-## 事業価値・都市/施設への接続
+## 事業価値・都市/施設との接続
 
 ### 観測事実：資本配分
 - **個社の設備投資**：東武不動産個社の設備投資額は、親会社有報で分離されていない。不動産セグメント全体の投資は28,111百万円（FY2025）で、前期は14,185百万円だった（M-TOBU_REAL_ESTATE-E2-006、M-TOBU_REAL_ESTATE-E2-007）。内容は東武鉄道本体の商業施設が中心である（C-TOBU_REAL_ESTATE-E2-006）。
 - **研究開発費**：不動産事業は「該当なし」（C-TOBU_REAL_ESTATE-E2-005）。
 - **個社の自社保有資産**：建物簿価は＋1,561百万円、土地簿価は5,047→5,613百万円と増えた（M-TOBU_REAL_ESTATE-E2-005）。
+- **賃借・運営資産**：自社保有とは別に、連結会社以外からの賃借土地41,768m²（外数）と、主な賃借建物（四街道Ｍ２プラザ、年間賃借料200百万円）がある。親会社有報は東武不動産を「不動産賃貸業」に区分している（C-TOBU_REAL_ESTATE-EF-001、M-TOBU_REAL_ESTATE-EF-001、M-TOBU_REAL_ESTATE-EF-002）。資本配分は簿価（K）に現れる保有だけでなく、賃借料という費用の形でも行われている。賃借料の総額は開示されていない。
 
 ### 観測事実：価値連鎖の担い手
 新規開発物件の価値連鎖は次のとおりである（C-TOBU_REAL_ESTATE-ER-001、C-RED-E-015、C-RED-E-016、C-TOBU_REAL_ESTATE-E-012）。
 事業主＝東武不動産、設計・施工＝外部、リーシング＝東武不動産のPM部門（幡ヶ谷）、売却先＝投資家、運用・保守＝売却後の所有者が発注。
+これとは別に、賃借・マスターリースで運営する資産の価値連鎖では、東武不動産が借主・転貸人・運営者として運用段階に残る（C-TOBU_REAL_ESTATE-EF-002、推論）。この経路で設備の運用・更新判断がどこまで自社に帰属するかは、契約が非公開のため未確認である。
 
 ### 観測事実：都市・街区・地域との接続
 - **街づくり事業**：街づくり推進部（現エリアマネジメント部）を設け、ことまちカレッジ（人材育成）とことまちベース（拠点）を運営する（C-TOBU_REAL_ESTATE-E-030）。微気候・面的エネルギー利用の記載は無い。
@@ -200,7 +204,7 @@
 設備・環境性能は、これらの価値式に明示的な項として現れていない。技術→性能指標→資産価値→資本配分の連鎖は、「性能指標」の段で途切れている。この途切れを生む要因として、次の三つの抵抗がある。
 - 開示単位（親会社連結）
 - 法人境界（外部設計施工、グループ別法人の設備管理）
-- 時間スケール（回転周期と設備寿命の不一致）
+- 時間スケール（回転周期と設備寿命の不一致）。ただし賃借・マスターリースの運営経路にはこの抵抗が当てはまりにくい（C-TOBU_REAL_ESTATE-EF-002）。
 
 ただし、価値が成立しないことの証明ではない。成立しているが開示されていない可能性も残る。
 
@@ -262,6 +266,7 @@
 3. **開示の空白の持続**：W1（2026-12-06時点の通読）以降も、2案件・1年分のリリース・統合報告書の全文で、環境性能の開示は現れなかった（C-TOBU_REAL_ESTATE-ER-002、C-TOBU_REAL_ESTATE-ER-003、C-TOBU_REAL_ESTATE-ER-009）。
 4. **親会社の会計回路**：親会社グループの排出の年変化は、係数・調達属性・集計版で大きく動く。運用効率の寄与は、公開系列からは識別できない（C-TOBU_REAL_ESTATE-ER-006〜C-TOBU_REAL_ESTATE-ER-008）。
 5. **資本配分の反転兆候**：「短期回転」の方針の下で、自社保有の建物簿価が約2.5倍に増えた（C-TOBU_REAL_ESTATE-E2-004）。
+6. **所有しない運営資産の併存**：自社保有土地の約4.5倍の賃借土地（41,768m²）と賃借建物があり、親会社は東武不動産を「不動産賃貸業」に区分する（C-TOBU_REAL_ESTATE-EF-001）。回転（所有の移転）だけでは同社の資産構造を表せない。
 
 ### 凍結スナップショットとW1B補充の矛盾への対応
 W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとおり対応した。
@@ -288,15 +293,15 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 | H-TOBU_REAL_ESTATE-E-01 | 1 | W1 | 置換済み（→H-RED-E-06） | V-RED-E-009 mixed、V-RED-E-017 mixed、V-TOBU_REAL_ESTATE-ER-002 mixed | 設備実務は内製されず分散 |
 | H-RED-E-06 | 2 | RED-W2 | registered | **V-TOBU_REAL_ESTATE-ER-004 supports** | 許認可あり・設計監理施工は外部 |
 | H-TOBU_REAL_ESTATE-E-02 | 1 | W1 | 置換済み（→H-RED-E-07）。転用先MECでは反証 | V-RED-E-010 mixed、V-RED-E-014 contradicts、V-TOBU_REAL_ESTATE-ER-001 mixed | 回転型では環境投資は価格反映範囲に限定 |
-| H-RED-E-07 | 2 | RED-W2 | registered | **V-TOBU_REAL_ESTATE-ER-005 supports（弱い）** | 分岐は売主グループのScope3カテゴリー11算定 |
+| H-RED-E-07 | 2 | RED-W2 | registered | **V-TOBU_REAL_ESTATE-EF-001 inconclusive**（V-TOBU_REAL_ESTATE-ER-005 supports（弱い）を再評価） | 分岐は売主グループのScope3カテゴリー11算定 |
 | H-TOBU_REAL_ESTATE-E-03 | 1 | W1 | registered（支持で維持） | V-RED-E-011 supports、V-RED-E-013 supports | 個社環境データは親会社連結に吸収 |
 | H-TOBU_REAL_ESTATE-E-04 | 1 | W1 | 置換済み（→H-RED-E-08） | V-RED-E-012 mixed | PCF高天井の熱負荷リスクと性能未開示 |
 | H-RED-E-08 | 2 | RED-W2 | registered | **未検証** | PCFの数値性能は表示義務・補助要件が無い限り非開示 |
 | H-RED-E-09 | 1 | RED-W2 | 置換（→H-TOBU_REAL_ESTATE-ER-01） | V-XE-021 mixed、V-TOBU_REAL_ESTATE-ER-003 mixed | 技術成果は本体でなく専門子会社名義 |
-| H-TOBU_REAL_ESTATE-ER-01 | 2 | 本タスク | registered（**未検証**：作成タスクは検証しない） | — | 分岐は本体の役割（中央熱源の設計・運転を担うか） |
+| H-TOBU_REAL_ESTATE-ER-01 | 2 | W5 | registered | **V-VAL-E-011 mixed**（W6V独立検証、外部標本） | 分岐は本体の役割（中央熱源の設計・運転を担うか） |
 | H-RED-E-10 | 1 | RED-W2 | registered | **未検証**（FY2026値は2027年公表） | 再エネ置換でFY2026のScope2が30%以上減少 |
 | H-XE-01 | 1 | CROSS-W4 | registered | **V-TOBU_REAL_ESTATE-ER-006 supports** | 知識所在は本体の役割で決まる |
-| H-XE-03 | 1 | CROSS-W4 | registered | **V-TOBU_REAL_ESTATE-ER-007 mixed** | ΔScope1+2は資産・定義・調達・効率の和で、効率項は小さい |
+| H-XE-03 | 1 | CROSS-W4 | registered（反例K-OBAYASHI-ER-001が作成元へ返却済み） | **V-TOBU_REAL_ESTATE-ER-007 mixed** | ΔScope1+2は資産・定義・調達・効率の和で、効率項は小さい |
 
 ### 反例の発見元への返却と再検証（本タスク）
 - **K-RED-E-003 → H-TOBU_REAL_ESTATE-E-02（V-TOBU_REAL_ESTATE-ER-001、mixed）**
@@ -314,9 +319,10 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 
 ### 未検証仮説の検定（本タスク）
 - **H-RED-E-06（V-TOBU_REAL_ESTATE-ER-004、supports）**：予測1（第三弾以降も設計・施工は外部）は成立した。予測3（許可業種）は照会が拒否されて判定できない。
-- **H-RED-E-07（V-TOBU_REAL_ESTATE-ER-005、supports・弱い）**
+- **H-RED-E-07（V-TOBU_REAL_ESTATE-ER-005はsupports・弱い → W7修正でV-TOBU_REAL_ESTATE-EF-001によりinconclusiveに再評価）**
   - 条件（グループのGHG・目標はScope1+2のみ、C-TOBU_REAL_ESTATE-ER-009）は継続し、結果（第三弾・1年分のリリースに環境仕様なし）も予測どおりだった。
   - ただし観察は条件「なし」のセルだけで、分岐を識別する力は無い。競合説明（小規模賃貸では一般に表示が少ない）を排除していない。
+  - このため、整合はするが識別できない照合として、判定をinconclusiveに改めた（V-TOBU_REAL_ESTATE-EF-001、新データを用いない再評価）。V-TOBU_REAL_ESTATE-ER-005の判定欄の見直しは統括に申し送る。判定には、予測2（カテゴリー11目標化後2年以内の採用）の到来か、カテゴリー11を目標化した売主の小規模賃貸物件との比較が必要である。
 - **H-XE-01（V-TOBU_REAL_ESTATE-ER-006、supports）**
   - 予測1：資本保有型の本体0件に対し、運転型の子会社は16件で、成立した。
   - 予測3：需要側の開発事業を新設しても、本体の研究は増えていない。
@@ -325,7 +331,13 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
   - 年5%超の変化は3回あった。そのうち2回は係数・調達属性の項が支配していた（支持）。
   - FY24→25は約3分の1が調達属性（同年度に開示）、約3分の2が使用量減で、使用量減の原因は判定できない。
   - 反証条件（運用効率のみによる年5%超削減の定量開示）は不成立である。
-- **未検証のまま残る仮説**：H-RED-E-08（2025年4月以降に建築確認を受けたPCF新規分譲を、未使用資料で確認できず）、H-RED-E-10（判定データFY2026は2027年公表）、H-TOBU_REAL_ESTATE-ER-01（作成タスクは検証しない）。
+  - 補足（W7修正）：大林組の反例K-OBAYASHI-ER-001（施工量という活動量の項が分解式に無い）は、H-XE-03の作成元へ返却済みである。東武グループのFY24→25の電気使用量減（−7.1%）も、原因が開示されない活動量・資産の変化でありうる。活動量項を加える改訂が登録されても、本報告の読み（運用効率の寄与は識別できない）は変わらない。
+- **未検証のまま残る仮説**：H-RED-E-08（2025年4月以降に建築確認を受けたPCF新規分譲を、未使用資料で確認できず）、H-RED-E-10（判定データFY2026は2027年公表）。
+- **W6V独立検証の結果（H-TOBU_REAL_ESTATE-ER-01、V-VAL-E-011、mixed、外部標本）**
+  - 作成者が使っていないデベロッパー6社（東京建物・ヒューリック・住友不動産・阪急阪神不動産・NTT都市開発・野村不動産）を加えて検定した。大半は予測どおり、本体名義の空調成果が少なかった。
+  - ただし野村不動産は2023〜2025年に空調10件で、3年5件の閾値を超えた。題名は、集合住宅の全館空調の実測・健康影響と、自社本社の計測である。中央熱源・地域冷暖房の設計・運転ではない。
+  - 反証条件は「複数」の例を要するため成立していない。一方で、本仮説の分岐変数（中央熱源の技術判断）の外側に、住宅設備の商品企画と自社本社の運用検証という別の経路があることを示す反例候補である（K登録は保留）。
+  - 東武不動産について：同社は住宅商品の企画（PCF平屋）を持つが、J-STAGEの本体名義は0件であり（C-TOBU_REAL_ESTATE-ER-004）、東武グループ内の観察は変わらない。一般化の範囲を「中央熱源の技術判断」に限る読みは、他社の別経路によって狭められた。
 
 ### 他社への転用と、既存の横断結果への訂正
 - 転用の状態：X-RED-E-001・X-RED-E-006・X-RED-E-007・X-XE-021はpartially_supported、X-RED-E-003はMJDで支持、X-RED-E-004はMECへ不適用、X-RED-E-005はMECで反証、X-RED-E-008はproposed。
@@ -341,9 +353,10 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 | P | 取得・開発費と売却価格の差 | 駆動差 | C-TOBU_REAL_ESTATE-E-014 |
 | F | 取得→改装/開発→売却の資金フロー | 流れ | C-TOBU_REAL_ESTATE-E-013 |
 | K | 自社保有の資産（建物簿価1,073→2,634百万円） | 容量 | M-TOBU_REAL_ESTATE-E2-003、M-TOBU_REAL_ESTATE-E2-004 |
+| K_l | 賃借して運営する資産（連結会社以外からの賃借土地41,768m²、主な賃借建物の年間賃借料200百万円、PMのマスターリース） | 容量（簿価に現れない並列容量） | M-TOBU_REAL_ESTATE-EF-001、M-TOBU_REAL_ESTATE-EF-002、C-TOBU_REAL_ESTATE-EF-001、C-TOBU_REAL_ESTATE-E-011 |
 | τ_t | 回転周期（竣工直後〜数年） | 遅れ | C-RED-E-016 |
-| τ_e | 設備の更新周期（15〜35年） | 遅れ | 共通モデルの値 |
-| R_b | 法人・契約境界の抵抗（外部設計施工、グループ別法人の設備管理、PM受託） | 抵抗 | C-TOBU_REAL_ESTATE-ER-001、C-TOBU_REAL_ESTATE-E-007 |
+| τ_e | 設備の更新周期（15〜35年） | 遅れ | **仮定値**（証拠IDなし）。shared/models/equipment_cross_industry.md §3の容量欄にあるDHC・熱源の更新周期の一般値を借用した。東武不動産の物件の設備の更新実績ではない |
+| R_b | 法人・契約境界の抵抗（外部設計施工、グループ別法人の設備管理、PM受託） | 抵抗 | 外部設計施工は観測（C-TOBU_REAL_ESTATE-ER-001、C-RED-E-015）。グループ別法人の存在は観測（C-TOBU_REAL_ESTATE-E-007）だが、それが東武不動産の物件の設備管理を担うという関係は**推論**（C-TOBU_REAL_ESTATE-E-041、未確認） |
 | R_d | 開示単位の抵抗（親会社連結・Scope1+2のみ） | 抵抗 | C-TOBU_REAL_ESTATE-ER-009 |
 | D | 環境性能の開示・採用 | 出力 | C-TOBU_REAL_ESTATE-ER-002 |
 | L | 潜在的な技術能力（建設業許可・一級建築士事務所、一級建築士4名） | 未使用の並列経路 | C-TOBU_REAL_ESTATE-E2-009、M-TOBU_REAL_ESTATE-E-005 |
@@ -354,6 +367,7 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 [P] ─駆動→ [F 回転] ─→ 売却（運用・更新の負担は買い手へ移転）
               │                      ↑
               ├─ K（保有容量）が増えると運用負担が自社に残る（τ_t→長期化）
+              ├─ K_l（賃借・マスターリースの運営容量）：所有を移さず運用段階に残る並列経路（推論）
               │
  設備性能 ──R_b（外部設計施工・別法人管理）──→ 東武不動産の意思決定
     │                                               │
@@ -363,7 +377,7 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
  G（親会社の調達）→ グループScope2（東武不動産の建物物理とは非接続）
  L（許認可）──（現状は不使用の並列経路）
 ```
-- **主要な関係**：τ_t ≪ τ_e のとき、運用・更新の便益と費用は売却とともに移転する。R_b と R_d が大きいほど、D は売却価格に反映される範囲に限られる。ただし K が拡大して保有型に近づく（τ_t が長くなる）と、運用費が自社の損益に残り、Dへの誘因が増える。この部分は予測であって、検証していない。
+- **主要な関係**：τ_t ≪ τ_e のとき、運用・更新の便益と費用は売却とともに移転する。R_b と R_d が大きいほど、D は売却価格に反映される範囲に限られる。ただし K が拡大して保有型に近づく（τ_t が長くなる）と、運用費が自社の損益に残り、Dへの誘因が増える。賃借・マスターリースの運営容量 K_l でも、運営に伴う費用の一部が自社に残りうる（C-TOBU_REAL_ESTATE-EF-002、推論）。ただし K_l では建物の所有者が別にいるため、設備更新の判断は所有者に残る可能性が高く、Dへの誘因の大きさは契約次第である。この部分は予測であって、検証していない。
 - **時間遅れ**：
   - 開発の着工から竣工まで約1年（東長崎の2026-09着工→2027-08竣工予定、C-TOBU_REAL_ESTATE-ER-001）。
   - 竣工から売却まで短期。
@@ -374,13 +388,14 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 - 開示 D は、物理的な流れではなく判断である。熱回路の保存則は成り立たない。
 - G（調達）による排出削減は会計上の属性であり、東武不動産の物件の熱性能とは無関係である（C-TOBU_REAL_ESTATE-ER-008）。
 - 抵抗 R_b、R_d の大きさは定量化できない。モデルは定性的な構造にとどまる。
+- τ_e は東武不動産の物件の観測値ではなく、共通モデルから借用した仮定値である。τ_t ≪ τ_e という不等式は、τ_e が下限の15年でも成り立つ。
 - 室内環境（温度分布・換気量）の実測が無く、建物物理と企業変数を直接結ぶ回路は作れない。この点は共通モデルと同じ限界である。
 
 ### 共通モデルとの差
 - **M1（知識所在、H-XE-01）**：東武不動産は「資本保有体」の典型に当てはまる。グループ内の熱供給子会社が「運転者」に当たる。
-- **M5（運用価値の帰属）**：運用便益は所有・運転主体に帰属する。東武不動産は売却で所有を移すため、M5の「設計・施工側」とも「所有側」とも異なる「通過者」の位置にある。この点が固有性である。
+- **M5（運用価値の帰属）**：運用便益は所有・運転主体に帰属する。東武不動産は回転経路（開発・バリューアップ）では売却で所有を移すため、M5の「設計・施工側」とも「所有側」とも異なる「通過者」の位置にある。この点が固有性である。ただし同社には、賃借土地41,768m²・賃借建物・マスターリース・駐車場運営という、所有せずに運営する経路（K_l）が併存する（C-TOBU_REAL_ESTATE-EF-001、C-TOBU_REAL_ESTATE-EF-002）。この経路では、東武不動産は運用段階に残る「運営者（借主・転貸人）」でもある。「通過者」は回転経路に限った特徴づけである。
 - **RED共通モデルA（調達レバー＋残余燃焼）**：東武グループでは r＝8.8%（FY2025）と、切替の初期段階にある。2026年4月の再エネ置換の効果はH-RED-E-10で事前登録済みで、未検証である。
-- **適用範囲**：本モデルは、非上場100%子会社で回転型の住宅系デベロッパーにしか適用できない。親会社の鉄道事業や熱供給子会社には適用しない。
+- **適用範囲**：本モデルは、非上場100%子会社で回転型の住宅系デベロッパーの、回転経路にしか適用できない。賃借・運営経路（K_l）の設備責任の配分は、契約が非公開のためモデル化していない。親会社の鉄道事業や熱供給子会社には適用しない。
 
 ## 条件付き将来像
 
@@ -413,16 +428,17 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
   - 外部の設計施工者（第二弾・第三弾の新規開発、PCF）
   - グループ別法人（設備管理・電気工事・熱供給）
   - 売却後の所有者
+- 回転経路とは別に、賃借土地41,768m²・賃借建物・マスターリースによる「所有しない運営」の経路がある（C-TOBU_REAL_ESTATE-EF-001）。この経路で設備の運用・更新責任がどこまで自社に残るかは未確認である。
 - 一方で、建設業許可・一級建築士事務所登録・一級建築士4名という潜在的な基盤はある。この「許認可と実務の乖離」は、未使用データでも再確認された（V-TOBU_REAL_ESTATE-ER-002、V-TOBU_REAL_ESTATE-ER-004）。
 
 ### 検証結果に基づく結論
 - 東武グループの設備・熱の技術知識は、中央熱源を運転する熱供給子会社に現れる。資本保有の本体と建物管理受託会社には現れない（V-TOBU_REAL_ESTATE-ER-006）。
-- 「デベロッパー本体ではなく子会社」という一般化は、本体の役割を条件とする形に改訂した（H-TOBU_REAL_ESTATE-ER-01、未検証）。
-- 回転型で環境開示が無いことは東武不動産内で再現した。しかしその原因を保有期間に求める原仮説は、反例により一般化できない。分岐の候補は売主グループの算定境界で、弱く支持された（V-TOBU_REAL_ESTATE-ER-001、V-TOBU_REAL_ESTATE-ER-005）。
+- 「デベロッパー本体ではなく子会社」という一般化は、本体の役割を条件とする形に改訂した（H-TOBU_REAL_ESTATE-ER-01）。W6Vの独立検証は外部標本でmixedだった（V-VAL-E-011）。他社の大半は予測どおりだったが、野村不動産が中央熱源以外の経路（住宅の全館空調、自社本社）で本体名義の成果を示した。
+- 回転型で環境開示が無いことは東武不動産内で再現した。しかしその原因を保有期間に求める原仮説は、反例により一般化できない。分岐の候補は売主グループの算定境界である。観察はこの候補と整合するが、競合説明と識別できない（inconclusive、V-TOBU_REAL_ESTATE-ER-001、V-TOBU_REAL_ESTATE-EF-001）。
 - 親会社グループの排出変化は、係数・調達属性・集計版で大きく動く。建物設備の運用効率の寄与は識別できない（V-TOBU_REAL_ESTATE-ER-007）。
 
 ### 限界と未確認事項
-未確認として残る事項：許可業種、特定建築物の有無と法定管理の担い手、PM受託物件の修繕の請負主体、管理物件のエネルギー・室内環境データ、物件の価格と性能の関係、建物簿価増加の理由、地域熱供給との契約関係。
+未確認として残る事項：許可業種、特定建築物の有無と法定管理の担い手、PM受託物件の修繕の請負主体、管理物件のエネルギー・室内環境データ、物件の価格と性能の関係、建物簿価増加の理由、地域熱供給との契約関係、賃借土地・賃借建物の用途と賃借契約上の設備費負担区分、スカイツリー地区熱供給の事業許可・供給開始年月と東武鉄道との資本関係。
 
 結論は「設備性能が事業価値に結び付いていない」ことの証明ではない。「公開資料で結び付きを示す指標が見えない構造」の記述である。
 
@@ -433,123 +449,24 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 - 親会社開示（有報第205・206期、統合報告書2026、環境データ頁）：S-TOBU_REAL_ESTATE-E2-002、S-TOBU_REAL_ESTATE-E2-003、S-TOBU_REAL_ESTATE-E-018、S-TOBU_REAL_ESTATE-E-019。
 - 行政・学術・業界：S-TOBU_REAL_ESTATE-E2-001、S-TOBU_REAL_ESTATE-E2-006〜S-TOBU_REAL_ESTATE-E2-009、S-TOBU_REAL_ESTATE-ER-003、S-TOBU_REAL_ESTATE-E-022、S-RED-E-009。
 - 未取得・メタデータのみ（内容を事実として用いない）：S-RED-E-012、S-RED-E-013、S-TOBU_REAL_ESTATE-E2-014、S-TOBU_REAL_ESTATE-E-021、S-TOBU_REAL_ESTATE-E-023。
-- 本タスクの追加記録：資料S-TOBU_REAL_ESTATE-ER-001〜004、査読R-TOBU_REAL_ESTATE-ER-001〜006、主張C-TOBU_REAL_ESTATE-ER-001〜010、数値M-TOBU_REAL_ESTATE-ER-001〜025、改訂仮説H-TOBU_REAL_ESTATE-ER-01、検証V-TOBU_REAL_ESTATE-ER-001〜007。
+- W5の追加記録：資料S-TOBU_REAL_ESTATE-ER-001〜004、査読R-TOBU_REAL_ESTATE-ER-001〜006、主張C-TOBU_REAL_ESTATE-ER-001〜010、数値M-TOBU_REAL_ESTATE-ER-001〜025、改訂仮説H-TOBU_REAL_ESTATE-ER-01、検証V-TOBU_REAL_ESTATE-ER-001〜007。
+- W7修正の追加記録：査読R-TOBU_REAL_ESTATE-EF-001・R-TOBU_REAL_ESTATE-EF-002（既存資料S-TOBU_REAL_ESTATE-E2-002・S-TOBU_REAL_ESTATE-E2-006の再取得・再読。新規資料なし）、主張C-TOBU_REAL_ESTATE-EF-001〜C-TOBU_REAL_ESTATE-EF-003、数値M-TOBU_REAL_ESTATE-EF-001・M-TOBU_REAL_ESTATE-EF-002、検証V-TOBU_REAL_ESTATE-EF-001。参照した独立検証：V-VAL-E-011（W6V）。
+- 記録の訂正：横断分解C-XE-011（東武のScope2寄与72%）は、shared/record_corrections.mdでC-TOBU_REAL_ESTATE-ER-006（保証付き系列で98.8%）により訂正済みである。本報告はC-TOBU_REAL_ESTATE-ER-006を用いる。
 
 ### 主な限界
 1. **個社の環境データが無い**：東武不動産の個社環境・エネルギーデータは公開資料に無い。数値の大半は親会社連結値で、代用していない。
 2. **否定的証拠の性質**：設備仕様・性能の多くは「不記載」の観察である。不記載は不採用の証明ではない。
 3. **取得制限**：J-STAGE所属検索の表記ゆれ、国交省・東京都データベースの取得制限、有報と保証付き開示の集計版の差がある。
 4. **データの欠落**：PM受託・マスターリース物件の設備契約、物件別の価格・NOIのデータが無い。
-5. **データ待ちの仮説**：H-RED-E-08、H-RED-E-10、H-TOBU_REAL_ESTATE-ER-01は未検証である。
+5. **データ待ちの仮説**：H-RED-E-08、H-RED-E-10は未検証である。H-RED-E-07は判定不能（V-TOBU_REAL_ESTATE-EF-001）、H-TOBU_REAL_ESTATE-ER-01はmixed（V-VAL-E-011）で、いずれも追加データを要する。
+6. **モデル変数の根拠**：τ_e（15〜35年）は仮定値で、R_bのうちグループ別法人による設備管理は推論である（C-TOBU_REAL_ESTATE-E-041）。
 
-独立監査：W7で別担当が実施（結果は追記）
-
-<!-- AUTO-SOURCES-START -->
-
-### 出典表（自動生成：本文の引用IDから正本台帳で解決）
-
-本文引用ID 187 件、解決された資料 49 件（同一原典は duplicate_of を表示）。
-
-| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
-|---|---|---|---|---|---|---|
-| S-TOBU_REAL_ESTATE-E-001 | 会社概要｜東武不動産（2026年6月22日現在） | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/company/profile.php | full | S-TOBU_REAL_ESTATE-G-001 |
-| S-TOBU_REAL_ESTATE-E2-001 | 法人番号公表サイト 東武不動産株式会社の情報（法人番号5010601038334） | 国税庁 | 2026-12-07 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010601038334 | full | S-TOBU_REAL_ESTATE-G2-007 |
-| S-TOBU_REAL_ESTATE-E2-007 | gBizINFO 東武不動産株式会社（基本情報・事業所・特許・届出認定） | 経済産業省 gBizINFO | 2026-04-26 | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5010601038334 | full | S-TOBU_REAL_ESTATE-G2-016 |
-| S-TOBU_REAL_ESTATE-E-003 | 会社情報（ごあいさつ）｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/company/ | full | S-TOBU_REAL_ESTATE-G-011 |
-| S-TOBU_REAL_ESTATE-E2-004 | 会社概要｜東武不動産（2026年6月22日現在） | 東武不動産株式会社 | 2026-06-22 | https://www.tobu-re.co.jp/company/profile.php | full | S-TOBU_REAL_ESTATE-G-001 |
-| S-TOBU_REAL_ESTATE-E2-002 | 東武鉄道 有価証券報告書 第206期（2025/04/01-2026/03/31） | 東武鉄道株式会社（EDINET提出書類 E04094の自社掲載PDF） | 2026-06-22 | https://www.tobu.co.jp/pdf/ir/fr/report20260622.pdf | full |  |
-| S-CORE-020 | Yahoo Finance chart API 月次株価 9001.T (Tobu Railway Co., Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/9001.T?range=max&interval=1mo&events=div,split | full |  |
-| S-TOBU_REAL_ESTATE-E-020 | 第91回国会 参議院農林水産委員会 第11号 1980-05-13 下田京子君発言 | 国立国会図書館 国会会議録検索システム | 1980-05-13 | https://kokkai.ndl.go.jp/api/speech?any=%E6%9D%B1%E6%AD%A6%E4%B8%8D%E5%8B%95%E7%94%A3&maximumRecords=5&recordPacking=json | partial | S-TOBU_REAL_ESTATE-G-018 |
-| S-TOBU_REAL_ESTATE-E-018 | 東武グループ 統合報告書2026（全48頁） | 東武鉄道株式会社 | 2026 | https://www.tobu.co.jp/pdf/ir/integrated_report/2026/for_viewing.pdf?2026 | partial |  |
-| S-TOBU_REAL_ESTATE-E-021 | 東武エネルギーマネジメント公式サイト（メンテナンス表示） | 株式会社東武エネルギーマネジメント |  | https://www.tobu-em.co.jp/ | metadata_only |  |
-| S-TOBU_REAL_ESTATE-E-019 | 環境データ｜東武鉄道公式サイト | 東武鉄道株式会社 |  | https://www.tobu.co.jp/corporation/kankyo/data/ | full |  |
-| S-TOBU_REAL_ESTATE-E-004 | 東武不動産 トップページ（事業案内・ニュース） | 東武不動産株式会社 | 2026-12-02 | https://www.tobu-re.co.jp/ | full |  |
-| S-TOBU_REAL_ESTATE-ER-001 | 東武不動産、豊島区に新築賃貸マンション「ヴィスタコート東長崎（仮称）」を9月7日に着工（ニュースリリース） | 東武不動産株式会社 | 2026-09-09 | https://www.tobu-re.co.jp/news/2026/0909-000069.php | full |  |
-| S-TOBU_REAL_ESTATE-ER-002 | 東武不動産、豊島区に新築賃貸マンション「ヴィスタコート東長崎（仮称）」を9月7日に着工（PR TIMES掲載の自社リリース） | 東武不動産株式会社（PR TIMES配信） | 2026-09-09 | https://prtimes.jp/main/html/rd/p/000000026.000129759.html | full | S-TOBU_REAL_ESTATE-G2-012 |
-| S-TOBU_REAL_ESTATE-ER-003 | J-STAGE WebAPI 論文検索（service=3、著者所属 affil=東武エネルギーマネジメント／錦糸町熱供給／西池袋熱供給／東武ビルマネジメント／東武不動産、発行年2000以降） | 科学技術振興機構（JST）J-STAGE |  | https://api.jstage.jst.go.jp/searchapi/do?service=3&affil=%E6%9D%B1%E6%AD%A6%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88&pubyearfrom=2000&count=100 | full |  |
-| S-TOBU_REAL_ESTATE-ER-004 | ニュースリリース・お知らせ一覧｜東武不動産 | 東武不動産株式会社 | 2026-12-02 | https://www.tobu-re.co.jp/news/ | full |  |
-| S-TOBU_REAL_ESTATE-E-002 | チャレンジヒストリー｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/company/history.php | full | S-TOBU_REAL_ESTATE-G-002 |
-| S-TOBU_REAL_ESTATE-E-006 | デベロップメント事業｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/business/development/ | full |  |
-| S-TOBU_REAL_ESTATE-E-009 | リイカス事業｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/business/reikas/ | full |  |
-| S-TOBU_REAL_ESTATE-E-010 | ヴィラリエ（PCF平屋建売住宅）公式ページ | 東武不動産株式会社 | 2026-11-04 | https://reikas.tobu-re.co.jp/pcf/ | partial |  |
-| S-TOBU_REAL_ESTATE-E2-005 | ヴィラリエ｜PCFという新発想の平屋建売住宅（リイカス） | 東武不動産株式会社 | 2026-11-04 | https://reikas.tobu-re.co.jp/pcf/ | full | S-TOBU_REAL_ESTATE-E-010 |
-| S-TOBU_REAL_ESTATE-E-007 | 街づくり事業｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/business/town_development/ | full |  |
-| S-TOBU_REAL_ESTATE-E-016 | 住所・アクセス一覧（組織）｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/company/access/ | full |  |
-| S-TOBU_REAL_ESTATE-E-005 | プロパティマネジメント事業｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/business/pm/ | full |  |
-| S-RED-E-009 | 「ヴィスタコート幡ヶ谷」 東武不動産（クラフトバンク総研 竣工実績記事） | クラフトバンク株式会社（クラフトバンク総研） | 2026-08-16 | https://souken.craft-bank.com/achievement/tobu-re/ | full |  |
-| S-RED-E-008 | 「ヴィスタコート幡ヶ谷」2026年7月15日竣工。東武不動産が手掛ける新規開発事業の第二弾。（ニュースリリース） | 東武不動産株式会社 | 2026-08-05 | https://www.tobu-re.co.jp/news/2026/0805-000068.php | full |  |
-| S-RED-E-007 | 都心5区で初の挑戦。チームと他部門の連携で実現した賃貸マンション「ヴィスタコート幡ヶ谷」（東武不動産コラム） | 東武不動産株式会社 | 2026-08（2026年8月末時点の情報と記載） | https://www.tobu-re.co.jp/column/2609development/ | full |  |
-| S-TOBU_REAL_ESTATE-E2-006 | 東京スカイツリー地域熱供給施設（東京都 地球温暖化対策 優良事業所事例PDF） | 東京都環境局 | 2026-01 | https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Tokyoskytree_Chiikinetsukyokyushisetsu | full |  |
-| S-TOBU_REAL_ESTATE-E2-010 | 東武エネルギーマネジメント公式サイト（メンテナンス表示） | 株式会社東武エネルギーマネジメント | 2026-12-06 | https://www.tobu-em.co.jp/ | partial | S-TOBU_REAL_ESTATE-E-021 |
-| S-TOBU_REAL_ESTATE-E2-009 | 空気調和・衛生工学会 学会賞 技術賞 受賞一覧 | 空気調和・衛生工学会 | 2026-12-06 | https://www.shasej.org/award/gijutsu.html | full |  |
-| S-TOBU_REAL_ESTATE-E-011 | 数字で知る東武不動産（採用） | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/data/ | full | S-TOBU_REAL_ESTATE-G-005 |
-| S-TOBU_REAL_ESTATE-E2-011 | 数字で知る東武不動産（採用データ） | 東武不動産株式会社 | 2026-06-01 | https://www.tobu-re.co.jp/recruit/data/ | full | S-TOBU_REAL_ESTATE-G-005 |
-| S-TOBU_REAL_ESTATE-E-008 | パーキング事業｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/business/parking/ | full |  |
-| S-TOBU_REAL_ESTATE-E2-003 | 東武鉄道 有価証券報告書 第205期（2024/04/01-2025/03/31） | 東武鉄道株式会社（EDINET） | 2025-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VXA3.pdf | full |  |
-| S-TOBU_REAL_ESTATE-E2-012 | プロパティマネジメント事業｜東武不動産 | 東武不動産株式会社 | 2026-03-31 | https://www.tobu-re.co.jp/business/pm/ | full | S-TOBU_REAL_ESTATE-E-005 |
-| S-TOBU_REAL_ESTATE-E2-013 | デベロップメント事業｜東武不動産 | 東武不動産株式会社 | 2026 | https://www.tobu-re.co.jp/business/development/ | full | S-TOBU_REAL_ESTATE-E-006 |
-| S-TOBU_REAL_ESTATE-E2-014 | 東京都 地球温暖化対策報告書制度（事業所別2024年度実績）オープンデータカタログ | 東京都環境局 | 2026 | https://catalog.data.metro.tokyo.lg.jp/dataset/t000009d2000000068 | not_retrieved |  |
-| S-RED-E-013 | 東京都 地球温暖化対策報告書制度 公表データ検索（中小規模事業所） | 東京都環境局 |  | https://www8.kankyo.metro.tokyo.lg.jp/ondanka/ad135gcce/index.php | not_retrieved |  |
-| S-TOBU_REAL_ESTATE-E-017 | 東京都「官民連携アフォーダブル住宅供給促進ファンド」への出資について（ニュースリリース） | 東武不動産株式会社 | 2026-11-18 | https://www.tobu-re.co.jp/news/2026/1118-000074.php | partial |  |
-| S-RED-E-012 | 国土交通省 建設業者・宅建業者等企業情報検索システム（建設業者検索：東武不動産） | 国土交通省 |  | https://etsuran2.mlit.go.jp/TAKKEN/kensetuKensaku.do?outPutKbn=1 | not_retrieved |  |
-| S-TOBU_REAL_ESTATE-E-013 | 新卒採用 募集要項｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/new-graduates/description.php | full | S-TOBU_REAL_ESTATE-G-008 |
-| S-TOBU_REAL_ESTATE-E-014 | キャリア採用 募集要項｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/mid-career/description.php | full | S-TOBU_REAL_ESTATE-G-010 |
-| S-TOBU_REAL_ESTATE-E-015 | 社員の声（新卒・キャリア）一覧｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/new-graduates/voice/ | partial | S-TOBU_REAL_ESTATE-G-009 |
-| S-TOBU_REAL_ESTATE-E-012 | 人材育成（採用）｜東武不動産 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/nurturing.php | full | S-TOBU_REAL_ESTATE-G-006 |
-| S-TOBU_REAL_ESTATE-E2-008 | gBizINFO 法人活動情報（特許情報）東武不動産株式会社 | 経済産業省 gBizINFO（特許庁データ） | 2026-12-06 | https://info.gbiz.go.jp/hojin/patent?Category=1&hojinBango=5010601038334 | full |  |
-| S-TOBU_REAL_ESTATE-E-022 | CiNii Research 検索「東武不動産」（opensearch） | 国立情報学研究所 CiNii Research |  | https://cir.nii.ac.jp/opensearch/all?q=%E6%9D%B1%E6%AD%A6%E4%B8%8D%E5%8B%95%E7%94%A3&format=json | full |  |
-| S-MEC-E2-030 | 三菱地所 サステナビリティ E：環境データ（ESGデータ）HTML表の再読（FY2019〜FY2025 全表） | 三菱地所株式会社 | 2026 | https://mec.disclosure.site/j/sustainability/activities/esg-data/environment/ | full | S-MEC-E-006 |
-| S-KANEMATSU-E2-002 | 兼松 ESGデータ（環境・社会・ガバナンス） | 兼松株式会社 | 2026-08 | https://www.kanematsu.co.jp/sustainability/esg-data | partial |  |
-| S-TOBU_REAL_ESTATE-E-023 | gBizINFO 法人検索（東武不動産） | 経済産業省 gBizINFO |  | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=&hojinName=%E6%9D%B1%E6%AD%A6%E4%B8%8D%E5%8B%95%E7%94%A3 | not_retrieved |  |
-
-| 研究記録ID | 種別 | 状態・判定 | 要旨 |
-|---|---|---|---|
-| K-RED-E-003 | counterexamples | revalidated | 三菱地所レジデンスは販売・賃貸という運用便益が買い手・入居者に帰属する事業で、2025年以降の全物件にZEH-M Orientedを標準採用。「回転型では環境投資は価格反映範囲に限定」の機構に対する同クラスタ内の反例。 |
-| K-RED-E-007 | counterexamples | revalidated | 東武不動産は建設業許可（特定・一般）と一級建築士事務所登録を持ち、建物の建築・補修・改良工事の施工・請負を営業種目とする。反証条件「設備工事の自社実施の記載」の基盤に当たる（許可業種は未確認）。 |
-| K-XE-004 | counterexamples | revalidated | 森ビル所属の空調論文65件（蓄熱46件）。設計・運転を内製するデベロッパーでは本体に技術成果が現れ、「デベロッパー本体ではなく専門子会社」という一般化の境界条件（本体の役割）を示す。特許での再検定が必要。 |
-| V-RED-E-012 | validations | mixed | 予測1（高天井プランで暖房負荷対策が併記）：ガス温水式床暖房・Low-E複層ガラス・アルミ樹脂複合サッシの列挙で支持。予測2（数値性能は限定的）：断熱等級・UA値は表示なしで支持。反証条件（上位等級の確認、実測で温度分布問題なし）は不成立。… |
-| H-RED-E-07 | hypotheses | registered | 販売・回転型の不動産事業で売主が環境性能（ZEH・BELS等）に投資し開示するかは、保有期間（運用便益の帰属）だけでは決まらず、売主グループが販売物件の使用段階排出（Scope3カテゴリー11等）を数値目標の対象として算定しているかで分岐す… |
-| V-RED-E-016 | validations | mixed | 東武グループでも熱供給（東武エネルギーマネジメント：スカイツリー地区、延床182,563m2、蓄熱槽約7,000m3）は親会社100%子会社が所有・運営し、グループ施設が需要家となる内部化が見られる。ただし東武不動産と熱供給会社の関係を示す… |
-| X-RED-E-007 | transfers | partially_supported | 東武グループ水準では熱供給の内部化（東武エネルギーマネジメント）が成立するが、東武不動産という法人との接続は未確認で、法人単位には適用できない。 |
-| V-RED-E-013 | validations | supports | 三菱地所設計についても、親会社有報の気候変動指標はグループ全体値のみで当社単独のScope1〜3は無い一方、人的資本指標（女性管理職10.7%等）は当社名で親会社有報に個社開示されている。環境は連結吸収・人的資本は個社開示という非対称は東武… |
-| X-RED-E-003 | transfers | supported | 環境データは親会社連結に吸収、人的資本指標は親会社有報に個社記載という非対称が両社で同型。適用条件：非上場100%子会社で親会社が有報提出会社。 |
-| V-RED-E-017 | validations | mixed | 三菱地所本体は設備・技術を冠した部署が組織図に無く空調特許も0件だが、ビル営業部WPS室で電気・機械設備のテナント入居工事の設計監理・CMを担う技術者を経験者採用しており、設備の発注者側技術判断（B工事の設計監理、見積査定、A工事との調整）… |
-| X-RED-E-006 | transfers | partially_supported | 設計・技術開発の非内製は同型だが、三菱地所本体はテナント工事の設備設計監理を担う技術者を内製しており、発注者側技術判断の内製度が異なる。 |
-| V-TOBU_REAL_ESTATE-ER-002 | validations | mixed | 第三弾も設計・施工は生和コーポレーション（外部の設計施工一括）で、第二弾（外部設計事務所＋外部建設会社）に続き本体の建築士事務所・建設業許可は案件の設計・施工者として現れない（C-TOBU_REAL_ESTATE-ER-001）。… |
-| H-RED-E-08 | hypotheses | registered | PCF平屋（天井高最大約4.7m）の公開情報は、高天井の温度成層・暖房負荷への対策を設備名（ガス温水式床暖房、Low-E複層ガラス、樹脂複合サッシ）で示すにとどまり、断熱等性能等級・UA値・一次エネルギー等級などの数値は、法令・制度上の表示… |
-| H-TOBU_REAL_ESTATE-E-01 | hypotheses | candidate | 東武不動産単体では設備・環境の技術判断と実務が内製されておらず、実作業は東武グループ他社（東武ビルマネジメント・東武建設等）または外部施工会社・管理会社に分散し、技術需要と社員の担当可能性は一致しない。 |
-| H-RED-E-06 | hypotheses | registered | 東武不動産は建設業許可（特定・一般）と一級建築士事務所登録を持つが、自社開発物件の設計・監理・施工および設備の技術判断は外部の設計事務所・施工会社・グループ管理会社に委ね、設備の技術判断は社内で内製されない（許認可上の能力と実際の業務分担が… |
-| V-RED-E-009 | validations | mixed | 外部委託は支持：ヴィスタコート幡ヶ谷は外部設計事務所が設計・監理、外部建設会社が施工。PCFも施工会社（イトーピアホーム）が施工・アフター窓口。一方、自社は建設業許可（特定・一般）・一級建築士事務所登録を持ち「建物の建築、補修…工事の施工な… |
-| V-TOBU_REAL_ESTATE-ER-004 | validations | supports | 予測1は支持：第三弾東長崎の設計・施工は生和コーポレーション（外部、設計施工一括）。予測2（PCF等の施工・アフター窓口は施工会社）は既存資料以上の新データなし。予測3（許可業種）は国交省検索が自動照会を拒否し未判定。反証条件（自社事務所名… |
-| H-TOBU_REAL_ESTATE-E-02 | hypotheses | candidate | 短期投資回転型（取得→改装/開発→外部投資家へ売却）では運用段階のエネルギー便益・設備更新負担が買い手に帰属するため、環境性能への投資と開示は売却価格・流動性に反映される範囲に限定される。 |
-| V-RED-E-010 | validations | mixed | 東武不動産内では支持：ヴィスタコート幡ヶ谷は売却を前提にPMがリーシングし、自社コラム・リリースは天井高・食洗機・内廊下等を訴求するが省エネ・ZEH・BELS・断熱・空調・換気の語は無い。しかし同クラスタの三菱地所レジデンスは販売・賃貸とい… |
-| V-RED-E-014 | validations | contradicts | 三菱地所レジデンスは2025年以降の全分譲販売・賃貸募集物件でZEH-M Oriented（またはZEH Oriented）を標準とし、入居後CO2の見える化を施策に掲げる。三菱地所のScope3カテゴリー11は売却床面積×前年度m2当たり… |
-| V-TOBU_REAL_ESTATE-ER-001 | validations | mixed | 東武不動産内の観察（回転型物件の資料に環境性能が現れない）は第三弾東長崎でも再現（C-TOBU_REAL_ESTATE-ER-002）。しかし反例K-RED-E-003は同じく運用便益が買い手・入居者に帰属する事業で環境仕様が標準化されうる… |
-| V-TOBU_REAL_ESTATE-ER-005 | validations | supports | 条件は継続：統合報告書2026のGHGはScope1+2のみが対象、目標はCO2 30%削減（2022年度比）でScope3カテゴリーの語は無い（C-TOBU_REAL_ESTATE-ER-009）。結果も予測どおり：第三弾リリースにZEH… |
-| H-TOBU_REAL_ESTATE-E-03 | hypotheses | candidate | 東武グループの脱炭素目標・GHG実績は親会社連結で管理され、東武不動産個社には目標・実績が公開されないため、東武不動産の設備・エネルギー実態は公開資料から親会社値で代用できない。 |
-| V-RED-E-011 | validations | supports | 親会社環境データはScope1・2の連結値とScope3合計のみで個社値・カテゴリー内訳は無い。新規開発物件の自社資料にも環境データは無い。東京都の地球温暖化対策報告書（中小規模事業所）公表データ検索はJavaScript描画で取得できず（… |
-| H-TOBU_REAL_ESTATE-E-04 | hypotheses | candidate | PCF平屋（天井高最大4.7m・勾配天井・天窓）は気積と日射取得が大きく温度成層と冷暖房負荷のリスクを持つため、価値成立には断熱・気密・換気・空調計画が前提となるが、現時点の公開情報にその性能指標は開示されていない。 |
-| H-RED-E-09 | hypotheses | registered | 不動産・設計クラスタでは、設備・熱の技術成果（空調特許・設備技術論文・DHC運転データ）は資本を保有するデベロッパー本体ではなく、設計子会社・熱供給子会社など専門子会社の名義に現れ、本体の技術職務は発注・調整・テナント工事・資産技術支援に寄… |
-| H-TOBU_REAL_ESTATE-ER-01 | hypotheses | registered | 不動産クラスタで設備・熱の技術成果（空調論文・特許・熱源運転データ）が法人本体の名義に現れるかは、その本体が中央熱源・地域冷暖房等の設計または運転の技術判断を担うかで決まる。資本保有・発注・PM型の本体（東武不動産、三菱地所本体）では成果は… |
-| V-XE-021 | validations | mixed | 三井不動産11・東急不動産5・住友不動産0と本体は少なく、三菱地所本体も三菱地所設計を除くと最大5件で予測と整合。ただし森ビルは本体所属の空調論文65件（蓄熱46件）で、自社に設計・運転機能を持つデベロッパーでは本体に技術成果が現れる。反証… |
-| V-TOBU_REAL_ESTATE-ER-003 | validations | mixed | 予測2は支持：東武エネルギーマネジメント14件・錦糸町熱供給2件、東武不動産・東武ビルマネジメント・西池袋熱供給0件（C-TOBU_REAL_ESTATE-ER-004）。ただしK-XE-004（森ビル本体65件）により「デベロッパー本体で… |
-| H-RED-E-10 | hypotheses | registered | 親会社グループが電力の再エネ調達を開始すると、グループScope2はエネルギー消費量の変化と無関係に急減し、運用排出の残余はScope1（熱供給・ガス燃焼）へ移る。東武グループでは2026年4月の東武線使用電力の再エネ置換と東武のでんきのC… |
-| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果… |
-| V-TOBU_REAL_ESTATE-ER-006 | validations | supports | 予測1は東武グループで支持：資本保有・発注型の東武不動産0件、東武鉄道の空調0件（RUN-XE-02）に対し、熱供給子会社（運転者）計16件。予測3も支持：東武不動産は2020年以降開発を新設し第三弾まで進めたが、設計・施工は外部で本体所属… |
-| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率… |
-| V-TOBU_REAL_ESTATE-ER-007 | validations | mixed | 年5%超の変化は3回（FY22→23 −6.9%、FY23→24 ＋7.2%、FY24→25 −7.7%）。前2回は電気使用量がほぼ不変（＋3.6%・−0.6%）でマーケット基準とロケーション基準が逆向きに動き、係数・調達属性の項が支配（支… |
-| X-RED-E-001 | transfers | partially_supported | 適用条件：設備・熱の専門子会社をグループ内に持つこと。差分：東武不動産は親会社ではなく子会社で、グループに設計子会社が無く、設計・施工は外部の事務所・建設会社にも分散。 |
-| X-XE-021 | transfers | partially_supported | 森ビルが例外候補（設計・運転の内製）。 |
-| X-RED-E-004 | transfers | not_applicable | 三菱地所は連結の開示主体であり、吸収される側ではない。 |
-| X-RED-E-005 | transfers | refuted | 三菱地所レジデンスは販売・賃貸の回転型でもZEH-M Orientedを標準化。差分：売主グループがScope3カテゴリー11（販売物件の使用段階）を目標対象として算定。改訂版H-RED-E-07で分岐変数として採用。 |
-| X-RED-E-008 | transfers | proposed | 事前登録（H-RED-E-10）：東武グループの2026年4月からの再エネ電力置換で、FY2026のScope2が電力使用量と無関係に30%以上減ると予測。判定は2027年公表の東武鉄道環境データで行う。親会社値であり東武不動産の個社値では… |
-
-### 記録訂正の注記（自動生成：shared/record_corrections.md）
-
-本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
-
-| 引用ID | 問題 | 訂正記録 |
-|---|---|---|
-| C-XE-011 | 東武グループのScope2寄与72%は有報の保証前集計値による。保証付き系列（環境データ頁）では98.8%で結論が変わる。Scope1も有報104千tと環境データ頁122,358tで不一致。V-XE-011 の結果文（東武72%、80%基準は三菱地所のみ）も同じ入力に依拠（保証付き系列では東武も80%基準を満たす） | C-TOBU_REAL_ESTATE-ER-006 |
-
-<!-- AUTO-SOURCES-END -->
+### 独立監査
+- 監査：AUDIT-equipment-B3-W7（作成者とは別担当、2026-12-06）。判定はneeds_fix（critical 0／major 1／minor 4）だった（audit/reviews/equipment_TOBU_REAL_ESTATE.md）。数値の証拠連鎖（環境データ頁・有報第206期・東京都事例PDF・J-STAGE）は、再取得ですべて一致した。
+- 修正：TOBU_REAL_ESTATE-equipment-W7FIXが5件すべてに対応した。
+  - 01：必須見出しの文字列を契約どおりに戻した。
+  - 02：賃借・運営資産の経路を追加した（C-TOBU_REAL_ESTATE-EF-001・002）。
+  - 03：熱供給施設の竣工年月と事業者・所有者・運営者を、一次資料に基づく記録に置き換えた（C-TOBU_REAL_ESTATE-EF-003）。
+  - 04：H-RED-E-07の判定をinconclusiveに再評価した（V-TOBU_REAL_ESTATE-EF-001）。
+  - 05：τ_eに仮定値、R_bに推論を明記した。
+  - 詳細はaudit/findings/equipment_TOBU_REAL_ESTATE_fixlog.mdにある。修正後の再検証は未実施である。
