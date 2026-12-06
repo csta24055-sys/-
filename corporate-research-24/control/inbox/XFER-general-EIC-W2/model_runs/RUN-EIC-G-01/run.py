@@ -61,3 +61,12 @@ t15, t24 = f(P[2015]['tepco_sales']), f(P[2024]['tepco_sales'])+f(P[2024]['tepco
 lines.append(f"東電向け売上（総額近似）FY2015 {t15:.0f} → FY2024 {t24:.0f} 百万円（{100*(t24/t15-1):+.1f}%）")
 open(os.path.join(D, 'output.txt'), 'w', encoding='utf-8').write('\n'.join(lines)+'\n')
 print('\n'.join(lines))
+
+# 競合仮説：営業利益率の変化は売上成長（操業度・需給）で説明されるか
+lines2 = ['--- 競合仮説：ΔOPM と 売上成長率（%）の順位相関（同年度）']
+for label, yrs in (('OOS FY2005-2014', oos), ('FY2016-2025 excl2021', post), ('FY2005-2025 excl2021', [y for y in range(2005, 2026) if y != 2021])):
+    x = [100*(f(P[t]['sales_cons'])/f(P[t-1]['sales_cons'])-1) for t in yrs]
+    y = [rep[t][1]-rep[t-1][1] for t in yrs]
+    lines2.append(f"{label}\tn={len(x)}\tspearman={spearman(x, y):.3f}")
+open(os.path.join(D, 'output.txt'), 'a', encoding='utf-8').write('\n'.join(lines2)+'\n')
+print('\n'.join(lines2))
