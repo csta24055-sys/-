@@ -71,6 +71,14 @@ def build(cid, layer):
     L += ['', f'## 反例（{len(ks)}）', '', '| ID | 仮説 | 発見先 | 影響企業 | 状態 | 還元先 | 内容 |', '|---|---|---|---|---|---|---|']
     for k in ks:
         L.append(f'| {k["id"]} | {k.get("hypothesis_id")} | {k.get("found_in")} | {",".join(k.get("affected_companies") or [])} | {k.get("status")} | {",".join(k.get("return_tasks") or [])} | {cell(k.get("description"), 300)} |')
+    corr_p = ROOT / 'control/record_corrections.json'
+    if corr_p.is_file():
+        mine = {r['id'] for r in claims} | {r['id'] for r in mets} | {s['id'] for s in ss}
+        corr = [c for c in json.loads(corr_p.read_text(encoding='utf-8')) if set(c['ids']) & mine]
+        if corr:
+            L += ['', f'## 記録訂正（{len(corr)}、shared/record_corrections.md）', '', '| 誤りのある記録 | 問題 | 訂正記録 |', '|---|---|---|']
+            for c in corr:
+                L.append(f'| {",".join(c["ids"])} | {cell(c["problem"], 300)} | {",".join(c["correct_ids"]) or "—"} |')
     out = ROOT / f'shared/packs/{cid}_{layer}.md'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text('\n'.join(L) + '\n', encoding='utf-8')
