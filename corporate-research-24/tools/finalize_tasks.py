@@ -12,7 +12,8 @@ left as they are and printed with the reason (check.py --mode final then reports
   not obtained (e.g. corporate_number) stay null: missing is not zero and is not filled in here.
 - XFER-<layer>-<cluster>: done iff already verified and the layer's integration report (25_ALL) is done.
 - AUDIT-<layer>-individual: done iff audit/reviews/<layer>_individual_audit.md exists and all 24 individual reports are done.
-- AUDIT-final: done iff audit/final_audit.md exists and states a verdict.
+- AUDIT-final: done iff its artifact (audit/reviews/final_audit.md) exists and states a verdict, and no coordinator-owned
+  critical/major is unresolved. A report named in the target of an unresolved coordinator-owned critical/major is not done.
 Usage: python3 tools/finalize_tasks.py [--apply]     (default: dry run)
 """
 from pathlib import Path
@@ -51,6 +52,9 @@ for r in reports:
     owners = {f'ALL-{layer}-W7', f'ALL-{layer}-W7FIX'} if cid == 'ALL' else {f'{cid}-{layer}-W5', f'{cid}-{layer}-W7FIX', f'{cid}-{layer}-W7FIX2', f'{cid}-{layer}-W7FIX3'}
     open_major = [i['id'] for i in issues if i['owner'] in owners and i['severity'].lower() in ('critical', 'major')
                   and i['status'] != 'resolved']
+    # coordinator-owned critical/major naming this report in its target also block it (AUD-FIN-ALL-05)
+    open_major += [i['id'] for i in issues if i['owner'] == 'coordinator' and i['severity'].lower() in ('critical', 'major')
+                   and i['status'] != 'resolved' and r['path'] in i['target']]
     rev_args.append(f'{r["report_id"]}={reviewer}')
     if open_major:
         blocked[r['report_id']] = 'unresolved critical/major: ' + ', '.join(open_major)

@@ -129,3 +129,15 @@
   - AUD-FIN-GEN-02（統合報告の低下局面の表で、欠測を「分母なし」と表示していた）と minor 5 件は、設備層の最終監査と AUDIT-final の結果を待つ。そのうえで修正と独立再検証を 1 回にまとめる（w7_fix_succ.js、tag F）。
   - 反例の status の語彙は処理の段階を表し、真偽は表さない。revalidated は「発見元以外が再検証した」ことを示すだけで、真の反例かどうかは独立 V の verdict と報告の状況欄で示す（AUD-FIN-GEN-05 の指摘への統括の判断）。
 - W7K3 の結果（2026-12-06T21:22Z）：K-SANKI-GR-002 は V-KRV3-G-001 で mixed と判定された。真の反例だが限定付きで、多重比較の補正後は有意でなく、関係は近年に偏る。高砂でも 1 年遅れは再現した。K-TAKENAKA-GR-001 は V-KRV3-G-002 で contradicts と判定され、発見者の mixed と食い違った。FY2014 は利益率 3.33% で配当 50 円であり、改訂版の下限の記述に合わない。両件とも独立の V 記録により revalidated に遷移した。発見元の報告への還元として、統括が指摘を起票した（AUD-FIN-GEN-K3-01 竹中 major、AUD-FIN-GEN-K3-02 三機 minor）。修正は W7FIX3 で行う。両 K は統合報告（総合）に直接の言及がない（grep で確認）。
+- 最終独立監査の結果（2026-12-06T21:29Z）：FINAL-general-W7 は needs_fix、FINAL-equipment-W7 は pass_with_minor、AUDIT-final は needs_fix だった。AUDIT-final の判定の根拠は、未解決の major 2 件（AUD-FIN-GEN-01・02）である。AUDIT-final は minor 6 件（AUD-FIN-ALL-01〜06）を追加した。
+  - 統括の事項 4 件は解決した：
+    - ALL-01：AUD-FIN-EQU-07 の evidence に訂正を付記し、修正担当に伝えた。
+    - ALL-02：両方の最終監査の記録に、反例の件数についての統括注記を付けた。
+    - ALL-05：finalize_tasks.py で、coordinator 所有の未解決 major が target に挙げる報告を止めるようにした。
+    - ALL-06：AUDIT-final の artifact を audit/reviews/final_audit.md に改めた。
+  - 修正の第 3 回（W7FIX3）は 1 回だけ行う。
+    - 対象：総合は ALL（major の GEN-02 と minor）、CHUBU、SANKI、TOYOTA_TSUSHO、TAKENAKA（W7K3 の還元）。設備は ALL、SOJITZ、TAKENAKA、MARUBENI、JPOWER、MISI、SHINRYO。
+    - run：wf_8b6154cb-1e4、wf_2d11b3dd-2f0。
+    - 修正後、層ごとに別担当が 1 回だけ再検証する（AUDIT-<layer>-RSF-W7）。
+  - 当初の §5i は「minor は開示する」としていた。今回の最終監査の minor の多くは、根拠の弱い断定や記録の欠落に当たり、CLAUDE.md の禁止事項に関わる。しかも局所的で安価に直せるため、major の修正と同じ回でまとめて直すことにした。
+  - 再検証で新しい指摘が出た場合は、修正の回を重ねない。開示して最終化する。
