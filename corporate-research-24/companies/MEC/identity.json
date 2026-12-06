@@ -5,7 +5,7 @@
   "status": "verified",
   "legal_name": "三菱地所株式会社",
   "legal_name_en": "Mitsubishi Estate Co., Ltd.",
-  "corporate_number": null,
+  "corporate_number": "2010001008774",
   "securities_code": "8802",
   "listed": true,
   "listing_markets": [
@@ -90,12 +90,19 @@
     "S-MEC-E-002",
     "S-MEC-E-003",
     "S-MEC-E-009",
-    "S-CORE-011"
+    "S-CORE-011",
+    "S-MEC-E2-002",
+    "S-MEC-E2-003"
   ],
   "verification": [
     {
       "task_id": "MEC-equipment-W1",
       "role": "independent_check",
+      "result": "agree"
+    },
+    {
+      "task_id": "MEC-equipment-W1B",
+      "role": "supplement",
       "result": "agree"
     },
     {
@@ -105,7 +112,9 @@
     }
   ],
   "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
-  "single_source_fields": [],
+  "single_source_fields": [
+    "corporate_number (MEC-equipment-W1B)"
+  ],
   "verification_compared_fields": [
     "legal_name",
     "securities_code",

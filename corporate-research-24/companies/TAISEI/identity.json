@@ -5,7 +5,7 @@
   "status": "verified",
   "legal_name": "大成建設株式会社",
   "legal_name_en": "TAISEI CORPORATION",
-  "corporate_number": null,
+  "corporate_number": "4011101011880",
   "securities_code": "1801",
   "listed": true,
   "listing_markets": [
@@ -105,7 +105,9 @@
     "S-TAISEI-G-005",
     "S-TAISEI-G-006",
     "S-TAISEI-E-001",
-    "S-TAISEI-E-017"
+    "S-TAISEI-E-017",
+    "S-TAISEI-G2-001",
+    "S-TAISEI-G2-004"
   ],
   "verification": [
     {
@@ -117,10 +119,17 @@
       "task_id": "TAISEI-general-W1",
       "role": "proposal",
       "result": "agree"
+    },
+    {
+      "task_id": "TAISEI-general-W1B",
+      "role": "supplement",
+      "result": "agree"
     }
   ],
   "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
-  "single_source_fields": [],
+  "single_source_fields": [
+    "corporate_number (TAISEI-general-W1B)"
+  ],
   "verification_compared_fields": [
     "legal_name",
     "listed"

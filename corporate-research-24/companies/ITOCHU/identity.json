@@ -5,7 +5,7 @@
   "status": "verified",
   "legal_name": "伊藤忠商事株式会社",
   "legal_name_en": "ITOCHU Corporation",
-  "corporate_number": null,
+  "corporate_number": "7120001077358",
   "securities_code": "8001",
   "listed": true,
   "listing_markets": [
@@ -109,7 +109,9 @@
     "S-ITOCHU-G-004",
     "S-ITOCHU-E-002",
     "S-ITOCHU-E-001",
-    "S-ITOCHU-E-011"
+    "S-ITOCHU-E-011",
+    "S-ITOCHU-G2-010",
+    "S-ITOCHU-G2-001"
   ],
   "verification": [
     {
@@ -121,10 +123,17 @@
       "task_id": "ITOCHU-general-W1",
       "role": "proposal",
       "result": "agree"
+    },
+    {
+      "task_id": "ITOCHU-general-W1B",
+      "role": "supplement",
+      "result": "agree"
     }
   ],
   "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
-  "single_source_fields": [],
+  "single_source_fields": [
+    "corporate_number (ITOCHU-general-W1B)"
+  ],
   "verification_compared_fields": [
     "legal_name",
     "securities_code",

@@ -5,7 +5,7 @@
   "status": "verified",
   "legal_name": "東武不動産株式会社",
   "legal_name_en": "TOBU REAL ESTATE CO., LTD.",
-  "corporate_number": null,
+  "corporate_number": "5010601038334",
   "securities_code": null,
   "listed": false,
   "listing_markets": [],
@@ -82,7 +82,12 @@
     "S-TOBU_REAL_ESTATE-E-003",
     "S-TOBU_REAL_ESTATE-E-018",
     "S-TOBU_REAL_ESTATE-E-020",
-    "S-TOBU_REAL_ESTATE-E-023"
+    "S-TOBU_REAL_ESTATE-E-023",
+    "S-TOBU_REAL_ESTATE-E2-001",
+    "S-TOBU_REAL_ESTATE-E2-004",
+    "S-TOBU_REAL_ESTATE-E2-002",
+    "S-TOBU_REAL_ESTATE-G2-007",
+    "S-TOBU_REAL_ESTATE-G2-001"
   ],
   "verification": [
     {
@@ -91,13 +96,25 @@
       "result": "agree"
     },
     {
+      "task_id": "TOBU_REAL_ESTATE-equipment-W1B",
+      "role": "supplement",
+      "result": "agree"
+    },
+    {
       "task_id": "TOBU_REAL_ESTATE-general-W1",
       "role": "proposal",
+      "result": "agree"
+    },
+    {
+      "task_id": "TOBU_REAL_ESTATE-general-W1B",
+      "role": "supplement",
       "result": "agree"
     }
   ],
   "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
-  "single_source_fields": [],
+  "single_source_fields": [
+    "corporate_number (TOBU_REAL_ESTATE-equipment-W1B)"
+  ],
   "verification_compared_fields": [
     "legal_name",
     "listed"

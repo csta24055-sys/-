@@ -5,7 +5,7 @@
   "status": "verified",
   "legal_name": "エクシオグループ株式会社",
   "legal_name_en": "EXEO Group, Inc.",
-  "corporate_number": null,
+  "corporate_number": "3011001031955",
   "securities_code": "1951",
   "listed": true,
   "listing_markets": [
@@ -108,7 +108,8 @@
     "S-EXEO-E-003",
     "S-EXEO-E-004",
     "S-EXEO-E-011",
-    "S-CORE-019"
+    "S-CORE-019",
+    "S-EXEO-G2-011"
   ],
   "verification": [
     {
@@ -120,10 +121,17 @@
       "task_id": "EXEO-general-W1",
       "role": "proposal",
       "result": "agree"
+    },
+    {
+      "task_id": "EXEO-general-W1B",
+      "role": "supplement",
+      "result": "agree"
     }
   ],
   "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
-  "single_source_fields": [],
+  "single_source_fields": [
+    "corporate_number (EXEO-general-W1B)"
+  ],
   "verification_compared_fields": [
     "legal_name",
     "securities_code",
