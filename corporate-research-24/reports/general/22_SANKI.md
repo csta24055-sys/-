@@ -266,11 +266,11 @@
 ### 独立監査の状況（統括が監査台帳から自動生成）
 
 - 独立監査：AUDIT-general-B6-W7／判定 **pass_with_minor**／記録 `audit/reviews/general_SANKI.md`
-- 指摘件数（重大度×状態）：minor open 4
-- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘 1 件
-- 未解決の指摘（4件）：AUD-GEN-SANKI-01（minor）、AUD-GEN-SANKI-02（minor）、AUD-GEN-SANKI-03（minor）、AUD-FIN-GEN-06（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
-- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-HVC-G-003（revalidated）、K-HVC-G-006（revalidated）、K-HVC-G-007（revalidated）、K-HVC-G-009（revalidated）、K-XG-002（revalidated）、K-XG-006（revalidated）、K-XG-010（revalidated）、K-KANEMATSU-GR-001（revalidated）、K-SHINRYO-GR-001（revalidated）、K-SANKI-GR-001（revalidated）、K-SANKI-GR-002（returned）、K-TAKASAGO-GR-001（revalidated）、K-TAKASAGO-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
-- 反例の独立再検証（発見元以外による）：K-SHINRYO-GR-001：V-ALL-G-011 mixed；K-SANKI-GR-001：V-ALL-G-010 mixed（訂正済→V-ALL-GF-005）・V-ALL-GF-005 mixed（訂正済→V-ALL-GF2-001）・V-ALL-GF2-001 mixed；K-TAKASAGO-GR-001：V-ALL-G-012 mixed；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
+- 指摘件数（重大度×状態）：minor open 5
+- 層の最終独立監査：FINAL-general-W7／層の判定 **needs_fix**／記録 `audit/reviews/final_general.md`／本報告への指摘 2 件
+- 未解決の指摘（5件）：AUD-GEN-SANKI-01（minor）、AUD-GEN-SANKI-02（minor）、AUD-GEN-SANKI-03（minor）、AUD-FIN-GEN-06（minor）、AUD-FIN-GEN-K3-02（minor）。minor のみの指摘は資源規則（control/plan.md §5f）により修正担当を起動していない場合がある。該当箇所は監査記録の指摘とあわせて読むこと。
+- 本報告に関わる反例（影響企業・還元先、状態は反例台帳による）：K-HVC-G-003（revalidated）、K-HVC-G-006（revalidated）、K-HVC-G-007（revalidated）、K-HVC-G-009（revalidated）、K-XG-002（revalidated）、K-XG-006（revalidated）、K-XG-010（revalidated）、K-KANEMATSU-GR-001（revalidated）、K-SHINRYO-GR-001（revalidated）、K-SANKI-GR-001（revalidated）、K-SANKI-GR-002（revalidated）、K-TAKASAGO-GR-001（revalidated）、K-TAKASAGO-GR-002（revalidated）。returned は独立再検証が未了であることを示す（control/plan.md §5g）。
+- 反例の独立再検証（発見元以外による）：K-SHINRYO-GR-001：V-ALL-G-011 mixed；K-SANKI-GR-001：V-ALL-G-010 mixed（訂正済→V-ALL-GF-005）・V-ALL-GF-005 mixed（訂正済→V-ALL-GF2-001）・V-ALL-GF2-001 mixed；K-SANKI-GR-002：V-KRV3-G-001 mixed（真の反例）；K-TAKASAGO-GR-001：V-ALL-G-012 mixed；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 
 <!-- AUDIT-STATUS-END -->
 
