@@ -235,12 +235,12 @@ Scope1+2は2019→2025年でほぼ横ばいだった。2030年の半減に向け
 | 仮説 | 内容（要旨） | 状態・検証 |
 |---|---|---|
 | H-TOYOTA_TSUSHO-E-01 | 設備価値は電力・製造設備側、建築設備系は子会社に局在 | 支持：V-TRG-E-007（宗谷）、V-TOYOTA_TSUSHO-ER-009（FY2015の歴史期間） |
-| H-TOYOTA_TSUSHO-E-02 | Scope3比約128倍、意思決定は取扱商品経由 | 反例K-TRG-E-008。V-TRG-E-008でH-TRG-E-07へ改訂。発元再検証V-TOYOTA_TSUSHO-ER-003で旧版の比依拠は棄却側、追加改訂なし |
-| H-TOYOTA_TSUSHO-E-03 | 宗谷DCの価値は電力中心、熱環境は稼働後まで未公表 | 宗谷について支持（V-TRG-E-009）。転用は反証（V-TRG-E-024、V-TRG-E-025、X-TRG-E-007、X-TRG-E-008）。反例K-TRG-E-004・K-TRG-E-005による発元再検証で反証（V-TOYOTA_TSUSHO-ER-001・002）、H-TOYOTA_TSUSHO-ER-01へ改訂 |
+| H-TOYOTA_TSUSHO-E-02 | Scope3比約128倍、意思決定は取扱商品経由 | 反例K-TRG-E-008。V-TRG-E-008でH-TRG-E-07へ改訂。発見元再検証V-TOYOTA_TSUSHO-ER-003で旧版の比依拠は棄却側、追加改訂なし |
+| H-TOYOTA_TSUSHO-E-03 | 宗谷DCの価値は電力中心、熱環境は稼働後まで未公表 | 宗谷について支持（V-TRG-E-009）。転用は反証（V-TRG-E-024、V-TRG-E-025、X-TRG-E-007、X-TRG-E-008）。反例K-TRG-E-004・K-TRG-E-005による発見元再検証で反証（V-TOYOTA_TSUSHO-ER-001・002）、H-TOYOTA_TSUSHO-ER-01へ改訂 |
 | H-TOYOTA_TSUSHO-E-04 | 設備系職務は子会社に集約、本体は非技術指標 | 未決（V-TRG-E-010）。転用先の伊藤忠で構造類似（V-TRG-E-030、X-TRG-E-014）。豊田通商での独立証拠は不足 |
 | H-TRG-E-07 | 比ではなく目標境界と低炭素品KPIで経路を判定 | V-TOYOTA_TSUSHO-ER-005：未決（2027年度の期限前、Scope3目標のカテゴリ境界は未確認） |
 | H-TRG-E-09 | 運転責任の所在＝性能指標の開示所在 | 支持（V-XE-018）。V-TOYOTA_TSUSHO-ER-008：混合（ラオスで技術保有者名義の性能記述） |
-| H-TRG-E-10 | Scope1+2の段差＝資産イベント＋定義変更（前2項が支配的） | 混合（V-XE-019）。反例K-XE-010による発元再検証V-TOYOTA_TSUSHO-ER-004で反証、豊田通商適用版H-TOYOTA_TSUSHO-ER-02へ改訂 |
+| H-TRG-E-10 | Scope1+2の段差＝資産イベント＋定義変更（前2項が支配的） | 混合（V-XE-019）。反例K-XE-010による発見元再検証V-TOYOTA_TSUSHO-ER-004で反証、豊田通商適用版H-TOYOTA_TSUSHO-ER-02へ改訂 |
 | H-TRG-E-11 | 建物設備排出は境界外（Cat11/13/14）に置かれる | 支持（V-XE-020）。豊田通商のCat13は21千t、Cat14は6千tと小さく（S-TOYOTA_TSUSHO-E-001 p.19）、小売網を持たない型 |
 | H-XE-01 | 設備知識は技術判断を担う法人の名義に現れる | V-TOYOTA_TSUSHO-ER-006：支持（弱、空調分野は0件で識別力なし） |
 | H-XE-03 | 運用炭素の会計回路（属性項を含む分解） | V-TOYOTA_TSUSHO-ER-007：未決（年度系列なし） |
