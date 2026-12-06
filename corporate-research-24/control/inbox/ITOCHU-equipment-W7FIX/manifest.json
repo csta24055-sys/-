@@ -1,0 +1,6 @@
+{"task_id":"ITOCHU-equipment-W7FIX","namespace":"ITOCHU-EF","extra_namespaces":[],"company_id":"ITOCHU","layer":"equipment","role":"report_fixer","model_requested":"opus/high","completes_tasks":[],"task_status_after_merge":"reviewed",
+ "outputs":[{"src":"files/report.md","dest":"reports/equipment/10_ITOCHU.md","replace":true},
+            {"src":"files/fixlog.md","dest":"audit/findings/equipment_ITOCHU_fixlog.md","replace":true},
+            {"src":"files/model.md","dest":"companies/ITOCHU/equipment/models/README.md","replace":true}],
+ "read_shared":true,"complete":true,
+ "blockers":["V-ITOCHU-ER-009（H-ITOCHU-E-04、supports）の判定見直しを統括へ申し送り：反証条件「本体直営」を退ける根拠が熱供給事業者一覧での名義の不在だけで、同じ資料のp.30・p.66（C-ITOCHU-EF-001）を扱っていない。inconclusiveが妥当と考える（AUD-EQU-ITOCHU-01(d)）","地域熱供給の運転主体・プラント所有者・事業者名義、青山エナジーサービスと伊藤忠の資本関係、北青山二丁目地区と神宮外苑地区の同一性は未確認のまま","研究開発欄の第91〜96期・第99期は未確認"]}
