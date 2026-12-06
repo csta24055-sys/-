@@ -38,4 +38,13 @@
 - `tools/append_audit_status.py`：
   - 監査記録の判定は、記録自身の「判定」見出し、または「判定：」「verdict:」で始まる行から読むことにした。従来は最初に現れた「判定」の語の後ろを読んでいたため、元の監査の判定を引いて誤ることがあった。
   - 反例の独立再検証の一覧からは、発見元の系統の V 記録を除いた。訂正済みの V 記録には印を付ける。
-- `control/workflows/`：W7 の実行スクリプトを保存した（w7_successor.js、w7_fix_succ.js、w7k2_revalidate.js、w7_final_audit.js、succ_pairs.py）。
+- `control/workflows/`：W7 の実行スクリプトを保存した（w7_successor.js、w7_fix_succ.js、w7k2_revalidate.js、w7k3_revalidate.js、w7_final_audit.js、succ_pairs.py）。
+- 最終監査を受けた変更（2026-12-06）：
+  - `tools/check.py`：revalidated/resolved の反例には、発見タスク以外で、統合の同一系統でもない V 記録が要る（AUD-FIN-GEN-01）。
+  - `tools/finalize_tasks.py`：
+    - 第 3 回の再検証（recheck3）を査読者として読む。
+    - coordinator 所有の未解決 critical/major の target に挙がる報告は、done にしない。AUDIT-final も同様（AUD-FIN-ALL-05）。
+    - AUDIT-final の artifact を audit/reviews/final_audit.md に改めた（AUD-FIN-ALL-06）。
+  - `tools/append_audit_status.py`・`tools/audit_summary.py`：最終監査（final_<layer>.md）と、その指摘への修正（fixlog3／recheck3）を表示する。状態行は修正の各回から一般的に組み立てる。
+  - `docs/02_hypotheses.md`：v1.3 追補として is_out_of_sample の定義を加えた（AUD-FIN-EQU-09）。
+- 最終状態：報告 50 本とタスク 767 件が done。`tools/check.py --mode final` は errors 0。未解決の minor 67 件は各報告に開示した。
