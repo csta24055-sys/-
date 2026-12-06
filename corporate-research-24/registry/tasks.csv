@@ -299,20 +299,20 @@ MEC-equipment-connections,MEC,equipment,connections,planned,MEC-ID,companies/MEC
 MEC-equipment-people_roles,MEC,equipment,people_roles,planned,MEC-ID,companies/MEC/equipment/areas/people_roles.md,
 MEC-equipment-report,MEC,equipment,report,planned,MEC-equipment-hvac_air;MEC-equipment-thermal;MEC-equipment-energy;MEC-equipment-wlc;MEC-equipment-connections;MEC-equipment-people_roles;MEC-equipment-model,reports/equipment/13_MEC.md,
 MJD-ID,MJD,identity,identity,planned,,companies/MJD/identity.json,
-MJD-general-history,MJD,general,history,planned,MJD-ID,companies/MJD/general/areas/history.md,
-MJD-general-market,MJD,general,market,planned,MJD-ID,companies/MJD/general/areas/market.md,
-MJD-general-finance,MJD,general,finance,planned,MJD-ID,companies/MJD/general/areas/finance.md,
-MJD-general-leaders,MJD,general,leaders,planned,MJD-ID,companies/MJD/general/areas/leaders.md,
-MJD-general-governance,MJD,general,governance,planned,MJD-ID,companies/MJD/general/areas/governance.md,
-MJD-general-business,MJD,general,business,planned,MJD-ID,companies/MJD/general/areas/business.md,
-MJD-general-young,MJD,general,young,planned,MJD-ID,companies/MJD/general/areas/young.md,
-MJD-general-mid,MJD,general,mid,planned,MJD-ID,companies/MJD/general/areas/mid.md,
-MJD-general-senior,MJD,general,senior,planned,MJD-ID,companies/MJD/general/areas/senior.md,
-MJD-general-employment,MJD,general,employment,planned,MJD-ID,companies/MJD/general/areas/employment.md,
-MJD-general-culture,MJD,general,culture,planned,MJD-ID,companies/MJD/general/areas/culture.md,
-MJD-general-external,MJD,general,external,planned,MJD-ID,companies/MJD/general/areas/external.md,
-MJD-general-technology,MJD,general,technology,planned,MJD-ID,companies/MJD/general/areas/technology.md,
-MJD-general-supplement,MJD,general,supplement,planned,MJD-ID,companies/MJD/general/areas/supplement.md,
+MJD-general-history,MJD,general,history,reviewed,MJD-ID,companies/MJD/general/areas/history.md,merged:MJD-general-W1
+MJD-general-market,MJD,general,market,reviewed,MJD-ID,companies/MJD/general/areas/market.md,merged:MJD-general-W1
+MJD-general-finance,MJD,general,finance,reviewed,MJD-ID,companies/MJD/general/areas/finance.md,merged:MJD-general-W1
+MJD-general-leaders,MJD,general,leaders,reviewed,MJD-ID,companies/MJD/general/areas/leaders.md,merged:MJD-general-W1
+MJD-general-governance,MJD,general,governance,reviewed,MJD-ID,companies/MJD/general/areas/governance.md,merged:MJD-general-W1
+MJD-general-business,MJD,general,business,reviewed,MJD-ID,companies/MJD/general/areas/business.md,merged:MJD-general-W1
+MJD-general-young,MJD,general,young,reviewed,MJD-ID,companies/MJD/general/areas/young.md,merged:MJD-general-W1
+MJD-general-mid,MJD,general,mid,reviewed,MJD-ID,companies/MJD/general/areas/mid.md,merged:MJD-general-W1
+MJD-general-senior,MJD,general,senior,reviewed,MJD-ID,companies/MJD/general/areas/senior.md,merged:MJD-general-W1
+MJD-general-employment,MJD,general,employment,reviewed,MJD-ID,companies/MJD/general/areas/employment.md,merged:MJD-general-W1
+MJD-general-culture,MJD,general,culture,reviewed,MJD-ID,companies/MJD/general/areas/culture.md,merged:MJD-general-W1
+MJD-general-external,MJD,general,external,reviewed,MJD-ID,companies/MJD/general/areas/external.md,merged:MJD-general-W1
+MJD-general-technology,MJD,general,technology,reviewed,MJD-ID,companies/MJD/general/areas/technology.md,merged:MJD-general-W1
+MJD-general-supplement,MJD,general,supplement,reviewed,MJD-ID,companies/MJD/general/areas/supplement.md,merged:MJD-general-W1
 MJD-general-report,MJD,general,report,planned,MJD-general-history;MJD-general-market;MJD-general-finance;MJD-general-leaders;MJD-general-governance;MJD-general-business;MJD-general-young;MJD-general-mid;MJD-general-senior;MJD-general-employment;MJD-general-culture;MJD-general-external;MJD-general-technology;MJD-general-supplement;MJD-general-model,reports/general/14_MJD.md,
 MJD-equipment-hvac_air,MJD,equipment,hvac_air,planned,MJD-ID,companies/MJD/equipment/areas/hvac_air.md,
 MJD-equipment-thermal,MJD,equipment,thermal,planned,MJD-ID,companies/MJD/equipment/areas/thermal.md,
@@ -581,7 +581,7 @@ TOBU_REAL_ESTATE-general-snapshot,TOBU_REAL_ESTATE,general,snapshot,planned,TOBU
 TOBU_REAL_ESTATE-general-hypotheses,TOBU_REAL_ESTATE,general,hypotheses,planned,TOBU_REAL_ESTATE-general-snapshot,companies/TOBU_REAL_ESTATE/general/hypotheses/README.md,pre-registered predictions and falsifiers
 MEC-general-snapshot,MEC,general,snapshot,reviewed,MEC-general-history;MEC-general-market;MEC-general-finance;MEC-general-leaders;MEC-general-governance;MEC-general-business;MEC-general-young;MEC-general-mid;MEC-general-senior;MEC-general-employment;MEC-general-culture;MEC-general-external;MEC-general-technology;MEC-general-supplement,companies/MEC/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:MEC-general-W1
 MEC-general-hypotheses,MEC,general,hypotheses,planned,MEC-general-snapshot,companies/MEC/general/hypotheses/README.md,pre-registered predictions and falsifiers
-MJD-general-snapshot,MJD,general,snapshot,planned,MJD-general-history;MJD-general-market;MJD-general-finance;MJD-general-leaders;MJD-general-governance;MJD-general-business;MJD-general-young;MJD-general-mid;MJD-general-senior;MJD-general-employment;MJD-general-culture;MJD-general-external;MJD-general-technology;MJD-general-supplement,companies/MJD/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+MJD-general-snapshot,MJD,general,snapshot,reviewed,MJD-general-history;MJD-general-market;MJD-general-finance;MJD-general-leaders;MJD-general-governance;MJD-general-business;MJD-general-young;MJD-general-mid;MJD-general-senior;MJD-general-employment;MJD-general-culture;MJD-general-external;MJD-general-technology;MJD-general-supplement,companies/MJD/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:MJD-general-W1
 MJD-general-hypotheses,MJD,general,hypotheses,planned,MJD-general-snapshot,companies/MJD/general/hypotheses/README.md,pre-registered predictions and falsifiers
 SHIMIZU-general-snapshot,SHIMIZU,general,snapshot,planned,SHIMIZU-general-history;SHIMIZU-general-market;SHIMIZU-general-finance;SHIMIZU-general-leaders;SHIMIZU-general-governance;SHIMIZU-general-business;SHIMIZU-general-young;SHIMIZU-general-mid;SHIMIZU-general-senior;SHIMIZU-general-employment;SHIMIZU-general-culture;SHIMIZU-general-external;SHIMIZU-general-technology;SHIMIZU-general-supplement,companies/SHIMIZU/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 SHIMIZU-general-hypotheses,SHIMIZU,general,hypotheses,planned,SHIMIZU-general-snapshot,companies/SHIMIZU/general/hypotheses/README.md,pre-registered predictions and falsifiers
