@@ -1,0 +1,39 @@
+{
+ "task_id": "JPOWER-general-W1",
+ "namespace": "JPOWER-G",
+ "extra_namespaces": [],
+ "company_id": "JPOWER",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "JPOWER-general-history",
+  "JPOWER-general-market",
+  "JPOWER-general-finance",
+  "JPOWER-general-leaders",
+  "JPOWER-general-governance",
+  "JPOWER-general-business",
+  "JPOWER-general-young",
+  "JPOWER-general-mid",
+  "JPOWER-general-senior",
+  "JPOWER-general-employment",
+  "JPOWER-general-culture",
+  "JPOWER-general-external",
+  "JPOWER-general-technology",
+  "JPOWER-general-supplement",
+  "JPOWER-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "統合報告書・会社公式サイト・採用サイト本体は未取得（採用情報は電気学会の2022年度紹介票のみ）",
+  "社史本文は未取得（CiNii書誌メタデータのみ）",
+  "独立報道・裁判（大間関連）・事故調査・行政処分は未調査",
+  "有報は部分査読（財務諸表注記・リスク全項・ガバナンス詳細は未精読）",
+  "法人番号は未確認（identity.jsonでnull）",
+  "採用・離職実績、初期配属、出向先、電源種別損益は未取得",
+  "作業事故：共有scratchpadの名前衝突により他タスク（TOYOTA_TSUSHO-general-W1）の生成スクリプトを誤って1回実行し、同タスクinboxへ書き込んだ可能性がある。統括は当該inboxの再生成・確認を要する"
+ ]
+}

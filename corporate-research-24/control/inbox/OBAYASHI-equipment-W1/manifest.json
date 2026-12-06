@@ -1,0 +1,33 @@
+{
+ "task_id": "OBAYASHI-equipment-W1",
+ "namespace": "OBAYASHI-E",
+ "extra_namespaces": [],
+ "company_id": "OBAYASHI",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "OBAYASHI-equipment-hvac_air",
+  "OBAYASHI-equipment-thermal",
+  "OBAYASHI-equipment-energy",
+  "OBAYASHI-equipment-wlc",
+  "OBAYASHI-equipment-connections",
+  "OBAYASHI-equipment-people_roles",
+  "OBAYASHI-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "電気集塵・クリーンルームの自社技術は有報・研究所報題名・ニュースで確認できず（特許・J-STAGEは未調査）",
+  "熱供給事業（地域冷暖房）は大林組の記載を検索で確認できず（日本熱供給事業協会資料は未取得）",
+  "研究所報は題名のみで論文本文は未読",
+  "FY2025環境データは第三者保証前の速報値",
+  "有報は第122期を約3割部分読了、他期は抜粋のみ",
+  "求人サイトは未開封で根拠不使用。採用事例は2名で代表性なし",
+  "CDP回答・特許・SHASE賞・日本建築学会資料は未調査",
+  "設備職の人数・資格制度・設備工事売上は未確認",
+  "証券コードは本有報本文から確認せずnull"
+ ]
+}

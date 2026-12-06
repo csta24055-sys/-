@@ -1,0 +1,88 @@
+{
+ "company_id": "JPOWER",
+ "role": "proposal",
+ "legal_name": "電源開発株式会社",
+ "legal_name_en": "Electric Power Development Co., Ltd.",
+ "corporate_number": null,
+ "securities_code": "9513",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場（2004-10上場、旧市場第一部）"
+ ],
+ "established": "1952-09（電源開発促進法に基づく政府出資の株式会社）",
+ "headquarters": "東京都中央区銀座六丁目15番1号",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行（信託口）",
+   "share": "12.34%",
+   "as_of": "2025-03-31"
+  },
+  {
+   "name": "日本カストディ銀行（信託口）",
+   "share": "5.59%",
+   "as_of": "2025-03-31"
+  },
+  {
+   "name": "日本生命保険相互会社",
+   "share": "5.00%",
+   "as_of": "2025-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "J-POWER民営化ファンド㈱",
+   "period": "2003-11〜2004-10",
+   "relation": "政府保有株を譲り受けた一時的な親会社（上場時に全株売却）"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1952-09〜2004-10",
+   "entity": "電源開発株式会社（政府出資・特殊会社）",
+   "relation": "self",
+   "scope_note": "上場前。株式は政府保有→民営化ファンド",
+   "source_ids": [
+    "S-JPOWER-G-001",
+    "S-JPOWER-G-003"
+   ]
+  },
+  {
+   "period": "2004-10〜",
+   "entity": "電源開発株式会社（上場）",
+   "relation": "self",
+   "scope_note": "連結（子会社109〜113社・関連会社93〜107社）と単体で数値が大きく異なる",
+   "source_ids": [
+    "S-JPOWER-G-001",
+    "S-JPOWER-G-002",
+    "S-JPOWER-G-006"
+   ]
+  },
+  {
+   "period": "2019-04〜",
+   "entity": "電源開発送変電ネットワーク㈱（J-POWER送変電）",
+   "relation": "subsidiary",
+   "scope_note": "2019-04に準備会社として設立、2020-04の法的分離後に送変電事業を担う（分割形式は未確認）。提出会社従業員がFY2019→FY2020で2,449→1,722人",
+   "source_ids": [
+    "S-JPOWER-G-001",
+    "S-JPOWER-G-005"
+   ]
+  },
+  {
+   "period": "2024-07〜",
+   "entity": "GENEX POWER PTY LTD（豪州）ほか",
+   "relation": "subsidiary",
+   "scope_note": "買収により海外事業セグメントに連結",
+   "source_ids": [
+    "S-JPOWER-G-001",
+    "S-JPOWER-G-002"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結と提出会社の従業員数・売上が大きく異なる（FY2024連結7,127人／単体1,899人）。FY2024にセグメント区分を電気事業から発電・送変電に変更。提出会社の従業員数は出向人員を含まない。",
+ "source_ids": [
+  "S-JPOWER-G-001",
+  "S-JPOWER-G-002",
+  "S-JPOWER-G-003",
+  "S-JPOWER-G-005"
+ ]
+}
