@@ -6,14 +6,16 @@ rows = list(csv.DictReader(open('input_shoho_lines.csv', encoding='utf-8')))
 year_issues = collections.defaultdict(set)
 for r in rows: year_issues[int(r['year'])].add(int(r['issue']))
 topics = {
- 'sickhouse_IAQ': r'シックハウス|ホルムアルデヒド|VOC|揮発性有機|化学物質|室内空気|空気質',
+ 'sickhouse_indoorIAQ': r'シックハウス|ホルムアルデヒド|室内空気|建築材料から発生|空気質',
+ 'soil_VOC': r'(VOC|揮発性有機).*(汚染|浄化)|(汚染|浄化).*(VOC|揮発性有機)',
  'power_saving_BCP': r'節電|ピーク|デマンド|電力需給|停電|自立|BCP|非常用',
  'infection_ventilation': r'感染|ウイルス|飛沫|エアロゾル|除菌|殺菌',
  'heat_stress': r'暑熱|熱中症|WBGT|心拍',
  'ZEB': r'ZEB|ゼロエネルギー|ゼロ・エネルギー|ネット・?ゼロ',
 }
 events = {  # event year (first binding/major trigger), used window +-3y
- 'sickhouse_IAQ': (2003, '建築基準法改正シックハウス対策(2003-07施行)'),
+ 'sickhouse_indoorIAQ': (2003, '建築基準法改正シックハウス対策(2003-07施行)'),
+ 'soil_VOC': (2003, '土壌汚染対策法施行(2003-02)'),
  'power_saving_BCP': (2011, '東日本大震災・電力需給逼迫(2011)'),
  'infection_ventilation': (2020, 'COVID-19(2020)'),
  'heat_stress': (2025, '改正労働安全衛生規則 熱中症対策義務化(2025-06)'),
