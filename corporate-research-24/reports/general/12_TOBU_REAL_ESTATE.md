@@ -232,3 +232,102 @@ W1B補充記録は、凍結スナップショット（snapshot_v1）との矛盾
 - 主な証拠：親会社有報（S-TOBU_REAL_ESTATE-G-012〜S-TOBU_REAL_ESTATE-G-016、S-TOBU_REAL_ESTATE-G2-001、S-TOBU_REAL_ESTATE-G2-002、S-RED-G-027〜S-RED-G-031）、決算公告（S-TOBU_REAL_ESTATE-G2-003、S-TOBU_REAL_ESTATE-G2-004、S-TOBU_REAL_ESTATE-G2-005、S-TOBU_REAL_ESTATE-G2-006）、自社発信（S-TOBU_REAL_ESTATE-G-001〜S-TOBU_REAL_ESTATE-G-011、S-TOBU_REAL_ESTATE-G2-011〜S-TOBU_REAL_ESTATE-G2-015、S-TOBU_REAL_ESTATE-GR-001）、統合報告書（S-TOBU_REAL_ESTATE-G-017）、公的情報（S-TOBU_REAL_ESTATE-G2-007、S-TOBU_REAL_ESTATE-G2-016、S-TOBU_REAL_ESTATE-G2-017）、親会社株価（S-CORE-020、RUN-CORE-MARKET-001）、モデル実行（RUN-RED-G-03）。本タスクで新たに登録した記録：S-TOBU_REAL_ESTATE-GR-001、R-TOBU_REAL_ESTATE-GR-001〜R-TOBU_REAL_ESTATE-GR-002、C-TOBU_REAL_ESTATE-GR-001〜C-TOBU_REAL_ESTATE-GR-009、M-TOBU_REAL_ESTATE-GR-001〜M-TOBU_REAL_ESTATE-GR-018、H-TOBU_REAL_ESTATE-GR-001〜H-TOBU_REAL_ESTATE-GR-002、V-TOBU_REAL_ESTATE-GR-001〜V-TOBU_REAL_ESTATE-GR-008、K-TOBU_REAL_ESTATE-GR-001〜K-TOBU_REAL_ESTATE-GR-002。
 - 主な限界：(1) 単体の売上・営業損益・配当は公告になく、7期分は官報の二次集約による。(2) 人員の値が三つの資料で一致しない。(3) 証拠が自社とグループの発信に偏り、報道・行政・司法の独立資料が少ない。(4) 2009〜2015年と歴代経営者は欠測である。(5) 2024年1月の墨田区2棟取得の報道（C-TOBU_REAL_ESTATE-G2-016）は見出しのみで未確認である。(6) 法人番号の指定日（2015年）は設立日の証拠ではない。(7) 親会社の数値は文脈であり、当社の代わりには使っていない。
 - 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 201 件、解決された資料 41 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-TOBU_REAL_ESTATE-G2-007 | 国税庁法人番号公表サイト 東武不動産株式会社の情報（法人番号5010601038334） | 国税庁 | 2026-12-06 | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010601038334 | full |  |
+| S-TOBU_REAL_ESTATE-G2-005 | 東武不動産株式会社の会社情報・決算公告（官報決算データベース） | catr.jp（官報決算公告の二次集約） |  | https://catr.jp/companies/34fad/25563 | full |  |
+| S-TOBU_REAL_ESTATE-G-001 | 東武不動産 会社概要（2026年6月22日現在） | 東武不動産株式会社 | 2026-06-22 | https://www.tobu-re.co.jp/company/profile.php | full |  |
+| S-TOBU_REAL_ESTATE-G-012 | 東武鉄道株式会社 第206期有価証券報告書（EDINET E04094） | 東武鉄道株式会社 | 2026-06-22 | https://www.tobu.co.jp/file.jsp?id=87556 | partial |  |
+| S-TOBU_REAL_ESTATE-G-015 | 東武鉄道株式会社 第198期有価証券報告書 | 東武鉄道株式会社 | 2018-06 | https://www.tobu.co.jp/file.jsp?id=87525 | partial |  |
+| S-TOBU_REAL_ESTATE-G-002 | 東武不動産 チャレンジヒストリー | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/company/history.php | full |  |
+| S-TOBU_REAL_ESTATE-G2-008 | 東武プロパティーズ「東武不動産」へ社名変更（週刊不動産経営） | 週刊不動産経営（ビル経営研究所系） | 2018-01-29 | https://www.biru-mall.com/attention/2018012901_07/ | full |  |
+| S-TOBU_REAL_ESTATE-G-016 | 東武鉄道株式会社 第197期有価証券報告書 | 東武鉄道株式会社 | 2017-06-23 | https://www.tobu.co.jp/file.jsp?id=87520 | partial |  |
+| S-TOBU_REAL_ESTATE-G2-001 | 東武鉄道 有価証券報告書 第206期（2025年4月1日〜2026年3月31日） | 東武鉄道株式会社（EDINET提出） | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y8FK.pdf | full |  |
+| S-TOBU_REAL_ESTATE-G2-002 | 東武鉄道 有価証券報告書 第196期（平成27年4月1日〜平成28年3月31日） | 東武鉄道株式会社（EDINET提出） | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZTH.pdf | full |  |
+| S-TOBU_REAL_ESTATE-G-011 | 東武不動産 コーポレートサイト 会社情報トップ | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/company/ | partial |  |
+| S-TOBU_REAL_ESTATE-G-017 | 東武グループ統合報告書2026 Section.2 価値創造戦略 | 東武鉄道株式会社 | 2026 | https://www.tobu.co.jp/pdf/ir/integrated_report/2026/section02.pdf | partial |  |
+| S-TOBU_REAL_ESTATE-G-005 | 東武不動産 数字で知る東武不動産（採用サイト） | 東武不動産株式会社 | 2026-06-01 | https://www.tobu-re.co.jp/recruit/data/ | full |  |
+| S-TOBU_REAL_ESTATE-G2-003 | 東武不動産株式会社 第16期決算公告（2024年3月31日現在）貸借対照表の要旨 | 経済産業省 Gビズインフォ（官報決算公告の転載） | 2024-06-30 | https://info.gbiz.go.jp/hojin/financialstatement?kessanJohoId=61c9533b-d771-4d71-b103-5847ac2a9d46 | full |  |
+| S-TOBU_REAL_ESTATE-G2-004 | 東武不動産株式会社 第14期決算公告（2022年3月31日現在）貸借対照表の要旨 | 経済産業省 Gビズインフォ（官報決算公告の転載） | 2022-06-30 | https://info.gbiz.go.jp/hojin/financialstatement?kessanJohoId=95317542-113a-4957-982e-e780715f5839 | full |  |
+| S-TOBU_REAL_ESTATE-GR-001 | PR TIMES 東武不動産株式会社 企業別プレスリリースRSS（companyrdf, company_id=129759） | PR TIMES（東武不動産株式会社の配信） | 2026-11-18 | https://prtimes.jp/companyrdf.php?company_id=129759 | partial |  |
+| S-TOBU_REAL_ESTATE-G2-011 | 「ヴィスタコート幡ヶ谷」2026年7月15日竣工（東武不動産プレスリリース・テレ東プラス掲載） | 東武不動産株式会社（掲載：テレビ東京） | 2026-08-05 | https://www.tv-tokyo.co.jp/plus/external-pr/entry/201621.html | full |  |
+| S-TOBU_REAL_ESTATE-G2-012 | 東武不動産、豊島区に新築賃貸マンション「ヴィスタコート東長崎（仮称）」着工（PR TIMES） | 東武不動産株式会社（PR TIMES） | 2026-09-09 | https://prtimes.jp/main/html/rd/p/000000026.000129759.html | full |  |
+| S-TOBU_REAL_ESTATE-G2-014 | 東武不動産 採用情報「数字で知る東武不動産」 | 東武不動産株式会社 | 2026-06-01 | https://www.tobu-re.co.jp/recruit/data/ | full | S-TOBU_REAL_ESTATE-G-005 |
+| S-TOBU_REAL_ESTATE-G2-016 | Gビズインフォ 東武不動産株式会社（基本情報・職場情報） | 経済産業省 Gビズインフォ（厚労省職場情報総合サイト等を転載） | 2026-04-26 | https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5010601038334 | full |  |
+| S-RED-G-028 | 東武鉄道株式会社 第200期有価証券報告書 | 東武鉄道株式会社（EDINET E04094提出書類の自社掲載） |  | https://www.tobu.co.jp/file.jsp?id=87534 | partial |  |
+| S-RED-G-031 | 東武鉄道株式会社 第204期有価証券報告書 | 東武鉄道株式会社（EDINET E04094提出書類の自社掲載） |  | https://www.tobu.co.jp/file.jsp?id=87550 | partial |  |
+| S-TOBU_REAL_ESTATE-G2-009 | 東武不動産、住宅宿泊（民泊）事業を15日から開始（日本経済新聞掲載プレスリリース） | 日本経済新聞（プレスリリース配信） | 2018-06-13 | https://www.nikkei.com/article/DGXLRSP482424_T10C18A6000000/ | partial |  |
+| S-TOBU_REAL_ESTATE-G2-013 | 東京都「官民連携アフォーダブル住宅供給促進ファンド」への出資について（PR TIMES転載） | 東武不動産株式会社（PR TIMES／Infoseek転載） | 2026-11-18 | https://news.infoseek.co.jp/article/prtimes_000000030_000129759/ | full |  |
+| S-TOBU_REAL_ESTATE-G-014 | 東武鉄道株式会社 第201期有価証券報告書 | 東武鉄道株式会社 |  | https://www.tobu.co.jp/file.jsp?id=87538 | partial |  |
+| S-RED-G-029 | 東武鉄道株式会社 第202期有価証券報告書 | 東武鉄道株式会社（EDINET E04094提出書類の自社掲載） |  | https://www.tobu.co.jp/file.jsp?id=87542 | partial |  |
+| S-TOBU_REAL_ESTATE-G2-017 | 国会会議録検索システム API 検索（東武不動産／東武プロパティーズ） | 国立国会図書館 | 2026-12-06 | https://kokkai.ndl.go.jp/api/speech?any=%E6%9D%B1%E6%AD%A6%E4%B8%8D%E5%8B%95%E7%94%A3&maximumRecords=10&recordPacking=json | partial |  |
+| S-TOBU_REAL_ESTATE-G2-006 | 東武不動産株式会社 第18期決算公告（2026年3月期） | catr.jp（官報決算公告の二次集約） | 2026-07-15 | https://catr.jp/companies/34fad/25563/settlements/3399e/475486 | full |  |
+| S-CORE-020 | Yahoo Finance chart API 月次株価 9001.T (Tobu Railway Co., Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/9001.T?range=max&interval=1mo&events=div,split | full |  |
+| S-TOBU_REAL_ESTATE-G-009 | 東武不動産 新卒 社員紹介一覧（採用サイト） | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/new-graduates/voice/ | partial |  |
+| S-TOBU_REAL_ESTATE-G-004 | 東武不動産 業務案内 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/business/ | full |  |
+| S-TOBU_REAL_ESTATE-G2-010 | 墨田区でマンション2棟を取得、東武不動産（日経不動産マーケット情報） | 日経BP 日経不動産マーケット情報 | 2024-01-12 | https://nfm.nikkeibp.co.jp/atcl/news/21/00001/04515/ | metadata_only |  |
+| S-TOBU_REAL_ESTATE-G-003 | 東武不動産 経営理念 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/company/philosophy.php | full |  |
+| S-TOBU_REAL_ESTATE-G-008 | 東武不動産 新卒採用 募集要項 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/new-graduates/description.php | full |  |
+| S-TOBU_REAL_ESTATE-G-010 | 東武不動産 キャリア採用 募集要項 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/mid-career/description.php | partial |  |
+| S-TOBU_REAL_ESTATE-G2-015 | 東武不動産 採用情報「会社を知る」「募集要項（キャリア採用）」 | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/profile.php | full |  |
+| S-TOBU_REAL_ESTATE-G-006 | 東武不動産 人材育成（採用サイト） | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/nurturing.php | full |  |
+| S-TOBU_REAL_ESTATE-G-007 | 東武不動産 福利厚生（採用サイト） | 東武不動産株式会社 |  | https://www.tobu-re.co.jp/recruit/benefits.php | full |  |
+| S-TOBU_REAL_ESTATE-G-013 | 東武鉄道株式会社 第205期有価証券報告書 | 東武鉄道株式会社 |  | https://www.tobu.co.jp/file.jsp?id=87553 | partial |  |
+| S-RED-G-030 | 東武鉄道株式会社 第203期有価証券報告書 | 東武鉄道株式会社（EDINET E04094提出書類の自社掲載） |  | https://www.tobu.co.jp/file.jsp?id=87546 | partial |  |
+| S-RED-G-027 | 東武鉄道株式会社 第199期有価証券報告書 | 東武鉄道株式会社（EDINET E04094提出書類の自社掲載） |  | https://www.tobu.co.jp/file.jsp?id=87530 | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| H-TOBU_REAL_ESTATE-GR-001 | hypotheses | registered | 東武鉄道の不動産事業セグメント指標が東武不動産の代理になるかは指標によって異なる。売上（約14%）、固定資産（設備表で約2%、単体総資産でも約6%）、利益の年次変動（増減方向の一致は8期中4期で直近4期はすべて逆、前年差相関−0.32、CV |
+| V-RED-G-010 | validations | inconclusive | セグメント従業員はFY2019以降319〜333人でほぼ横ばいで、2020〜2024年の事業追加（開発、リイカス、街づくり、オフィス、PCF）の1〜3年後に正社員が増えた形は見えない。臨時従業員はFY2022に216人と最も多く、拡張は非正 |
+| H-RED-G-011 | hypotheses | registered | 不動産企業集団の利益は、賃貸ストック（変動が小さい）と、回転・海外・住宅（変動が大きい）に分かれる。景気ショックの時は変動の大きい部分が利益を落とし、投資の削減もそこから始まる。東武グループでは、ストックを親会社本体の不動産セグメントが持ち |
+| H-TOBU_REAL_ESTATE-G-01 | hypotheses | candidate | 東武不動産の事業拡張は、親会社の沿線・スカイツリー周辺資産に由来する安定収益（管理・駐車場・賃貸）を基盤に、短期回転型の開発・買取再販・団地再生へ段階的に広がる『基盤CF→回転投資』構造である。 |
+| H-RED-G-006 | hypotheses | registered | 東武不動産の事業は地理的に二層に分かれる。親会社の沿線資産と結びつく層（押上・業平の宿泊と街づくり、沿線団地のリイカス・PCF）と、沿線に依存しない首都圏の回転型開発・オフィスの層である。後者は親会社からの用地供給ではなく同社自身の取得・売 |
+| V-RED-G-008 | validations | contradicts | 公表された回転型開発（猿江/住吉、幡ヶ谷、中野坂上、東長崎）と銀座のセットアップ・オフィスはすべて東武沿線外で、設備表の主な所在地も久喜市→中野区→墨田区と移った。沿線や押上に集中するのは宿泊・街づくり・団地再生（リイカス・PCF）に限られ |
+| V-TOBU_REAL_ESTATE-GR-001 | validations | contradicts | 反例は維持される。2026年に動いた開発2件（幡ヶ谷：渋谷区、東長崎：豊島区）も東武沿線外で、公表された開発4件（猿江、幡ヶ谷、中野坂上、東長崎）と銀座のオフィスは引き続きすべて沿線外である。沿線（墨田区）に結びつくのは宿泊（T-home彩 |
+| V-TOBU_REAL_ESTATE-GR-006 | validations | mixed | 予測1は途中経過で整合：2026年に動いた開発2件（幡ヶ谷・東長崎）はいずれも東武沿線外の23区。予測2は一部不成立：所有簿価の減少3回のうちFY2018（翌年回復）とFY2023（翌年回復）は成立したが、FY2021の減少（3,663→3 |
+| H-TOBU_REAL_ESTATE-G-02 | hypotheses | candidate | 親会社の不動産事業セグメント指標は東武不動産自体の収益・人員・投資の代理変数にならず、同社の売上は同セグメントの約14%程度で、分譲・大型賃貸は東武鉄道本体に属する境界構造にある。 |
+| H-RED-G-007 | hypotheses | registered | 親会社セグメントの指標が子会社の代わりになるかは指標によって異なる。人員は子会社がセグメントの過半を占め代理になりうる（東武不動産約69%、三菱地所設計約54%）が、売上（約14%、18%以上）と固定資産（約2%、約4%）では代理にならない |
+| V-RED-G-009 | validations | mixed | 売上（約14%）と投資（東武不動産の所有簿価の増加2,127百万円は、セグメント設備投資28,111百万円の約7.6%）では、親会社セグメントは代理にならず、仮説は支持された。一方、人員では東武不動産がセグメント従業員の約69%（226/3 |
+| V-TOBU_REAL_ESTATE-GR-002 | validations | mixed | 原仮説の『セグメント指標は代理にならない』は、利益の年次変動で強く支持された（増減方向の一致8期中4期、直近4期はすべて逆、前年差相関−0.32）。反例K-RED-G-006の人員約69%は自社公表226名に依存し、社保被保険者では約50% |
+| V-TOBU_REAL_ESTATE-GR-007 | validations | mixed | 予測3は点検できた2年（FY2024→FY2025）ではセグメント設備投資+98.2%と所有簿価+34.8%が同方向で、不一致の年は確認できなかった（セグメント設備投資の系列はFY2024・FY2025のみ）。予測1は東武不動産の社員数時系 |
+| H-TOBU_REAL_ESTATE-G-03 | hypotheses | candidate | 総合職一括採用・ジョブローテーション・社内アカデミー・資格取得支援による汎用人材の内製が、少人数（226名）で6事業を運営する容量の主な源泉であり、専門技術人材（一級建築士4名）の薄さが開発拡大の制約になる。 |
+| H-TOBU_REAL_ESTATE-G-04 | hypotheses | candidate | 『挑戦』を掲げる公式発信は新規事業の高頻度立上げ（2016〜2024）として行動に現れるが、公表は成功・継続案件に偏り、撤退・縮小は2026年の統合再編でのみ間接的に観察される『実験→選別→統合』の循環である。 |
+| H-RED-G-008 | hypotheses | rejected | （棄却記録）東武不動産の新規事業は『実験→選別→統合』の循環をとり、撤退・縮小は2026年の統合再編でのみ間接的に観察される、とするH-TOBU_REAL_ESTATE-G-04の主張。 |
+| V-RED-G-011 | validations | contradicts | 2016〜2026年の9つの取組みに撤退・閉鎖の記載はない。T-homeは2020年の再スタートを経て「100室を目指して」拡大中で、2026年2月に最大施設を開業した。2026年4月の開発事業部は、継続中のバリューアップと新規開発を統合し |
+| V-TOBU_REAL_ESTATE-GR-003 | validations | contradicts | 反例は維持される。2024年2月〜2026年11月の配信に撤退・閉鎖の告知はなく、宿泊は2024〜2026年に3施設を追加開業、開発は2案件が進み、東京都ファンド出資という新しい事業形態が加わった。『実験→選別（撤退）→統合』の選別段階は観 |
+| H-RED-G-009 | hypotheses | registered | 東武不動産の事業ポートフォリオは累積追加型で、新規事業は撤退せず、既存事業の延長（リイカス→PCF、バリューアップ＋新規開発→開発事業部）として組み替えられる。組織統合は縮小ではなく、成長分野への機能集約として起きる。 |
+| V-TOBU_REAL_ESTATE-GR-008 | validations | inconclusive | 途中経過は整合：2026年4月の統合以降、廃止の公表はなく、宿泊は2025年11月（T-home晴）と2026年2月（長屋型ホテル）に追加開業し、開発は幡ヶ谷竣工・東長崎着工が進んだ。2026年11月の東京都アフォーダブル住宅ファンド出資は |
+| H-RED-G-010 | hypotheses | registered | 不動産・設計クラスタの企業集団では、資本（土地・建物）は親会社本体に、労働（設計・管理・運営の人員）は子会社に置かれる。子会社は親のセグメント内で「人員シェア＞売上シェア＞固定資産シェア」となり、親会社本体は連結内でその逆順（固定資産＞売上 |
+| V-XG-004 | validations | mixed | 本体人員シェアは総合商社3〜8%、兼松10%、三菱地所11%、エクシオ21%、電力（分社後）26〜28%で「労働は子会社」と整合するが、総合建設42〜57%、三機79%、高砂34%、関電工75%では労働が本体に置かれる。人員シェアの順序は業 |
+| V-TOBU_REAL_ESTATE-GR-004 | validations | supports | 東武不動産では人員シェアが約44〜69%（定義別）、売上約14%、固定資産は設備表で約2%、単体総資産でも約6%（22,524/380,300百万円）で、どの定義でも人員＞売上＞資産の順序が保たれる。K-XG-008が示した施工業での不成立 |
+| V-RED-G-012 | validations | supports | 東武鉄道の不動産セグメント利益はCV0.070で、運輸0.491、レジャー1.375、流通1.907より小さく、FY2020も前年比−5.3%にとどまった（運輸・レジャー・流通は赤字）。賃貸ストック＝変動の小さい基盤という構造は東武グループ |
+| V-XG-020 | validations | contradicts | 送配電は資産保有型のストック事業だが、FY2021に需給調整市場の調整力費用が交付金を超えて△148億円の損失（前年度比736億円悪化）となり、ストック型＝低変動は費用側の制度外乱で崩れる。 |
+| V-TOBU_REAL_ESTATE-GR-005 | validations | contradicts | 子会社がフロー側として大きく変動する点は支持された（単体純利益CV0.29、FY2020は−42.5%、セグメントは−5.3%）。しかし予測2（ショックで東武不動産の所有簿価は減るか増加が止まる）は、FY2020に所有簿価+26.7%・総資 |
+| H-TOBU_REAL_ESTATE-GR-002 | hypotheses | registered | 東武グループの不動産利益は、親会社本体の賃貸ストック（セグメント利益CV約0.08、COVID年−5.3%）と、子会社東武不動産のフロー（単体純利益CV約0.29、COVID年−42.5%）に法人境界で分かれる。ただし需要ショック時に子会社 |
+| K-RED-G-005 | counterexamples | revalidated | 公表された回転型開発4件（猿江/住吉、幡ヶ谷、中野坂上、東長崎）と銀座のセットアップ・オフィスはすべて東武沿線外。設備表の主な所在地は久喜→中野→墨田と移った。基盤の駐車場等は連結外からの賃借地（30.5倍）で拡大しており、親会社資産に由来 |
+| K-RED-G-006 | counterexamples | revalidated | 人員では東武不動産が親会社不動産セグメントの約69%（226/329人）を占め、セグメント人員は東武不動産の人員の代理になりうる。三菱地所設計も設計監理・不動産サービスセグメントの約54%で、同じ形。 |
+| K-TOBU_REAL_ESTATE-GR-002 | counterexamples | revalidated | H-RED-G-007の『人員は子会社がセグメントの過半を占め代理になりうる（東武不動産約69%）』は自社公表226名に依存し、公的な人員値では約50%（163人）・約44%（144人）となる。人員シェアは定義（出向・嘱託・パート）に敏感で |
+| K-RED-G-007 | counterexamples | revalidated | 2016〜2026年の公開記録に撤退・縮小はなく、2026年の開発事業部は継続中の2事業の機能集約だった。「選別（撤退）」の段階は観察されず、元の反証条件に該当する。 |
+| K-XG-008 | counterexamples | revalidated | 施工を担う業種では本体人員が連結の34〜79%（総合建設42〜57%、三機79%、関電工75%）を占め、労働は本体に置かれる。「資本は親、労働は子」は企業集団一般の構造ではなく、不動産（資産保有）と商社（投資持株）型の集団に限られる。H-R |
+| K-XG-009 | counterexamples | revalidated | 規制料金で回収される「ストック型」の送配電セグメントでも、需給調整市場の調整力費用が想定を超えてFY2021に損失（△148億円）を出した。ストック型の資産であることは低変動の十分条件ではなく、費用側の制度変更が変動源になる。H-RED-G |
+| K-TOBU_REAL_ESTATE-GR-001 | counterexamples | revalidated | H-RED-G-011の東武部分の予測2（ショックで子会社の所有簿価は減るか増加が止まる）に対し、COVID年度FY2020に東武不動産は所有簿価を+26.7%、総資産を+9.4%増やしており、反証条件（ショック年度に前年比20%以上増やす |
+| X-RED-G-001 | transfers | partially_supported | 東武鉄道の不動産セグメントは変動が小さく（CV0.070）、COVID期も−5.3%で、賃貸ストック＝基盤は成立する。ただしストックは親会社本体が持ち、東武不動産は短期回転型（フロー）を担うため、東武不動産単体には「フロー側の子会社」として |
+| X-RED-G-003 | transfers | supported | 東武不動産は親会社の不動産セグメントで人員約69%・売上約14%・固定資産約2%で、資本は東武鉄道本体、労働は子会社という配置が当てはまる。違い：本体が鉄道会社で、不動産の資本は本体の一セグメント。東武不動産は分社ではなく、2009年設立の |
+| X-RED-G-005 | transfers | partially_supported | 三菱地所の設計監理・不動産サービスセグメントでも、三菱地所設計は人員の過半（約54%）を占めるが、売上（18%以上）と固定資産（約4%）では少数。売上・投資の非代用は当てはまり、人員の非代用は当てはまらない（東武と同じ形）。FY2019以前 |
+| X-RED-G-006 | transfers | partially_supported | 東武不動産では、街づくり・宿泊・団地再生は親会社の沿線資産・沿線価値向上と連動する。一方、回転型開発は沿線外の首都圏で自ら取得・売却しており、親会社の開発パイプラインに依存しない。親会社向け売上のような依存の量的指標は東武不動産には得られて |
+| X-RED-G-007 | transfers | proposed | 東武鉄道の有報は東武不動産について「資金援助：無」と記すが、CMSの有無と東武不動産の決算公告は未取得で、資金の親会社近接管理は検定できない。決算公告（官報・電子公告）の取得が次の作業。 |
+| X-RED-G-008 | transfers | not_applicable | 三菱地所設計は職能別採用・入社約5年の職能固定・専門職位をとる専門家集団（C-MJD-G-039/043/048）で、総合職一括採用・汎用人材で専門人材が薄いという前提が逆。人材形成の対照例として扱う（H-MJD-G-04）。 |
+| X-RED-G-009 | transfers | not_applicable | 東武不動産に海外事業はなく、海外投資の失敗・制度化の経路は存在しない。 |
+| X-XG-009 | transfers | refuted | 総合建設の本体人員シェア42〜57%。 |
+| X-XG-012 | transfers | partially_supported | 人員側は3〜8%で成立。資本（投資・固定資産）側のシェアは未検定。 |
+| X-XG-038 | transfers | refuted | 送配電のFY2021損失。 |
+
+<!-- AUTO-SOURCES-END -->
