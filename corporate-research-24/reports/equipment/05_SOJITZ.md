@@ -443,3 +443,73 @@
   - 採用・配属の一次資料は未取得である。
   - 本タスクが作成した改訂仮説（H-SOJITZ-ER-01・02）と反例（K-SOJITZ-ER-001）は、別担当による検証を待つ。
 - 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 149 件、解決された資料 19 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-SOJITZ-E-008 | 双日株式会社 有価証券報告書 FY2024 第22期 (2024-04〜2025-03) | 双日株式会社 | 2025-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VY7S.pdf | full |  |
+| S-SOJITZ-E-009 | 双日株式会社 有価証券報告書 FY2025 第23期 (2025-04〜2026-03) | 双日株式会社 | 2026-06-09 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y9EI.pdf | full |  |
+| S-SOJITZ-ER-001 | Sojitz News Release "Sojitz Enters Energy Conservation Business in Australia"（Ellis Air取得、2023-05-17） | 双日株式会社 | 2023-05-17 | https://www.sojitz.com/en/news/article/20230517.html | full |  |
+| S-CORE-005 | Yahoo Finance chart API 月次株価 2768.T (Sojitz Corporation) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/2768.T?range=max&interval=1mo&events=div,split | full |  |
+| S-SOJITZ-E-003 | 双日株式会社 有価証券報告書 FY2019 第17期 (2019-04〜2020-03) | 双日株式会社 | 2020-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ISNN.pdf | partial |  |
+| S-SOJITZ-E-004 | 双日株式会社 有価証券報告書 FY2020 第18期 (2020-04〜2021-03) | 双日株式会社 | 2021-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJNH.pdf | partial |  |
+| S-SOJITZ-E-006 | 双日株式会社 有価証券報告書 FY2022 第20期 (2022-04〜2023-03) | 双日株式会社 | 2023-06-20 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QYMO.pdf | partial |  |
+| S-TRG-E-002 | 双日 環境データサマリ2025年度（esg-data.pdf、Scope1・2・3、第三者保証★付） | 双日株式会社 |  | https://www.sojitz.com/pdf/jp/sustainability/sojitz_esg/e/data/esg-data.pdf | full |  |
+| S-SOJITZ-ER-005 | Ellis Air Conditioning 公式ウェブサイト（トップ・Service・Digitalの3頁） | Ellis Air Conditioning Pty Ltd |  | https://www.ellisair.com.au/ | partial |  |
+| S-SOJITZ-ER-007 | McClure Company 公式ウェブサイト | McClure Company |  | https://www.mcclureco.com/ | not_retrieved |  |
+| S-SOJITZ-E-001 | 双日株式会社 有価証券報告書 FY2014 第12期 (2014-04〜2015-03) | 双日株式会社 | 2015-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005380.pdf | full |  |
+| S-SOJITZ-ER-003 | Sojitz Featured Business Projects "Sojitz’s Energy Solutions Business in the U.S. and Australia"（2025-09-08） | 双日株式会社 | 2025-09-08 | https://www.sojitz.com/en/project/article/2025090804.html | full |  |
+| S-TRG-E-006 | さくらインターネット株式会社 有価証券報告書（2026年6月15日提出）【沿革】ほか | さくらインターネット株式会社（EDINET） | 2026-06-15 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBG6.pdf | partial |  |
+| S-TRG-E-005 | INTERNET Watch「さくらインターネット、外気冷房を利用した石狩データセンターを開所」（2011-11-16） | 株式会社インプレス（INTERNET Watch） | 2011-11-16 | https://internet.watch.impress.co.jp/docs/news/491170.html | partial |  |
+| S-SOJITZ-E-005 | 双日株式会社 有価証券報告書 FY2021 第19期 (2021-04〜2022-03) | 双日株式会社 | 2022-06-17 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100O6U4.pdf | partial |  |
+| S-SOJITZ-ER-002 | Sojitz News Release "Sojitz Acquires Energy Efficient HVAC Provider and Mechanical Service Contractor in Australia"（Climatech 70%取得、2025-01-30） | 双日株式会社 | 2025-01-30 | https://www.sojitz.com/en/news/article/20250130.html | full |  |
+| S-SOJITZ-ER-004 | Sojitz News Release "Sojitz Acquires Electricity Retail Business in Australia"（Next Green Group、2025-11-26） | 双日株式会社 | 2025-11-26 | https://www.sojitz.com/en/news/article/20251126.html | full |  |
+| S-SOJITZ-E-007 | 双日株式会社 有価証券報告書 FY2023 第21期 (2023-04〜2024-03) | 双日株式会社 | 2024-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TMUB.pdf | partial |  |
+| S-SOJITZ-ER-006 | Freestate Electric Companies 公式ウェブサイト（トップ頁） | Freestate Electric |  | https://www.freestateelectric.com/ | partial |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| K-TRG-E-003 | counterexamples | revalidated | 2024年度の71→79.9万tの改訂の約95%は非エネルギー起源GHGの新規計上とScope2基準差で、事業入替ではない。 |
+| K-TRG-E-004 | counterexamples | revalidated | 双日が親会社だった施設運営子会社が、外気冷房・PUE1.11を開所時の事業価値の中心として公表。双日の施設事業で性能指標が開示されないという一般化、および豊田通商・丸紅のDC仮説（熱環境は電力に従属・稼働後まで出ない）に対する反例。 |
+| K-XE-010 | counterexamples | revalidated | Scope1+2の大きな段差（三菱地所FY2025のScope2−79%）が資産イベント・定義変更なしに電力調達属性の切替で生じる。分解式に調達属性項を追加しない限り「前2項が支配的」は成立しない。 |
+| H-TRG-E-01 | hypotheses | registered | 双日のScope1+2は、年度間の大きな段差（10万t超）が連結事業会社の燃焼資産の売却・取得と同じ年度に起き、同一年度値の事後改訂（速報→確定、版間リステート）は算定定義の変更（GHG種類の追加、ロケーション/マーケット基準、集計範囲の見 |
+| H-TRG-E-05 | hypotheses | registered | 双日グループでは、建築設備・熱環境の性能指標（冷却方式・PUE等）は、その施設の設備運転責任を持つ事業会社（例：親会社期間2011〜2017年のさくらインターネット石狩データセンター）の開示では事業価値の中心として現れるが、双日本体の有報・ |
+| H-XE-01 | hypotheses | registered | 【層横断・知識所在】設備（空調・熱）の技術知識が法人本体の名義に現れるかは、業種や需要側事業の有無ではなく、その法人本体が設計・施工・運転（技術判断）の役割を担うかで決まる。資本保有体（総合商社本体、デベロッパー本体、持株会社）では技術成果 |
+| H-XE-03 | hypotheses | registered | 【層横断・運用炭素の会計回路】建物設備の運用排出は算定境界で所在が決まり（自社Scope1+2／Scope3カテゴリ11・13・14）、自社Scope1+2の変化は ΔE ≒ 資産イベント＋算定定義変更＋電力調達属性＋運用効率 で、運用効率 |
+| H-XE-05 | hypotheses | registered | 【層横断・運用価値の帰属】空調・熱設備の運用段階の便益（省エネ・需給調整・性能）は、熱源設備を所有し運転責任を持つ主体（電力のエネルギーサービス子会社、DHC会社、所有型ESの総合建設、商社の省エネ事業会社）に収益として帰属し、設計者・施工 |
+| H-SOJITZ-ER-01 | hypotheses | registered | 【クラスタ等価構造モデル：排出の段差（改訂）】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 電力調達属性項（証書・契約・係数基準） ＋ 運用効率項 で表す。Scope |
+| H-SOJITZ-ER-02 | hypotheses | registered | 双日グループでは、建築設備・熱環境の性能指標（冷却方式・PUE・省エネ量・COP・室内環境）は、設備を所有または運転責任を持つ法人の開示（例：親会社期間2011〜2017年のさくらインターネット石狩データセンター）にのみ数値で現れる。顧客の |
+| V-SOJITZ-ER-007 | validations | supports | ±5%超の年度変化は2回（2019→2020年度−18.8%、2022→2023年度−18.1%）で、いずれも資産事象と同年。他の4回は±3.4%以内。属性項は0.4〜2.8%。運用効率の定量開示はない。建物設備の排出の所在については、冷凍 |
+| V-SOJITZ-ER-008 | validations | mixed | 予測3は整合：運転責任を持った子会社（石狩DC）は性能値を示し、請負型の子会社（Ellis Air・Freestate）は示さない。しかし仮説文の分類は双日について成立しない：双日の「省エネ事業会社」（McClure、Ellis Air、C |
+| V-TRG-E-018 | validations | supports | 伊藤忠でも本体R&Dは特記事項なし、設備施工能力は持分50%の中設エンジ（1968年設立の合弁）、発電O&MはNAES（連結子会社）に置かれる。双日と異なり、近年の海外M&Aではなく長期の国内合弁を通じた取込である。 |
+| X-TRG-E-001 | transfers | supported | 適用条件：本体R&D特記なし、設備能力を事業会社に資本として保持。差分：伊藤忠は長期国内合弁（中設エンジ1968年）と連結O&M（NAES）で、のれん・買収事例は観測指標にならない。 |
+| V-XE-018 | validations | supports | 総合商社5社本体の空調研究は0〜1件（有報以外の媒体でも本体に技術成果なし）。不動産では運転法人の丸の内熱供給12件に対し三菱地所本体は最大5件、電力では熱源の保有・運転を担うKenes等の事業実装層と本体研究層が併存。運転責任を持つ法人に |
+| V-SOJITZ-ER-006 | validations | supports | 双日は2021年以降、空調・機械設備の事業会社を相次いで取得した（需要側事業の新設）が、研究開発欄はFY2014・FY2020・FY2023〜FY2025で特記事項なしのままで、本体は「資金面の支援」「自律経営を目指し主導権を握らない」と役 |
+| H-SOJITZ-E-02 | hypotheses | candidate | 双日のScope1+2の年次変動は、設備の運用改善よりも事業ポートフォリオの入替（資産売却・取得・算定範囲変更）に支配され、同一年度の値が後続報告書で改訂される。 |
+| V-SOJITZ-ER-001 | validations | mixed | 反例は正しい：環境データサマリp.2は2024年度から石炭生産・燃料使用・冷媒HFCを算定対象に加えたと明記しており、改訂は定義変更で生じた。一方、旧版の「段差は入替」は追加データでも維持された：10万t超の段差は2019→2020年度（− |
+| H-SOJITZ-E-03 | hypotheses | candidate | 双日の都市・施設系事業（工業団地、データセンター、不動産）では、評価・開示の指標が土地・賃料・インフラ供給の安定性に置かれ、空調・換気・熱環境・WLCといった建築設備性能は事業価値の開示指標になっていない。 |
+| V-SOJITZ-ER-002 | validations | mixed | 反例は正しく、運転責任を持つ子会社の開示では性能指標が中心になりうる。本体開示についての旧版の主張は、FY2019・FY2020有報（空調・PUE・ZEBの語なし）と2023〜2025年の本体発表（空調事業を前面に出すが性能値はなし）でも維 |
+| H-TRG-E-10 | hypotheses | registered | 【クラスタ等価構造モデル：排出の段差】総合商社のScope1+2の年度変化は ΔE ≒ Σ(連結燃焼資産の出入り・稼働開始/停止) ＋ 算定定義の変更項 ＋ 運用効率項 で表され、前2項が支配的で、建物設備を含む運用効率項は年1〜2%程度以 |
+| V-SOJITZ-ER-003 | validations | mixed | 双日連結では属性項（ロケーション−マーケット差）は2023〜2025年度に3・22・13千t（Scope1+2の0.38〜2.75%）で、±5%超の2回の段差はいずれも資産事象と同年であり、双日についての旧版の「前2項が支配的」は成立した。 |
+| V-SOJITZ-ER-004 | validations | supports | 予測1（FY2025速報82万tが確定値で±3%以内）：保証値820千tで差0%（ただし作成時に既知で、検定力は弱い）。予測2（10万t超の段差年に燃焼資産事象）：作成者が未特定とした2019→2020年度−21万tは、Scope1が−26 |
+| V-SOJITZ-ER-005 | validations | mixed | 予測1（本体有報・TCFDに性能値なし）：FY2019・FY2020でも空調・PUE・ZEBの語なしで成立。予測2（豪米のエネルギーソリューション事業会社の自社開示に省エネ実績の数値）：Ellis Air（3頁）とFreestate（トップ |
+| K-SOJITZ-ER-001 | counterexamples | revalidated | H-XE-05は「商社の省エネ事業会社」を熱源設備を所有・運転し運用便益を収益として受ける主体に分類するが、双日の省エネ・空調事業会社（McClure、Ellis Air、Climatech、Freestate）は顧客設備の設計・施工・保守 |
+| H-SOJITZ-E-01 | hypotheses | candidate | 双日における設備・環境工学上の価値は、本体の技術保有ではなく、買収・出資した海外の省エネ・電気設備事業会社（ESCO、電気工事）を通じて資本として取り込まれ、観測可能な指標はのれん・収益寄与・買収事例に現れる。 |
+| V-TRG-E-001 | validations | supports | 判定：登録（原文のまま）。省エネルギーサービス事業ののれんは2021年3月末の記載なしから10,114→11,035→12,513→12,356百万円へ段階的に増え、M&Aによる取込の時系列（米国参入→豪州追加）と整合。FY2023の研究開 |
+| V-TRG-E-019 | validations | supports | 豊田通商でもコージェネ・省エネ設備の設計施工はエネ・ビジョン（56.5%、2017年時点）、DCの空調設備工事はユーラス（子会社）に置かれ、本体R&Dは特記事項なし。のれんとしての取込ではなく設立・出資による。 |
+| V-TRG-E-020 | validations | mixed | 住友商事ではDCの冷却設計を自ら決めるSCSK（50.60%）を連結し、空調機器メーカー（ダイキン）を政策保有するが、省エネ・設備工事の事業会社をM&Aで取り込む型は読んだ範囲で確認できない。型は「技術を持つ事業会社を連結」までは一致し、「 |
+| H-TRG-E-09 | hypotheses | registered | 【クラスタ仮説：運転責任所在＝性能指標の開示所在】総合商社グループでは、施設の物理性能指標（冷却方式・PUE・エネルギー原単位・冷媒）は、その施設の設備運転責任を持つ法人の開示にのみ現れ、商社本体の開示では資本（のれん・投資額）、電力量・電 |
+| H-TRG-E-11 | hypotheses | registered | 【クラスタ仮説：建物設備排出の境界外化】総合商社グループでは、建物設備（空調・冷凍冷蔵・照明）を起源とする運用排出の所在が算定境界の選択で決まる：直営・連結施設はScope2（住友商事の店舗・倉庫、伊藤忠の国内グループ会社）、加盟店舗はSc |
+| V-XE-020 | validations | supports | 三菱地所FY2025はカテゴリ11 405,802t がScope1+2 124,635t の3.3倍、鹿島カテゴリ11 8.3百万t がScope1+2 0.43百万t の約19倍、エクシオはScope3の72%がカテゴリ11、関電工単体 |
+| X-TRG-E-012 | transfers | supported | 本社・単体部分（0.14%）は成立。双日にCat14はなく、境界外の建物設備排出の構造は現れない。 |
+| X-TRG-E-005 | transfers | partially_supported | 段差は売却年度と一致、改訂は定義変更。 |
+| X-TRG-E-007 | transfers | refuted | 双日が親会社の石狩DC（2011）は冷却・PUEが中心メッセージ。差分：施設運営子会社が自ら設備を運転。運転責任仮説（H-TRG-E-09）で統合。 |
+| V-TRG-E-024 | validations | contradicts | 双日が親会社だった施設運営子会社の石狩DC（2011年）は、外気冷房・PUE1.11・空調コスト約4割減を開所時の中心メッセージとした。熱環境は電力より前面に出ており、転用は反証された。差分：運営主体が自らDC設備を運転する事業会社であり、 |
+| X-SOJITZ-ER-001 | transfers | proposed | 請負型（設計・施工・保守）と所有・運転型で開示指標が分かれるか。豊田通商のエネ・ビジョン（コージェネ・省エネ設備の設計施工）とユーラス（DC空調設備工事）を請負型として、性能値の有無を確認する。 |
+
+<!-- AUTO-SOURCES-END -->
