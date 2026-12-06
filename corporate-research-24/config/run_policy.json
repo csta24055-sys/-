@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "resource_budget_percentage_points": {
     "target_min": 10,
     "ceiling": 15,
@@ -14,5 +14,26 @@
     "final": "Opus 5.5 Ultra High equivalent"
   },
   "unknown_usage": "record unknown; avoid unbounded spawning; checkpoint and use observable proxy only if documented",
-  "publication": "no automatic external upload; commit checkpoints; push only to authorized repo"
+  "publication": "no automatic external upload; commit checkpoints; push only to authorized repo",
+  "resolved_models": {
+    "planning": {
+      "model": "claude-opus-5-5 (main coordinator session)",
+      "effort": "session setting (not settable per turn; recorded as observed)"
+    },
+    "collect_review": {
+      "model": "sonnet (Sonnet 5.5)",
+      "effort": "medium"
+    },
+    "reason_validate": {
+      "model": "opus (Opus 5.5)",
+      "effort": "high"
+    },
+    "final": {
+      "model": "opus (Opus 5.5)",
+      "effort": "xhigh",
+      "note": "\"Ultra High\" has no exact setting; xhigh is the highest non-reserved level. max is reserved for explicit user request."
+    }
+  },
+  "observable_usage_proxy": "Workflow completion notices report subagent_tokens and agent counts; weekly percentage is not observable from this environment and is never estimated.",
+  "reserve_rule": "Before starting individual report writing, at least 25% of planned subagent-token envelope must remain for audit and integration."
 }

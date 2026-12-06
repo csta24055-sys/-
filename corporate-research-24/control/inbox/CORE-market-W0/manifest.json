@@ -1,0 +1,16 @@
+{
+ "task_id": "CORE-market-W0",
+ "namespace": "CORE",
+ "company_id": null,
+ "layer": "shared",
+ "role": "coordinator_prefetch",
+ "model_requested": "deterministic script",
+ "completes_tasks": [],
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "非上場5社(MISI, TOBU_REAL_ESTATE, MJD, TAKENAKA, SHINRYO)は株価欠測"
+ ],
+ "run": "evidence/model_runs/RUN-CORE-MARKET-001"
+}

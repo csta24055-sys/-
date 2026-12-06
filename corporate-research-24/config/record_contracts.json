@@ -10,7 +10,8 @@
     "company_ids",
     "kind",
     "origin_family",
-    "access_status"
+    "access_status",
+    "storage_permission"
   ],
   "reviews": [
     "id",
@@ -52,7 +53,8 @@
     "falsifier",
     "claim_ids",
     "version",
-    "status"
+    "status",
+    "registered_at"
   ],
   "validations": [
     "id",
@@ -71,5 +73,56 @@
     "status",
     "validation_ids",
     "affected_reports"
-  ]
+  ],
+  "counterexamples": [
+    "id",
+    "hypothesis_id",
+    "found_in",
+    "affected_companies",
+    "description",
+    "claim_ids",
+    "status",
+    "return_tasks"
+  ],
+  "_optional_fields": {
+    "sources": [
+      "duplicate_of",
+      "event_dates",
+      "license_or_terms",
+      "raw_path",
+      "content_sha256",
+      "notes"
+    ],
+    "claims": [
+      "period",
+      "scope",
+      "metric_ids",
+      "tags"
+    ],
+    "hypotheses": [
+      "supersedes",
+      "snapshot_ref",
+      "change_reason",
+      "competing_hypotheses",
+      "test_design"
+    ],
+    "validations": [
+      "verdict",
+      "data_period",
+      "is_out_of_sample",
+      "model_run",
+      "counterexample_ids"
+    ],
+    "transfers": [
+      "destination_snapshot_ref",
+      "notes"
+    ],
+    "counterexamples": [
+      "origin_recheck_validation",
+      "resolution"
+    ],
+    "*": [
+      "provenance_task (merge_inbox.pyが付与)"
+    ]
+  }
 }

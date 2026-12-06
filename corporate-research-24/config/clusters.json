@@ -1,0 +1,13 @@
+{
+  "version": "1.1",
+  "note": "相互学習・転用検証の初期単位。業界分類は暫定であり、異業種転用(cross)は全クラスタ完了後に実施する。",
+  "clusters": {
+    "PWR": {"title": "電力", "members": ["TEPCO", "KEPCO", "CHUBU", "JPOWER"]},
+    "TRG": {"title": "総合商社", "members": ["SOJITZ", "MARUBENI", "TOYOTA_TSUSHO", "SUMITOMO_CORP", "ITOCHU"]},
+    "TRS": {"title": "専門・中堅商社", "members": ["KANEMATSU", "MISI"]},
+    "RED": {"title": "不動産・設計", "members": ["TOBU_REAL_ESTATE", "MEC", "MJD"]},
+    "GCN": {"title": "総合建設", "members": ["SHIMIZU", "KAJIMA", "TAISEI", "OBAYASHI", "TAKENAKA"]},
+    "HVC": {"title": "空調設備工事", "members": ["TAKASAGO", "SHINRYO", "SANKI"]},
+    "EIC": {"title": "電気・情報通信工事", "members": ["KANDENKO", "EXEO"]}
+  }
+}

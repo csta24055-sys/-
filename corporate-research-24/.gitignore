@@ -5,3 +5,7 @@ __pycache__/
 *.pem
 *.key
 .DS_Store
+# 生資料（著作権・利用条件）: 索引と抜粋位置のみ正本に記録し、原本はコミットしない
+evidence/raw/**
+!evidence/raw/README.md
+!evidence/raw/.gitkeep

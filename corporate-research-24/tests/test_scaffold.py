@@ -6,9 +6,12 @@ class Scaffold(unittest.TestCase):
     def test_scaffold_valid(self):
         r=inspect();self.assertEqual(r['errors'],[]);self.assertEqual(r['companies'],24);self.assertEqual(r['reports'],50)
     def test_final_requires_research(self):
-        r=inspect('final'); self.assertTrue(r['errors'] if not any(r['record_counts'].values()) else True)
+        # unconditional: while any task is unfinished, final mode must report errors
+        from check import csvrows
+        r=inspect('final')
+        if any(t['status']!='done' for t in csvrows('registry/tasks.csv')): self.assertTrue(r['errors'])
     def test_all_tasks(self):
-        self.assertGreaterEqual(inspect()['tasks'],554)
+        self.assertGreaterEqual(inspect()['tasks'],767)
 
     def test_no_duplicate_reports(self):
         from check import csvrows

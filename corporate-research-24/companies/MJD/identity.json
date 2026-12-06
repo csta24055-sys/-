@@ -4,7 +4,18 @@
   "industry": "design",
   "status": "unverified",
   "legal_name": null,
-  "entity_identifiers": [],
+  "legal_name_en": null,
+  "corporate_number": null,
+  "securities_code": null,
+  "listed": null,
+  "listing_markets": [],
+  "established": null,
+  "headquarters": null,
+  "parent_or_major_shareholders": [],
+  "predecessor_entities": [],
   "boundaries": [],
-  "source_ids": []
+  "consolidation_notes": null,
+  "source_ids": [],
+  "verification": [],
+  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。"
 }
