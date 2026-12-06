@@ -1,0 +1,165 @@
+{
+ "a_scope_decomposition": [
+  {
+   "case": "MEC(RED)",
+   "period": "2019->2025",
+   "d_scope1": -17754.0,
+   "d_scope2": -333974.0,
+   "scope2_share_of_change": 0.95,
+   "scope1_pct": -15.0,
+   "scope2_pct": -93.3
+  },
+  {
+   "case": "MEC(RED)",
+   "period": "2021->2025",
+   "d_scope1": -20116.0,
+   "d_scope2": -167447.0,
+   "scope2_share_of_change": 0.893,
+   "scope1_pct": -16.7,
+   "scope2_pct": -87.4
+  },
+  {
+   "case": "KANEMATSU(TRS)",
+   "period": "2021->2025",
+   "d_scope1": -1006.0,
+   "d_scope2": -1574.0,
+   "scope2_share_of_change": 0.61,
+   "scope1_pct": -10.3,
+   "scope2_pct": -8.0
+  },
+  {
+   "case": "TOBU group(RED)",
+   "period": "2024->2025",
+   "d_scope1": -8000.0,
+   "d_scope2": -21000.0,
+   "scope2_share_of_change": 0.724,
+   "scope1_pct": -7.1,
+   "scope2_pct": -5.5
+  },
+  {
+   "case": "EXEO(EIC,in-sample ref)",
+   "period": "2020->2024",
+   "d_scope1": -1600.0,
+   "d_scope2": -17800.0,
+   "scope2_share_of_change": 0.918,
+   "scope1_pct": -2.6,
+   "scope2_pct": -68.7
+  },
+  {
+   "case": "KANDENKO(EIC,in-sample ref)",
+   "period": "2020->2024",
+   "d_scope1": -398.0,
+   "d_scope2": -5800.0,
+   "scope2_share_of_change": 0.936,
+   "scope1_pct": -3.7,
+   "scope2_pct": -41.4
+  }
+ ],
+ "b_cat11_volatility": [
+  {
+   "company": "KAJIMA",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "sd_dln_cat11": 0.466,
+   "n_cat11": 4,
+   "sd_dln_sales": 0.032,
+   "n_sales": 4,
+   "ratio": 14.6,
+   "monotone_decline": false,
+   "max_yoy_increase_pct": 70.2
+  },
+  {
+   "company": "OBAYASHI",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "sd_dln_cat11": 0.417,
+   "n_cat11": 4,
+   "sd_dln_sales": 0.063,
+   "n_sales": 4,
+   "ratio": 6.6,
+   "monotone_decline": false,
+   "max_yoy_increase_pct": 105.1
+  },
+  {
+   "company": "SANKI",
+   "years": [
+    2020,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "sd_dln_cat11": 0.144,
+   "n_cat11": 3,
+   "sd_dln_sales": 0.068,
+   "n_sales": 5,
+   "ratio": 2.1,
+   "monotone_decline": true,
+   "max_yoy_increase_pct": -1.0
+  },
+  {
+   "company": "EXEO",
+   "years": [
+    2020,
+    2022,
+    2023,
+    2024
+   ],
+   "sd_dln_cat11": 0.055,
+   "n_cat11": 2,
+   "sd_dln_sales": 0.066,
+   "n_sales": 4,
+   "ratio": 0.8,
+   "monotone_decline": true,
+   "max_yoy_increase_pct": -5.0
+  },
+  {
+   "company": "MEC",
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "sd_dln_cat11": 0.299,
+   "n_cat11": 6,
+   "sd_dln_sales": null,
+   "n_sales": 0,
+   "ratio": null,
+   "monotone_decline": false,
+   "max_yoy_increase_pct": 23.1
+  }
+ ],
+ "c_cat2_per_capex_MEC": {
+  "ratio_t_per_mjpy": {
+   "2019": 3.419,
+   "2020": 3.96,
+   "2021": 2.891,
+   "2022": 2.913,
+   "2023": 2.49,
+   "2024": 1.816,
+   "2025": 1.435
+  },
+  "cv": 0.3,
+  "max_yoy_change_pct": 27.1,
+  "jpower_reference": "M-PWR-E-010 3.32 (CV<1%)"
+ },
+ "d_scope12_over_scope3": {
+  "SUMITOMO_CORP_FY2025": 0.0661,
+  "scope3_over_scope12": 15.1,
+  "threshold_H_TRS_E_008": "5% falsifier"
+ }
+}
