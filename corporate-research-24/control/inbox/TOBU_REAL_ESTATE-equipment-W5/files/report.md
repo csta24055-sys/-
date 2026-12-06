@@ -72,9 +72,7 @@
 ## 最新年度・現況
 
 ### 観測事実（FY2025〜2026年12月時点）
-- **規模**：
-  - 売上は約82億円（FY2025。連結/単体の区分は不明、M-TOBU_REAL_ESTATE-E-004）。
-  - 社員数は226名（2026-06-01、自社公表、M-TOBU_REAL_ESTATE-E-001）。gBizINFOでは144人で、定義の違いとみられる不一致がある（C-TOBU_REAL_ESTATE-E2-019、M-TOBU_REAL_ESTATE-E2-015）。
+- **規模**：売上は約82億円（FY2025、連結/単体の区分は不明、M-TOBU_REAL_ESTATE-E-004）、社員数は226名（2026-06-01、自社公表、M-TOBU_REAL_ESTATE-E-001）。gBizINFOでは144人で、定義の違いとみられる不一致がある（C-TOBU_REAL_ESTATE-E2-019、M-TOBU_REAL_ESTATE-E2-015）。
 - **事業**：リイカス、街づくり、デベロップメント、プロパティマネジメント（PM）、パーキング、不動産流通の6事業（C-TOBU_REAL_ESTATE-E-010）。
   - PMは、オフィス25棟とレジデンス45棟（1,200室）を受け持つ（2026年3月末、M-TOBU_REAL_ESTATE-E-008〜M-TOBU_REAL_ESTATE-E-010）。形態はマスターリースと管理受託である（C-TOBU_REAL_ESTATE-E-011）。
   - 駐車場は約590か所、駐輪場は約220か所（M-TOBU_REAL_ESTATE-E-011、M-TOBU_REAL_ESTATE-E-012）。
@@ -359,15 +357,7 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
   - H-TOBU_REAL_ESTATE-ER-01：作成タスクは検証しない。
 
 ### 他社への転用と、既存の横断結果への訂正
-- 転用の状態は次のとおりである。
-  - X-RED-E-001（partially_supported）
-  - X-RED-E-003（MJDで支持）
-  - X-RED-E-004（MECへは不適用）
-  - X-RED-E-005（MECで反証）
-  - X-RED-E-006（partially_supported）
-  - X-RED-E-007（partially_supported）
-  - X-RED-E-008（proposed）
-  - X-XE-021（partially_supported）
+- 転用の状態：X-RED-E-001・X-RED-E-006・X-RED-E-007・X-XE-021はpartially_supported、X-RED-E-003はMJDで支持、X-RED-E-004はMECへ不適用、X-RED-E-005はMECで反証、X-RED-E-008はproposed。
 - **訂正事項**：横断分解C-XE-011は、東武グループのScope2寄与を72%としている。これは有報の保証前値（M-TOBU_REAL_ESTATE-E2-009〜M-TOBU_REAL_ESTATE-E2-012）を入力にした結果である。保証付き系列では98.8%となり（C-TOBU_REAL_ESTATE-ER-006）、「東武は三菱地所より調達以外の寄与が大きい」という読みは成り立たない。入力の訂正を未解決事項として残す。
 
 ## 構造モデル・適用限界
@@ -475,21 +465,11 @@ W1B（collection_addendum_W1B）が挙げた矛盾・修正点に、次のとお
 ## 出典・証拠ID・独立監査
 
 ### 証拠の基盤
-- **自社一次資料**：会社概要、事業ページ、採用・人材データ、ニュースリリース、PCF公式ページ。
-  - 主なID：S-TOBU_REAL_ESTATE-E-001〜S-TOBU_REAL_ESTATE-E-016、S-TOBU_REAL_ESTATE-E2-004、S-TOBU_REAL_ESTATE-E2-005、S-TOBU_REAL_ESTATE-E2-011〜S-TOBU_REAL_ESTATE-E2-013、S-RED-E-007、S-RED-E-008、S-TOBU_REAL_ESTATE-ER-001、S-TOBU_REAL_ESTATE-ER-002、S-TOBU_REAL_ESTATE-ER-004
-- **親会社の開示**：有報第205期・第206期、統合報告書2026、環境データ頁。
-  - 主なID：S-TOBU_REAL_ESTATE-E2-002、S-TOBU_REAL_ESTATE-E2-003、S-TOBU_REAL_ESTATE-E-018、S-TOBU_REAL_ESTATE-E-019
-- **行政・学術・業界**：国税庁、gBizINFO、東京都事例PDF、SHASE技術賞一覧、J-STAGE所属検索、CiNii。
-  - 主なID：S-TOBU_REAL_ESTATE-E2-001、S-TOBU_REAL_ESTATE-E2-006〜S-TOBU_REAL_ESTATE-E2-009、S-TOBU_REAL_ESTATE-ER-003、S-TOBU_REAL_ESTATE-E-022
-- **業界メディア**：S-RED-E-009。
-- **未取得・メタデータのみの資料**：S-RED-E-012、S-RED-E-013、S-TOBU_REAL_ESTATE-E2-014、S-TOBU_REAL_ESTATE-E-021、S-TOBU_REAL_ESTATE-E-023。これらの内容は事実として用いていない。
-- **本タスクで追加した記録**：
-  - 資料4件（S-TOBU_REAL_ESTATE-ER-001〜S-TOBU_REAL_ESTATE-ER-004）
-  - 査読6件（R-TOBU_REAL_ESTATE-ER-001〜R-TOBU_REAL_ESTATE-ER-006）
-  - 主張10件（C-TOBU_REAL_ESTATE-ER-001〜C-TOBU_REAL_ESTATE-ER-010）
-  - 数値25件（M-TOBU_REAL_ESTATE-ER-001〜M-TOBU_REAL_ESTATE-ER-025）
-  - 改訂仮説1件（H-TOBU_REAL_ESTATE-ER-01）
-  - 検証7件（V-TOBU_REAL_ESTATE-ER-001〜V-TOBU_REAL_ESTATE-ER-007）
+- 自社一次資料（会社概要・事業・採用・リリース・PCF）：S-TOBU_REAL_ESTATE-E-001〜S-TOBU_REAL_ESTATE-E-016、S-TOBU_REAL_ESTATE-E2-004、S-TOBU_REAL_ESTATE-E2-005、S-TOBU_REAL_ESTATE-E2-011〜S-TOBU_REAL_ESTATE-E2-013、S-RED-E-007、S-RED-E-008、S-TOBU_REAL_ESTATE-ER-001、S-TOBU_REAL_ESTATE-ER-002、S-TOBU_REAL_ESTATE-ER-004。
+- 親会社開示（有報第205・206期、統合報告書2026、環境データ頁）：S-TOBU_REAL_ESTATE-E2-002、S-TOBU_REAL_ESTATE-E2-003、S-TOBU_REAL_ESTATE-E-018、S-TOBU_REAL_ESTATE-E-019。
+- 行政・学術・業界：S-TOBU_REAL_ESTATE-E2-001、S-TOBU_REAL_ESTATE-E2-006〜S-TOBU_REAL_ESTATE-E2-009、S-TOBU_REAL_ESTATE-ER-003、S-TOBU_REAL_ESTATE-E-022、S-RED-E-009。
+- 未取得・メタデータのみ（内容を事実として用いない）：S-RED-E-012、S-RED-E-013、S-TOBU_REAL_ESTATE-E2-014、S-TOBU_REAL_ESTATE-E-021、S-TOBU_REAL_ESTATE-E-023。
+- 本タスクの追加記録：資料S-TOBU_REAL_ESTATE-ER-001〜004、査読R-TOBU_REAL_ESTATE-ER-001〜006、主張C-TOBU_REAL_ESTATE-ER-001〜010、数値M-TOBU_REAL_ESTATE-ER-001〜025、改訂仮説H-TOBU_REAL_ESTATE-ER-01、検証V-TOBU_REAL_ESTATE-ER-001〜007。
 
 ### 主な限界
 1. **個社の環境データが無い**：東武不動産の個社環境・エネルギーデータは公開資料に無い。数値の大半は親会社連結値で、代用していない。
