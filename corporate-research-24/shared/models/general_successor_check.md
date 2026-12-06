@@ -18,7 +18,7 @@
 
 | 指摘 | 対象 | 状態 | 再検証 |
 |---|---|---|---|
-| AUD-GEN-EXEO-S-01 | reports/general/24_EXEO.md | open | 未了 |
+| AUD-GEN-EXEO-S-01 | reports/general/24_EXEO.md | resolved | [AUDIT-general-RS-W7] confirmed: 修正版（EXEO-general-W7FIX2）は後継版H-ALL-G-05の下で正しく読める |
 
 ## 全対の一覧
 

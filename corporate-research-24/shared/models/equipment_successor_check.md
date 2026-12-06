@@ -18,8 +18,8 @@
 
 | 指摘 | 対象 | 状態 | 再検証 |
 |---|---|---|---|
-| AUD-EQU-TAKASAGO-S-01 | reports/equipment/20_TAKASAGO.md | open | 「検証の状況」と系譜表を「旧版は新菱の公表で反証、H-SHINRYO-ER-02（registered、V-VAL-E-055 inconclusive、判定期 |
-| AUD-EQU-KEPCO-S-01 | reports/equipment/02_KEPCO.md | open | 未了 |
+| AUD-EQU-TAKASAGO-S-01 | reports/equipment/20_TAKASAGO.md | resolved | [AUDIT-equipment-RSA-W7] confirmed: 修正版§WLC・LCA・LCC 検証の状況（l.244〜249）：『2026年11月時点 |
+| AUD-EQU-KEPCO-S-01 | reports/equipment/02_KEPCO.md | resolved | [AUDIT-equipment-RSA-W7] confirmed: 修正版§事業価値・都市/施設との接続 考察（l.240〜245）：旧文『運用段階の便益は |
 
 ## 全対の一覧
 
