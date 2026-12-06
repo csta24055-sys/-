@@ -1,0 +1,37 @@
+{
+ "task_id": "OBAYASHI-general-W1",
+ "namespace": "OBAYASHI-G",
+ "extra_namespaces": [],
+ "company_id": "OBAYASHI",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "OBAYASHI-general-history",
+  "OBAYASHI-general-market",
+  "OBAYASHI-general-finance",
+  "OBAYASHI-general-leaders",
+  "OBAYASHI-general-governance",
+  "OBAYASHI-general-business",
+  "OBAYASHI-general-young",
+  "OBAYASHI-general-mid",
+  "OBAYASHI-general-senior",
+  "OBAYASHI-general-employment",
+  "OBAYASHI-general-culture",
+  "OBAYASHI-general-external",
+  "OBAYASHI-general-technology",
+  "OBAYASHI-general-supplement",
+  "OBAYASHI-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearchの上限到達により検索による独立資料（報道・論文・特許・社史書誌）は未取得",
+  "半期報告書（S100ZGCH）は表紙のみ確認",
+  "歴代社長一覧・法人番号・離職率・採用人数は未取得",
+  "有価証券報告書は必要章の部分精読で全文読了ではない",
+  "FY2016〜FY2021・FY2008〜FY2014の有報は未取得"
+ ]
+}
