@@ -1,0 +1,47 @@
+[
+ {
+  "issue_id": "AUD-FIN-GEN-02",
+  "result": "confirmed",
+  "note": "RUN-ALL-GF3-01をスクラッチに複製してrun.pyを再実行し、output.txtと完全一致。RUN-ALL-GF-02との出力差は住友商事FY2005→FY2006局面（ta_growth [(2006,25.6)]、expansion [2006]）と分母膨張の一覧のみ。入力のFY2006総資産8,430,477百万円はM-SUMITOMO_CORP-GR-035、FY2005の6兆7,119億円はC-SUMITOMO_CORP-GR-003と一致。分母膨張の局面7件（EXEO2019・ITOCHU2017・KAJIMA2021・KAJIMA2023・SUMITOMO2005・SUMITOMO2024・TAISEI2021）、回復3件（比1.84・1.18・0.82）、資本事象のない回復7件のうち分母膨張3件を確認。修正版l.196（表）・l.211（考察）・l.236・l.244・l.438（訂正表）・l.504（限界）・l.588（結論3）が出力と一致し、『6件・2件』の記述は残っていない。訂正記録C-ALL-GF3-001（corrects C-ALL-GF-001）は受け箱claims.jsonlにあり、記録訂正の登録は統括への依頼（blockers）。結論1〜6の向きは不変。注：『翌期の回復の約91%が総資産の縮小』の典拠はC-SUMITOMO_CORP-GR-010で、引用先のC-SUMITOMO_CORP-GR-003・M-SUMITOMO_CORP-GR-035には91%の記載がない（AUD-GEN-ALL-RSF-01）。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-03",
+  "result": "confirmed",
+  "note": "(a) l.625：03_CHUBUの訂正済み（AUD-GEN-CHUBU-01はissues.csvでresolved）に改めた。(b) l.441・l.640：AUD-GEN-EXEO-S-01はresolved（AUDIT-general-RS-W7 confirmed）と台帳一致。(c) l.647：第2修正版の再確認はAUDIT-general-RS-W7（pass_with_minor、audit/reviews/general_ALL_recheck2.mdは存在）。(d) l.26：shared/counterexamples.jsonlで総合層105件（G 67・GR 27・XG 11）がすべてrevalidated、K-SANKI-GR-002・K-TAKENAKA-GR-001の独立V（V-KRV3-G-001 mixed、V-KRV3-G-002 contradicts）とstatus_historyに一致。旧値は作成時点と明記、他の件数は旧版時点の概数と明記。25_ALLは両Kを引用していない（grep）。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-04",
+  "result": "confirmed",
+  "note": "validations.jsonlでH-XG-01の検証は9件（supports 1・mixed 4・inconclusive 3・contradicts 1、V-ALL-G-011 mixed・V-KRV-G-008 contradictsを含む）で、l.404の集計と一致。l.448（置換の説明）・l.492（採算式の注記）・l.503（【限界】専門工事の反発k=2の例外）を追加。都市インフラ8.47%→6.23%→6.23%→5.93%→6.63%、連結の回復は主に通信キャリアはC-KRV-G-011・V-KRV-G-008と一致。H-ALL-G-05は未検証のまま記述。"
+ },
+ {
+  "issue_id": "AUD-GEN-ALL-RS-01",
+  "result": "confirmed",
+  "note": "結論5（l.590）はRUN-ALL-GF2-01のlinkage出力（avg_salary×rev_per_emp 残差(a) ρ=+0.20、p=0.3948）と一致し、C-ALL-GF-007→C-ALL-GF2-003を併記。結論6（l.591）は最大約0.10でC-ALL-GF2-002（C-ALL-GF-008の訂正）を引用。【限界】小標本（l.569）はRUN-ALL-GF2-01。置換用のRUN-ALL-GF2-03 READMEは入力行（validations.csv 442行＝is_correction=true 11件＋原記録431件、verdict_corrections.csv 10対）と主結果行（W0 431件中417件が5〜8、欠損4.5は10件、最大0.10、正本のまま0.075、MC7+0.31等）が正本のinput/・output.txtと一致し、旧値約0.13は元ランの記述と明示。注：本文l.523の『訂正記録10件』は入力の訂正記録11件（訂正の対10件）と食い違う（AUD-GEN-ALL-RSF-02）。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-05",
+  "result": "confirmed",
+  "note": "修正版l.324〜326で、K-CHUBU-GR-002を発見者の読み（V-CHUBU-GR-010 mixed）と明示し、独立再検証V-KRV-G-002（XFER-general-W7K、supports、真の反例とは認めない、発見者と不一致）を本文に併記。revalidatedが処理段階で真偽を表さない旨はcontrol/plan.md §5i（AUD-FIN-GEN-05への統括の判断）と一致。l.267・l.320・l.417の『絶対額が主』の限定（境界+18.1〜+19.5pt・絶対額+14.5〜+15.8pt、関電30.5%→57.8%、差38.5ptのうち約27pt）はC-KRV-G-003・C-KRV-G-004の算術と一致（114,686/210,195＝54.6%、226,382/444,923＝50.9%を再計算）。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-06",
+  "result": "confirmed",
+  "note": "修正版l.184で『執筆時点の状態は open』と明記し、ALL-general-W7のV-ALL-G-010→V-ALL-GF-005→V-ALL-GF2-001（mixed）を経た現在の状態revalidated（2026-12-06時点）を併記。counterexamples.jsonlのstatus_history（open→returned→revalidated、ref V-ALL-G-010）と一致。V-ALL-GF2-001の要点（5年中FY2023・FY2024の2年で成立、FY2021・FY2022・FY2025は低下、H-ALL-G-06の『量ではなく価格』も合わない）はV-ALL-GF2-001のresultと一致。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-K3-02",
+  "result": "confirmed",
+  "note": "修正版l.22・l.154・l.182・l.197・l.201〜202・l.226・l.234・l.249・l.258・l.260で、受注/売上比→翌年売上の遅れに(i)高砂でも1年遅れ再現（r=+0.83、n=10、FY2019除外で+0.37）、(ii)2年遅れ不再現（−0.03）、(iii)6仕様のBonferroni補正後は非有意（片側p 0.012・0.032）、(iv)近年への偏り（+0.45／+0.80）と、共通需要循環の未排除を併記。数値はC-KRV3-G-002・C-KRV3-G-003・V-KRV3-G-001と一致。K-SANKI-GR-002の経緯（自己検証のみでrevalidated→統括がreturned→V-KRV3-G-001でrevalidated）はstatus_historyと一致し、『予測・反証条件の成立ではなく文言の一般化への反例』もV-KRV3-G-001と一致。H-SANKI-GR-01は未検証（V-VAL-G-040 inconclusive）と明記。状況欄は統括の再生成事項。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-07",
+  "result": "confirmed",
+  "note": "修正版l.211で、returnedを還元時点の状態と明記し、ALL-general-W7のV-ALL-G-003（mixed）による再検証と現在の状態revalidated（status_history一致）、訂正後の独立判定V-ALL-GF-001（H-XG-04、mixed）・V-ALL-GF-002（H-XG-04の後継H-KEPCO-GR-02、inconclusive）を併記。要旨はvalidations.jsonlの各resultと一致。H-KEPCO-GR-02がH-XG-04をsupersedesすることをhypotheses.jsonlで確認。"
+ },
+ {
+  "issue_id": "AUD-FIN-GEN-K3-01",
+  "result": "confirmed",
+  "note": "『改訂版で吸収済み』を削除し、l.288で『吸収済みとはいえない』に改め、V-KRV3-G-002（contradicts、発見者mixedと不一致）を反映。60円未満FY2008〜2014の7年、FY2014（経常利益率3.33%で50円、60円復帰はFY2015 5.35%）、FY2009の減配（経常25,519→18,408減益・純利益8,183→11,845増益、FY2008配当性向167.4%）はC-KRV3-G-004・C-KRV3-G-005と一致（38,367/1,150,663＝3.33%、68,666/1,284,362＝5.35%を再計算）。l.101〜105・l.209・l.238・l.264〜276・l.283・l.384〜386で併記し、改訂版H-TAKENAKA-GR-01は未検証（V-VAL-G-041 inconclusive）で確立していないと明記。注：l.269の『減配の理由は有報に記載がなく』は台帳の記録で裏付けがない（AUD-GEN-TAKENAKA-RSF-01）。"
+ }
+]
