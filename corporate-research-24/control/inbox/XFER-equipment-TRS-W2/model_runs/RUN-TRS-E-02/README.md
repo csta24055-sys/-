@@ -5,7 +5,7 @@
 H-MISI-E-02 の事前登録予測「鋼材価格指数と取込損益が同符号で動き、遅れは0〜1年」は、仮説形成に使われていない価格データで成立するか。為替は交絡か。
 
 ## データ（入力スナップショット）
-- `input_misi_profit.csv`：伊藤忠の MISI 取込損益（FY2010/2014/2017/2020/2023/2024、M-MISI-E-002〜007、S-MISI-E-001 p.49）と FY2025 の代理値（MISI 親会社帰属利益 40,433百万円×50%、M-MISI-E2-024、非監査）。
+- `input_misi_profit.csv`：伊藤忠の MISI 取込損益（FY2010/2014/2017/2020/2023/2024、M-MISI-E-002〜007、S-MISI-E-001 p.49）と FY2025 の代理値（MISI 親会社帰属利益 40,433百万円×50%、M-MISI-E2-024 を基に M-TRS-E-025 として登録、非監査）。
 - `input_boj_cgpi_steel_monthly.csv`：日本銀行 国内企業物価指数 類別・鉄鋼（PRCG20_2200920001、2020年=100、S-TRS-E-008）。
 - `input_fred_wpu1017_monthly.csv`：米国 PPI Steel mill products（WPU1017、S-TRS-E-007）。
 - `input_fred_exjpus_monthly.csv`：円ドル月平均（EXJPUS、S-TRS-E-009、交絡点検用）。
