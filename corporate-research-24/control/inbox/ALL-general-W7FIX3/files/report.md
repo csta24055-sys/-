@@ -1,5 +1,5 @@
 # 24社横断統合｜第一層：総合企業構造研究
-状態：W7修正版・独立再検証済み（監査 AUDIT-ALL-general-W7：needs_fix／修正 ALL-general-W7FIX／再検証 AUDIT-ALL-general-R-W7：pass_with_minor／第2次修正 ALL-general-W7FIX2／再検証 AUDIT-general-RS-W7：pass_with_minor）・未解決の指摘は末尾「独立監査の状況」
+状態：W7修正版（最終監査の指摘対応・再検証待ち）・修正 ALL-general-W7FIX3・2026-12-06
 
 ## 研究範囲と方法
 
@@ -23,7 +23,7 @@
 
 ### 方法
 - **台帳の再分析**：正本台帳（evidence/の資料・レビュー・主張・指標・仮説・検証、shared/の反例）を直接再分析した。24本の個別報告は索引としてだけ使った。報告と台帳が食い違う箇所は台帳に従い、注記した（最終節）。
-- **台帳の規模**：総合層の名前空間で数えた概数は、資料約655、レビュー約698、主張約2,073、指標約4,973、仮説222、検証約407、反例105である。反例の状態は、再検証済み92、還元中11、解決2。
+- **台帳の規模**：総合層の名前空間で数えた概数は、資料約655、レビュー約698、主張約2,073、指標約4,973、仮説222、検証約407、反例105である（件数は旧版ALL-general-W7の作成時の概数）。反例の状態は、2026-12-06時点の反例台帳（shared/counterexamples.jsonl）で、総合層の105件（K-XG-001〜011を含む）すべてが再検証済み（revalidated）である。最後に再検証された2件（K-SANKI-GR-002、K-TAKENAKA-GR-001）は、W7K3が独立に再検証した（V-KRV3-G-001 mixed、V-KRV3-G-002 contradicts）。この2件は本稿の結論の根拠に使っていない。旧版の「再検証済み92、還元中11、解決2」は作成時点の状態で、現在の台帳とは異なる。
 - **モデルラン**：再現可能なモデルランを4本実行し、それぞれにコード・入力スナップショット・出力・READMEを付けた。
   - RUN-ALL-G-01：企業×指標のマトリクス。最新年度と歴史を分けて作り、クラスタ中央値を出した。
   - RUN-ALL-G-02：財務×人材×組織の順位相関。クラスタ内の残差と、経営者出自の層別置換検定を含む。
@@ -43,6 +43,8 @@
     - RUN-ALL-GF2-01：RUN-ALL-GF-01の年度関数の訂正。4月1日・4月時点の値を前年度末の状態として前年度に帰属させる（三機の女性管理職比率M-SANKI-G-077を取り戻した）。
     - RUN-ALL-GF2-02：三機の受注残の厚い年の量と価格。RUN-ALL-GF-02 [C]の訂正版（FY2024の受注残比とFY2020の基準年を加えた）。
     - RUN-ALL-GF2-03：RUN-ALL-GF-03の訂正版。訂正記録と原記録を二重に数えない規則を抽出・集計に入れた。
+- **第3修正版（ALL-general-W7FIX3）**：層の最終監査（FINAL-general-W7、記録audit/reviews/final_general.md）の指摘AUD-FIN-GEN-02〜04と、再検証の残りの指摘AUD-GEN-ALL-RS-01に対応した。新規の資料・指標は登録していない。
+  - RUN-ALL-GF3-01：RUN-ALL-GF-02の再実行。住友商事FY2006の総資産（M-SUMITOMO_CORP-GR-035）を抽出の同義語に加え、FY2005の総資産（C-SUMITOMO_CORP-GR-003の6兆7,119億円）を入力に加えた。方法は変えていない。出力の差は住友商事FY2005→FY2006局面の分母膨張の有無だけで、C-ALL-GF-001の(3)をC-ALL-GF3-001で訂正した。
   - 訂正記録：主張C-ALL-GF2-001〜C-ALL-GF2-003、検証V-ALL-GF2-001（H-HVC-G-002への検証。H-HVC-G-002の作成はXFER-general-HVC-W2で、本タスクは作成に関わっていない）。
 
 ### 記述の区分と証拠の規則
@@ -191,7 +193,7 @@ FY2025には、資本について次の事象があった。
 | 関電 FY2010→FY2014 | −11.4pt | 9年 | 4.62 | 1.95 | なし（損失年を含む） | H-KEPCO-GR-02の作成に使用 |
 | 鹿島 FY2023→FY2024 | −2.2pt | 1年 | 0.85 | 1.18 | 分母（FY2024総資産+10.2%、純資産+4.4%） | 本稿旧版がH-ALL-G-01の形成に使用 |
 | 伊藤忠丸紅鉄鋼 FY2020→FY2021 | −2.8pt | 2年 | 1.06 | 1.88 | なし | 同上 |
-| 住友商事 FY2005→FY2006 | −1.9pt | 1年 | 1.21 | 0.82 | なし | 同上 |
+| 住友商事 FY2005→FY2006 | −1.9pt | 1年 | 1.21 | 0.82 | 分母（FY2006総資産+25.6%、6兆7,119億円→8兆4,305億円。翌FY2007の回復の約91%が総資産の縮小。C-SUMITOMO_CORP-GR-003、M-SUMITOMO_CORP-GR-035、RUN-ALL-GF3-01） | 同上 |
 | 東電 FY2010→FY2011 | −5.4pt | 2年 | 1.71 | 1.17 | 外部資本（C-XG-008） | 比は参考値 |
 | 丸紅 FY2014→FY2015 | −1.29pt | 1年 | 0.22 | 4.58 | 資本性調達（C-MARUBENI-GR-005） | — |
 | 関電 FY2020→FY2021 | −1.7pt | 2年 | 0.40 | 4.94 | 速度の窓にFY2024の外部資本（C-KEPCO-GF-001） | 比は参考値 |
@@ -202,11 +204,11 @@ FY2025には、資本について次の事象があった。
 | 東電 FY2024→FY2025 | −3.3pt | 未回復 | — | — | 一過性の特別損失による純損失（C-ALL-GF-006） | — |
 | エクシオ FY2019→FY2020 | −1.8pt | 未観測（FY2021以降の比率は台帳になし） | — | — | 分母（FY2020総資産+10.5%） | — |
 
-【考察】（C-ALL-GF-001）
+【考察】（C-ALL-GF-001。分母の膨張の件数はC-ALL-GF3-001で訂正）
 - **比の範囲**：資本事象のない回復7件は、比0.55〜1.95で、すべて0.5〜2倍の範囲に入った。
 - **判別力**：この比は、予測年数の分母に回復期の実績速度を使う。構造のない系列（低下幅U(1,6)pt、年変化N(μ,σ²)、μ=0.5〜2、σ=1〜2）でも、回復した事例の71〜93%が比0.5〜2に入る。7件すべてが入る確率は約0.09〜0.58である（RUN-ALL-GF-02 [N]）。したがって7件中7件は、業界をまたぐ回復の規則の証拠にならない。V-VAL-G-001も「1〜2年の回復では判別力が低い」と記している。
 - **事例の独立性**：7件のうち関電はH-KEPCO-GR-02の作成に使われた適合事例で、伊藤忠3件はW6Vで検定済みである。新たに加わる作成者外の事例は3件にとどまり、その3件も本稿の旧版がH-ALL-G-01の形成に使った（H-ALL-G-01にとっては7件すべてが標本内）。旧版の「作成者外で7件中7件（W6Vの4件＋本タスクの3件）」は、関電を含みJ-POWERを含まない別の集合で、誤りである。V-VAL-G-001のJ-POWER FY2020は、年次の低下が1pt未満（28.8→28.5%）で本定義の局面に入らない。
-- **分母の膨張の扱い**：分母の膨張を含む局面は6件ある。回復したのは伊藤忠FY2017・鹿島FY2023の2件で、鹿島FY2021・住友商事FY2025・大成・エクシオは観測終端で未回復か未観測である。回復した分母膨張の事例だけを成功例に数え、未回復の事例を範囲外とする旧版の扱いは非対称で、本稿はこれを改めた。
+- **分母の膨張の扱い**：分母の膨張を含む局面は7件ある（RUN-ALL-GF3-01、C-ALL-GF3-001）。回復したのは伊藤忠FY2017・鹿島FY2023・住友商事FY2005の3件で、住友商事FY2005局面は分母の膨張（FY2006総資産+25.6%）と翌期の縮小の往復による回復である（C-SUMITOMO_CORP-GR-003）。鹿島FY2021・住友商事FY2025・大成・エクシオの4件は観測終端で未回復か未観測である。資本事象のない回復7件のうち3件が分母膨張を含む。旧修正版（C-ALL-GF-001、RUN-ALL-GF-02）は、住友商事FY2005・FY2006の総資産が入力になかったため、この局面を「分母なし」と表示し、分母膨張の局面を6件・回復2件と数えていた（欠測を「なし」と扱った誤り。AUD-FIN-GEN-02）。回復した分母膨張の事例だけを成功例に数え、未回復の事例を範囲外とする旧版の扱いは非対称で、本稿はこれを改めた。
 - **未回復の局面**：未回復・未観測の局面は6件で、旧版の表が載せていなかった東電2局面とエクシオを含む。
 
 ## 共通構造と固有構造
@@ -231,7 +233,7 @@ FY2025には、資本について次の事象があった。
 【考察】この規則は、業界の違いを「成長がどの層で起きるか」に置き換える。商社とエクシオの非弾性は、業種の特性ではない。成長の大半が子会社層やM&Aで起きることの帰結である。
 
 ### 共通構造3：資本の低下と回復の経路（記述統計。回復の規則は未確立）
-【観測事実】自己資本比率の低下と回復には、損失、OCI、分母の膨張・縮小、資本政策（自己株式取得）、外部資本・資本性調達の複数の経路がある（前節の表、C-ALL-GF-001）。資本事象のない回復7件の比は0.55〜1.95だった。
+【観測事実】自己資本比率の低下と回復には、損失、OCI、分母の膨張・縮小、資本政策（自己株式取得）、外部資本・資本性調達の複数の経路がある（前節の表、C-ALL-GF-001、C-ALL-GF3-001）。資本事象のない回復7件の比は0.55〜1.95だった。
 
 【考察】
 - 比0.5〜2への集中は判別力の低い比較の結果で、「回復の時間は業種の制度より低下幅÷上昇速度で決まる」という命題は、本稿のデータでは確かめられない。この命題はH-ALL-G-01（H-KEPCO-GR-02の後継）として登録されているが、独立の検証はまだない（【仮説】）。
@@ -239,7 +241,7 @@ FY2025には、資本について次の事象があった。
 - 回復の経路は局面で分かれる（V-ALL-G-007〜V-ALL-G-009、V-ALL-GF-001）。
   - 利益蓄積（伊藤忠、中部 C-XG-014）
   - OCI（豊田通商 C-TOYOTA_TSUSHO-GF-001、伊藤忠丸紅鉄鋼FY2025 C-MISI-GF-001）
-  - 分母の縮小（住友商事、双日）
+  - 分母の縮小（住友商事FY2007：前年FY2006の膨張の往復、C-SUMITOMO_CORP-GR-003。双日）
   - 資本性調達・外部資本（丸紅、双日、東電、関電FY2024 C-KEPCO-GF-001）
 - 経路の多様性は総合商社に限らず、電力にも見られる（東電は機構の出資、関電は黒字年の公募増資、中部は利益）。
 
@@ -399,7 +401,7 @@ FY2025には、資本について次の事象があった。
 - **H-ALL-G-06**：形成時に三機FY2023・FY2024を使っていない。受注残の厚いFY2023・FY2024の2年に、売上/人（量）と利益率（価格）がともに上がった（C-ALL-GF2-001。旧修正版のC-ALL-GF-005はFY2024の受注残比を欠き、1年としていた）。「量ではなく価格」は、この標本内の観察と合わない。ただしH-ALL-G-06の反証条件（2社とも売上/人が2年連続で+5%超、同時に利益率が横ばい以下）は、三機の利益率が上がっているため発動しない。H-ALL-G-06は未検証のままである。
 
 ### 既存の横断仮説の状況（W4〜W6の検証の集計）
-- **H-XG-01（層別負担）**：支持1、mixed 3、判定不能3。後継のH-ALL-G-05を登録した。
+- **H-XG-01（層別負担）**：W4〜W6の検証は支持1、mixed 3、判定不能3。これに本稿旧版のV-ALL-G-011（mixed）と、独立再検証V-KRV-G-008（contradicts。エクシオの都市インフラでFY2022の低下が資材高・不採算案件の経路で残り、4年後もFY2021の水準に戻らない。C-KRV-G-011）を加えると、2026-12-06時点の検証は9件（支持1、mixed 4、判定不能3、contradicts 1）である。後継のH-ALL-G-05を登録した（未検証）。
 - **H-XG-02（成長経路）**：支持9、mixed 3、判定不能2。維持する。
 - **H-XG-03（受け皿）**：W4〜W6の判定はcontradicts 2、mixed 2、支持1。旧版のV-ALL-G-013（contradicts）はV-ALL-GF-006でmixedに訂正した。反対方向への傾きは弱く、確定は各社の中計最終年度（2027年以降）である。後継のH-ALL-G-02を登録した。
 - **H-XG-04（資本の時定数）**：後継のH-KEPCO-GR-02を経て、H-ALL-G-01へ改訂した。H-KEPCO-GR-02への本稿の検証は、判定不能に訂正した（V-ALL-GF-002）。
@@ -433,16 +435,17 @@ FY2025には、資本について次の事象があった。
 | V-ALL-GF-005 | 予測2を「3局面中1つで成立」とした。正しくは5年中2年（FY2023・FY2024）。判定mixedは不変（第2修正版） | V-ALL-GF2-001 |
 | C-ALL-GF-007 | 三機の女性管理職比率（M-SANKI-G-077）を年度の規則で落としていた。女性管理職比率を含む対はn+1で、値が小さく変わる（第2修正版） | C-ALL-GF2-003 |
 | C-ALL-GF-008 | 「支持指数の変化は最大約0.13」はランの出力で裏付けがない（最大約0.10）。訂正記録の二重計上を防ぐ規則がなかった（第2修正版） | C-ALL-GF2-002 |
+| C-ALL-GF-001 | 住友商事FY2005→FY2006局面の総資産が入力になく、分母膨張を「なし」とした。分母膨張の局面は6件ではなく7件、回復は2件ではなく3件（第3修正版） | C-ALL-GF3-001 |
 
 ### 後継仮説への置換と個別報告の依存関係
-本稿の旧版（ALL-general-W7）は6件の仮説を後継に置き換えた。統括の計算では、次の個別報告が、置き換えられた旧版の仮説を後継と併記せずに引用している。各報告の結論が旧版に依存するかどうかの確認は、別の独立タスク（W7S。結果はshared/models/general_successor_check.mdに記録）が行う。第2修正版の時点で、その集約は、本稿の6件を含む後継版全体について63対（報告24本）を確認し、影響なし25・限定（読み替え）37・結論に影響1（24_EXEO、H-XG-01→H-ALL-G-05、指摘AUD-GEN-EXEO-S-01は修正待ち）としている。本稿は各報告の判定を再確認しておらず、その結果を主張しない。
+本稿の旧版（ALL-general-W7）は6件の仮説を後継に置き換えた。統括の計算では、次の個別報告が、置き換えられた旧版の仮説を後継と併記せずに引用している。各報告の結論が旧版に依存するかどうかの確認は、別の独立タスク（W7S。結果はshared/models/general_successor_check.mdに記録）が行う。第2修正版の時点で、その集約は、本稿の6件を含む後継版全体について63対（報告24本）を確認し、影響なし25・限定（読み替え）37・結論に影響1（24_EXEO、H-XG-01→H-ALL-G-05）としている。2026-12-06時点で、この1件の指摘AUD-GEN-EXEO-S-01は、EXEO-general-W7FIX2の修正とAUDIT-general-RS-W7の再確認（confirmed）を経て解消済み（resolved）である（shared/models/general_successor_check.md）。本稿は各報告の判定を再確認しておらず、その結果を主張しない。
 
 置き換えで変わった点（各後継のchange_reasonの要約）は次のとおりである。
 - **H-KEPCO-GR-02→H-ALL-G-01**：予測3（注入年の上昇は2倍超）が損失年の注入で不成立（V-VAL-G-001）。OCIと分母の経路の欠落（K-TOYOTA_TSUSHO-GR-01、K-SUMITOMO_CORP-GR-001）。予測3を損失のある注入年に限り、範囲を非自発的ショックに限定した。
 - **H-XG-03→H-ALL-G-02**：比較が分子の定義の不一致（空調はCF基準、総合建設は会社集計）に依存していた（V-ALL-G-013）。受け皿ではなく成長投資の構成で分かれるとした。
 - **H-HVC-G-009→H-ALL-G-03**：「実行率約3割」がCF基準の分子と会社定義の分母の不一致に依存していた（V-ALL-G-012）。2社共通の低実行をM&A枠・有形資産に限定した。
 - **H-TRS-G-07→H-ALL-G-04**：兼松で予測2（投資的支出<営業CFの50%）がFY2026上期に不成立（V-ALL-G-001）。余力は大型取得の時点で離散的に変換されるとした。
-- **H-XG-01→H-ALL-G-05**：予測1「専門工事層は−1pt以内」が範囲・窓の定義に依存した（V-ALL-G-011）。負担の深さを契約単位の固定価格の残余リスクに置き、層の平均差とk=2の反発は維持した。
+- **H-XG-01→H-ALL-G-05**：予測1「専門工事層は−1pt以内」が範囲・窓の定義に依存した（V-ALL-G-011）。負担の深さを契約単位の固定価格の残余リスクに置き、層の平均差とk=2の反発は維持した。その後、反例K-EXEO-GR-001の独立再検証V-KRV-G-008（XFER-general-W7K、contradicts）が、エクシオの都市インフラではk=2の反発も観察されない（利益率FY2021 8.47%→FY2025 6.63%、C-KRV-G-011）とした。後継版H-ALL-G-05のk=2の部分は、エクシオを例外とする必要がある（H-ALL-G-05は未検証）。
 - **H-HVC-G-002→H-ALL-G-06**：受注残の厚い局面で売上/人が上がる機構が2社で支持されないとして、価格による調整に置き換えた（V-ALL-G-010）。ただしその根拠のうち三機の部分はV-ALL-GF-005で混在に訂正した。
 
 | 個別報告 | 引用する旧版の仮説 | 後継 |
@@ -486,7 +489,7 @@ FY2025には、資本について次の事象があった。
 - 境界B：連結の範囲・分社・M&A。
 
 量の関係は次のとおりである。
-- **採算**：Δm ≈ c(t) − s·ΔP·u + r·ΔP(t−τ) + e。c(t)は年次共通成分で、総合建設では分散の約8割（C-GCN-G-006）、異業種9社では約5割（C-XG-003）。uは未改定の固定価格比率で、本タスクは層ではなく契約単位で定義した（H-ALL-G-05）。r·ΔP(t−τ)は価格改定による反発で、専門工事ではτ≈2年（C-XG-003）。
+- **採算**：Δm ≈ c(t) − s·ΔP·u + r·ΔP(t−τ) + e。c(t)は年次共通成分で、総合建設では分散の約8割（C-GCN-G-006）、異業種9社では約5割（C-XG-003）。uは未改定の固定価格比率で、本タスクは層ではなく契約単位で定義した（H-ALL-G-05）。r·ΔP(t−τ)は価格改定による反発で、専門工事ではτ≈2年（C-XG-003）。ただしエクシオの都市インフラではこの反発が観察されない（V-KRV-G-008、C-KRV-G-011。【限界】を参照）。
 - **資本**：ΔlnER＝ΔlnE−ΔlnA。Eの経路は、利益・OCI・資本性調達・外部資本・還元（自己株式取得）で、Aの経路は資産の膨張・縮小である。非自発的なショックの回復年数が低下幅÷上昇速度に比例するという命題（H-ALL-G-01）は登録のみで未検証であり、観測された比0.5〜2は判別力の低い記述統計である（C-ALL-GF-001）。
 - **人員**：ΔlnP_本体 ≈ ε·ΔlnC_内部成長 + 0·ΔlnC_M&A。境界Bの変更（分社）では連結が保存される（C-XG-004、C-XG-005、H-XG-02）。人員は粘着的で、需要の変動は売上/人と利益率で吸収される（C-XG-013）。受注残の厚い局面で量と価格のどちらが動くかは社・年で分かれる（C-ALL-GF2-001）。H-ALL-G-06の「量ではなく価格」は未検証の【仮説】である。
 
@@ -497,7 +500,8 @@ FY2025には、資本について次の事象があった。
 - **人員の弾性**：電力（2020年の法的分離）、三菱地所（FY2001の分社）、エクシオ（M&A）は境界変更を含み、長期弾性の対象外である（C-XG-005）。
 - **固定モデルの企業**：統合の作業記録（general_cross_industry.md）は、東京電力、電源開発、竹中、新菱、伊藤忠丸紅鉄鋼、三菱地所設計・東武不動産、エクシオ、関電工を固定モデルとしている。非上場や子会社であるため開示の系列が短く、共通モデルの変数の一部しか観測できない。
 - **専門工事の採算**：専門工事層でも、元請・直接の固定価格契約が多い単体（新菱）では、元請と同じ圧縮が起きる（C-SHINRYO-GR-006）。層ではなく契約単位で見る必要がある。
-- **自己資本比率の低下の経路**：H-ALL-G-01は、資産の膨張による低下を適用範囲に含め、自己株式取得などの資本政策による低下を範囲外とする。住友商事FY2025・鹿島FY2021・エクシオFY2020（分母）は範囲内で未回復または未観測、伊藤忠FY2017・鹿島FY2023（分母）は範囲内で回復した。大成は分母の膨張（FY2023・FY2025）と毎期の自己株式取得（局面内の計約2,301億円。純資産が減ったのはFY2022・FY2024）が混在し、範囲を割り切れない（C-ALL-GF-003）。
+- **専門工事の反発（k=2）の例外**：エクシオの都市インフラでは、FY2022に利益率が8.47%から6.23%へ下がり、FY2023 6.23%、FY2024 5.93%、FY2025 6.63%と4年後もFY2021の水準に戻っていない（C-KRV-G-011）。独立再検証V-KRV-G-008（contradicts）は、反例K-EXEO-GR-001を真とし、H-XG-01の電気通信工事への適用部分が反証され、後継H-ALL-G-05が維持する約2年の反発（k=2）もこのセグメントでは観察されないとした。採算式のr·ΔP(t−τ)の項は、エクシオの建設寄りのセグメントには当てはまらない。連結の回復は主に通信キャリア部門による。形成期間内のデータで、標本外の検定ではない。
+- **自己資本比率の低下の経路**：H-ALL-G-01は、資産の膨張による低下を適用範囲に含め、自己株式取得などの資本政策による低下を範囲外とする。住友商事FY2025・鹿島FY2021・エクシオFY2020（分母）は範囲内で未回復または未観測、伊藤忠FY2017・鹿島FY2023・住友商事FY2005（分母）は範囲内で回復した（C-ALL-GF3-001）。大成は分母の膨張（FY2023・FY2025）と毎期の自己株式取得（局面内の計約2,301億円。純資産が減ったのはFY2022・FY2024）が混在し、範囲を割り切れない（C-ALL-GF-003）。
 - **実行率の定義**：投資実行率は各社の会社定義に依存し、人的投資・不動産開発・工事機械の算入範囲が揃っていない。高砂・三機・兼松の値は暫定である（C-ALL-GF-004）。
 
 ### 【検証】証拠の独立性と、判定の感度（RUN-ALL-G-03）
@@ -562,7 +566,7 @@ FY2025には、資本について次の事象があった。
 ### 【限界】
 - **検証の水準**：会社水準の仮説の検証は、contradictsが69件、支持が24件で、反対方向の判定が多い。個別企業の仮説は、横断の規則よりも反証されやすい。
 - **人材変数**：人材変数は単年度の断面で、歴史的な因果は識別できない。
-- **小標本**：RUN-ALL-GF-01の連関はn=12〜21の66対の探索で、補正後に残る対は少ない。単社の群は残差が0になるため、除いた感度を併記した。
+- **小標本**：RUN-ALL-GF2-01（RUN-ALL-GF-01の訂正版）の連関はn=12〜21の66対の探索で、補正後に残る対は少ない。単社の群は残差が0になるため、除いた感度を併記した。
 - **未確認の記述**：新菱の事業再編計画の認定（S-HVC-G-016）は、内容が未確認である。鹿島FY2022の低下の要因は、原本から分母の膨張と確認した（C-ALL-GF-002）。総資産の増加の内訳は分解していない。
 - **帰無シミュレーション**：比の判別力の評価は、独立正規の年変化による単純なモデルで、自己相関や会計基準の切替えを含まない。規則の否定を証明するものではない。
 - **公正取引委員会の審決・判決**：エクシオに関するもの（S-EXEO-G2-009、S-EXEO-G2-010）は第三者経由で読んだもので、単独の根拠にしていない。
@@ -581,10 +585,10 @@ FY2025には、資本について次の事象があった。
 
 1. **外乱の共通成分**：採算の変動は、業界をまたいで約5割、総合建設の内部では約8割が年次の共通成分である（C-XG-003、C-GCN-G-006）。総合建設で企業に固有の成分は約2割で、経営判断以外の要因も含む。企業間の差は、水準より局面での位相（価格改定の遅れτ、固定価格の残高u）に現れる（【考察】）。
 2. **労働の所在**：労働の所在と人員の反応は、業種より成長経路と対応する（C-XG-004、C-XG-005、C-XG-006、H-XG-02は14件中9件が支持）。最新年度の本体人員シェアは、総合建設で0.51（5社の中央値）、商社で0.03〜0.10、空調・電気工事では社により0.21〜0.79に分かれる。M&Aには本体が反応しない。この構造は、歴史と最新年度で同じ向きである。
-3. **資本**：自己資本比率の低下と回復は、損失・OCI・分母の膨張と縮小・資本政策・外部資本の複数の経路で生じ、経路は業種より局面で分かれる（C-ALL-GF-001）。資本事象のない回復7件の比（実回復年数÷予測年数）は0.55〜1.95だったが、この比較は構造のない系列でも71〜93%が同じ範囲に入る判別力の低いもので、業界をまたぐ回復の規則は確立していない（H-ALL-G-01は登録のみで未検証）。最新年度には、東電FY2025の一過性の特別損失による低下、関電FY2024の黒字年の外部資本、大成の自己株式取得と分母の膨張、鹿島・住友商事の分母の膨張が並ぶ（C-ALL-GF-006、C-KEPCO-GF-001、C-ALL-GF-003、C-ALL-GF-002）。
+3. **資本**：自己資本比率の低下と回復は、損失・OCI・分母の膨張と縮小・資本政策・外部資本の複数の経路で生じ、経路は業種より局面で分かれる（C-ALL-GF-001、C-ALL-GF3-001）。資本事象のない回復7件の比（実回復年数÷予測年数）は0.55〜1.95だったが、この比較は構造のない系列でも71〜93%が同じ範囲に入る判別力の低いもので、業界をまたぐ回復の規則は確立していない（H-ALL-G-01は登録のみで未検証）。最新年度には、東電FY2025の一過性の特別損失による低下、関電FY2024の黒字年の外部資本、大成の自己株式取得と分母の膨張、鹿島・住友商事の分母の膨張が並ぶ（C-ALL-GF-006、C-KEPCO-GF-001、C-ALL-GF-003、C-ALL-GF-002）。
 4. **定義の重要性**：還元された反例のうち、仮説の改訂を要した6件中3件は、比較の定義の不一致から生じた（C-ALL-G-005、C-ALL-GF-004）。投資実行率は、各社の会社定義に従うと受け皿の有無による差が現時点で観測されないが、定義は揃っておらず値は暫定である（H-ALL-G-02は未検証）。専門工事の採算圧縮は、新菱では単体と連結で4倍違う（C-ALL-G-005）。本修正版の訂正の多くも、範囲・集合・年度の不一致による。横断比較の結論は、証拠の重みより、定義と範囲を揃えることに敏感である。
-5. **組織と人材**：経営者の出自（社長、19社）は、財務の水準と関連しなかった。女性管理職比率・給与と本体人員シェアの強い相関は、業界構成の効果である。旧版の「業界内で残る給与と労働生産性の正の関係」は、台帳の現行値では再現しない（クラスタ内+0.20、C-ALL-GF-007）。業界内で残る候補は利益率と株価CAGRなど少数で、探索的な結果にとどまる。主要取引先・親会社の出身者が会長・社長にいることを確認できるのは3社（豊田通商・関電工・エクシオ）で、関電工では価値連鎖上の依存（東電向け約3割、C-KANDENKO-GR-006）と同じ向きに並ぶ（C-ALL-GF-010、C-EIC-G-009）。
-6. **証拠の独立性**：独立原典だけで判定できる結論群は、処分・制度（13件、+0.31で混合）、親子境界・顧客比率（3件、支持）、コスト局面（10件、混合）、損失年（3件）にとどまる。資本・人員・投資の結論は発行体の開示に依存し、資本の回復の独立原典は個人運営の二次資料1件だけである。重みの代替スキームでも結論群の区分は変わらないが、重みはほぼ一定で、この頑健性の検定力は弱い（C-ALL-GF-008）。
+5. **組織と人材**：経営者の出自（社長、19社）は、財務の水準と関連しなかった。女性管理職比率・給与と本体人員シェアの強い相関は、業界構成の効果である。旧版の「業界内で残る給与と労働生産性の正の関係」は、台帳の現行値では再現しない（クラスタ内+0.20、p=0.39、RUN-ALL-GF2-01。C-ALL-GF-007はC-ALL-GF2-003で訂正）。業界内で残る候補は利益率と株価CAGRなど少数で、探索的な結果にとどまる。主要取引先・親会社の出身者が会長・社長にいることを確認できるのは3社（豊田通商・関電工・エクシオ）で、関電工では価値連鎖上の依存（東電向け約3割、C-KANDENKO-GR-006）と同じ向きに並ぶ（C-ALL-GF-010、C-EIC-G-009）。
+6. **証拠の独立性**：独立原典だけで判定できる結論群は、処分・制度（13件、+0.31で混合）、親子境界・顧客比率（3件、支持）、コスト局面（10件、混合）、損失年（3件）にとどまる。資本・人員・投資の結論は発行体の開示に依存し、資本の回復の独立原典は個人運営の二次資料1件だけである。重みの代替スキームでも結論群の区分は変わらないが、重みはほぼ一定で、この頑健性の検定力は弱い（W0との差は最大約0.10、C-ALL-GF2-002〈C-ALL-GF-008の訂正〉）。
 
 ## 出典・独立監査
 
@@ -605,6 +609,10 @@ FY2025には、資本について次の事象があった。
   - 検証1件：V-ALL-GF2-001（V-ALL-GF-005の訂正、H-HVC-G-002、independent_reviewer「ALL-general-W7FIX2 (opus/high)」）。本タスクはH-HVC-G-002の作成にも、H-ALL-G-01〜06の作成にも関わっていない。後継のH-ALL-G-06は検証していない。
   - モデルラン3本：RUN-ALL-GF2-01〜RUN-ALL-GF2-03（コード・入力スナップショット・抽出スクリプト・出力・README）。
   - 新規資料・新規指標：なし。
+- **第3修正版（ALL-general-W7FIX3）の追加記録**：
+  - 主張1件：C-ALL-GF3-001（C-ALL-GF-001の訂正。分母膨張の局面7件・回復3件）。
+  - モデルラン1本：RUN-ALL-GF3-01（RUN-ALL-GF-02の再実行。住友商事FY2005・FY2006の総資産を入力に追加）。RUN-ALL-GF2-03のREADMEの入力・主結果の行を、そのランの実際の入力・出力に合わせて書き直した。
+  - 新規資料・新規指標・検証記録：なし。H-ALL-G-01〜06は検証していない。
 - **新規資料**：登録していない。丸紅の第92期有報（S-MARUBENI-G2-001）p.27は原本を再取得して読み直した。本修正版は、S-KAJIMA-G-001、S-TAISEI-G-001、S-KEPCO-G-001の原本を再取得して読み直した。
 - **主に依拠した資料**：
   - 各社の有価証券報告書・半期報告書：S-KAJIMA-G-001、S-TAISEI-G-001、S-SANKI-G-001、S-TAKASAGO-G-001、S-KANEMATSU-G-002、S-SUMITOMO_CORP-G2-002、S-MISI-G-012、S-KEPCO-GR-002。
@@ -614,7 +622,7 @@ FY2025には、資本について次の事象があった。
 
 ### 記録の訂正の反映
 - **関電工**：東電グループ向け比率の読みは、C-KANDENKO-G-015ではなく、訂正後のC-KANDENKO-GR-006に従った。
-- **中部電力**：配当性向61.1%（M-CHUBU-G-038）は単体の値で、連結の配当性向は23.2%である（record_corrections.md）。報告書03_CHUBUの本文は、連結の値と読める記述のまま未訂正と、W6Vが指摘している。本稿は台帳の訂正に従い、61.1%を連結の値として用いていない。
+- **中部電力**：配当性向61.1%（M-CHUBU-G-038）は単体の値で、連結の配当性向は23.2%である（record_corrections.md）。報告書03_CHUBUの本文は、W7修正（指摘AUD-GEN-CHUBU-01、2026-12-06時点でresolved）で「提出会社61.1%、連結23.2%」に訂正済みである。本稿は台帳の訂正に従い、61.1%を連結の値として用いていない。
 - **その他の訂正**：本稿は、C-MEC-G-018（訂正後C-RED-G-006）、C-SANKI-G-027（訂正後C-SANKI-GR-009）、C-TAKENAKA-G2-018（訂正後C-TAKENAKA-GR-009）の訂正前の内容には依拠していない。
 - **個別監査の訂正（本修正版で反映）**：
   - 豊田通商：C-TOYOTA_TSUSHO-GR-006のOCI約3,343億円は、訂正記録C-TOYOTA_TSUSHO-GF-001（親会社帰属OCI約2,672億円）と併せてのみ引用する。
@@ -629,14 +637,15 @@ FY2025には、資本について次の事象があった。
 3. **未確定の判定**：還元反例への判定のうち、V-ALL-G-001（兼松）は、FY2026通期の確定前の暫定判定である。
 4. **判定待ちの予測**：改訂仮説の予測の多くは、2027〜2029年に判定期日がある。
 5. **符号化の判断**：経営者の出自と結論群の符号化は、本タスクの判断である。第三者による再符号化は行っていない。
-6. **後継仮説の引用**：旧版の改訂で置き換えられた仮説（H-KEPCO-GR-02、H-XG-01、H-XG-03、H-HVC-G-009、H-HVC-G-002、H-TRS-G-07）を後継と併記せずに引用する個別報告は13本・24件ある（一覧は「横断仮説・検証・反例」）。各報告への影響の確認は別の独立タスク（W7S）が行い、集約（shared/models/general_successor_check.md）では結論に影響する対が1件（24_EXEO）残る。
+6. **後継仮説の引用**：旧版の改訂で置き換えられた仮説（H-KEPCO-GR-02、H-XG-01、H-XG-03、H-HVC-G-009、H-HVC-G-002、H-TRS-G-07）を後継と併記せずに引用する個別報告は13本・24件ある（一覧は「横断仮説・検証・反例」）。各報告への影響の確認は別の独立タスク（W7S）が行い、集約（shared/models/general_successor_check.md）で結論に影響するとされた1件（24_EXEO、AUD-GEN-EXEO-S-01）は、2026-12-06時点で修正と独立の再確認を経て解消済み（resolved）である。
 7. **最新年度の下限**：最新年度の比較は下限FY2023とした。兼松・エクシオの自己資本比率など、台帳に新しい値がない変数は比較から除いた。
 
 ### 独立監査
 - **統合監査**：AUDIT-ALL-general-W7（独立監査者、2026-12-06）。判定はneeds_fix（critical 0、major 6、minor 10）。記録はaudit/reviews/general_ALL.md。
 - **本修正版**：ALL-general-W7FIX（opus/xhigh、2026-12-06）が、16件の指摘すべてに対応した。対応の内容はaudit/findings/general_ALL_fixlog.mdに記す。
 - **再検証**：major 6件の修正は、監査者以外の担当が原典と台帳の現行値で再確認するまで、完成扱いにしない。
-- **再検証（R-W7）**：AUDIT-ALL-general-R-W7（opus/xhigh、2026-12-06）が修正版を再検証し、16件すべてをconfirmedとした（判定pass_with_minor。記録はaudit/reviews/general_ALL_recheck.md）。同時に起票したminor 6件（AUD-ALL-GEN-R-01〜06）に、第2修正版ALL-general-W7FIX2（opus/high、2026-12-06）が対応した。対応の内容はaudit/findings/general_ALL_fixlog2.mdに記す。第2修正版の修正も、修正者以外の担当の再確認を待つ。
+- **再検証（R-W7）**：AUDIT-ALL-general-R-W7（opus/xhigh、2026-12-06）が修正版を再検証し、16件すべてをconfirmedとした（判定pass_with_minor。記録はaudit/reviews/general_ALL_recheck.md）。同時に起票したminor 6件（AUD-ALL-GEN-R-01〜06）に、第2修正版ALL-general-W7FIX2（opus/high、2026-12-06）が対応した。対応の内容はaudit/findings/general_ALL_fixlog2.mdに記す。第2修正版の修正は、AUDIT-general-RS-W7が再確認した（判定pass_with_minor。記録はaudit/reviews/general_ALL_recheck2.md）。
+- **最終監査と第3修正版**：層の最終監査FINAL-general-W7（記録audit/reviews/final_general.md）が、本稿に指摘3件（AUD-FIN-GEN-02 major、AUD-FIN-GEN-03・04 minor）を起票した。これと再検証の残りの指摘AUD-GEN-ALL-RS-01（minor）に、第3修正版ALL-general-W7FIX3（opus/high、2026-12-06）が対応した。対応の内容はaudit/findings/general_ALL_fixlog3.mdに記す。第3修正版の修正は、修正者以外の担当の再確認を待つ。
 - **独立性**：旧版の作成者（ALL-general-W7）も本修正版も、H-ALL-G-01〜H-ALL-G-06を検証していない。本修正版の検証記録は、すべて旧版の検証記録の訂正である。
 
 <!-- AUDIT-STATUS-START -->
@@ -654,252 +663,3 @@ FY2025には、資本について次の事象があった。
 - 反例の独立再検証（発見元以外による）：K-TOYOTA_TSUSHO-GR-01：V-ALL-G-003 mixed（訂正済→V-ALL-GF-001）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-001 mixed・V-ALL-GF-002 inconclusive；K-KEPCO-GR-001：V-ALL-G-002 contradicts（訂正済→V-ALL-GF-003）・V-ALL-G-004 mixed（訂正済→V-ALL-GF-002）・V-ALL-GF-002 inconclusive・V-ALL-GF-003 contradicts；K-SANKI-GR-001：V-ALL-G-010 mixed（訂正済→V-ALL-GF-005）・V-ALL-GF-005 mixed（訂正済→V-ALL-GF2-001）・V-ALL-GF2-001 mixed；K-TAKASAGO-GR-001：V-ALL-G-012 mixed；K-TAKASAGO-GR-002：V-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixed；K-EXEO-GR-001：V-KRV-G-008 contradicts（真の反例）・発見者の判定と不一致。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むこと。
 
 <!-- AUDIT-STATUS-END -->
-
-<!-- AUTO-SOURCES-START -->
-
-### 出典表（自動生成：本文の引用IDから正本台帳で解決）
-
-本文引用ID 268 件、解決された資料 124 件（同一原典は duplicate_of を表示）。
-
-| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
-|---|---|---|---|---|---|---|
-| S-MARUBENI-G2-001 | 丸紅株式会社 有価証券報告書 第92期（平成27年度） | 丸紅株式会社 / EDINET | 2016-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007V9S.pdf | partial |  |
-| S-KAJIMA-G-001 | 鹿島建設 有価証券報告書 第129期（2025年4月〜2026年3月） | 鹿島建設株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf | partial | S-KAJIMA-E-001 |
-| S-TAISEI-G-001 | DATABOOK 2026年3月（連結・個別 5期データ） | 大成建設株式会社 | 2026 | https://www.taisei.co.jp/ir/data/databook/pdf/databook.pdf | partial |  |
-| S-KEPCO-G-001 | 関西電力 有価証券報告書 第102期（FY2025） | 関西電力株式会社（EDINET E04499） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFXZ.pdf | partial |  |
-| S-MISI-G-012 | 2021年度 決算報告資料（FY2021通期） | 伊藤忠丸紅鉄鋼株式会社 | 2022 | https://www.benichu.com/wp/images/news/20220510-1.pdf | full |  |
-| S-TEPCO-G-001 | 東京電力ホールディングス 有価証券報告書 第102期（2025年度） | 東京電力ホールディングス株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIHR.pdf | partial |  |
-| S-TOYOTA_TSUSHO-G-001 | 豊田通商 有価証券報告書 第105期 | 豊田通商株式会社 (EDINET) | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD8J.pdf | partial | S-TOYOTA_TSUSHO-E-001 |
-| S-SANKI-G-001 | 有価証券報告書 第102期（三機工業株式会社） | 三機工業株式会社（EDINET提出） | 2026-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH3A.pdf | partial |  |
-| S-HVC-G-006 | 三機工業 有価証券報告書 第97期 | 三機工業株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LKCW.pdf | partial |  |
-| S-HVC-E-023 | 三機工業 有価証券報告書 第97期（2020年4月1日〜2021年3月31日）EDINET書類 S100LKCW | 三機工業株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LKCW.pdf | partial | S-HVC-G-006 |
-| S-HVC-G-016 | 経済産業省 産業競争力強化法 事業再編計画認定（令和6年9月19日、新菱ホールディングス）— 検索エンジン索引抽出による内容 | 経済産業省 | 2024-09-19 | https://www.meti.go.jp/policy/jigyou_saisei/PDF/20240919_1.pdf | metadata_only | S-SHINRYO-G-047 |
-| S-EXEO-G2-009 | 公正取引委員会 審決 平成3年（判）第4号 （株）協和エクシオに対する件（課徴金の納付を命ずる審決） | 公正取引委員会 | 1994-03-30 | https://snk.jftc.go.jp/DC005/H060330H03J01000004_ | not_retrieved |  |
-| S-EXEO-G2-010 | 東京高等裁判所 平成6年（行ケ）第80号 審決取消請求事件判決（株式会社協和エクシオ原告） | 東京高等裁判所（公正取引委員会審決等データベース掲載） | 1996-03-29 | https://snk.jftc.go.jp/DC005/H080329H06G09000080_ | not_retrieved |  |
-| S-XG-002 | 東京電力株式会社 有価証券報告書 第91期（2014年度） | 東京電力株式会社（EDINET提出） | 2015-06-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005BPY.pdf | partial |  |
-| S-CHUBU-G-002 | 中部電力株式会社 有価証券報告書 第92期(2015-04〜2016-03) | 中部電力株式会社 (EDINET提出) | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007UCF.pdf | partial |  |
-| S-KEPCO-GR-001 | 関西電力 有価証券報告書 第90期（FY2013） | 関西電力株式会社（EDINET E04499） | 2014-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1002CFJ.pdf | partial |  |
-| S-KEPCO-GR-002 | 関西電力 有価証券報告書 第91期（FY2014） | 関西電力株式会社（EDINET E04499） | 2015-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100563Y.pdf | partial |  |
-| S-KEPCO-G-004 | 関西電力 有価証券報告書 第96期（FY2019） | 関西電力株式会社（EDINET E04499） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IRRA.pdf | partial |  |
-| S-KEPCO-G-003 | 関西電力 有価証券報告書 第99期（FY2022） | 関西電力株式会社（EDINET E04499） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R4SI.pdf | partial |  |
-| S-SOJITZ-GR-001 | 双日株式会社 有価証券報告書 第4期（2006年4月1日〜2007年3月31日） | 双日株式会社（同社IRサイト「有価証券報告書」一覧に掲載の法定開示書類） | 2007-06-27 | http://s3-ap-northeast-1.amazonaws.com/sojitz-doc/pdf/jp/ir_202405/reports/vsecurity/070703.pdf | partial |  |
-| S-SOJITZ-G-006 | the-shashi.com「ニチメンと日商岩井が統合｜2003年・双日の決断」 | the-shashi.com（個人運営の企業研究サイト・二次資料） | 2026-08-04 | https://the-shashi.com/tse/2768/decisions/nichimen-nissho-integration-2003/ | full |  |
-| S-SUMITOMO_CORP-G2-002 | 住友商事株式会社 有価証券報告書 第140期（2007年4月〜2008年3月）（会社IRサイト掲載の提出データ出力版） | 住友商事（EDINET提出データの出力版） | 2008-06-20 | https://www.sumitomocorp.com/-/media/Files/hq/ir/report/yuho/2007/yuho140.pdf | partial |  |
-| S-TRG-G-001 | 丸紅株式会社 有価証券報告書 第97期（2020年4月1日〜2021年3月31日） | 丸紅株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LO78.pdf | partial |  |
-| S-TOYOTA_TSUSHO-GR-001 | 豊田通商 平成29年3月期 決算短信〔IFRS〕（連結）（2017年6月23日、前連結会計年度＝2016年3月期のIFRS組替値を含む） | 豊田通商株式会社 | 2017-06-23 | https://www.toyota-tsusho.com/ir/earnings-presentations/upload_files/Kessan%20Tanshi%20IFRS0623.pdf | partial |  |
-| S-TOYOTA_TSUSHO-G-006 | 豊田通商 有価証券報告書 第94期 | 豊田通商株式会社 (EDINET) | 2015-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1004ZK6.pdf | partial |  |
-| S-MISI-G-007 | 2025年度 決算報告資料（FY2025通期） | 伊藤忠丸紅鉄鋼株式会社 | 2026 | https://www.benichu.com/wp/images/news/20260501-ppt-final.pdf | full |  |
-| S-XG-001 | 建設工事費デフレーター（2020年度基準）年度次 | 国土交通省 総合政策局 情報政策課 建設経済統計調査室 | 2026-11-13 | https://www.mlit.go.jp/statistics/details/content/defnendo_261113.xlsx | full |  |
-| S-KAJIMA-G-002 | 鹿島建設 有価証券報告書 第120期（平成28年4月〜平成29年3月） | 鹿島建設株式会社（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AF55.pdf | partial |  |
-| S-SHIMIZU-G-003 | 清水建設 有価証券報告書 第117期（EDINET S100G7RN） | 関東財務局長提出（EDINET） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100G7RN.pdf | partial |  |
-| S-GCN-G-010 | 大成建設 有価証券報告書 第157期（EDINET S100AMTW） | 大成建設（EDINET提出） | 2017-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AMTW.pdf | partial | S-GCN-E-018 |
-| S-GCN-G-015 | 大林組 有価証券報告書 第114期（EDINET S100DD1L） | 大林組（EDINET提出） | 2018-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100DD1L.pdf | partial |  |
-| S-TAKENAKA-G2-004 | 有価証券報告書 第80期(2017年12月期) 株式会社竹中工務店 (EDINET S100CLF1) | 株式会社竹中工務店 / 金融庁EDINET | 2018-03-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100CLF1.pdf | full |  |
-| S-GCN-G-006 | 鹿島建設 有価証券報告書 第118期（EDINET S1004YQZ） | 鹿島建設（EDINET提出） | 2015-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1004YQZ.pdf | partial |  |
-| S-SHIMIZU-G-001 | 清水建設 有価証券報告書 第124期（EDINET S100YDXD） | 関東財務局長提出（EDINET） | 2026-06-22 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf | partial |  |
-| S-TAISEI-G2-001 | 有価証券報告書－第166期(2025/04/01－2026/03/31)（EDINET書類ID S100YBGF） | 大成建設株式会社（EDINET提出） | 2026-06-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGF.pdf | full | S-TAISEI-E-001 |
-| S-OBAYASHI-G2-001 | 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YITC.pdf | full | S-OBAYASHI-E-001 |
-| S-TAKENAKA-G2-001 | 有価証券報告書 第88期(2025年12月期) 株式会社竹中工務店 (EDINET S100XU22) | 株式会社竹中工務店 / 金融庁EDINET | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | full | S-TAKENAKA-G-001 |
-| S-TAKASAGO-G-001 | 高砂熱学工業 有価証券報告書 第146期 | 高砂熱学工業株式会社（EDINET提出） | 2026-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDOU.pdf | full | S-TAKASAGO-E-001 |
-| S-EIC-G-001 | 株式会社関電工 有価証券報告書 第91期（2004年4月〜2005年3月） | 株式会社関電工 | 2005-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/91_yukasyoken.pdf | partial |  |
-| S-EXEO-G2-003 | 株式会社協和エクシオ 有価証券報告書 第66期（2019年4月〜2020年3月） | 株式会社協和エクシオ | 2020 | https://www.exeo.co.jp/wp-content/uploads/2020/06/yuuhou202003.pdf | partial |  |
-| S-PWR-G-006 | FRED: Global price of LNG, Asia (PNGASJPUSDM, 月次, USD/MMBtu; IMF Primary Commodity Prices) | Federal Reserve Bank of St. Louis（原典IMF） |  | https://fred.stlouisfed.org/graph/fredgraph.csv?id=PNGASJPUSDM | full |  |
-| S-PWR-G-009 | FRED: Japanese Yen to U.S. Dollar Spot Exchange Rate (EXJPUS, 月次) | Federal Reserve Bank of St. Louis（原典FRB H.10） |  | https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXJPUS | full |  |
-| S-TEPCO-G-002 | 東京電力ホールディングス 有価証券報告書 第93期（2016年度、HD制移行初年度） | 東京電力ホールディングス株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AP4S.pdf | partial |  |
-| S-TEPCO-G-006 | 東京電力ホールディングス 半期報告書 第103期中 | 東京電力ホールディングス株式会社（EDINET提出） | 2026-11-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZFEA.pdf | partial |  |
-| S-CHUBU-GR-001 | 中部電力株式会社 半期報告書 第103期中(2026-04-01〜2026-09-30) | 中部電力株式会社（EDINET提出） | 2026-11-16 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z5SL.pdf | partial |  |
-| S-KAJIMA-GR-001 | 鹿島建設 半期報告書 第130期中（2026-04-01〜2026-09-30）（EDINET S100ZDXJ） | 鹿島建設株式会社（EDINET提出） | 2026-11-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZDXJ.pdf | partial |  |
-| S-KANEMATSU-G-002 | 兼松株式会社 半期報告書 第133期中（2026年4月〜2026年9月） | 兼松株式会社（EDINET提出） | 2026-11-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZF30.pdf | partial |  |
-| S-TRS-G-001 | 兼松株式会社 有価証券報告書 第132期（2025年4月〜2026年3月） | 兼松株式会社（会社IRサイト掲載、EDINET提出書類と同一体裁） | 2026-06-22 | https://www.kanematsu.co.jp/securities_reports/SR_2026_4q | partial |  |
-| S-KANEMATSU-G-001 | 兼松株式会社 有価証券報告書 第131期（2024年4月〜2025年3月） | 兼松株式会社（EDINET提出） | 2025-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7BP.pdf | partial | S-KANEMATSU-E-001 |
-| S-OBAYASHI-G2-006 | 半期報告書 第123期中（2026年4月1日〜2026年9月30日） | 株式会社大林組（EDINET提出） | 2026-11-13 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZGCH.pdf | full | S-OBAYASHI-G-002 |
-| S-EIC-G-017 | 株式会社関電工 有価証券報告書 第112期（2025年4月〜2026年3月） | 株式会社関電工 | 2026-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/1ae156d299d975e3cc7c46053e558d9f921bd0a6.pdf | partial |  |
-| S-MISI-G-011 | 2022年度 決算報告資料（FY2022通期） | 伊藤忠丸紅鉄鋼株式会社 | 2023 | https://www.benichu.com/wp/images/news/230509.pdf | full |  |
-| S-MISI-G-010 | 2023年度 決算報告資料（FY2023通期） | 伊藤忠丸紅鉄鋼株式会社 | 2024 | https://www.benichu.com/wp/images/news/20240508.pdf | full |  |
-| S-MISI-G-008 | 2026年度 第2四半期決算報告資料 | 伊藤忠丸紅鉄鋼株式会社 | 2026-11-04 | https://www.benichu.com/wp/images/news/20261104.pdf | full |  |
-| S-TAISEI-GR-003 | アナリスト向け説明会 社長スピーチの要約・主な質疑応答（2027年3月期 第2四半期 決算説明会） | 大成建設株式会社 | 2026-11 | https://www.taisei.co.jp/ir/zip/ir_20261124.zip?member=アナリスト向け説明会_社長スピーチの要約・主な質疑応答.pdf | full |  |
-| S-SUMITOMO_CORP-G-001 | 住友商事株式会社 有価証券報告書 第158期（2025年4月〜2026年3月） | 関東財務局提出（EDINET） | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YARD.pdf | partial |  |
-| S-SUMITOMO_CORP-G2-001 | 住友商事株式会社 有価証券報告書 第148期（2015年4月〜2016年3月） | 関東財務局提出（EDINET） | 2016-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007V4T.pdf | partial |  |
-| S-TRG-G-002 | 住友商事株式会社 有価証券報告書 第153期（2020年4月1日〜2021年3月31日） | 住友商事株式会社（EDINET提出） | 2021-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJW1.pdf | partial |  |
-| S-RED-G-001 | 三菱地所株式会社 有価証券報告書 第96期（自社IRライブラリ掲載PDF） | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2000-06 | https://www.mec.co.jp/ir/library/2000/4Q/mec96y_0.pdf | partial | S-MEC-E-002 |
-| S-CHUBU-G-001 | 中部電力株式会社 有価証券報告書 第102期(2025-04〜2026-03) | 中部電力株式会社 (EDINET提出) | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDH0.pdf | partial |  |
-| S-JPOWER-G-002 | 電源開発 有価証券報告書 第74期（2025-04〜2026-03） | EDINET（関東財務局提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YISC.pdf | full |  |
-| S-ITOCHU-G-002 | 統合レポート2026（2025年度＝2026年3月期） | 伊藤忠商事株式会社 | 2026 | https://www.itochu.co.jp/ja/files/ar2026J.pdf | partial |  |
-| S-ITOCHU-G2-001 | 伊藤忠商事 有価証券報告書 第102期（2025年4月1日〜2026年3月31日）EDINET S100YA6H | 伊藤忠商事株式会社（金融庁EDINET提出） | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YA6H.pdf | partial | S-ITOCHU-E-002 |
-| S-MARUBENI-G-001 | 丸紅株式会社 有価証券報告書 第102期（2025年度） | 丸紅株式会社 / EDINET | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAY4.pdf | partial |  |
-| S-SOJITZ-G-001 | 双日株式会社 有価証券報告書 第23期（2025年4月1日〜2026年3月31日） | 双日株式会社（EDINET提出書類） | 2026-06-09 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y9EI.pdf | partial | S-SOJITZ-E-009 |
-| S-SUMITOMO_CORP-G2-003 | 住友商事株式会社 有価証券報告書 第158期（2025年4月〜2026年3月）（W1B追加読了：人財・リスク・沿革） | 関東財務局提出（EDINET） | 2026-06-12 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YARD.pdf | partial | S-SUMITOMO_CORP-G-001 |
-| S-KANEMATSU-G-003 | 兼松株式会社 有価証券報告書 第121期（2014年4月〜2015年3月） | 兼松株式会社（EDINET提出） | 2015-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100531W.pdf | partial | S-KANEMATSU-E-002 |
-| S-MEC-G-001 | 三菱地所株式会社 有価証券報告書 第122期（2025年度） | 三菱地所株式会社（EDINET提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBLA.pdf | partial |  |
-| S-TOBU_REAL_ESTATE-G-012 | 東武鉄道株式会社 第206期有価証券報告書（EDINET E04094） | 東武鉄道株式会社 | 2026-06-22 | https://www.tobu.co.jp/file.jsp?id=87556 | partial |  |
-| S-OBAYASHI-G-001 | 株式会社大林組 有価証券報告書 第122期（2025年4月1日〜2026年3月31日） | 株式会社大林組（関東財務局提出） | 2026-06-24 | https://data.swcms.net/file/obayashi-ir/dam/jcr:f180e467-5834-4ba0-ab54-c456f6181cc6/S100YITC.pdf（大林組IR掲載、EDINET書類番号S100YITC） | partial | S-OBAYASHI-E-001 |
-| S-TAKENAKA-G-001 | 株式会社竹中工務店 有価証券報告書 第88期（2025年1月1日〜2025年12月31日） | 株式会社竹中工務店（EDINET E00169、近畿財務局提出） | 2026-03-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU22.pdf | partial |  |
-| S-EXEO-G2-004 | 株式会社協和エクシオ 有価証券報告書 第67期（2020年4月〜2021年3月） | 株式会社協和エクシオ | 2021 | https://www.exeo.co.jp/wp-content/uploads/2021/06/yuuhou202103-1.pdf | partial |  |
-| S-EXEO-G-001 | エクシオグループ 有価証券報告書 第72期（2025年4月〜2026年3月） | エクシオグループ株式会社 | 2026-06-24 | https://www.exeo.co.jp/wp-content/uploads/2026/06/yuuhou202603.pdf | partial |  |
-| S-KANDENKO-G-006 | 2026年3月期 決算短信〔日本基準〕（連結）関電工 | 株式会社関電工（JPX/TDnet） | 2026-04-28 | https://www2.jpx.co.jp/disc/19420/081220260601556468_tse-acedjpsm-19420-20260601319420-ixbrl.htm | partial | S-KANDENKO-E-009 |
-| S-KANDENKO-G-001 | 株式会社関電工 有価証券報告書 第111期（2024年4月〜2025年3月） | 株式会社関電工（EDINET提出） | 2025-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0RO.pdf | partial | S-KANDENKO-E-001 |
-| S-KANDENKO-G-002 | 株式会社関電工 有価証券報告書の訂正報告書 第111期 | 株式会社関電工（EDINET提出） | 2025-07-30 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WEYP.pdf | full |  |
-| S-PWR-G-001 | 中部電力株式会社 有価証券報告書 第97期(2020-04〜2021-03) | 中部電力株式会社（EDINET提出） | 2021-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LNJL.pdf | partial |  |
-| S-EXEO-G-002 | 株式会社協和エクシオ 有価証券報告書 第60期（平成25年4月〜平成26年3月） | 株式会社協和エクシオ | 2014 | https://www.exeo.co.jp/wp-content/uploads/2020/03/yuuhou2603.pdf | partial |  |
-| S-EXEO-G-005 | エクシオグループ 有価証券報告書 第68期（2021年4月〜2022年3月） | エクシオグループ株式会社 | 2022 | https://www.exeo.co.jp/wp-content/uploads/2022/06/yuuhou202203.pdf | partial |  |
-| S-EIC-G-020 | エクシオグループ株式会社 有価証券報告書 第69期（2022年4月〜2023年3月） | エクシオグループ株式会社（旧 協和エクシオ） | 2023-06 | https://www.exeo.co.jp/wp-content/uploads/2023/06/yuuhou202303.pdf | partial |  |
-| S-TAKASAGO-G-006 | 高砂熱学工業 有価証券報告書 第140期 | 高砂熱学工業株式会社（EDINET提出） | 2020-07-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100JAKV.pdf | partial | S-TAKASAGO-E-003 |
-| S-HVC-G-002 | 高砂熱学工業 有価証券報告書 第141期 | 高砂熱学工業株式会社（EDINET提出） | 2021-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LL2N.pdf | partial |  |
-| S-HVC-G-008 | 三機工業 有価証券報告書 第99期 | 三機工業株式会社（EDINET提出） | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R2EJ.pdf | partial |  |
-| S-SANKI-G-002 | 有価証券報告書 第91期（三機工業株式会社） | 三機工業株式会社（EDINET提出） | 2015-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005613.pdf | partial | S-SANKI-E-002 |
-| S-SANKI-G-003 | 有価証券報告書 第96期（三機工業株式会社） | 三機工業株式会社（EDINET提出） | 2020-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IS9R.pdf | partial |  |
-| S-KEPCO-G-002 | 関西電力 有価証券報告書 第92期（FY2015） | 関西電力株式会社（EDINET E04499） | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZVB.pdf | partial |  |
-| S-PWR-G-002 | 中部電力株式会社 有価証券報告書 第98期(2021-04〜2022-03) | 中部電力株式会社（EDINET提出） | 2022-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100NM6F.pdf | partial |  |
-| S-TRG-G-003 | 双日株式会社 有価証券報告書 第18期（2020年4月1日〜2021年3月31日） | 双日株式会社（EDINET提出） | 2021-06-18 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJNH.pdf | partial | S-SOJITZ-E-004 |
-| S-TRS-G-003 | 兼松株式会社 有価証券報告書 第128期（2021年4月〜2022年3月） | 兼松株式会社（会社IRサイト掲載） | 2022-06-24 | https://www.kanematsu.co.jp/securities_reports/SR_2022_4q | partial |  |
-| S-TRS-G-004 | 兼松株式会社 有価証券報告書 第129期（2022年4月〜2023年3月） | 兼松株式会社（会社IRサイト掲載） | 2023-06-27 | https://www.kanematsu.co.jp/securities_reports/SR_2023_4q | partial |  |
-| S-TRS-G-008 | 兼松株式会社 2025年3月期 決算短信〔IFRS〕（連結） | 兼松株式会社（TDnet適時開示、IRサイト経由） | 2025-05-08 | https://ssl4.eir-parts.net/doc/8020/tdnet/2603689/00.pdf | partial |  |
-| S-TOBU_REAL_ESTATE-G-005 | 東武不動産 数字で知る東武不動産（採用サイト） | 東武不動産株式会社 | 2026-06-01 | https://www.tobu-re.co.jp/recruit/data/ | full |  |
-| S-OBAYASHI-GR-001 | 株式会社大林組 有価証券報告書 第118期（2021年4月1日〜2022年3月31日） | 株式会社大林組（関東財務局提出、大林組IRサイト掲載） | 2022-06-24 | https://ir.obayashi.co.jp/ja/ir/data/fsa/main/03/teaserItems3/0/linkList/0/link/118_20220331.pdf | partial |  |
-| S-SHIMIZU-G-002 | 清水建設 有価証券報告書 第122期（EDINET S100TSMP） | 関東財務局長提出（EDINET） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSMP.pdf | partial | S-SHIMIZU-E-002 |
-| S-EIC-G-014 | 株式会社関電工 有価証券報告書 第108期（2021年4月〜2022年3月） | 株式会社関電工 | 2022-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OAUS.pdf | partial | S-KANDENKO-E-003 |
-| S-KANDENKO-G-003 | 株式会社関電工 有価証券報告書 第102期（平成27年4月〜平成28年3月） | 株式会社関電工（EDINET提出） | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007ZR3.pdf | partial | S-KANDENKO-E-008 |
-| S-KANDENKO-G-005 | 株式会社関電工 有価証券報告書 第107期（2020年4月〜2021年3月） | 株式会社関電工（EDINET提出） | 2021-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LJ2W.pdf | partial | S-KANDENKO-E-006 |
-| S-HVC-G-013 | 新日本空調 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） | 新日本空調株式会社（TDnet） | 2026-11-12 | https://www.release.tdnet.info/inbs/140120261111573175.pdf | partial |  |
-| S-SHINRYO-G-013 | 2020年9月期（第65期）単体貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_65.pdf | full |  |
-| S-SHINRYO-GR-001 | 2021年9月期（第66期）単体貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_66.pdf | full | S-HVC-E-035 |
-| S-SHINRYO-GR-002 | 2022年9月期（第67期）単体貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_67.pdf | full | S-HVC-E-036 |
-| S-SHINRYO-GR-003 | 2023年9月期（第68期）単体貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_68.pdf | full | S-HVC-E-037 |
-| S-SHINRYO-G-012 | 2024年9月期（第69期）単体貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_69.pdf | full |  |
-| S-SHINRYO-G-011 | 2025年9月期（第70期）単体貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_70.pdf | full | S-SHINRYO-E-008 |
-| S-SHINRYO-G-010 | 2020年9月期（第65期）連結貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_65_consolidated.pdf | full | S-SHINRYO-E-010 |
-| S-SHINRYO-G-005 | 2025年9月期（第70期）連結貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_70_consolidated.pdf | full | S-SHINRYO-E-007 |
-| S-SHINRYO-G-008 | 2022年9月期（第67期）連結貸借対照表・損益計算書 | 新菱冷熱工業 |  | https://www.shinryo.com/assets/img/corp/pdf/bspl_67_consolidated.pdf | full |  |
-| S-EIC-G-013 | 株式会社関電工 有価証券報告書 第106期（2019年4月〜2020年3月） | 株式会社関電工 | 2020-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100IWCB.pdf | partial | S-KANDENKO-E-005 |
-| S-EIC-G-015 | 株式会社関電工 有価証券報告書 第109期（2022年4月〜2023年3月） | 株式会社関電工 | 2023-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QZP5.pdf | partial | S-KANDENKO-E-002 |
-| S-CORE-001 | Yahoo Finance chart API 月次株価 9501.T (Tokyo Electric Power Company Holdings, Incorporated) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/9501.T?range=max&interval=1mo&events=div,split | full |  |
-| S-MISI-GR-006 | 丸紅 ニュースリリース（丸紅グループ）役員人事及び組織改編【伊藤忠丸紅鉄鋼】 | 丸紅株式会社 | 2014-01-30 | https://www.marubeni.com/jp/news/2014/group/00006.html | full |  |
-| S-MISI-G-015 | 伊藤忠丸紅鉄鋼 採用サイト 企業概要（旧版） | 伊藤忠丸紅鉄鋼株式会社 |  | http://www.misi-recruit.com/company/profile.html | full |  |
-| S-EXEO-G2-001 | 株式会社協和エクシオ 有価証券報告書 第63期（平成28年4月〜平成29年3月） | 株式会社協和エクシオ | 2017 | https://www.exeo.co.jp/wp-content/uploads/2020/03/yuuhou2903.pdf | partial |  |
-| S-RED-G-005 | 三菱地所株式会社 有価証券報告書 第102期（自社IRライブラリ掲載PDF） | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2006-06 | https://www.mec.co.jp/ir/library/2006/4Q/mec102y_0.pdf | partial |  |
-| S-RED-G-010 | 三菱地所株式会社 有価証券報告書 第107期（自社IRライブラリ掲載PDF） | 三菱地所株式会社（EDINET提出書類の自社掲載） | 2011-06 | https://www.mec.co.jp/ir/library/2011/4Q/mec107y_0.pdf | partial |  |
-| S-MJD-G-009 | 三菱地所株式会社 有価証券報告書 第121期 | 三菱地所株式会社 | 2025-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYRJ.pdf | partial | S-MEC-G-011 |
-| S-EIC-G-006 | 株式会社関電工 有価証券報告書 第97期（2010年4月〜2011年3月） | 株式会社関電工 | 2011-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/97_yukasyoken.pdf | partial |  |
-| S-EIC-G-007 | 株式会社関電工 有価証券報告書 第98期（2011年4月〜2012年3月） | 株式会社関電工 | 2012-06 | https://www.kandenko.co.jp/ir/financial-report/assets/pdf/98_yukasyoken.pdf | partial |  |
-| S-XG-003 | 中部電力 適時開示「公正取引委員会からの排除措置命令等に対する取消訴訟の提起を決定いたしました」 | 中部電力株式会社（東京証券取引所 適時開示） | 2023-03-30 | https://www2.jpx.co.jp/disc/95020/140120230329539006.pdf | full |  |
-| S-HVC-G-004 | 高砂熱学工業 2026年度 第2四半期決算説明資料 | 高砂熱学工業株式会社（TDnet） | 2026-11-13 | https://www.release.tdnet.info/inbs/140120261112577469.pdf | partial |  |
-| S-KAJIMA-G-003 | 鹿島建設 有価証券報告書 第125期（2021年4月〜2022年3月） | 鹿島建設株式会社（EDINET提出） | 2022-06 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OBLA.pdf | partial | S-KAJIMA-E-004 |
-| S-OBAYASHI-G-006 | OBAYASHI CORPORATE REPORT 2026（統合報告書） | 株式会社大林組 | 2026 | https://ir.obayashi.co.jp/ja/ir/data/report/main/011112/teaserItems2/02/linkList/0/link/CR2026_all.pdf | partial |  |
-| S-MEC-G-002 | 三菱地所株式会社 有価証券報告書 第112期（平成27年度） | 三菱地所株式会社（EDINET提出） | 2016-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S10081J2.pdf | partial |  |
-| S-HVC-G-011 | 三機工業 2026年度第2四半期 決算説明資料 | 三機工業株式会社（TDnet） | 2026-11-13 | https://www.release.tdnet.info/inbs/140120261112577167.pdf | partial |  |
-
-| 研究記録ID | 種別 | 状態・判定 | 要旨 |
-|---|---|---|---|
-| V-ALL-G-001 | validations | contradicts | 反例は成立する（暫定）。兼松のFY2026上期の投資的支出10,189百万円は営業CF15,587百万円の65.4%で、予測2（50%未満）は上期で既に外れている。下期の現金対価34,300百万円（IDAJ）を加えると、上期営業CFの2.8… |
-| V-ALL-G-015 | validations | supports | ［記録訂正あり：下表］整合する。丸紅FY2015は資源下落局面の2年目で、前年差では実態の悪化（−672億円）が主導した。一過性の水準は高いまま（固定資産損益1,033億円の損失）である。統合仮説の予測2の型に当たる。双日FY2020は需要ショック型で、実態△2… |
-| H-ALL-G-01 | hypotheses | registered | 自己資本比率ERの変化は ΔlnER＝ΔlnE−ΔlnA に分解できる。損失・OCI・資産膨張による非自発的なショックの後、増資・資本性調達がなく当期利益が黒字であれば、低下前水準への回復年数は業種によらず「低下幅÷底から3年の平均上昇速度… |
-| H-ALL-G-06 | hypotheses | registered | 空調設備工事会社の従業員は、需要と無関係に年1〜3%で積み上がる粘着的なストックであり、売上減少年にも削減されない。受注残が厚く施工能力が制約となる局面の調整は、1人当たりの施工量（売上/人）ではなく価格（利益率）で起きる。高砂はFY202… |
-| V-ALL-GF-001 | validations | mixed | 一部成立（判定は不変）。FY2012末→FY2014末の自己資本増加365,336百万円（約3,653億円）のうち、当期純利益は140,605百万円、親会社帰属のその他の包括利益は267,182百万円（約2,672億円、増加の約73%）であ… |
-| V-ALL-GF-009 | validations | mixed | 一部成立（判定は不変、件数を訂正）。−30%以下の減益年は、一過性主導5件（住友商事FY2014・FY2023、丸紅FY2014・FY2019、豊田通商2016年3月期）、実態主導1件（丸紅FY2015）、条件付き1件（双日FY2020、持… |
-| V-ALL-GF2-001 | validations | mixed | 一部成立（判定mixedは不変、件数を訂正）。粘着性の部分は支持される（売上減少年FY2022に連結人員+0.8%）。施工能力の制約の部分（予測2：受注残の厚い局面で売上/人が上がる）は、期首受注残/売上が過去平均0.69を上回る5年（FY… |
-| H-HVC-G-002 | hypotheses | registered | 空調設備工事会社の従業員数は需要と無関係に年1〜3%で積み上がる粘着的ストックであり、売上/従業員の上昇は受注残が厚く施工能力が制約となる局面（受注残/売上が過去平均を上回り、各社が「施工体制を勘案した受注」を明示する局面）でのみ生じる。需… |
-| V-ALL-G-003 | validations | mixed | ［記録訂正あり：下表］一部成立。時定数の予測は成立する（総合商社で3年を超える回復は、2期以上の損失の場合に限られる）。豊田通商のFY2011〜FY2012の低下は3期後に回復し、2016年3月期のショック（−1.71pt）は2期以内に回復した。いずれも利益は黒… |
-| H-VAL-G-06 | hypotheses | registered | JERA系（東電のF&P、中部のJERA持分）と親会社の小売セグメントの損益の符号関係は、燃料ショックの伝わり方で決まる。輸入燃料価格の期ずれが主経路の局面では同符号で悪化する（中部FY2021、東電FY2022）。卸電力市場価格の高騰が主… |
-| H-PWR-G-06 | hypotheses | registered | JERAの持分法利益（TEPCOではフュエル＆パワー）は、親会社の小売セグメントの燃料ショックを相殺しない。両者は燃料費調整の期ずれと市場調達費を通じて同方向に動き、連結損益の安定化は持分構造ではなく期ずれの事後的な反転（2〜3年での平均回… |
-| H-KEPCO-GR-02 | hypotheses | registered | 自己資本比率のショック後の回復時間は、業種ではなく『低下幅 ÷ 黒字期の内部留保による年間上昇速度』でおおむね決まり、外部資本の注入は分母を一時的に跳ね上げる。総資産が大きく利益率の低い規制業種では、黒字が続いても低下幅が大きいと回復（低下… |
-| V-VAL-G-001 | validations | mixed | 予測1：増資のない回復4事例はすべて0.5〜2倍に入った。伊藤忠FY2008（−2.14pt、実1年／予測1.38年、比0.73）、FY2015（−1.1pt、1年／1.83年、0.55）、FY2019（−3.4pt、2年／1.09年、1.… |
-| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連… |
-| H-VAL-G-02 | hypotheses | registered | 総合商社5社の提出会社人員は、連結人員の年次変化に非弾性である（傾き<0.2）。推定法は次のように固定する。人員は有報の「提出会社の従業員数」（統合報告書の非財務指標は用いない）とする。10対以上の連続年の年次対数差のOLS傾きを用い、連結… |
-| H-TRG-G-10 | hypotheses | registered | 総合商社5社では、提出会社（本体）人員は連結人員の変化とM&Aに対して非弾性（年次対数変化の弾性値<0.2）であり、本体人員の長期変化は連結規模ではなく各社固有の人事方針（採用・出向定義・再雇用）で決まる。 |
-| V-ALL-G-007 | validations | contradicts | 反例は成立する。持分増加366,671百万円のうち、永久劣後ローンの資本計上243,589百万円が66.4%、当期包括利益153,449百万円が41.8%、残差は△30,367百万円（配当等）である。比率の回復（1年）は時定数の予測と整合す… |
-| V-ALL-G-009 | validations | contradicts | 反例は成立する。FY2006→FY2007の比率回復（ln(19.7/17.5)=+0.118）のうち、総資産の縮小（8兆4,305億円→7兆5,714億円、ln=−0.107）の寄与は約91%、株主資本（1兆4,731億円→1兆4,927… |
-| V-ALL-GF-004 | validations | inconclusive | 判定不能（条件付き）。実態は△202億円（売上総利益△324＋販管費の減少+122）、明示的な一過性は△111億円、持分法は△101億円である。持分法を全額一過性とみなすと一過性は△212億円で実態△202億円を上回る。… |
-| H-VAL-G-03 | hypotheses | registered | 出資・権益の評価損益が大きい総合商社の大幅減益年（前年比−30%以下）の主導経路は、外乱の型と局面の段階で決まる。資源価格の下落型の初年は減損等の一過性が主導する（豊田通商2016年3月期、住友商事FY2014）。下落が2年以上続く場合、2… |
-| H-TRG-G-03 | hypotheses | registered | 総合商社の利益変動は非対称である：損失・大幅減益（前年比−30%以下）年は減損等の一過性損益が主導し、増益年は実態（市況・事業）損益が主導することが多い。 |
-| V-ALL-GF-008 | validations | inconclusive | 判定不能（標本内）。丸紅FY2015（前年差で経常的項目−672億円が主導）は統合仮説の予測2の型に当てはまるが、統合仮説の形成に使われたデータである。双日FY2020は、持分法△101億円の内訳次第で実態主導とも一過性主導ともなり（… |
-| H-VAL-G-07 | hypotheses | registered | 親会社のセグメント指標が子会社の代理になるかは、指標と集計単位で異なる。セグメント全体では、売上・固定資産・利益の変動は代理にならない。代理が成り立つのは、子会社がセグメント内の小計（例：設計監理）の50%以上を占める集計単位に限られる。人… |
-| H-RED-G-007 | hypotheses | registered | 親会社セグメントの指標が子会社の代わりになるかは指標によって異なる。人員は子会社がセグメントの過半を占め代理になりうる（東武不動産約69%、三菱地所設計約54%）が、売上（約14%、18%以上）と固定資産（約2%、約4%）では代理にならない… |
-| H-VAL-G-08 | hypotheses | registered | 不動産企業集団の賃貸ストック利益が低変動なのは、需要側ショック（COVID・GFC等）での観察である。需要ショックはフロー側（子会社の回転型事業や海外）が吸収する。ショック年度には資産を減らさず、削減が起きる場合も1〜3年遅れる。金利上昇な… |
-| H-RED-G-011 | hypotheses | registered | 不動産企業集団の利益は、賃貸ストック（変動が小さい）と、回転・海外・住宅（変動が大きい）に分かれる。景気ショックの時は変動の大きい部分が利益を落とし、投資の削減もそこから始まる。東武グループでは、ストックを親会社本体の不動産セグメントが持ち… |
-| H-VAL-G-04 | hypotheses | registered | 元請の総合建設の建築採算のトラフの深さは、局面前に抱えた未改定の固定価格残高の比率と、追加変更による転嫁の速さの差で決まる。未改定の固定価格残高の比率の代理は、競争受注比率（高いほど大）とスライド条項の付帯率（高いほど小）である。工事損失引… |
-| H-GCN-G-009 | hypotheses | registered | 建築採算の急落（2021〜2024年の5社のトラフ）は、資材・労務費の急騰局面で、固定価格の手持ち工事残高（とくに競争受注で取った大型建築）が厚い企業ほど深く、手持ち工事の消化に応じて1〜3年の時期差で現れる。受注量の増減そのものは原因では… |
-| V-VAL-G-012 | validations | mixed | 5社の連結工事損失引当金残高を、有報の連結貸借対照表（前期・当期の2列）から再取得した。大林は台帳値を使った。鹿島はFY2020 14,119、FY2021 13,836、FY2022 14,748、FY2023 28,089、FY2024… |
-| H-ALL-G-05 | hypotheses | registered | 建設サプライチェーンのコスト急騰期の採算圧縮の深さは、会社が属する層（元請か専門工事か）だけでなく、契約単位で固定価格の残余リスクを負う比率（発注者と直接結ぶ固定価格契約、スライド条項のない手持ち工事）で決まる。層の差は平均としては現れる（… |
-| H-XG-01 | hypotheses | registered | 建設サプライチェーンでは、投入コストの急騰局面に、長い固定価格の手持ち工事を抱える元請（総合建設）が採算の圧縮を負担し、施工能力が逼迫する専門工事層（空調設備・電気通信工事の上場大手）は約2年で価格を改定して採算を上げる。利益率の年次変化に… |
-| H-TRG-G-11 | hypotheses | registered | 総合商社の社長は、単一商品部門の長としての経歴だけでなく、全社横断機能（経営企画・財務/CFO・デジタル/次世代事業・海外地域統括・海外事業会社トップ）の経験を就任前に経る。 |
-| H-PWR-G-09 | hypotheses | registered | 大間原子力のような10年超のコミットメント事業は、国の制度支援（基本協定・補助金・長期脱炭素電源オークション）が維持される限り継続し、運転開始見通しは規制審査の節目ごとに繰り延べられる。社長の出身部門（企画系）はこの継続の説明変数ではない。 |
-| H-EIC-G-010 | hypotheses | registered | 主要顧客（インフラ事業者）からの経営トップ人材の供給は、持分関係ではなく取引依存で維持される：EXEOはNTT系法人が上位株主にいないまま社長4代がNTTグループ副社長経験者、関電工は東電PG持分が46%→34%に低下しても東電出身の会長が… |
-| H-XG-05 | hypotheses | registered | 違反事件の処分時期が企業の事後対応（係争か受入れか）で分岐するのは、処分が刑事判決の確定を要件とする経路（建設業法の営業停止など）に限られ、公取委の行政処分が先行する経路では係争企業も他社と同日に命令を受け、係争は命令後の取消訴訟として進む… |
-| H-VAL-G-05 | hypotheses | registered | 刑事告発を伴う建設談合への公的措置のうち、告発・起訴段階の措置（指名停止、建設業法第41条の勧告）と公取委の行政処分は、係争の有無にかかわらず関係企業に同日に課される。刑事確定を要件とする建設業法第28条の監督処分だけが事後対応で分岐し、確… |
-| H-GCN-G-006 | hypotheses | registered | リニア中央新幹線事件では、処分の内容（民間土木の営業停止120日等）は4社でほぼ同じで、処分までの時間遅れは事件の性質でなく事後対応（減免申請・有罪受入れ vs 無罪主張・係争）で決まり、係争企業は約8年遅れて同じ処分を受ける。民間土木の営… |
-| K-KANEMATSU-GR-002 | counterexamples | revalidated | 兼松FY2026上期の投資的支出は営業CFの65.4%で、下期に約343億円の現金対価による取得を実行。『低レバレッジ化で放出された資金は成長投資に変換されない』というクラスタ仮説の兼松部分への反例候補（FY2026通期で確定）。 |
-| H-TRS-G-07 | hypotheses | registered | 専門・中堅商社（兼松・伊藤忠丸紅鉄鋼）では、2021〜2023年の価格・供給ショックで膨らんだ運転資本と負債がFY2024以降に縮小・返済され、ネットDERは両社とも過去水準・自社目標を大きく下回る水準まで低下した。放出された資金は成長投資… |
-| H-ALL-G-04 | hypotheses | registered | 専門・中堅商社（兼松・伊藤忠丸紅鉄鋼）では、2021〜2023年の価格・供給ショック後の運転資本の縮小と負債返済で生じた資本の余力は、連続的にではなく離散的に成長投資へ変換される。変換は大型取得の機会が生じた時点で一挙に起き（兼松は事業子会… |
-| K-KEPCO-GR-001 | counterexamples | revalidated | 関電は震災後に自己資本比率が11.4pt低下し、FY2015〜FY2021の7期連続経常黒字・FY2015〜FY2019は増資なしでも、震災前水準（24.8%）への復帰に底から9年（FY2023）を要した。H-XG-04 v1の反証条件『黒… |
-| H-XG-04 | hypotheses | registered | 自己資本比率がショック後に戻る時定数は業種に固有ではなく、ショック後の利益率（内部留保の速度）と外部資本の注入で決まる。利益が数期続けて負の規制業種では、1〜3年での回復は公的資本の注入なしには起きず、注入後の回復は利益の回復と規制上の料金… |
-| V-ALL-G-002 | validations | contradicts | ［記録訂正あり：下表］反例は成立する。関電の比率はFY2010の24.8%からFY2014の13.4%へ11.4pt低下した。FY2015〜FY2021は経常黒字が続き、FY2015〜FY2019は資本金も不変（増資なし）だったが、24.8%以上に戻ったのはFY… |
-| V-ALL-GF-003 | validations | contradicts | 反例は成立する（判定は不変）。関電の比率はFY2010の24.8%からFY2014の13.4%へ下がり、欠測なしの連続系列でFY2023（25.2%）に初めて24.8%以上へ戻った（底から9年）。FY2024の外部資本（… |
-| K-TOYOTA_TSUSHO-GR-01 | counterexamples | revalidated | ［記録訂正あり：下表］豊田通商ではFY2012→FY2014の自己資本増加約3,656億円のうち当期純利益は1,406億円で、大半がその他の包括利益（為替換算・有価証券評価、約3,343億円）だった。FY2015のショックも当期損失（△193億円）ではなくOCI… |
-| V-ALL-G-004 | validations | mixed | ［記録訂正あり：下表］一部成立。予測1は作成者外の3事例すべてで成立した。比は鹿島FY2023→FY2025が1.18、伊藤忠丸紅鉄鋼FY2020→FY2023が1.88、住友商事FY2005→FY2007が0.82である。W6Vの4事例（… |
-| V-ALL-GF-002 | validations | inconclusive | 判定不能。予測1：資本事象のない回復7件はすべて比0.5〜2に入るが、H-KEPCO-GR-02の作成に使われていない6件のうち伊藤忠3件はV-VAL-G-001で既に検定済みで、新たに加わる作成者外の事例は鹿島FY2023・伊藤忠丸紅鉄鋼… |
-| K-MARUBENI-GR-01 | counterexamples | revalidated | 丸紅FY2015の大幅減益（−41%）は、会社説明では「減損損失が主因」だが、前年差では一過性と識別できる項目が+332〜+913億円の改善、経常的項目が約−672億円の悪化で、実態の悪化が主導した。v2の予測（−30%以下の年は一過性の悪… |
-| V-ALL-G-005 | validations | mixed | ［記録訂正あり：下表］反例は算術上成立する。原本p.27の前年差を利益への影響で合算すると、経常的項目（売上総利益−372、販管費の増加−192、受取配当金−164、利息+56）は−672億円、一過性と識別できる項目（固定資産+416、その他−239、有価証券+… |
-| K-SOJITZ-GR-01 | counterexamples | revalidated | ［記録訂正あり：下表］双日2021年3月期（親会社帰属当期純利益−56%）は、連結純損益計算書の分解で実態（売上総利益＋販管費）△202億円が明示的一過性項目△111億円を上回り、持分法△101億円を全額一過性とみなしても同程度にとどまる。「損失・大幅減益年は一… |
-| V-ALL-G-006 | validations | mixed | ［記録訂正あり：下表］反例は成立する。税引前利益の前年差は△381億円である。実態（売上総利益△324、販管費の減少+122）は△202億円、明示的な一過性は△111億円、持分法は△101億円（内訳は未確認）で、合計△414億円との差+33億円は金融収支等である… |
-| K-MARUBENI-GR-02 | counterexamples | revalidated | 丸紅の持分比率はFY2015の−1.29ptのショックから1年で回復したが、持分増加366,671百万円の約66%は2016年8月の永久劣後特約付ローン（IFRS上その他資本性金融商品243,589百万円）で、包括利益は約42%にとどまった… |
-| H-TRG-G-04 | hypotheses | registered | 総合商社の持分比率は、損失・包括損益マイナス・資産膨張・大型取得のいずれかによる1〜6ptのショックを受けても、主に利益蓄積によって1〜3年で回復する（自己修復的な資本の時定数）。大型投資は主因の一つにすぎず、回復に資産入替が必須ではない。 |
-| H-VAL-G-01 | hypotheses | registered | 総合商社の持分比率ER＝E/Aの変化は ΔlnER＝ΔlnE−ΔlnA に分解でき、持分Eの増加は当期利益−還元＋OCI＋資本性調達の和である。1〜6ptのショックの後、当期利益が黒字（g>0）で、総資産の伸びが持分の伸びを上回らなければ、… |
-| K-SOJITZ-GR-02 | counterexamples | revalidated | 双日2004年3月期〜2005年3月期は2期連続損失（△336億円、△4,125億円）で、自己資本比率の維持（10.28→11.45%）は2,660億円・3,600億円の優先株と総資産約20%の圧縮によるもので、利益蓄積による回復ではない。… |
-| V-ALL-G-008 | validations | contradicts | 反例は成立する。2期連続の損失（△336億円、△4,125億円）の下で、比率は10.28%から11.45%に上がった。これは優先株2,660億円・3,600億円の割当と、総資産の約20.4%の圧縮（3兆770億円→2兆4,485億円）による… |
-| K-SUMITOMO_CORP-GR-001 | counterexamples | revalidated | 住友商事のFY2006比率ショック（19.4→17.5%）からの1年での回復は、その91%が総資産の縮小（8.43→7.57兆円）によるもので、株主資本はほぼ横ばい（+1.3%）だった。FY2015には持分額が9.2%減ったのに総資産の縮小… |
-| V-ALL-G-014 | validations | supports | ［記録訂正あり：下表］整合する。丸紅FY2016は、ショック年の包括損益が△1,446億円で、資本性調達が持分増加の66%を占めた（予測2の型、経路iv）。双日2004〜2005年3月期は、当期損失の下で優先株と資産圧縮によって比率を維持した（経路iv・iii）… |
-| V-ALL-GF-007 | validations | inconclusive | 判定不能（標本内）。丸紅FY2016・双日2004〜2005年3月期・住友商事FY2007とFY2015は、統合仮説の4経路のいずれかに当てはまるが、いずれも統合仮説の形成に使われたデータで、独立の検定ではない。H-VAL-G-01を支持す… |
-| K-SANKI-GR-001 | counterexamples | revalidated | 三機はFY2021（期首受注残/売上0.73）とFY2022（0.79）に過去平均（FY2011–FY2024で0.69）を上回る受注残を持ち、売上/人は2年連続で低下した（74.6→74.1→72.7百万円）。施工体制の制約はFY2022… |
-| V-ALL-G-010 | validations | mixed | ［記録訂正あり：下表］一部成立。粘着性の部分は支持される。三機の売上減少年FY2022の人員は、連結+0.8%、提出会社−1.1%で、3%以上の削減はない。高砂の売上減少年（FY2014・FY2019・FY2020）にも削減はない。施工能力の制約の部分は支持され… |
-| V-ALL-GF-005 | validations | mixed | ［記録訂正あり：下表］一部成立（判定は不変、理由を訂正）。粘着性の部分は支持される（売上減少年FY2022に連結+0.8%）。施工能力の制約の部分は、V-ALL-G-010の『支持されない』ではなく混在である。期首受注残/売上が過去平均0.69を上回る年のうち、… |
-| K-SHINRYO-GR-001 | counterexamples | revalidated | 専門工事層の新菱は、建築コスト急騰期（整列デフレーター FY2020→FY2022 +9.7%）に単体粗利率が18.1→15.4%（−2.7pt）と、総合建設並みの採算圧縮を負担した（連結では−0.7pt）。『専門工事層は急騰期に圧縮を負担… |
-| V-ALL-G-011 | validations | mixed | 一部成立。新菱の粗利率は、連結が16.32%→15.67%（−0.65pt）、単体が18.05%→15.39%（−2.66pt）で、反例の数値を再現した。予測1の「専門工事層は−1pt以内」は、予測自身の窓（2年累計）で測ると形成局面でも安… |
-| K-TAKASAGO-GR-001 | counterexamples | revalidated | 高砂の中計2026成長投資枠900億円は人的投資・BIM/T-Base/研究開発・CN事業投資・M&Aを含む会社定義で、FY2023〜2025の会社集計は580億円（64%、経過按分0.86）。CF基準の狭義集計（28%）で導いた「実行率約… |
-| H-HVC-G-009 | hypotheses | registered | 上場空調設備工事2社（高砂・三機）の中期経営計画の「成長投資」枠は実行率が計画の約3割にとどまり、資金は配当・自己株式・負債返済へ優先配分される傾向が、複数の中計期間で繰り返される。 |
-| V-ALL-G-012 | validations | mixed | 一部成立。高砂では、会社定義の分母900億円に会社定義の分子580億円を合わせると64.4%（経過按分0.86）である。予測1（50%未満）は既に外れており、反証条件（期間終了時70%以上）もFY2026に約50億円の追加で発動する見込みが… |
-| H-ALL-G-03 | hypotheses | registered | 上場空調設備工事2社（高砂・三機）の中計成長投資で、両社に共通して低実行なのは枠全体ではなく、M&A枠と有形資産の形成である。会社定義の枠全体では、高砂は計画並み（経過按分0.86）、三機は低実行（MTP2027初年度0.40、前中計Pha… |
-| K-TAKASAGO-GR-002 | counterexamples | revalidated | 資産パイプラインもM&A案件パイプラインも乏しい資産軽量の専門工事会社（高砂）が、会社定義では成長投資を3年で計画の64%（経過按分0.86）実行していた。実行を支えたのは人的投資210億円とBIM・T-Base・研究開発200億円で、M&… |
-| H-XG-03 | hypotheses | registered | 中期経営計画の成長投資の実行率は、投資の受け皿（不動産開発・再エネ等の資産パイプライン）を持つか否かで分かれる。受け皿を持つ総合建設は計画を経過按分でおおむね実行し（0.7〜1.0）、資産軽量の専門工事・専門商社は計画の3〜5割にとどまり、… |
-| V-ALL-G-013 | validations | contradicts | ［記録訂正あり：下表］反例は成立し、仮説の比較の前提が崩れる。H-XG-03は、空調設備にCF基準の狭義の分子（0.29〜0.40）、総合建設に会社集計（清水0.98、大林は再エネ枠のみで0.72）を当てて比べていた。会社定義に揃えると、資産軽量の高砂は0.86… |
-| V-ALL-GF-006 | validations | mixed | 一部成立（V-ALL-G-013のcontradictsを訂正）。H-XG-03の元の比較がCF基準と会社集計の混在に依存していた点は確認される。しかし各社の会社定義の値（高砂0.86、兼松0.99、清水0.98、大林1.09）は、人的投資… |
-| H-ALL-G-02 | hypotheses | registered | 中期経営計画の成長投資の実行率は、計画（分母）と実績（分子）の定義を揃えれば、投資の受け皿（実物資産パイプライン）の有無で系統的には分かれない。企業間で異なるのは成長投資の構成である。総合建設は開発・工事機械などの有形資産、高砂は人的投資・… |
-| V-SOJITZ-GR-006 | validations | contradicts | ［記録訂正あり：下表］税引前△381億円のうち実態△202億円、明示的一過性△111億円、持分法△101億円（内訳未確認）。持分法の全額を一過性とみなしても212億円で実態と同程度にとどまり、明示項目では実態主導。総合商社でも大幅減益年が一過性主導とならない例で… |
-| V-SOJITZ-GF-001 | validations | inconclusive | 明示項目の範囲では実態の悪化（△202億円）が一過性の悪化（△111億円）を上回り、旧判定と同じである。しかし持分法△101億円のうち92億円以上（約9割）が投資先段階の一過性なら一過性主導に逆転する。投資者段階の持分法投資の減損は当期ゼロ… |
-| K-KANEMATSU-GR-001 | counterexamples | revalidated | 資産軽量の専門商社である兼松で、中計期間2.5年時点の経過按分実行率は0.55だったが、2026年10月に事業子会社がIDAJ等を取得原価約395億円で取得し、3年累計の投資的支出は配分計画約930億円の約82%（DX＋強み分野約600億円… |
-| K-EXEO-GR-001 | counterexamples | revalidated | 電気通信工事の上場大手EXEOは、建築コスト急騰期のFY2022に営業利益率が7.12%→5.19%（▲1.94pt）と同年で低下し、会社は要因に資材価格の高騰と不採算案件を挙げた。『専門工事層は逼迫期に約2年で価格を改定し同期間に採算を落… |
-| V-KRV-G-008 | validations | contradicts | Kは真の反例であり、発見者の記述より強い。FY2022の連結営業利益率▲1.94ptのうち▲1.77ptはセグメント内の採算悪化で、低採算事業（Procurri等）の構成増による分は▲0.17ptにとどまる。キャリア投資抑制が効く通信キャリ… |
-
-### 記録訂正の注記（自動生成：shared/record_corrections.md）
-
-本文が引用する記録のうち、誤りが判明し訂正記録があるもの。該当箇所は訂正記録の値・解釈で読むこと。
-
-| 引用ID | 問題 | 訂正記録 |
-|---|---|---|
-| V-ALL-G-015 | 標本内の整合確認をsupportsとした。双日FY2020の分類は条件付き。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-008 |
-| C-TOYOTA_TSUSHO-GR-006 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 |
-| V-ALL-G-003 | 豊田通商のOCI約3,343億円は少数株主分を含む値（C-TOYOTA_TSUSHO-GF-001）。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-001 |
-| C-ALL-G-002 | 鹿島FY2022の要因を『未確認』（実際は総資産+18.5%の分母膨張）、大成の低下を『自発的』とした（分母膨張と自己株式取得の混在）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-002, C-ALL-GF-003 |
-| C-ALL-GF-005 | 三機FY2024の期首受注残/売上を「台帳になし」とした（正本RUN-SANKI-GR-01に0.79）。受注残の厚い年はFY2021〜FY2025の5年で、量と価格がともに上がったのは2年（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-001 |
-| C-KANDENKO-G-015 | 東電向け売上比率低下の解釈：FY2021以降の収益認識基準（東電PG支給材の純額表示）による会計要因約5.2ptを含む | C-KANDENKO-GR-006 |
-| C-ALL-GF-007 | 三機の女性管理職比率M-SANKI-G-077を年度の規則で落としていた。女性管理職比率×本体人員シェアは−0.71（n=20）、HVC中央値2.9（2社）（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-003 |
-| V-ALL-G-002 | 補足『回復時間を決めるのは比』は判別力のない比較による。判定contradictsは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-003 |
-| K-TOYOTA_TSUSHO-GR-01 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 |
-| V-ALL-G-004 | 「作成者外で7件中7件」は集合が違い、予測1の比は判別力が低く、予測2は交絡。mixed→inconclusive（標本内）（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-002 |
-| V-ALL-G-005 | 双日FY2020を実態主導に数えた。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-009 |
-| K-SOJITZ-GR-01 | FY2020の「実態主導」判定は条件付き：持分法△101億円のうち92億円以上が一過性なら判定は逆転する。反例K-SOJITZ-GR-01は確定扱いしない（AUD-GEN-SOJITZ-01） | V-SOJITZ-GF-001 |
-| V-ALL-G-006 | 不等式の向きが逆（持分法を全額一過性とすると一過性が実態を上回る）。mixed→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-004 |
-| V-ALL-G-014 | 標本内の整合確認をsupportsとした。→inconclusive（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-007 |
-| V-ALL-G-010 | 三機FY2023・FY2024の欠落。受注残の厚い局面の売上/人は混在。判定mixedは不変（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-005 |
-| V-ALL-GF-005 | 予測2の成立を「3局面中1つ」としたが、正しくは5年中2年（FY2023・FY2024）。判定mixedは不変（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | V-ALL-GF2-001 |
-| V-ALL-G-013 | 会社定義は揃っておらず値は暫定。contradicts→mixed（統合監査 AUDIT-ALL-general-W7 の指摘） | V-ALL-GF-006 |
-| C-ALL-G-001 | 推論を観測事実として扱い、事例の集合と判別力を誤った（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-001 |
-| C-ALL-G-003 | 『定義を揃えると』は誤り（会社定義は不揃いで値は暫定）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-004 |
-| C-ALL-G-004 | 三機FY2023・FY2024を使わず『売上/人は上がらず』とした（FY2023 +14.9%、FY2024 +14.3%）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-005 |
-| C-ALL-GF-008 | 「支持指数の変化は最大約0.13」は出力で裏付けがない（最大約0.10）。訂正記録の二重計上を防ぐ規則をRUN-ALL-GF2-03に実装（統合再検証 AUDIT-ALL-general-R-W7 の指摘への修正 ALL-general-W7FIX2） | C-ALL-GF2-002 |
-| V-SOJITZ-GR-006 | FY2020の「実態主導」判定は条件付き：持分法△101億円のうち92億円以上が一過性なら判定は逆転する。反例K-SOJITZ-GR-01は確定扱いしない（AUD-GEN-SOJITZ-01） | V-SOJITZ-GF-001 |
-| M-CHUBU-G-038 | 配当性向61.1%は提出会社（単体）の値で、scope『連結』は誤り（連結配当性向23.2%） | （本一覧で訂正） |
-| C-MEC-G-018 | 社長就任年が誤り（正しくは2011年） | C-RED-G-006 |
-| C-SANKI-G-027 | 分割後EPS 148.99円は単体EPS。連結EPSは153.51円 | C-SANKI-GR-009 |
-| C-TAKENAKA-G2-018 | 事業等のリスク項目数を12としているが原典は14項目 | C-TAKENAKA-GR-009 |
-
-<!-- AUTO-SOURCES-END -->
