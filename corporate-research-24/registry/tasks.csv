@@ -322,20 +322,20 @@ MJD-equipment-connections,MJD,equipment,connections,planned,MJD-ID,companies/MJD
 MJD-equipment-people_roles,MJD,equipment,people_roles,planned,MJD-ID,companies/MJD/equipment/areas/people_roles.md,
 MJD-equipment-report,MJD,equipment,report,planned,MJD-equipment-hvac_air;MJD-equipment-thermal;MJD-equipment-energy;MJD-equipment-wlc;MJD-equipment-connections;MJD-equipment-people_roles;MJD-equipment-model,reports/equipment/14_MJD.md,
 SHIMIZU-ID,SHIMIZU,identity,identity,planned,,companies/SHIMIZU/identity.json,
-SHIMIZU-general-history,SHIMIZU,general,history,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/history.md,
-SHIMIZU-general-market,SHIMIZU,general,market,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/market.md,
-SHIMIZU-general-finance,SHIMIZU,general,finance,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/finance.md,
-SHIMIZU-general-leaders,SHIMIZU,general,leaders,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/leaders.md,
-SHIMIZU-general-governance,SHIMIZU,general,governance,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/governance.md,
-SHIMIZU-general-business,SHIMIZU,general,business,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/business.md,
-SHIMIZU-general-young,SHIMIZU,general,young,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/young.md,
-SHIMIZU-general-mid,SHIMIZU,general,mid,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/mid.md,
-SHIMIZU-general-senior,SHIMIZU,general,senior,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/senior.md,
-SHIMIZU-general-employment,SHIMIZU,general,employment,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/employment.md,
-SHIMIZU-general-culture,SHIMIZU,general,culture,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/culture.md,
-SHIMIZU-general-external,SHIMIZU,general,external,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/external.md,
-SHIMIZU-general-technology,SHIMIZU,general,technology,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/technology.md,
-SHIMIZU-general-supplement,SHIMIZU,general,supplement,planned,SHIMIZU-ID,companies/SHIMIZU/general/areas/supplement.md,
+SHIMIZU-general-history,SHIMIZU,general,history,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/history.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-market,SHIMIZU,general,market,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/market.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-finance,SHIMIZU,general,finance,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/finance.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-leaders,SHIMIZU,general,leaders,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/leaders.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-governance,SHIMIZU,general,governance,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/governance.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-business,SHIMIZU,general,business,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/business.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-young,SHIMIZU,general,young,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/young.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-mid,SHIMIZU,general,mid,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/mid.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-senior,SHIMIZU,general,senior,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/senior.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-employment,SHIMIZU,general,employment,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/employment.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-culture,SHIMIZU,general,culture,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/culture.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-external,SHIMIZU,general,external,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/external.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-technology,SHIMIZU,general,technology,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/technology.md,merged:SHIMIZU-general-W1
+SHIMIZU-general-supplement,SHIMIZU,general,supplement,reviewed,SHIMIZU-ID,companies/SHIMIZU/general/areas/supplement.md,merged:SHIMIZU-general-W1
 SHIMIZU-general-report,SHIMIZU,general,report,planned,SHIMIZU-general-history;SHIMIZU-general-market;SHIMIZU-general-finance;SHIMIZU-general-leaders;SHIMIZU-general-governance;SHIMIZU-general-business;SHIMIZU-general-young;SHIMIZU-general-mid;SHIMIZU-general-senior;SHIMIZU-general-employment;SHIMIZU-general-culture;SHIMIZU-general-external;SHIMIZU-general-technology;SHIMIZU-general-supplement;SHIMIZU-general-model,reports/general/15_SHIMIZU.md,
 SHIMIZU-equipment-hvac_air,SHIMIZU,equipment,hvac_air,reviewed,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/hvac_air.md,merged:SHIMIZU-equipment-W1
 SHIMIZU-equipment-thermal,SHIMIZU,equipment,thermal,reviewed,SHIMIZU-ID,companies/SHIMIZU/equipment/areas/thermal.md,merged:SHIMIZU-equipment-W1
@@ -583,7 +583,7 @@ MEC-general-snapshot,MEC,general,snapshot,reviewed,MEC-general-history;MEC-gener
 MEC-general-hypotheses,MEC,general,hypotheses,planned,MEC-general-snapshot,companies/MEC/general/hypotheses/README.md,pre-registered predictions and falsifiers
 MJD-general-snapshot,MJD,general,snapshot,reviewed,MJD-general-history;MJD-general-market;MJD-general-finance;MJD-general-leaders;MJD-general-governance;MJD-general-business;MJD-general-young;MJD-general-mid;MJD-general-senior;MJD-general-employment;MJD-general-culture;MJD-general-external;MJD-general-technology;MJD-general-supplement,companies/MJD/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:MJD-general-W1
 MJD-general-hypotheses,MJD,general,hypotheses,planned,MJD-general-snapshot,companies/MJD/general/hypotheses/README.md,pre-registered predictions and falsifiers
-SHIMIZU-general-snapshot,SHIMIZU,general,snapshot,planned,SHIMIZU-general-history;SHIMIZU-general-market;SHIMIZU-general-finance;SHIMIZU-general-leaders;SHIMIZU-general-governance;SHIMIZU-general-business;SHIMIZU-general-young;SHIMIZU-general-mid;SHIMIZU-general-senior;SHIMIZU-general-employment;SHIMIZU-general-culture;SHIMIZU-general-external;SHIMIZU-general-technology;SHIMIZU-general-supplement,companies/SHIMIZU/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+SHIMIZU-general-snapshot,SHIMIZU,general,snapshot,reviewed,SHIMIZU-general-history;SHIMIZU-general-market;SHIMIZU-general-finance;SHIMIZU-general-leaders;SHIMIZU-general-governance;SHIMIZU-general-business;SHIMIZU-general-young;SHIMIZU-general-mid;SHIMIZU-general-senior;SHIMIZU-general-employment;SHIMIZU-general-culture;SHIMIZU-general-external;SHIMIZU-general-technology;SHIMIZU-general-supplement,companies/SHIMIZU/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:SHIMIZU-general-W1
 SHIMIZU-general-hypotheses,SHIMIZU,general,hypotheses,planned,SHIMIZU-general-snapshot,companies/SHIMIZU/general/hypotheses/README.md,pre-registered predictions and falsifiers
 KAJIMA-general-snapshot,KAJIMA,general,snapshot,planned,KAJIMA-general-history;KAJIMA-general-market;KAJIMA-general-finance;KAJIMA-general-leaders;KAJIMA-general-governance;KAJIMA-general-business;KAJIMA-general-young;KAJIMA-general-mid;KAJIMA-general-senior;KAJIMA-general-employment;KAJIMA-general-culture;KAJIMA-general-external;KAJIMA-general-technology;KAJIMA-general-supplement,companies/KAJIMA/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 KAJIMA-general-hypotheses,KAJIMA,general,hypotheses,planned,KAJIMA-general-snapshot,companies/KAJIMA/general/hypotheses/README.md,pre-registered predictions and falsifiers

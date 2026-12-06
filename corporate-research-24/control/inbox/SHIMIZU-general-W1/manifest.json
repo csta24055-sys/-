@@ -1,0 +1,37 @@
+{
+ "task_id": "SHIMIZU-general-W1",
+ "namespace": "SHIMIZU-G",
+ "extra_namespaces": [],
+ "company_id": "SHIMIZU",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "SHIMIZU-general-history",
+  "SHIMIZU-general-market",
+  "SHIMIZU-general-finance",
+  "SHIMIZU-general-leaders",
+  "SHIMIZU-general-governance",
+  "SHIMIZU-general-business",
+  "SHIMIZU-general-young",
+  "SHIMIZU-general-mid",
+  "SHIMIZU-general-senior",
+  "SHIMIZU-general-employment",
+  "SHIMIZU-general-culture",
+  "SHIMIZU-general-external",
+  "SHIMIZU-general-technology",
+  "SHIMIZU-general-supplement",
+  "SHIMIZU-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "公正取引委員会（www.jftc.go.jp）の2018-03-23・2020-12-22報道発表はAccess Deniedで取得不能（回避せず）。排除措置命令・課徴金・減免は未確認。",
+  "統合報告書・中期経営計画の公式PDF・会社公式の歴史ページ・社員インタビュー・口コミ・新卒採用ページ・特許・学術論文・報道は未収集。",
+  "FY2015-FY2020の有報、社史本文、歴代社長の経歴、法人番号は未確認。",
+  "手順逸脱の自己申告：evidence/sources.jsonlをgrepした際、同社の他層（equipment）の資料メタデータ5件が表示された。内容は本タスクの根拠に使っていない。",
+  "有報は節単位の部分査読（全文通読ではない）。"
+ ]
+}
