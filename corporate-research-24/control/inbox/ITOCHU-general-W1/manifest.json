@@ -1,0 +1,37 @@
+{
+ "task_id": "ITOCHU-general-W1",
+ "namespace": "ITOCHU-G",
+ "extra_namespaces": [],
+ "company_id": "ITOCHU",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "ITOCHU-general-history",
+  "ITOCHU-general-market",
+  "ITOCHU-general-finance",
+  "ITOCHU-general-leaders",
+  "ITOCHU-general-governance",
+  "ITOCHU-general-business",
+  "ITOCHU-general-young",
+  "ITOCHU-general-mid",
+  "ITOCHU-general-senior",
+  "ITOCHU-general-employment",
+  "ITOCHU-general-culture",
+  "ITOCHU-general-external",
+  "ITOCHU-general-technology",
+  "ITOCHU-general-supplement",
+  "ITOCHU-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearch回数上限により有価証券報告書のEDINET DOCIDを特定できず未取得（FY2025・FY2015）",
+  "採用ページ（推測URL）は404で未取得、若手・中堅・ベテランの実務データ欠測",
+  "国会会議録は発言冒頭のみ、社史は書誌のみ",
+  "統合レポートは2段組抽出で一部図表の年度対応が不確実、設備投資内訳・セグメント利益・伊藤忠丸紅鉄鋼の連結区分は未確認",
+  "報道・裁判・行政処分は未探索"
+ ]
+}
