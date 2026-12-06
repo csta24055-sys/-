@@ -248,6 +248,8 @@ net_income,M-MARUBENI-G-007,MARUBENI,net_income_parent,FY2014 (2014-04-01〜2015
 net_income,M-MARUBENI-G-008,MARUBENI,net_income_parent,FY2013 (2013-04-01〜2014-03-31),210945,百万円,連結,S-MARUBENI-G-002,p.2
 total_assets,M-MARUBENI-G-009,MARUBENI,total_assets,FY2025 (2025-04-01〜2026-03-31),10531764,百万円,連結,S-MARUBENI-G-001,p.2
 total_assets,M-MARUBENI-G-010,MARUBENI,total_assets,FY2014 (2014-04-01〜2015-03-31),7673064,百万円,連結,S-MARUBENI-G-002,p.2
+equity_ratio,M-MARUBENI-G-013,MARUBENI,equity_ratio_parent,FY2025 (2025-04-01〜2026-03-31),41.43,%,連結,S-MARUBENI-G-001,p.2
+equity_ratio,M-MARUBENI-G-014,MARUBENI,equity_ratio_parent,FY2014 (2014-04-01〜2015-03-31),19.79,%,連結,S-MARUBENI-G-002,p.2
 opcf,M-MARUBENI-G-017,MARUBENI,operating_cf,FY2025 (2025-04-01〜2026-03-31),535398,百万円,連結,S-MARUBENI-G-001,p.2
 opcf,M-MARUBENI-G-018,MARUBENI,operating_cf,FY2014 (2014-04-01〜2015-03-31),170943,百万円,連結,S-MARUBENI-G-002,p.2
 emp_cons,M-MARUBENI-G-021,MARUBENI,employees_consolidated,FY2025 (2025-04-01〜2026-03-31),52658,人,連結,S-MARUBENI-G-001,p.2／p.138
@@ -460,6 +462,7 @@ emp_cons,M-KANEMATSU-G-043,KANEMATSU,employees_consolidated,FY2014 (2014-04-01�
 revenue,M-KANEMATSU-G-044,KANEMATSU,revenue,FY2014 (2014-04-01〜2015-03-31),704211,百万円,連結,S-KANEMATSU-G-004,【主要な経営指標等の推移】
 revenue,M-KANEMATSU-G-045,KANEMATSU,revenue,FY2016 (2016-04-01〜2017-03-31),675579,百万円,連結,S-KANEMATSU-G-004,【主要な経営指標等の推移】
 net_income,M-KANEMATSU-G-046,KANEMATSU,net_income_attributable_to_owners,FY2016 (2016-04-01〜2017-03-31),8049,百万円,連結,S-KANEMATSU-G-004,【主要な経営指標等の推移】
+emp_parent,M-KANEMATSU-G-057,KANEMATSU,employees_unconsolidated,2025-03-31,821,人,単体,S-KANEMATSU-G-001,【従業員の状況】(2)
 avg_age,M-KANEMATSU-G-058,KANEMATSU,average_age_parent,2025-03-31,38.2,歳,単体,S-KANEMATSU-G-001,【従業員の状況】(2)
 avg_tenure,M-KANEMATSU-G-059,KANEMATSU,average_tenure_parent,2025-03-31,12.7,年,単体,S-KANEMATSU-G-001,【従業員の状況】(2)
 avg_salary,M-KANEMATSU-G-060,KANEMATSU,average_annual_salary_parent,2025-03-31,11434.189,千円,単体,S-KANEMATSU-G-001,【従業員の状況】(2)
@@ -684,6 +687,7 @@ total_assets,M-TOYOTA_TSUSHO-G-012,TOYOTA_TSUSHO,total_assets,FY2024 (2024-04-01
 revenue,M-TOYOTA_TSUSHO-G-013,TOYOTA_TSUSHO,revenue,FY2025 (2025-04-01〜2026-03-31),11561935,百万円,連結,S-TOYOTA_TSUSHO-G-001,p.2 指標
 net_income,M-TOYOTA_TSUSHO-G-014,TOYOTA_TSUSHO,net_income_attributable_to_owners,FY2025 (2025-04-01〜2026-03-31),370516,百万円,連結,S-TOYOTA_TSUSHO-G-001,p.2 指標
 total_assets,M-TOYOTA_TSUSHO-G-015,TOYOTA_TSUSHO,total_assets,FY2025 (2025-04-01〜2026-03-31),8523667,百万円,連結,S-TOYOTA_TSUSHO-G-001,p.2 指標
+equity_ratio,M-TOYOTA_TSUSHO-G-017,TOYOTA_TSUSHO,equity_ratio_owners,FY2025 (2025-04-01〜2026-03-31),37.04,%,連結,S-TOYOTA_TSUSHO-G-001,p.2 指標
 opcf,M-TOYOTA_TSUSHO-G-018,TOYOTA_TSUSHO,operating_cash_flow,FY2025 (2025-04-01〜2026-03-31),461168,百万円,連結,S-TOYOTA_TSUSHO-G-001,p.2 指標
 invcf,M-TOYOTA_TSUSHO-G-019,TOYOTA_TSUSHO,investing_cash_flow,FY2025 (2025-04-01〜2026-03-31),-28108,百万円,連結,S-TOYOTA_TSUSHO-G-001,p.2 指標
 emp_cons,M-TOYOTA_TSUSHO-G-022,TOYOTA_TSUSHO,employees_consolidated,FY2025 (2025-04-01〜2026-03-31),74927,人,連結,S-TOYOTA_TSUSHO-G-001,p.2 指標 / 従業員の状況
@@ -764,18 +768,21 @@ emp_cons,M-SUMITOMO_CORP-G-012,SUMITOMO_CORP,employees_consolidated,FY2018 (2018
 revenue,M-SUMITOMO_CORP-G-013,SUMITOMO_CORP,revenue,FY2023 (2023-04-01〜2024-03-31),6910302,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 net_income,M-SUMITOMO_CORP-G-014,SUMITOMO_CORP,net_income_attributable_to_owners,FY2023 (2023-04-01〜2024-03-31),386352,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 total_assets,M-SUMITOMO_CORP-G-015,SUMITOMO_CORP,total_assets,FY2023 (2023-04-01〜2024-03-31),11032583,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
+equity_ratio,M-SUMITOMO_CORP-G-016,SUMITOMO_CORP,equity_ratio_attributable_to_owners,FY2023 (2023-04-01〜2024-03-31),40.3,%,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 opcf,M-SUMITOMO_CORP-G-018,SUMITOMO_CORP,operating_cash_flow,FY2023 (2023-04-01〜2024-03-31),608850,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 invcf,M-SUMITOMO_CORP-G-019,SUMITOMO_CORP,investing_cash_flow,FY2023 (2023-04-01〜2024-03-31),-219210,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 emp_cons,M-SUMITOMO_CORP-G-020,SUMITOMO_CORP,employees_consolidated,FY2023 (2023-04-01〜2024-03-31),79692,人,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 revenue,M-SUMITOMO_CORP-G-021,SUMITOMO_CORP,revenue,FY2024 (2024-04-01〜2025-03-31),7292084,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 net_income,M-SUMITOMO_CORP-G-022,SUMITOMO_CORP,net_income_attributable_to_owners,FY2024 (2024-04-01〜2025-03-31),561859,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 total_assets,M-SUMITOMO_CORP-G-023,SUMITOMO_CORP,total_assets,FY2024 (2024-04-01〜2025-03-31),11631161,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
+equity_ratio,M-SUMITOMO_CORP-G-024,SUMITOMO_CORP,equity_ratio_attributable_to_owners,FY2024 (2024-04-01〜2025-03-31),40.0,%,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 opcf,M-SUMITOMO_CORP-G-026,SUMITOMO_CORP,operating_cash_flow,FY2024 (2024-04-01〜2025-03-31),612281,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 invcf,M-SUMITOMO_CORP-G-027,SUMITOMO_CORP,investing_cash_flow,FY2024 (2024-04-01〜2025-03-31),-461386,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 emp_cons,M-SUMITOMO_CORP-G-028,SUMITOMO_CORP,employees_consolidated,FY2024 (2024-04-01〜2025-03-31),83327,人,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 revenue,M-SUMITOMO_CORP-G-029,SUMITOMO_CORP,revenue,FY2025 (2025-04-01〜2026-03-31),7337259,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 net_income,M-SUMITOMO_CORP-G-030,SUMITOMO_CORP,net_income_attributable_to_owners,FY2025 (2025-04-01〜2026-03-31),600334,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 total_assets,M-SUMITOMO_CORP-G-031,SUMITOMO_CORP,total_assets,FY2025 (2025-04-01〜2026-03-31),13638338,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
+equity_ratio,M-SUMITOMO_CORP-G-032,SUMITOMO_CORP,equity_ratio_attributable_to_owners,FY2025 (2025-04-01〜2026-03-31),33.9,%,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 opcf,M-SUMITOMO_CORP-G-034,SUMITOMO_CORP,operating_cash_flow,FY2025 (2025-04-01〜2026-03-31),813456,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 invcf,M-SUMITOMO_CORP-G-035,SUMITOMO_CORP,investing_cash_flow,FY2025 (2025-04-01〜2026-03-31),-155892,百万円,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
 emp_cons,M-SUMITOMO_CORP-G-036,SUMITOMO_CORP,employees_consolidated,FY2025 (2025-04-01〜2026-03-31),82488,人,連結,S-SUMITOMO_CORP-G-001,p.2 連結経営指標等
@@ -1146,21 +1153,26 @@ emp_cons,M-PWR-G-078,KEPCO,employees_consolidated,FY2019 (2019-04〜2020-03),318
 emp_cons,M-PWR-G-079,KEPCO,employees_consolidated,FY2020 (2020-04〜2021-03),31933,人,連結,S-KEPCO-G-003,主要な経営指標等の推移
 emp_parent,M-PWR-G-080,KEPCO,employees_parent,FY2020 (2020-04〜2021-03),8770,人,提出会社,S-KEPCO-G-003,主要な経営指標等の推移（提出会社）
 avg_salary,M-PWR-G-081,KEPCO,average_annual_salary,FY2022 (2022-04〜2023-03),8558109,円,提出会社,S-KEPCO-G-003,従業員の状況
+emp_parent,M-PWR-G-082,TEPCO,employees_filing_company,FY2015 (2015-04〜2016-03),32440,人,提出会社,S-TEPCO-G-002,主要な経営指標等の推移（提出会社）
 emp_cons,M-PWR-G-084,JPOWER,employees_consolidated,FY2019 (2019-04〜2020-03),7262,人,連結,S-JPOWER-G-005,主要な経営指標等の推移
 emp_cons,M-PWR-G-085,JPOWER,employees_consolidated,FY2020 (2020-04〜2021-03),7156,人,連結,S-JPOWER-G-005,主要な経営指標等の推移
 avg_salary,M-PWR-G-086,JPOWER,average_annual_salary_parent,FY2018 (2018-04〜2019-03),7980312,円,提出会社,S-JPOWER-G-004,従業員の状況 注3
 avg_salary,M-PWR-G-087,JPOWER,average_annual_salary_parent,FY2021 (2021-04〜2022-03),7939362,円,提出会社,S-JPOWER-G-005,従業員の状況 注3
 female_mgr,M-TOBU_REAL_ESTATE-G2-011,TOBU_REAL_ESTATE,female_manager_ratio,FY2025 (2025-04-01〜2026-03-31),5.9,%,東武不動産,S-TOBU_REAL_ESTATE-G2-001,第4 5(2)④ 連結子会社表
 male_leave,M-TOBU_REAL_ESTATE-G2-012,TOBU_REAL_ESTATE,male_childcare_leave_rate,FY2025 (2025-04-01〜2026-03-31),100.0,%,東武不動産,S-TOBU_REAL_ESTATE-G2-001,第4 5(2)④ 連結子会社表
+emp_parent,M-TAISEI-G2-001,TAISEI,employee_count_nonconsolidated,FY2025 (2025-04-01〜2026-03-31),9518,人,単体,S-TAISEI-G2-001,p.104 従業員の状況
 avg_age,M-TAISEI-G2-002,TAISEI,average_age,FY2025 (2025-04-01〜2026-03-31),42.3,歳,単体,S-TAISEI-G2-001,p.104 提出会社の状況
 avg_tenure,M-TAISEI-G2-003,TAISEI,average_tenure_years,FY2025 (2025-04-01〜2026-03-31),17.0,年,単体,S-TAISEI-G2-001,p.104 提出会社の状況
 avg_salary,M-TAISEI-G2-004,TAISEI,average_annual_salary,FY2025 (2025-04-01〜2026-03-31),11910.134,千円,単体,S-TAISEI-G2-001,p.104 提出会社の状況
+emp_cons,M-TAISEI-G2-006,TAISEI,employee_count_consolidated,FY2025 (2025-04-01〜2026-03-31),18503,人,連結,S-TAISEI-G2-001,p.2 連結経営指標等 / p.104
 female_mgr,M-TAISEI-G2-008,TAISEI,female_manager_ratio,FY2025 (2025-04-01〜2026-03-31),2.1,%,単体,S-TAISEI-G2-001,p.104 ④イ
 male_leave,M-TAISEI-G2-009,TAISEI,male_childcare_leave_rate,FY2025 (2025-04-01〜2026-03-31),123.4,%,単体,S-TAISEI-G2-001,p.104 ④イ
 op_profit,M-TAISEI-G2-021,TAISEI,operating_income_consolidated,FY2025 (2025-04-01〜2026-03-31),187973,百万円,連結,S-TAISEI-G2-001,p.152 セグメント情報
+emp_parent,M-TAISEI-G2-038,TAISEI,employee_count_nonconsolidated,FY2015 (2015-04-01〜2016-03-31),8072,人,単体,S-TAISEI-G2-003,p.9 従業員の状況
 avg_age,M-TAISEI-G2-039,TAISEI,average_age,FY2015 (2015-04-01〜2016-03-31),42.8,歳,単体,S-TAISEI-G2-003,p.9 従業員の状況
 avg_tenure,M-TAISEI-G2-040,TAISEI,average_tenure_years,FY2015 (2015-04-01〜2016-03-31),18.8,年,単体,S-TAISEI-G2-003,p.9 従業員の状況
 avg_salary,M-TAISEI-G2-041,TAISEI,average_annual_salary,FY2015 (2015-04-01〜2016-03-31),9175.176,千円,単体,S-TAISEI-G2-003,p.9 従業員の状況
+emp_cons,M-TAISEI-G2-042,TAISEI,employee_count_consolidated,FY2015 (2015-04-01〜2016-03-31),13748,人,連結,S-TAISEI-G2-003,p.2 連結経営指標等
 revenue,M-TAISEI-G2-043,TAISEI,net_sales_consolidated,FY2015 (2015-04-01〜2016-03-31),1545889,百万円,連結,S-TAISEI-G2-003,p.2 連結経営指標等
 profit,M-TAISEI-G2-044,TAISEI,ordinary_income_consolidated,FY2015 (2015-04-01〜2016-03-31),117703,百万円,連結,S-TAISEI-G2-003,p.2 連結経営指標等
 net_income,M-TAISEI-G2-045,TAISEI,net_income_attributable_consolidated,FY2015 (2015-04-01〜2016-03-31),77045,百万円,連結,S-TAISEI-G2-003,p.2 連結経営指標等
@@ -1364,6 +1376,7 @@ revenue,M-SUMITOMO_CORP-G2-001,SUMITOMO_CORP,revenue,FY2015 (2015-04-01〜2016-0
 net_income,M-SUMITOMO_CORP-G2-002,SUMITOMO_CORP,net_income_attributable_to_owners,FY2015 (2015-04-01〜2016-03-31),74546,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
 net_income,M-SUMITOMO_CORP-G2-003,SUMITOMO_CORP,net_income_attributable_to_owners,FY2014 (2014-04-01〜2015-03-31),-73170,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
 total_assets,M-SUMITOMO_CORP-G2-004,SUMITOMO_CORP,total_assets,FY2015 (2015-04-01〜2016-03-31),7817818,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
+equity_ratio,M-SUMITOMO_CORP-G2-005,SUMITOMO_CORP,equity_ratio_attributable_to_owners,FY2015 (2015-04-01〜2016-03-31),28.8,%,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
 opcf,M-SUMITOMO_CORP-G2-006,SUMITOMO_CORP,operating_cash_flow,FY2015 (2015-04-01〜2016-03-31),599708,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
 invcf,M-SUMITOMO_CORP-G2-007,SUMITOMO_CORP,investing_cash_flow,FY2015 (2015-04-01〜2016-03-31),-85448,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
 opcf,M-SUMITOMO_CORP-G2-009,SUMITOMO_CORP,operating_cash_flow,FY2014 (2014-04-01〜2015-03-31),243695,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
@@ -1387,6 +1400,7 @@ male_leave,M-SUMITOMO_CORP-G2-038,SUMITOMO_CORP,male_childcare_leave_rate,FY2024
 revenue,M-MARUBENI-G2-001,MARUBENI,revenue,FY2015 (2015-04-01〜2016-03-31),7300299,百万円,連結,S-MARUBENI-G2-001,p.2 主要な経営指標等の推移
 net_income,M-MARUBENI-G2-002,MARUBENI,net_income_parent,FY2015 (2015-04-01〜2016-03-31),62264,百万円,連結,S-MARUBENI-G2-001,p.2 主要な経営指標等の推移
 total_assets,M-MARUBENI-G2-003,MARUBENI,total_assets,FY2015 (2015-04-01〜2016-03-31),7117686,百万円,連結,S-MARUBENI-G2-001,p.2 主要な経営指標等の推移
+equity_ratio,M-MARUBENI-G2-005,MARUBENI,equity_ratio_parent,FY2015 (2015-04-01〜2016-03-31),18.5,%,連結,S-MARUBENI-G2-001,p.2 主要な経営指標等の推移
 opcf,M-MARUBENI-G2-007,MARUBENI,operating_cf,FY2015 (2015-04-01〜2016-03-31),359132,百万円,連結,S-MARUBENI-G2-001,p.2 主要な経営指標等の推移
 emp_cons,M-MARUBENI-G2-010,MARUBENI,employees_consolidated,FY2015 (2015-04-01〜2016-03-31),39914,人,連結,S-MARUBENI-G2-001,p.16 従業員の状況（1）
 emp_parent,M-MARUBENI-G2-012,MARUBENI,employees_parent_company,FY2015 (2015-04-01〜2016-03-31),4437,人,単体,S-MARUBENI-G2-001,p.16 従業員の状況（2）
@@ -1441,6 +1455,90 @@ emp_parent,M-RED-G-407,MEC,employees_parent_working_headcount,FY2022 (2022-04-01
 emp_cons,M-RED-G-408,MEC,employees_consolidated,FY2022 (2022-04-01〜2023-03-31),10655,人,連結,S-RED-G-019,【従業員の状況】連結会社
 total_assets,M-RED-G-420,MEC,total_assets_consolidated,FY2011 (2011-04-01〜2012-03-31),4387015,百万円,連結,S-RED-G-011,セグメント情報 連結財務諸表計上額
 total_assets,M-RED-G-421,MEC,total_assets_consolidated,FY2020 (2020-04-01〜2021-03-31),6072519,百万円,連結,S-RED-G-017,セグメント情報 連結財務諸表計上額
+margin_direct,M-GCN-G-001,KAJIMA,ordinary_margin_consolidated_calc,FY2008,0.82,%,連結,S-GCN-G-005,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-003,KAJIMA,ordinary_margin_consolidated_calc,FY2009,0.55,%,連結,S-GCN-G-005,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-005,KAJIMA,ordinary_margin_consolidated_calc,FY2010,1.32,%,連結,S-GCN-G-006,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-007,KAJIMA,ordinary_margin_consolidated_calc,FY2011,2.84,%,連結,S-GCN-G-006,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-011,KAJIMA,ordinary_margin_consolidated_calc,FY2012,1.66,%,連結,S-KAJIMA-G-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-015,KAJIMA,ordinary_margin_consolidated_calc,FY2013,1.78,%,連結,S-GCN-G-007,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-019,KAJIMA,ordinary_margin_consolidated_calc,FY2014,1.26,%,連結,S-GCN-G-007,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-023,KAJIMA,ordinary_margin_consolidated_calc,FY2015,6.51,%,連結,S-GCN-G-008,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-027,KAJIMA,ordinary_margin_consolidated_calc,FY2016,8.97,%,連結,S-GCN-G-008,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-031,KAJIMA,ordinary_margin_consolidated_calc,FY2017,9.82,%,連結,S-KAJIMA-G-003,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-035,KAJIMA,ordinary_margin_consolidated_calc,FY2018,8.25,%,連結,S-KAJIMA-G-003,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-039,KAJIMA,ordinary_margin_consolidated_calc,FY2019,7.29,%,連結,S-KAJIMA-G-005,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-043,KAJIMA,ordinary_margin_consolidated_calc,FY2020,7.33,%,連結,S-KAJIMA-G-005,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-047,KAJIMA,ordinary_margin_consolidated_calc,FY2021,7.31,%,連結,S-KAJIMA-G-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-051,KAJIMA,ordinary_margin_consolidated_calc,FY2022,6.55,%,連結,S-KAJIMA-G-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-055,KAJIMA,ordinary_margin_consolidated_calc,FY2023,5.63,%,連結,S-KAJIMA-G-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-059,KAJIMA,ordinary_margin_consolidated_calc,FY2024,5.52,%,連結,S-KAJIMA-G-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-063,KAJIMA,ordinary_margin_consolidated_calc,FY2025,7.84,%,連結,S-KAJIMA-G-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-067,OBAYASHI,ordinary_margin_consolidated_calc,FY2011,2.83,%,連結,S-OBAYASHI-G2-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-069,OBAYASHI,ordinary_margin_consolidated_calc,FY2012,3.09,%,連結,S-OBAYASHI-G2-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-073,OBAYASHI,ordinary_margin_consolidated_calc,FY2013,2.49,%,連結,S-GCN-G-015,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-077,OBAYASHI,ordinary_margin_consolidated_calc,FY2014,3.38,%,連結,S-GCN-G-015,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-081,OBAYASHI,ordinary_margin_consolidated_calc,FY2015,6.26,%,連結,S-GCN-G-016,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-085,OBAYASHI,ordinary_margin_consolidated_calc,FY2016,7.48,%,連結,S-OBAYASHI-G2-005,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-089,OBAYASHI,ordinary_margin_consolidated_calc,FY2017,7.57,%,連結,S-OBAYASHI-G2-005,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-093,OBAYASHI,ordinary_margin_consolidated_calc,FY2018,7.99,%,連結,S-GCN-G-017,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-097,OBAYASHI,ordinary_margin_consolidated_calc,FY2019,7.67,%,連結,S-GCN-G-017,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-101,OBAYASHI,ordinary_margin_consolidated_calc,FY2020,7.29,%,連結,S-GCN-G-018,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-105,OBAYASHI,ordinary_margin_consolidated_calc,FY2021,2.59,%,連結,S-OBAYASHI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-109,OBAYASHI,ordinary_margin_consolidated_calc,FY2022,5.08,%,連結,S-OBAYASHI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-113,OBAYASHI,ordinary_margin_consolidated_calc,FY2023,3.94,%,連結,S-OBAYASHI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-117,OBAYASHI,ordinary_margin_consolidated_calc,FY2024,5.88,%,連結,S-OBAYASHI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-121,OBAYASHI,ordinary_margin_consolidated_calc,FY2025,7.9,%,連結,S-OBAYASHI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-125,SHIMIZU,ordinary_margin_consolidated_calc,FY2010,1.44,%,連結,S-SHIMIZU-G-004,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-127,SHIMIZU,ordinary_margin_consolidated_calc,FY2011,1.21,%,連結,S-SHIMIZU-G-004,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-131,SHIMIZU,ordinary_margin_consolidated_calc,FY2012,1.22,%,連結,S-GCN-G-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-135,SHIMIZU,ordinary_margin_consolidated_calc,FY2013,1.95,%,連結,S-GCN-G-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-139,SHIMIZU,ordinary_margin_consolidated_calc,FY2014,3.59,%,連結,S-SHIMIZU-G-003,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-143,SHIMIZU,ordinary_margin_consolidated_calc,FY2015,5.74,%,連結,S-SHIMIZU-G-003,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-147,SHIMIZU,ordinary_margin_consolidated_calc,FY2016,8.37,%,連結,S-GCN-G-003,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-151,SHIMIZU,ordinary_margin_consolidated_calc,FY2017,8.17,%,連結,S-GCN-G-003,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-155,SHIMIZU,ordinary_margin_consolidated_calc,FY2018,8.05,%,連結,S-GCN-G-004,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-159,SHIMIZU,ordinary_margin_consolidated_calc,FY2019,8.12,%,連結,S-SHIMIZU-G-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-163,SHIMIZU,ordinary_margin_consolidated_calc,FY2020,7.24,%,連結,S-SHIMIZU-G-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-167,SHIMIZU,ordinary_margin_consolidated_calc,FY2021,3.4,%,連結,S-SHIMIZU-G-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-171,SHIMIZU,ordinary_margin_consolidated_calc,FY2022,2.92,%,連結,S-SHIMIZU-G-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-175,SHIMIZU,ordinary_margin_consolidated_calc,FY2023,-0.99,%,連結,S-SHIMIZU-G-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-179,SHIMIZU,ordinary_margin_consolidated_calc,FY2024,3.69,%,連結,S-SHIMIZU-G-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-183,SHIMIZU,ordinary_margin_consolidated_calc,FY2025,5.94,%,連結,S-SHIMIZU-G-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-187,TAISEI,ordinary_margin_consolidated_calc,FY2009,1.92,%,連結,S-GCN-G-009,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-189,TAISEI,ordinary_margin_consolidated_calc,FY2010,1.97,%,連結,S-GCN-G-009,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-191,TAISEI,ordinary_margin_consolidated_calc,FY2011,2.28,%,連結,S-TAISEI-G2-003,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-193,TAISEI,ordinary_margin_consolidated_calc,FY2012,2.48,%,連結,S-GCN-G-010,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-197,TAISEI,ordinary_margin_consolidated_calc,FY2013,3.7,%,連結,S-GCN-G-010,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-201,TAISEI,ordinary_margin_consolidated_calc,FY2014,4.73,%,連結,S-GCN-G-011,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-205,TAISEI,ordinary_margin_consolidated_calc,FY2015,7.61,%,連結,S-GCN-G-011,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-209,TAISEI,ordinary_margin_consolidated_calc,FY2016,9.72,%,連結,S-GCN-G-012,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-213,TAISEI,ordinary_margin_consolidated_calc,FY2017,11.69,%,連結,S-GCN-G-012,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-217,TAISEI,ordinary_margin_consolidated_calc,FY2018,9.57,%,連結,S-GCN-G-013,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-221,TAISEI,ordinary_margin_consolidated_calc,FY2019,9.9,%,連結,S-GCN-G-014,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-225,TAISEI,ordinary_margin_consolidated_calc,FY2020,9.18,%,連結,S-GCN-G-014,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-229,TAISEI,ordinary_margin_consolidated_calc,FY2021,6.69,%,連結,S-TAISEI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-233,TAISEI,ordinary_margin_consolidated_calc,FY2022,3.84,%,連結,S-TAISEI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-237,TAISEI,ordinary_margin_consolidated_calc,FY2023,2.2,%,連結,S-TAISEI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-241,TAISEI,ordinary_margin_consolidated_calc,FY2024,6.24,%,連結,S-TAISEI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-245,TAISEI,ordinary_margin_consolidated_calc,FY2025,9.37,%,連結,S-TAISEI-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-249,TAKENAKA,ordinary_margin_consolidated_calc,FY2008,1.97,%,連結,S-TAKENAKA-G-003,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-250,TAKENAKA,ordinary_margin_consolidated_calc,FY2009,1.57,%,連結,S-GCN-G-019,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-252,TAKENAKA,ordinary_margin_consolidated_calc,FY2010,2.14,%,連結,S-GCN-G-019,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-254,TAKENAKA,ordinary_margin_consolidated_calc,FY2011,1.12,%,連結,S-TAKENAKA-G2-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-258,TAKENAKA,ordinary_margin_consolidated_calc,FY2012,1.26,%,連結,S-TAKENAKA-G2-002,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-262,TAKENAKA,ordinary_margin_consolidated_calc,FY2013,2.13,%,連結,S-TAKENAKA-G2-004,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-266,TAKENAKA,ordinary_margin_consolidated_calc,FY2014,3.33,%,連結,S-TAKENAKA-G2-005,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-270,TAKENAKA,ordinary_margin_consolidated_calc,FY2015,5.35,%,連結,S-TAKENAKA-G2-005,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-274,TAKENAKA,ordinary_margin_consolidated_calc,FY2016,7.69,%,連結,S-TAKENAKA-G2-007,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-278,TAKENAKA,ordinary_margin_consolidated_calc,FY2017,8.9,%,連結,S-TAKENAKA-G2-007,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-282,TAKENAKA,ordinary_margin_consolidated_calc,FY2018,6.94,%,連結,S-GCN-G-020,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-286,TAKENAKA,ordinary_margin_consolidated_calc,FY2019,6.62,%,連結,S-GCN-G-021,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-290,TAKENAKA,ordinary_margin_consolidated_calc,FY2020,3.79,%,連結,S-GCN-G-021,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-294,TAKENAKA,ordinary_margin_consolidated_calc,FY2021,4.59,%,連結,S-TAKENAKA-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-298,TAKENAKA,ordinary_margin_consolidated_calc,FY2022,2.86,%,連結,S-TAKENAKA-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-302,TAKENAKA,ordinary_margin_consolidated_calc,FY2023,3.68,%,連結,S-TAKENAKA-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-306,TAKENAKA,ordinary_margin_consolidated_calc,FY2024,4.43,%,連結,S-TAKENAKA-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
+margin_direct,M-GCN-G-310,TAKENAKA,ordinary_margin_consolidated_calc,FY2025,6.71,%,連結,S-TAKENAKA-G2-001,主要な経営指標等の推移（連結）売上高・経常利益
 op_profit,M-EIC-G-003,KANDENKO,consolidated_operating_income,FY2004 (2004-04-01〜2005-03-31),10109,百万円,連結,S-EIC-G-001,連結損益計算書（当期欄）
 revenue,M-EIC-G-004,KANDENKO,consolidated_net_sales,FY2004 (2004-04-01〜2005-03-31),430906,百万円,連結,S-EIC-G-001,主要な経営指標等の推移（当期欄）
 opcf,M-EIC-G-005,KANDENKO,operating_cash_flow,FY2004 (2004-04-01〜2005-03-31),20292,百万円,連結,S-EIC-G-001,連結キャッシュ・フロー計算書（当期欄）
@@ -1581,8 +1679,10 @@ net_income,M-XG-017,TEPCO,net_income,FY2012 (2012-04-01〜2013-03-31),-685292,�
 emp_cons,M-XG-018,TEPCO,employees_consolidated,FY2010 (2010-04-01〜2011-03-31),52970,人,連結,S-XG-002,p.2-3 主要な経営指標等の推移（連結）
 emp_cons,M-XG-019,TEPCO,employees_consolidated,FY2011 (2011-04-01〜2012-03-31),52046,人,連結,S-XG-002,p.2-3 主要な経営指標等の推移（連結）
 opcf,M-KANEMATSU-GR-010,KANEMATSU,operating_cash_flow,FY2026上期 (2026-04-01〜2026-09-30),15587,百万円,連結,S-KANEMATSU-G-002,要約中間連結CF計算書 p.21
+emp_parent,M-KANEMATSU-GR-013,KANEMATSU,employees_unconsolidated,2026-03-31,861,人,単体,S-TRS-G-001,【従業員の状況】(2)
 avg_salary,M-KANEMATSU-GR-014,KANEMATSU,average_annual_salary_parent,2026-03-31,12015.894,千円,単体,S-TRS-G-001,【従業員の状況】(2)
 female_mgr,M-KANEMATSU-GR-015,KANEMATSU,female_manager_ratio,FY2025,10.6,%,単体,S-TRS-G-001,【従業員の状況】(4)・環境整備方針KPI
+equity_ratio,M-TOYOTA_TSUSHO-GR-007,TOYOTA_TSUSHO,equity_ratio_owners,2015-04-01（IFRS移行日）,25.06,%,連結,S-TOYOTA_TSUSHO-GR-001,p.2-3 連結財政状態計算書
 equity_ratio,M-KEPCO-GR-004,KEPCO,equity_ratio,FY2009 (2009-04〜2010-03),25.0,%,連結,S-KEPCO-GR-001,第1 1 主要な経営指標等の推移（連結）（第86期）
 equity_ratio,M-KEPCO-GR-005,KEPCO,equity_ratio,FY2010 (2010-04〜2011-03),24.8,%,連結,S-KEPCO-GR-002,第1 1 主要な経営指標等の推移（連結）（第87期）
 equity_ratio,M-KEPCO-GR-006,KEPCO,equity_ratio,FY2011 (2011-04〜2012-03),20.1,%,連結,S-KEPCO-GR-002,第1 1 主要な経営指標等の推移（連結）（第88期）
@@ -1669,11 +1769,24 @@ avg_salary,M-JPOWER-GR-093,JPOWER,average_annual_salary_parent,FY2017 (2017-04�
 avg_salary,M-JPOWER-GR-094,JPOWER,average_annual_salary_parent,FY2022 (2022-04〜2023-03),8045816,円,単体（提出会社）,S-JPOWER-GR-004,【従業員の状況】(2)提出会社 注3
 avg_salary,M-JPOWER-GR-095,JPOWER,average_annual_salary_parent,FY2023 (2023-04〜2024-03),10459535,円,単体（提出会社）,S-JPOWER-GR-005,【従業員の状況】(2)提出会社 注3
 female_mgr,M-JPOWER-GR-096,JPOWER,female_manager_ratio,FY2022 (2022-04〜2023-03),1.4,%,単体（提出会社）,S-JPOWER-GR-004,【従業員の状況】(4)
+equity_ratio,M-MARUBENI-GR-008,MARUBENI,equity_ratio_parent,FY2022 (2022-04-01〜2023-03-31),36.18,%,連結,S-MARUBENI-G-001,p.2
+equity_ratio,M-MARUBENI-GR-011,MARUBENI,equity_ratio_parent,FY2016 (2016-04-01〜2017-03-31),24.41,%,連結,S-TRG-G-001,p.2
 equity_ratio,M-MARUBENI-GR-014,MARUBENI,equity_ratio,FY2001 (2001-04-01〜2002-03-31),5.49,%,連結,S-MARUBENI-G2-002,p.2
 equity_ratio,M-MARUBENI-GR-015,MARUBENI,equity_ratio,FY2004 (2004-04-01〜2005-03-31),10.53,%,連結,S-MARUBENI-G2-002,p.2
 emp_cons,M-MARUBENI-GR-018,MARUBENI,employees_consolidated,FY2001 (2001-04-01〜2002-03-31),28140,人,連結,S-MARUBENI-G2-002,p.2
+equity_ratio,M-MARUBENI-GR-023,MARUBENI,equity_ratio_parent,FY2021 (2021-04-01〜2022-03-31),27.16,%,連結,S-MARUBENI-G-001,p.2
 revenue,M-MISI-GR-010,MISI,revenue,FY2025上期 (2025-04-01〜2025-09-30),1476168,百万円,連結,S-MISI-G-008,p.3 損益計算書 前年同期
 net_income,M-MISI-GR-011,MISI,profit_attributable_to_owners,FY2025上期 (2025-04-01〜2025-09-30),27550,百万円,連結,S-MISI-G-008,p.3 損益計算書 前年同期
+equity_ratio,M-SUMITOMO_CORP-GR-001,SUMITOMO_CORP,shareholders_equity_ratio_usgaap,FY2003,14.6,%,連結,S-SUMITOMO_CORP-G2-002,主要な経営指標等の推移 p.1
+equity_ratio,M-SUMITOMO_CORP-GR-002,SUMITOMO_CORP,shareholders_equity_ratio_usgaap,FY2004,16.9,%,連結,S-SUMITOMO_CORP-G2-002,主要な経営指標等の推移 p.1
+equity_ratio,M-SUMITOMO_CORP-GR-003,SUMITOMO_CORP,shareholders_equity_ratio_usgaap,FY2005,19.4,%,連結,S-SUMITOMO_CORP-G2-002,主要な経営指標等の推移 p.1
+equity_ratio,M-SUMITOMO_CORP-GR-004,SUMITOMO_CORP,shareholders_equity_ratio_usgaap,FY2006,17.5,%,連結,S-SUMITOMO_CORP-G2-002,主要な経営指標等の推移 p.1
+equity_ratio,M-SUMITOMO_CORP-GR-005,SUMITOMO_CORP,shareholders_equity_ratio_usgaap,FY2007,19.7,%,連結,S-SUMITOMO_CORP-G2-002,主要な経営指標等の推移 p.1
+equity_ratio,M-SUMITOMO_CORP-GR-006,SUMITOMO_CORP,shareholders_equity_ratio_usgaap,FY2008,19.3,%,連結,S-SUMITOMO_CORP-GR-001,主要な経営指標等の推移
+equity_ratio,M-SUMITOMO_CORP-GR-007,SUMITOMO_CORP,shareholders_equity_ratio_usgaap,FY2009,22.2,%,連結,S-SUMITOMO_CORP-GR-001,主要な経営指標等の推移
+equity_ratio,M-SUMITOMO_CORP-GR-008,SUMITOMO_CORP,equity_ratio_attributable_to_owners,FY2011,23.4,%,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
+equity_ratio,M-SUMITOMO_CORP-GR-009,SUMITOMO_CORP,equity_ratio_attributable_to_owners,FY2012,26.2,%,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
+equity_ratio,M-SUMITOMO_CORP-GR-010,SUMITOMO_CORP,equity_ratio_attributable_to_owners,FY2013,27.7,%,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
 net_income,M-SUMITOMO_CORP-GR-011,SUMITOMO_CORP,net_income_attributable_to_owners,FY2011,250669,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
 net_income,M-SUMITOMO_CORP-GR-012,SUMITOMO_CORP,net_income_attributable_to_owners,FY2012,232451,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
 net_income,M-SUMITOMO_CORP-GR-013,SUMITOMO_CORP,net_income_attributable_to_owners,FY2013,223064,百万円,連結,S-SUMITOMO_CORP-G2-001,p.2 連結経営指標等
@@ -1694,6 +1807,8 @@ emp_cons,M-SUMITOMO_CORP-GR-031,SUMITOMO_CORP,employees_consolidated,FY2008,7075
 emp_cons,M-SUMITOMO_CORP-GR-032,SUMITOMO_CORP,employees_consolidated,FY2009,72030,人,連結,S-SUMITOMO_CORP-GR-001,主要な経営指標等の推移
 emp_cons,M-TEPCO-GR-021,TEPCO,employees_consolidated,FY2019 (2019-04-01〜2020-03-31),37892,人,連結,S-TEPCO-G-004,p.2/194 主要な経営指標等の推移
 emp_cons,M-TEPCO-GR-022,TEPCO,employees_consolidated,FY2020 (2020-04-01〜2021-03-31),37891,人,連結,S-TEPCO-G-004,p.2/194 主要な経営指標等の推移
+emp_parent,M-TEPCO-GR-023,TEPCO,employees_filing_company,FY2019 (2019-04-01〜2020-03-31),8291,人,提出会社,S-TEPCO-G-004,p.3/194 主要な経営指標等の推移（提出会社）
+emp_parent,M-TEPCO-GR-024,TEPCO,employees_filing_company,FY2020 (2020-04-01〜2021-03-31),7180,人,提出会社,S-TEPCO-G-004,p.3/194 主要な経営指標等の推移（提出会社）
 net_income,M-SOJITZ-GR-001,SOJITZ,net_income,FY2003 (2003-04〜2004-03),-33609,百万円,連結,S-SOJITZ-GR-001,p.2 (1)
 net_income,M-SOJITZ-GR-002,SOJITZ,net_income,FY2004 (2004-04〜2005-03),-412475,百万円,連結,S-SOJITZ-GR-001,p.2 (1)
 equity_ratio,M-SOJITZ-GR-003,SOJITZ,equity_ratio,FY2003 (2004-03-31),10.28,%,連結,S-SOJITZ-GR-001,p.2 (1)

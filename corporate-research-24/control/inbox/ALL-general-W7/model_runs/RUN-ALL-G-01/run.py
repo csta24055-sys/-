@@ -25,6 +25,9 @@ CONS = {'equity_ratio', 'emp_cons', 'revenue', 'profit', 'op_profit', 'net_incom
 PARENT = {'emp_parent', 'avg_salary', 'avg_age', 'avg_tenure', 'female_mgr', 'male_leave'}
 series = collections.defaultdict(lambda: collections.defaultdict(dict))
 for r in rows:
+    if r['var'] in ('mdd', 'px_cagr'):
+        series[(r['company_id'], r['var'])][('px', '', '')].setdefault(0, (float(r['value']), r['id'] + '|' + r['period']))
+        continue
     if HALF.search(r['period'] or '') or HALF.search(r['metric']): continue
     y = fy(r['period'] or '')
     if y is None or y >= 2026: continue
@@ -42,15 +45,19 @@ for r in rows:
         v = v * {'千円': 1, '円': 0.001, '万円': 10}.get(unit, 1); unit = '千円'
     key = (r['metric'], re.sub(r'[（）()\s]', '', sc)[:6], unit)
     series[(r['company_id'], r['var'])][key].setdefault(y, (v, r['id']))
-best = {}
+best, latest_obs = {}, {}
 for k, groups in series.items():
+    # 履歴：年数が最多の系列（同数なら最新年度が新しい系列）
     g = max(groups.items(), key=lambda kv: (len(kv[1]), max(kv[1])))
     best[k] = dict(sorted(g[1].items()))
+    # 最新：全系列のうち最新年度の観測（同年なら年数の多い系列）
+    gl = max(groups.items(), key=lambda kv: (max(kv[1]), len(kv[1])))
+    y = max(gl[1]); latest_obs[k] = (y, gl[1][y][0], gl[1][y][1])
 def last(c, v):
     s = best.get((c, v)); 
     if not s: return None
     y = max(s); return (y, s[y][0], s[y][1])
-VARS = ['equity_ratio', 'roe', 'revenue', 'profit', 'op_profit', 'net_income', 'total_assets', 'emp_cons', 'emp_parent', 'avg_salary', 'avg_age', 'avg_tenure', 'female_mgr', 'male_leave', 'rd', 'opcf', 'invcf', 'mdd', 'px_cagr']
+VARS = ['margin_direct', 'equity_ratio', 'roe', 'revenue', 'profit', 'op_profit', 'net_income', 'total_assets', 'emp_cons', 'emp_parent', 'avg_salary', 'avg_age', 'avg_tenure', 'female_mgr', 'male_leave', 'rd', 'opcf', 'invcf', 'mdd', 'px_cagr']
 lat, hist = [], []
 for c in comp:
     L = {'company_id': c, 'cluster': comp[c]['cluster']}
@@ -58,7 +65,7 @@ for c in comp:
     for v in VARS:
         s = best.get((c, v))
         if not s: continue
-        y = max(s); L[v] = round(s[y][0], 3); L[v+'_fy'] = y; L[v+'_id'] = s[y][1]
+        y, val, rid = latest_obs[(c, v)]; L[v] = round(val, 3); L[v+'_fy'] = y; L[v+'_id'] = rid
         ys = sorted(s); H[v+'_n'] = len(ys); H[v+'_span'] = f'{ys[0]}-{ys[-1]}'
         vals = [s[t][0] for t in ys]
         H[v+'_min'] = round(min(vals), 3); H[v+'_max'] = round(max(vals), 3)
@@ -66,7 +73,11 @@ for c in comp:
     # derived
     rv, pr, op, ec, ep = (best.get((c, x)) for x in ('revenue', 'profit', 'op_profit', 'emp_cons', 'emp_parent'))
     num_s = pr or op
-    if rv and num_s:
+    md = best.get((c, 'margin_direct'))
+    if md:
+        y = max(md); L['margin'] = round(md[y][0], 2); L['margin_fy'] = y; L['margin_basis'] = 'ordinary(direct)'; L['margin_id'] = md[y][1]
+        H['margin_n'] = len(md); H['margin_min'] = round(min(x[0] for x in md.values()), 2); H['margin_max'] = round(max(x[0] for x in md.values()), 2); H['margin_span'] = f'{min(md)}-{max(md)}'
+    elif rv and num_s:
         common = sorted(set(rv) & set(num_s))
         if common:
             m = {y: 100 * num_s[y][0] / rv[y][0] for y in common if rv[y][0]}
