@@ -1,0 +1,49 @@
+variable,fy,value,unit,source_id,location,note
+scope1,2021,2377.1,万t-CO2eq,S-KEPCO-E-001,p.26 GHG排出量表（図版を目視読取）,算定対象2社（当社・送配電）
+scope1,2022,2304.8,万t-CO2eq,S-KEPCO-E2-001,p.25 GHG排出量表（図版を目視読取）,S-KEPCO-E-001 p.26と一致
+scope1,2023,1987.8,万t-CO2eq,S-KEPCO-E2-001,p.25 GHG排出量表（図版を目視読取）,S-KEPCO-E-001 p.26と一致
+scope1,2024,1944.7,万t-CO2eq,S-KEPCO-E2-001,p.25 GHG排出量表（図版を目視読取）,
+scope2,2021,0.5,万t-CO2eq,S-KEPCO-E-001,p.26,
+scope2,2022,1.5,万t-CO2eq,S-KEPCO-E2-001,p.25,
+scope2,2023,0.4,万t-CO2eq,S-KEPCO-E2-001,p.25,
+scope2,2024,0.2,万t-CO2eq,S-KEPCO-E2-001,p.25,
+scope3,2021,1924.2,万t-CO2eq,S-KEPCO-E-001,p.26,
+scope3,2022,3522.6,万t-CO2eq,S-KEPCO-E2-001,p.25,算定対象5社へ拡大
+scope3,2023,3596.2,万t-CO2eq,S-KEPCO-E2-001,p.25,
+scope3,2024,3669.5,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat2,2021,104.9,万t-CO2eq,S-KEPCO-E-001,p.26,資本財
+cat2,2022,129.1,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat2,2023,127.2,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat2,2024,144.3,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat3,2021,1147.6,万t-CO2eq,S-KEPCO-E-001,p.26,
+cat3,2022,2646.0,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat3,2023,2766.5,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat3,2024,2797.8,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat11,2021,421.4,万t-CO2eq,S-KEPCO-E-001,p.26,販売した製品の使用
+cat11,2022,448.4,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat11,2023,490.9,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat11,2024,491.1,万t-CO2eq,S-KEPCO-E2-001,p.25,
+cat13,2022,0.3,万t-CO2eq,S-KEPCO-E2-001,p.25,リース資産（下流）
+cat13,2023,14.5,万t-CO2eq,S-KEPCO-E2-001,p.25,2023年度からKenes追加（注記※14）
+cat13,2024,24.0,万t-CO2eq,S-KEPCO-E2-001,p.25,
+thermal_gen,2022,45394,百万kWh,S-KEPCO-E-002,p.42 発受電実績,自社火力発電電力量
+thermal_gen,2023,39230,百万kWh,S-KEPCO-E-001,p.41 発受電実績,
+thermal_gen,2024,39932,百万kWh,S-KEPCO-E2-001,p.41 発受電実績,
+thermal_gen,2025,35305,百万kWh,S-KEPCO-E2-001,p.41 発受電実績,
+nuclear_gen,2022,26544,百万kWh,S-KEPCO-E-002,p.42 発受電実績,
+nuclear_gen,2023,42085,百万kWh,S-KEPCO-E-001,p.41 発受電実績,
+nuclear_gen,2024,48634,百万kWh,S-KEPCO-E2-001,p.41 発受電実績,
+nuclear_gen,2025,46009,百万kWh,S-KEPCO-E2-001,p.41 発受電実績,
+capex_consolidated,2023,453589,百万円,S-KEPCO-E-002,p.49 設備投資等の概要,調整後総合計
+capex_consolidated,2024,513093,百万円,S-KEPCO-E-001,設備投資等の概要,調整後総合計
+capex_consolidated,2025,580678,百万円,S-KEPCO-E2-001,p.49 設備投資等の概要,調整後総合計
+capex_segment_sum,2023,458612,百万円,S-KEPCO-E-002,p.49,調整前計
+capex_segment_sum,2024,534869,百万円,S-KEPCO-E-001,設備投資等の概要,調整前計
+capex_segment_sum,2025,587511,百万円,S-KEPCO-E2-001,p.49,調整前計（274751+176966+74800+60994）
+capex_td,2023,146829,百万円,S-KEPCO-E-002,p.49,送配電事業
+capex_td,2024,162286,百万円,S-KEPCO-E-001,設備投資等の概要,送配電事業
+capex_td,2025,176966,百万円,S-KEPCO-E2-001,p.49,送配電事業
+cf_fixed_asset_acq,2022,475960,百万円,S-KEPCO-E-002,p.92 連結CF計算書,固定資産の取得による支出（代理変数）
+cf_fixed_asset_acq,2023,456335,百万円,S-KEPCO-E-001,p.101 連結CF計算書,
+cf_fixed_asset_acq,2024,494896,百万円,S-KEPCO-E2-001,p.106 連結CF計算書,
+cf_fixed_asset_acq,2025,560464,百万円,S-KEPCO-E2-001,p.106 連結CF計算書,

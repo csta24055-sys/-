@@ -1,1 +1,40 @@
-{"task_id":"MARUBENI-general-W5","namespace":"MARUBENI-GR","extra_namespaces":[],"company_id":"MARUBENI","layer":"general","role":"report_writer","model_requested":"opus/high","completes_tasks":["MARUBENI-general-validation","MARUBENI-general-model"],"task_status_after_merge":"reviewed","outputs":[{"src":"files/report.md","dest":"reports/general/06_MARUBENI.md","replace":false},{"src":"files/model.md","dest":"companies/MARUBENI/general/models/README.md","replace":false},{"src":"model_runs/RUN-MARUBENI-GR-01","dest":"evidence/model_runs/RUN-MARUBENI-GR-01","replace":false}],"read_shared":true,"complete":false,"blockers":[]}
+{
+ "task_id": "MARUBENI-general-W5",
+ "namespace": "MARUBENI-GR",
+ "extra_namespaces": [],
+ "company_id": "MARUBENI",
+ "layer": "general",
+ "role": "report_writer",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "MARUBENI-general-validation",
+  "MARUBENI-general-model"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/general/06_MARUBENI.md",
+   "replace": false
+  },
+  {
+   "src": "files/model.md",
+   "dest": "companies/MARUBENI/general/models/README.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-MARUBENI-GR-01",
+   "dest": "evidence/model_runs/RUN-MARUBENI-GR-01",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "会社定義の一過性損益・実態純利益の年次系列（決算説明資料）未取得のため、H-MARUBENI-GR-02の会社定義での再判定は未了",
+  "伊藤忠丸紅鉄鋼の持分法取込額が有報に数値開示されずH-MARUBENI-G-04は判定不能のまま",
+  "FY2006〜FY2013・FY2016〜FY2019の有報本体、社史本文、DOJ本文、財務諸表注記（偶発負債）未読",
+  "H-MARUBENI-GR-02〜04はクラスタ仮説（H-TRG-G-03/04/10）の改訂で、他の総合商社W5の改訂版との統合を統括が判断する必要あり",
+  "manifest outputs に model_runs/RUN-MARUBENI-GR-01 を追加（再現用コード・入力・出力）"
+ ]
+}

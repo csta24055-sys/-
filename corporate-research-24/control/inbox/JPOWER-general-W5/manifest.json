@@ -1,0 +1,25 @@
+{
+ "task_id": "JPOWER-general-W5",
+ "namespace": "JPOWER-GR",
+ "extra_namespaces": [],
+ "company_id": "JPOWER",
+ "layer": "general",
+ "role": "report_writer",
+ "model_requested": "opus/high",
+ "completes_tasks": ["JPOWER-general-validation", "JPOWER-general-model"],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {"src": "files/report.md", "dest": "reports/general/04_JPOWER.md", "replace": false},
+  {"src": "files/model.md", "dest": "companies/JPOWER/general/models/README.md", "replace": false},
+  {"src": "files/RUN-JPOWER-GR-01", "dest": "evidence/model_runs/RUN-JPOWER-GR-01", "replace": false}
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "FY2012・FY2019のセグメント利益、FY2019〜FY2020の出向人員等・給与は未取得（第68期・第69期有報のEDINET文書IDを特定できず）",
+  "FY2025の純利益減少と海外利益+175%の要因（一過性益の有無）は未精読で未確認",
+  "H-JPOWER-GR-01（本タスク作成の改訂仮説）は未検証：FY2026〜FY2028の開示で別タスクが検証する",
+  "H-PWR-G-07の他3社（中部・関電・東電）に関する予測は本タスクの範囲外で未検定",
+  "人材実務（初期配属・ローテーション・離職・出向先）、報道・裁判・事故調査など独立資料は未取得"
+ ]
+}
