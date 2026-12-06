@@ -1,0 +1,46 @@
+{
+ "task_id": "XFER-equipment-W7S4",
+ "namespace": "SUC4E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "auditor",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/KANEMATSU_successor.md",
+   "dest": "audit/findings/equipment_KANEMATSU_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/KANDENKO_successor.md",
+   "dest": "audit/findings/equipment_KANDENKO_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/SHIMIZU_successor.md",
+   "dest": "audit/findings/equipment_SHIMIZU_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/SOJITZ_successor.md",
+   "dest": "audit/findings/equipment_SOJITZ_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/MEC_successor.md",
+   "dest": "audit/findings/equipment_MEC_successor.md",
+   "replace": true
+  },
+  {
+   "src": "files/TOYOTA_TSUSHO_successor.md",
+   "dest": "audit/findings/equipment_TOYOTA_TSUSHO_successor.md",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": []
+}

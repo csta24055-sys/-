@@ -636,4 +636,5 @@ FY2025には、資本について次の事象があった。
 - **統合監査**：AUDIT-ALL-general-W7（独立監査者、2026-12-06）。判定はneeds_fix（critical 0、major 6、minor 10）。記録はaudit/reviews/general_ALL.md。
 - **本修正版**：ALL-general-W7FIX（opus/xhigh、2026-12-06）が、16件の指摘すべてに対応した。対応の内容はaudit/findings/general_ALL_fixlog.mdに記す。
 - **再検証**：major 6件の修正は、監査者以外の担当が原典と台帳の現行値で再確認するまで、完成扱いにしない。
+- **再検証（R-W7）**：AUDIT-ALL-general-R-W7（opus/xhigh、2026-12-06）が修正版を再検証し、16件すべてをconfirmedとした（判定pass_with_minor。記録はaudit/reviews/general_ALL_recheck.md）。同時に起票したminor 6件（AUD-ALL-GEN-R-01〜06）に、第2修正版ALL-general-W7FIX2（opus/high、2026-12-06）が対応した。対応の内容はaudit/findings/general_ALL_fixlog2.mdに記す。第2修正版の修正も、修正者以外の担当の再確認を待つ。
 - **独立性**：旧版の作成者（ALL-general-W7）も本修正版も、H-ALL-G-01〜H-ALL-G-06を検証していない。本修正版の検証記録は、すべて旧版の検証記録の訂正である。

@@ -1,0 +1,49 @@
+{
+ "task_id": "ALL-general-W7FIX2",
+ "namespace": "ALL-GF2",
+ "extra_namespaces": [],
+ "company_id": "ALL",
+ "layer": "general",
+ "role": "report_fixer",
+ "model_requested": "opus/high",
+ "completes_tasks": [],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/general/25_ALL.md",
+   "replace": true
+  },
+  {
+   "src": "files/fixlog.md",
+   "dest": "audit/findings/general_ALL_fixlog2.md",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-GF2-01",
+   "dest": "evidence/model_runs/RUN-ALL-GF2-01",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-GF2-02",
+   "dest": "evidence/model_runs/RUN-ALL-GF2-02",
+   "replace": true
+  },
+  {
+   "src": "model_runs/RUN-ALL-GF2-03",
+   "dest": "evidence/model_runs/RUN-ALL-GF2-03",
+   "replace": true
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "RECORD-CORRECTION REQUEST（shared/record_corrections.mdへの追記を統括に依頼。原記録は追記専用で未変更）: C-ALL-GF-005 → C-ALL-GF2-001：三機FY2024の期首受注残/売上を『台帳になし』とした（正本RUN-SANKI-GR-01に0.79）。受注残の厚い年はFY2021〜FY2025の5年で、量と価格がともに上がったのは2年（AUD-ALL-GEN-R-01、ALL-general-W7FIX2）",
+  "RECORD-CORRECTION REQUEST: V-ALL-GF-005 → V-ALL-GF2-001：予測2は『3局面中1つ』ではなく5年中2年（FY2023・FY2024）で成立。判定mixedは不変（AUD-ALL-GEN-R-01、ALL-general-W7FIX2）",
+  "RECORD-CORRECTION REQUEST: C-ALL-GF-007 → C-ALL-GF2-003：三機の女性管理職比率M-SANKI-G-077を年度の規則で落としていた。女性管理職比率×本体人員シェアは−0.71（n=20）、HVC中央値2.9（2社）（AUD-ALL-GEN-R-02、ALL-general-W7FIX2）",
+  "RECORD-CORRECTION REQUEST: C-ALL-GF-008 → C-ALL-GF2-002：『支持指数の変化は最大約0.13』は出力で裏付けがない（最大約0.10）。訂正記録の二重計上を防ぐ規則をRUN-ALL-GF2-03に実装（AUD-ALL-GEN-R-03、ALL-general-W7FIX2）",
+  "RE-VERIFICATION REQUIRED: AUD-ALL-GEN-R-01〜06の修正は修正者以外による再確認が必要。本稿の状態は『W7修正版（後継版確認の指摘対応・再検証待ち）』。",
+  "NOTE: 新規の資料・指標の登録なし（reviews.jsonlの追加は不要）。原典の再取得なし。V-ALL-GF2-001はH-HVC-G-002（作成XFER-general-HVC-W2）への検証で、本タスクは作成に関与していない。H-ALL-G-01〜06は検証していない。",
+  "NOTE: 本稿の依存関係の節と限界6に、shared/models/general_successor_check.mdの集約結果（63対：影響なし25・限定37・結論に影響1〈24_EXEO、AUD-GEN-EXEO-S-01 open〉）を事実として追記した。本稿は各報告の判定を再確認していない。"
+ ]
+}
