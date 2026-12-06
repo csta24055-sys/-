@@ -1,0 +1,105 @@
+{
+ "company_id": "EXEO",
+ "role": "proposal",
+ "legal_name": "エクシオグループ株式会社",
+ "legal_name_en": "EXEO Group, Inc.",
+ "corporate_number": null,
+ "securities_code": "1951",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場（2022-04-04〜）"
+ ],
+ "established": "1954-05（協和電設株式会社設立）／登記上の設立は1946-12（1973-01の協和通信工業との合併による）",
+ "headquarters": "東京都渋谷区",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行（信託口）",
+   "share": "16.90%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "日本カストディ銀行（信託口）",
+   "share": "9.50%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "エクシオグループ従業員持株会",
+   "share": "5.65%",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "協和電設株式会社",
+   "period": "1954-05〜1991-05",
+   "relation": "同一法人の旧商号"
+  },
+  {
+   "name": "株式会社協和エクシオ",
+   "period": "1991-05〜2021-09",
+   "relation": "同一法人の旧商号"
+  },
+  {
+   "name": "協和通信工業株式会社",
+   "period": "〜1973-01",
+   "relation": "合併（存続会社は当社、登記上の設立年月の由来）"
+  },
+  {
+   "name": "共同工業株式会社・日本電話工業株式会社",
+   "period": "〜1954-09",
+   "relation": "吸収合併"
+  },
+  {
+   "name": "株式会社昭和テクノス",
+   "period": "〜2001-04",
+   "relation": "合併"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1954〜1991",
+   "entity": "協和電設株式会社",
+   "relation": "predecessor",
+   "scope_note": "同一法人の旧商号。単体中心",
+   "source_ids": [
+    "S-EXEO-G-001"
+   ]
+  },
+  {
+   "period": "1991〜2021-09",
+   "entity": "株式会社協和エクシオ",
+   "relation": "predecessor",
+   "scope_note": "同一法人。2018年に連結範囲が大きく拡大（シーキューブ・西部電気工業・日本電通）",
+   "source_ids": [
+    "S-EXEO-G-001",
+    "S-EXEO-G-004"
+   ]
+  },
+  {
+   "period": "2021-10〜現在",
+   "entity": "エクシオグループ株式会社",
+   "relation": "self",
+   "scope_note": "商号変更のみ。提出会社は事業も保有（単体売上314,873百万円、従業員3,781人）で連結売上787,715百万円の約40%。純粋持株会社化は確認できない",
+   "source_ids": [
+    "S-EXEO-G-001",
+    "S-EXEO-G-005"
+   ]
+  },
+  {
+   "period": "2018-10〜現在",
+   "entity": "シーキューブ・西部電気工業・日本電通（子会社群）",
+   "relation": "subsidiary",
+   "scope_note": "連結子会社。完成工事高・従業員が段階的に増加",
+   "source_ids": [
+    "S-EXEO-G-004"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結子会社151社・関連会社15社（FY2025末）。FY2013以前は子会社数・範囲が小さく、売上比率の時系列比較は同一範囲ではない。2024-04に1:2株式分割。セグメント区分はFY2013-17（エンジニアリング/システム）と現行（通信キャリア/都市インフラ/システム）で非連続、2026年度から新区分（通信インフラ/社会インフラ/システム）。法人番号は本タスクでは未取得。",
+ "source_ids": [
+  "S-EXEO-G-001",
+  "S-EXEO-G-002",
+  "S-EXEO-G-004",
+  "S-EXEO-G-005"
+ ]
+}
