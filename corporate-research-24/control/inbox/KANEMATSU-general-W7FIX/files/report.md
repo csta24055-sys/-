@@ -271,4 +271,4 @@ W1は資料が少ない単位だった。本タスクでは不足を補うため
 ### 独立監査と修正
 - 独立監査：AUDIT-general-B1-W7（2026-12-06）。判定はneeds_fix（critical 0／major 1／minor 5）。記録は audit/reviews/general_KANEMATSU.md にある。
 - 修正：KANEMATSU-general-W7FIX（2026-12-06）。対応した指摘は次の6件。AUD-GEN-KANEMATSU-01（判断主体の逆読み、major）、02（実行率の範囲不一致）、03（計画名称変更の理由）、04（危機処理パターンの過度な一般化）、05（二次資料の重み付け）、06（会計基準の区分）。修正記録は audit/findings/general_KANEMATSU_fixlog.md にある。本版は再検証待ちである。
-- W6Vの独立検証（shared/models/general_w6_validation.md）：本報告が依拠する仮説のうち、contradicts・mixedと判定されたものはない。H-KANEMATSU-GR-01はinconclusiveである（V-VAL-G-021）。記録訂正一覧（shared/record_corrections.md）に、本報告の引用記録に関する項目はない。
+- W6Vの独立検証（shared/models/general_w6_validation.md）：W6Vが本報告の依拠する仮説をcontradicts・mixedと判定した記録はなく、並行改訂の統合（shared/dependencies/general_hypothesis_branches.md）にも兼松の仮説は含まれない。H-KANEMATSU-GR-01はinconclusiveである（V-VAL-G-021）。記録訂正一覧（shared/record_corrections.md）に、本報告の引用記録に関する項目はない。

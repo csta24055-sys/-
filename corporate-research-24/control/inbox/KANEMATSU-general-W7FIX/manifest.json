@@ -1,0 +1,3 @@
+{"task_id":"KANEMATSU-general-W7FIX","namespace":"KANEMATSU-GF","extra_namespaces":[],"company_id":"KANEMATSU","layer":"general","role":"report_fixer","model_requested":"opus/high","completes_tasks":[],"task_status_after_merge":"reviewed",
+ "outputs":[{"src":"files/report.md","dest":"reports/general/07_KANEMATSU.md","replace":true},{"src":"files/fixlog.md","dest":"audit/findings/general_KANEMATSU_fixlog.md","replace":true},{"src":"files/model.md","dest":"companies/KANEMATSU/general/models/README.md","replace":true}],
+ "read_shared":true,"complete":true,"blockers":["AUD-GEN-KANEMATSU-05: 1999〜2001年の決算短信・有報（一次資料）が取得できず、1999年改革の数値は未確認のまま（partial）"]}
