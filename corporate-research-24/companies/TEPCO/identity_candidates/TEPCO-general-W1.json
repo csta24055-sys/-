@@ -1,0 +1,94 @@
+{
+ "company_id": "TEPCO",
+ "role": "proposal",
+ "legal_name": "東京電力ホールディングス株式会社",
+ "legal_name_en": "Tokyo Electric Power Company Holdings, Incorporated",
+ "corporate_number": null,
+ "securities_code": "9501",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場（2022-04〜）"
+ ],
+ "established": "1951-05（東京電力株式会社として設立。2016-04-01に商号変更しホールディングカンパニー制へ移行）",
+ "headquarters": "東京都千代田区内幸町1-1-3（マイナビ掲載の本社所在地。有報の従業員持株会住所と一致）",
+ "parent_or_major_shareholders": [
+  {
+   "name": "原子力損害賠償・廃炉等支援機構",
+   "share": "議決権50.08%／所有株式数54.75%（発行済株式（自己株式除く）比）",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "関東配電株式会社",
+   "period": "〜1951",
+   "relation": "設備を出資・譲渡"
+  },
+  {
+   "name": "日本発送電株式会社",
+   "period": "〜1951",
+   "relation": "設備を出資・譲渡"
+  },
+  {
+   "name": "東京電力株式会社（垂直統合の旧商号）",
+   "period": "1951-05〜2016-03",
+   "relation": "同一法人の旧商号（2016-04-01に商号変更）"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1951-05〜2015-03",
+   "entity": "東京電力株式会社（発電・送配電・小売の垂直統合）",
+   "relation": "self",
+   "scope_note": "連結。FY2012-FY2014の有報5年表で確認",
+   "source_ids": [
+    "S-TEPCO-G-001",
+    "S-TEPCO-G-002"
+   ]
+  },
+  {
+   "period": "2015-04〜2016-03",
+   "entity": "事業分割準備会社3社（燃料・火力、送配電、小売）",
+   "relation": "subsidiary",
+   "scope_note": "2015-04設立、連結子会社化",
+   "source_ids": [
+    "S-TEPCO-G-001"
+   ]
+  },
+  {
+   "period": "2015-10〜",
+   "entity": "株式会社JERA",
+   "relation": "merger",
+   "scope_note": "燃料輸送・トレーディング等を2015-10以降段階的に承継。当社の関連会社で持分法適用。持分比率は表抽出が曖昧で未確定",
+   "source_ids": [
+    "S-TEPCO-G-001"
+   ]
+  },
+  {
+   "period": "2016-04〜",
+   "entity": "東京電力ホールディングス株式会社（持株会社）",
+   "relation": "self",
+   "scope_note": "連結。基幹事業会社（フュエル＆パワー、パワーグリッド、エナジーパートナー、2019-10設立のリニューアブルパワー）を傘下に持つ",
+   "source_ids": [
+    "S-TEPCO-G-001",
+    "S-TEPCO-G-002"
+   ]
+  },
+  {
+   "period": "2012-07〜",
+   "entity": "原子力損害賠償・廃炉等支援機構",
+   "relation": "parent",
+   "scope_note": "A種優先株式等により総議決権の過半（2026-03時点50.08%）を保有する筆頭株主。支配・被支配の法的区分は有報の記述範囲では未確認",
+   "source_ids": [
+    "S-TEPCO-G-001",
+    "S-TEPCO-G-002"
+   ]
+  }
+ ],
+ "consolidation_notes": "FY2015以前とFY2016以降の連結範囲はHD化・JERA移管で変化。比較は範囲を確認のうえ行う。法人番号は本回では国税庁サイトを取得しておらず未確認（null）。",
+ "source_ids": [
+  "S-TEPCO-G-001",
+  "S-TEPCO-G-002",
+  "S-TEPCO-G-009"
+ ]
+}

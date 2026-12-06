@@ -1,19 +1,19 @@
 task_id,company_id,layer,area,status,dependency,artifact,notes
 TEPCO-ID,TEPCO,identity,identity,planned,,companies/TEPCO/identity.json,
-TEPCO-general-history,TEPCO,general,history,planned,TEPCO-ID,companies/TEPCO/general/areas/history.md,
-TEPCO-general-market,TEPCO,general,market,planned,TEPCO-ID,companies/TEPCO/general/areas/market.md,
-TEPCO-general-finance,TEPCO,general,finance,planned,TEPCO-ID,companies/TEPCO/general/areas/finance.md,
-TEPCO-general-leaders,TEPCO,general,leaders,planned,TEPCO-ID,companies/TEPCO/general/areas/leaders.md,
-TEPCO-general-governance,TEPCO,general,governance,planned,TEPCO-ID,companies/TEPCO/general/areas/governance.md,
-TEPCO-general-business,TEPCO,general,business,planned,TEPCO-ID,companies/TEPCO/general/areas/business.md,
-TEPCO-general-young,TEPCO,general,young,planned,TEPCO-ID,companies/TEPCO/general/areas/young.md,
-TEPCO-general-mid,TEPCO,general,mid,planned,TEPCO-ID,companies/TEPCO/general/areas/mid.md,
-TEPCO-general-senior,TEPCO,general,senior,planned,TEPCO-ID,companies/TEPCO/general/areas/senior.md,
-TEPCO-general-employment,TEPCO,general,employment,planned,TEPCO-ID,companies/TEPCO/general/areas/employment.md,
-TEPCO-general-culture,TEPCO,general,culture,planned,TEPCO-ID,companies/TEPCO/general/areas/culture.md,
-TEPCO-general-external,TEPCO,general,external,planned,TEPCO-ID,companies/TEPCO/general/areas/external.md,
-TEPCO-general-technology,TEPCO,general,technology,planned,TEPCO-ID,companies/TEPCO/general/areas/technology.md,
-TEPCO-general-supplement,TEPCO,general,supplement,planned,TEPCO-ID,companies/TEPCO/general/areas/supplement.md,
+TEPCO-general-history,TEPCO,general,history,reviewed,TEPCO-ID,companies/TEPCO/general/areas/history.md,merged:TEPCO-general-W1
+TEPCO-general-market,TEPCO,general,market,reviewed,TEPCO-ID,companies/TEPCO/general/areas/market.md,merged:TEPCO-general-W1
+TEPCO-general-finance,TEPCO,general,finance,reviewed,TEPCO-ID,companies/TEPCO/general/areas/finance.md,merged:TEPCO-general-W1
+TEPCO-general-leaders,TEPCO,general,leaders,reviewed,TEPCO-ID,companies/TEPCO/general/areas/leaders.md,merged:TEPCO-general-W1
+TEPCO-general-governance,TEPCO,general,governance,reviewed,TEPCO-ID,companies/TEPCO/general/areas/governance.md,merged:TEPCO-general-W1
+TEPCO-general-business,TEPCO,general,business,reviewed,TEPCO-ID,companies/TEPCO/general/areas/business.md,merged:TEPCO-general-W1
+TEPCO-general-young,TEPCO,general,young,reviewed,TEPCO-ID,companies/TEPCO/general/areas/young.md,merged:TEPCO-general-W1
+TEPCO-general-mid,TEPCO,general,mid,reviewed,TEPCO-ID,companies/TEPCO/general/areas/mid.md,merged:TEPCO-general-W1
+TEPCO-general-senior,TEPCO,general,senior,reviewed,TEPCO-ID,companies/TEPCO/general/areas/senior.md,merged:TEPCO-general-W1
+TEPCO-general-employment,TEPCO,general,employment,reviewed,TEPCO-ID,companies/TEPCO/general/areas/employment.md,merged:TEPCO-general-W1
+TEPCO-general-culture,TEPCO,general,culture,reviewed,TEPCO-ID,companies/TEPCO/general/areas/culture.md,merged:TEPCO-general-W1
+TEPCO-general-external,TEPCO,general,external,reviewed,TEPCO-ID,companies/TEPCO/general/areas/external.md,merged:TEPCO-general-W1
+TEPCO-general-technology,TEPCO,general,technology,reviewed,TEPCO-ID,companies/TEPCO/general/areas/technology.md,merged:TEPCO-general-W1
+TEPCO-general-supplement,TEPCO,general,supplement,reviewed,TEPCO-ID,companies/TEPCO/general/areas/supplement.md,merged:TEPCO-general-W1
 TEPCO-general-report,TEPCO,general,report,planned,TEPCO-general-history;TEPCO-general-market;TEPCO-general-finance;TEPCO-general-leaders;TEPCO-general-governance;TEPCO-general-business;TEPCO-general-young;TEPCO-general-mid;TEPCO-general-senior;TEPCO-general-employment;TEPCO-general-culture;TEPCO-general-external;TEPCO-general-technology;TEPCO-general-supplement;TEPCO-general-model,reports/general/01_TEPCO.md,
 TEPCO-equipment-hvac_air,TEPCO,equipment,hvac_air,planned,TEPCO-ID,companies/TEPCO/equipment/areas/hvac_air.md,
 TEPCO-equipment-thermal,TEPCO,equipment,thermal,planned,TEPCO-ID,companies/TEPCO/equipment/areas/thermal.md,
@@ -92,20 +92,20 @@ JPOWER-equipment-connections,JPOWER,equipment,connections,planned,JPOWER-ID,comp
 JPOWER-equipment-people_roles,JPOWER,equipment,people_roles,planned,JPOWER-ID,companies/JPOWER/equipment/areas/people_roles.md,
 JPOWER-equipment-report,JPOWER,equipment,report,planned,JPOWER-equipment-hvac_air;JPOWER-equipment-thermal;JPOWER-equipment-energy;JPOWER-equipment-wlc;JPOWER-equipment-connections;JPOWER-equipment-people_roles;JPOWER-equipment-model,reports/equipment/04_JPOWER.md,
 SOJITZ-ID,SOJITZ,identity,identity,planned,,companies/SOJITZ/identity.json,
-SOJITZ-general-history,SOJITZ,general,history,planned,SOJITZ-ID,companies/SOJITZ/general/areas/history.md,
-SOJITZ-general-market,SOJITZ,general,market,planned,SOJITZ-ID,companies/SOJITZ/general/areas/market.md,
-SOJITZ-general-finance,SOJITZ,general,finance,planned,SOJITZ-ID,companies/SOJITZ/general/areas/finance.md,
-SOJITZ-general-leaders,SOJITZ,general,leaders,planned,SOJITZ-ID,companies/SOJITZ/general/areas/leaders.md,
-SOJITZ-general-governance,SOJITZ,general,governance,planned,SOJITZ-ID,companies/SOJITZ/general/areas/governance.md,
-SOJITZ-general-business,SOJITZ,general,business,planned,SOJITZ-ID,companies/SOJITZ/general/areas/business.md,
-SOJITZ-general-young,SOJITZ,general,young,planned,SOJITZ-ID,companies/SOJITZ/general/areas/young.md,
-SOJITZ-general-mid,SOJITZ,general,mid,planned,SOJITZ-ID,companies/SOJITZ/general/areas/mid.md,
-SOJITZ-general-senior,SOJITZ,general,senior,planned,SOJITZ-ID,companies/SOJITZ/general/areas/senior.md,
-SOJITZ-general-employment,SOJITZ,general,employment,planned,SOJITZ-ID,companies/SOJITZ/general/areas/employment.md,
-SOJITZ-general-culture,SOJITZ,general,culture,planned,SOJITZ-ID,companies/SOJITZ/general/areas/culture.md,
-SOJITZ-general-external,SOJITZ,general,external,planned,SOJITZ-ID,companies/SOJITZ/general/areas/external.md,
-SOJITZ-general-technology,SOJITZ,general,technology,planned,SOJITZ-ID,companies/SOJITZ/general/areas/technology.md,
-SOJITZ-general-supplement,SOJITZ,general,supplement,planned,SOJITZ-ID,companies/SOJITZ/general/areas/supplement.md,
+SOJITZ-general-history,SOJITZ,general,history,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/history.md,merged:SOJITZ-general-W1
+SOJITZ-general-market,SOJITZ,general,market,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/market.md,merged:SOJITZ-general-W1
+SOJITZ-general-finance,SOJITZ,general,finance,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/finance.md,merged:SOJITZ-general-W1
+SOJITZ-general-leaders,SOJITZ,general,leaders,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/leaders.md,merged:SOJITZ-general-W1
+SOJITZ-general-governance,SOJITZ,general,governance,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/governance.md,merged:SOJITZ-general-W1
+SOJITZ-general-business,SOJITZ,general,business,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/business.md,merged:SOJITZ-general-W1
+SOJITZ-general-young,SOJITZ,general,young,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/young.md,merged:SOJITZ-general-W1
+SOJITZ-general-mid,SOJITZ,general,mid,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/mid.md,merged:SOJITZ-general-W1
+SOJITZ-general-senior,SOJITZ,general,senior,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/senior.md,merged:SOJITZ-general-W1
+SOJITZ-general-employment,SOJITZ,general,employment,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/employment.md,merged:SOJITZ-general-W1
+SOJITZ-general-culture,SOJITZ,general,culture,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/culture.md,merged:SOJITZ-general-W1
+SOJITZ-general-external,SOJITZ,general,external,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/external.md,merged:SOJITZ-general-W1
+SOJITZ-general-technology,SOJITZ,general,technology,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/technology.md,merged:SOJITZ-general-W1
+SOJITZ-general-supplement,SOJITZ,general,supplement,reviewed,SOJITZ-ID,companies/SOJITZ/general/areas/supplement.md,merged:SOJITZ-general-W1
 SOJITZ-general-report,SOJITZ,general,report,planned,SOJITZ-general-history;SOJITZ-general-market;SOJITZ-general-finance;SOJITZ-general-leaders;SOJITZ-general-governance;SOJITZ-general-business;SOJITZ-general-young;SOJITZ-general-mid;SOJITZ-general-senior;SOJITZ-general-employment;SOJITZ-general-culture;SOJITZ-general-external;SOJITZ-general-technology;SOJITZ-general-supplement;SOJITZ-general-model,reports/general/05_SOJITZ.md,
 SOJITZ-equipment-hvac_air,SOJITZ,equipment,hvac_air,reviewed,SOJITZ-ID,companies/SOJITZ/equipment/areas/hvac_air.md,merged:SOJITZ-equipment-W1
 SOJITZ-equipment-thermal,SOJITZ,equipment,thermal,reviewed,SOJITZ-ID,companies/SOJITZ/equipment/areas/thermal.md,merged:SOJITZ-equipment-W1
@@ -555,7 +555,7 @@ ALL-general-report,ALL,general,report,planned,TEPCO-general-report;KEPCO-general
 ALL-equipment-report,ALL,equipment,report,planned,TEPCO-equipment-report;KEPCO-equipment-report;CHUBU-equipment-report;JPOWER-equipment-report;SOJITZ-equipment-report;MARUBENI-equipment-report;KANEMATSU-equipment-report;TOYOTA_TSUSHO-equipment-report;SUMITOMO_CORP-equipment-report;ITOCHU-equipment-report;MISI-equipment-report;TOBU_REAL_ESTATE-equipment-report;MEC-equipment-report;MJD-equipment-report;SHIMIZU-equipment-report;KAJIMA-equipment-report;TAISEI-equipment-report;OBAYASHI-equipment-report;TAKENAKA-equipment-report;TAKASAGO-equipment-report;SHINRYO-equipment-report;SANKI-equipment-report;KANDENKO-equipment-report;EXEO-equipment-report;AUDIT-equipment-individual;XFER-equipment-CROSS,reports/equipment/25_ALL.md,
 W0-audit,ALL,control,audit,done,,audit/scaffold_review.md,repository independent audit and fixes
 W0-plan,ALL,control,plan,done,W0-audit,control/plan.md,"plan, resources, assignments"
-TEPCO-general-snapshot,TEPCO,general,snapshot,planned,TEPCO-general-history;TEPCO-general-market;TEPCO-general-finance;TEPCO-general-leaders;TEPCO-general-governance;TEPCO-general-business;TEPCO-general-young;TEPCO-general-mid;TEPCO-general-senior;TEPCO-general-employment;TEPCO-general-culture;TEPCO-general-external;TEPCO-general-technology;TEPCO-general-supplement,companies/TEPCO/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+TEPCO-general-snapshot,TEPCO,general,snapshot,reviewed,TEPCO-general-history;TEPCO-general-market;TEPCO-general-finance;TEPCO-general-leaders;TEPCO-general-governance;TEPCO-general-business;TEPCO-general-young;TEPCO-general-mid;TEPCO-general-senior;TEPCO-general-employment;TEPCO-general-culture;TEPCO-general-external;TEPCO-general-technology;TEPCO-general-supplement,companies/TEPCO/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:TEPCO-general-W1
 TEPCO-general-hypotheses,TEPCO,general,hypotheses,planned,TEPCO-general-snapshot,companies/TEPCO/general/hypotheses/README.md,pre-registered predictions and falsifiers
 KEPCO-general-snapshot,KEPCO,general,snapshot,planned,KEPCO-general-history;KEPCO-general-market;KEPCO-general-finance;KEPCO-general-leaders;KEPCO-general-governance;KEPCO-general-business;KEPCO-general-young;KEPCO-general-mid;KEPCO-general-senior;KEPCO-general-employment;KEPCO-general-culture;KEPCO-general-external;KEPCO-general-technology;KEPCO-general-supplement,companies/KEPCO/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 KEPCO-general-hypotheses,KEPCO,general,hypotheses,planned,KEPCO-general-snapshot,companies/KEPCO/general/hypotheses/README.md,pre-registered predictions and falsifiers
@@ -563,7 +563,7 @@ CHUBU-general-snapshot,CHUBU,general,snapshot,planned,CHUBU-general-history;CHUB
 CHUBU-general-hypotheses,CHUBU,general,hypotheses,planned,CHUBU-general-snapshot,companies/CHUBU/general/hypotheses/README.md,pre-registered predictions and falsifiers
 JPOWER-general-snapshot,JPOWER,general,snapshot,planned,JPOWER-general-history;JPOWER-general-market;JPOWER-general-finance;JPOWER-general-leaders;JPOWER-general-governance;JPOWER-general-business;JPOWER-general-young;JPOWER-general-mid;JPOWER-general-senior;JPOWER-general-employment;JPOWER-general-culture;JPOWER-general-external;JPOWER-general-technology;JPOWER-general-supplement,companies/JPOWER/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 JPOWER-general-hypotheses,JPOWER,general,hypotheses,planned,JPOWER-general-snapshot,companies/JPOWER/general/hypotheses/README.md,pre-registered predictions and falsifiers
-SOJITZ-general-snapshot,SOJITZ,general,snapshot,planned,SOJITZ-general-history;SOJITZ-general-market;SOJITZ-general-finance;SOJITZ-general-leaders;SOJITZ-general-governance;SOJITZ-general-business;SOJITZ-general-young;SOJITZ-general-mid;SOJITZ-general-senior;SOJITZ-general-employment;SOJITZ-general-culture;SOJITZ-general-external;SOJITZ-general-technology;SOJITZ-general-supplement,companies/SOJITZ/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+SOJITZ-general-snapshot,SOJITZ,general,snapshot,reviewed,SOJITZ-general-history;SOJITZ-general-market;SOJITZ-general-finance;SOJITZ-general-leaders;SOJITZ-general-governance;SOJITZ-general-business;SOJITZ-general-young;SOJITZ-general-mid;SOJITZ-general-senior;SOJITZ-general-employment;SOJITZ-general-culture;SOJITZ-general-external;SOJITZ-general-technology;SOJITZ-general-supplement,companies/SOJITZ/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:SOJITZ-general-W1
 SOJITZ-general-hypotheses,SOJITZ,general,hypotheses,planned,SOJITZ-general-snapshot,companies/SOJITZ/general/hypotheses/README.md,pre-registered predictions and falsifiers
 MARUBENI-general-snapshot,MARUBENI,general,snapshot,planned,MARUBENI-general-history;MARUBENI-general-market;MARUBENI-general-finance;MARUBENI-general-leaders;MARUBENI-general-governance;MARUBENI-general-business;MARUBENI-general-young;MARUBENI-general-mid;MARUBENI-general-senior;MARUBENI-general-employment;MARUBENI-general-culture;MARUBENI-general-external;MARUBENI-general-technology;MARUBENI-general-supplement,companies/MARUBENI/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 MARUBENI-general-hypotheses,MARUBENI,general,hypotheses,planned,MARUBENI-general-snapshot,companies/MARUBENI/general/hypotheses/README.md,pre-registered predictions and falsifiers
