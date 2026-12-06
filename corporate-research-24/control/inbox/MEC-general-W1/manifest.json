@@ -1,0 +1,38 @@
+{
+ "task_id": "MEC-general-W1",
+ "namespace": "MEC-G",
+ "extra_namespaces": [],
+ "company_id": "MEC",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "MEC-general-history",
+  "MEC-general-market",
+  "MEC-general-finance",
+  "MEC-general-leaders",
+  "MEC-general-governance",
+  "MEC-general-business",
+  "MEC-general-young",
+  "MEC-general-mid",
+  "MEC-general-senior",
+  "MEC-general-employment",
+  "MEC-general-culture",
+  "MEC-general-external",
+  "MEC-general-technology",
+  "MEC-general-supplement",
+  "MEC-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "mec.co.jp/recruit/ HTTP 404：親会社の採用情報（職種・初期配属・研修）未取得",
+  "一橋大hermes-ir PDFはテキスト層なしで内容未確認（S-MEC-G-008）",
+  "poppler-dataが無くpdftotext不可、pdfminerで代替（表の列崩れあり）",
+  "1995年撤退の一次情報・社史本体・歴代社長の全経歴・FY2016〜2024中間年有報は未読",
+  "法人番号は未取得（identity.jsonはnull）",
+  "リクナビ等の子会社求人は未開封のため不使用"
+ ]
+}

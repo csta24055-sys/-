@@ -1,0 +1,39 @@
+{
+ "task_id": "SOJITZ-general-W1",
+ "namespace": "SOJITZ-G",
+ "extra_namespaces": [],
+ "company_id": "SOJITZ",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "SOJITZ-general-history",
+  "SOJITZ-general-market",
+  "SOJITZ-general-finance",
+  "SOJITZ-general-leaders",
+  "SOJITZ-general-governance",
+  "SOJITZ-general-business",
+  "SOJITZ-general-young",
+  "SOJITZ-general-mid",
+  "SOJITZ-general-senior",
+  "SOJITZ-general-employment",
+  "SOJITZ-general-culture",
+  "SOJITZ-general-external",
+  "SOJITZ-general-technology",
+  "SOJITZ-general-supplement",
+  "SOJITZ-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "EDINETビューアUI未使用（PDF直取得のみ）",
+  "統合報告書・TDnet原典・2003〜2011年有報・社史（CiNii）は未取得",
+  "特許・学術論文・裁判・行政処分は未探索",
+  "離職率等はS-009（検索要約のみ）で未確認",
+  "二次資料S-006の優先株数値は原典未確認",
+  "法人番号は未確認",
+  "最初の確認作業中に他タスクinbox参照を試みたが権限分類器に拒否され、内容は読んでいない"
+ ]
+}

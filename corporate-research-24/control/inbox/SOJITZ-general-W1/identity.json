@@ -1,0 +1,91 @@
+{
+ "company_id": "SOJITZ",
+ "role": "proposal",
+ "legal_name": "双日株式会社",
+ "legal_name_en": "Sojitz Corporation",
+ "corporate_number": null,
+ "securities_code": "2768",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場（2022-04-04〜、以前は東証第一部・大阪証券取引所）"
+ ],
+ "established": "2003-04（ニチメン・日商岩井ホールディングス株式会社として設立。商号変更2004-07 双日ホールディングス、2005-10 双日株式会社）",
+ "headquarters": "東京都千代田区（2012年7月に内幸町へ移転）",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+   "share": "15.10%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "株式会社日本カストディ銀行（信託口）",
+   "share": "7.44%",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "ニチメン株式会社（前身：日本綿花1892、日綿實業1943）",
+   "period": "1892〜2004",
+   "relation": "2003年に株式移転で共同持株会社の完全子会社、2004年4月に日商岩井と合併"
+  },
+  {
+   "name": "日商岩井株式会社（1968年 日商＋岩井産業。前身は鈴木商店1874・岩井商店1862）",
+   "period": "1968〜2004",
+   "relation": "同上"
+  },
+  {
+   "name": "旧双日株式会社（2004年4月発足、ニチメン・日商岩井の合併会社）",
+   "period": "2004-04〜2005-10",
+   "relation": "2005年10月に持株会社に吸収合併され、現双日株式会社と一本化"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "〜2003-03",
+   "entity": "ニチメン株式会社 / 日商岩井株式会社（別法人）",
+   "relation": "predecessor",
+   "scope_note": "2003年3月期以前の財務は旧2社別々。合算簡易連結は二次資料のみ",
+   "source_ids": [
+    "S-SOJITZ-G-001",
+    "S-SOJITZ-G-006"
+   ]
+  },
+  {
+   "period": "2003-04〜2004-03",
+   "entity": "ニチメン・日商岩井ホールディングス株式会社（持株会社）",
+   "relation": "merger",
+   "scope_note": "共同持株会社方式。両社は完全子会社",
+   "source_ids": [
+    "S-SOJITZ-G-001"
+   ]
+  },
+  {
+   "period": "2004-04〜2005-09",
+   "entity": "双日ホールディングス株式会社＋旧双日株式会社（事業会社）",
+   "relation": "merger",
+   "scope_note": "持株会社と事業会社の二層。連結が実体",
+   "source_ids": [
+    "S-SOJITZ-G-001"
+   ]
+  },
+  {
+   "period": "2005-10〜現在",
+   "entity": "双日株式会社（現）",
+   "relation": "self",
+   "scope_note": "連結：2022年3月期以降IFRS、2013年3月期からIFRS。単体は提出会社。2021-10に5株→1株併合",
+   "source_ids": [
+    "S-SOJITZ-G-001",
+    "S-SOJITZ-G-002"
+   ]
+  }
+ ],
+ "consolidation_notes": "IFRS連結は2013年3月期（第10期）から。2012年3月期は遡及値。2005年10月以前は旧2社の合算・持株会社連結で連続性に注意。セグメント区分は2025年4月に一部再編。法人番号は本タスクでは未確認。",
+ "source_ids": [
+  "S-SOJITZ-G-001",
+  "S-SOJITZ-G-002",
+  "S-SOJITZ-G-003",
+  "S-SOJITZ-G-006",
+  "S-SOJITZ-G-008"
+ ]
+}

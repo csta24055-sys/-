@@ -40,3 +40,7 @@
 
 ## 7. 停止条件・再開
 予算超過の兆候（代理指標が計画上限の90%）、外部要因による反復失敗、重大な正本不整合で停止し、`control/checkpoint.md` に実績・未完了・再開コマンドを記録。各波の終わりにマージ→check→コミット→プッシュ。
+
+## 実行中の環境修正（記録）
+- 2026-12-06 W1中：pdftotext が日本語PDFで "Missing language pack for 'Adobe-Japan1'" となり抽出不能だったため、統括が `apt-get install -y poppler-data` を実施し解消（以後のワーカーは pdftotext -layout を利用可能）。それ以前のW1ワーカーは pypdf/pdfminer で代替抽出（表の列崩れの可能性を各 blockers に記録）。
+- 共有スクラッチ領域の `gen/` を複数ワーカーが共用し生成スクリプトが上書きされた事例（TAKASAGO-general-W1 申告、成果物影響なし）。以後のワーカーは自タスクの raw ディレクトリのみを使用するよう指示。

@@ -1,0 +1,30 @@
+{
+ "task_id": "SOJITZ-equipment-W1",
+ "namespace": "SOJITZ-E",
+ "extra_namespaces": [],
+ "company_id": "SOJITZ",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "SOJITZ-equipment-hvac_air",
+  "SOJITZ-equipment-thermal",
+  "SOJITZ-equipment-energy",
+  "SOJITZ-equipment-wlc",
+  "SOJITZ-equipment-connections",
+  "SOJITZ-equipment-people_roles",
+  "SOJITZ-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearchは双日固有の設備・ZEB・採用・Scope3資料を返さず、採用・社員紹介ページは未取得",
+  "ESGデータサマリPDF（Scope3カテゴリ別・エネルギー使用量）は未取得（案内ページのみ）",
+  "FY2018〜FY2023の有報は従業員統計・語走査のみで本文未精読",
+  "法人番号は未確認（null）",
+  "再建期（2003〜2008年頃）の資料、特許・J-STAGE・熱供給事業協会の双日関連資料は未確認",
+  "pdftotextは日本語フォント不足で不可のためpypdfで抽出（表の段組み崩れあり）"
+ ]
+}

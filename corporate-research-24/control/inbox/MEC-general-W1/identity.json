@@ -1,0 +1,88 @@
+{
+ "company_id": "MEC",
+ "role": "proposal",
+ "legal_name": "三菱地所株式会社",
+ "legal_name_en": "Mitsubishi Estate Co., Ltd.",
+ "corporate_number": null,
+ "securities_code": "8802",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場"
+ ],
+ "established": "1937-05-07",
+ "headquarters": "東京都（本店は大手町パークビルに移転と沿革に記載。所在地の詳細は表紙で未確認）",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+   "share": "15.57%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "株式会社日本カストディ銀行（信託口）",
+   "share": "6.13%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "明治安田生命保険相互会社",
+   "share": "3.49%",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "三菱合資会社地所部",
+   "period": "明治中期〜1937",
+   "relation": "貸事務所経営部門を継承"
+  },
+  {
+   "name": "陽和不動産・開東不動産",
+   "period": "1950〜1953",
+   "relation": "三菱本社解散に伴う第二会社、1953年4月合併"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1937〜",
+   "entity": "三菱地所株式会社",
+   "relation": "self",
+   "scope_note": "単体（提出会社）",
+   "source_ids": [
+    "S-MEC-G-001"
+   ]
+  },
+  {
+   "period": "2001〜",
+   "entity": "株式会社三菱地所設計",
+   "relation": "subsidiary",
+   "scope_note": "連結子会社（設計監理）。出資比率は未確認",
+   "source_ids": [
+    "S-MEC-G-001",
+    "S-MEC-G-002"
+   ]
+  },
+  {
+   "period": "1990〜",
+   "entity": "ロックフェラーグループ社（2020年にメックグループインターナショナル社へ改称）",
+   "relation": "subsidiary",
+   "scope_note": "連結子会社。1995年の撤退・再編の扱いは有報沿革に記載なし（未確認）",
+   "source_ids": [
+    "S-MEC-G-001",
+    "S-MEC-G-006"
+   ]
+  },
+  {
+   "period": "2008〜2009",
+   "entity": "藤和不動産",
+   "relation": "subsidiary",
+   "scope_note": "2008年連結子会社化、2009年完全子会社化。2011年住宅分譲を三菱地所レジデンスへ統合",
+   "source_ids": [
+    "S-MEC-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結財務諸表提出会社。連結従業員と提出会社従業員は定義が異なる（FY2025から提出会社の平均年齢等は正社員基準）。法人番号は未取得。",
+ "source_ids": [
+  "S-MEC-G-001",
+  "S-MEC-G-002"
+ ]
+}
