@@ -1,0 +1,88 @@
+{
+ "design_internal_share": {
+  "min": 0.246,
+  "max": 0.403,
+  "mean": 0.348,
+  "n": 16,
+  "years_external_majority": 16
+ },
+ "lead_lag": {
+  "internal_rev(t)_vs_capex(t+0)": {
+   "n": 16,
+   "rho": 0.629,
+   "perm_p": 0.009
+  },
+  "internal_rev(t)_vs_capex(t+1)": {
+   "n": 16,
+   "rho": 0.582,
+   "perm_p": 0.019
+  },
+  "internal_rev(t)_vs_capex(t+2)": {
+   "n": 16,
+   "rho": 0.676,
+   "perm_p": 0.004
+  },
+  "internal_rev(t)_vs_capex(t+3)": {
+   "n": 16,
+   "rho": 0.659,
+   "perm_p": 0.006
+  },
+  "design_op(t)_vs_capex(t+0)": {
+   "n": 15,
+   "rho": 0.429,
+   "perm_p": 0.105
+  },
+  "design_op(t)_vs_capex(t+1)": {
+   "n": 15,
+   "rho": 0.025,
+   "perm_p": 0.933
+  },
+  "design_op(t)_vs_capex(t+2)": {
+   "n": 15,
+   "rho": -0.021,
+   "perm_p": 0.947
+  },
+  "design_op(t)_vs_capex(t+3)": {
+   "n": 15,
+   "rho": 0.096,
+   "perm_p": 0.734
+  }
+ },
+ "mjd": {
+  "deposit_vs_parent_ar_pearson": -0.485,
+  "deposit_vs_parent_ar_spearman": -0.345,
+  "perm_p": 0.333,
+  "sum_cv": 0.123,
+  "deposit_cv": 0.191,
+  "parent_ar_cv": 0.295,
+  "deposit_gt_cash_years": 10,
+  "n": 10,
+  "sales_to_parent_range": [
+   4739004.0,
+   6571510.0
+  ],
+  "secondee_burden_years_reported": 10
+ },
+ "mjd_parent_sales_vs_mec_stock_capex": {
+  "parent_sales(t)_vs_stock_capex(t+-1)": {
+   "n": 9,
+   "rho": 0.15,
+   "perm_p": 0.712
+  },
+  "parent_sales(t)_vs_stock_capex(t+0)": {
+   "n": 10,
+   "rho": 0.503,
+   "perm_p": 0.14
+  },
+  "parent_sales(t)_vs_stock_capex(t+1)": {
+   "n": 9,
+   "rho": -0.033,
+   "perm_p": 0.948
+  },
+  "parent_sales(t)_vs_stock_capex(t+2)": {
+   "n": 8,
+   "rho": 0.143,
+   "perm_p": 0.752
+  }
+ }
+}
