@@ -1,0 +1,160 @@
+{
+ "mec_volatility_FY2005_2025": [
+  {
+   "segment": "stock_op",
+   "n": 21,
+   "mean": 156194,
+   "cv": 0.259,
+   "detrended_cv": 0.097,
+   "max_decline_from_peak": -0.281,
+   "min": 89492.0,
+   "years_negative": 0
+  },
+  {
+   "segment": "residential_op",
+   "n": 21,
+   "mean": 20141,
+   "cv": 0.979,
+   "detrended_cv": 0.72,
+   "max_decline_from_peak": -2.469,
+   "min": -35730.0,
+   "years_negative": 2
+  },
+  {
+   "segment": "overseas_op",
+   "n": 21,
+   "mean": 31158,
+   "cv": 0.638,
+   "detrended_cv": 0.42,
+   "max_decline_from_peak": -0.709,
+   "min": 8020.0,
+   "years_negative": 0
+  }
+ ],
+ "mec_volatility_FY2010_2025": [
+  {
+   "segment": "stock_op",
+   "cv": 0.213,
+   "detrended_cv": 0.085
+  },
+  {
+   "segment": "residential_op",
+   "cv": 0.561,
+   "detrended_cv": 0.251
+  },
+  {
+   "segment": "overseas_op",
+   "cv": 0.605,
+   "detrended_cv": 0.33
+  }
+ ],
+ "mec_crisis": {
+  "GFC_FY2007_to_FY2009": {
+   "op_change": {
+    "stock_op": 0.309,
+    "overseas_op": -0.619,
+    "total_op": -0.163
+   },
+   "op_residential": [
+    24326.0,
+    -35730.0
+   ],
+   "capex_change": {
+    "stock_capex": -0.347,
+    "residential_capex": 2.543,
+    "overseas_capex": -0.817,
+    "total_capex": -0.568
+   },
+   "stock_capex_share": [
+    0.434,
+    0.655
+   ],
+   "overseas_capex_share": [
+    0.159,
+    0.068
+   ]
+  },
+  "GFC_FY2007_to_FY2008": {
+   "op_change": {
+    "stock_op": 0.041,
+    "overseas_op": -0.545,
+    "total_op": -0.221
+   },
+   "op_residential": [
+    24326.0,
+    -15460.0
+   ],
+   "capex_change": {
+    "stock_capex": -0.088,
+    "residential_capex": 5.253,
+    "overseas_capex": 0.579,
+    "total_capex": -0.266
+   },
+   "stock_capex_share": [
+    0.434,
+    0.539
+   ],
+   "overseas_capex_share": [
+    0.159,
+    0.343
+   ]
+  },
+  "COVID_FY2019_to_FY2020": {
+   "op_change": {
+    "stock_op": -0.038,
+    "overseas_op": -0.178,
+    "total_op": -0.068
+   },
+   "op_residential": [
+    24320.0,
+    24068.0
+   ],
+   "capex_change": {
+    "stock_capex": 0.149,
+    "residential_capex": 0.291,
+    "overseas_capex": -0.472,
+    "total_capex": -0.056
+   },
+   "stock_capex_share": [
+    0.457,
+    0.556
+   ],
+   "overseas_capex_share": [
+    0.361,
+    0.202
+   ]
+  }
+ },
+ "tobu_volatility_FY2015_2025": [
+  {
+   "segment": "transport_op",
+   "cv": 0.491,
+   "covid_FY2020_vs_FY2019": -1.139,
+   "min": -5224.0
+  },
+  {
+   "segment": "leisure_op",
+   "cv": 1.375,
+   "covid_FY2020_vs_FY2019": -6.932,
+   "min": -18484.0
+  },
+  {
+   "segment": "realestate_op",
+   "cv": 0.07,
+   "covid_FY2020_vs_FY2019": -0.053,
+   "min": 12637.0
+  },
+  {
+   "segment": "retail_op",
+   "cv": 1.907,
+   "covid_FY2020_vs_FY2019": -2.6,
+   "min": -5384.0
+  },
+  {
+   "segment": "other_op",
+   "cv": 0.272,
+   "covid_FY2020_vs_FY2019": -0.465,
+   "min": 2646.0
+  }
+ ]
+}

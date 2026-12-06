@@ -1,0 +1,80 @@
+{
+ "task_id": "XFER-general-RED-W2",
+ "namespace": "RED-G",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "general",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "TOBU_REAL_ESTATE-general-hypotheses",
+  "MEC-general-hypotheses",
+  "MJD-general-hypotheses",
+  "XFER-general-RED"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/TOBU_REAL_ESTATE_hypotheses.md",
+   "dest": "companies/TOBU_REAL_ESTATE/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TOBU_REAL_ESTATE_validation.md",
+   "dest": "companies/TOBU_REAL_ESTATE/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MEC_hypotheses.md",
+   "dest": "companies/MEC/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MEC_validation.md",
+   "dest": "companies/MEC/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MJD_hypotheses.md",
+   "dest": "companies/MJD/general/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/MJD_validation.md",
+   "dest": "companies/MJD/general/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/general_RED.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-RED-G-01",
+   "dest": "evidence/model_runs/RUN-RED-G-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-RED-G-02",
+   "dest": "evidence/model_runs/RUN-RED-G-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-RED-G-03",
+   "dest": "evidence/model_runs/RUN-RED-G-03",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "EDINET API はキーが必要（401）で、三菱地所有報のFY2002〜FY2003・FY2014〜FY2015・FY2018本文は未取得",
+  "web.archive.org に接続できず、三菱地所設計の過去の役員一覧と東武不動産の過去の社員数を取得できない（H-MJD-G-04・H-TOBU_REAL_ESTATE-G-03は判定不能）",
+  "東武不動産の決算公告（単体の損益・純資産）が未取得で、X-RED-G-007は提案のまま",
+  "三菱地所設計の損益計算書は公告になく、親会社の設計監理セグメントはFY2020で統合され系列が切れる",
+  "三菱地所の丸の内セグメントはFY2023から。レバレッジ・格付の系列と1990年前後の海外投資集中度は未作成",
+  "変更なしで登録を維持したW1候補（H-MEC-G-03・H-MJD-G-03・H-MJD-G-04・H-TOBU_REAL_ESTATE-G-03）は新記録を作っていない。台帳の状態更新は統括に委ねる",
+  "改訂・新規のH-RED-G-001〜011は本タスクでは未検証（自己改訂を検証しない規則）",
+  "W1主張の訂正：C-MEC-G-018（社長就任年、C-RED-G-006）とC-MJD-G-015（兄弟会社別金額の対応、C-RED-G-016）。反例K-RED-G-002・K-RED-G-004で発見元へ戻す"
+ ]
+}

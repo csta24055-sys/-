@@ -1,0 +1,100 @@
+{
+ "capital_labour": [
+  {
+   "unit": "MEC_parent_only",
+   "headcount_share": 0.11,
+   "revenue_share": 0.415,
+   "revenue_share_is_lower_bound": false,
+   "fixed_asset_share": 0.597,
+   "labour_minus_capital": -0.487,
+   "ordering": "A>R>H"
+  },
+  {
+   "unit": "MJD",
+   "headcount_share": 0.539,
+   "revenue_share": 0.184,
+   "revenue_share_is_lower_bound": true,
+   "fixed_asset_share": 0.039,
+   "labour_minus_capital": 0.5,
+   "ordering": "H>R>A"
+  },
+  {
+   "unit": "TOBU_REAL_ESTATE",
+   "headcount_share": 0.687,
+   "revenue_share": 0.139,
+   "revenue_share_is_lower_bound": false,
+   "fixed_asset_share": 0.022,
+   "labour_minus_capital": 0.665,
+   "ordering": "H>R>A"
+  }
+ ],
+ "tobu_re": {
+  "land_bv_per_m2_multiple_FY2016_to_FY2025": 5.09,
+  "owned_area_growth": 0.392,
+  "leased_land_multiple_FY2020_to_FY2025": 30.5,
+  "years_owned_bv_declined": [
+   "2018",
+   "2021",
+   "2023"
+  ],
+  "segment_employees_FY2019_2025_range": [
+   319,
+   333
+  ],
+  "segment_temps_FY2016_2025_range": [
+   123,
+   216
+  ]
+ },
+ "mec_parent_ratio": [
+  {
+   "fy": "1999",
+   "ratio": 0.112
+  },
+  {
+   "fy": "2000",
+   "ratio": 0.101
+  },
+  {
+   "fy": "2001",
+   "ratio": 0.068
+  },
+  {
+   "fy": "2004",
+   "ratio": 0.047
+  },
+  {
+   "fy": "2007",
+   "ratio": 0.103
+  },
+  {
+   "fy": "2010",
+   "ratio": 0.078
+  },
+  {
+   "fy": "2013",
+   "ratio": 0.087
+  },
+  {
+   "fy": "2015",
+   "ratio": 0.087
+  },
+  {
+   "fy": "2016",
+   "ratio": 0.087
+  },
+  {
+   "fy": "2019",
+   "ratio": 0.094
+  },
+  {
+   "fy": "2022",
+   "ratio": 0.102
+  },
+  {
+   "fy": "2025",
+   "ratio": 0.11
+  }
+ ],
+ "mec_parent_ratio_max": 0.112
+}
