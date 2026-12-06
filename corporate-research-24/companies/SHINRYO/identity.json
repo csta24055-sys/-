@@ -2,20 +2,90 @@
   "company_id": "SHINRYO",
   "display_name": "新菱冷熱工業",
   "industry": "hvac",
-  "status": "unverified",
-  "legal_name": null,
-  "legal_name_en": null,
-  "corporate_number": null,
+  "status": "verified",
+  "legal_name": "新菱冷熱工業株式会社",
+  "legal_name_en": "SHINRYO CORPORATION",
+  "corporate_number": "8011101010326",
   "securities_code": null,
-  "listed": null,
+  "listed": false,
   "listing_markets": [],
-  "established": null,
-  "headquarters": null,
-  "parent_or_major_shareholders": [],
+  "established": "1956-02-23",
+  "headquarters": "東京都新宿区四谷一丁目6番1号 コモレ四谷・四谷タワー5階（2020年移転。2026年11月に旧本社跡地の新本社ビルが竣工）",
+  "parent_or_major_shareholders": [
+    {
+      "name": "新菱ホールディングス株式会社（新本社ビルの施主。同社への株式保有関係・持株比率は公開資料で未確認）",
+      "share": null,
+      "as_of": "2026-11"
+    }
+  ],
   "predecessor_entities": [],
-  "boundaries": [],
-  "consolidation_notes": null,
-  "source_ids": [],
-  "verification": [],
-  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。"
+  "boundaries": [
+    {
+      "period": "1956〜現在",
+      "entity": "新菱冷熱工業株式会社（単体）",
+      "relation": "self",
+      "scope_note": "単体財務はFY2020（第65期）〜FY2025（第70期）を自社サイトPDFで確認。第64期PDFは取得不能。",
+      "source_ids": [
+        "S-SHINRYO-G-001",
+        "S-SHINRYO-G-011",
+        "S-SHINRYO-G-013"
+      ]
+    },
+    {
+      "period": "FY2020〜FY2025",
+      "entity": "新菱冷熱工業グループ（連結）",
+      "relation": "self",
+      "scope_note": "連結対象は国内6社（テクニカルサービス・城口研究所・大栄電気・新菱工業・秋田キャッスルホテル・グローバルスタッフ）と海外現地法人。連結範囲の公式一覧は未確認。",
+      "source_ids": [
+        "S-SHINRYO-G-005",
+        "S-SHINRYO-G-017"
+      ]
+    },
+    {
+      "period": "2024〜現在",
+      "entity": "新菱ホールディングス株式会社",
+      "relation": "parent",
+      "scope_note": "親会社かどうか（株式保有関係）は未確認。新本社ビル施主、およびMETI事業再編計画認定（二次要約のみ・原典取得不能）に登場。三菱系資本関係は確認できず。",
+      "source_ids": [
+        "S-SHINRYO-G-027",
+        "S-SHINRYO-G-047"
+      ]
+    }
+  ],
+  "consolidation_notes": "自社サイト開示の貸借対照表・損益計算書（百万円）。決算期は9月末。非上場とみられ、有価証券報告書は確認できず、株価系列は欠測。三菱地所は新本社建設のアドバイザー、三菱地所設計は設計・監理であり、資本関係を示す根拠は未確認。",
+  "source_ids": [
+    "S-SHINRYO-G-001",
+    "S-SHINRYO-G-046",
+    "S-SHINRYO-G-005",
+    "S-SHINRYO-G-011",
+    "S-SHINRYO-G-017",
+    "S-SHINRYO-G-027",
+    "S-SHINRYO-G-047",
+    "S-SHINRYO-G-045",
+    "S-SHINRYO-E-001",
+    "S-SHINRYO-E-003",
+    "S-SHINRYO-E-005",
+    "S-SHINRYO-E-020",
+    "S-SHINRYO-E-021",
+    "S-SHINRYO-E-024"
+  ],
+  "verification": [
+    {
+      "task_id": "SHINRYO-equipment-W1",
+      "role": "independent_check",
+      "result": "agree"
+    },
+    {
+      "task_id": "SHINRYO-general-W1",
+      "role": "proposal",
+      "result": "agree"
+    }
+  ],
+  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
+  "single_source_fields": [],
+  "verification_compared_fields": [
+    "legal_name",
+    "corporate_number"
+  ],
+  "verification_issues": []
 }

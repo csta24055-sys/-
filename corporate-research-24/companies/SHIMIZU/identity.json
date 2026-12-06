@@ -2,20 +2,117 @@
   "company_id": "SHIMIZU",
   "display_name": "清水建設",
   "industry": "general_contractor",
-  "status": "unverified",
-  "legal_name": null,
-  "legal_name_en": null,
-  "corporate_number": null,
-  "securities_code": null,
-  "listed": null,
-  "listing_markets": [],
-  "established": null,
-  "headquarters": null,
-  "parent_or_major_shareholders": [],
-  "predecessor_entities": [],
-  "boundaries": [],
-  "consolidation_notes": null,
-  "source_ids": [],
-  "verification": [],
-  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。"
+  "status": "verified",
+  "legal_name": "清水建設株式会社",
+  "legal_name_en": "SHIMIZU CORPORATION",
+  "corporate_number": "1010401013565",
+  "securities_code": "1803",
+  "listed": true,
+  "listing_markets": [
+    "東京証券取引所プライム市場",
+    "名古屋証券取引所プレミア市場"
+  ],
+  "established": "1804年（創業）／1937年8月株式会社清水組設立／1948年2月清水建設株式会社へ社名変更",
+  "headquarters": "東京都中央区京橋二丁目16番1号",
+  "parent_or_major_shareholders": [
+    {
+      "name": "日本マスタートラスト信託銀行（信託口）",
+      "share": "13.17%",
+      "as_of": "2026-03-31"
+    },
+    {
+      "name": "清水地所株式会社",
+      "share": "12.18%",
+      "as_of": "2026-03-31"
+    },
+    {
+      "name": "社会福祉法人清水基金",
+      "share": "5.71%",
+      "as_of": "2026-03-31"
+    }
+  ],
+  "predecessor_entities": [
+    {
+      "name": "清水組（個人営業）",
+      "period": "1804-1915",
+      "relation": "創業者清水喜助の大工業"
+    },
+    {
+      "name": "合資会社清水組",
+      "period": "1915-1937",
+      "relation": "会社組織化"
+    },
+    {
+      "name": "株式会社清水組",
+      "period": "1937-1948",
+      "relation": "合資会社を合併し社名変更で現商号"
+    }
+  ],
+  "boundaries": [
+    {
+      "period": "1804-1915",
+      "entity": "清水喜助の個人営業",
+      "relation": "predecessor",
+      "scope_note": "個人営業",
+      "source_ids": [
+        "S-SHIMIZU-G-001"
+      ]
+    },
+    {
+      "period": "1915-1937",
+      "entity": "合資会社清水組",
+      "relation": "predecessor",
+      "scope_note": "単体",
+      "source_ids": [
+        "S-SHIMIZU-G-001"
+      ]
+    },
+    {
+      "period": "1937-現在",
+      "entity": "清水建設株式会社（旧株式会社清水組）",
+      "relation": "self",
+      "scope_note": "単体・連結",
+      "source_ids": [
+        "S-SHIMIZU-G-001"
+      ]
+    },
+    {
+      "period": "2022-03以降",
+      "entity": "日本道路株式会社",
+      "relation": "subsidiary",
+      "scope_note": "連結（2022年3月TOB連結化、2025年12月完全子会社化。売上高の連結範囲が変化）",
+      "source_ids": [
+        "S-SHIMIZU-G-001"
+      ]
+    }
+  ],
+  "consolidation_notes": "連結子会社142社・関連会社23社（2026年3月末）。FY2022以降は日本道路を連結。連結と単体で従業員・利益が大きく異なる。法人番号は本タスクで未確認。",
+  "source_ids": [
+    "S-SHIMIZU-G-001",
+    "S-SHIMIZU-G-004",
+    "S-SHIMIZU-E-001",
+    "S-SHIMIZU-E-016",
+    "S-SHIMIZU-E-004"
+  ],
+  "verification": [
+    {
+      "task_id": "SHIMIZU-equipment-W1",
+      "role": "independent_check",
+      "result": "agree"
+    },
+    {
+      "task_id": "SHIMIZU-general-W1",
+      "role": "proposal",
+      "result": "agree"
+    }
+  ],
+  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
+  "single_source_fields": [
+    "corporate_number"
+  ],
+  "verification_compared_fields": [
+    "legal_name",
+    "listed"
+  ],
+  "verification_issues": []
 }

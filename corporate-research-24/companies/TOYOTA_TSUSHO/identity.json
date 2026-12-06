@@ -2,20 +2,141 @@
   "company_id": "TOYOTA_TSUSHO",
   "display_name": "豊田通商",
   "industry": "trading",
-  "status": "unverified",
-  "legal_name": null,
-  "legal_name_en": null,
-  "corporate_number": null,
-  "securities_code": null,
-  "listed": null,
-  "listing_markets": [],
-  "established": null,
-  "headquarters": null,
-  "parent_or_major_shareholders": [],
-  "predecessor_entities": [],
-  "boundaries": [],
-  "consolidation_notes": null,
-  "source_ids": [],
-  "verification": [],
-  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。"
+  "status": "verified",
+  "legal_name": "豊田通商株式会社",
+  "legal_name_en": "TOYOTA TSUSHO CORPORATION",
+  "corporate_number": "6180001031731",
+  "securities_code": "8015",
+  "listed": true,
+  "listing_markets": [
+    "東京証券取引所プライム市場",
+    "名古屋証券取引所プレミア市場"
+  ],
+  "established": "1948-07（日新通商株式会社として設立。1956-07に豐田通商へ商号変更、1987-07に豊田通商へ表記変更）。創業系譜はトヨタ金融1936-10発足まで遡る",
+  "headquarters": "名古屋市中村区名駅四丁目9番8号（登記上の本店）／東京本社：東京都港区港南二丁目3番13号",
+  "parent_or_major_shareholders": [
+    {
+      "name": "トヨタ自動車株式会社（その他の関係会社）",
+      "share": "21.69%（議決権被所有21.8%記載）",
+      "as_of": "2026-03-31"
+    },
+    {
+      "name": "日本マスタートラスト信託銀行（信託口）",
+      "share": "14.16%",
+      "as_of": "2026-03-31"
+    },
+    {
+      "name": "株式会社豊田自動織機",
+      "share": "11.18%（2026-04-30決議の自己株式TOBに全株応募・2026-06-24決済開始で大株主から外れる見込み）",
+      "as_of": "2026-03-31"
+    }
+  ],
+  "predecessor_entities": [
+    {
+      "name": "トヨタ金融株式会社（1936）→豊田産業株式会社（1942）",
+      "period": "1936-1948",
+      "relation": "事業系譜上の前身。1948年に商事部門を継承して日新通商が設立"
+    },
+    {
+      "name": "加商株式会社",
+      "period": "〜2000-04",
+      "relation": "2000-04合併（吸収）"
+    },
+    {
+      "name": "株式会社トーメン",
+      "period": "〜2006-04",
+      "relation": "2006-04-01合併（豊田通商存続）。2000-11に鉄鋼部門等を一部譲受済み"
+    }
+  ],
+  "boundaries": [
+    {
+      "period": "1936-1948",
+      "entity": "トヨタ金融／豊田産業",
+      "relation": "predecessor",
+      "scope_note": "設立法人としては1948年の日新通商が現法人。系譜の連続は沿革の自社叙述",
+      "source_ids": [
+        "S-TOYOTA_TSUSHO-G-001",
+        "S-TOYOTA_TSUSHO-G-006"
+      ]
+    },
+    {
+      "period": "1948-2006",
+      "entity": "日新通商→豐田通商（単体）",
+      "relation": "self",
+      "scope_note": "2000年に加商を合併。連結範囲は拡大継続（FY2010〜FY2014の連結従業員31,081→53,241人）",
+      "source_ids": [
+        "S-TOYOTA_TSUSHO-G-006"
+      ]
+    },
+    {
+      "period": "2006-04以降",
+      "entity": "豊田通商（旧トーメン統合後）",
+      "relation": "merger",
+      "scope_note": "トーメンは吸収されFY2025時点でもトーメン出身役員・関係会社が残存",
+      "source_ids": [
+        "S-TOYOTA_TSUSHO-G-001",
+        "S-TOYOTA_TSUSHO-G-012"
+      ]
+    },
+    {
+      "period": "〜FY2014",
+      "entity": "豊田通商グループ連結",
+      "relation": "self",
+      "scope_note": "J-GAAP連結。売上高。FY2015以降はIFRS収益で非連続",
+      "source_ids": [
+        "S-TOYOTA_TSUSHO-G-006",
+        "S-TOYOTA_TSUSHO-G-005"
+      ]
+    },
+    {
+      "period": "FY2015〜",
+      "entity": "豊田通商グループ連結",
+      "relation": "self",
+      "scope_note": "IFRS連結。FY2025は連結子会社815社・持分法適用227社、連結従業員74,927人。提出会社（単体）従業員は2,466人で連結の約3.3%",
+      "source_ids": [
+        "S-TOYOTA_TSUSHO-G-001"
+      ]
+    },
+    {
+      "period": "全期間",
+      "entity": "トヨタ自動車株式会社",
+      "relation": "parent",
+      "scope_note": "筆頭株主（約21.7%）で「その他の関係会社」。連結子会社ではなく、トヨタグループ向け収益は連結収益の20.0%（FY2025）",
+      "source_ids": [
+        "S-TOYOTA_TSUSHO-G-001"
+      ]
+    }
+  ],
+  "consolidation_notes": "分析単位は①豊田通商（単体）②豊田通商グループ連結（IFRS）の二つを明示的に区別する。FY2014以前J-GAAP売上高とFY2015以降IFRS収益、単体従業員（有報2,466人 対 マイナビ掲載3,292人、出向者含むなど定義差）、トヨタグループ向け比率（FY2014単体11.3%／FY2022以降連結ベース）は非連続。法人番号は二次集約サイト情報（国税庁サイトでの照合未了）。CFAOの買収時期は有報（2012-12）とマイナビ掲載沿革（2012-06）で表記が異なる。",
+  "source_ids": [
+    "S-TOYOTA_TSUSHO-G-001",
+    "S-TOYOTA_TSUSHO-G-005",
+    "S-TOYOTA_TSUSHO-G-006",
+    "S-TOYOTA_TSUSHO-G-007",
+    "S-TOYOTA_TSUSHO-G-012",
+    "S-TOYOTA_TSUSHO-G-013",
+    "S-TOYOTA_TSUSHO-E-001",
+    "S-TOYOTA_TSUSHO-E-002",
+    "S-TOYOTA_TSUSHO-E-007",
+    "S-TOYOTA_TSUSHO-E-008"
+  ],
+  "verification": [
+    {
+      "task_id": "TOYOTA_TSUSHO-equipment-W1",
+      "role": "independent_check",
+      "result": "agree"
+    },
+    {
+      "task_id": "TOYOTA_TSUSHO-general-W1",
+      "role": "proposal",
+      "result": "agree"
+    }
+  ],
+  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
+  "single_source_fields": [],
+  "verification_compared_fields": [
+    "legal_name",
+    "listed"
+  ],
+  "verification_issues": []
 }

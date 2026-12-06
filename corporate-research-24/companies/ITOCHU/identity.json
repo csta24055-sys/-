@@ -2,20 +2,133 @@
   "company_id": "ITOCHU",
   "display_name": "伊藤忠商事",
   "industry": "trading",
-  "status": "unverified",
-  "legal_name": null,
-  "legal_name_en": null,
+  "status": "verified",
+  "legal_name": "伊藤忠商事株式会社",
+  "legal_name_en": "ITOCHU Corporation",
   "corporate_number": null,
-  "securities_code": null,
-  "listed": null,
-  "listing_markets": [],
-  "established": null,
-  "headquarters": null,
+  "securities_code": "8001",
+  "listed": true,
+  "listing_markets": [
+    "東京証券取引所（1950年に大阪・東京で上場、現在の市場区分は未確認）"
+  ],
+  "established": "1949年（現法人の設立、会社年表）。創業1858年、前身の伊藤忠商事株式会社創立1918年",
+  "headquarters": "東京本社・大阪本社の二本社制（会社年表1967年〜）。登記上の本店所在地は未確認",
   "parent_or_major_shareholders": [],
-  "predecessor_entities": [],
-  "boundaries": [],
-  "consolidation_notes": null,
-  "source_ids": [],
-  "verification": [],
-  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。"
+  "predecessor_entities": [
+    {
+      "name": "伊藤糸店→伊藤忠合名会社",
+      "period": "1893〜1918",
+      "relation": "個人経営から法人化した前身"
+    },
+    {
+      "name": "伊藤忠商事株式会社（旧）",
+      "period": "1918〜1941",
+      "relation": "旧法人"
+    },
+    {
+      "name": "三興株式会社",
+      "period": "1941〜1944",
+      "relation": "伊藤忠商事・丸紅商店・岸本商店の合併会社"
+    },
+    {
+      "name": "大建産業株式会社",
+      "period": "1944〜1949",
+      "relation": "三興と大同貿易・呉羽紡績の合併会社。1949年に伊藤忠商事として再発足"
+    },
+    {
+      "name": "安宅産業株式会社",
+      "period": "〜1977",
+      "relation": "1977年に合併"
+    }
+  ],
+  "boundaries": [
+    {
+      "period": "1858〜1949",
+      "entity": "個人商店→伊藤忠合名→旧伊藤忠商事→三興→大建産業",
+      "relation": "predecessor",
+      "scope_note": "法的連続性は未確認、会社年表の記述",
+      "source_ids": [
+        "S-ITOCHU-G-001"
+      ]
+    },
+    {
+      "period": "1949〜2026",
+      "entity": "伊藤忠商事株式会社（単体）",
+      "relation": "self",
+      "scope_note": "単体：従業員4,125人（FY2025）",
+      "source_ids": [
+        "S-ITOCHU-G-001",
+        "S-ITOCHU-G-002"
+      ]
+    },
+    {
+      "period": "1977",
+      "entity": "安宅産業株式会社",
+      "relation": "merger",
+      "scope_note": "吸収合併（会社年表）",
+      "source_ids": [
+        "S-ITOCHU-G-001",
+        "S-ITOCHU-G-007"
+      ]
+    },
+    {
+      "period": "FY2015〜FY2025",
+      "entity": "伊藤忠商事と連結子会社・持分法適用会社",
+      "relation": "self",
+      "scope_note": "連結：IFRS、従業員114,570人（FY2025）。2003年度前後は米国会計基準で不連続",
+      "source_ids": [
+        "S-ITOCHU-G-002",
+        "S-ITOCHU-G-004"
+      ]
+    },
+    {
+      "period": "2001〜2026",
+      "entity": "伊藤忠丸紅鉄鋼株式会社",
+      "relation": "subsidiary",
+      "scope_note": "取込比率50.0%（統合レポート）。連結／持分法の区分と丸紅との共同保有構造は有報で要確認＝境界未確定",
+      "source_ids": [
+        "S-ITOCHU-G-001",
+        "S-ITOCHU-G-002"
+      ]
+    },
+    {
+      "period": "2026",
+      "entity": "ファミリーマート（取込比率94.7%）ほか事業会社群",
+      "relation": "subsidiary",
+      "scope_note": "2020年代に非公開化された上場子会社を含む。個別の連結区分は未確認",
+      "source_ids": [
+        "S-ITOCHU-G-002"
+      ]
+    }
+  ],
+  "consolidation_notes": "2005年3月期は米国会計基準、2015年度以降はIFRS（会社表記）。年度表記は『2025年度＝2026年3月期』。2026年1月1日に1:5株式分割。伊藤忠丸紅鉄鋼は50%取込と表記され持分会社の可能性があるが本資料で確定できない。",
+  "source_ids": [
+    "S-ITOCHU-G-001",
+    "S-ITOCHU-G-002",
+    "S-ITOCHU-G-003",
+    "S-ITOCHU-G-004",
+    "S-ITOCHU-E-002",
+    "S-ITOCHU-E-001",
+    "S-ITOCHU-E-011"
+  ],
+  "verification": [
+    {
+      "task_id": "ITOCHU-equipment-W1",
+      "role": "independent_check",
+      "result": "agree"
+    },
+    {
+      "task_id": "ITOCHU-general-W1",
+      "role": "proposal",
+      "result": "agree"
+    }
+  ],
+  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
+  "single_source_fields": [],
+  "verification_compared_fields": [
+    "legal_name",
+    "securities_code",
+    "listed"
+  ],
+  "verification_issues": []
 }

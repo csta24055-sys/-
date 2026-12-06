@@ -2,20 +2,127 @@
   "company_id": "TAKASAGO",
   "display_name": "高砂熱学工業",
   "industry": "hvac",
-  "status": "unverified",
-  "legal_name": null,
-  "legal_name_en": null,
-  "corporate_number": null,
-  "securities_code": null,
-  "listed": null,
-  "listing_markets": [],
-  "established": null,
-  "headquarters": null,
-  "parent_or_major_shareholders": [],
-  "predecessor_entities": [],
-  "boundaries": [],
-  "consolidation_notes": null,
-  "source_ids": [],
-  "verification": [],
-  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。"
+  "status": "verified",
+  "legal_name": "高砂熱学工業株式会社",
+  "legal_name_en": "Takasago Thermal Engineering Co., Ltd.",
+  "corporate_number": "3010001008749",
+  "securities_code": "1969",
+  "listed": true,
+  "listing_markets": [
+    "東京証券取引所プライム市場（2022-04-04〜）",
+    "東京証券取引所第一部（1973-08〜2022-04）",
+    "大阪証券取引所（1971-11〜2010-03 上場廃止）"
+  ],
+  "established": "1923-11（高砂煖房工事株式会社として設立、1943-07に現商号へ改称）",
+  "headquarters": "東京都新宿区新宿六丁目27番30号",
+  "parent_or_major_shareholders": [
+    {
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "share": "10.64%",
+      "as_of": "2026-03-31"
+    },
+    {
+      "name": "日本生命保険相互会社",
+      "share": "6.83%",
+      "as_of": "2026-03-31"
+    },
+    {
+      "name": "STATE STREET BANK AND TRUST COMPANY 505001",
+      "share": "5.47%",
+      "as_of": "2026-03-31"
+    },
+    {
+      "name": "高砂熱学従業員持株会",
+      "share": "4.71%",
+      "as_of": "2026-03-31"
+    },
+    {
+      "name": "高砂共栄会",
+      "share": "4.03%",
+      "as_of": "2026-03-31"
+    }
+  ],
+  "predecessor_entities": [
+    {
+      "name": "旧高砂工業株式会社 煖房工事部",
+      "period": "〜1923",
+      "relation": "権利義務を高砂煖房工事株式会社が継承して設立"
+    },
+    {
+      "name": "高砂エンジニアリングサービス株式会社",
+      "period": "2000〜2014-10",
+      "relation": "株式会社丸誠を存続会社とする吸収合併で消滅、高砂丸誠エンジニアリングサービス（現TMES）が発足"
+    }
+  ],
+  "boundaries": [
+    {
+      "period": "1923〜現在",
+      "entity": "高砂熱学工業株式会社",
+      "relation": "self",
+      "scope_note": "提出会社（単体）。EDINETコードE00149。法人番号は本W1では未確認",
+      "source_ids": [
+        "S-TAKASAGO-G-001"
+      ]
+    },
+    {
+      "period": "FY2014〜FY2025",
+      "entity": "高砂熱学工業グループ（連結）",
+      "relation": "self",
+      "scope_note": "連結子会社15社（FY2025）、持分法適用関連会社2社。FY2025にTHS・プロンプト・テクノ・サービスを連結化し連結従業員が増加",
+      "source_ids": [
+        "S-TAKASAGO-G-001",
+        "S-TAKASAGO-G-007"
+      ]
+    },
+    {
+      "period": "2012〜現在",
+      "entity": "TMES株式会社（旧株式会社丸誠）",
+      "relation": "subsidiary",
+      "scope_note": "保守・設備総合管理。2014年に完全子会社化・統合",
+      "source_ids": [
+        "S-TAKASAGO-G-001"
+      ]
+    },
+    {
+      "period": "1972〜現在",
+      "entity": "日本ピーマック株式会社",
+      "relation": "subsidiary",
+      "scope_note": "空調機器等の設計・製造・販売",
+      "source_ids": [
+        "S-TAKASAGO-G-001"
+      ]
+    }
+  ],
+  "consolidation_notes": "提出会社は設備工事事業のみ。売上高・完成工事高は連結/単体で別系列。FY2025の連結範囲拡大（THS等）で連結従業員・海外売上に不連続がある。FY表記は事業年度開始年（FY2025=2025-04〜2026-03、第146期）。",
+  "source_ids": [
+    "S-TAKASAGO-G-001",
+    "S-TAKASAGO-G-007",
+    "S-CORE-016",
+    "S-TAKASAGO-E-001",
+    "S-TAKASAGO-E-002",
+    "S-TAKASAGO-E-006",
+    "S-TAKASAGO-E-010"
+  ],
+  "verification": [
+    {
+      "task_id": "TAKASAGO-equipment-W1",
+      "role": "independent_check",
+      "result": "agree"
+    },
+    {
+      "task_id": "TAKASAGO-general-W1",
+      "role": "proposal",
+      "result": "agree"
+    }
+  ],
+  "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
+  "single_source_fields": [
+    "corporate_number"
+  ],
+  "verification_compared_fields": [
+    "legal_name",
+    "securities_code",
+    "listed"
+  ],
+  "verification_issues": []
 }
