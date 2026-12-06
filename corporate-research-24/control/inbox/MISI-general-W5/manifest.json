@@ -1,6 +1,41 @@
-{"task_id":"MISI-general-W5","namespace":"MISI-GR","extra_namespaces":[],"company_id":"MISI","layer":"general","role":"report_writer","model_requested":"opus/high",
- "completes_tasks":["MISI-general-validation","MISI-general-model"],"task_status_after_merge":"reviewed",
- "outputs":[{"src":"files/report.md","dest":"reports/general/11_MISI.md","replace":false},
-  {"src":"files/model.md","dest":"companies/MISI/general/models/README.md","replace":false},
-  {"src":"model_runs/RUN-MISI-GR-01","dest":"evidence/model_runs/RUN-MISI-GR-01","replace":false}],
- "read_shared":true,"complete":false,"blockers":[]}
+{
+ "task_id": "MISI-general-W5",
+ "namespace": "MISI-GR",
+ "extra_namespaces": [],
+ "company_id": "MISI",
+ "layer": "general",
+ "role": "report_writer",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "MISI-general-validation",
+  "MISI-general-model"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [
+  {
+   "src": "files/report.md",
+   "dest": "reports/general/11_MISI.md",
+   "replace": false
+  },
+  {
+   "src": "files/model.md",
+   "dest": "companies/MISI/general/models/README.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-MISI-GR-01",
+   "dest": "evidence/model_runs/RUN-MISI-GR-01",
+   "replace": false
+  }
+ ],
+ "read_shared": true,
+ "complete": true,
+ "blockers": [
+  "MISIの地域・事業別損益、キャッシュフロー計算書、配当が非開示のため H-TRS-G-05（untestable）・H-TRS-G-08（MISI側）・H-TRS-G-07予測2は検定不能",
+  "H-MISI-GR-01（v3、本タスク作成）は自己検証禁止のため未検証。FY2026通期資料での独立検証が必要",
+  "H-TRS-G-04 の予測1は FY2026通期資料（未公表）待ち。中間ではPL/BS為替の方向差で収益と運転資本の符号が逆",
+  "2010〜2018年度の利益は伊藤忠の取込損益×2の概算。FY2019の取込額、丸紅側の取込額、両親会社有報での持分法区分は未取得",
+  "歴代トップの出身親会社が未確認のため X-TRS-G-004 は proposed のまま。発足期（2001〜2009年度）の財務・社史本文は未取得",
+  "法人番号の公的DB照合（gBizINFO）は未了（W1からの継続）"
+ ]
+}

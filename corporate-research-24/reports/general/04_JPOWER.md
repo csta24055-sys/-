@@ -274,3 +274,82 @@ FY2025の純利益減少と海外利益急増の要因は未確認である。FY
 5. FY2025の純利益減少と海外利益急増の要因、大間の工事費・工程、歴代社長（2009年以前）は未確認である。
 
 独立監査：W7で別担当が実施（結果は追記）
+
+<!-- AUTO-SOURCES-START -->
+
+### 出典表（自動生成：本文の引用IDから正本台帳で解決）
+
+本文引用ID 163 件、解決された資料 22 件（同一原典は duplicate_of を表示）。
+
+| 資料ID | 題名 | 発行者 | 発行日 | 所在（URL/書誌） | 取得状態 | 同一原典 |
+|---|---|---|---|---|---|---|
+| S-JPOWER-G-001 | 電源開発 有価証券報告書 第73期（2024-04〜2025-03） | EDINET（関東財務局提出） | 2025-06-25 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4NR.pdf | full |  |
+| S-JPOWER-G-003 | 電源開発 有価証券報告書 第63期（平成26年4月〜平成27年3月） | EDINET（関東財務局提出） | 2015-06-26 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100522X.pdf | full |  |
+| S-JPOWER-G-006 | 電源開発 半期報告書 第74期中（2025-04〜2025-09） | EDINET（関東財務局提出） | 2025-11-04 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WY1Y.pdf | full |  |
+| S-JPOWER-G-002 | 電源開発 有価証券報告書 第74期（2025-04〜2026-03） | EDINET（関東財務局提出） | 2026-06-24 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YISC.pdf | full |  |
+| S-JPOWER-G-005 | 電源開発 有価証券報告書 第70期（2021-04〜2022-03） | EDINET（関東財務局提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OIW0.pdf | full |  |
+| S-JPOWER-GR-005 | 電源開発 有価証券報告書 第72期（2023-04〜2024-03） | EDINET（関東財務局提出） | 2024-06-27 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TWUQ.pdf | full |  |
+| S-JPOWER-GR-001 | 電源開発 有価証券報告書 第64期（2015-04〜2016-03） | EDINET（関東財務局提出） | 2016-06-23 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1007SXK.pdf | full |  |
+| S-JPOWER-GR-002 | 電源開発 有価証券報告書 第65期（2016-04〜2017-03） | EDINET（関東財務局提出） | 2017-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AMEJ.pdf | full |  |
+| S-JPOWER-GR-003 | 電源開発 有価証券報告書 第66期（2017-04〜2018-03） | EDINET（関東財務局提出） | 2018-06-28 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100DC43.pdf | full |  |
+| S-JPOWER-GR-004 | 電源開発 有価証券報告書 第71期（2022-04〜2023-03） | EDINET（関東財務局提出） | 2023-06-29 | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7S6.pdf | full |  |
+| S-JPOWER-G-004 | 電源開発 有価証券報告書 第67期（2018-04〜2019-03） | EDINET（関東財務局提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GABP.pdf | full |  |
+| S-JPOWER-G-007 | 衆議院 経済産業委員会 2001-10-30 草川昭三・古屋圭司副大臣（電源開発民営化後のあり方） | 国立国会図書館 国会会議録検索システム | 2001-10-30 | https://kokkai.ndl.go.jp/txt/115314080X00220011030/74 | partial |  |
+| S-JPOWER-G-011 | 電気学会 学生向け企業紹介「2022 J-POWER」（募集職種・求める人物像） | 電気学会（掲載）／電源開発 | 2021-12 | https://www.iee.jp/wp-content/uploads/2021/12/2022_JPOWER.pdf | full |  |
+| S-PWR-G-006 | FRED: Global price of LNG, Asia (PNGASJPUSDM, 月次, USD/MMBtu; IMF Primary Commodity Prices) | Federal Reserve Bank of St. Louis（原典IMF） |  | https://fred.stlouisfed.org/graph/fredgraph.csv?id=PNGASJPUSDM | full |  |
+| S-CORE-004 | Yahoo Finance chart API 月次株価 9513.T (Electric Power Development Co., Ltd.) | Yahoo Finance (二次集約データ) |  | https://query1.finance.yahoo.com/v8/finance/chart/9513.T?range=max&interval=1mo&events=div,split | full |  |
+| S-JPOWER-G-012 | CiNii Research 検索結果：電源開発・電気化学工業の歴史的展開と流域社会の再編成に関する実証的研究 | CiNii Research（国立情報学研究所） |  | https://cir.nii.ac.jp/crid/1040000781574296576 | metadata_only |  |
+| S-JPOWER-G-008 | 衆議院 原子力問題調査特別委員会 2014-04-17 櫻田政府参考人（大間原子力発電所の許認可経緯） | 国立国会図書館 国会会議録検索システム | 2014-04-17 | https://kokkai.ndl.go.jp/txt/118604194X00320140417/65 | partial |  |
+| S-JPOWER-G-010 | 衆議院 経済産業委員会 2023-03-10 大島政府参考人（敷地内活断層審査：大間・浜岡・敦賀） | 国立国会図書館 国会会議録検索システム | 2023-03-10 | https://kokkai.ndl.go.jp/txt/121104080X00220230310/115 | partial |  |
+| S-JPOWER-G-009 | 衆議院 経済産業委員会 2021-03-31 山田政府参考人（大間原子力発電所の新規制基準申請と想定事故） | 国立国会図書館 国会会議録検索システム | 2021-03-31 | https://kokkai.ndl.go.jp/txt/120404080X00420210331/58 | partial |  |
+| S-PWR-G-009 | FRED: Japanese Yen to U.S. Dollar Spot Exchange Rate (EXJPUS, 月次) | Federal Reserve Bank of St. Louis（原典FRB H.10） |  | https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXJPUS | full |  |
+| S-TEPCO-G-002 | 東京電力ホールディングス 有価証券報告書 第93期（2016年度、HD制移行初年度） | 東京電力ホールディングス株式会社（EDINET提出） |  | https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100AP4S.pdf | partial |  |
+| S-PWR-G-008 | FRED: Global price of Coal, Australia (PCOALAUUSDM, 月次, USD/t) | Federal Reserve Bank of St. Louis（原典IMF） |  | https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOALAUUSDM | full |  |
+
+| 研究記録ID | 種別 | 状態・判定 | 要旨 |
+|---|---|---|---|
+| V-JPOWER-GR-001 | validations | contradicts | 反例は維持される。海外設備投資比率はFY2014 51.2%のあとFY2015 9.1%、FY2016 1.3%、FY2017 5.1%、FY2018 4.4%、FY2021 29.7%、FY2022 10.6%、FY2023 3.2%、F |
+| V-PWR-G-019 | validations | mixed | 円建てLNG変化率と経常損益の年次変化の順位相関：KEPCO −0.65（N=14）、CHUBU −0.56（N=14）で東電と同方向。J-POWERは+0.19（N=15）で逆。J-POWERはFY2022（豪州炭円建て+139%）に経常 |
+| X-PWR-G-011 | transfers | not_applicable | J-POWERは小売供給区域を持たない卸電気事業者。 |
+| V-JPOWER-GR-004 | validations | contradicts | 予測2：海外利益の前年比符号と円/ドル年度平均の変化方向の一致は10区間中4（FY2014→15は円安下で為替差損等により減益、FY2015→16は円高下でウタイ通年稼働により増益、FY2024→25は小幅円高下で+60,353百万円）で、 |
+| V-JPOWER-GR-007 | validations | inconclusive | J-POWERの連結自己資本比率は16年間で最大低下が−0.9pt（FY2018）で、3pt以上の低下は一度もなく予測1の条件が発生していない。経常利益は全年度黒字（FY2011の36,619百万円が最小）で、比率は利益蓄積とFY2014の |
+| X-PWR-G-016 | transfers | refuted | 順位相関+0.19。卸・海外炭事業を持つため燃料上昇が増益に働く年がある（FY2022最高益）。 |
+| V-JPOWER-GR-005 | validations | mixed | J-POWERの送変電設備投資比率はFY2024 21.8%、FY2025 23.5%（算出）で「2割前後」と整合。ただしFY2015は送変電8,090百万円で総計の6.4%にすぎず、発電を連結外へ移す境界変更なし（法的分離後も送変電子会社 |
+| V-PWR-G-018 | validations | contradicts | J-POWERは自己資本比率20.7%（FY2010）・25.9%（FY2014）の低位でも海外事業へ設備投資の51%（FY2014）を自社投資しており、低自己資本比率が自社成長投資を抑制し売却中心の資本循環を生むという関係は、機構の入って |
+| X-PWR-G-013 | transfers | refuted | 自己資本比率20〜26%で海外へ大規模自社投資。 |
+| H-JPOWER-G-02 | hypotheses | candidate | 長期・大規模でコミットメントが先行する事業（大間原子力、石炭火力から水素・IGCCへの転換、周波数変換所増強）は、制度支援（補助金・基本協定・オークション）と企画系部門長経験者の社長が結び付いて維持され、時間遅れ（10年超）と規制審査が主要 |
+| K-PWR-G-009 | counterexamples | revalidated | 販売・法人営業系の社長（中部・東電）の下でも長期原子力コミットメントが維持されており、企画系社長は必要条件でない。 |
+| H-PWR-G-09 | hypotheses | registered | 大間原子力のような10年超のコミットメント事業は、国の制度支援（基本協定・補助金・長期脱炭素電源オークション）が維持される限り継続し、運転開始見通しは規制審査の節目ごとに繰り延べられる。社長の出身部門（企画系）はこの継続の説明変数ではない。 |
+| V-JPOWER-GR-002 | validations | mixed | 予測1（大間の見通しは審査節目ごとに更新され繰り延べ）：2014年12月申請から2024年11月基準津波・2025年5月基準地震動の概ね妥当評価まで約11年で方向は整合（C-JPOWER-G-018）。予測2（次代社長も企画系）：2026年 |
+| H-PWR-G-10 | hypotheses | registered | 電力会社の法的分離・HD化など「グループ内」の事業境界変更では、連結従業員数は±3%以内に保たれ、提出会社の人員は段差で減少する（出向・転籍によるグループ内再配置）。一方、事業をグループ外（JV・持分法会社）へ移す境界変更では連結人員が段差 |
+| V-JPOWER-GR-008 | validations | supports | 予測3（同一算定基準で分社前後の提出会社平均給与の変化は±5%以内）：FY2018→FY2021 −0.5%、FY2018→FY2022 +0.8%で成立。機構（出向・転籍によるグループ内再配置）：就業＋出向人員等の在籍合計がFY2018→ |
+| V-PWR-G-012 | validations | mixed | 予測1：提出会社2,449→1,722人（−30%）、連結7,262→7,156人（−1.5%）で成立。出向人員等は629人（FY2018）→1,241人（FY2021）と増え、グループ内再配置の機構と整合。予測2（提出会社平均給与の分社後 |
+| V-JPOWER-GR-006 | validations | inconclusive | GENEX取得年（FY2023→FY2024）は連結+0.6%で「連結+10%以上のM&A年」の条件に該当せず予測1は検定不能。J-POWERは連結人員がFY2013〜FY2025に7,078〜7,285人とほぼ一定で内部成長がなく、弾性（ |
+| H-JPOWER-G-03 | hypotheses | candidate | 制度改革による事業境界の変更（送変電の分社化）は提出会社の従業員構成と給与水準に段差を生むが、連結従業員数はほぼ一定に保たれ、グループ内で人員を再配置する構造がある。 |
+| K-PWR-G-007 | counterexamples | revalidated | J-POWER提出会社の平均年間給与は同一算定基準（管理職等除外）でFY2018→FY2021に−0.5%。FY2024の大幅上昇は管理職を含む算定への基準変更後。中部は分社で+8.9%と逆方向。 |
+| H-JPOWER-G-01 | hypotheses | candidate | 利益と投資の重心は、原価主義に支えられた国内発電から、海外・送変電・再エネ等の市場連動／規制型の別事業へ、制度改革（2016年卸規制撤廃・2020年法的分離）以後に段階的に移動している。 |
+| H-PWR-G-12 | hypotheses | rejected | （棄却記録）利益と投資の重心は、制度改革（2016年卸規制撤廃・2020年法的分離）以後に、国内発電から海外・送変電へ段階的に移動している。 |
+| V-PWR-G-010 | validations | contradicts | 海外設備投資比率はFY2014 51.2%→FY2018 4.4%→FY2021 29.7%→FY2024 16.8%→FY2025 31.9%（海外＋送変電はFY2024 38.6%、FY2025 55.5%）。予測1「上昇しFY2025 |
+| H-PWR-G-08 | hypotheses | registered | J-POWERの利益と設備投資の構成変化は、2016年・2020年の制度改革時点の段差ではなく、海外大型案件の建設・運開・売却サイクルと為替によって生じる。海外の設備投資比率と利益比率は制度改革前から高く、年度間で大きく振れる。 |
+| H-JPOWER-GR-01 | hypotheses | registered | J-POWERの連結利益に占める海外の比率は、(a)海外案件の運開・取得・売却という離散イベントで段差的に動く海外利益額（分子）と、(b)2016年の卸規制撤廃以後に電力販売価格・燃料価格（豪州炭販売を含む）へ連動して変動幅が拡大した国内利 |
+| V-PWR-G-011 | validations | mixed | J-POWER内では社長4代すべて企画系で説明変数に変動がなく、社内比較では検定不能。同業では中部（林社長：販売カンパニー社長・東京支社長）、東電（社長：法人営業・小売系、C-TEPCO-G-036）と企画系以外の社長の下でも、浜岡の審査継 |
+| V-PWR-G-020 | validations | contradicts | 中部・東電の現社長は販売・法人営業系で、両社とも原子力の長期コミットメント（浜岡審査、柏崎刈羽再稼働）を維持。人事—コミットメントの結び付きは転用先で成立しない。 |
+| V-XG-021 | validations | supports | 三菱地所は海外子会社経験のない社長の下で海外資産比率を7.5%→23.8%に広げ、危機時に海外を先に絞る配分の仕組みが持続した（K-RED-G-002）。総合建設5社は社長経歴が均質で、資本配分（不動産・開発重心）の企業差を経歴で説明できな |
+| V-PWR-G-016 | validations | mixed | 連結変化：東電HD化−1.9%、関電送配電分離+0.3%、中部分社−0.7%で、3社とも±3%以内（予測1は転用先でも成立）。提出会社は−76%・−52%・−78%の段差。提出会社給与は中部で+8.9%（同一基準、平均年齢42.4→43.6 |
+| V-JPOWER-GR-003 | validations | mixed | 予測1（提出会社人員の段差・連結±3%）：成立（提出会社2,449→1,722人、連結−1.5%）。さらに就業＋出向人員等の在籍合計はFY2018 3,074人→FY2021 3,026人（−1.6%）で、段差は主に出向への区分移動と整合（ |
+| V-XG-003 | validations | supports | グループ内分社の三菱地所FY2001は連結−0.5%・本体−33%で、電力の分社（連結±2%以内、本体段差）と同型。グループ外取り込みは連結の段差（エクシオ+58%、高砂+24%）に対し本体はほぼ不変。予測「グループ内では連結±3%以内、グ |
+| H-PWR-G-07 | hypotheses | registered | 旧一電の連結設備投資に占める規制事業（送配電）の比率は、戦略の宣言よりも、発電（火力）を連結外JV（JERA）へ移管したか否かという事業境界で主に決まる。JERA親会社（中部・東電）は送配電比率が過半、発電を保持する関電は3割程度、送変電が |
+| H-XG-02 | hypotheses | registered | 本体（提出会社）人員の連結人員に対する弾性は業種ではなく成長経路で決まる：グループ外からの取り込み（M&A）による連結増加には本体がほぼ反応せず（弾性≈0）、本体が施工・運営を担う内部成長には0.4〜1.2で反応する。グループ内の分社では連 |
+| H-XG-04 | hypotheses | registered | 自己資本比率がショック後に戻る時定数は業種に固有ではなく、ショック後の利益率（内部留保の速度）と外部資本の注入で決まる。利益が数期続けて負の規制業種では、1〜3年での回復は公的資本の注入なしには起きず、注入後の回復は利益の回復と規制上の料金 |
+| K-PWR-G-006 | counterexamples | revalidated | 海外設備投資比率は制度改革前のFY2014が51.2%で最高、改革後のFY2018は4.4%。海外利益はFY2018に既に電気事業を上回っていた。 |
+| H-KEPCO-G-01 | hypotheses | candidate | 関西電力の連結損益は原子力利用率（運転可否・稼働期間）に対する感応度が高く、原子力停止期（FY2011〜FY2014）に赤字・無配・自己資本比率低下が連動し、稼働が回復した期に黒字化・増配・自己資本比率上昇が起きる。 |
+| X-PWR-G-003 | transfers | not_applicable | J-POWERは運転中の原子力を持たない（大間建設中）。 |
+| H-CHUBU-G-04 | hypotheses | candidate | 旧地域独占の営業区域意識は小売自由化後も大口営業の判断に残存し、事業承継(2020年)後も慣行と責任が連続した。 |
+| H-TEPCO-G-01 | hypotheses | candidate | 機構の議決権過半と賠償・廃炉の長期債務が資本配分を硬直させ、成長投資は自己資金ではなく資産売却・外部提携（アライアンス）へ誘導される。 |
+| H-TEPCO-G-02 | hypotheses | candidate | 2016年のHD化以降、利益は競争環境の小売（エナジーパートナー）と基幹事業会社からの配当に集中し、グループ全体の損益は小売競争・燃料費変動に対して高感度になる一方、人員は減少傾向、組織数は増加する。 |
+| X-PWR-G-006 | transfers | partially_supported | 連結+0.3%で連結安定は成立。提出会社給与のFY2020値未取得。 |
+| X-PWR-G-017 | transfers | refuted | 販売系社長の下で浜岡の長期コミットメントを維持。 |
+| X-PWR-G-018 | transfers | refuted | 法人営業・小売系社長の下で柏崎刈羽再稼働を実現。 |
+| X-XG-006 | transfers | supported | 三菱地所設計の分社（2001）で連結−0.5%、本体−33%。 |
+
+<!-- AUTO-SOURCES-END -->
