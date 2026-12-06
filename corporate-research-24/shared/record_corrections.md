@@ -44,3 +44,10 @@
 | C-ALL-G-002 | 鹿島FY2022の要因を『未確認』（実際は総資産+18.5%の分母膨張）、大成の低下を『自発的』とした（分母膨張と自己株式取得の混在）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-002, C-ALL-GF-003 | ALL-general-W7FIX |
 | C-ALL-G-003 | 『定義を揃えると』は誤り（会社定義は不揃いで値は暫定）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-004 | ALL-general-W7FIX |
 | C-ALL-G-004 | 三機FY2023・FY2024を使わず『売上/人は上がらず』とした（FY2023 +14.9%、FY2024 +14.3%）（統合監査 AUDIT-ALL-general-W7 の指摘） | C-ALL-GF-005 | ALL-general-W7FIX |
+| V-ALL-E-001 | H-XE-02の判定で利益率比の定義が揃っておらず、競合する機構（V-SHIMIZU-ER-008／V-TAISEI-ER-003）を検討していなかった。同一定義の比0.54とFisher zで再判定（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-001 | ALL-equipment-W7FIX |
+| V-ALL-E-002 | H-XE-03で現場燃料を活動量として扱っていた（現場燃料はScope1の構成要素であり、活動量ではない）。恒等式分解（RUN-ALL-EF-03）で、活動項の符号一致は5/9、寄与が最大となるのは4/9。竹中2025はCO2からGHGに再コード化（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-002 | ALL-equipment-W7FIX |
+| V-ALL-E-006 | H-XE-01で自社の適合数を18としていた（正しくは20/23）。感度方式は実質4通り。S6はn=2で比0.50（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-003 | ALL-equipment-W7FIX |
+| V-ALL-E-007 | H-XE-04で狭義定義のアンカー比を点推定として扱っていた（実際は下限）。資本比率に時点を付していなかった（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-004 | ALL-equipment-W7FIX |
+| V-ALL-E-008 | H-XE-05で便益の帰属を契約形態で分けていなかった（ケネス／鹿島ESではエネルギーを顧客が調達）（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-005 | ALL-equipment-W7FIX |
+| V-ALL-E-009 | H-VAL-E-007の期間分割相関の差を有意とみなしていた。Fisher zでは標本誤差と区別できない（p=0.229〜1.0、24比較）。期間ラベルも暦年に修正（統合監査 AUDIT-ALL-equipment-W7 の指摘） | V-ALL-EF-006 | ALL-equipment-W7FIX |
+| C-ALL-E-006 | 役割行列のコード化に誤りがあった。EXEO・ITOCHU・KANEMATSU・MISI・JPOWER・TOYOTA_TSUSHO・TEPCOの17セルを再コード化し、規則比較の例外は0/1/0となった（RUN-ALL-EF-02）（統合監査 AUDIT-ALL-equipment-W7 の指摘） | C-ALL-EF-001 | ALL-equipment-W7FIX |
