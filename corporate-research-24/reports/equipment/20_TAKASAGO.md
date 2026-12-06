@@ -1,5 +1,5 @@
 # 高砂熱学工業｜建築設備・環境工学視点の企業構造研究
-状態：W7修正版（独立監査指摘対応・再検証待ち）・修正 TAKASAGO-equipment-W7FIX・2026-12-06
+状態：W7修正版・独立再検証済み（監査 AUDIT-equipment-B5-W7：needs_fix／修正 TAKASAGO-equipment-W7FIX／再検証 AUDIT-equipment-R4-W7：pass）・未解決の指摘は末尾「独立監査の状況」
 
 ## 企業境界と研究方法
 
@@ -545,6 +545,17 @@
   - AUD-EQU-TAKASAGO-03（minor）：受注減→売上構成の因果の断定、利益率の定義の混在、知見5の一般化 →「最新年度・現況」「事業価値・都市/施設との接続」「知見と考察」「構造モデル・適用限界」の節で限定。
   - AUD-EQU-TAKASAGO-04（minor）：日本ピーマックの1972年に証拠IDがない →「歴史的全期間」の節で C-TAKASAGO-EF-002（沿革 p.4）を付記。
 - 本修正版は再検証待ちである。
+
+<!-- AUDIT-STATUS-START -->
+### 独立監査の状況（統括が監査台帳から自動生成）
+
+- 独立監査：AUDIT-equipment-B5-W7／判定 **needs_fix**／記録 `audit/reviews/equipment_TAKASAGO.md`
+- 指摘件数（重大度×状態）：major resolved 1、minor resolved 3
+- 修正：TAKASAGO-equipment-W7FIX／修正記録 `audit/findings/equipment_TAKASAGO_fixlog.md`
+- 修正の独立再検証：AUDIT-equipment-R4-W7／判定 **pass**／記録 `audit/reviews/equipment_TAKASAGO_recheck.md`
+- 未解決の指摘：なし
+
+<!-- AUDIT-STATUS-END -->
 
 <!-- AUTO-SOURCES-START -->
 

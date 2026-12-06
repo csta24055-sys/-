@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, csvrows
 
 START, END = '<!-- AUDIT-STATUS-START -->', '<!-- AUDIT-STATUS-END -->'
-PLACEHOLDER = re.compile(r'^独立監査：W7で別担当が実施（結果は追記）\s*$', re.M)
+PLACEHOLDER = re.compile(r'^(?:- )?(?:\*\*)?(?:独立監査|統合監査)(?:\*\*)?：(?:W7で)?別担当が実施（結果は追記）。?[ \t]*$', re.M)
 VERD = re.compile(r'\b(pass_with_minor|needs_fix|reject|pass)\b')
 
 
@@ -67,6 +67,20 @@ def block(layer, cid):
     return '\n'.join(L)
 
 
+def status_line(layer, cid):
+    """second line of the report, derived from the audit ledger (replaces the writer's provisional status)"""
+    rid = f'{layer}_{cid}'
+    a_p, f_p, r_p = (ROOT / f'audit/reviews/{rid}.md', ROOT / f'audit/findings/{rid}_fixlog.md',
+                     ROOT / f'audit/reviews/{rid}_recheck.md')
+    a = f'監査 {writer_of(f"audit/reviews/{rid}.md") or "（不明）"}：{verdict(a_p)}'
+    if r_p.is_file():
+        return (f'状態：W7修正版・独立再検証済み（{a}／修正 {writer_of(f"audit/findings/{rid}_fixlog.md") or "（不明）"}'
+                f'／再検証 {writer_of(f"audit/reviews/{rid}_recheck.md") or "（不明）"}：{verdict(r_p)}）・未解決の指摘は末尾「独立監査の状況」')
+    if f_p.is_file():
+        return f'状態：W7修正版・修正の独立再検証は未了（{a}／修正 {writer_of(f"audit/findings/{rid}_fixlog.md") or "（不明）"}）・末尾「独立監査の状況」参照'
+    return f'状態：独立監査済み（{a}；修正担当は起動せず）・未解決の指摘は末尾「独立監査の状況」'
+
+
 def apply(path):
     p = ROOT / path
     text = p.read_text(encoding='utf-8')
@@ -85,6 +99,10 @@ def apply(path):
         text = text.replace('<!-- AUTO-SOURCES-START -->', b + '\n\n<!-- AUTO-SOURCES-START -->', 1)
     else:
         text = text.rstrip('\n') + '\n\n' + b + '\n'
+    lines = text.split('\n')
+    if len(lines) > 1 and lines[1].startswith('状態：'):
+        lines[1] = status_line(layer, cid)
+        text = '\n'.join(lines)
     p.write_text(text, encoding='utf-8')
     return 'ok'
 
