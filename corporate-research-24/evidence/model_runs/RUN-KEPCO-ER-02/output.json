@@ -1,0 +1,65 @@
+{
+ "scope1_change": {
+  "2021->2022": -0.0304,
+  "2022->2023": -0.1375,
+  "2023->2024": -0.0217
+ },
+ "thermal_gen_change": {
+  "2022->2023": -0.1358,
+  "2023->2024": 0.0179,
+  "2024->2025": -0.1159
+ },
+ "scope1_per_thermal_MWh_t": {
+  "2022": 0.5077,
+  "2023": 0.5067,
+  "2024": 0.487
+ },
+ "scope12_share_of_total_1_2_3": {
+  "2021": 0.553,
+  "2022": 0.396,
+  "2023": 0.356,
+  "2024": 0.346
+ },
+ "scope3_cat_change": {
+  "cat2": {
+   "2021->2022": 0.2307,
+   "2022->2023": -0.0147,
+   "2023->2024": 0.1344
+  },
+  "cat3": {
+   "2021->2022": 1.3057,
+   "2022->2023": 0.0455,
+   "2023->2024": 0.0113
+  },
+  "cat11": {
+   "2021->2022": 0.0641,
+   "2022->2023": 0.0948,
+   "2023->2024": 0.0004
+  },
+  "cat13": {
+   "2022->2023": 47.3333,
+   "2023->2024": 0.6552
+  }
+ },
+ "cat2_t_per_million_yen_on_capex": {
+  "2023": 2.8043,
+  "2024": 2.8124
+ },
+ "cv_capex_basis": 0.002,
+ "cat2_t_per_million_yen_on_cf_proxy": {
+  "2022": 2.7124,
+  "2023": 2.7874,
+  "2024": 2.9158
+ },
+ "cv_cf_proxy": 0.0367,
+ "td_capex_share_pre_adjustment": {
+  "2023": 0.3202,
+  "2024": 0.3034,
+  "2025": 0.3012
+ },
+ "notes": [
+  "GHG boundary: 2021 = parent + T&D; 2022- adds Kenes, Kanden Realty, OPTAGE (cat13 from 2023 adds Kenes).",
+  "cat2 boundary (5 companies) differs from consolidated capex; ratio is a proration check, not an emission factor.",
+  "FY2025 GHG not yet disclosed (will appear in the 103rd report)."
+ ]
+}
