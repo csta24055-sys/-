@@ -1,0 +1,5 @@
+{"task_id":"SANKI-equipment-W7FIX","namespace":"SANKI-EF","extra_namespaces":[],"company_id":"SANKI","layer":"equipment","role":"report_fixer","model_requested":"opus/high","completes_tasks":[],"task_status_after_merge":"reviewed",
+ "outputs":[{"src":"files/report.md","dest":"reports/equipment/22_SANKI.md","replace":true},
+            {"src":"files/fixlog.md","dest":"audit/findings/equipment_SANKI_fixlog.md","replace":true},
+            {"src":"files/model.md","dest":"companies/SANKI/equipment/models/README.md","replace":true}],
+ "read_shared":true,"complete":true,"blockers":["台帳記述の訂正（C-SANKI-ER-004括弧内・C-SANKI-ER-021・K-SANKI-ER-001の前年比はカテゴリ11絶対量の値）を統括へ回付：訂正記録 C-SANKI-EF-001","RUN-SANKI-ER-01〜03 は evidence/model_runs/ にディレクトリがない（W5以前からの状態、検証記録のmodel_run欄でのみ解決）"]}

@@ -1,0 +1,9 @@
+{"task_id":"KANEMATSU-equipment-W7FIX","namespace":"KANEMATSU-EF","extra_namespaces":[],"company_id":"KANEMATSU","layer":"equipment","role":"report_fixer","model_requested":"opus/high","completes_tasks":[],"task_status_after_merge":"reviewed",
+ "outputs":[
+  {"src":"files/report.md","dest":"reports/equipment/07_KANEMATSU.md","replace":true},
+  {"src":"files/fixlog.md","dest":"audit/findings/equipment_KANEMATSU_fixlog.md","replace":true},
+  {"src":"files/model.md","dest":"companies/KANEMATSU/equipment/models/README.md","replace":true},
+  {"src":"files/RUN-KANEMATSU-EF-01","dest":"evidence/model_runs/RUN-KANEMATSU-EF-01","replace":true}
+ ],
+ "read_shared":true,"complete":true,
+ "blockers":["台帳原記録 S-KANEMATSU-E-002 の表題（第117期）は追記専用のため未変更。訂正記録 C-KANEMATSU-EF-005 を shared/record_corrections.md に追記するかは統括判断。","C-KANEMATSU-ER-010 の限界欄・V-KANEMATSU-ER-013 の『排出係数の年次更新が主因』は撤回し、C-KANEMATSU-EF-001・V-KANEMATSU-EF-001 で置換（record_corrections への追記を推奨）。"]}
