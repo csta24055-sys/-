@@ -1,0 +1,101 @@
+{
+ "company_id": "KEPCO",
+ "role": "proposal",
+ "legal_name": "関西電力株式会社",
+ "legal_name_en": "The Kansai Electric Power Company, Incorporated",
+ "corporate_number": null,
+ "securities_code": "9503",
+ "listed": true,
+ "listing_markets": [
+  "東京証券取引所プライム市場（2022年4月〜、それ以前は市場第一部）"
+ ],
+ "established": "1951-05（電気事業再編成令により設立）",
+ "headquarters": "大阪市北区中之島3丁目6番16号",
+ "parent_or_major_shareholders": [
+  {
+   "name": "日本マスタートラスト信託銀行（信託口）",
+   "share": "13.10%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "大阪市",
+   "share": "6.13%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "神戸市",
+   "share": "2.45%",
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "ELLIOTT INTERNATIONAL LP",
+   "share": "2.99%",
+   "as_of": "2026-03-31"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "関西配電株式会社",
+   "period": "〜1951",
+   "relation": "設備を出資・譲渡"
+  },
+  {
+   "name": "日本発送電株式会社",
+   "period": "〜1951",
+   "relation": "設備を出資・譲渡"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "1951〜2020-03",
+   "entity": "関西電力株式会社（垂直統合：発電・送配電・小売）",
+   "relation": "self",
+   "scope_note": "単体・連結。送配電を含む",
+   "source_ids": [
+    "S-KEPCO-G-001"
+   ]
+  },
+  {
+   "period": "2020-04〜",
+   "entity": "関西電力株式会社（発電・小売中心）",
+   "relation": "self",
+   "scope_note": "単体は発電・小売中心。一般送配電は分社",
+   "source_ids": [
+    "S-KEPCO-G-001"
+   ]
+  },
+  {
+   "period": "2020-04〜",
+   "entity": "関西電力送配電株式会社",
+   "relation": "subsidiary",
+   "scope_note": "連結子会社。一般送配電事業。連結従業員の約34%",
+   "source_ids": [
+    "S-KEPCO-G-001"
+   ]
+  },
+  {
+   "period": "2019",
+   "entity": "関電プラント／関電不動産開発（金品受領の関係子会社）",
+   "relation": "subsidiary",
+   "scope_note": "第三者委員会が対象とした受領者の所属3社",
+   "source_ids": [
+    "S-KEPCO-G-006"
+   ]
+  },
+  {
+   "period": "2019〜",
+   "entity": "株式会社オプテージ",
+   "relation": "subsidiary",
+   "scope_note": "情報通信事業。旧ケイ・オプティコム",
+   "source_ids": [
+    "S-KEPCO-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "連結子会社109社、持分法等含め関係会社216社（2026-03）。連結範囲と単体で従業員（連結32,482人／単体8,336人）・売上が大きく異なる。2026年度から報告セグメントが変更。法人番号は未取得（gBizINFO等は未照会）。",
+ "source_ids": [
+  "S-KEPCO-G-001",
+  "S-KEPCO-G-002",
+  "S-KEPCO-G-006"
+ ]
+}

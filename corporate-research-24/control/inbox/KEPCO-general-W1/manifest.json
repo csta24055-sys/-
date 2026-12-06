@@ -1,0 +1,40 @@
+{
+ "task_id": "KEPCO-general-W1",
+ "namespace": "KEPCO-G",
+ "extra_namespaces": [],
+ "company_id": "KEPCO",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "KEPCO-general-history",
+  "KEPCO-general-market",
+  "KEPCO-general-finance",
+  "KEPCO-general-leaders",
+  "KEPCO-general-governance",
+  "KEPCO-general-business",
+  "KEPCO-general-young",
+  "KEPCO-general-mid",
+  "KEPCO-general-senior",
+  "KEPCO-general-employment",
+  "KEPCO-general-culture",
+  "KEPCO-general-external",
+  "KEPCO-general-technology",
+  "KEPCO-general-supplement",
+  "KEPCO-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "公正取引委員会 www.jftc.go.jp 報道発表はAccess Deniedで取得不能（カルテル事案は有報FY2022の自己記述のみ確認）",
+  "www.kepco.co.jp の公式PDFは拒否応答で取得不能",
+  "キャリタス就活の本体採用情報は取得できず、本体の初期配属・研修・離職は未確認",
+  "FY2005頃（約20年前）の有報・社史は未取得、1951〜2010年の長期史は薄い",
+  "歴代社長の全経歴・在任期間は未収集",
+  "法人番号は未照会",
+  "第三者委員会報告書の第3〜6章は未読",
+  "電力・ガス取引監視等委員会・METI審議会資料、判決は未取得"
+ ]
+}

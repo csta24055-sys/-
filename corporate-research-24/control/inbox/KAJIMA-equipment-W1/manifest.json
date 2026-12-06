@@ -1,0 +1,30 @@
+{
+ "task_id": "KAJIMA-equipment-W1",
+ "namespace": "KAJIMA-E",
+ "extra_namespaces": [],
+ "company_id": "KAJIMA",
+ "layer": "equipment",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "KAJIMA-equipment-hvac_air",
+  "KAJIMA-equipment-thermal",
+  "KAJIMA-equipment-energy",
+  "KAJIMA-equipment-wlc",
+  "KAJIMA-equipment-connections",
+  "KAJIMA-equipment-people_roles",
+  "KAJIMA-equipment-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "ASHRAE Journal記事はHTTP 403（bot確認）で本文取得不可（S-KAJIMA-E-024）",
+  "EDINET PDFはpdftotextで日本語抽出不能のためpdfminerで代替、表の列対応は推定を含む",
+  "ZEB認証実績表・K-ZeX詳細・ESGデータページは未取得または抽出崩れ",
+  "特許・J-STAGE・SHASE賞・日本熱供給事業協会台帳は未探索",
+  "クリマテックの持分・資本金・従業員は表崩れで未確認",
+  "創業家持株の実態は未確認"
+ ]
+}

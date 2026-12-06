@@ -23,20 +23,20 @@ TEPCO-equipment-connections,TEPCO,equipment,connections,reviewed,TEPCO-ID,compan
 TEPCO-equipment-people_roles,TEPCO,equipment,people_roles,reviewed,TEPCO-ID,companies/TEPCO/equipment/areas/people_roles.md,merged:TEPCO-equipment-W1
 TEPCO-equipment-report,TEPCO,equipment,report,planned,TEPCO-equipment-hvac_air;TEPCO-equipment-thermal;TEPCO-equipment-energy;TEPCO-equipment-wlc;TEPCO-equipment-connections;TEPCO-equipment-people_roles;TEPCO-equipment-model,reports/equipment/01_TEPCO.md,
 KEPCO-ID,KEPCO,identity,identity,planned,,companies/KEPCO/identity.json,
-KEPCO-general-history,KEPCO,general,history,planned,KEPCO-ID,companies/KEPCO/general/areas/history.md,
-KEPCO-general-market,KEPCO,general,market,planned,KEPCO-ID,companies/KEPCO/general/areas/market.md,
-KEPCO-general-finance,KEPCO,general,finance,planned,KEPCO-ID,companies/KEPCO/general/areas/finance.md,
-KEPCO-general-leaders,KEPCO,general,leaders,planned,KEPCO-ID,companies/KEPCO/general/areas/leaders.md,
-KEPCO-general-governance,KEPCO,general,governance,planned,KEPCO-ID,companies/KEPCO/general/areas/governance.md,
-KEPCO-general-business,KEPCO,general,business,planned,KEPCO-ID,companies/KEPCO/general/areas/business.md,
-KEPCO-general-young,KEPCO,general,young,planned,KEPCO-ID,companies/KEPCO/general/areas/young.md,
-KEPCO-general-mid,KEPCO,general,mid,planned,KEPCO-ID,companies/KEPCO/general/areas/mid.md,
-KEPCO-general-senior,KEPCO,general,senior,planned,KEPCO-ID,companies/KEPCO/general/areas/senior.md,
-KEPCO-general-employment,KEPCO,general,employment,planned,KEPCO-ID,companies/KEPCO/general/areas/employment.md,
-KEPCO-general-culture,KEPCO,general,culture,planned,KEPCO-ID,companies/KEPCO/general/areas/culture.md,
-KEPCO-general-external,KEPCO,general,external,planned,KEPCO-ID,companies/KEPCO/general/areas/external.md,
-KEPCO-general-technology,KEPCO,general,technology,planned,KEPCO-ID,companies/KEPCO/general/areas/technology.md,
-KEPCO-general-supplement,KEPCO,general,supplement,planned,KEPCO-ID,companies/KEPCO/general/areas/supplement.md,
+KEPCO-general-history,KEPCO,general,history,reviewed,KEPCO-ID,companies/KEPCO/general/areas/history.md,merged:KEPCO-general-W1
+KEPCO-general-market,KEPCO,general,market,reviewed,KEPCO-ID,companies/KEPCO/general/areas/market.md,merged:KEPCO-general-W1
+KEPCO-general-finance,KEPCO,general,finance,reviewed,KEPCO-ID,companies/KEPCO/general/areas/finance.md,merged:KEPCO-general-W1
+KEPCO-general-leaders,KEPCO,general,leaders,reviewed,KEPCO-ID,companies/KEPCO/general/areas/leaders.md,merged:KEPCO-general-W1
+KEPCO-general-governance,KEPCO,general,governance,reviewed,KEPCO-ID,companies/KEPCO/general/areas/governance.md,merged:KEPCO-general-W1
+KEPCO-general-business,KEPCO,general,business,reviewed,KEPCO-ID,companies/KEPCO/general/areas/business.md,merged:KEPCO-general-W1
+KEPCO-general-young,KEPCO,general,young,reviewed,KEPCO-ID,companies/KEPCO/general/areas/young.md,merged:KEPCO-general-W1
+KEPCO-general-mid,KEPCO,general,mid,reviewed,KEPCO-ID,companies/KEPCO/general/areas/mid.md,merged:KEPCO-general-W1
+KEPCO-general-senior,KEPCO,general,senior,reviewed,KEPCO-ID,companies/KEPCO/general/areas/senior.md,merged:KEPCO-general-W1
+KEPCO-general-employment,KEPCO,general,employment,reviewed,KEPCO-ID,companies/KEPCO/general/areas/employment.md,merged:KEPCO-general-W1
+KEPCO-general-culture,KEPCO,general,culture,reviewed,KEPCO-ID,companies/KEPCO/general/areas/culture.md,merged:KEPCO-general-W1
+KEPCO-general-external,KEPCO,general,external,reviewed,KEPCO-ID,companies/KEPCO/general/areas/external.md,merged:KEPCO-general-W1
+KEPCO-general-technology,KEPCO,general,technology,reviewed,KEPCO-ID,companies/KEPCO/general/areas/technology.md,merged:KEPCO-general-W1
+KEPCO-general-supplement,KEPCO,general,supplement,reviewed,KEPCO-ID,companies/KEPCO/general/areas/supplement.md,merged:KEPCO-general-W1
 KEPCO-general-report,KEPCO,general,report,planned,KEPCO-general-history;KEPCO-general-market;KEPCO-general-finance;KEPCO-general-leaders;KEPCO-general-governance;KEPCO-general-business;KEPCO-general-young;KEPCO-general-mid;KEPCO-general-senior;KEPCO-general-employment;KEPCO-general-culture;KEPCO-general-external;KEPCO-general-technology;KEPCO-general-supplement;KEPCO-general-model,reports/general/02_KEPCO.md,
 KEPCO-equipment-hvac_air,KEPCO,equipment,hvac_air,reviewed,KEPCO-ID,companies/KEPCO/equipment/areas/hvac_air.md,merged:KEPCO-equipment-W1
 KEPCO-equipment-thermal,KEPCO,equipment,thermal,reviewed,KEPCO-ID,companies/KEPCO/equipment/areas/thermal.md,merged:KEPCO-equipment-W1
@@ -557,7 +557,7 @@ W0-audit,ALL,control,audit,done,,audit/scaffold_review.md,repository independent
 W0-plan,ALL,control,plan,done,W0-audit,control/plan.md,"plan, resources, assignments"
 TEPCO-general-snapshot,TEPCO,general,snapshot,reviewed,TEPCO-general-history;TEPCO-general-market;TEPCO-general-finance;TEPCO-general-leaders;TEPCO-general-governance;TEPCO-general-business;TEPCO-general-young;TEPCO-general-mid;TEPCO-general-senior;TEPCO-general-employment;TEPCO-general-culture;TEPCO-general-external;TEPCO-general-technology;TEPCO-general-supplement,companies/TEPCO/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:TEPCO-general-W1
 TEPCO-general-hypotheses,TEPCO,general,hypotheses,planned,TEPCO-general-snapshot,companies/TEPCO/general/hypotheses/README.md,pre-registered predictions and falsifiers
-KEPCO-general-snapshot,KEPCO,general,snapshot,planned,KEPCO-general-history;KEPCO-general-market;KEPCO-general-finance;KEPCO-general-leaders;KEPCO-general-governance;KEPCO-general-business;KEPCO-general-young;KEPCO-general-mid;KEPCO-general-senior;KEPCO-general-employment;KEPCO-general-culture;KEPCO-general-external;KEPCO-general-technology;KEPCO-general-supplement,companies/KEPCO/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
+KEPCO-general-snapshot,KEPCO,general,snapshot,reviewed,KEPCO-general-history;KEPCO-general-market;KEPCO-general-finance;KEPCO-general-leaders;KEPCO-general-governance;KEPCO-general-business;KEPCO-general-young;KEPCO-general-mid;KEPCO-general-senior;KEPCO-general-employment;KEPCO-general-culture;KEPCO-general-external;KEPCO-general-technology;KEPCO-general-supplement,companies/KEPCO/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv);merged:KEPCO-general-W1
 KEPCO-general-hypotheses,KEPCO,general,hypotheses,planned,KEPCO-general-snapshot,companies/KEPCO/general/hypotheses/README.md,pre-registered predictions and falsifiers
 CHUBU-general-snapshot,CHUBU,general,snapshot,planned,CHUBU-general-history;CHUBU-general-market;CHUBU-general-finance;CHUBU-general-leaders;CHUBU-general-governance;CHUBU-general-business;CHUBU-general-young;CHUBU-general-mid;CHUBU-general-senior;CHUBU-general-employment;CHUBU-general-culture;CHUBU-general-external;CHUBU-general-technology;CHUBU-general-supplement,companies/CHUBU/general/independent_snapshot/README.md,freeze independent initial consideration (sha256 in control/freeze_log.csv)
 CHUBU-general-hypotheses,CHUBU,general,hypotheses,planned,CHUBU-general-snapshot,companies/CHUBU/general/hypotheses/README.md,pre-registered predictions and falsifiers
