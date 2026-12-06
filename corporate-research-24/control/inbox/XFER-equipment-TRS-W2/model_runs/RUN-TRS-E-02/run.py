@@ -46,12 +46,16 @@ def main():
     prof = list(csv.DictReader(open(os.path.join(HERE, 'input_misi_profit.csv'))))
     jp = fy_avg(boj, lambda r: (int(r['yyyymm'][:4]), int(r['yyyymm'][4:])), lambda r: float(r['boj_cgpi_steel_2020eq100']))
     us = fy_avg(fred, lambda r: (int(r['date'][:4]), int(r['date'][5:7])), lambda r: float(r['wpu1017_1982eq100']))
+    fx_rows = list(csv.DictReader(open(os.path.join(HERE, 'input_fred_exjpus_monthly.csv'))))
+    fx = fy_avg(fx_rows, lambda r: (int(r['date'][:4]), int(r['date'][5:7])), lambda r: float(r['usdjpy_monthly_avg']))
     p = {int(r['fiscal_year']): float(r['itochu_equity_share_100m_jpy']) for r in prof}
     years = sorted(p)
     out = {'years': years, 'profit_100m_jpy': [p[y] for y in years],
            'jp_steel_cgpi_fy': {y: round(jp[y], 2) for y in years if y in jp},
            'us_steel_ppi_fy': {y: round(us[y], 2) for y in years if y in us}, 'tests': {}}
-    for name, idx in (('JP_BOJ_CGPI_steel', jp), ('US_PPI_WPU1017', us)):
+    usjpy = {y: us[y] * fx[y] / 100 for y in us if y in fx}  # US steel price in yen terms (confounder check)
+    out['usdjpy_fy'] = {y: round(fx[y], 2) for y in years if y in fx}
+    for name, idx in (('JP_BOJ_CGPI_steel', jp), ('US_PPI_WPU1017', us), ('USDJPY_only', fx), ('US_PPI_in_JPY', usjpy)):
         for lag in (0, 1):
             ys = [y for y in years if (y - lag) in idx]
             x = [idx[y - lag] for y in ys]
@@ -78,14 +82,16 @@ def main():
     # pre-registered decision rule (written before running):
     # supports if for at least one index, lag0 or lag1: pearson_r>=0.7 AND sign_agreement>=5/6
     # contradicts if for both indices and both lags |r|<0.5
-    sup = any(t['pearson_r'] >= 0.7 and int(t['sign_agreement'].split('/')[0]) >= 5 for t in out['tests'].values())
-    con = all(abs(t['pearson_r']) < 0.5 for t in out['tests'].values())
+    pre = {k: v for k, v in out['tests'].items() if k.startswith(('JP_', 'US_PPI_WPU'))}
+    sup = any(t['pearson_r'] >= 0.7 and int(t['sign_agreement'].split('/')[0]) >= 5 for t in pre.values())
+    con = all(abs(t['pearson_r']) < 0.5 for t in pre.values())
     out['decision'] = 'supports' if sup else ('contradicts' if con else 'mixed')
     json.dump(out, open(os.path.join(HERE, 'output.json'), 'w'), ensure_ascii=False, indent=1)
     with open(os.path.join(HERE, 'output.md'), 'w') as f:
         f.write('| test | n | r | rho | sign | elasticity | r w/o FY2023 |\n|---|---|---|---|---|---|---|\n')
         for k, t in out['tests'].items():
             f.write(f"| {k} | {t['n']} | {t['pearson_r']} | {t['spearman_rho']} | {t['sign_agreement']} | {t['loglog_elasticity']} | {t['pearson_r_without_FY2023']} |\n")
+        f.write(f"\nUSDJPY FY: {out['usdjpy_fy']}\n(decision uses only the pre-registered JP/US steel indices; USDJPY rows are confounder diagnostics)\n")
         f.write(f"\nFY averages JP: {out['jp_steel_cgpi_fy']}\nFY averages US: {out['us_steel_ppi_fy']}\nprofit: {dict(zip(years, out['profit_100m_jpy']))}\ndecision: {out['decision']}\n")
     print(open(os.path.join(HERE, 'output.md')).read())
 

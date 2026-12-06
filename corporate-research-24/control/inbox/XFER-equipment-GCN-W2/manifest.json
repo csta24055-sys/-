@@ -1,0 +1,105 @@
+{
+ "task_id": "XFER-equipment-GCN-W2",
+ "namespace": "GCN-E",
+ "extra_namespaces": [],
+ "company_id": null,
+ "layer": "equipment",
+ "role": "cluster_validator",
+ "model_requested": "opus/high",
+ "completes_tasks": [
+  "SHIMIZU-equipment-hypotheses",
+  "KAJIMA-equipment-hypotheses",
+  "TAISEI-equipment-hypotheses",
+  "OBAYASHI-equipment-hypotheses",
+  "TAKENAKA-equipment-hypotheses",
+  "XFER-equipment-GCN"
+ ],
+ "task_status_after_merge": "verified",
+ "outputs": [
+  {
+   "src": "files/SHIMIZU_hypotheses.md",
+   "dest": "companies/SHIMIZU/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/SHIMIZU_validation.md",
+   "dest": "companies/SHIMIZU/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KAJIMA_hypotheses.md",
+   "dest": "companies/KAJIMA/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/KAJIMA_validation.md",
+   "dest": "companies/KAJIMA/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAISEI_hypotheses.md",
+   "dest": "companies/TAISEI/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAISEI_validation.md",
+   "dest": "companies/TAISEI/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/OBAYASHI_hypotheses.md",
+   "dest": "companies/OBAYASHI/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/OBAYASHI_validation.md",
+   "dest": "companies/OBAYASHI/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAKENAKA_hypotheses.md",
+   "dest": "companies/TAKENAKA/equipment/hypotheses/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/TAKENAKA_validation.md",
+   "dest": "companies/TAKENAKA/equipment/validation/README.md",
+   "replace": false
+  },
+  {
+   "src": "files/cluster.md",
+   "dest": "shared/industry/equipment_GCN.md",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-GCN-E-01",
+   "dest": "evidence/model_runs/RUN-GCN-E-01",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-GCN-E-02",
+   "dest": "evidence/model_runs/RUN-GCN-E-02",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-GCN-E-03",
+   "dest": "evidence/model_runs/RUN-GCN-E-03",
+   "replace": false
+  },
+  {
+   "src": "model_runs/RUN-GCN-E-04",
+   "dest": "evidence/model_runs/RUN-GCN-E-04",
+   "replace": false
+  }
+ ],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "竹中工務店のESGデータPDFは再取得時にボット対策HTMLが返り（回避せず）、W1が取得済みの同一原本（S-TAKENAKA-E-004）のローカル写しを使用",
+  "EDINET API v2はキー未保有で文書一覧を取得できず、竹中の過去有報は検索で特定したdisclosure2dlのPDFを使用。2008〜2010年（危機期）の有報はEDINET公開期間外で未取得",
+  "オーク設備工業の売上高、大林組カテゴリ11の現行算定方法、鹿島ESの規模、竹中のCASBEE算定の電源係数・用途内訳は未取得",
+  "清水建設FY2025（第124期）有報は未取得（W1からの継続欠測）",
+  "設備子会社の売上は求人媒体の企業提供値で監査済み財務ではない。建築工事費に占める設備工事比率の出典は未取得（仮定として明示）",
+  "改訂版・新規仮説（H-GCN-E-01〜12）は独立性規則により本タスクで未検証"
+ ]
+}

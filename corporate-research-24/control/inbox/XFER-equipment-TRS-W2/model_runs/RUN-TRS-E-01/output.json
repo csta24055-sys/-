@@ -1,0 +1,105 @@
+{
+ "kanematsu_by_year": {
+  "2021": {
+   "scope12": 29497.0,
+   "scope2_share_pct": 66.9,
+   "scope2_per_MWh_t": 0.481,
+   "t_per_100m_jpy_revenue": 3.841,
+   "t_per_employee": 3.96,
+   "MWh_per_employee": 5.51,
+   "elec_share_of_energy_pct_8.64": 68.4,
+   "elec_share_of_energy_pct_9.76": 77.3
+  },
+  "2022": {
+   "scope12": 28321.0,
+   "scope2_share_pct": 66.4,
+   "scope2_per_MWh_t": 0.442,
+   "t_per_100m_jpy_revenue": 3.107,
+   "t_per_employee": 3.6,
+   "MWh_per_employee": 5.41,
+   "elec_share_of_energy_pct_8.64": 69.9,
+   "elec_share_of_energy_pct_9.76": 79.0
+  },
+  "2023": {
+   "scope12": 26569.0,
+   "scope2_share_pct": 67.0,
+   "scope2_per_MWh_t": 0.415,
+   "t_per_100m_jpy_revenue": 2.695,
+   "t_per_employee": 3.18,
+   "MWh_per_employee": 5.13,
+   "elec_share_of_energy_pct_8.64": 70.2,
+   "elec_share_of_energy_pct_9.76": 79.3
+  },
+  "2024": {
+   "scope12": 26928.0,
+   "scope2_share_pct": 68.8,
+   "scope2_per_MWh_t": 0.423,
+   "t_per_100m_jpy_revenue": 2.562,
+   "t_per_employee": 3.12,
+   "MWh_per_employee": 5.07,
+   "elec_share_of_energy_pct_8.64": 79.1,
+   "elec_share_of_energy_pct_9.76": 89.4
+  },
+  "2025": {
+   "scope12": 26917.0,
+   "scope2_share_pct": 67.4,
+   "scope2_per_MWh_t": 0.418,
+   "t_per_100m_jpy_revenue": 2.521,
+   "t_per_employee": 3.13,
+   "MWh_per_employee": 5.04,
+   "elec_share_of_energy_pct_8.64": 72.1,
+   "elec_share_of_energy_pct_9.76": 81.4
+  }
+ },
+ "elasticities_fy2021_2025": {
+  "electricity": {
+   "vs_revenue": 0.17,
+   "vs_employees": 0.39,
+   "pct_change": 5.8
+  },
+  "energy": {
+   "vs_revenue": 0.01,
+   "vs_employees": 0.03,
+   "pct_change": 0.4
+  },
+  "scope1": {
+   "vs_revenue": -0.33,
+   "vs_employees": -0.75,
+   "pct_change": -10.3
+  },
+  "scope2": {
+   "vs_revenue": -0.25,
+   "vs_employees": -0.58,
+   "pct_change": -8.0
+  },
+  "scope12": {
+   "pct_change": -8.7
+  },
+  "revenue_pct_change": 39.0,
+  "employees_pct_change": 15.6
+ },
+ "cluster_fy2025": {
+  "KANEMATSU": {
+   "scope12": 26917.0,
+   "scope2_share_pct": 67.4,
+   "scope12_over_scope3_pct": 0.444,
+   "cat1_t_per_million_jpy": 5.32,
+   "scope12_t_per_100m_jpy": 2.52,
+   "scope12_t_per_employee": 3.13,
+   "avoided_over_scope12_x": 48.4,
+   "scope2_per_nonRE_MWh_t": 0.492,
+   "jcm_refrigeration_share_of_avoided_pct": 0.033
+  },
+  "MISI": {
+   "scope12": 58565.0,
+   "scope2_share_pct": 62.8,
+   "scope3_reported_sum": 55677861.0,
+   "scope12_over_scope3_pct": 0.105,
+   "cat1_t_per_million_jpy": 15.31,
+   "scope12_t_per_100m_jpy": 1.91,
+   "scope12_t_per_employee": 5.45,
+   "implied_fy2020_base_from_target_t": 79414.0,
+   "reduction_vs_base_check_pct": 26.3
+  }
+ }
+}

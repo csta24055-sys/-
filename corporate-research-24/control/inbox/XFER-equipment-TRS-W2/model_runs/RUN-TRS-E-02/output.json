@@ -67,7 +67,48 @@
    "sign_agreement": "5/6",
    "loglog_elasticity": 2.04,
    "pearson_r_without_FY2023": 0.981
+  },
+  "USDJPY_only_lag0": {
+   "n": 7,
+   "pearson_r": 0.803,
+   "spearman_rho": 0.857,
+   "sign_agreement": "4/6",
+   "loglog_elasticity": 2.68,
+   "pearson_r_without_FY2023": 0.95
+  },
+  "USDJPY_only_lag1": {
+   "n": 7,
+   "pearson_r": 0.722,
+   "spearman_rho": 0.714,
+   "sign_agreement": "2/6",
+   "loglog_elasticity": 2.79,
+   "pearson_r_without_FY2023": 0.895
+  },
+  "US_PPI_in_JPY_lag0": {
+   "n": 7,
+   "pearson_r": 0.869,
+   "spearman_rho": 0.893,
+   "sign_agreement": "5/6",
+   "loglog_elasticity": 1.37,
+   "pearson_r_without_FY2023": 0.927
+  },
+  "US_PPI_in_JPY_lag1": {
+   "n": 7,
+   "pearson_r": 0.908,
+   "spearman_rho": 0.893,
+   "sign_agreement": "5/6",
+   "loglog_elasticity": 1.25,
+   "pearson_r_without_FY2023": 0.964
   }
+ },
+ "usdjpy_fy": {
+  "2010": 85.65,
+  "2014": 109.95,
+  "2017": 110.82,
+  "2020": 106.01,
+  "2023": 144.54,
+  "2024": 152.41,
+  "2025": 150.74
  },
  "decision": "supports"
 }
