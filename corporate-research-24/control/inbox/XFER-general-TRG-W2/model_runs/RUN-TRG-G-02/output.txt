@@ -1,0 +1,29 @@
+# 事前登録: ショック=同一会計基準内で持分比率が前年差-1.0pt以下。原因分類: LOSS(当期損失), OCI(包括利益<0), INV(投資CF/前期総資産<=-4%), ASSET(総資産+10%以上). 回復=ショック前水準以上に戻るまでの年数
+# H-SUMITOMO_CORP-G-01の転用予測: ショックの主因はINV、回復は2〜3年
+company,shock_fy,er_prev,er_shock,delta_pt,causes,icf_over_ta_prev_pct,ta_growth_pct,recovery_years
+SOJITZ,FY2025,31.4,29.9,-1.50,ASSET,-2.8,18.2,pending
+MARUBENI,FY2019,29.05,23.98,-5.07,LOSS+OCI,-3.1,-7.2,3
+SUMITOMO_CORP,FY2019,35.0,31.3,-3.70,OCI,-2.6,2.7,3
+SUMITOMO_CORP,FY2025,40.0,33.9,-6.10,ASSET,-1.3,17.3,pending
+TOYOTA_TSUSHO,FY2011,24.44,22.57,-1.87,ASSET,-2.4,16.5,3
+TOYOTA_TSUSHO,FY2012,22.57,21.16,-1.41,INV+ASSET,-11.4,26.6,1
+ITOCHU,FY2008,18.46,16.36,-2.10,OCI+INV,-6.2,-1.6,1
+ITOCHU,FY2015,28.42,27.30,-1.12,OCI+INV,-6.5,-6.1,1
+ITOCHU,FY2018,30.81,29.08,-1.73,ASSET,2.3,16.6,3
+ITOCHU,FY2019,29.08,27.44,-1.64,OTHER,-2.5,8.1,1
+
+ショック件数=10, INV関与=3, LOSS/OCI関与=4, 回復年数 中央値=2.0 分布=[1, 1, 1, 1, 3, 3, 3, 3]
+
+# 双日：中計投資計画額と期首の資本（H-SOJITZ-G-01）
+plan,ER_start,plan/TA_pct,plan/equity,plan/prior_NI
+中期経営計画2017,24.0,13.1,0.544,9.07
+中期経営計画2020,25.0,12.8,0.512,5.28
+中期経営計画2023,26.9,14.3,0.533,12.22
+中期経営計画2026,32.0,20.8,0.649,5.95
+plan/equity: mean=0.559, CV=9.5%  （plan/TA = plan/equity × ER の恒等式に注意）
+
+# 大型案件と財務状態（H-ITOCHU-G-02 他）
+ITOCHU,ファミリーマート株式29.7%取得（西友から）,FY1997(1998-02),deal/prior_NI=10.8x,net_DER=未確認,NI_event_year=-919,借入で調達・二次資料（社史サイト）
+ITOCHU,CITIC・CP戦略提携,FY2015,deal/prior_NI=2.0x,net_DER=0.98(期首)/1.17(期末),NI_event_year=2404,会社説明「約6
+TOYOTA_TSUSHO,CFAO買収,FY2012(2012-12),deal/prior_NI=na,net_DER=未確認,NI_event_year=674,金額は本runの入力に無い（ICF -3
+SUMITOMO_CORP,SCSK完全子会社化（非支配持分取得・資本取引）,FY2025,deal/prior_NI=na,net_DER=0.57→0.68,NI_event_year=6003,投資CFでなく財務CF・資本直接減額
