@@ -1,3 +1,6 @@
+# Start here
+For Claude Code, first read [CLAUDE_START.md](CLAUDE_START.md). Use the separate final private ZIP, not this public repository, for the detailed execution instructions and workbench.
+
 # AQ Research OS — research reanalysis workspace
 This is a public-safe scaffold, not research results. Existing application code and the original branch remain unchanged.
 Start from the separately supplied research instruction ZIP. Read its START_HERE.md, CLAUDE_TASK.md, protocol and the repository's CLAUDE.md. Do not commit the ZIP or any internal sources, identifiers, chats, raw data, or restricted derived material.
