@@ -20,7 +20,7 @@
 ## 3. 検証済み・棄却・未決の仮説
 - **棄却**：H-KANEMATSU-E-04 → H-TRS-E-004（rejected）。反証条件『Scope3で鉄鋼等の購入品を算定開示』『他子会社が建築資材を継続』がともに成立（V-TRS-E-007）。MISIでも同様（V-TRS-E-008）。
 - **反証を受けて改訂**（すべて registered、独立検証待ち）：H-KANEMATSU-E-01→H-TRS-E-001、H-KANEMATSU-E-02→H-TRS-E-002、H-KANEMATSU-E-03→H-TRS-E-003、H-MISI-E-01→H-TRS-E-005、H-MISI-E-02→H-TRS-E-006、H-MISI-E-03→H-TRS-E-007。
-- **判定の内訳**：mixed 8件（V-TRS-E-001〜005、009〜011のうち該当）、contradicts 5件（V-TRS-E-006・007・008・013・014）、inconclusive 1件（V-TRS-E-012）。単純に『支持』と判定できた候補仮説はない。
+- **判定の内訳**：mixed 8件（V-TRS-E-001・002・003・004・005・009・010・011）、contradicts 5件（V-TRS-E-006・007・008・013・014）、inconclusive 1件（V-TRS-E-012）。単純に『支持』と判定できた候補仮説はない。
 - **未決**：拠点別エネルギー集中（開示なし）、削減貢献量の内訳、MISI利益の価格と為替の分離、在庫・マージン管理の支配性（観測変数なし）。
 
 ## 4. 反例

@@ -18,7 +18,7 @@ out = []
 yrs = [y for y in range(2005, 2026) if f(K[y]['emp_parent']) and f(K[y-1]['emp_parent']) and y != 2021]
 slower = sum(1 for y in yrs if g(K, y, 'emp_parent') < g(K, y, 'sales_cons'))
 out.append(f"KANDENKO 単体人員増加率<連結売上増加率 の年: {slower}/{len(yrs)}（FY2021除外）")
-c = lambda a, b, P: 100*((f(P[b]['emp_parent'])/f(P[a]['emp_parent']))-1), 100*((f(P[b]['sales_cons'])/f(P[a]['sales_cons']))-1)
+c = lambda a, b, P: (100*((f(P[b]['emp_parent'])/f(P[a]['emp_parent']))-1), 100*((f(P[b]['sales_cons'])/f(P[a]['sales_cons']))-1))
 for a, b in ((2004, 2014), (2014, 2024), (2015, 2025)):
     e, s = c(a, b, K); out.append(f"KANDENKO FY{a}→FY{b}: 単体人員 {e:+.1f}% / 連結売上 {s:+.1f}%")
 # 2) 給与の説明：Δ給与 vs ΔOPM（同年）と Δ給与 vs 売上/人の伸び（0-2年遅れ）

@@ -70,3 +70,12 @@ for label, yrs in (('OOS FY2005-2014', oos), ('FY2016-2025 excl2021', post), ('F
     lines2.append(f"{label}\tn={len(x)}\tspearman={spearman(x, y):.3f}")
 open(os.path.join(D, 'output.txt'), 'a', encoding='utf-8').write('\n'.join(lines2)+'\n')
 print('\n'.join(lines2))
+
+# 追加の競合仮説：ΔOPM と 東電向け売上（絶対額）の成長率
+lines3 = ['--- 競合仮説：ΔOPM と 東電向け売上成長率（%）の順位相関（同年度）']
+for label, yrs in (('OOS FY2005-2014', oos), ('FY2016-2025 excl2021', post), ('FY2005-2025 excl2021', [y for y in range(2005, 2026) if y != 2021])):
+    x = [100*(f(P[t]['tepco_sales'])/f(P[t-1]['tepco_sales'])-1) for t in yrs]
+    y = [rep[t][1]-rep[t-1][1] for t in yrs]
+    lines3.append(f"{label}\tn={len(x)}\tspearman={spearman(x, y):.3f}")
+open(os.path.join(D, 'output.txt'), 'a', encoding='utf-8').write('\n'.join(lines3)+'\n')
+print('\n'.join(lines3))

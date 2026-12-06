@@ -5,7 +5,7 @@
   "status": "verified",
   "legal_name": "株式会社三菱地所設計",
   "legal_name_en": "Mitsubishi Jisho Design Inc.",
-  "corporate_number": null,
+  "corporate_number": "4010001081968",
   "securities_code": null,
   "listed": false,
   "listing_markets": [],
@@ -87,12 +87,20 @@
     "S-MJD-E-004",
     "S-MJD-E-005",
     "S-MJD-E-006",
-    "S-MJD-E-007"
+    "S-MJD-E-007",
+    "S-MJD-E2-002",
+    "S-MJD-E2-001",
+    "S-MJD-E2-003"
   ],
   "verification": [
     {
       "task_id": "MJD-equipment-W1",
       "role": "independent_check",
+      "result": "agree"
+    },
+    {
+      "task_id": "MJD-equipment-W1B",
+      "role": "supplement",
       "result": "agree"
     },
     {
@@ -102,7 +110,9 @@
     }
   ],
   "_schema_note": "boundaries=[{period, entity, relation(self/parent/subsidiary/predecessor/merger), scope_note, source_ids}]; verification=[{task_id, result, compared_fields}]。status=verified は独立2タスク（総合・設備）の照合一致時のみ。",
-  "single_source_fields": [],
+  "single_source_fields": [
+    "corporate_number (MJD-equipment-W1B)"
+  ],
   "verification_compared_fields": [
     "legal_name",
     "listed"
