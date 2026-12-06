@@ -1,31 +1,68 @@
 {
- "sources_total": 20,
- "sources_distinct_originals": 20,
+ "sources_total": 102,
+ "sources_distinct_originals": 97,
  "sources_by_access_status": {
-  "full": 20
+  "full": 33,
+  "partial": 54,
+  "not_retrieved": 8,
+  "metadata_only": 7
  },
  "sources_by_kind": {
-  "market_data_aggregator": 20
+  "market_data_aggregator": 20,
+  "securities_report": 38,
+  "government": 4,
+  "company_web": 10,
+  "recruitment": 11,
+  "diet_record": 9,
+  "news": 3,
+  "academic_paper": 2,
+  "other": 2,
+  "corporate_history": 2,
+  "review_site": 1
  },
- "reviews_total": 0,
- "reviews_by_coverage": {},
- "claims_total": 0,
- "claims_by_layer": {},
- "claims_by_kind": {},
+ "reviews_total": 82,
+ "reviews_by_coverage": {
+  "partial": 39,
+  "full": 6,
+  "metadata": 15,
+  "excerpt": 22
+ },
+ "claims_total": 357,
+ "claims_by_layer": {
+  "equipment": 125,
+  "general": 232
+ },
+ "claims_by_kind": {
+  "fact": 318,
+  "estimate": 3,
+  "inference": 30,
+  "interpretation": 6
+ },
  "claims_with_contradicting_evidence": 0,
- "metrics_total": 80,
+ "metrics_total": 541,
  "metrics_null_values": 0,
- "hypotheses_total": 0,
- "hypotheses_by_status": {},
+ "hypotheses_total": 23,
+ "hypotheses_by_status": {
+  "candidate": 23
+ },
  "hypotheses_superseded": 0,
  "validations_total": 0,
  "validations_by_verdict": {},
  "validations_out_of_sample": 0,
  "transfers_by_status": {},
  "counterexamples_by_status": {},
- "claims_per_company_layer": {},
+ "claims_per_company_layer": {
+  "SHIMIZU/equipment": 40,
+  "MEC/general": 61,
+  "SOJITZ/equipment": 36,
+  "TAKASAGO/equipment": 49,
+  "TAKASAGO/general": 60,
+  "SOJITZ/general": 60,
+  "TEPCO/general": 51
+ },
  "tasks_by_status": {
-  "planned": 765,
+  "planned": 684,
+  "reviewed": 81,
   "done": 2
  },
  "reports_by_status": {
