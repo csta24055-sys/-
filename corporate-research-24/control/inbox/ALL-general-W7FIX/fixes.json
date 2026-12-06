@@ -1,0 +1,82 @@
+[
+ {
+  "issue_id": "AUD-ALL-GEN-01",
+  "status": "fixed",
+  "resolution": "低下局面16件を全列挙し、資本事象・分母膨張を同じ規則で符号化、各回復事例の作成・既検定の別を明記、構造のない系列の帰無シミュレーション（比0.5〜2に71〜93%）を追加（RUN-ALL-GF-02 [A][N]）。結論3・共通構造3を記述統計に格下げ。記録訂正の依頼：C-ALL-G-001→C-ALL-GF-001、V-ALL-G-004→V-ALL-GF-002（mixed→inconclusive）、V-ALL-G-002→V-ALL-GF-003。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-02",
+  "status": "fixed",
+  "resolution": "同義語の補完と複数系列の統合で最新年度マトリクスを再計算し、FY2023未満の旧値を中央値・相関から除外（RUN-ALL-GF-01、extract.py付き）。関電ROE FY2025をM-ALL-GF-001として原典から登録。クラスタ中央値（TRGのROE 12.9、5社）と本体人員シェアの記述を差し替え（C-ALL-GF-007）。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-03",
+  "status": "fixed",
+  "resolution": "東電FY2025の経常利益417,326百万円・純損失△454,263百万円を最新年度に追加し、電力の『一過性主導ではない』を経常段階に限定（C-ALL-GF-006、RUN-ALL-GF-02 [T]）。新規の反例候補として明記。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-04",
+  "status": "fixed",
+  "resolution": "結論4を『会社定義に従うと差は現時点で観測されないが、定義は揃っておらず値は暫定』に修正し、定義の差と暫定性を明記。定義由来の改訂は6件中3件に訂正。記録訂正の依頼：C-ALL-G-003→C-ALL-GF-004、V-ALL-G-013→V-ALL-GF-006（contradicts→mixed）。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-05",
+  "status": "fixed",
+  "resolution": "双日FY2020を条件付きの例に変更し、MC4の根拠から無条件の使用を除去。記録訂正の依頼：V-ALL-G-006→V-ALL-GF-004（不等式の向き、→inconclusive）、V-ALL-G-005→V-ALL-GF-009、V-ALL-G-015→V-ALL-GF-008（→inconclusive）。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-06",
+  "status": "fixed",
+  "resolution": "出自と取引先の符号化をやり直し、counterparty_top=yesは3社（豊田通商・関電工・エクシオ）、unconfirmed 4社と記述。社長基準に統一し、層別検定を19社で再計算（RUN-ALL-GF-01、C-ALL-GF-010）。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-07",
+  "status": "fixed",
+  "resolution": "豊田通商のOCIを訂正記録C-TOYOTA_TSUSHO-GF-001の値に差し替えて併記。記録訂正の依頼：V-ALL-G-003→V-ALL-GF-001（判定mixedは不変）。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-08",
+  "status": "fixed",
+  "resolution": "関電FY2024の外部資本（黒字年の注入）を最新年度・低下局面の表とマトリクスの注記に追加し、窓の定義で倍率が1.63倍と3.47倍に分かれることを明記（RUN-ALL-GF-02 [P3]、C-ALL-GF-009）。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-09",
+  "status": "fixed",
+  "resolution": "代替の重み付けスキームW1〜W3と独立性の分類I1（S-SOJITZ-G-006除外）による感度分析を追加（RUN-ALL-GF-03、C-ALL-GF-008）。W0の重みの集中（432件中418件が5〜8）を明記し、結論6の『唯一』等を修正。重みが主張の作成者の付与値である限界は残る。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-10",
+  "status": "fixed",
+  "resolution": "66対にBonferroniとBH-FDRを適用し、補正後に残る対を明記。単社クラスタを除いた残差の感度を併記。給与×生産性のクラスタ内相関は+0.20（p=0.38）で旧版の+0.75は再現しない（RUN-ALL-GF-01、C-ALL-GF-007）。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-11",
+  "status": "partial",
+  "resolution": "置き換えられた仮説の引用24件（13報告）の一覧と変更点を本稿に追加し、統括にstale扱いを依頼（manifestのblockers）。各報告の結論が旧版に依存するかの評価は、タスク指示により独立タスクW7S（shared/models/general_successor_check.md）に委ね、本稿は結果を主張しない。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-12",
+  "status": "fixed",
+  "resolution": "標本内の整合確認による supports を訂正記録で inconclusive に変更し、方法に標本内と明記。記録訂正の依頼：V-ALL-G-014→V-ALL-GF-007、V-ALL-G-015→V-ALL-GF-008。RUN-ALL-GF-03は訂正後の判定を併記。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-13",
+  "status": "fixed",
+  "resolution": "鹿島FY2021局面の要因を分母膨張（総資産+18.5%、S-KAJIMA-G-001 p.2）と記載し、見通し1を『資本政策と分離できないため支持・反例のどちらにも数えない』に変更。大成の低下を年次の内訳に置換。記録訂正の依頼：C-ALL-G-002→C-ALL-GF-002・C-ALL-GF-003。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-14",
+  "status": "fixed",
+  "resolution": "企業固有の成分を『約2割』に修正し、残差に測定誤差・案件構成・会計の見積りを含み経営判断と同一視できないと明記。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-15",
+  "status": "fixed",
+  "resolution": "三機[C]をFY2021〜FY2025で再計算し、受注残の厚い局面の定義（期首受注残/売上が自社の過去平均0.69を上回る年）を明記。旧記述は三機について成り立たないと訂正。H-ALL-G-06の文言への影響は独立検証者に委ねた（blockers）。記録訂正の依頼：C-ALL-G-004→C-ALL-GF-005、V-ALL-G-010→V-ALL-GF-005。"
+ },
+ {
+  "issue_id": "AUD-ALL-GEN-16",
+  "status": "fixed",
+  "resolution": "RUN-ALL-GF-01・02・03に、正本台帳から入力スナップショットを再生成するextract.pyとREADMEを同梱。"
+ }
+]
