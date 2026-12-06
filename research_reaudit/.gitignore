@@ -1,0 +1,12 @@
+# Default-deny: track only approved scaffold documents and schema files.
+*
+!*/
+!README.md
+!.gitignore
+!*.schema.json
+# Never track internal working materials, even if names match an allowlist.
+/private_data/
+/local/
+/exports/
+/cache/
+/inputs/
