@@ -1,0 +1,39 @@
+{
+ "task_id": "MISI-general-W1",
+ "namespace": "MISI-G",
+ "extra_namespaces": [],
+ "company_id": "MISI",
+ "layer": "general",
+ "role": "collector",
+ "model_requested": "sonnet/medium",
+ "completes_tasks": [
+  "MISI-general-history",
+  "MISI-general-market",
+  "MISI-general-finance",
+  "MISI-general-leaders",
+  "MISI-general-governance",
+  "MISI-general-business",
+  "MISI-general-young",
+  "MISI-general-mid",
+  "MISI-general-senior",
+  "MISI-general-employment",
+  "MISI-general-culture",
+  "MISI-general-external",
+  "MISI-general-technology",
+  "MISI-general-supplement",
+  "MISI-general-snapshot"
+ ],
+ "task_status_after_merge": "reviewed",
+ "outputs": [],
+ "read_shared": false,
+ "complete": true,
+ "blockers": [
+  "WebSearch上限到達のため検索エンジン探索不可（直接URL・公的APIのみ使用）",
+  "伊藤忠商事・丸紅の有価証券報告書（関係会社・持分法区分）未取得",
+  "非上場のため有価証券報告書なし。FY2015前後・約20年前の財務・人的資本は未取得（公式決算情報はFY2021〜）",
+  "gBizINFO法人データは動的ページで取得不可、法人番号は未照合",
+  "セグメント・設備投資・配当・平均年収・離職率・歴代社長経歴は未取得",
+  "社史・業界誌本文（CiNii書誌のみ）、国会会議録は0件",
+  "組織図は画像のため未判読"
+ ]
+}

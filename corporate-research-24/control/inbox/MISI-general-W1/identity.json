@@ -1,0 +1,85 @@
+{
+ "company_id": "MISI",
+ "role": "proposal",
+ "legal_name": "伊藤忠丸紅鉄鋼株式会社",
+ "legal_name_en": "Marubeni-Itochu Steel Inc.",
+ "corporate_number": "7010001075892",
+ "securities_code": null,
+ "listed": false,
+ "listing_markets": [],
+ "established": "2001-10-01",
+ "headquarters": "東京都中央区八重洲2-2-1 東京ミッドタウン八重洲32-34階（2025年5月に日本橋から移転）",
+ "parent_or_major_shareholders": [
+  {
+   "name": "伊藤忠商事株式会社",
+   "share": "50%",
+   "as_of": "2026-04"
+  },
+  {
+   "name": "丸紅株式会社",
+   "share": "50%",
+   "as_of": "2026-04"
+  }
+ ],
+ "predecessor_entities": [
+  {
+   "name": "伊藤忠商事 鉄鋼製品部門",
+   "period": "〜2001-09",
+   "relation": "分社型共同新設分割により承継元"
+  },
+  {
+   "name": "丸紅 鉄鋼製品部門",
+   "period": "〜2001-09",
+   "relation": "分社型共同新設分割により承継元"
+  }
+ ],
+ "boundaries": [
+  {
+   "period": "2001-10〜現在",
+   "entity": "伊藤忠丸紅鉄鋼株式会社（単体）",
+   "relation": "self",
+   "scope_note": "単体人員1,086名（2026-04）。非上場、有価証券報告書なし",
+   "source_ids": [
+    "S-MISI-G-001",
+    "S-MISI-G-015"
+   ]
+  },
+  {
+   "period": "2013-04〜現在",
+   "entity": "伊藤忠丸紅鉄鋼グループ（IFRS連結）",
+   "relation": "self",
+   "scope_note": "連結人員10,737名。事業会社99社（子会社69・持分法30、FY2025末）。会社の説明では「国内外約140社」で範囲差未確認",
+   "source_ids": [
+    "S-MISI-G-001",
+    "S-MISI-G-007",
+    "S-MISI-G-017"
+   ]
+  },
+  {
+   "period": "2001-10〜現在",
+   "entity": "伊藤忠商事・丸紅",
+   "relation": "parent",
+   "scope_note": "各50%出資。両親会社側での連結/持分法区分は未確認（有報未取得）",
+   "source_ids": [
+    "S-MISI-G-001"
+   ]
+  },
+  {
+   "period": "2016-01",
+   "entity": "伊藤忠丸紅住商テクノスチール",
+   "relation": "merger",
+   "scope_note": "伊藤忠丸紅テクノスチールと住商鉄鋼販売の統合（会社名に住商を含む子会社）",
+   "source_ids": [
+    "S-MISI-G-001"
+   ]
+  }
+ ],
+ "consolidation_notes": "法人番号はWikipedia表記のみで公的DB未照合。Wikipedia記載の売上高1兆511億円（2026年3月期）は会社IFRS連結収益3兆741億円と範囲が異なり不採用。両親会社における持分法区分は有報未取得のため未確認（探索方向としてのみ記載）。",
+ "source_ids": [
+  "S-MISI-G-001",
+  "S-MISI-G-007",
+  "S-MISI-G-015",
+  "S-MISI-G-020",
+  "S-MISI-G-021"
+ ]
+}
