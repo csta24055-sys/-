@@ -1,0 +1,138 @@
+[
+ {
+  "k_id": "K-JPOWER-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-001",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "索引値を再現。他の電力本体（東北4.5%・北海道8.4%・四国24.6%）でも空調比率に約20倍の幅があり、役割分類は領域の指定を要する。反証条件は不成立。"
+ },
+ {
+  "k_id": "K-JPOWER-ER-002",
+  "genuine": true,
+  "v_id": "V-KRV-E-002",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "数値を再現。国内Scope1+6.4%は活動量項。ただし合計の年変化は5%未満で予測1の検定対象年はない。活動量項の欠落は建設・デベロッパーでも再確認。"
+ },
+ {
+  "k_id": "K-KANEMATSU-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-003",
+  "verdict": "inconclusive",
+  "agrees_with_raiser": true,
+  "note": "第132期有報でPT Alam Energy Renewablesは関連会社の子会社、兼松は1,069百万円を債務保証（C-KRV-E-005）。性能保証・事業化の主体は確認できず、反証不成立。仮説分類に『資本・信用リスク保有』型の追加が必要。"
+ },
+ {
+  "k_id": "K-CHUBU-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-004",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "8.4%・12.5%を再現。繰越では14.3%で、アンカー自社ビルの空調機取替が含まれる（C-KRV-E-001）。予測2は不成立、反証条件（20%以上が2社）は不成立。"
+ },
+ {
+  "k_id": "K-CHUBU-ER-002",
+  "genuine": true,
+  "v_id": "V-KRV-E-005",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "FY2019 48.8%を再現。承継前FY2018は35.1%で予測1は成立。FY2019の50%未満は残存投資（その他セグメント増）による（C-KRV-E-002）。閾値を含む仮説文は不成立。"
+ },
+ {
+  "k_id": "K-TEPCO-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-005",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "FY2020 46.45%を再現。発見元未使用のFY2023も48.2%で、承継後5年中2年が50%未満（C-KRV-E-003）。HD（原子力等）比率の変動が閾値割れを決める。"
+ },
+ {
+  "k_id": "K-TEPCO-ER-002",
+  "genuine": true,
+  "v_id": "V-KRV-E-006",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "2015〜2025年の0件・2件を再現。全期間ではアット東京に2010年の空調論文4件があり、『運転者型なのに0件』は時期依存（C-KRV-E-007）。東電設計の部分は頑健。"
+ },
+ {
+  "k_id": "K-ITOCHU-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-007",
+  "verdict": "contradicts",
+  "agrees_with_raiser": true,
+  "note": "第98・99期を再現、未使用の第97期も『業務受託』。表全体の『業務受託』行数は10・9・10で記載方針の一斉変更ではない（C-KRV-E-004）。予測3は反証。判定の強さは発見元（mixed）より強い。"
+ },
+ {
+  "k_id": "K-SOJITZ-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-008",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "分類の誤りは確認。ただし発見元が取得できなかったMcClureのサイトは保証型省エネ契約（Performance Contracting、M&V）を掲げ（C-KRV-E-009）、『純粋な請負』は強すぎる。H-XE-05の反証条件に近い型だが売上比率は未確認。"
+ },
+ {
+  "k_id": "K-TAKENAKA-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-009",
+  "verdict": "contradicts",
+  "agrees_with_raiser": true,
+  "note": "数値・相関を再現（対数変化r=0.964）。2025年をロケーション基準にそろえても−13.6%（C-KRV-E-010）。予測1は総合建設3社で不成立。実質は発見元と一致、判定は強い（contradicts）。"
+ },
+ {
+  "k_id": "K-MJD-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-010",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "Google Patentsで3者名義・当社の表示なしを再現。予測2は反証、反証条件は不成立。J-PlatPat未照合。H-MJD-ER-01（v3）が吸収済み。"
+ },
+ {
+  "k_id": "K-EXEO-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-011",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "2025年度値を再現。未使用のFY2023→FY2024はScope3−7.9%・売上+9.2%で逆方向、基準年カテゴリ11は旧版から再表示済み（C-KRV-E-011）。反証条件の型は1年のみで多年度では不成立。"
+ },
+ {
+  "k_id": "K-KAJIMA-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-012",
+  "verdict": "contradicts",
+  "agrees_with_raiser": true,
+  "note": "数値・注記を再現（※2はカテゴリ13のみ）。5%未満のFY2024も単体Scope1と現場燃料が同方向（C-KRV-E-012）。予測1はクラスタで不成立。判定は発見元より強い。"
+ },
+ {
+  "k_id": "K-MEC-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-013",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "数値を再現、1MWh当たりScope2は同水準（C-KRV-E-013）。ただし2019年度のテナント排出移管の注記で境界の一貫性は未確定。1年の弱い反例。"
+ },
+ {
+  "k_id": "K-MEC-ER-002",
+  "genuine": true,
+  "v_id": "V-KRV-E-014",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "記事ページで本体所属者が第1〜3著者を確認。2022〜2026年は本体の空調・熱主題なし（C-KRV-E-008）。予測3は反証、『継続的』の反証条件は不成立。H-MEC-ER-02が吸収（事後修正）。"
+ },
+ {
+  "k_id": "K-MEC-ER-003",
+  "genuine": false,
+  "v_id": "V-KRV-E-015",
+  "verdict": "inconclusive",
+  "agrees_with_raiser": false,
+  "note": "事実（本体の窓実測・設計子会社のBEI）は正しいが、予測3は指標を『COP・PUE・供給熱量』と特定しており、外皮・設計指標はその範囲外。登録どおりの読みでは反例にならない。括弧を例示と読めば成立するため、指標範囲の確定を統括に求める。"
+ },
+ {
+  "k_id": "K-SANKI-ER-001",
+  "genuine": true,
+  "v_id": "V-KRV-E-016",
+  "verdict": "mixed",
+  "agrees_with_raiser": true,
+  "note": "系列を再現。C-SANKI-EF-001の訂正で原単位前年比は−14.9〜−37.2%となり単調減少のみ成立（『滑らか』の根拠は消える）。新菱は非単調で、反例は三機固有。H-SANKI-ER-02の『年−15%以上』は2023年度で既に境界割れ。"
+ }
+]
