@@ -71,8 +71,8 @@ reval = []
 for v in led['validations'].values():
     prov = v.get('provenance_task') or ''
     # origin re-validation: report writers (W5), fixers (W7FIX) and integration writers (ALL-<layer>-W7),
-    # the routed destinations of counterexamples (control/k_routing_<layer>.json)
-    if not (prov.endswith('-W5') or 'W7FIX' in prov or (prov.startswith('ALL-') and prov.endswith('-W7'))):
+    # the routed destinations of counterexamples (control/k_routing_<layer>.json), and the independent K re-validators (W7K, plan §5g)
+    if not (prov.endswith('-W5') or 'W7FIX' in prov or prov.endswith('-W7K') or (prov.startswith('ALL-') and prov.endswith('-W7'))):
         continue
     for k in v.get('counterexample_ids') or []:
         kr = led['counterexamples'].get(k)
