@@ -25,3 +25,4 @@
 | C-TOYOTA_TSUSHO-GR-006, K-TOYOTA_TSUSHO-GR-01 | 豊田通商の日本基準期「その他の包括利益（約3,343億円）」は少数株主分を含む包括利益合計から親会社帰属当期純利益を引いた値で範囲が不一致。自己資本増加の内訳（その他の包括利益累計額の増加266,016百万円等）は訂正記録による（AUD-GEN-TOYOTA_TSUSHO-01） | C-TOYOTA_TSUSHO-GF-001 | TOYOTA_TSUSHO-general-W7FIX |
 | S-KANEMATSU-E-002 | 資料表題の「第117期」は誤記。EDINET S100531W は第121期（2015年3月期）有価証券報告書（数値の誤りはない）（AUD-EQU-KANEMATSU-04） | C-KANEMATSU-EF-005 | KANEMATSU-equipment-W7FIX |
 | C-OBAYASHI-G-051 | 大林組の月次株価系列を「分割・配当調整後」としたのは誤り。系列は分割調整済み・配当調整なしの月末終値（AUD-GEN-OBAYASHI-02） | C-OBAYASHI-GF-007 | OBAYASHI-general-W7FIX |
+| K-TAKENAKA-ER-001, V-TAKENAKA-ER-007 | 「元請の自社排出には施工活動量の項が支配的」の施工活動量は現場燃料投入（施工量×燃料原単位）を指す。施工量（延べ床面積）との相関はr=0.44と弱く、2023年は逆方向（反例の核心である活動量項の存在は不変） | C-TAKENAKA-EF-007 | TAKENAKA-equipment-W7FIX |
