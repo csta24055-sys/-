@@ -1,0 +1,113 @@
+{
+ "report_id": "G17",
+ "file": "03_general/G17_TAISEI.md",
+ "candidates": [
+  {
+   "line": 27,
+   "section": "1.2 章の結論の見取り図【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- リニア事件は、刑の確定を経て、2026年11月からの営業停止に至った〔G17-0228〕。",
+   "cited_units": [
+    {
+     "unit_id": "G17-0228",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/17_TAISEI.md:406-410",
+     "hypothesis_states": {},
+     "content": "- **観測事実の要約**\n  - 同社は、1873年の大倉組商会に起源を持つ。1949年の社員株主化以後、内部昇進の経営者が担う総合建設会社である（C-TAISEI-G-001、C-TAISEI-G-003、C-TAISEI-G-011）。\n  - 収益性は約10年の周期で大きく振れた（C-GCN-G-003）。FY2021〜FY2023に建築採算が崩落し（M-TAISEI-G-068）、FY2025〜FY2026上期に高収益へ戻った（C-TAISEI-G-023、C-TAISEI-GR-002）。\n  - 資本配分は、政策保有株式の売却を原資とした還元とM&Aへ移った（C-TAISEI-GR-006、C-TAISEI-G2-001）。\n  - リニア事件は、刑の確定を経て、2026年11月からの営業停止に至った（C-TAISEI-GR-001）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 328,
+   "section": "6.4 公式発信と実際の行動【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "同社は一貫して無罪を主張した後、刑が確定した〔G17-0109〕。",
+   "cited_units": [
+    {
+     "unit_id": "G17-0109",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/17_TAISEI.md:175-175",
+     "hypothesis_states": {},
+     "content": "- **一致しない点（2）**：刑事判決は法人に罰金を科した。一方、FY2025有報の独占禁止法違反リスクの記述は一般的な想定の形をとっている。この両者には、事件の組織性という点で距離がある（C-TAISEI-G2-021、解釈）。同社は一貫して無罪を主張した後、刑が確定した（C-TAISEI-G2-020、C-TAISEI-GR-001）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 395,
+   "section": "7.5 知見4：処分は法的経路で決まる時間遅れを伴った【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "刑事の確定は2026年9月、建設業法の営業停止は2026年11月〜2027年3月である〔G17-0156〕。",
+   "cited_units": [
+    {
+     "unit_id": "G17-0156",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/17_TAISEI.md:263-266",
+     "hypothesis_states": {},
+     "content": "- 観測事実：\n  - 公取委の行政処分は2020年に出た（C-TAISEI-G2-020）。\n  - 刑事の確定は2026年9月だった。\n  - 建設業法の営業停止は2026年11月〜2027年3月である（C-TAISEI-GR-001）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 426,
+   "section": "8.2 反例の還元と新たな観測が改訂を促した【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- 刑の確定と営業停止の新資料〔G17-0023〕が、処分時期の仮説を「事後対応」から「法的経路」を条件とする形に改訂する理由になった〔G17-0183〕。",
+   "cited_units": [
+    {
+     "unit_id": "G17-0023",
+     "kind": "方法",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/general/17_TAISEI.md:37-41",
+     "hypothesis_states": {},
+     "content": "5. **独占禁止法事件の帰結。** スナップショットは2018年の逮捕・告発時点（C-TAISEI-G-014）で止まっていた。本報告書では次の経過を追記する。\n   - 2021年3月1日の一審判決：法人に罰金2億5,000万円（C-TAISEI-G2-019）。同社は無罪を主張し、排除措置命令の取消訴訟を提起した（C-TAISEI-G2-020）。\n   - 2026年9月19日：刑が確定した。\n   - 2026年10月23日：国交省が民間土木工事の営業停止120日（2026年11月7日〜2027年3月6日）を命じた（C-TAISEI-GR-001、C-GCN-G-018）。\n   - W1B時点で「未収集」とされた行政処分は、これで確認できた。上告審の判決内容そのものは未確認である。"
+    },
+    {
+     "unit_id": "G17-0183",
+     "kind": "検証",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/17_TAISEI.md:306-306",
+     "hypothesis_states": {
+      "H-GCN-G-006": "旧版（後継: H-OBAYASHI-GR-01・H-TAISEI-GR-02・H-KAJIMA-GR-02・H-VAL-G-05；mixed 5）",
+      "H-TAISEI-GR-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **K-XG-007 → H-GCN-G-006（V-TAISEI-GR-005、mixed）**：大成の営業停止は、刑の確定を要件とする建設業法28条1項2・3号に基づく。確定から34日後に命じられた（C-TAISEI-GR-001）。一方、公取委の命令は係争に先立って出され、係争は取消訴訟として進んだ（C-TAISEI-G2-020）。時間遅れの分岐は刑事確定経路に限られる。営業停止前の上期の土木利益は▲2.9%で（C-TAISEI-GR-005）、影響の判定はFY2026通期で行う。改訂版H-TAISEI-GR-02を登録した。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 626,
+   "section": "13.3 変数（表5）【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 遅延要素 | τ_L | 法的経路による処分の遅れ | 刑確定から34日、起訴から約8年半〔G17-0206〕 | G17-0206 |",
+   "cited_units": [
+    {
+     "unit_id": "G17-0206",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/17_TAISEI.md:351-351",
+     "hypothesis_states": {},
+     "content": "役割: 遅延要素 τ_L / 変数: 法的経路による処分の遅れ / 大成での観測・根拠: 刑確定から34日、起訴から約8年半（C-TAISEI-GR-001）"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

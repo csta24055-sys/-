@@ -1,0 +1,88 @@
+{
+ "report_id": "G02",
+ "file": "03_general/G02_KEPCO.md",
+ "candidates": [
+  {
+   "line": 31,
+   "section": "1.2 章の結論の見取り図【初級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "> 結論1の二層構造は「法則」ではなく、仮説 H-PWR-G-03 の予測1が支持された段階であり、予測2は未検定である〔G02-0164〕。",
+   "cited_units": [
+    {
+     "unit_id": "G02-0164",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/02_KEPCO.md:291-291",
+     "hypothesis_states": {
+      "H-PWR-G-03": "登録済み・現行（inconclusive 1・supports 2）"
+     },
+     "content": "仮説: H-PWR-G-03 / 版・状態: v2 registered / 要旨: 原子力は水準、年次は燃料等 / 主な検証: V-KEPCO-GR-005（支持） / 本書時点の判定: 予測1支持。予測2は未検定"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-PWR-G-03",
+     "current_state": "登録済み・現行（inconclusive 1・supports 2）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 173,
+   "section": "4.2 時期区分【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "五区分の (4) と (5) が、四つのまとめでは「4. 2020年以降」に入っている。四つのまとめは歴史の解釈（考察）であり、五区分は資料を整理するための枠である。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 708,
+   "section": "12.2 損益仮説の改訂：H-KEPCO-G-01 → H-PWR-G-03【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "3. **改訂**：年次連動部分は棄却し、水準部分は H-PWR-G-03 へ引き継いだ〔G02-0160〕。",
+   "cited_units": [
+    {
+     "unit_id": "G02-0160",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/02_KEPCO.md:287-287",
+     "hypothesis_states": {
+      "H-KEPCO-G-01": "旧版（後継: H-PWR-G-03；contradicts 6・mixed 1）",
+      "H-PWR-G-03": "登録済み・現行（inconclusive 1・supports 2）"
+     },
+     "content": "仮説: H-KEPCO-G-01 / 版・状態: v1 candidate（H-PWR-G-03で置換） / 要旨: 損益は原子力利用率に高感応で連動 / 主な検証: V-PWR-G-004（混合）、V-PWR-G-013・V-PWR-G-014（反証）、V-KEPCO-GR-001・V-KEPCO-GR-002（反証） / 本書時点の判定: 棄却（年次連動部分）。水準部分はH-PWR-G-03へ"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-PWR-G-03",
+     "current_state": "登録済み・現行（inconclusive 1・supports 2）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 827,
+   "section": "13.3 関係と導出【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "$$送配電投資比率 ≈ f(B)±10pt$$",
+   "cited_units": [],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

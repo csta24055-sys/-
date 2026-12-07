@@ -1,0 +1,48 @@
+{
+ "report_id": "G14",
+ "file": "03_general/G14_MJD.md",
+ "candidates": [
+  {
+   "line": 227,
+   "section": "5.1 分社と分社前後の親会社セグメント【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "分社後の第一期（2001〜2015年）は、当社単体の財務が無く、親会社の旧設計監理事業セグメントの値しか分からない。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 818,
+   "section": "16.1 条件付き将来像の読み方【上級】",
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "sentence": "| 1 旗艦案件の端境期 | Torch Towerの竣工（2028年予定）後、親会社向け売上/進捗度計上額が35%を下回る | 進捗度計上額が維持されれば、連結外の需要が自立した基盤であることが確定する（H-RED-G-003の支持が強まる）。",
+   "cited_units": [
+    {
+     "unit_id": "G14-0280",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/general/14_MJD.md:553-557",
+     "hypothesis_states": {
+      "H-RED-G-003": "登録済み・現行（supports 1）"
+     },
+     "content": "1. **旗艦案件の端境期**\n   - 引き金：Torch Towerの竣工（2028年予定、C-MJD-GR-011）後、親会社向け売上/進捗度計上額が35%を下回る。\n   - その場合：\n     - 進捗度計上額が維持されれば、連結外の需要が自立した基盤であることが確定する（H-RED-G-003の支持が強まる）。\n     - 進捗度計上額が2期で10%以上減れば、旗艦案件への量的依存が見かけ以上に大きかったことになる。H-RED-G-003の反証条件の点検が必要になる。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-RED-G-003",
+     "current_state": "登録済み・現行（supports 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  }
+ ],
+ "assumed_value_issues": []
+}

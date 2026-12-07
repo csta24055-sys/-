@@ -1,0 +1,83 @@
+{
+ "report_id": "G18",
+ "file": "03_general/G18_OBAYASHI.md",
+ "candidates": [
+  {
+   "line": 492,
+   "section": "9.1 仮説の一覧と現状【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "> 「supports」は、その検証で予測が成立したという意味であり、仮説が法則として確立したという意味ではない。",
+   "cited_units": [
+    {
+     "unit_id": "G18-0145",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/18_OBAYASHI.md:289-289",
+     "hypothesis_states": {
+      "H-XG-03": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+      "H-ALL-G-02": "登録済み・現行（検証記録なし）"
+     },
+     "content": "本文が引用する版: H-XG-03 / 後継版（作成タスク・状態・最新の検証判定）: H-ALL-G-02（ALL-general-W7・registered・検証記録なし。V-ALL-G-013で登録） / 変更点: 「受け皿の有無で実行率が分かれる」という機構を撤回した。分子・分母の定義を揃えると、資産軽量の高砂0.86・兼松0.99で、清水0.98・大林1.09と差がない（V-ALL-G-013 contradicts）。企業間の違いは成長投資の構成（有形資産／費用性支出／離散的取得）とした / 本文の依存箇所（節）: 仮説・検証・反例 > 検証結果：未検証だった登録仮説（V-OBAYASHI-GR-008）／結論（中計の投資は開発・M&Aを受け皿として…） / 影響: 限定（読み替え） / 読み替え・注記: V-OBAYASHI-GR-008のsupportsは、大林分の予測（経過按分0.7〜1.0以上）が成立したことに限って有効である。受け皿の有無が実行率を分けるという機構の支持には数えない。結論の「開発・M&Aを受け皿として計画を上回るペースで実行」は観測事実として維持され"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 583,
+   "section": "11.4 表4：W5登録仮説の独立検証（W6V）と統合仮説【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "| H-OBAYASHI-GR-01 | V-VAL-G-015 | supports | 大成は2018年から係争し、刑の確定（2026年9月19日）の34日後に、大林と同じ民間土木120日の営業停止を受けた。",
+   "cited_units": [
+    {
+     "unit_id": "G18-0134",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/18_OBAYASHI.md:268-268",
+     "hypothesis_states": {
+      "H-OBAYASHI-GR-01": "登録済み・現行（supports 1）",
+      "H-VAL-G-05": "登録済み・現行（検証記録なし）"
+     },
+     "content": "仮説: H-OBAYASHI-GR-01（処分の二段階の時間構造） / 検証ID: V-VAL-G-015 / 判定: supports / 要点: 大成は2018年から係争し、刑の確定（2026年9月19日）の34日後に、大林と同じ民間土木120日の営業停止を受けた。告発段階の措置と公取委の命令は4社同日だった / 統合後のID: H-VAL-G-05（受入れ企業は確定後3〜4か月、係争企業は約1か月）"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-OBAYASHI-GR-01",
+     "current_state": "登録済み・現行（supports 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 840,
+   "section": "16.2 五つのシナリオ【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "措置は告発段階で同日に課され、監督処分は確定から6か月以内（受入れ企業は3〜4か月、係争企業は約1か月） | これらの予測で照合。",
+   "cited_units": [
+    {
+     "unit_id": "G18-0168",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/18_OBAYASHI.md:345-347",
+     "hypothesis_states": {
+      "H-GCN-G-012": "登録済み・現行（inconclusive 4）",
+      "H-OBAYASHI-GR-01": "登録済み・現行（supports 1）",
+      "H-VAL-G-05": "登録済み・現行（検証記録なし）"
+     },
+     "content": "4. **法令・安全事案（引き金：新たな告発・行政処分）**\n   - 現れ方：H-GCN-G-012によれば、案件類型は官公庁・準公共の大型土木に偏る。H-OBAYASHI-GR-01（W6V判定 supports、V-VAL-G-015）と統合仮説H-VAL-G-05によれば、措置は告発段階で同日に課され、監督処分は確定から6か月以内に来る（受入れ企業は3〜4か月、係争企業は約1か月）。\n   - 判定：これらの予測で照合する。疑惑段階の国会質疑（C-OBAYASHI-G2-022）は、事実認定が出るまでシナリオの引き金として扱わない。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

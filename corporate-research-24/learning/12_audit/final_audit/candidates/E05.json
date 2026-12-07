@@ -1,0 +1,78 @@
+{
+ "report_id": "E05",
+ "file": "04_equipment/E05_SOJITZ.md",
+ "candidates": [
+  {
+   "line": 80,
+   "section": "2.3 研究の手順と資料【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "3. 本タスクで三つの作業を行った。反例返却の再検証（K-TRG-E-003、K-TRG-E-004、K-XE-010）、未検証仮説の検証（H-TRG-E-01、H-TRG-E-05、H-XE-01、H-XE-03、H-XE-05）、不足証拠の補完（新規資料7件、主張21件、数値30件）である。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 444,
+   "section": "6.4 公式発信と行動の一致・不一致【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 2023年の発表は「エネルギーデータを事業創出の資産とする」EaaS を掲げたが、データの規模や活用事例は開示されておらず、未確認である。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 552,
+   "section": "8.1 出発点：初期考察とその後の検証の流れ【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "1. 双日の独立初期考察（W1、凍結版）で立てた候補仮説（H-SOJITZ-E-01〜03）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 594,
+   "section": "9.1 仮説の一覧と現状【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "> 「supports」は、その検証で予測と観測が整合したという判定であり、仮説が法則として確立したことを意味しない。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 872,
+   "section": "14.3 データと資料の限界【上級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- FY2019〜2020 の排出は旧版の値である。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 974,
+   "section": "17.2 よくある誤解【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 誤解：「性能値は運転法人にだけ現れることが証明された」。",
+   "cited_units": [
+    {
+     "unit_id": "E05-0170",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/05_SOJITZ.md:438-438",
+     "hypothesis_states": {
+      "H-SOJITZ-ER-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- 結論2：性能指標が開示に現れるかが法人の役割で分かれる、という見方と整合する観測がある。施設を運転した子会社は性能値で語った（2011年、C-TRG-E-012）。Ellis Air等の請負型の事業会社と本体は、確認した範囲では売上・実績・のれんで語る（2023〜2025年、C-SOJITZ-ER-019）。ただし双日に固有の根拠はこの一つの対比で、時期・業種・法人の違いと交絡している。請負側の観察は少数頁で性能値が見つからなかったという不在の観察である。またMcClureは成果保証型の請負で、計測・検証された省エネ量を掲げる（C-KRV-E-009、V-KRV-E-008）。この区分を取り入れた改訂仮説（H-SOJITZ-ER-02）は独立検証でinconclusive（V-VAL-E-025、検定年度が未到来）で、確立していない。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

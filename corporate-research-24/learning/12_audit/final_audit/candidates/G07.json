@@ -1,0 +1,70 @@
+{
+ "report_id": "G07",
+ "file": "03_general/G07_KANEMATSU.md",
+ "candidates": [
+  {
+   "line": 27,
+   "section": "1.2 章の結論の見取り図【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "いずれの判定も、FY2026通期の開示（2027年5〜6月）で確定させる必要がある〔G07-0145〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0145",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/07_KANEMATSU.md:262-262",
+     "hypothesis_states": {
+      "H-TRS-G-02": "旧版（後継: H-KANEMATSU-GR-01；contradicts 1）",
+      "H-XG-03": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+      "H-KANEMATSU-GR-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "兼松は、1999年に銀行主導の債務免除を伴って総合商社から専門商社へ転じた（C-KANEMATSU-GR-001、C-KANEMATSU-GR-003）。それ以降の利益構造は、少なくともFY2009から、電子・ICT系の事業子会社群に重心を置いてきた（C-TRS-G-003、C-TRS-G-005）。親会社は食料などの商流とグループ管理を担い、利益と人数の重心はずれている（C-TRS-G-015）。社長は利益の重心と同じ電子・IT系から選ばれてきた（C-TRS-G-009）。資本は計画に按分されず、離散的な取得と売却で動く。大型案件は親会社の取締役会が決議し、親会社社長に一任したうえで、子会社が実行する（C-KANEMATSU-GF-001、C-KANEMATSU-GR-009、C-KANEMATSU-GR-010）。このため、2年時点で「計画の未実行」とした判定（H-TRS-G-02、H-XG-03の兼松予測）は、FY2026の事象によって暫定的に不成立となった。改訂版H-KANEMATSU-GR-01は、W6Vの独立検証で予測窓が未到来のため判定保留（inconclusive）とさ"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 63,
+   "section": "2.2 連結・子会社・完全子会社化【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "この章では、「親会社（兼松株式会社・提出会社）」と「事業子会社（兼松エレクトロニクスなど）」を区別することが決定的に重要になる〔G07-0048〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0048",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/07_KANEMATSU.md:93-93",
+     "hypothesis_states": {},
+     "content": "価値連鎖は「親会社＝商流（食料・鉄鋼・航空の取引）とグループ管理」「事業子会社＝ICT・電子の高付加価値サービスと店舗」の二層になっている（C-KANEMATSU-G-023）。利益の重心は子会社にある一方、人数の重心は親会社では食料にある。社長の出身は、人数ではなく利益の重心と一致する（V-TRS-G-004）。2026年のIDAJ取得とGSX売却は、どちらも子会社の兼松エレクトロニクスが法的な実行主体である。ただし、判断は親会社の取締役会が決議し、親会社の社長に一任する形で行われた（C-KANEMATSU-GF-001）。資本の入替えは利益の重心と同じ系統の中で実行され、大型案件の判断権限は親会社に置かれている、と読める。観測できたのは2件の事例であり、グループ全体の権限規程や子会社側の機関決定は確認していない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 122,
+   "section": "3.2 研究上の用語【初級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- **中間検定**：通期の確定前に、中間値で仮説の予測の方向を確かめること〔G07-0115〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0115",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/07_KANEMATSU.md:209-209",
+     "hypothesis_states": {
+      "H-TRS-G-01": "登録済み・現行（mixed 1）"
+     },
+     "content": "5. **V-KANEMATSU-GR-005（H-TRS-G-01、mixed・中間）**：予測1（構成比≥50%）と予測3は成立方向である。予測2（食料の当期利益率<2.0%）は、上期2.54%で不成立の方向にある。反証条件はいずれも未発動で、通期で再判定する。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

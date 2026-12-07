@@ -1,0 +1,363 @@
+{
+ "report_id": "E20",
+ "file": "04_equipment/E20_TAKASAGO.md",
+ "candidates": [
+  {
+   "line": 56,
+   "section": "2.2 資料の範囲と証拠の階層【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 有価証券報告書：FY2011〜FY2025 の15期分の提出会社系列。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 156,
+   "section": "4.2 時期区分（1923〜2025）【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**第Ⅰ期（1923〜1983）暖房工事から空調施工へ**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 162,
+   "section": "4.2 時期区分（1923〜2025）【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**第Ⅱ期（1984〜2019）研究組織・保守・海外の付加**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 168,
+   "section": "4.2 時期区分（1923〜2025）【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**第Ⅲ期（2020〜）実証拠点・産業設備・カーボンニュートラル**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 248,
+   "section": "5.3 FY2026上期（2026年4〜9月）と同業比較【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 売上高181,710百万円（前年同期比△6.6%）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 249,
+   "section": "5.3 FY2026上期（2026年4〜9月）と同業比較【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 経常利益19,728百万円（△24.4%）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 250,
+   "section": "5.3 FY2026上期（2026年4〜9月）と同業比較【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 受注296,259百万円（+35.8%）。うち海外は76,521百万円（+118.5%）、うち保守・メンテナンスは31,178百万円（+110.8%）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 420,
+   "section": "6.2 利益率と産業比率のずれ【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "この観察は、「人的容量が上限を決める」という仮説（H-SANKI-E-01）への反例になる（11.1）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 446,
+   "section": "6.4 技術・排出・人材のつながり【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 自社が実証主体となる技術 | イノベーションセンター、水素、地域の排熱利用 | 同社が設備を運転する立場に立ち、性能データを自ら持つ可能性があるが、企業開示には容量しか出ていない〔E20-0072〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E20-0072",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/20_TAKASAGO.md:210-210",
+     "hypothesis_states": {},
+     "content": "- 後者は、同社が設備を運転する立場に立つ領域であり、性能データを自ら持つ可能性がある。しかし企業開示には容量しか出ていない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 452,
+   "section": "6.4 技術・排出・人材のつながり【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "論文の主題も役割に対応し、本体は空調方式・実証、ピーマックはユニットの開発、TMES はデータセンターの性能検証・LCC・異常検知である〔E20-0130〕。",
+   "cited_units": [
+    {
+     "unit_id": "E20-0130",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/20_TAKASAGO.md:327-330",
+     "hypothesis_states": {},
+     "content": "- 各法人の論文の主題も、その役割に対応している。\n  - 本体：空調方式・実証\n  - ピーマック：ユニットの開発\n  - TMES：データセンターの性能検証・LCC・異常検知"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 492,
+   "section": "7.1 6つの主要知見【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 一方、本体名義の論文（211件）には空調方式の開発・実証が含まれ、性能に関する知見が運転・保守の側だけに現れるわけではない。",
+   "cited_units": [
+    {
+     "unit_id": "E20-0140",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/20_TAKASAGO.md:357-360",
+     "hypothesis_states": {},
+     "content": "5. **運転後の性能検証・LCCの知見は、運転・保守子会社の名義にも現れる**\n   - データセンター熱源改修後の性能検証、LCC削減、機械室の異常検知は、TMESの名義に現れる（C-TAKASAGO-ER-010、C-TAKASAGO-ER-011）。\n   - 一方、本体名義の論文（211件）には空調方式の開発・実証が含まれ、性能に関する知見が運転・保守の側だけに現れるわけではない。件数は本体が圧倒的に多い（C-TAKASAGO-ER-010）。本知見は「運転段階の検証という種類の知見が、保守子会社の名義に偏って現れる」ことに限定する（W7修正、AUD-EQU-TAKASAGO-03）。書誌は所属一致で数え本文は読んでいないため、各論文の性能値・役割分担は未確認である。\n   - 企業開示には、設備容量や社内試算しか出ていない（C-TAKASAGO-E-009、C-TAKASAGO-E-013）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 511,
+   "section": "7.2 構造の簡潔な捉え方【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 同社が運転者・所有者の立場に立つ領域（イノベーションセンター、水素の実証、地域熱、タイの EMS）は、この変換構造から外れうる唯一の経路である。",
+   "cited_units": [
+    {
+     "unit_id": "E20-0146",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/20_TAKASAGO.md:372-372",
+     "hypothesis_states": {},
+     "content": "- 同社が運転者・所有者の立場に立つ領域（イノベーションセンター、水素の実証、地域熱、タイのEMS）は、この変換構造から外れうる唯一の経路である。ただし現時点では規模が開示されていない。"
+    },
+    {
+     "unit_id": "E20-0146",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/20_TAKASAGO.md:372-372",
+     "hypothesis_states": {},
+     "content": "- 同社が運転者・所有者の立場に立つ領域（イノベーションセンター、水素の実証、地域熱、タイのEMS）は、この変換構造から外れうる唯一の経路である。ただし現時点では規模が開示されていない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 576,
+   "section": "9.1 仮説の系譜と現状（全版）【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "原本の表3を、版と現状が分かるように整理する。「現状」は、本文の判定と、本文執筆後の後継版確認（12.3）を区別して書く。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 608,
+   "section": "9.2 現行の改訂仮説 H-TAKASAGO-ER-01（v3）【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "1. FY2026通期の利益率は20%以上を保つ。ただし、変化幅は三機を2pt以上下回る。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 609,
+   "section": "9.2 現行の改訂仮説 H-TAKASAGO-ER-01（v3）【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "2. FY2026の産業比率は、53.7%から5pt以上低下する。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 644,
+   "section": "10.1 起点再検証と反証窓の再計算【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "たとえば「産業比率が採算を牽引する」なら、比率が下がった期に利益率も下がるはずである。そこで、比率が下がった期を探し、その期の利益率の動きを見る。これが K-HVC-E-001 の再検証である（11.1）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 804,
+   "section": "13.1 現象と問題【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**現象**：産業設備比率は長期で上がり、利益率も上がった。しかし利益率の大きな上昇は同業と同時に起き、直近半期には高砂だけが同業から外れた（7.1）。保守比率は13期横ばいで、運用期への転換は売上構成に現れない（5.8）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 853,
+   "section": "13.3 関係と導出【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "1. B が完工の約1年分以上あるので、需要の変化は売上構成に遅れて現れうる。だから「受注減の後に売上構成が変わる」こと自体はモデルと整合する。ただし遅れの長さは未検定である（13.4）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 919,
+   "section": "14.1 データと資料の限界【上級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 1923〜1983年の技術史は一次資料が薄い。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 982,
+   "section": "16.1 条件付き将来像【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "| E WLC の算定主体になる | 2028年3月末までに、高砂が顧客の施工物件の段階別 LCA/WLC 結果を算定条件とともに公表、または統合報告書で建物 WLC を定常KPIとして開示 | H-SHINRYO-ER-02 は棄却される | 〔E20-0203〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E20-0203",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/20_TAKASAGO.md:518-522",
+     "hypothesis_states": {
+      "H-HVC-E-03": "旧版（後継: H-SHINRYO-ER-02；contradicts 2・inconclusive 2）",
+      "H-SHINRYO-ER-02": "登録済み・現行（inconclusive 2）"
+     },
+     "content": "- **シナリオE：WLCの算定主体になる**\n  - 前提の改訂：旧版H-HVC-E-03は新菱の公表で既に反証され（V-SHINRYO-ER-004、V-ALL-E-004）、H-SHINRYO-ER-02に改訂された（registered・未確立、V-VAL-E-055：inconclusive）。このシナリオは後継版の反証条件で読む。\n  - 引き金：2028年3月末までに、高砂が顧客の施工物件（自社・グループ保有でない建物）の段階別LCA/WLC結果を算定条件とともに公表する。または、統合報告書で建物WLCを定常KPIとして開示する。\n  - 帰結：H-SHINRYO-ER-02は棄却される（3社のいずれかで成立すれば足りる）。そのときは、体化炭素がScope3カテゴリ1と結びつき、資材調達（鋼材）の判断が変わる可能性がある（考察。C-TAKASAGO-E-032）。\n  - 引き金に当たらない場合：高砂が自社保有の研究・実証施設のWLCを表彰・認証の審査資料や自社ニュースで公表するだけなら、後継版の予測と整合し、棄却にはならない。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-SHINRYO-ER-02",
+     "current_state": "登録済み・現行（inconclusive 2）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 989,
+   "section": "16.1 条件付き将来像【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "引き金が満たされれば H-SHINRYO-ER-02 は棄却され（3社のいずれかで成立すれば足りる）、そのときは体化炭素が Scope3 カテゴリ1と結びつき、資材調達（鋼材）の判断が変わる可能性がある（考察）〔E20-0203〕。",
+   "cited_units": [
+    {
+     "unit_id": "E20-0203",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/20_TAKASAGO.md:518-522",
+     "hypothesis_states": {
+      "H-HVC-E-03": "旧版（後継: H-SHINRYO-ER-02；contradicts 2・inconclusive 2）",
+      "H-SHINRYO-ER-02": "登録済み・現行（inconclusive 2）"
+     },
+     "content": "- **シナリオE：WLCの算定主体になる**\n  - 前提の改訂：旧版H-HVC-E-03は新菱の公表で既に反証され（V-SHINRYO-ER-004、V-ALL-E-004）、H-SHINRYO-ER-02に改訂された（registered・未確立、V-VAL-E-055：inconclusive）。このシナリオは後継版の反証条件で読む。\n  - 引き金：2028年3月末までに、高砂が顧客の施工物件（自社・グループ保有でない建物）の段階別LCA/WLC結果を算定条件とともに公表する。または、統合報告書で建物WLCを定常KPIとして開示する。\n  - 帰結：H-SHINRYO-ER-02は棄却される（3社のいずれかで成立すれば足りる）。そのときは、体化炭素がScope3カテゴリ1と結びつき、資材調達（鋼材）の判断が変わる可能性がある（考察。C-TAKASAGO-E-032）。\n  - 引き金に当たらない場合：高砂が自社保有の研究・実証施設のWLCを表彰・認証の審査資料や自社ニュースで公表するだけなら、後継版の予測と整合し、棄却にはならない。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-SHINRYO-ER-02",
+     "current_state": "登録済み・現行（inconclusive 2）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 989,
+   "section": "16.1 条件付き将来像【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "高砂が自社保有の研究・実証施設の WLC を表彰・認証の審査資料や自社ニュースで公表するだけなら、後継版の予測と整合し、棄却にはならない〔E20-0203〕。",
+   "cited_units": [
+    {
+     "unit_id": "E20-0203",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/20_TAKASAGO.md:518-522",
+     "hypothesis_states": {
+      "H-HVC-E-03": "旧版（後継: H-SHINRYO-ER-02；contradicts 2・inconclusive 2）",
+      "H-SHINRYO-ER-02": "登録済み・現行（inconclusive 2）"
+     },
+     "content": "- **シナリオE：WLCの算定主体になる**\n  - 前提の改訂：旧版H-HVC-E-03は新菱の公表で既に反証され（V-SHINRYO-ER-004、V-ALL-E-004）、H-SHINRYO-ER-02に改訂された（registered・未確立、V-VAL-E-055：inconclusive）。このシナリオは後継版の反証条件で読む。\n  - 引き金：2028年3月末までに、高砂が顧客の施工物件（自社・グループ保有でない建物）の段階別LCA/WLC結果を算定条件とともに公表する。または、統合報告書で建物WLCを定常KPIとして開示する。\n  - 帰結：H-SHINRYO-ER-02は棄却される（3社のいずれかで成立すれば足りる）。そのときは、体化炭素がScope3カテゴリ1と結びつき、資材調達（鋼材）の判断が変わる可能性がある（考察。C-TAKASAGO-E-032）。\n  - 引き金に当たらない場合：高砂が自社保有の研究・実証施設のWLCを表彰・認証の審査資料や自社ニュースで公表するだけなら、後継版の予測と整合し、棄却にはならない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 1008,
+   "section": "16.3 監査と修正の経緯から学ぶこと【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 指摘は、Scope3 原単位の100倍の単位誤り（major）、総合層の登録資料の扱い、受注減→売上構成の因果の断定・利益率の定義の混在・知見5の一般化、日本ピーマックの1972年に証拠 ID がないこと、の4件で、W7FIX で対応された〔E20-0216〕。",
+   "cited_units": [
+    {
+     "unit_id": "E20-0216",
+     "kind": "出典",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/20_TAKASAGO.md:570-574",
+     "hypothesis_states": {},
+     "content": "- **独立監査**：W7で別担当（AUDIT-equipment-B5-W7）が実施し、needs_fix（critical 0／major 1／minor 3）と判定した。本文の主要数値は原本と一致し、架空の数値・出典は見つからなかった。指摘は次の4件で、本修正版（TAKASAGO-equipment-W7FIX）で対応した（詳細は修正記録 audit/findings/equipment_TAKASAGO_fixlog.md）。\n  - AUD-EQU-TAKASAGO-01（major）：Scope3原単位の100倍の単位誤り →「WLC・LCA・LCC」の節で訂正（C-TAKASAGO-EF-001）。正本 C-HVC-E-015 の文言の訂正は統括に提案する。\n  - AUD-EQU-TAKASAGO-02（minor）：総合層の登録資料 S-HVC-G-014 の扱い →「企業境界と研究方法」の節で、登録元と独立再読（R-TAKASAGO-ER-007）を明記。\n  - AUD-EQU-TAKASAGO-03（minor）：受注減→売上構成の因果の断定、利益率の定義の混在"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 1013,
+   "section": "16.3 監査と修正の経緯から学ぶこと【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "> 「因果の断定」「定義の混在」「一部の知見の一般化」は、監査で弱められた典型的な書き方である〔E20-0216〕。",
+   "cited_units": [
+    {
+     "unit_id": "E20-0216",
+     "kind": "出典",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/20_TAKASAGO.md:570-574",
+     "hypothesis_states": {},
+     "content": "- **独立監査**：W7で別担当（AUDIT-equipment-B5-W7）が実施し、needs_fix（critical 0／major 1／minor 3）と判定した。本文の主要数値は原本と一致し、架空の数値・出典は見つからなかった。指摘は次の4件で、本修正版（TAKASAGO-equipment-W7FIX）で対応した（詳細は修正記録 audit/findings/equipment_TAKASAGO_fixlog.md）。\n  - AUD-EQU-TAKASAGO-01（major）：Scope3原単位の100倍の単位誤り →「WLC・LCA・LCC」の節で訂正（C-TAKASAGO-EF-001）。正本 C-HVC-E-015 の文言の訂正は統括に提案する。\n  - AUD-EQU-TAKASAGO-02（minor）：総合層の登録資料 S-HVC-G-014 の扱い →「企業境界と研究方法」の節で、登録元と独立再読（R-TAKASAGO-ER-007）を明記。\n  - AUD-EQU-TAKASAGO-03（minor）：受注減→売上構成の因果の断定、利益率の定義の混在"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

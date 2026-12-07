@@ -1,0 +1,134 @@
+{
+ "report_id": "E06",
+ "file": "04_equipment/E06_MARUBENI.md",
+ "candidates": [
+  {
+   "line": 67,
+   "section": "2.2 温室効果ガス会計の基礎【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- **Scope3**：サプライチェーン（購入品、販売した製品の使用、投資など）のその他の間接排出。15のカテゴリに分かれる。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 94,
+   "section": "2.4 研究の手順と資料【初級】",
+   "rules": [
+    "R6"
+   ],
+   "sentence": "ただし FY2025 の有価証券報告書は、総合層が共有台帳に登録した資料記録（S-MARUBENI-G-001）の原典を、設備層が自ら取得して読んだ〔E06-0002〕。",
+   "cited_units": [
+    {
+     "unit_id": "E06-0002",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/06_MARUBENI.md:4-4",
+     "hypothesis_states": {},
+     "content": "本報告は、丸紅グループを空調・換気・熱・エネルギー・ホールライフカーボン（WLC）の視点から研究する設備層の個別報告である。総合層の資料と報告は参照していない。ただしFY2025の有価証券報告書は、共有の資料台帳に総合層が登録した資料記録（S-MARUBENI-G-001）の原典を本層が自ら取得して読んだ（査読記録 R-MARUBENI-EF3-001）。総合層の主張・報告は参照していない。各段落の冒頭に【観測事実】【考察】【仮説】【検証結果】【限界】【結論】の区分を付けた。数値と重要な主張には証拠ID（S-資料、C-主張、M-数値、H-仮説、V-検証、X-転用、K-反例、RUN-計算）を付記した。頁・節は各IDの記録から引ける。年度は丸紅の決算期に合わせ、FY2025は2026年3月期を指す。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 486,
+   "section": "6.2 長期の一貫性と例外としての本社【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "【限界】J-STAGE の所属検索（affil=丸紅）には、1977〜1993年の空気調和・衛生工学会の記録や、2004〜2005年のスターリングエンジンによる分散型電源の実証が含まれていた。",
+   "cited_units": [
+    {
+     "unit_id": "E06-0040",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/06_MARUBENI.md:72-72",
+     "hypothesis_states": {},
+     "content": "【限界】J-STAGEの所属検索（affil=丸紅）には、1977〜1993年の空気調和・衛生工学会の記録や、2004〜2005年のスターリングエンジンによる分散型電源の実証が含まれていた。ただし所属は部分一致で、著者ごとの照合をしていないため未確認である（C-MARUBENI-ER-010、S-MARUBENI-ER-004）。過去に本体が設備研究を発表していたかどうかは確定できない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 664,
+   "section": "9.4 H-MARUBENI-E-03 → H-TRG-E-02 → H-MARUBENI-ER-001：Scope1+2 の説明【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "1. 燃料活動量（炭素強度58〜61kg/GJ でほぼ一定）",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 808,
+   "section": "12.1 丸紅に戻された反例4件【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- **K-XE-010**：H-TRG-E-10 の検証で mixed をもたらし、調達属性の項と活動量の項、本社閾値の基準依存を明らかにした〔E06-0180〕。",
+   "cited_units": [
+    {
+     "unit_id": "E06-0180",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/06_MARUBENI.md:317-317",
+     "hypothesis_states": {
+      "H-TRG-E-10": "旧版（後継: H-MARUBENI-ER-002・H-TOYOTA_TSUSHO-ER-02・H-SUMITOMO_CORP-ER-003・H-ITOCHU-ER-001・H-SOJITZ-ER-01・H-VAL-E-004；contradicts 1・mixed 5）"
+     },
+     "content": "仮説: H-TRG-E-10 / 版・状態: v1 登録 / 本タスクの検証: V-MARUBENI-ER-006（K-XE-010） / 判定: mixed / 要点: 調達属性の項と活動量の項が必要。本社0.2%未満は基準依存"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TRG-E-10",
+     "current_state": "旧版（後継: H-MARUBENI-ER-002・H-TOYOTA_TSUSHO-ER-02・H-SUMITOMO_CORP-ER-003・H-ITOCHU-ER-001・H-SOJITZ-ER-01・H-VAL-E-004；contradicts 1・mixed 5）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-ITOCHU-ER-001;H-MARUBENI-ER-002;H-SOJITZ-ER-01;H-SUMITOMO_CORP-ER-003;H-TOYOTA_TSUSHO-ER-02;H-VAL-E-004",
+     "superseded_by": "H-MARUBENI-ER-002;H-TOYOTA_TSUSHO-ER-02;H-SUMITOMO_CORP-ER-003;H-ITOCHU-ER-001;H-SOJITZ-ER-01;H-VAL-E-004"
+    }
+   ]
+  },
+  {
+   "line": 1109,
+   "section": "17.2 よくある誤解【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- **誤解：本社の22.6%減は省エネ運用の成果である。**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 1115,
+   "section": "17.2 よくある誤解【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- **誤解：H-MARUBENI-ER-001・002 は検証済みの法則である。",
+   "cited_units": [],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-MARUBENI-ER-001",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1115,
+   "section": "17.2 よくある誤解【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- **誤解：H-MARUBENI-ER-001・002 は検証済みの法則である。**",
+   "cited_units": [],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

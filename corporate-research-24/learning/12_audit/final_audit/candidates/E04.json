@@ -1,0 +1,87 @@
+{
+ "report_id": "E04",
+ "file": "04_equipment/E04_JPOWER.md",
+ "candidates": [
+  {
+   "line": 81,
+   "section": "2.3 資料と研究方法【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "1. J-STAGE 索引の領域別・子会社別件数の照会と、空調ヒット15件の書誌。本文は読んでいないので「索引観測」と表記する。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 82,
+   "section": "2.3 資料と研究方法【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "2. 有報第67〜71期（FY2018〜FY2022）の設備投資節。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 306,
+   "section": "5.5 FY2025 の設備投資と設備保有【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**設備保有（2025年3月末、提出会社）**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 611,
+   "section": "9.3 知識所在の仮説の系譜【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 予測①：2026〜2028年の空調比率は5%未満で、ガス化・ダムのヒットは空調の3倍以上。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 614,
+   "section": "9.3 知識所在の仮説の系譜【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 反証条件：建物・需要側の技術判断を担わないまま、空調比率が10%を超えること。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 982,
+   "section": "16.1 条件付き将来像【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "それでも改良工事費は維持される、というのが改訂版 H-JPOWER-EF-001 の予測であり、FY2026〜FY2028 の3年平均で改良工事費が圧縮されればこの仮説は棄却される〔E04-0185〕。",
+   "cited_units": [
+    {
+     "unit_id": "E04-0185",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/04_JPOWER.md:362-366",
+     "hypothesis_states": {
+      "H-JPOWER-EF-001": "登録済み・現行（検証記録なし）"
+     },
+     "content": "2. **移行投資の顕在化**\n   - 引き金：GENESIS松島（ガス化設備付加、C-JPOWER-E-037）、CCS・アンモニアの投資決定。\n   - 筋書き：新設・移行フロー I_n が増えて設備投資総額が上がる。それでも改良工事費は維持される、というのが改訂版 H-JPOWER-EF-001 の予測であり、FY2026〜FY2028の3年平均で改良工事費が圧縮されればこの仮説は棄却される。\n   - 区別：FY2025の総額188,576百万円（M-PWR-E-009）への増加（+56,101百万円）の95%は海外（+37,983）と送変電（+15,557）によるもので、国内発電は+2,789にとどまる（C-JPOWER-EF-002、C-JPOWER-EF-003）。したがってFY2025の総額増は、このシナリオの引き金（移行投資の顕在化）の観測とはみなさない。移行投資の顕在化は、発電事業の設備投資と、GENESIS松島等の投資決定・工事費の開示で観測する。\n   - 観測指標：発電事業の設備投資額、既存設備改良工事費、移行案件の工事費支出計画、資本財排出（金額按分のため"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-JPOWER-EF-001",
+     "current_state": "登録済み・現行（検証記録なし）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  }
+ ],
+ "assumed_value_issues": []
+}

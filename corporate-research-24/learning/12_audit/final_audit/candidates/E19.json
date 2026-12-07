@@ -1,0 +1,277 @@
+{
+ "report_id": "E19",
+ "file": "04_equipment/E19_TAKENAKA.md",
+ "candidates": [
+  {
+   "line": 41,
+   "section": "1.2 原本の論理の道筋【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "原本の「知見と考察」は観測を組み合わせた考察で、断定ではなく、各項の根拠と限界を併記したものである〔E19-0107〕。",
+   "cited_units": [
+    {
+     "unit_id": "E19-0107",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/19_TAKENAKA.md:271-271",
+     "hypothesis_states": {},
+     "content": "以下は、観測事実を組み合わせた考察である。断定ではなく、各項の根拠と限界を併記する。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 92,
+   "section": "2.4 研究の手順と記録の版【初級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "4. 本タスク（W5）で、反例を発見元として再検証し（V-TAKENAKA-ER-001〜003）、未検証の登録仮説を検証し（V-TAKENAKA-ER-004〜007）、判定に決定的な3点に限って補充収集をし、再現可能な計算（RUN-TAKENAKA-ER-01）を残した〔E19-0010〕。",
+   "cited_units": [
+    {
+     "unit_id": "E19-0010",
+     "kind": "方法",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/19_TAKENAKA.md:21-25",
+     "hypothesis_states": {},
+     "content": "4. **本タスクの作業**：次の4つを行った。\n   - 反例を発見元として再検証した（V-TAKENAKA-ER-001〜003）。\n   - 未検証の登録仮説を検証した（V-TAKENAKA-ER-004〜007）。\n   - 判定に決定的な3点に限り、補充収集をした（S-TAKENAKA-ER-001〜003、R-TAKENAKA-ER-001〜003）。\n   - 再現可能な計算を残した（RUN-TAKENAKA-ER-01）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 524,
+   "section": "6.6 外気負荷と室内空気質の関係【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "証拠は、研究所の実証、実用ビルの実測、特許の3系統が整合する〔E19-0047〕。",
+   "cited_units": [
+    {
+     "unit_id": "E19-0047",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/19_TAKENAKA.md:123-123",
+     "hypothesis_states": {},
+     "content": "- **技術の中心**：当社の空調技術の中心は「負荷を減らし（外皮・日射・外気処理）、放射とパーソナル制御で快適域を保ち、機器容量を下げる」という組合せにある。証拠は、研究所の実証（C-TAKENAKA-E2-018）、実用ビルの実測（C-TAKENAKA-E2-020、C-TAKENAKA-E2-021）、特許（C-TAKENAKA-E2-025）の3系統が整合する。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 532,
+   "section": "7. 研究で得られた知見",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "原本の「知見と考察」は、観測事実を組み合わせた考察で、断定ではなく各項の根拠と限界を併記したものである〔E19-0107〕。",
+   "cited_units": [
+    {
+     "unit_id": "E19-0107",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/19_TAKENAKA.md:271-271",
+     "hypothesis_states": {},
+     "content": "以下は、観測事実を組み合わせた考察である。断定ではなく、各項の根拠と限界を併記する。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 698,
+   "section": "9.3 現行仮説 H-TAKENAKA-ER-02（v3、registered、inconclusive）【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "「研究開発費は常に維持される」という一般則ではない。",
+   "cited_units": [
+    {
+     "unit_id": "E19-0183",
+     "kind": "検証",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/19_TAKENAKA.md:460-460",
+     "hypothesis_states": {
+      "H-TAKENAKA-ER-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "4. **研究開発費**：研究開発費の動きは、所有構造による緩衝ではなく、比率の範囲（観測値0.48〜0.76%）の中での慣性と遅れた調整という読みと整合する。ただし根拠は危機期（2008〜2013年）1回のエピソードで、この読み（H-TAKENAKA-ER-02）の独立検証はinconclusive（V-VAL-E-037）である。緩衝仮説は棄却を維持した（V-TAKENAKA-ER-002）。FY2025は売上+0.9%に対し研究開発費+8.0%（C-TAKENAKA-EF-002）で、減収年の挙動はまだ観測されていない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 771,
+   "section": "11.1 反例の発見元としての再検証（V-TAKENAKA-ER-001〜003）【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "棄却を維持したうえで、規則性を H-TAKENAKA-ER-02 として再定式化した。",
+   "cited_units": [
+    {
+     "unit_id": "E19-0117",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/19_TAKENAKA.md:304-304",
+     "hypothesis_states": {
+      "H-TAKENAKA-E-03": "旧版（後継: H-GCN-E-06；contradicts 2）",
+      "H-GCN-E-06": "棄却（検証記録なし）"
+     },
+     "content": "ID: H-TAKENAKA-E-03 / 版: 1 / 状態: 棄却（→H-GCN-E-06） / 要旨: 非上場・持株会社の集中が研究開発投資を緩衝する / 検証（判定）: V-GCN-E-017（contradicts）、V-TAKENAKA-ER-002（contradicts）"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TAKENAKA-ER-02",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 835,
+   "section": "12.1 竹中工務店に関わる反例【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "棄却を維持し、規則性を H-TAKENAKA-ER-02 へ〔E19-0132, E19-0140〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E19-0132",
+     "kind": "検証",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/19_TAKENAKA.md:322-322",
+     "hypothesis_states": {
+      "H-TAKENAKA-E-03": "旧版（後継: H-GCN-E-06；contradicts 2）",
+      "H-TAKENAKA-ER-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **V-TAKENAKA-ER-002（K-GCN-E-004 → H-TAKENAKA-E-03）**：2019〜2024年は反例どおりである。反例作成時に未使用だった危機期（2008〜2013年）では、売上が約25%減る間、研究開発費はほぼ維持され（72→71億円余）、2〜3年遅れて減額された（C-TAKENAKA-ER-011）。これは所有構造による継続投資の保証を示すものではない。棄却を維持したうえで、規則性をH-TAKENAKA-ER-02として再定式化した。"
+    },
+    {
+     "unit_id": "E19-0140",
+     "kind": "検証",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/19_TAKENAKA.md:342-342",
+     "hypothesis_states": {
+      "H-XE-03": "旧版（後継: H-ALL-E-03；contradicts 4・inconclusive 7・mixed 13・supports 7）"
+     },
+     "content": "- **当社に関わる反例**：K-GCN-E-002、K-GCN-E-004、K-GCN-E-012（いずれも本タスクで再検証済み）と、K-GCN-E-008（当社の研究開発費の横ばいが、清水建設の仮説に対する反例）。W5ではK-TAKENAKA-ER-001（H-XE-03に施工活動量の項が欠けている）を新たに登録した。W7修正では、その「施工活動量」を現場燃料投入（施工量×燃料原単位）と明記し、施工量（延べ床面積）との関係が弱いという不利な証拠を併記した（C-TAKENAKA-EF-007、V-ALL-E-002）。台帳の記述の注記は統括に依頼した。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TAKENAKA-ER-02",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 859,
+   "section": "12.2 改訂の流れ（旧版から現行版へ）【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "- 棄却後に残った規則性を H-TAKENAKA-ER-02（v3）「比率の帯の中での慣性と遅れた規模調整」として再定式化した〔E19-0132, E19-0119〕。",
+   "cited_units": [
+    {
+     "unit_id": "E19-0132",
+     "kind": "検証",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/19_TAKENAKA.md:322-322",
+     "hypothesis_states": {
+      "H-TAKENAKA-E-03": "旧版（後継: H-GCN-E-06；contradicts 2）",
+      "H-TAKENAKA-ER-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **V-TAKENAKA-ER-002（K-GCN-E-004 → H-TAKENAKA-E-03）**：2019〜2024年は反例どおりである。反例作成時に未使用だった危機期（2008〜2013年）では、売上が約25%減る間、研究開発費はほぼ維持され（72→71億円余）、2〜3年遅れて減額された（C-TAKENAKA-ER-011）。これは所有構造による継続投資の保証を示すものではない。棄却を維持したうえで、規則性をH-TAKENAKA-ER-02として再定式化した。"
+    },
+    {
+     "unit_id": "E19-0119",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/19_TAKENAKA.md:306-306",
+     "hypothesis_states": {
+      "H-TAKENAKA-ER-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "ID: H-TAKENAKA-ER-02 / 版: 3 / 状態: registered（W5作成） / 要旨: 研究開発費は比率の帯の中で、慣性と遅れた規模調整に従う / 検証（判定）: V-VAL-E-037（inconclusive。2026年12月期有報で予測2を判定、窓2027-04-30）"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TAKENAKA-ER-02",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1049,
+   "section": "14.2 結論が成り立つ条件【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "不在の証明ではなく、中期経営計画の「新規」「建物管理」で事業化が開示されれば改版の対象〔E19-0075, E19-0177〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E19-0075",
+     "kind": "事実",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/19_TAKENAKA.md:204-207",
+     "hypothesis_states": {},
+     "content": "- **エネルギー供給**：\n  - 小規模な再エネ発電がある：奥飛騨地熱50kW、内子龍王バイオマス（電気330kW・熱520kW）、竹中土木の太陽光（C-TAKENAKA-E-033）。\n  - 熱供給事業者への少額出資は、2010年時点の記録がある（C-TAKENAKA-E2-009、C-TAKENAKA-E2-010）。\n  - 第三者の建物の熱源を所有して運転するサービスは、取得資料に見当たらない（V-GCN-E-018、V-TAKENAKA-ER-003）。"
+    },
+    {
+     "unit_id": "E19-0177",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/19_TAKENAKA.md:444-446",
+     "hypothesis_states": {
+      "H-TAKENAKA-ER-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **S3 所有型サービスへの進出**\n  - 引き金：中期経営計画2030の「新規」や「建物管理」の中核事業戦略（C-TAKENAKA-E-047）の中で、熱源の所有・運転、エネルギーサービス、保有ビルのZEB改修の事業化が開示される。\n  - 帰結：副経路が拡大し、H-TAKENAKA-ER-01は改版の対象になる。運用便益を当社が直接受け取る経路が生まれ、設備の運用・保守を担う子会社（アサヒファシリティズ）の役割が大きくなる。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 1140,
+   "section": "16.2 新しい観測をどう読むか（モデルの応用）【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "5. **仮説の反証条件に照らす**：研究開発費なら H-TAKENAKA-ER-02 の反証条件（減収年に売上以上の率で削減されれば棄却）に当てはめる〔E19-0176〕。",
+   "cited_units": [
+    {
+     "unit_id": "E19-0176",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/19_TAKENAKA.md:441-443",
+     "hypothesis_states": {
+      "H-TAKENAKA-ER-02": "登録済み・現行（inconclusive 1）",
+      "H-TAKENAKA-ER-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **S2 2026年12月期の減収（会社見通し）**\n  - 引き金：会社見通しどおりの減収（C-TAKENAKA-E-037）。\n  - 帰結：H-TAKENAKA-ER-02が正しければ、同年の研究開発費は売上ほど減らず、比率が上がる。逆に同年に売上以上の率で削減されれば、同仮説は棄却される。ZEB・CASBEE件数は量に従って変動し、比率指標は維持される（H-TAKENAKA-ER-01の予測2）。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TAKENAKA-ER-02",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  }
+ ],
+ "assumed_value_issues": []
+}

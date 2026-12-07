@@ -1,0 +1,97 @@
+{
+ "report_id": "G15",
+ "file": "03_general/G15_SHIMIZU.md",
+ "candidates": [
+  {
+   "line": 125,
+   "section": "4.1 企業境界と沿革【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "原本は1804年から2026年までを6つの期に分けている。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 323,
+   "section": "5.6 FY2025以後とFY2026上期【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "FY2025以後（2026-04〜2026-12）の事象：",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 556,
+   "section": "9.1 仮説の一覧と現状【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "版の表記が原本の表に無い仮説（H-SHIMIZU-G-01〜04、H-XG-01〜05）について、分解済み原本の付録（台帳上の現状）はいずれもv1としている。旧版・後継の区別は、分解済み原本の各単位の注意書き（「…は旧版」「…は検証不能」）にもとづく。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 580,
+   "section": "9.3 現行仮説 H-SHIMIZU-GR-02（v2・登録済み・mixed／inconclusive）【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "$$還元 ≈ max(20円, 0.4×EPS)×株数 ＋ B（裁量）$$",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 714,
+   "section": "12.3 還元仮説の改訂【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "売却との連動は弱く、「売却を資金源とする自己株式取得」の断定は、未検証仮説としての記述に改められた〔G15-0139, G15-0216〕。",
+   "cited_units": [
+    {
+     "unit_id": "G15-0139",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/15_SHIMIZU.md:345-345",
+     "hypothesis_states": {
+      "H-SHIMIZU-GR-02": "登録済み・現行（inconclusive 1・mixed 1）"
+     },
+     "content": "仮説: H-SHIMIZU-GR-02 v2 / 作成: W5 / 要旨: 配当は方針、自己株式取得は売却連動 / 検証（ID・判定）: V-VAL-G-046 inconclusive（予測窓未到来、判定2029-06）／**V-SHIMIZU-GF-001 mixed**（W7FIX、FY2022〜FY2026上期、標本外ではない） / 現状: registered。売却との連動は弱い。改訂は次の検証者に委ねる"
+    },
+    {
+     "unit_id": "G15-0216",
+     "kind": "出典",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/general/15_SHIMIZU.md:536-542",
+     "hypothesis_states": {},
+     "content": "- 本版（SHIMIZU-general-W7FIX）は、全7件に対応した。対応の詳細は修正記録（audit/findings/general_SHIMIZU_fixlog.md）にある。主な修正は次のとおり。\n  - 「売却を資金源とする自己株式取得」の断定を、未検証仮説としての記述に改めた。\n  - FY2024・FY2025のCFと引当金の推移を追加した。\n  - 縮減目標の設定日と繰延べを反映した。\n  - 位置sと清水固有の深さを分離した。\n  - 知見5の見出しと、処分を受けた社名を修正した。\n  - FY2026上期の決算短信を追加した。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 967,
+   "section": "17.3 間違えやすい点【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- 「売却で自己株式取得を賄う」は確立した機構ではなく、mixed の仮説である〔G15-0130〕。",
+   "cited_units": [
+    {
+     "unit_id": "G15-0130",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/15_SHIMIZU.md:322-325",
+     "hypothesis_states": {
+      "H-SHIMIZU-GR-02": "登録済み・現行（inconclusive 1・mixed 1）"
+     },
+     "content": "4. **配当は方針で決まる。自己株式取得が売却収入に連動するかは未確定である（未検証仮説H-SHIMIZU-GR-02）。**\n   - （事実）配当は下限20円・配当性向40%目安の方針と整合する（C-SHIMIZU-GR-008、C-SHIMIZU-G-011）。売却収入と自己株式取得は、FY2022 273／0、FY2023 621／255、FY2024 599／345、FY2025 1,095／100億円、FY2026上期 258／137億円である（C-SHIMIZU-GR-005、C-SHIMIZU-GF-001、C-SHIMIZU-GF-007）。\n   - （検証）売却収入が自己株式取得を上回る関係は4通期とも成立した。しかし、売却収入の大きさと取得の大きさの連動は弱い（V-SHIMIZU-GF-001 mixed）。W5の検証V-SHIMIZU-GR-003（mixed）は、n=2の同年共起に基づいていた。\n   - （考察）資金には代替性があり、CF科目は政策保有株式以外の有価証券を含む。「売却で賄う自己株式取得」は清水固有の機構として確立していない。仮説の一候補に"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

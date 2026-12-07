@@ -1,0 +1,138 @@
+{
+ "report_id": "E18",
+ "file": "04_equipment/E18_OBAYASHI.md",
+ "candidates": [
+  {
+   "line": 97,
+   "section": "2.5 期の表記と時間の区別【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 排出の系列は「2021〜2025年度」のように年度で示される。FY表記と年度表記は、原本の書き方のまま写す。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 227,
+   "section": "4.4 価値の所在と接続の分類【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 都市熱環境（舗装・エリアエネルギー） | 潜在（実証・ツール段階） | 〔E18-0106〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E18-0106",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/18_OBAYASHI.md:170-170",
+     "hypothesis_states": {},
+     "content": "接続先: 都市熱環境（舗装・エリアエネルギー） / 区分: 潜在（実証・ツール段階） / 根拠: C-OBAYASHI-E-027、C-OBAYASHI-E-029"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 435,
+   "section": "6.7 価値の変換経路と組織のつながり【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "鹿島のように熱源設備を自ら所有して15年定額で運転するエネルギーサービス（K-GCN-E-011）に相当する事業は見つからず、この点で当社は「建設時に価値を確定する」型に属する〔E18-0107〕。",
+   "cited_units": [
+    {
+     "unit_id": "E18-0107",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/18_OBAYASHI.md:172-172",
+     "hypothesis_states": {},
+     "content": "- 設備の技術的価値が企業価値に変換される主経路は、受注時の仕様提案（ZEB・環境性能）による受注・採算である。運用段階の収益（熱供給・ESCO・所有型エネルギーサービス）は確認できない。鹿島のように熱源設備を自ら所有して15年定額で運転するエネルギーサービス（K-GCN-E-011）に相当する事業は、当社では見つからなかった。この点で、当社は「建設時に価値を確定する」型に属する。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 583,
+   "section": "10.2 未使用表の追加収集と単体分解【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "決定的な欠測を補うため、限定的な収集を行った。",
+   "cited_units": [
+    {
+     "unit_id": "E18-0010",
+     "kind": "方法",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/18_OBAYASHI.md:18-18",
+     "hypothesis_states": {},
+     "content": "4. W5の作業。①反例を発見元へ戻して再検証した（V-OBAYASHI-ER-001〜003）。②未検証の登録仮説を検証した（V-OBAYASHI-ER-004〜008）。③決定的な欠測を補う限定的な収集を行った。対象は当社ESGデータブックの未使用表（単体Scope別表・建設現場表・エネルギー表、R-OBAYASHI-ER-004）、脱炭素ページ（R-OBAYASHI-ER-005）、GXスチール発表の再読（R-OBAYASHI-ER-006）、オーク設備工業の会社概要・沿革・実績一覧（S-OBAYASHI-ER-001〜003）である。"
+    },
+    {
+     "unit_id": "E18-0079",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/18_OBAYASHI.md:131-131",
+     "hypothesis_states": {},
+     "content": "- 本タスクで新たに読んだ単体Scope別表では、単体カテゴリ11は1,212.3・855.1・1,758.8・2,924.6・2,866.1千tで（M-OBAYASHI-ER-001〜005）、連結カテゴリ11の86.7〜90.1%を占める（C-OBAYASHI-ER-001）。2021→2025年度の連結の増加1,961.7千tのうち84%（1,653.8千t）は単体で生じた（C-OBAYASHI-ER-002）。"
+    },
+    {
+     "unit_id": "E18-0209",
+     "kind": "出典",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/18_OBAYASHI.md:351-351",
+     "hypothesis_states": {},
+     "content": "- 再現計算：RUN-GCN-E-01（カテゴリ11の構造）、RUN-GCN-E-03（研究所報題名の計数）。本タスクの単体分解は、C-OBAYASHI-ER-002・C-OBAYASHI-ER-005 の差分計算（表記値の加減算）である。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 861,
+   "section": "15.1 総合建設5社との共通点と固有点【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 運用段階の収益 | 熱供給・ESCO・所有型エネルギーサービスは確認できない（建設時に価値を確定する型） | 鹿島は熱源設備を自ら所有して15年定額で運転するエネルギーサービスをもつ | 〔E18-0107〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E18-0107",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/18_OBAYASHI.md:172-172",
+     "hypothesis_states": {},
+     "content": "- 設備の技術的価値が企業価値に変換される主経路は、受注時の仕様提案（ZEB・環境性能）による受注・採算である。運用段階の収益（熱供給・ESCO・所有型エネルギーサービス）は確認できない。鹿島のように熱源設備を自ら所有して15年定額で運転するエネルギーサービス（K-GCN-E-011）に相当する事業は、当社では見つからなかった。この点で、当社は「建設時に価値を確定する」型に属する。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 898,
+   "section": "16.2 新しい観測をどう読むか【上級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "1. **現象**：たとえば、ある年度にカテゴリ11が大きく増えた、という開示が出たとする。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 946,
+   "section": "17.2 よくある誤解【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- **誤解**：「大林組では研究が必ず規制に先行する」。",
+   "cited_units": [
+    {
+     "unit_id": "E18-0131",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/18_OBAYASHI.md:213-213",
+     "hypothesis_states": {},
+     "content": "6. 【推論（確認事例に限定）】題名を確認した3事例（土壌VOC、データセンター熱環境、暑熱作業）では、研究が規制の施行や資産保有に先行して現れた（C-GCN-E-016、K-XE-003）。ただしシックハウス規制（2003年）の前後には室内空気質の題名がない。規制と無関係に現れる主題もある。よって「研究は規制に先行する」を一般則とはしない。製品化・現場適用では、規制同期型（涼人）と自律型（暑さ指数ウォッチャー、in-DUCT、GXスチール）が併存する【観測事実】（C-OBAYASHI-E-025、C-OBAYASHI-E-018、C-OBAYASHI-ER-010）。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

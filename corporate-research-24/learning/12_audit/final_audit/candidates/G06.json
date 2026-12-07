@@ -1,0 +1,64 @@
+{
+ "report_id": "G06",
+ "file": "03_general/G06_MARUBENI.md",
+ "candidates": [
+  {
+   "line": 547,
+   "section": "8.2 改訂仮説が必要になった理由【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "W5（本タスク）で新しい仮説 H-MARUBENI-GR-01〜05 が作られた理由は、W1の仮説と共有仮説の一般形が、他社の反例と丸紅自身のデータで崩れたためである。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 588,
+   "section": "9.2 利益変動：H-MARUBENI-GR-02（v3・登録済み）【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 要旨（付録の台帳要旨による）：出資の評価損益が損益変動の主経路である総合商社では、損失・大幅減益（前年比−30%以下）の初年は減損等の一過性損益の悪化が前年差を主導する。市況低迷が2年以上続く場合の2年目以降の減益は、一過性損益が高水準のまま横ばいとなり、売上総利益等の実態損益の悪化が前年差を主導しうる。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 605,
+   "section": "9.4 本体人員：H-MARUBENI-GR-01（v2）・H-MARUBENI-GR-04（v2）・H-XG-02（v1）【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 要旨（付録の台帳要旨による）：丸紅の本体人員は、FY2010以降、連結人員の変化に非弾性（年次弾性<0.2）で4,000〜4,460人の帯に管理される。ただし20年の長期では、本体人員は人事方針の局面で水準が移る。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 933,
+   "section": "15.3 異業種への転用【上級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "丸紅を含むクラスタ仮説を異業種に転用した結果は、不成立5件、部分成立4件、成立2件で、異業種での不成立は原則として適用範囲の確定として扱った〔G06-0178, G06-0179〕。",
+   "cited_units": [
+    {
+     "unit_id": "G06-0178",
+     "kind": "検証",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/general/06_MARUBENI.md:342-345",
+     "hypothesis_states": {},
+     "content": "- **異業種への転用（丸紅を含むクラスタ仮説）：**\n  - 不成立：X-XG-001、X-XG-002、X-XG-004、X-XG-005、X-XG-025\n  - 部分成立：X-XG-003、X-XG-024、X-XG-026、X-XG-027\n  - 成立：X-XG-040、X-XG-041"
+    },
+    {
+     "unit_id": "G06-0179",
+     "kind": "検証",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/general/06_MARUBENI.md:347-347",
+     "hypothesis_states": {},
+     "content": "異業種での不成立は、原則として適用範囲の確定として扱った。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

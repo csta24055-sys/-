@@ -1,0 +1,361 @@
+{
+ "report_id": "E17",
+ "file": "04_equipment/E17_TAISEI.md",
+ "candidates": [
+  {
+   "line": 47,
+   "section": "1.3 この章の読み方【初級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- 仮説には必ず ID・版・状態・検証の判定（supports / mixed / contradicts / inconclusive）を付けて読む。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 242,
+   "section": "5.1 設備・環境技術の時系列（2006年以降）【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "**ZEB実証棟の竣工時期の食い違い**：W1は、環境省資料の内部で竣工時期が食い違う点を記録していた。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0022",
+     "kind": "事実",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/17_TAISEI.md:47-47",
+     "hypothesis_states": {},
+     "content": "- W1は、環境省資料の内部で竣工時期が食い違う点を記録していた。施工期間を「2013年8月〜2014年5月」とする記載と、「2015年5月竣工」とする記載がある（C-TAISEI-E-023）。"
+    },
+    {
+     "unit_id": "E17-0023",
+     "kind": "事実",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/17_TAISEI.md:48-48",
+     "hypothesis_states": {},
+     "content": "- 今回読んだ講演論文では、実証棟の運用は2014年6月に始まり、通年の実測が得られている（C-TAISEI-ER-007）。したがって施工期間の記載（2014年5月まで）が実運用と整合し、「2015年5月竣工」は実運用と整合しない。"
+    },
+    {
+     "unit_id": "E17-0023",
+     "kind": "事実",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/17_TAISEI.md:48-48",
+     "hypothesis_states": {},
+     "content": "- 今回読んだ講演論文では、実証棟の運用は2014年6月に始まり、通年の実測が得られている（C-TAISEI-ER-007）。したがって施工期間の記載（2014年5月まで）が実運用と整合し、「2015年5月竣工」は実運用と整合しない。"
+    },
+    {
+     "unit_id": "E17-0024",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/17_TAISEI.md:49-49",
+     "hypothesis_states": {},
+     "content": "- ただし、誤記なのか、別の工程（評価期間の終了など）を指すのかは、資料から確定できない。"
+    },
+    {
+     "unit_id": "E17-0235",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/17_TAISEI.md:522-522",
+     "hypothesis_states": {},
+     "content": "- リニューアルZEB実証の効果を表す数値の不一致（10%と7%、C-TAISEI-E-025）は未解消である。ZEB実証棟の竣工時期の記載差（C-TAISEI-E-023）は、運用開始の実績（C-TAISEI-ER-007）により施工期間側の記載が整合すると判断したが、確定ではない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 423,
+   "section": "6.1 評価軸の拡張と担当組織の移動【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "2013年の実証は設計本部の部長が責任者だった〔E17-0026〕。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0026",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/17_TAISEI.md:56-56",
+     "hypothesis_states": {},
+     "content": "- 担当組織も移っている。2013年の実証は設計本部の部長が責任者だった（C-TAISEI-E-021）。2022〜2024年の実証はクリーンエネルギー・環境事業推進本部の名義で発表されている（C-TAISEI-E-054）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 423,
+   "section": "6.1 評価軸の拡張と担当組織の移動【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "2022〜2024年の実証はクリーンエネルギー・環境事業推進本部の名義で発表されている〔E17-0026〕。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0026",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/17_TAISEI.md:56-56",
+     "hypothesis_states": {},
+     "content": "- 担当組織も移っている。2013年の実証は設計本部の部長が責任者だった（C-TAISEI-E-021）。2022〜2024年の実証はクリーンエネルギー・環境事業推進本部の名義で発表されている（C-TAISEI-E-054）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 687,
+   "section": "10.1 W5の検証作業【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "2. **未検証の層横断仮説の検定**：大成のデータで H-XE-02・H-XE-03・H-XE-01 を検定した（V-TAISEI-ER-003〜005）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 795,
+   "section": "12.1 本報告に関わる反例【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "原本は、大成の固有点の一つとして、実証建物の運用実測を学会で長期に連報していることを挙げ、これはクラスタ全体についても再確認が必要な点だとしている〔E17-0201〕。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0201",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/17_TAISEI.md:452-456",
+     "hypothesis_states": {},
+     "content": "- **大成の固有点**\n  - グループ設備子会社の比率は、子会社売上を取得できた4社（清水1.4%・鹿島2.4%・大成3.9%・竹中1.2%）の中で最大である（C-GCN-E-013、shared/industry/equipment_GCN.md）。大林組はオーク設備工業の売上が未取得で比較に含まれない。分母も社ごとに異なる（大成は建築セグメントの連結外部顧客売上、清水は国内建築の外部売上）ため、順位は目安にとどまる。\n  - 実証建物の運用実測を学会で長期に連報している。これはクラスタ全体についても再確認が必要な点である（K-TAISEI-ER-001）。\n  - 繰越の長さ（約2.2年）から採算の時定数が長いとみられる。2019→2023年の経常利益率の低下（−7.7pt）はRUN-XE-01の4社（清水を除く）では最大だが、清水（−9.1pt、C-SHIMIZU-ER-006）より小さく、総合建設5社の中での固有点とは言えない。\n  - ゼロカーボンビルの評価体系（T-LCA・T-ZCB）を自社で持つ。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 812,
+   "section": "12.2 改訂の流れ【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "これらの転入記録の一部は、本文執筆後の後継版確認で読み替えが付いている（12.3）。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 875,
+   "section": "13.2 仮定と変数【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| C2 | 容量 | 自社実証建物群と顧客建物の運用データ（知識の蓄積） | 数量化されていない | 〔E17-0182〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E17-0182",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/17_TAISEI.md:419-419",
+     "hypothesis_states": {},
+     "content": "要素: 容量 C2 / 企業変数: 自社実証建物群と顧客建物の運用データ（知識の蓄積） / 観測値・ID: C-TAISEI-ER-006"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 884,
+   "section": "13.2 仮定と変数【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| τ2 | 遅れ | 実証→事業化 | 約10年（2013→2023） | 〔E17-0191〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E17-0191",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/17_TAISEI.md:428-428",
+     "hypothesis_states": {},
+     "content": "要素: 遅れ τ2 / 企業変数: 実証→事業化の約10年（2013→2023） / 観測値・ID: C-TAISEI-E-020、C-TAISEI-E-024"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 928,
+   "section": "13.3 関係と導出【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "ただし整合は因果の証明ではなく、競合仮説（受注選別）とも整合する〔E17-0174〕。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0174",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/17_TAISEI.md:401-401",
+     "hypothesis_states": {
+      "H-XE-02": "旧版（後継: H-ALL-E-02；mixed 9・supports 2）",
+      "H-ALL-E-02": "登録済み・現行（検証記録なし）",
+      "H-ALL-EF-08": "登録済み・現行（検証記録なし）"
+     },
+     "content": "本文が引用する版: H-XE-02（v1 registered：採算は価格再設定の時点で分かれる） / 後継版（作成タスク・状態・最新の検証判定）: H-ALL-E-02（v2、ALL-equipment-W7、registered。後継版への直接の検証記録なし）。改訂根拠はV-ALL-E-001（mixed）。その後の旧版への最新の検証V-ALL-EF-001（ALL-equipment-W7FIX、mixed）は、総合建設と専門工事の方向の差は維持しつつ、元請の利益率低下を「固定価格請負での投入物価吸収」に帰属させることはできないとし、競合仮説H-ALL-EF-08（低採算受注・受注選別）を登録した / 変更点: 元請が損失を先に吸収する部分は維持。専門工事会社の先行指標を業種（空調＝繰越比、電気＝受注伸び）から繰越の構成と局面に置き換え、局面を「建設資材物価の前年比+5%超が2年続く」と定義した / 本文の依存箇所（節）: 知見と考察 > 知見4（採算は契約時点の価格で決まり、2期遅れで回復）／仮説・検証・反例 > 層横断・クラスタ仮説の検定（V-TAISEI-ER-003 su"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 987,
+   "section": "14.1 データと資料の限界【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 空気質（CO2濃度）はZEB実証棟のBEMS計測項目にあるが、結果の数値は未読である〔E17-0060〕。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0060",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/17_TAISEI.md:137-137",
+     "hypothesis_states": {},
+     "content": "- 空気質（CO2濃度）はZEB実証棟のBEMS計測項目にあるが、結果の数値は未読である（C-TAISEI-ER-007）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 994,
+   "section": "14.1 データと資料の限界【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- リニューアルZEB実証の効果を表す数値の不一致（10%と7%）は未解消である〔E17-0235〕。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0235",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/17_TAISEI.md:522-522",
+     "hypothesis_states": {},
+     "content": "- リニューアルZEB実証の効果を表す数値の不一致（10%と7%、C-TAISEI-E-025）は未解消である。ZEB実証棟の竣工時期の記載差（C-TAISEI-E-023）は、運用開始の実績（C-TAISEI-ER-007）により施工期間側の記載が整合すると判断したが、確定ではない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 995,
+   "section": "14.1 データと資料の限界【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- ZEB実証棟の竣工時期の記載差は、運用開始の実績により施工期間側の記載が整合すると判断したが、確定ではない〔E17-0235〕。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0235",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/17_TAISEI.md:522-522",
+     "hypothesis_states": {},
+     "content": "- リニューアルZEB実証の効果を表す数値の不一致（10%と7%、C-TAISEI-E-025）は未解消である。ZEB実証棟の竣工時期の記載差（C-TAISEI-E-023）は、運用開始の実績（C-TAISEI-ER-007）により施工期間側の記載が整合すると判断したが、確定ではない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 1035,
+   "section": "15.1 総合建設クラスタとの共通点と固有点【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 実証建物の運用実測を学会で長期に連報している。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0201",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/17_TAISEI.md:452-456",
+     "hypothesis_states": {},
+     "content": "- **大成の固有点**\n  - グループ設備子会社の比率は、子会社売上を取得できた4社（清水1.4%・鹿島2.4%・大成3.9%・竹中1.2%）の中で最大である（C-GCN-E-013、shared/industry/equipment_GCN.md）。大林組はオーク設備工業の売上が未取得で比較に含まれない。分母も社ごとに異なる（大成は建築セグメントの連結外部顧客売上、清水は国内建築の外部売上）ため、順位は目安にとどまる。\n  - 実証建物の運用実測を学会で長期に連報している。これはクラスタ全体についても再確認が必要な点である（K-TAISEI-ER-001）。\n  - 繰越の長さ（約2.2年）から採算の時定数が長いとみられる。2019→2023年の経常利益率の低下（−7.7pt）はRUN-XE-01の4社（清水を除く）では最大だが、清水（−9.1pt、C-SHIMIZU-ER-006）より小さく、総合建設5社の中での固有点とは言えない。\n  - ゼロカーボンビルの評価体系（T-LCA・T-ZCB）を自社で持つ。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 1058,
+   "section": "15.2 比較の注意【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "比較の結果を書くときは、必ず比較の範囲と分母を一緒に書くこと。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0145",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/17_TAISEI.md:312-316",
+     "hypothesis_states": {},
+     "content": "- **観測事実**：損失から回復までの経過は次のとおり。\n  - FY2022〜FY2023：見積から契約・着工までが長期化した固定価格の大型工事で損失を吸収した（C-TAISEI-E-013）。\n  - FY2024末：工事損失引当金がピーク（C-TAISEI-E-015）。\n  - FY2025：価格転嫁が進み、不採算工事が減少して利益率が好転した（C-TAISEI-ER-003）。\n  - 2019→2023年度の連結経常利益率は−7.7ptで、RUN-XE-01が比較した総合建設4社（鹿島・大成・大林組・竹中）の中では最大の低下だった（C-XE-010、RUN-XE-01）。この4社に清水建設は含まれない（RUN-XE-01ではデータ不足で除外）。清水の同期間の低下は−9.1pt（FY2019 8.12%→FY2023 −0.99%、C-SHIMIZU-ER-006）で大成より大きく、総合建設5社では大成は最大ではない。FY2025は約9.4%に戻った（M-TAISEI-ER-006）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 1087,
+   "section": "16.1 条件付き将来像【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "- 反対に、生産施設の運用実績が計画内に収まる追加報が続けば、H-TAISEI-ER-01の用途差の部分は棄却される〔E17-0212〕。",
+   "cited_units": [
+    {
+     "unit_id": "E17-0212",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/17_TAISEI.md:480-482",
+     "hypothesis_states": {
+      "H-TAISEI-ER-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "4. **生産施設・データセンターの比重が増える場合**\n   - 想定：用途別乖離（生産施設は計画超過）がKPIと実績の差を広げる可能性がある。清浄度・発熱処理の空気側の技術（布製ダクトのクリーンルーム、発熱を考慮した空調制御）の事業上の重みが増す。\n   - 反対に、生産施設の運用実績が計画内に収まる追加報が続けば、H-TAISEI-ER-01の用途差の部分は棄却される。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TAISEI-ER-01",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1101,
+   "section": "16.2 新しい観測をどう読むか【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "| 生産施設の運用実績が計画内に収まる追加報が続く | H-TAISEI-ER-01、g（用途） | 用途差の部分は棄却される | 〔E17-0212〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E17-0212",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/17_TAISEI.md:480-482",
+     "hypothesis_states": {
+      "H-TAISEI-ER-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "4. **生産施設・データセンターの比重が増える場合**\n   - 想定：用途別乖離（生産施設は計画超過）がKPIと実績の差を広げる可能性がある。清浄度・発熱処理の空気側の技術（布製ダクトのクリーンルーム、発熱を考慮した空調制御）の事業上の重みが増す。\n   - 反対に、生産施設の運用実績が計画内に収まる追加報が続けば、H-TAISEI-ER-01の用途差の部分は棄却される。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TAISEI-ER-01",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  }
+ ],
+ "assumed_value_issues": []
+}

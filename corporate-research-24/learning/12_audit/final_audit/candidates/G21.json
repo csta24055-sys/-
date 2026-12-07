@@ -1,0 +1,109 @@
+{
+ "report_id": "G21",
+ "file": "03_general/G21_SHINRYO.md",
+ "candidates": [
+  {
+   "line": 162,
+   "section": "4.3 沿革と時期区分【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**Ⅰ 創業と基盤（1956〜1969）**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 169,
+   "section": "4.3 沿革と時期区分【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**Ⅱ 研究所・エネルギー・海外（1970〜1999）**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 178,
+   "section": "4.3 沿革と時期区分【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**Ⅲ 規律の整備（2000〜2013）**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 184,
+   "section": "4.3 沿革と時期区分【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**Ⅳ ビジョンと人材制度（2014〜2021）**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 191,
+   "section": "4.3 沿革と時期区分【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "**Ⅴ 高収益化と資本再編（2022〜）**",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 386,
+   "section": "5.5 FY2026期間（2025-10〜2026-09）と2026年の事象【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 新分野の発表は、陸上養殖の実証、Smartsilk商標による3社連携、NEDO共同研究の採択、核融合実証装置向け冷却水設備工事の受注で、計4件程度である〔G21-0033〕。",
+   "cited_units": [
+    {
+     "unit_id": "G21-0033",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/21_SHINRYO.md:76-76",
+     "hypothesis_states": {},
+     "content": "- 新分野の発表は、陸上養殖の実証、Smartsilk商標による3社連携、NEDO共同研究の採択、核融合実証装置向け冷却水設備工事の受注で、計4件程度である（C-SHINRYO-GR-007、C-SHINRYO-G-036）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 412,
+   "section": "",
+   "rules": [
+    "R3"
+   ],
+   "sentence": "- 人員は1時点しかないため、人員と需要の関係（H-HVC-G-002）は判定できない〔G21-0086〕。",
+   "cited_units": [
+    {
+     "unit_id": "G21-0086",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/21_SHINRYO.md:210-210",
+     "hypothesis_states": {
+      "H-HVC-G-002": "旧版（後継: H-ALL-G-06；inconclusive 1・mixed 6）"
+     },
+     "content": "- 単体の1人当たり売上は約110百万円、連結では約57百万円である（C-SHINRYO-G-069）。人員は1時点しかないため、人員と需要の関係（H-HVC-G-002）は判定できない（V-HVC-G-003、V-SHINRYO-GR-005）。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-HVC-G-002",
+     "current_state": "旧版（後継: H-ALL-G-06；inconclusive 1・mixed 6）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "H-ALL-G-06",
+     "superseded_by": "H-ALL-G-06"
+    }
+   ],
+   "mentions": [
+    412
+   ]
+  }
+ ],
+ "assumed_value_issues": []
+}

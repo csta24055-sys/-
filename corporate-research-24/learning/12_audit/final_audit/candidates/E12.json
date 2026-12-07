@@ -1,0 +1,142 @@
+{
+ "report_id": "E12",
+ "file": "04_equipment/E12_TOBU_REAL_ESTATE.md",
+ "candidates": [
+  {
+   "line": 15,
+   "section": "1.1 章の問いと到達目標【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 結論は「設備性能が事業価値に結び付いていない」ことの証明ではなく、「公開資料で結び付きを示す指標が見えない構造」の記述である〔E12-0213〕。",
+   "cited_units": [
+    {
+     "unit_id": "E12-0213",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/12_TOBU_REAL_ESTATE.md:456-456",
+     "hypothesis_states": {},
+     "content": "結論は「設備性能が事業価値に結び付いていない」ことの証明ではない。「公開資料で結び付きを示す指標が見えない構造」の記述である。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 323,
+   "section": "6.3 熱環境とエネルギー：物件の物理とグループの排出は別の話【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "グループで制御の実証が観察できるのは熱供給子会社だけで、冷却塔の最適運転、ヒーティングタワーの運用改善である〔E12-0072〕。",
+   "cited_units": [
+    {
+     "unit_id": "E12-0072",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/12_TOBU_REAL_ESTATE.md:140-140",
+     "hypothesis_states": {},
+     "content": "3. **制御**：設備制御（BEMS・デマンド制御・自動制御）の記述は、東武不動産の資料に無い。グループで制御の実証が観察できるのは熱供給子会社だけである。具体的には、冷却塔の最適運転、ヒーティングタワーの運用改善（C-TOBU_REAL_ESTATE-ER-004）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 397,
+   "section": "7.2 凍結スナップショットと W1B 補充の矛盾への対応【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "スナップショットの断定を「許認可あり・実務は外部、設備管理の担い手は未確認」に修正した（V-TOBU_REAL_ESTATE-ER-002）〔E12-0138〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E12-0138",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/12_TOBU_REAL_ESTATE.md:276-276",
+     "hypothesis_states": {},
+     "content": "W1B指摘: §6「設備管理・施工は親会社グループ別法人が担う」と、自社の建設業許可・一級建築士事務所登録・施工請負の営業種目（C-TOBU_REAL_ESTATE-E-009）の不整合 / 本報告の扱い: 許認可上の基盤は自社にあることを認める。ただし観察された実務（第二弾・第三弾、PCF）は外部施工者で、設備管理を東武ビルマネジメントが担うという点は推論にとどまる（C-TOBU_REAL_ESTATE-E-041、C-TOBU_REAL_ESTATE-E2-018）。スナップショットの断定を「許認可あり・実務は外部、設備管理の担い手は未確認」に修正した（V-TOBU_REAL_ESTATE-ER-002）"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 405,
+   "section": "7.2 凍結スナップショットと W1B 補充の矛盾への対応【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "> 原本は、初期考察の断定（「グループ別法人が担う」）を、反対の証拠（自社の許認可）に合わせて「許認可あり・実務は外部・担い手は未確認」に弱めている〔E12-0138〕。",
+   "cited_units": [
+    {
+     "unit_id": "E12-0138",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/12_TOBU_REAL_ESTATE.md:276-276",
+     "hypothesis_states": {},
+     "content": "W1B指摘: §6「設備管理・施工は親会社グループ別法人が担う」と、自社の建設業許可・一級建築士事務所登録・施工請負の営業種目（C-TOBU_REAL_ESTATE-E-009）の不整合 / 本報告の扱い: 許認可上の基盤は自社にあることを認める。ただし観察された実務（第二弾・第三弾、PCF）は外部施工者で、設備管理を東武ビルマネジメントが担うという点は推論にとどまる（C-TOBU_REAL_ESTATE-E-041、C-TOBU_REAL_ESTATE-E2-018）。スナップショットの断定を「許認可あり・実務は外部、設備管理の担い手は未確認」に修正した（V-TOBU_REAL_ESTATE-ER-002）"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 594,
+   "section": "12.4 W1 の他の仮説の改訂【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "開口部の仕様（Low-E 等）は部分的に開示されたが数値等級は無く、「熱負荷リスク」という公開データで判定できない部分を外して、「数値性能は表示義務・補助要件が無い限り非開示」という開示の仮説に縮約された〔E12-0142, E12-0070, E12-0152〕。",
+   "cited_units": [
+    {
+     "unit_id": "E12-0142",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/12_TOBU_REAL_ESTATE.md:280-280",
+     "hypothesis_states": {
+      "H-RED-E-08": "登録済み・現行（検証記録なし）"
+     },
+     "content": "W1B指摘: H-04の反証条件への部分接近（Low-E等の確認） / 本報告の扱い: 開口部の仕様は部分的に開示されたが、数値等級は無い。H-RED-E-08へ縮約された経緯（V-RED-E-012）を採用"
+    },
+    {
+     "unit_id": "E12-0070",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/12_TOBU_REAL_ESTATE.md:135-138",
+     "hypothesis_states": {},
+     "content": "1. **PCFの高天井と熱環境**：\n   - 高天井（約4.7m）の平屋は、大きな気積・天窓日射・温度成層を伴い、冷暖房負荷と上下温度差の課題を持ちうる。ただしこれは一般的な建築環境工学の解釈で、実測・仕様の裏付けは無い（C-TOBU_REAL_ESTATE-E-020）。\n   - 床暖房（放射・床面加熱）は、成層の影響を受けにくい暖房方式として合理的な選択でありうる。ただし公開資料はその意図を述べていない。\n   - 2025年4月の省エネ基準適合義務により、最低水準は制度で決まる（V-RED-E-012）。熱負荷リスクの大小を公開データで判定することはできない。"
+    },
+    {
+     "unit_id": "E12-0152",
+     "kind": "仮説",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/12_TOBU_REAL_ESTATE.md:299-299",
+     "hypothesis_states": {
+      "H-RED-E-08": "登録済み・現行（検証記録なし）"
+     },
+     "content": "仮説: H-RED-E-08 / 版: 2 / 作成: RED-W2 / 状態: registered / 検証（作成者以外）: **未検証** / 要旨: PCFの数値性能は表示義務・補助要件が無い限り非開示"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 660,
+   "section": "13.3 関係【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "5. D へのバイパス候補は、売主の Scope3カテゴリー11目標化、買い手の要求仕様、制度の表示義務である。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 685,
+   "section": "13.4 導出：時間遅れと不等式【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 開発の着工から竣工まで約1年（東長崎の2026-09着工→2027-08竣工予定）。",
+   "cited_units": [],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

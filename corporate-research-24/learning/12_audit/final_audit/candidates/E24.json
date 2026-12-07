@@ -1,0 +1,113 @@
+{
+ "report_id": "E24",
+ "file": "04_equipment/E24_EXEO.md",
+ "candidates": [
+  {
+   "line": 41,
+   "section": "1.3 原本の状態と修正の経緯【初級】",
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "sentence": "修正では、有報【事業の内容】を原典から再取得して新しい主張 C-EXEO-EF-001〜003 を登録し、全期間の考察・知見1・結論の時系列を改め、学会部分の断定を「J-STAGE索引内では確認されない（索引外は未確認）」に改め、知見3を仮説へ移し、NTT 向け比率の定義と +22.8% の範囲を明記した〔E24-0148〕。",
+   "cited_units": [
+    {
+     "unit_id": "E24-0148",
+     "kind": "出典",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/24_EXEO.md:281-281",
+     "hypothesis_states": {
+      "H-XE-04": "旧版（後継: H-ALL-E-04；inconclusive 2・mixed 4・supports 2）",
+      "H-VAL-E-006": "登録済み・現行（検証記録なし）",
+      "H-VAL-E-007": "登録済み・現行（inconclusive 1・mixed 2）"
+     },
+     "content": "- 独立監査：AUDIT-equipment-B6-W7（2026-12-06、判定 needs_fix：major 2／minor 3、audit/reviews/equipment_EXEO.md）。W7修正（EXEO-equipment-W7FIX）で全5件に対応した。第62〜72期の有報【事業の内容】を原典から再取得して新規主張C-EXEO-EF-001〜003を登録し、全期間の考察・知見1・結論の時系列を改め、学会部分の断定を「J-STAGE索引内では確認されない（索引外は未確認）」に改め、知見3を仮説へ移し、NTT向け比率の定義と+22.8%の範囲を明記し、返却反例K-CHUBU-ER-001をH-XE-04行に記載した。W6Vの判定（V-VAL-E-041〜043、H-VAL-E-006・007）と記録訂正（V-XE-011→C-TOBU_REAL_ESTATE-ER-006）も反映した。修正記録は audit/findings/equipment_EXEO_fixlog.md。再検証待ち。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 514,
+   "section": "9.1 仮説の状態一覧（全版）【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "> 「supports」は、その検証の範囲でその予測が支持されたことを意味するだけで、仮説が法則として確立したことを意味しない。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 589,
+   "section": "11.2 未使用データによる検定の結果【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- H-XE-03 は V-EXEO-ER-014 で supports：FY2025 の5%超変化に調達属性・車両電動化が同年開示された〔E24-0103〕。",
+   "cited_units": [
+    {
+     "unit_id": "E24-0103",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/24_EXEO.md:179-179",
+     "hypothesis_states": {
+      "H-XE-03": "旧版（後継: H-ALL-E-03；contradicts 4・inconclusive 7・mixed 13・supports 7）"
+     },
+     "content": "仮説: H-XE-03（運用炭素の会計回路） / 版: 1 / 状態: registered / 主な検証: 他社W5、V-EXEO-ER-014（supports） / 本報告での扱い: FY2025の5%超変化に調達属性・車両電動化が同年開示"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-XE-03",
+     "current_state": "旧版（後継: H-ALL-E-03；contradicts 4・inconclusive 7・mixed 13・supports 7）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-ALL-EF-03",
+     "superseded_by": "H-ALL-E-03"
+    }
+   ]
+  },
+  {
+   "line": 629,
+   "section": "12.3 W7 修正で撤回・移動された記述【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- **学会部分の断定の修正**：「J-STAGE索引内では確認されない（索引外は未確認）」に改めた〔E24-0148〕。",
+   "cited_units": [
+    {
+     "unit_id": "E24-0148",
+     "kind": "出典",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/24_EXEO.md:281-281",
+     "hypothesis_states": {
+      "H-XE-04": "旧版（後継: H-ALL-E-04；inconclusive 2・mixed 4・supports 2）",
+      "H-VAL-E-006": "登録済み・現行（検証記録なし）",
+      "H-VAL-E-007": "登録済み・現行（inconclusive 1・mixed 2）"
+     },
+     "content": "- 独立監査：AUDIT-equipment-B6-W7（2026-12-06、判定 needs_fix：major 2／minor 3、audit/reviews/equipment_EXEO.md）。W7修正（EXEO-equipment-W7FIX）で全5件に対応した。第62〜72期の有報【事業の内容】を原典から再取得して新規主張C-EXEO-EF-001〜003を登録し、全期間の考察・知見1・結論の時系列を改め、学会部分の断定を「J-STAGE索引内では確認されない（索引外は未確認）」に改め、知見3を仮説へ移し、NTT向け比率の定義と+22.8%の範囲を明記し、返却反例K-CHUBU-ER-001をH-XE-04行に記載した。W6Vの判定（V-VAL-E-041〜043、H-VAL-E-006・007）と記録訂正（V-XE-011→C-TOBU_REAL_ESTATE-ER-006）も反映した。修正記録は audit/findings/equipment_EXEO_fixlog.md。再検証待ち。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 725,
+   "section": "13.7 適用範囲と比喩の破綻点【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- **依存度の式の性格**：依存度 s の式は会計恒等式であり、実証的内容は「D_A が安定し D_N・SS が変動する」という観察にのみある〔E24-0133〕。",
+   "cited_units": [
+    {
+     "unit_id": "E24-0133",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/24_EXEO.md:246-246",
+     "hypothesis_states": {},
+     "content": "- 依存度sの式は会計恒等式であり、実証的内容は「D_Aが安定しD_N・SSが変動する」という観察にのみある。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}
