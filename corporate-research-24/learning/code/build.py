@@ -133,16 +133,41 @@ def blocks_of(d: dict) -> list[dict]:
     return [fallback_math(b) for b in blocks]
 
 
-def fallback_math(b: dict) -> dict:
-    """数式組版（tex2mml の TeX 部分集合）で組めない式は、原文のまま等幅の囲みにする（式の内容は変えない）。"""
+def _tex_ok(tex: str) -> bool:
     from tex2mml import TexError, parse as tparse
+    try:
+        tparse(tex)
+        return True
+    except (TexError, Exception):  # noqa: BLE001
+        return False
 
-    def ok(tex: str) -> bool:
-        try:
-            tparse(tex)
-            return True
-        except (TexError, Exception):  # noqa: BLE001
-            return False
+
+INLINE_RX = re.compile(r"\$([^$]+)\$")
+
+
+def literal_dollars(text: str, esc: str = "＄") -> str:
+    """文中の $…$ のうち式として組めないもの（通貨の US$ など）は、$ を文字として表示する（内容は変えない）。"""
+    def keep(t: str) -> bool:  # 前後に空白のある $ … $ は通貨記号の並びとみなす
+        return t == t.strip() and _tex_ok(t)
+    return INLINE_RX.sub(lambda m: m.group(0) if keep(m.group(1)) else f"{esc}{m.group(1)}{esc}", text)
+
+
+def _deep(x):
+    if isinstance(x, str):
+        return literal_dollars(x)
+    if isinstance(x, list):
+        return [_deep(y) for y in x]
+    if isinstance(x, dict):
+        return {k: (v if k == "tex" else _deep(v)) for k, v in x.items()}
+    return x
+
+
+def fallback_math(b: dict) -> dict:
+    """数式組版（tex2mml の TeX 部分集合）で組めない式は、原文のまま等幅の囲みにする（式の内容は変えない）。
+    文中の $…$ で組めないもの（通貨記号の $ など）は、$ を全角の＄で表示する。"""
+    ok = _tex_ok
+    if b["t"] != "math":
+        b = _deep(b)
     if b["t"] == "math" and not ok(b["tex"]):
         return {"t": "pre", "text": b["tex"]}
     if b["t"] == "note":
@@ -154,6 +179,7 @@ def to_html(d: dict, html: Path) -> dict:
     """pandoc で HTML（目次・内部リンク・数式は MathML・CSS 埋め込み）を作り、検査する。"""
     src = d["md"].read_text(encoding="utf-8")
     src = re.sub(r"^small:\s*(.*)$", r'<p class="small">\1</p>', src, flags=re.M)
+    src = "\n".join(ln if ln.lstrip().startswith("$$") else literal_dollars(ln, "\\$") for ln in src.split("\n"))
     tmp = CACHE / "html_src" / (d["key"] + ".md")
     tmp.parent.mkdir(parents=True, exist_ok=True)
     tmp.write_text(src, encoding="utf-8")
