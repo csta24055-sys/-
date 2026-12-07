@@ -1,0 +1,19 @@
+{"report_id":"E06",
+"flagged":[],
+"compare_samples":[],
+"solve_samples":[
+{"id":"E06-Q076","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"(1)7.0ポイント、(2)第2の反証条件に当たる、(3)炭素強度・非エネルギーGHG・算定定義の変更を確かめる、で公式解答と一致。16.2 手順1は反証条件に当たった後の手順を詳述しないが、9.4 の説明要素と 7.1 知見5 から答えられる。"},
+{"id":"E06-Q040","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"誤り。基準で1桁変わる（都計画書基準約0.7〜0.8%、マーケット基準ほぼゼロ）で一致。"},
+{"id":"E06-Q001","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"4層と各層の会社が 4.1 の表どおりで一致。"},
+{"id":"E06-Q009","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"(1)−3,289百万円、(2)帳簿価額は会計値で建設費ではなく、理由の記載も埋込炭素の開示もないため推定できない、で一致。"}
+],
+"audit_candidates":[
+{"line":94,"rules":["R6"],"verdict":"no_issue","detail":"E06-0002 の記載どおり、総合層が台帳に登録した資料記録の原典を設備層が自ら取得して読んだことを述べ、直前で総合層の資料・報告を参照していないことも明記している。層の混同は無い。","before":"","after":""},
+{"line":486,"rules":["R2"],"verdict":"no_issue","detail":"E06-0040 と同文で、続く文で所属は部分一致・著者照合なし・未確認・確定できないという限界を保っている。","before":"","after":""},
+{"line":808,"rules":["R1"],"verdict":"fixed","detail":"「明らかにした」は原本 E06-0180 の「要点：調達属性の項と活動量の項が必要。本社0.2%未満は基準依存」より強い言い方で、旧版 H-TRG-E-10 の版・状態も添えていなかった。","before":"- **K-XE-010**：H-TRG-E-10 の検証で mixed をもたらし、調達属性の項と活動量の項、本社閾値の基準依存を明らかにした〔E06-0180〕。","after":"- **K-XE-010**：H-TRG-E-10（v1、旧版）の検証 V-MARUBENI-ER-006 で mixed となり、調達属性の項と活動量の項が必要で、本社0.2%未満は基準依存とされた〔E06-0180〕。"},
+{"line":1115,"rules":["R1"],"verdict":"no_issue","detail":"よくある誤解として挙げ、直後に「本タスクで作成し、本タスクでは検証していない仮説」と否定している。仮説を法則として教える文ではない。","before":"","after":""}
+],
+"fixes":[
+{"file":"learning/04_equipment/E06_MARUBENI.md","change":"12.1 の K-XE-010 の行を原本の要点どおりに弱め、H-TRG-E-10 の版・状態と検証 ID を添えた","reason":"監査候補 line 808（R1/R2）","unit_ids":["E06-0180"]}
+],
+"validator_ok":true}

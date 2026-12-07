@@ -1,0 +1,49 @@
+{
+ "report_id": "G20",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G20-Q032",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "11.1・12.2で解けた。H-TAKASAGO-G-01、mixed（反証条件未発動・固有成分識別不能）、H-TAKASAGO-GR-002（v2）への改訂が一致"
+  },
+  {
+   "id": "G20-Q036",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "11.2・12.1・12.3で解けた。M&A枠75億円・計画全体の64%実行、両仮説で不成立、K-TAKASAGO-GR-001・002の返却先が一致"
+  },
+  {
+   "id": "G20-Q055",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "13.3で解けた。1年前後の遅れ、利点（すぐ利益が落ちない）・欠点（反転検出の遅れ）が一致"
+  },
+  {
+   "id": "G20-Q078",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "5.6で解けた。114.1・122.1（暫定）、資機材・労務費・需要の状況が一致"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 30,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "結論を弱める注意書き。続く文で改訂版H-TAKASAGO-GR-001（v3）・GR-002（v2）が原本では「登録（未検証）」であることを示し、G20-0135・0138・0152と整合",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

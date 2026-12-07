@@ -222,10 +222,31 @@ def md_ids_ok(d: dict) -> list[str]:
     return [f"実在しない単位 ID {bad[:5]}"] if bad else []
 
 
+def drop_trailing_blank(pdf: Path, header: str) -> int:
+    """末尾の本文の無いページ（段落後の余白だけが次のページへ送られたもの）を取り除く。取り除いたページ数を返す。"""
+    from pypdf import PdfReader, PdfWriter
+    n = len(PdfReader(str(pdf)).pages)
+    removed = 0
+    while n - removed > 1:
+        t = subprocess.run(["pdftotext", "-f", str(n - removed), "-l", str(n - removed), str(pdf), "-"],
+                           capture_output=True, text=True).stdout
+        body = re.sub(r"-\s*\d+\s*-", "", t.replace(header, "") if header else t).strip()
+        if len(body) >= 3:
+            break
+        removed += 1
+    if removed:
+        w = PdfWriter(clone_from=str(pdf))
+        for _ in range(removed):
+            w.remove_page(len(w.pages) - 1)
+        with open(pdf, "wb") as f:
+            w.write(f)
+    return removed
+
+
 def build(d: dict, force: bool, pdf_on: bool) -> dict:
     blocks = blocks_of(d)
     fp = hashlib.sha256((json.dumps(blocks, ensure_ascii=False, sort_keys=True) + (HERE / "vendor_wlc/render.py").read_text()
-                         + CSS.read_text() + str(pdf_on)).encode()).hexdigest()
+                         + CSS.read_text() + Path(__file__).read_text() + str(pdf_on)).encode()).hexdigest()
     pdf = EXP / "pdf" / d["folder"] / f"{d['key']}.pdf"
     docx = EXP / "docx" / d["folder"] / f"{d['key']}.docx"
     html = EXP / "html" / d["folder"] / f"{d['key']}.html"
@@ -238,9 +259,12 @@ def build(d: dict, force: bool, pdf_on: bool) -> dict:
         render.MISSING.clear()
         render.to_pdf(blocks, pdf, title=d["title"], header=d["header"], math_png=mp, toc=d["toc"])
         render.to_docx(blocks, docx, title=d["title"], math_png=mp)
+        dropped = drop_trailing_blank(pdf, d["header"])
         res["pdf"] = render.check_pdf(pdf, d["expect"], render_dir=EXP / "_renders", render_pages=[1, 2] if d["toc"] else [1],
                                       header=d["header"])
         res["pdf"].update(pdf_nav(pdf))
+        if dropped:
+            res["pdf"]["note_trailing_blank_removed"] = dropped
         if d["toc"] and res["pdf"]["outline_entries"] == 0:
             res["pdf"]["ok"] = False
             res["pdf"]["problems"].append("しおり（目次）が無い")

@@ -1,0 +1,41 @@
+{"report_id":"E15",
+"flagged":[
+{"id":"E15-Q014","verdict":"pass","defect":"機械照合の不一致のみ。解き手の答えは公式解答と一致。","action":"なし"},
+{"id":"E15-Q028","verdict":"fixed","defect":"「▲326」の負号表記のまま「創エネルギーを消費から差し引く」と書いており、307−(−326) と読む余地があった。","action":"問題文に「▲は創エネルギーの量を表す」と明記し、326 を 307 から差し引くことを示した。"},
+{"id":"E15-Q031","verdict":"pass","defect":"機械照合の不一致のみ。内容一致。","action":"なし"},
+{"id":"E15-Q040","verdict":"fixed","defect":"H-GCN-E-01 の「竣工コホート型の一括計上」の中身が教材で定義されていなかった（原本付録の台帳 E15-0212 には要旨がある）。","action":"9.4 の表の下に台帳の要旨（v1・登録済み、V-XE-012 mixed）を〔E15-0212〕〔E15-0083〕付きで追加。公式解答の reasoning と conditions に追記（4年以上の根拠は原本に無い旨も注記）。"},
+{"id":"E15-Q042","verdict":"pass","defect":"KAM のどの記述が H-TAISEI-E-04 のどの部分に反するかの論理が教材で明示されないとの指摘だが、10.3・12.1・11.5 は原本どおり反例の内容と扱いを示しており、解き手の答えは公式解答と一致。","action":"なし"},
+{"id":"E15-Q044","verdict":"pass","defect":"説明が短いとの指摘。公式解答・教材は原本 E15-0094 の3場合どおりで、欠陥ではない。","action":"なし"},
+{"id":"E15-Q066","verdict":"pass","defect":"M1〜M3 の中身の定義が教材に無いとの指摘だが、13.7・12.4 で H-XE 番号との対応と読み替えが示され、設問は解ける。解き手の答えは公式解答と一致。","action":"なし"},
+{"id":"E15-Q070","verdict":"fixed","defect":"14.2 の表には学会論文に関わる限界が複数（図中数値の判読 E15-0068 など）あり、「2つ」の組合せが一意でなかった。","action":"公式解答 conditions に、E15-0068 の限界を挙げた答えも正答とする旨を注記。"},
+{"id":"E15-Q071","verdict":"pass","defect":"予測窓途中の判定規則が教材に無いとの指摘だが、公式解答は「教材は1年で棄却するとは書いていない」として窓全体で判定する読み方を示しており、解き手の答えも同じ。","action":"なし"},
+{"id":"E15-Q081","verdict":"pass","defect":"60.6% と原本表記 +60.7% の差は、公式解答が既に丸めによる差として明示している。","action":"なし"}
+],
+"compare_samples":[
+{"id":"E15-Q057","matches_official":true,"verdict":"pass","note":"再定義の内容、比較他社（鹿島・竹中・大林組、エクシオ・双日）、棄却と H-GCN-E-05 の維持で一致。"},
+{"id":"E15-Q067","matches_official":true,"verdict":"pass","note":"4つの破綻箇所と、学会経路の実測が企業変数に集計できない理由で一致。"}
+],
+"solve_samples":[],
+"audit_candidates":[
+{"line":489,"rules":["R2"],"verdict":"no_issue","detail":"E15-0090 と同文で、運用実績の範囲（有報は自社ビル1件、学会経路の事例）も保たれている。","before":"","after":""},
+{"line":492,"rules":["R2"],"verdict":"no_issue","detail":"E15-0093 の帰属の記述と一致。","before":"","after":""},
+{"line":559,"rules":["R2"],"verdict":"no_issue","detail":"E15-0115 と一致し、学会経路の運用実績と W7 の訂正も併記されている。","before":"","after":""},
+{"line":595,"rules":["R2"],"verdict":"no_issue","detail":"H-SHIMIZU-E-01 の主張は台帳の要旨（E15-0212）どおりで、表の前文で「いずれも現在は旧版」と明記している。","before":"","after":""},
+{"line":667,"rules":["R4"],"verdict":"no_issue","detail":"反証条件として原本シナリオB（E15-0181）どおりに述べ、同節冒頭で H-SHIMIZU-ER-02 の v2・登録済み・inconclusive を明記している。","before":"","after":""},
+{"line":835,"rules":["R4"],"verdict":"fixed","detail":"内容は E15-0124 どおりだが、維持された H-GCN-E-05 の版・検証状態が添えられていなかった。","before":"3. 清水固有の解釈を棄却し、業界共通版 H-GCN-E-05 を維持〔E15-0124〕。","after":"3. 清水固有の解釈を棄却し、業界共通版 H-GCN-E-05（v2・登録済み、V-XE-014 supports）を維持〔E15-0124〕。"},
+{"line":842,"rules":["R4"],"verdict":"fixed","detail":"内容は E15-0125 どおりだが、維持された H-GCN-E-10 の版・検証状態が添えられていなかった。","before":"3. 「施工は第一設備工業」を棄却し、H-GCN-E-10 を維持〔E15-0125〕。","after":"3. 「施工は第一設備工業」を棄却し、H-GCN-E-10（v2・登録済み、V-XE-025 supports）を維持〔E15-0125〕。"},
+{"line":907,"rules":["R2"],"verdict":"no_issue","detail":"E15-0166 の表の行と同じ。","before":"","after":""},
+{"line":986,"rules":["R2"],"verdict":"no_issue","detail":"E15-0174 と同内容。","before":"","after":""},
+{"line":1007,"rules":["R2"],"verdict":"no_issue","detail":"E15-0203 と同文。","before":"","after":""},
+{"line":1018,"rules":["R2"],"verdict":"no_issue","detail":"E15-0055 と同内容で、運用実績1事例（試算比）の留保も保たれている。","before":"","after":""},
+{"line":1037,"rules":["R2"],"verdict":"no_issue","detail":"E15-0090・E15-0115 の数値の種類（実証値・試算値・見込み・推計・運用実績）をまとめたもので、強めていない。","before":"","after":""},
+{"line":1090,"rules":["R4"],"verdict":"no_issue","detail":"原本シナリオB（E15-0181）の帰結どおりで、条件付きシナリオであることは 16.1 冒頭に明記。仮説の状態は 9.3 に記載。","before":"","after":""},
+{"line":1151,"rules":["R2"],"verdict":"no_issue","detail":"誤解として挙げ、E15-0052 どおり 50% は循環風量の削減でランニングコスト30%と書き分けられていると否定している。","before":"","after":""}
+],
+"fixes":[
+{"file":"learning/04_equipment/E15_SHIMIZU.md","change":"9.4 の表の下に H-GCN-E-01 の台帳要旨（竣工コホート型の意味）を追加","reason":"E15-Q040","unit_ids":["E15-0212","E15-0083"]},
+{"file":"learning/04_equipment/E15_SHIMIZU.md","change":"12.2 流れ3・流れ4で維持された仮説 H-GCN-E-05・H-GCN-E-10 に版と検証状態を添えた","reason":"監査候補 line 835・842（R4）","unit_ids":["E15-0124","E15-0125"]},
+{"file":"learning/07_questions/E15.json","change":"Q028 の問題文に▲の意味と差し引く向きを明記","reason":"E15-Q028","unit_ids":["E15-0062"]},
+{"file":"learning/08_answers/E15.json","change":"Q040 の reasoning・conditions、Q070 の conditions に追記","reason":"E15-Q040・Q070","unit_ids":["E15-0212","E15-0068","E15-0069"]}
+],
+"validator_ok":true}

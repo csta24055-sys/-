@@ -1,0 +1,59 @@
+{
+ "report_id": "G08",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G08-Q032",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "23.91%と、為替が分子と分母を同時に動かすため純効果の符号が一定しないという説明が一致。"
+  },
+  {
+   "id": "G08-Q060",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "二つの検証のmixedの理由と、第3予測がRA/RB系列未取得で未検証である点が一致。"
+  },
+  {
+   "id": "G08-Q021",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "CF3項目・設備投資の値と、投資CFが小さい理由は推測で内訳未確認という限定が一致。"
+  },
+  {
+   "id": "G08-Q013",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "約417億円減と、赤字は粗利の崩落によらないという読み（推論・弱）が一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 546,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G08-0071（OCI主導は当社の日本基準期の経路として扱い、一般化は住友商事データで不成立）に沿って、むしろ強めて読まないよう注意している文。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1134,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G08-0084のW6V検証（予測2は住友商事のデータで不支持、V-VAL-G-005 mixed）に沿った誤りの指摘で、原本より強い主張ではない。",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

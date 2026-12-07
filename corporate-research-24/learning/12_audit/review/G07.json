@@ -1,0 +1,110 @@
+{
+ "report_id": "G07",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G07-Q074",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "14.1と5.7で、自社開示依存・株価の二次データ・配当込み未算出、PER低下と利益増の並行、FY2025以降の倍率未算出などの限定まで一致。"
+  },
+  {
+   "id": "G07-Q023",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "0.42×1,000＝420億円で一致。"
+  },
+  {
+   "id": "G07-Q037",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "4.4から「ウ」。一致。"
+  },
+  {
+   "id": "G07-Q024",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "約0.45で範囲内。一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 27,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G07-0145の末尾の文と同文で、判定が未確定であることを述べている。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 63,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "「決定的に重要」は学習上の注意喚起で、研究結果を強める主張ではない。親会社と事業子会社の二層（G07-0048）と、判断主体の逆読みが監査で指摘された点（4.4、G07-0161）に対応する。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 122,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "用語の定義であり、仮説を法則として教えていない。G07-0115は中間値での方向確認（mixed・中間、通期で再判定）を述べており定義と整合。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 736,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "比の定義を揃えるという読み方の助言。G07-0117のW7修正（128%は範囲不一致のため実行率に用いない）に沿う。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 780,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "「検定不能」をデータが無いため判定できない意味とする説明は、G07-0111（改革前の部門別利益が無いため検定不能）と整合。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 790,
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "候補文は「暫定」「通期で確定させる必要」とG07-0145どおり。H-XG-03の版・状態（v1、旧版、後継H-ALL-G-02）は9.2・9.6で明示されている。直前の「確定に近い」は暫定でないcontradicts（G07-0113・0114）を指し、強めていない。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1110,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G07-0145の「変わりうる」「確定させる必要がある」をそのまま保っている。",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

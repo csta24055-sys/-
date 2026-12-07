@@ -1,0 +1,68 @@
+{
+ "report_id": "G19",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G19-Q087",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "会計値・市場評価・ESGの不一致の3点が一致（自分の解答は公式サイト未取得なども加えたが矛盾しない）。"
+  },
+  {
+   "id": "G19-Q050",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "8.1の表から3仮説の要約と出発点を対応させられ一致。"
+  },
+  {
+   "id": "G19-Q011",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "誤り（純利益はFY2025がFY2017を上回る）で一致。"
+  },
+  {
+   "id": "G19-Q022",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "約2.18倍、低配当性向による留保の読み、評価差額を分解していない限界が一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 667,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "no_issue",
+   "detail": "G19-0114と同文で、状態を主張する文ではない。H-GCN-G-016の状態（本文は未検証、台帳はinconclusive 2・mixed 2）の食い違いは9.2の注意（599行）で説明済みで、9.1・9.2の表に版（v1・登録済み・現行）がある。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 961,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "fixed",
+   "detail": "原本G19-0157はこの欄を「観察点」とし「結果は未確認である」と添えるが、教材は但し書きを落とし、範囲が確定すると予想されるかのような形になっていた。原本の注意を戻した。",
+   "before": "| JVの代表として下請の労働管理にどこまで責任を負うかの範囲が確定する | 〔G19-0157〕 |",
+   "after": "| 観察点：JVの代表として下請の労働管理にどこまで責任を負うかの範囲が確定する。結果は未確認である | 〔G19-0157〕 |"
+  }
+ ],
+ "fixes": [
+  {
+   "file": "learning/03_general/G19_TAKENAKA.md",
+   "change": "16.2 シナリオ6に「観察点」と「結果は未確認である」を復元",
+   "reason": "原本の注意の脱落（R2）",
+   "unit_ids": [
+    "G19-0157"
+   ]
+  }
+ ],
+ "validator_ok": true
+}

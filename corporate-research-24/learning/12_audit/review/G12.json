@@ -1,0 +1,49 @@
+{
+ "report_id": "G12",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G12-Q063",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "16.1シナリオEと9.6からG-03の予測1と反証条件を特定でき一致。"
+  },
+  {
+   "id": "G12-Q069",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "誤。実施主体かは原本に無く、シナリオDの条件として扱う点が一致。"
+  },
+  {
+   "id": "G12-Q026",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "3.63倍（原本の約4倍）で一致。"
+  },
+  {
+   "id": "G12-Q038",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "5.92%で一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 426,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "no_issue",
+   "detail": "H-RED-G-009を「v1・registered（現行）」「V-TOBU_REAL_ESTATE-GR-008（判定保留）」と記す。原本G12-0089（v1・registered、判定保留）および仮説台帳（v1、登録済み・現行、inconclusive 1）と一致し、状態の誤りは無い。",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

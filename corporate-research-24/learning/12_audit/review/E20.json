@@ -1,0 +1,157 @@
+{
+ "report_id": "E20",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [],
+ "audit_candidates": [
+  {
+   "line": 420,
+   "rules": [
+    "R5"
+   ],
+   "verdict": "no_issue",
+   "detail": "数値を含まない。H-SANKI-E-01 への反例（K-HVC-E-003、V-TAKASAGO-ER-003 contradicts）は原本 E20-0155・E20-0164 のとおりで、直前の箇条〔E20-0029〕の観察と対応する。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 446,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E20-0072 と同内容（『可能性がある』の限定を保つ）。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 452,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E20-0130 と同内容。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 492,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E20-0140 と同文。直後に W7 修正の限定と未確認事項も記されている。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 511,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E20-0146 と同文で、『規模は開示されていない』の限定と、証拠IDのない考察である旨の注記もある。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 576,
+   "rules": [
+    "R5"
+   ],
+   "verdict": "no_issue",
+   "detail": "表の読み方の説明文で、節番号以外の数値は無い。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 644,
+   "rules": [
+    "R5"
+   ],
+   "verdict": "no_issue",
+   "detail": "反証窓の考え方の説明例で数値は無く、K-HVC-E-001 の再検証（E20-0162）の論理と一致する。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 853,
+   "rules": [
+    "R5"
+   ],
+   "verdict": "fixed",
+   "detail": "引用のない文で『約1年分以上』と書いていた。原本 E20-0190 は B を『約1.0〜1.2年分』とする。値を原本の表記に合わせ、引用を付けた。",
+   "before": "1. B が完工の約1年分以上あるので、需要の変化は売上構成に遅れて現れうる。",
+   "after": "1. B が完工の約1.0〜1.2年分あるので、需要の変化は売上構成に遅れて現れうる〔E20-0190〕。"
+  },
+  {
+   "line": 982,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "fixed",
+   "detail": "表の帰結は条件付き（引き金が満たされれば棄却）で状態の誤りではないが、16.1 では H-SHINRYO-ER-02 の版・状態（v3、registered、inconclusive 2）が添えられていなかった。表直下のシナリオ E の注記に版と状態を添えた。",
+   "before": "引き金が満たされれば H-SHINRYO-ER-02 は棄却され",
+   "after": "引き金が満たされれば H-SHINRYO-ER-02（v3、登録済み・未確立。W6V の V-VAL-E-055 は inconclusive）は棄却され"
+  },
+  {
+   "line": 989,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "fixed",
+   "detail": "同上（シナリオ E の注記の文そのもの）。E20-0203 の『registered・未確立、V-VAL-E-055：inconclusive』を添えた。",
+   "before": "引き金が満たされれば H-SHINRYO-ER-02 は棄却され（3社のいずれかで成立すれば足りる）",
+   "after": "引き金が満たされれば H-SHINRYO-ER-02（v3、登録済み・未確立。W6V の V-VAL-E-055 は inconclusive）は棄却され（3社のいずれかで成立すれば足りる）"
+  },
+  {
+   "line": 989,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E20-0203 の『引き金に当たらない場合』と同内容。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1008,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E20-0216 の指摘4件の要約で一致。判定 needs_fix も直前行にある。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1013,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "監査指摘（因果の断定・定義の混在・一般化）を学習上の注意としてまとめた文で、E20-0216 の内容を強めていない。",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [
+  {
+   "file": "04_equipment/E20_TAKASAGO.md",
+   "change": "13.3 導出1：B の大きさを原本の『約1.0〜1.2年分』に合わせ〔E20-0190〕を付けた",
+   "reason": "R5：引用のない数値の表記を原本に合わせる",
+   "unit_ids": [
+    "E20-0190"
+   ]
+  },
+  {
+   "file": "04_equipment/E20_TAKASAGO.md",
+   "change": "16.1 シナリオ E の注記：H-SHINRYO-ER-02 に版と検証状態を添えた",
+   "reason": "R4 候補：仮説に版と検証状態を添える",
+   "unit_ids": [
+    "E20-0203"
+   ]
+  }
+ ],
+ "validator_ok": true
+}

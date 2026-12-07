@@ -1,0 +1,139 @@
+{
+ "report_id": "G09",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G09-Q070",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "12.7で解けた。「反例なし」は住友商事の範囲の記述、損失の連続は後継では条件でない、の2点が公式と一致（独立解答はV-ALL-G-004の比0.82と後継の判定状態も付記）"
+  },
+  {
+   "id": "G09-Q082",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "9.4・11.2で解けた。誤、支持は子会社層の非反応のみで内部成長側は検定対象なし、が一致"
+  },
+  {
+   "id": "G09-Q001",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "4.1・3.1で解けた。連結企業集団、327社・192社が一致"
+  },
+  {
+   "id": "G09-Q080",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "16.1・9.3で解けた。シナリオ4、経常的悪化と一過性が同程度、バッファー△300億円、シナリオ3との違い（評価損主因、H-TRG-G-05）が一致"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 25,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G09-0143の文（後者は外乱の局面で数年〜10年以上の遅れを伴って確定した）と同一。強めていない",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 63,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "ΔlnER＝ΔlnE−ΔlnTAは定義から成り立つ恒等式で、一般的な定義として正しい。続けて「仮説になるのはどちらの項が効くか等の主張」と区別しており、仮説を法則として教えていない",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 229,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "「損失の確定に10年以上かかった」はG09-0082と同一",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 229,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "遅れτの観測例としての使用はG09-0118（アンバトビーで10年以上・4回の計上）と一致",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 422,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G09-0082と同一",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 707,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "構造モデルの問いを立てる文（「まとめられるか」）で、主張を含まない。G09-0123は図示の導入で整合",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 724,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "表の値（年、アンバトビーで10年以上・4回の計上）はG09-0118と同一",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 738,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "関係1はG09-0124の図（外乱m─遅れτ：評価の確定→一過性o→当期利益g）の読み下しで、原本の矢印と一致",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 767,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G09-0125の文と同一（取得から数年〜10年以上を経て外乱の局面で確定）",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 922,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G09-0143と同一",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

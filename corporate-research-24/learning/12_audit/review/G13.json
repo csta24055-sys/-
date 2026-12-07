@@ -1,0 +1,79 @@
+{
+ "report_id": "G13",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G13-Q009",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "4.2で解けた。7.5%→15.3%→23.8%、2016年6月の指名委員会等設置会社への移行（15名中独立社外7名）が一致"
+  },
+  {
+   "id": "G13-Q063",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "9.4・11.1・12.5で解けた。順序は成立・固定資産シェアは低下傾向、範囲限定と順序・傾向での予測のH-MEC-GR-001、V-VAL-G-035 inconclusiveが一致"
+  },
+  {
+   "id": "G13-Q090",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "13.2・13.5・17.3で解けた。誤、保存則・線形性を仮定しない、資本配分は意思決定、が一致"
+  },
+  {
+   "id": "G13-Q099",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "16.1・9.4で解けた。固定資産シェア60%割れの方向、シナリオBとの同時発生で上昇が止まる、H-MEC-GR-001の予測2が一致"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 146,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G13-0014の「撤退の確定的な経緯（時期、損失額）は未確認である」と同一",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 463,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "no_issue",
+   "detail": "G13-0125の現在の扱い（「丸の内優先配分」は棄却。改訂版H-RED-G-001へ）と一致し、H-MEC-G-01は「旧版」と明記。H-RED-G-001の版・状態（v2・登録済み、mixed）は次の行と9.2で示されている",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 761,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G13-0178と同一（未確認のまま残る点）",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 865,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G13-0178と同一",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

@@ -1,0 +1,89 @@
+{
+ "report_id": "E25",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "E25-Q086",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "16.3・11.7 から4段目まで・標本内・独立の検定の条件と解け、公式解答と一致。"
+  },
+  {
+   "id": "E25-Q050",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "9.6 の料金形態の確認状況から イ。一致。"
+  },
+  {
+   "id": "E25-Q012",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "4.3 の表（未確認→間接）と 4.5 の理由。一致。"
+  },
+  {
+   "id": "E25-Q048",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "16.2 の手順で(a)型、成果連動で反証条件にかかわり1件では足りない、と解け一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 598,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E25-0140 の本文（『中部電力では、研究所が評価・実証を担い、設計・施工・運転はグループ会社が担う（V-CHUBU-ER-008、混合）』）と同文。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 895,
+   "rules": [
+    "R6"
+   ],
+   "verdict": "no_issue",
+   "detail": "一般層の反例 K-EXEO-GR-001 への言及は原本 E25-0206 自体が行っており、教材は同じ段落で『層の独立のため一般層の記録の本文を読んでおらず（ID の存在のみ確認）、照合は統合監査の要約の範囲』と原本の限定を保っている。層の混同ではない。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 895,
+   "rules": [
+    "R6"
+   ],
+   "verdict": "no_issue",
+   "detail": "同じ行の後半（H-XG-01 は一般層の統合で H-ALL-G-05 に改訂）。E25-0206 の記載どおりで、在庫表（H-XG-01 旧版、後継 H-ALL-G-05 v2 registered）とも一致。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 939,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "E25-0246 の変更点の要約で、H-VAL-E-005 を法則として教えていない。直前の表で『登録、検証記録なし』と状態が示され、在庫表とも一致。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1251,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "強めた言い方を正す練習の文で、E25-0141（識別できない、競合仮説 H-ALL-EF-08）と一致。R1 の逆。",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

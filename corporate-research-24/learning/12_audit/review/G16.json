@@ -1,0 +1,59 @@
+{
+ "report_id": "G16",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G16-Q019",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "4.2で解けた。38.12%が一致"
+  },
+  {
+   "id": "G16-Q020",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "4.2で解けた。11.09%、約11%と一致が一致"
+  },
+  {
+   "id": "G16-Q025",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "16.1で解けた。引き金、海外利益率4.5%未満（H-GCN-G-005）、前例（400億円減・ミャンマー）、反対の場合の振れが一致"
+  },
+  {
+   "id": "G16-Q042",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "5.4・6.2で解けた。3.52倍が一致"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 37,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "「どの結論も常にそうなるという法則ではない」は結論を弱める注意書きで、引用単位（G16-0134・0135・0087・0139：識別できない、弱い、未検証の改訂版）と整合",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 477,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G16-0073と同一。原本の留保（法的主張の当否や倫理的評価を行わない）も次の行で保たれている",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

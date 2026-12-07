@@ -1,0 +1,21 @@
+{
+ "report_id": "E-X",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {"id": "E-X-Q040", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "pass", "note": "双日PUE1.11・SCSK目標1.3、丸紅は共同出資・提携先、資本の組み方の差、豊田通商発の仮説はSCSKで反証。一致。"},
+  {"id": "E-X-Q004", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "pass", "note": "0／2（伊藤忠、三菱地所設計）／1（伊藤忠）、クラスタの粒度。一致。"},
+  {"id": "E-X-Q011", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "pass", "note": "HVC 0.64・TRS 0.34、索引比 PWR 0.17・TRS 0.15。一致。"},
+  {"id": "E-X-Q006", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "fixed", "note": "グループで空調会社を保有し本体の不在と両立、は一致。公式解答の「本体→グループ（間接→直接）」は 4.5（双日＝間接）だけでは読めず 4.3 の表（E25-0106）にあるため同節を追加。"},
+  {"id": "E-X-Q039", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "fixed", "note": "6.6%で反例、後継は「連結に大型燃焼資産を持たない商社」に限定し住友商事を適用外。一致。公式解答の「反証条件（5%以上）」は指定節に無く（E07のみ）、「大型火力」も指定節の表現でないため、指定節の記述（大型燃焼資産・発電資産に支配）に置き換え。"},
+  {"id": "E-X-Q042", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "fixed", "note": "関電工は本体で形成・研究あり、エクシオは子会社・相互保有先、H-VAL-E-006（未検証）、M1′で反例候補。一致。公式解答の「九電工・きんでん・トーエネック・ユアテックも同様」は指定節に無いため削除。H-EXEO-ER-001 の状態は指定節に無いが、問いの「状態」は H-VAL-E-006 を指すと読めるため可解と判断。"}
+ ],
+ "audit_candidates": [],
+ "fixes": [
+  {"file": "learning/07_questions/E-X.json", "change": "E-X-Q006 の textbook_sections に E25:4.3、unit_ids に E25-0106 を追加", "reason": "公式解答の「間接→直接」は 4.3 の役割×会社表にあり、指定節 4.5（双日＝間接）とは層（本体/グループ）が違って見える", "unit_ids": ["E25-0106"]},
+  {"file": "learning/08_answers/E-X.json", "change": "E-X-Q006 の textbook_sections に E25:4.3 を追加（問題と一致させる）", "reason": "同上", "unit_ids": ["E25-0106"]},
+  {"file": "learning/08_answers/E-X.json", "change": "E-X-Q039 の解答「大型火力を連結しているため…反証条件（5%以上）が成立した」を「大型燃焼資産（発電資産）を連結しており、Scope1+2 が発電資産に支配されるため…反例 K-XE-009 になった」に修正", "reason": "5%の反証条件は指定節に無い（教材に無い知識が必要）。指定節 E09:15.2・15.3 の記述に合わせた", "unit_ids": ["E09-0142", "E09-0165"]},
+  {"file": "learning/08_answers/E-X.json", "change": "E-X-Q042 の解答から「（九電工・きんでん・トーエネック・ユアテックも同様）」を削除", "reason": "指定節に無い企業の記述（教材に無い知識が必要）", "unit_ids": ["E23-0110"]}
+ ],
+ "validator_ok": true
+}

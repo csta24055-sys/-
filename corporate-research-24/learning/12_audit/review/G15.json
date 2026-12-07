@@ -1,0 +1,30 @@
+{
+ "report_id": "G15",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [],
+ "audit_candidates": [
+  {
+   "line": 714,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "G15-0139（V-SHIMIZU-GF-001 mixed、売却との連動は弱い、registered）とG15-0216（断定を未検証仮説としての記述に改めた）に一致。同じ節でH-SHIMIZU-GR-02はv2・登録済みと明記されている。法則として教えていない",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 967,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "「確立した機構ではなく、mixedの仮説である」はG15-0130（清水固有の機構として確立していない、未検証仮説H-SHIMIZU-GR-02）と整合し、台帳の状態（inconclusive 1・mixed 1）とも矛盾しない",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

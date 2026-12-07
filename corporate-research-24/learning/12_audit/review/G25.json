@@ -1,0 +1,79 @@
+{
+ "report_id": "G25",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G25-Q022",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "5.5で解けた。0.55〜1.95、6件、東電2局面とエクシオが一致"
+  },
+  {
+   "id": "G25-Q023",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "5.5・3.1で解けた。0.72・1.95、2.47pt/年が一致"
+  },
+  {
+   "id": "G25-Q031",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "6.5・7.7で解けた。クラスタ内−0.19（p=0.42）、表2の商社と総合建設の値、業界の並び方による連関が一致"
+  },
+  {
+   "id": "G25-Q077",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "12.6・14.1で解けた。C-XG-015は主張なのでKを作らずC-ALL-GF-006で経常段階に限定、が一致"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 664,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "no_issue",
+   "detail": "G25-0255（H-ALL-G-06は未検証のまま）と一致し、台帳（登録済み・現行、検証記録なし）とも整合",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 679,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "G25-0258（反対方向への傾きは弱く、確定は中計最終年度）と同一。H-XG-03は9.3の表で旧版・後継H-ALL-G-02と示されており、法則として教えていない",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 858,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G25-0403と同一（暫定判定）",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1039,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G25-0403と同一",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

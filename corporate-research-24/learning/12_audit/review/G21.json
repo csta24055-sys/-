@@ -1,0 +1,99 @@
+{
+ "report_id": "G21",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G21-Q003",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "2.4・5.4で解けた。誤、欠測はゼロではなく「該当なし」が一致"
+  },
+  {
+   "id": "G21-Q020",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "6.1・1.2で解けた。二つの事象と、別の系（共有する局面と固有の所有構造）なので因果で結ばない理由が一致"
+  },
+  {
+   "id": "G21-Q066",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "16.2・9.2・9.4で解けた。条件B、一時効果、H-SHINRYO-G-01の持続仮説とH-SHINRYO-GR-01の棄却が一致"
+  },
+  {
+   "id": "G21-Q071",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "15.3で解けた。資本配分の別経路と9月決算による半年早い観測の2点が一致（公式は「配当性向・成長投資枠」型との対比も付記。教材13.8・原本G21-0160に記載あり）"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 386,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G21-0033と同一（計4件程度）",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 628,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "no_issue",
+   "detail": "G21-0165の反証条件と同一。同じ節の見出しでH-SHINRYO-GR-02は「v3・登録済み・未検証」と明記され、台帳（registered、inconclusive 1）と矛盾しない",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 640,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "no_issue",
+   "detail": "G21-0163の反証条件と同一。H-SHINRYO-GR-01は同節で「v2・登録済み・未検証」と明記され、台帳と整合",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 794,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "no_issue",
+   "detail": "G21-0125と同一（原仮説の「大半を分配」は棄却、改訂版は累計で予測）。改訂版の版・状態は9.3に明記",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1056,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "no_issue",
+   "detail": "条件Dの表の行で、G21-0165と同一",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1117,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "誤解の例として掲げ、直後に「n=5の記述統計で、弱く整合・部分成立にとどまる」と正しており、G21-0100・0149・0153と整合",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

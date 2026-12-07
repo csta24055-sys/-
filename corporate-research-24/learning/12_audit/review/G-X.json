@@ -1,0 +1,23 @@
+{
+ "report_id": "G-X",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {"id": "G-X-Q028", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "pass", "note": "G23:15.2で反例ではなく適用範囲外の確認、G25:9.4でH-VAL-G-04（v3）登録済み・現行・検証記録なし。一致。"},
+  {"id": "G-X-Q039", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "fixed", "note": "要旨とH-EIC-G-010（v1、inconclusive 2、未決着）は一致。公式解答のV-KANDENKO-GR-006（mixed）と「内部データだけでは持分と取引を識別できない」は指定節に無く G23:11.4 にあるため、同節を textbook_sections に追加。"},
+  {"id": "G-X-Q014", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "fixed", "note": "会社別分岐→H-VAL-G-07、職能別採用で総合職型と逆、は一致。公式解答の H-TOBU_REAL_ESTATE-GR-001・「両立する」分岐は G14:9.3 にあるため同節を追加。"},
+  {"id": "G-X-Q010", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "pass", "note": "二峰の2社中央値はどちらの姿も表さず被覆も無い、「約0.5」は総合建設に限定。一致。"},
+  {"id": "G-X-Q041", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "pass", "note": "関電は黒字7期でも9年、H-XG-04→H-KEPCO-GR-02（inconclusiveに訂正）→H-ALL-G-01（v3、未検証）。一致。"},
+  {"id": "G-X-Q043", "solvable_from_textbook": "yes", "matches_official": true, "verdict": "fixed", "note": "挑戦先・後継・定義由来か否かは一致。公式解答の還元先「新菱」は G21:15.3（高砂・三機・関電工へ還元）と食い違うため削除。H-TRS-G-07・H-XG-01 の要旨は指定節外（G07:9.6、G25:12.4）だったため両節を追加。"}
+ ],
+ "audit_candidates": [],
+ "fixes": [
+  {"file": "learning/07_questions/G-X.json", "change": "G-X-Q039 の textbook_sections に G23:11.4 を追加", "reason": "公式解答の V-KANDENKO-GR-006（mixed）と持分・取引の識別不能が指定節に無かった（教材に無い知識が必要）", "unit_ids": ["G23-0100"]},
+  {"file": "learning/08_answers/G-X.json", "change": "G-X-Q039 の textbook_sections に G23:11.4 を追加（問題と一致させる）", "reason": "同上", "unit_ids": ["G23-0100"]},
+  {"file": "learning/07_questions/G-X.json", "change": "G-X-Q014 の textbook_sections に G14:9.3 を追加", "reason": "公式解答の H-TOBU_REAL_ESTATE-GR-001 と「両立する会社別分岐」が G14:15.1 に無かった", "unit_ids": ["G14-0227"]},
+  {"file": "learning/08_answers/G-X.json", "change": "G-X-Q014 の textbook_sections に G14:9.3 を追加（問題と一致させる）", "reason": "同上", "unit_ids": ["G14-0227"]},
+  {"file": "learning/07_questions/G-X.json", "change": "G-X-Q043 の textbook_sections に G07:9.6・G25:12.4、unit_ids に G07-0126 を追加", "reason": "公式解答の H-TRS-G-07（負債削減・還元へ）と H-XG-01（専門工事層は−1pt以内）の要旨が指定節に無かった", "unit_ids": ["G07-0126", "G25-0290"]},
+  {"file": "learning/08_answers/G-X.json", "change": "G-X-Q043 の textbook_sections に G07:9.6・G25:12.4 を追加し、解答の「高砂・三機・関電工・新菱へ還元された」を「高砂・三機・関電工へ還元された」に修正", "reason": "G21:15.3（G21-0129）は還元先を高砂・三機・関電工とし、新菱は発見元（企業の混同）", "unit_ids": ["G21-0129", "G07-0126", "G25-0290"]}
+ ],
+ "validator_ok": true
+}

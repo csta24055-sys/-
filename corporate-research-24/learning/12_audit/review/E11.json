@@ -1,0 +1,46 @@
+{"report_id":"E11",
+"flagged":[
+{"id":"E11-Q006","verdict":"pass","defect":"教材が倍率を小数第1位で示すだけとの指摘だが、設問は計算を求めており 5.1 の値から容易に計算できる。解き手の答えは公式解答と一致。","action":"なし"},
+{"id":"E11-Q008","verdict":"fixed","defect":"0.105% の分母（Scope3）の合計値が教材に無く、5.8 の「取扱物の上流排出」は下流のカテゴリー10を含む分母の説明として大まか（原本 E11-0095 の言い方）。","action":"5.8 に分母の注意（Scope3 は下流のカテゴリー10なども含み、カテゴリー1だけを分母にすると比率はやや大きい）を〔E11-0056, E11-0095〕付きで追加。公式解答 conditions に同旨を追記。"},
+{"id":"E11-Q012","verdict":"fixed","defect":"「円の対ドルレートの変化率」は円/US$ の数値の変化率（+9.13%）とも円の価値の変化率（−8.36%）とも読め、正答が一意でなかった。","action":"問題文を「円/US$ で表した PL レートの数値の変化率」に限定。"},
+{"id":"E11-Q025","verdict":"pass","defect":"機械照合の不一致のみ（販管費／販売管理費の表記差）。内容一致。","action":"なし"},
+{"id":"E11-Q039","verdict":"fixed","defect":"原本自体が v1 の予測1を「2%未満」（E11-0171）、v2 の内容を「1%未満」（E11-0161）と記し、違いを説明していない（原本の記載の揺れ）。","action":"9.6 に閾値の注意を追加（それぞれ原本の記載に従う）。公式解答 conditions に同旨を追記。"},
+{"id":"E11-Q044","verdict":"fixed","defect":"問題文の「仮説の他の予測」が教材の範囲（中心の予測と予測2）を超えて読めた。閾値40,433百万円の由来は原本にも無い。","action":"問題文を「仮説の予測2や上期の途中経過」に限定。"},
+{"id":"E11-Q047","verdict":"pass","defect":"解き手は partial としたが、答えは公式解答と一致し、11.3・16.2 から導ける。","action":"なし"},
+{"id":"E11-Q048","verdict":"fixed","defect":"H-TRS-E-005 が v2・旧版なのに予測2が未決として残る関係と、期限「2027年まで」と将来像2の引き金（2027年3月末）の関係が教材で説明されていなかった。","action":"11.3 に H-TRS-E-005 は v2・旧版（後継 H-MISI-ER-01）だが原本は予測2の期限到来を未決として残すこと、期限の暦年末／年度末は原本に明示が無いことを注記。公式解答 conditions に同旨を追記。"},
+{"id":"E11-Q061","verdict":"fixed","defect":"問題文の「技術職がない」は教材・原本（E11-0127「上位ページに現れない」）より強い前提だった。","action":"問題文を「職務として現れる証拠は見つからない」と読む根拠、に弱めた。"},
+{"id":"E11-Q063","verdict":"fixed","defect":"16.3 の導入が4例すべてを「強めすぎた書き方を弱めた例」とまとめていたが、代理値→開示値などは定義の区別で、枠組みと例が一致しなかった。3例の選び方も複数ある。","action":"16.3 の導入と問題文を「強めすぎた書き方や、確認の段階・値の定義を取り違えた書き方を改めた例」に修正。公式解答 conditions に4例のうち任意の3例で可と注記。"},
+{"id":"E11-Q073","verdict":"pass","defect":"「確認の状態」の対象が曖昧との指摘だが、公式解答は出来事と付随事項（取得完了は未確認）を区別して示しており、解き手の答えも同内容。","action":"なし"},
+{"id":"E11-Q074","verdict":"fixed","defect":"証書付き電力を RE・EF のどちらの項とするか、電動フォークリフトの電力側への影響について、正答の幅が示されていなかった。","action":"公式解答 conditions に、証書付き電力は RE・EF のどちらでも可、電動化に伴う E_bg の増減は原本で扱われていないことを注記。"},
+{"id":"E11-Q078","verdict":"fixed","defect":"13.2 の表は P$・FX・π について単位のみで観測状況を記していない（原本 E11-0178・0179 も同じ）のに、問題文が観測状況を求めていた。","action":"問題文を「13.2 の表の「単位・観測状況」欄の記載（観測状況の記載が無いものは単位）」に修正。"}
+],
+"compare_samples":[
+{"id":"E11-Q068","matches_official":true,"verdict":"pass","note":"取扱品、金属屋根工事会社とライフライン用パイプメーカー、掲載の無い業種（空調・衛生設備工事、熱供給、ビル設備管理）で一致。"},
+{"id":"E11-Q031","matches_official":true,"verdict":"pass","note":"(1)貸主側 (2)電炉メーカー (3)加工・物流拠点 (4)評価・証明の列と顧客基盤で一致。"}
+],
+"solve_samples":[],
+"audit_candidates":[
+{"line":84,"rules":["R6"],"verdict":"no_issue","detail":"総合層登録資料のうち S-MISI-G-008・G-017 を設備層が自ら再読して引用したことは E11-0011 どおりで、層の混同は無い。","before":"","after":""},
+{"line":84,"rules":["R6"],"verdict":"no_issue","detail":"S-MISI-G-001 を会社同定・境界の記録としてのみ参照し根拠に使わないことは E11-0011 どおり。","before":"","after":""},
+{"line":157,"rules":["R6"],"verdict":"no_issue","detail":"E11-0024 の「同資料は設備層では再読しておらず、会社同定の記録としてのみ参照」と一致。","before":"","after":""},
+{"line":419,"rules":["R2"],"verdict":"no_issue","detail":"E11-0116 と同文（間接の関係）。","before":"","after":""},
+{"line":457,"rules":["R2"],"verdict":"no_issue","detail":"E11-0146 と同文。","before":"","after":""},
+{"line":475,"rules":["R2"],"verdict":"no_issue","detail":"E11-0212 と同文で、同じ結論項目内に H-MISI-ER-01 は未検証と明記。約0.1% が算出値（証拠弱）であることは 5.8 の囲みで注意している。","before":"","after":""},
+{"line":653,"rules":["R1"],"verdict":"no_issue","detail":"E11-0164 と同文で、観測指標の観測可能性の制約を述べるもの。H-MISI-ER-01 の版・状態は 9.2 の見出しと 9.1 の表に明記。法則として教えていない。","before":"","after":""},
+{"line":746,"rules":["R2"],"verdict":"no_issue","detail":"K_cert の意味は E11-0183 どおり。「定性的」は観測状況の欄で数値が無いことを示すだけで、原本より強い説明ではない。","before":"","after":""},
+{"line":872,"rules":["R6"],"verdict":"no_issue","detail":"E11-0233 の監査・修正経緯の要約で、層の混同は無い。","before":"","after":""},
+{"line":896,"rules":["R2"],"verdict":"no_issue","detail":"E11-0202 と同内容。","before":"","after":""},
+{"line":913,"rules":["R4"],"verdict":"fixed","detail":"条件付き将来像の中で H-MISI-ER-01 の帰結を述べるのに版と検証状態が添えられていなかった（内容自体は E11-0207 どおり）。","before":"この場合、H-MISI-ER-01 の経路(b)の「需要創出」部分は縮小または棄却となる。","after":"この場合、H-MISI-ER-01（v3、登録済み・W6V inconclusive）の経路(b)の「需要創出」部分は縮小または棄却となる。"},
+{"line":937,"rules":["R2"],"verdict":"no_issue","detail":"E11-0100 の場合分け（汎用のみかサプライヤー別を含むかは出典開示まで判別できない）と一致し、強めていない。","before":"","after":""},
+{"line":950,"rules":["R6"],"verdict":"no_issue","detail":"E11-0011・E11-0233 どおり。","before":"","after":""}
+],
+"fixes":[
+{"file":"learning/04_equipment/E11_MISI.md","change":"5.8 に 0.105% の分母（Scope3、下流カテゴリー10を含む）の注意を追加","reason":"E11-Q008","unit_ids":["E11-0056","E11-0095"]},
+{"file":"learning/04_equipment/E11_MISI.md","change":"9.6 に v1 予測1（2%未満）と v2（1%未満）の閾値の注意を追加","reason":"E11-Q039（原本の記載の揺れ）","unit_ids":["E11-0171","E11-0161"]},
+{"file":"learning/04_equipment/E11_MISI.md","change":"11.3 に H-TRS-E-005 が v2・旧版であることと期限の注記を追加","reason":"E11-Q048","unit_ids":["E11-0166"]},
+{"file":"learning/04_equipment/E11_MISI.md","change":"16.1 将来像2の H-MISI-ER-01 に版・状態を添えた","reason":"監査候補 line 913（R4）","unit_ids":["E11-0207"]},
+{"file":"learning/04_equipment/E11_MISI.md","change":"16.3 の導入を例の性格に合わせて修正","reason":"E11-Q063","unit_ids":["E11-0100","E11-0078","E11-0034","E11-0233"]},
+{"file":"learning/07_questions/E11.json","change":"Q012・Q044・Q061・Q063・Q078 の問題文を限定・修正","reason":"上記 flagged","unit_ids":["E11-0060","E11-0162","E11-0127","E11-0178","E11-0179"]},
+{"file":"learning/08_answers/E11.json","change":"Q008・Q039・Q048・Q063・Q074 の conditions に注記","reason":"上記 flagged","unit_ids":["E11-0095","E11-0171","E11-0166","E11-0085"]}
+],
+"validator_ok":true}
