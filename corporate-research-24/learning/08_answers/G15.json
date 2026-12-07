@@ -1,0 +1,1890 @@
+[
+ {
+  "id": "G15-Q001",
+  "answer": "2025年4月から2026年3月まで（2025-04〜2026-03）。",
+  "reasoning": "教材2.3は、原本の年度表記FYを4月〜翌3月とし、FY2025を2025-04〜2026-03と示す（G15-0005）。",
+  "prerequisites": [
+   "決算期（会計年度）の考え方"
+  ],
+  "textbook_sections": [
+   "2.3"
+  ],
+  "original_location": "G15-0005（reports/general/15_SHIMIZU.md L10-10）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "暦年の2025年や、2024-04〜2025-03と取り違えやすい。",
+  "conditions": "FYは決算期（4月〜翌3月）の表記で、取得日・発行日とは別に管理される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q002",
+  "answer": "ア",
+  "reasoning": "教材4.2：報告セグメントは当社建設事業・当社投資開発事業・道路舗装事業・その他の4区分で、道路舗装事業はFY2023に「その他」から分離された（G15-0005）。イ・ウ・エは区分名が教材の記述と異なる。",
+  "prerequisites": [
+   "教材4.2節の内容"
+  ],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "G15-0005（reports/general/15_SHIMIZU.md L10-10）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「建築」「土木」は建設事業の内訳（受注・繰越の区分）であって、報告セグメントではない点を混同しやすい。",
+  "conditions": "道路舗装事業はFY2023から独立した区分であり、それ以前は「その他」に含まれていた。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q003",
+  "answer": "①2022 ②日本道路 ③FY2022 ④FY2021",
+  "reasoning": "教材2.3・4.1：2022年3月に日本道路をTOBで連結子会社化し、FY2022の前後で連結の売上高と人員は不連続（G15-0004）。収益認識基準の変更（FY2021）と日本道路の連結化（FY2022）をまたぐ比較は調整していない（G15-0011）。",
+  "prerequisites": [
+   "教材2.3・4.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "4.1"
+  ],
+  "original_location": "G15-0004（reports/general/15_SHIMIZU.md L9-9）; G15-0011（reports/general/15_SHIMIZU.md L27-27）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-005",
+   "C-SHIMIZU-G-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "日本道路の完全子会社化（2025年12月）と連結子会社化（2022年3月）を取り違えやすい。",
+  "conditions": "長期系列の比較では、会計基準と連結範囲の変化を区別する必要がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q004",
+  "answer": "両年の間に、FY2021の収益認識基準の変更と、FY2022の日本道路の連結化（連結範囲の変化）があり、原本はそれらをまたぐ比較を調整していないため。数字の変化が実態の変化なのか、基準・範囲の変化なのかを区別できない。",
+  "reasoning": "教材2.3：日本道路の連結化でFY2022前後の連結売上高・人員は不連続（G15-0004）、基準変更と連結化をまたぐ比較は未調整（G15-0011）。4.4：連結従業員の増加には日本道路の連結化を含む（G15-0100）。13.5：経常利益率もFY2021の基準変更をまたぐ代理変数（G15-0189）。",
+  "prerequisites": [
+   "連結決算と連結範囲"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "13.5",
+   "4.4"
+  ],
+  "original_location": "G15-0004（reports/general/15_SHIMIZU.md L9-9）; G15-0011（reports/general/15_SHIMIZU.md L27-27）; G15-0189（reports/general/15_SHIMIZU.md L466-466）; G15-0100（reports/general/15_SHIMIZU.md L249-249）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-005",
+   "C-SHIMIZU-G-009",
+   "M-SHIMIZU-G-045"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結の数値の増加をそのまま有機的成長とみなしてしまう。",
+  "conditions": "比較を行うなら、連結範囲・会計基準の変化点をまたぐかを先に確認する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q005",
+  "answer": "子会社142社、関連会社23社。",
+  "reasoning": "教材4.1：企業集団は当社、子会社142社、関連会社23社で構成される（2026年3月末、G15-0003）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G15-0003（reports/general/15_SHIMIZU.md L8-8）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-040"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "子会社と関連会社の数を逆にしやすい。",
+  "conditions": "時点は2026年3月末。その後の子会社化（例：アメリカンエンジニアリングコーポレーションの予定）は含まれない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q006",
+  "answer": "一次資料の大半が会社自身の開示であり、異業種検証の感度分析（RUN-XG-04）では独立資料だけに限ると主要な結論が判定不能になることが示されたため。統治面では公取委の発表がnot_retrievedで、命令内容・課徴金額は未確認である。",
+  "reasoning": "教材2.4・14.1：一次資料の大半は会社自身の開示で、独立資料だけに限ると主要な結論が判定不能（G15-0010）。証拠の大半は自社開示で、公取委の発表はnot_retrieved（G15-0211）。",
+  "prerequisites": [
+   "教材2.4・14.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "14.1"
+  ],
+  "original_location": "G15-0010（reports/general/15_SHIMIZU.md L26-26）; G15-0211（reports/general/15_SHIMIZU.md L522-522）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「一次資料＝独立した資料」と思い込み、自社開示への依存を限界と認識しない。",
+  "conditions": "結論は法定開示（有報など）が正確であることを前提に成り立つ。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q007",
+  "answer": "約6.51倍。売上高（約1.6倍）よりはるかに大きく伸びており、売上規模の拡大よりも利益率（採算）の改善が利益の増加の主因だったと読める。",
+  "reasoning": "1,223÷188＝6.505…≒6.51倍（G15-0018、教材5.1は「約6.5倍」）。売上高は約1.6倍にとどまるので、利益の伸びは主に採算の改善による（5.1の利益率局面表：FY2011〜13の1.2〜2.0%→FY2025の5.9%、G15-0020）。",
+  "prerequisites": [
+   "教材5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G15-0018（reports/general/15_SHIMIZU.md L42-42）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "差（1,035億円）と倍率を混同する。",
+  "conditions": "FY2021の収益認識基準の変更、FY2022の日本道路連結化をまたぐ比較で、原本は調整していない（G15-0011）。",
+  "check": {
+   "expr": "1223/188",
+   "expected": "6.51",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q008",
+  "answer": "9.4pt（8.4−（−1.0））。5社中2番目に深い。",
+  "reasoning": "教材5.1の表：FY2016〜19は8.0〜8.4%、FY2023は−1.0%（G15-0020）。8.4−(−1.0)＝9.4pt。教材5.1・15.1：ピークからトラフまでの低下幅9.4ptは5社中2番目に深い（G15-0021）。",
+  "prerequisites": [
+   "教材5.1・15.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "15.1"
+  ],
+  "original_location": "G15-0020（reports/general/15_SHIMIZU.md L44-48）; G15-0021（reports/general/15_SHIMIZU.md L49-49）",
+  "evidence_ids": [
+   "C-GCN-G-001",
+   "C-GCN-G-026"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "符号を誤り 8.4−1.0＝7.4 とする。FY2020→FY2023の−8.2pt（5社最大）と混同する。",
+  "conditions": "局面表の値は証拠の強さ「弱（推論・推定・解釈）」の数値。FY2020→FY2023の−8.2pt（5社で最大）は別の比較期間の数値である。",
+  "check": {
+   "expr": "8.4-(-1.0)",
+   "expected": "9.4",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q009",
+  "answer": "誤り。",
+  "reasoning": "教材6.1：5社の利益率の分散の79.2%は年次共通成分で、長期の利益水準の変化は企業固有の改革よりも業界共通の局面と同期している。FY2013→FY2016の上昇幅も清水+6.4pt、同業4社+5.0〜+7.2ptで同程度（G15-0022）。清水固有に大きく外れたのはFY2023（5社平均との差−3.0pt）。結論でも、長期の利益率の大半は業界共通の局面で決まり、固有の変動は損失認識年に集中するとされる（G15-0200、教材1.2）。",
+  "prerequisites": [
+   "教材6.1・1.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "1.2"
+  ],
+  "original_location": "G15-0022（reports/general/15_SHIMIZU.md L52-52）; G15-0200（reports/general/15_SHIMIZU.md L496-498）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-GCN-G-008",
+   "C-SHIMIZU-GR-002",
+   "C-SHIMIZU-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2010→FY2016の採算の急改善を清水単独の改革の成果と読んでしまう。",
+  "conditions": "79.2%は総合建設5社の内部での値で、層をまたぐと53.5%に下がる。共通成分の分析は年次・十数年の小標本にもとづく。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q010",
+  "answer": "79.2%は総合建設5社の内部での年次共通成分、53.5%は層（総合建設と専門工事など）をまたいだ場合の共通成分である。母集団が異なる数値なので、同じ量として比べたり置き換えたりできない。",
+  "reasoning": "教材7.3：5社の利益率の分散の79.2%が共通成分、層をまたぐと53.5%に下がる（G15-0129）。11.4・9.1：H-GCN-G-004はV-XG-006 mixedで、層をまたぐと53.5%、総合建設内部の79.2%と区別して用いる（G15-0141）。",
+  "prerequisites": [
+   "教材7.3・11.4・15.2節の内容"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "11.4",
+   "15.2"
+  ],
+  "original_location": "G15-0129（reports/general/15_SHIMIZU.md L318-321）; G15-0141（reports/general/15_SHIMIZU.md L347-347）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "V-XG-006",
+   "C-XG-002",
+   "V-SHIMIZU-GR-004",
+   "C-SHIMIZU-GR-002",
+   "V-VAL-G-012"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-004"
+  ],
+  "common_errors": "53.5%を「清水の共通成分が下がった」と時系列の変化として読む誤り。",
+  "conditions": "層をまたぐと共通成分が下がることは、層の間で採算の動きが異なる（専門工事層では崩落が起きなかった）ことと対応する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q011",
+  "answer": "FY2021は建設が1,075→568億円と減り、投資開発が149→478億円と増えた（逆向き）ので、その見方に合う。FY2023は建設が486→208億円、投資開発が381→276億円とどちらも減った（同じ向き）ので、その見方に合わない。",
+  "reasoning": "教材5.2の表（G15-0059〜0062）と「読み取りの要点」：FY2021は建設が大きく下がり投資開発が大きく上がった年、FY2023は建設と投資開発が同じ向きに下がった年。この食い違いが12節の仮説の棄却の出発点になる。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "G15-0053（reports/general/15_SHIMIZU.md L132-132）; G15-0059（reports/general/15_SHIMIZU.md L141-141）; G15-0060（reports/general/15_SHIMIZU.md L142-142）; G15-0061（reports/general/15_SHIMIZU.md L143-143）; G15-0062（reports/general/15_SHIMIZU.md L144-144）",
+  "evidence_ids": [
+   "C-GCN-G-015",
+   "C-SHIMIZU-G-036",
+   "C-SHIMIZU-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2021だけを見て「緩衝がある」と一般化する。",
+  "conditions": "FY2015・2017・2019・2021の値は前年比からの逆算値である（G15-0053）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q012",
+  "answer": "約−57.2%。−30%より大きな減少なので、建設側の条件は満たされる（同年の投資開発は−27.7%で、20%以上の減少にも当たり、反証条件が発動した）。",
+  "reasoning": "(208−486)÷486×100＝−57.20…%。教材11.1も建設−57.2%、投資開発−27.7%で反証条件が発動したと記す（G15-0152）。",
+  "prerequisites": [
+   "教材5.2・11.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "11.1"
+  ],
+  "original_location": "G15-0061（reports/general/15_SHIMIZU.md L143-143）; G15-0062（reports/general/15_SHIMIZU.md L144-144）; G15-0152（reports/general/15_SHIMIZU.md L360-367）",
+  "evidence_ids": [
+   "V-SHIMIZU-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-001"
+  ],
+  "common_errors": "分母をFY2023の208億円にして−133.7%とする誤り。",
+  "conditions": "投資開発の−27.7%は27,581百万円（W5が第122期有報から取得）にもとづく値で、表の億円単位の丸め値から計算すると少しずれる（G15-0065）。",
+  "check": {
+   "expr": "(208-486)/486*100",
+   "expected": "-57.2",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q013",
+  "answer": "約+221%。FY2021を頂点に4年連続で減っている。",
+  "reasoning": "(478−149)÷149×100＝220.8…≒221%（教材7.2の「+221%」と一致、G15-0128）。7.2：投資開発利益はFY2021を頂点に4年連続で減っており、資産の売却サイクルという固有の時間で動くとみるのが最小の説明（G15-0128）。",
+  "prerequisites": [
+   "教材5.2・7.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "7.2"
+  ],
+  "original_location": "G15-0059（reports/general/15_SHIMIZU.md L141-141）; G15-0060（reports/general/15_SHIMIZU.md L142-142）; G15-0128（reports/general/15_SHIMIZU.md L315-317）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-004",
+   "V-SHIMIZU-GR-001",
+   "V-SHIMIZU-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加率と倍率（約3.2倍）を混同する。",
+  "conditions": "FY2021の値は前年比からの逆算値である（G15-0053）。「売却サイクル」は証明された原因ではなく最小の説明である。",
+  "check": {
+   "expr": "(478-149)/149*100",
+   "expected": "220.8",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q014",
+  "answer": "工事損失引当金の繰入・取崩。",
+  "reasoning": "教材2.2・5.3：清水のセグメント利益は工事損失引当金の繰入・取崩を含まない（G15-0066）。そのため工事の損失見込みの一部は調整額（消去等）に現れる。",
+  "prerequisites": [
+   "教材2.2・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "2.2",
+   "5.3"
+  ],
+  "original_location": "G15-0066（reports/general/15_SHIMIZU.md L149-149）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-001",
+   "M-SHIMIZU-GR-004",
+   "M-SHIMIZU-GR-005",
+   "C-SHIMIZU-GR-002",
+   "M-SHIMIZU-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「調整額＝本社費などの消去」とだけ理解し、引当金の影響を見落とす。",
+  "conditions": "清水の開示の前提であり、他社に同じ前提が成り立つとは限らない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q015",
+  "answer": "約109.1%。非建設3区分の合計が+71億円と逆に増え、減少の一部を打ち消したため、建設と調整額の減少の合計（865億円）が連結の減少（793億円）を上回る。",
+  "reasoning": "(278+587)÷793×100＝109.07…%。教材5.3：非建設3区分の合計は+71億円（投資開発−106億円、その他+156億円、道路+21億円）（G15-0067）。7.1：減少793億円のうち865億円は建設セグメントと調整額による（G15-0127）。",
+  "prerequisites": [
+   "教材5.3・7.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "7.1"
+  ],
+  "original_location": "G15-0067（reports/general/15_SHIMIZU.md L150-152）; G15-0127（reports/general/15_SHIMIZU.md L310-314）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-003",
+   "C-SHIMIZU-GR-002",
+   "C-SHIMIZU-GF-003",
+   "C-SHIMIZU-GF-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「865億円が793億円の内訳」なので100%以下になるはずと考える。",
+  "conditions": "この分解は推論（RUN-SHIMIZU-GR-01）で、証拠の強さは「弱（推論）」。3区分の合計は丸めの影響で793億円と完全には一致しない。",
+  "check": {
+   "expr": "(278+587)/793*100",
+   "expected": "109.07",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q016",
+  "answer": "イ→エ→ア→オ→ウ。開示から直接見えないのはエ（個々の工事の損失見込み）である。",
+  "reasoning": "教材6.2：1 資材・労務費の上昇（デフレーター+14.1%、G15-0118）→2 固定価格の大型工事で損失見込み→3 引当金の繰入増（264億円→766億円、G15-0066）→4 調整額の悪化（△502億円→△1,088億円）→5 連結営業利益の減少（−793億円、G15-0067）。2の段階は構造モデルの仮定で、個々の工事の損失見込みは開示から直接は見えない。",
+  "prerequisites": [
+   "教材6.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.2"
+  ],
+  "original_location": "G15-0077（reports/general/15_SHIMIZU.md L188-188）; G15-0118（reports/general/15_SHIMIZU.md L290-290）; G15-0066（reports/general/15_SHIMIZU.md L149-149）; G15-0067（reports/general/15_SHIMIZU.md L150-152）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-003",
+   "C-XG-001",
+   "C-SHIMIZU-GR-001",
+   "M-SHIMIZU-GR-004",
+   "M-SHIMIZU-GR-005",
+   "C-SHIMIZU-GR-002",
+   "M-SHIMIZU-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "アとオの順序を逆にする（調整額の悪化は繰入増の結果）。",
+  "conditions": "因果の連鎖は考察（G15-0077）であり、各段階の量的な対応は推論を含む。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q017",
+  "answer": "約1.92倍。1.8倍基準は満たすが、2倍基準は満たさない（繰入額は約2.90倍）。",
+  "reasoning": "1,258÷654＝1.923…≒1.92倍、766÷264＝2.90倍。教材11.4：清水はFY2023に引当金残高が約1.9倍（繰入は約2.9倍）となりトラフ年と一致する。V-VAL-G-012 mixedは引当金2倍基準の一致が5社中2社、1.8倍基準で4社（G15-0144）。",
+  "prerequisites": [
+   "教材5.3・11.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "11.4"
+  ],
+  "original_location": "G15-0066（reports/general/15_SHIMIZU.md L149-149）; G15-0144（reports/general/15_SHIMIZU.md L350-350）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-001",
+   "M-SHIMIZU-GR-004",
+   "M-SHIMIZU-GR-005",
+   "C-SHIMIZU-GR-002",
+   "M-SHIMIZU-GR-006",
+   "V-XG-005",
+   "V-SHIMIZU-GR-004",
+   "K-XG-001",
+   "V-VAL-G-012"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-009",
+   "H-VAL-G-04"
+  ],
+  "common_errors": "繰入額の倍率（約2.9倍）を残高の倍率と取り違え、2倍基準を満たすとしてしまう。",
+  "conditions": "V-VAL-G-012の判定はmixedで、引当金急増とトラフの一致は基準の置き方に依存する。H-GCN-G-009は旧版で、元請層に限定して維持された。",
+  "check": {
+   "expr": "1258/654",
+   "expected": "1.92",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q018",
+  "answer": "誤り。",
+  "reasoning": "教材7.1・5.4：FY2025の個別の引当金の減少の大半は目的使用（430億円）で、必要額の減少による取崩しは12億円にすぎない（G15-0033）。原本の考察は、回復局面の引当金の減少は主に損失見込み工事の進捗に伴う取崩しで、見込みの戻入れではないとする（G15-0127）。",
+  "prerequisites": [
+   "教材7.1・5.4節の内容"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "5.4"
+  ],
+  "original_location": "G15-0127（reports/general/15_SHIMIZU.md L310-314）; G15-0033（reports/general/15_SHIMIZU.md L91-91）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-003",
+   "C-SHIMIZU-GR-002",
+   "C-SHIMIZU-GF-003",
+   "C-SHIMIZU-GF-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "残高の減少をすべて「見込みが外れて利益に戻った」と読む。",
+  "conditions": "目的使用・取崩しの内訳は個別（単体）の引当金明細にもとづく。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q019",
+  "answer": "言えること：FY2023以後に受注した工事の採算が悪化していないことと整合する。識別できないこと：それが業界共通の価格転嫁によるのか、清水の採算管理によるのか。",
+  "reasoning": "教材7.1：新規の損失認識が小さいことは、FY2023以後に受注した工事の採算が悪化していないことと整合する。ただし業界共通の価格転嫁か清水の採算管理かは識別できない（G15-0127）。17.1：回復が業界共通の局面によるか採算管理の改善によるかは識別できていない（G15-0205）。",
+  "prerequisites": [
+   "教材7.1・17.1節の内容"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "17.1"
+  ],
+  "original_location": "G15-0127（reports/general/15_SHIMIZU.md L310-314）; G15-0205（reports/general/15_SHIMIZU.md L503-503）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-003",
+   "C-SHIMIZU-GR-002",
+   "C-SHIMIZU-GF-003",
+   "C-SHIMIZU-GF-008"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-01",
+   "H-XG-01"
+  ],
+  "common_errors": "「繰入が小さい＝清水の採算管理が改善した」と因果を断定する。",
+  "conditions": "判定は次のコスト局面に持ち越されている（H-SHIMIZU-GR-01、H-XG-01の後継H-ALL-G-05）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q020",
+  "answer": "イ",
+  "reasoning": "教材7.2：FY2021を除くと建設と投資開発の変化の相関はr=−0.11で、非建設事業は体系的な緩衝ではない（G15-0128）。17.1：非建設は利益の約4割を占めるが、建設の悪化を体系的に緩衝する証拠はない（G15-0201）。アは棄却された旧版の主張、ウは「証明」が誤り（売却サイクルは最小の説明にとどまる）、エは「FY2021を頂点に4年連続で減少」と矛盾する。",
+  "prerequisites": [
+   "教材7.2・17.1節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "17.1"
+  ],
+  "original_location": "G15-0128（reports/general/15_SHIMIZU.md L315-317）; G15-0201（reports/general/15_SHIMIZU.md L499-499）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-004",
+   "V-SHIMIZU-GR-001",
+   "V-SHIMIZU-GR-002",
+   "V-GCN-G-013"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-G-01",
+   "H-GCN-G-001"
+  ],
+  "common_errors": "アの「緩衝」を現行の結論と誤認する。",
+  "conditions": "r=−0.11はFY2021を除いた系列での値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q021",
+  "answer": "反証条件は、観測されたら仮説を捨てるとあらかじめ決めた条件。標本外の検証は、仮説を作ったときに使っていないデータで確かめること。H-GCN-G-001では「建設−30%以上の年に投資開発も20%以上減少」という反証条件が、作成者が欠測としていたFY2023の値（標本外）で発動した。",
+  "reasoning": "教材3.2・10.2：反証条件の定義とH-GCN-G-001の反証条件（G15-0152）。FY2023の値は作成者が欠測としていた値で標本外の検証（G15-0135）。対比として、V-SHIMIZU-GF-001は登録前の公表データによるので標本外ではない（G15-0154）。",
+  "prerequisites": [
+   "教材3.2・10.2節の内容"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "10.2"
+  ],
+  "original_location": "G15-0152（reports/general/15_SHIMIZU.md L360-367）; G15-0135（reports/general/15_SHIMIZU.md L341-341）; G15-0154（reports/general/15_SHIMIZU.md L372-376）",
+  "evidence_ids": [
+   "V-SHIMIZU-GR-002",
+   "K-SHIMIZU-GR-001",
+   "V-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-007"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-001"
+  ],
+  "common_errors": "仮説を作るのに使ったデータで仮説を「検証」しても、標本外の検証にはならない点を見落とす。",
+  "conditions": "反証条件は事前に決めておくことに意味がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q022",
+  "answer": "(1) H-GCN-G-001 v2（投資開発の逆方向の緩衝）。(2) FY2023に建設−57.2%、投資開発−27.7%となり、反証条件「建設−30%以上の年に投資開発も20%以上減少」が発動した。(3) 予測3（連結の方向一致）のみ成立し、予測1・2は不成立。(4) V-KRV-G-007 contradicts（真の反例）。",
+  "reasoning": "教材12.1：W5が新たに発見した反例はK-SHIMIZU-GR-001（FY2023→H-GCN-G-001）（G15-0164）。11.1：反証条件の発動と予測3のみ成立（G15-0152）、判定はV-SHIMIZU-GR-002 contradicts（G15-0135）。12.2：独立再検証V-KRV-G-007はcontradicts（真の反例）（G15-0218）。",
+  "prerequisites": [
+   "教材11.1・12.1・12.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.1",
+   "12.2"
+  ],
+  "original_location": "G15-0164（reports/general/15_SHIMIZU.md L411-411）; G15-0152（reports/general/15_SHIMIZU.md L360-367）; G15-0135（reports/general/15_SHIMIZU.md L341-341）; G15-0218（reports/general/15_SHIMIZU.md L545-557）",
+  "evidence_ids": [
+   "V-SHIMIZU-GR-002",
+   "K-SHIMIZU-GR-001",
+   "K-GCN-G-008",
+   "K-GCN-G-014",
+   "K-XG-001",
+   "K-XG-007",
+   "K-KANEMATSU-GR-001",
+   "K-KAJIMA-GR-001",
+   "K-TAKASAGO-GR-002",
+   "V-KRV-G-006",
+   "V-ALL-G-013",
+   "V-ALL-GF-006",
+   "V-KRV-G-007"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-001",
+   "H-SHIMIZU-GR-01"
+  ],
+  "common_errors": "反例が出た仮説をH-SHIMIZU-GR-01（現行）と取り違える。",
+  "conditions": "予測3（連結の方向は建設が決める）は現行仮説H-SHIMIZU-GR-01に引き継がれている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q023",
+  "answer": "W1のH-SHIMIZU-G-01（建設が支配し非建設が緩衝、旧版、mixed、反例K-GCN-G-008）→W2のH-GCN-G-001 v2（投資開発の逆方向の緩衝・相殺率0.1〜0.6）→FY2023の反例K-SHIMIZU-GR-001で反証条件が発動しcontradictsで棄却→W5のH-SHIMIZU-GR-01 v3（調整額＝工事損失引当金を変数に加え、非建設の相殺を「体系的でない」とした、登録済み）→構造モデルの「非建設の並列緩衝」項を削除し、並列経路を「固有の周期」として置き直した。",
+  "reasoning": "教材12.2の5段階（G15-0134、G15-0135、G15-0152、G15-0164、G15-0188）と9.1の仮説一覧、13.4の修正（G15-0188）。",
+  "prerequisites": [
+   "教材12.2・9.1・13.4節の内容"
+  ],
+  "textbook_sections": [
+   "12.2",
+   "9.1",
+   "13.4"
+  ],
+  "original_location": "G15-0134（reports/general/15_SHIMIZU.md L340-340）; G15-0135（reports/general/15_SHIMIZU.md L341-341）; G15-0152（reports/general/15_SHIMIZU.md L360-367）; G15-0164（reports/general/15_SHIMIZU.md L411-411）; G15-0188（reports/general/15_SHIMIZU.md L463-463）",
+  "evidence_ids": [
+   "V-GCN-G-001",
+   "V-SHIMIZU-GR-001",
+   "K-GCN-G-008",
+   "V-SHIMIZU-GR-002",
+   "K-SHIMIZU-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-G-01",
+   "H-GCN-G-001",
+   "H-SHIMIZU-GR-01"
+  ],
+  "common_errors": "H-SHIMIZU-G-01とH-GCN-G-001の順序や、どちらが棄却（contradicts）でどちらが旧版（mixed）かを取り違える。",
+  "conditions": "現行のH-SHIMIZU-GR-01も登録済みの仮説で、正式な判定（2029-06）は未到来である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q024",
+  "answer": "v3、登録済み（registered）、V-VAL-G-045 inconclusive（予測窓未到来）、判定は2029-06。",
+  "reasoning": "教材9.1・9.2・17.2：H-SHIMIZU-GR-01 v3はW5作成、V-VAL-G-045 inconclusive（予測窓未到来、判定2029-06）、現状は登録済み（G15-0136）。",
+  "prerequisites": [
+   "教材9.1・9.2・17.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.2",
+   "17.2"
+  ],
+  "original_location": "G15-0136（reports/general/15_SHIMIZU.md L342-342）",
+  "evidence_ids": [
+   "V-VAL-G-045"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-01"
+  ],
+  "common_errors": "「現行仮説＝支持された法則」と考え、判定をsupportsとしてしまう。",
+  "conditions": "登録済みの仮説であり、確立した法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q025",
+  "answer": "予測1：次の建設−30%年に、連結営業利益の減少額の70%以上を建設と調整額で説明できる。予測2：FY2021を除く延長系列で|r|<0.4となる。反証条件：建設悪化年に連結営業利益が増えること、または体系的な逆相関が再び現れること。FY2023のデータは仮説を作る材料に使われたので、標本外の検証にならず、この仮説の検証には使えない。",
+  "reasoning": "教材9.2：予測1・2と反証条件（G15-0152）、現状はV-VAL-G-045 inconclusive（G15-0136）。注意の囲み：FY2023のデータは仮説を作る材料に使われたので、この仮説の検証には使えない。",
+  "prerequisites": [
+   "教材9.2・10.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "10.2"
+  ],
+  "original_location": "G15-0152（reports/general/15_SHIMIZU.md L360-367）; G15-0136（reports/general/15_SHIMIZU.md L342-342）",
+  "evidence_ids": [
+   "V-SHIMIZU-GR-002",
+   "V-VAL-G-045"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-01"
+  ],
+  "common_errors": "FY2023の分解（865億円）を、この仮説を支持する検証結果として数えてしまう。",
+  "conditions": "判定は将来の建設悪化年・延長系列のデータで行う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q026",
+  "answer": "(1) 約105.17%（(360+250)÷580）。(2) 建設が−30%以上の年で、減少額の70%以上を建設と調整額で説明できるので、予測1と整合する。(3) 仮説登録後の標本外のデータであれば予測と整合する1つの観測にはなるが、仮説を法則として確立するものではない。連結範囲の変化（M&A）や会計基準の変更、小標本であることも確認が必要。",
+  "reasoning": "教材9.2：予測1は建設−30%年に減少額の70%以上を建設と調整額で説明できること（G15-0152）。13.3：Δ営業利益≈Δ建設−Δ引当（調整額）＋Δ非建設（G15-0181）。仮定値では−360−250+30＝−580で式と一致。(360+250)÷580×100＝105.17%≥70%。16.2の手順7・10：標本外か（G15-0154）、M&A・会計基準・小標本（G15-0189）を確認。",
+  "prerequisites": [
+   "教材9.2・13.3・16.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "13.3",
+   "16.2"
+  ],
+  "original_location": "G15-0152（reports/general/15_SHIMIZU.md L360-367）; G15-0181（reports/general/15_SHIMIZU.md L447-448）; G15-0154（reports/general/15_SHIMIZU.md L372-376）; G15-0189（reports/general/15_SHIMIZU.md L466-466）",
+  "evidence_ids": [
+   "V-SHIMIZU-GR-002",
+   "V-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-007"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-01"
+  ],
+  "common_errors": "1回の整合で仮説が「証明された」とする。分母を建設の減少額にしてしまう。",
+  "conditions": "数値はすべて教材用の仮定値（実データではない）。実際の判定はV-VAL-G-045（2029-06）で行われる。",
+  "check": {
+   "expr": "(360+250)/580*100",
+   "expected": "105.17",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "建設900→540億円、調整額−250億円、非建設+30億円、連結−580億円はすべて教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G15-Q027",
+  "answer": "ア",
+  "reasoning": "教材9.1・17.2：H-GCN-G-001 v2はV-SHIMIZU-GR-002 contradictsで棄却（G15-0135）。H-SHIMIZU-GR-01 v3は登録済み（G15-0136）なのでイは誤り。H-GCN-G-003は検証不能（V-GCN-G-004 inconclusive、G15-0140）なのでウは誤り。H-SHIMIZU-G-03は旧版でH-SHIMIZU-GR-02へ改訂（G15-0138）なのでエは誤り。",
+  "prerequisites": [
+   "教材9.1・17.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "17.2"
+  ],
+  "original_location": "G15-0135（reports/general/15_SHIMIZU.md L341-341）; G15-0136（reports/general/15_SHIMIZU.md L342-342）; G15-0138（reports/general/15_SHIMIZU.md L344-344）; G15-0140（reports/general/15_SHIMIZU.md L346-346）",
+  "evidence_ids": [
+   "V-SHIMIZU-GR-002",
+   "K-SHIMIZU-GR-001",
+   "V-VAL-G-045",
+   "V-GCN-G-003",
+   "V-SHIMIZU-GR-003",
+   "K-GCN-G-014",
+   "V-GCN-G-004",
+   "C-SHIMIZU-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-001",
+   "H-SHIMIZU-GR-01",
+   "H-GCN-G-003",
+   "H-SHIMIZU-G-03"
+  ],
+  "common_errors": "「現行」と「旧版」、「棄却」と「検証不能」の区別があいまいになる。",
+  "conditions": "状態は原本執筆時点の台帳の記述による。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q028",
+  "answer": "誤り。",
+  "reasoning": "教材7.4・17.1：自己株式取得が売却収入を資金源とするという機構は未検証仮説H-SHIMIZU-GR-02にとどまり、4通期では連動が弱く、資金の代替性もあって因果は識別されていない（V-SHIMIZU-GF-001 mixed）（G15-0202、G15-0130）。H-SHIMIZU-GR-02の正式な判定は2029-06（G15-0139）。",
+  "prerequisites": [
+   "教材7.4・17.1節の内容"
+  ],
+  "textbook_sections": [
+   "7.4",
+   "17.1"
+  ],
+  "original_location": "G15-0130（reports/general/15_SHIMIZU.md L322-325）; G15-0202（reports/general/15_SHIMIZU.md L500-500）; G15-0139（reports/general/15_SHIMIZU.md L345-345）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-008",
+   "C-SHIMIZU-G-011",
+   "C-SHIMIZU-GR-005",
+   "C-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-007",
+   "V-SHIMIZU-GF-001",
+   "K-GCN-G-014",
+   "V-VAL-G-046"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-02"
+  ],
+  "common_errors": "売却収入が取得額を上回る年が続いたことを、資金源の証明と取り違える。",
+  "conditions": "W7修正で、この断定は未検証仮説としての記述に改められた（G15-0216）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q029",
+  "answer": "取得が100億円以上の年（FY2023 255億円・FY2024 345億円・FY2025 100億円）はいずれも売却収入（621億円・599億円・1,095億円）が取得額以上で、予測の形は成り立つ（FY2022は取得なし）。合わない点：売却収入が最大のFY2025（1,095億円）に、取得は100億円へ縮んだ。",
+  "reasoning": "教材5.5の表（G15-0070）。11.2：予測1の形はFY2022〜FY2025のすべてで成立したが、売却収入最大のFY2025に取得は100億円へ縮小し、売却収入は日本道路の完全子会社化・設備投資と同時期に支出された。判定はmixed（G15-0154、G15-0130）。",
+  "prerequisites": [
+   "教材5.5・11.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "11.2"
+  ],
+  "original_location": "G15-0070（reports/general/15_SHIMIZU.md L160-165）; G15-0154（reports/general/15_SHIMIZU.md L372-376）; G15-0130（reports/general/15_SHIMIZU.md L322-325）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-005",
+   "C-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-002",
+   "C-SHIMIZU-GF-007",
+   "V-SHIMIZU-GF-001",
+   "C-SHIMIZU-GR-008",
+   "C-SHIMIZU-G-011",
+   "K-GCN-G-014"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-02"
+  ],
+  "common_errors": "「形が成り立つ」ことを「連動が強い」ことと同一視する。",
+  "conditions": "CFの売却収入には政策保有株式以外の有価証券も含まれる。標本外の検証ではない（登録前の公表データ）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q030",
+  "answer": "約6.37円（EPS≒15.94円）。0.4×EPSが20円を下回るので、max(20円, 0.4×EPS)＝20円となり、配当は方針の下限（年間20円）で決まったと読める。",
+  "reasoning": "EPS≒20÷1.255＝15.94円、0.4×15.94＝6.37円（式では0.4×20÷1.255）。教材5.5：配当政策は年間20円を下限、配当性向40%目安で、FY2023の20円は下限に一致（G15-0069）。9.3：FY2023の配当性向125.5%は配当下限の方針で説明できる（G15-0153）、還元式（G15-0183）。",
+  "prerequisites": [
+   "教材9.3・5.5・6.3節の内容"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "5.5",
+   "6.3"
+  ],
+  "original_location": "G15-0069（reports/general/15_SHIMIZU.md L156-159）; G15-0153（reports/general/15_SHIMIZU.md L368-371）; G15-0183（reports/general/15_SHIMIZU.md L451-452）; G15-0078（reports/general/15_SHIMIZU.md L189-189）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-008",
+   "C-SHIMIZU-G-011",
+   "V-SHIMIZU-GR-003",
+   "V-SHIMIZU-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-02"
+  ],
+  "common_errors": "配当性向125.5%を「配当方針から外れた」と読む。",
+  "conditions": "配当性向の換算は教材の一般的な定義による近似。還元式は記述用で推定式ではない。",
+  "check": {
+   "expr": "0.4*20/1.255",
+   "expected": "6.37",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q031",
+  "answer": "max(20, 60)×7億株＝420億円、これにB＝100億円を加えて約520億円。確定していること：配当部分は方針（下限20円・配当性向40%目安）で決まる。確定していないこと：B＝f(売却収入)という連動は仮説H-SHIMIZU-GR-02で、4通期の連動は弱く、Bの資金源（売却収入・営業CF・借入）は識別されていない。",
+  "reasoning": "0.4×150＝60円＞20円なので配当は60円×7億株＝420億円。420＋100＝520億円。教材9.3・13.3：還元式とBの扱い（G15-0183）、13.2：資本循環（仮説）はV-SHIMIZU-GF-001 mixed（G15-0178）。",
+  "prerequisites": [
+   "教材9.3・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "13.3"
+  ],
+  "original_location": "G15-0183（reports/general/15_SHIMIZU.md L451-452）; G15-0178（reports/general/15_SHIMIZU.md L443-443）",
+  "evidence_ids": [
+   "V-SHIMIZU-GF-001",
+   "C-SHIMIZU-GR-008",
+   "C-SHIMIZU-GF-009"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-02"
+  ],
+  "common_errors": "max の中で20円を選んでしまう。円×億株＝億円の単位換算を誤る。",
+  "conditions": "EPS・株数・Bはすべて教材用の仮定値（実データではない）。式は記述用で、推定式ではない。",
+  "check": {
+   "expr": "0.4*150*7+100",
+   "expected": "520",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "EPS150円、株数7億株、B100億円は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G15-Q032",
+  "answer": "鹿島が資産売却を小規模にとどめたまま還元を拡大した観測である。資産売却が還元の業界一般の必要条件ではないことを示し、旧版H-SHIMIZU-G-03（売却資金を還元・投資へ再配分）がmixedとなり、H-SHIMIZU-GR-02へ改訂される背景の一つになった。",
+  "reasoning": "教材7.4・12.3：鹿島は売却小規模のまま還元を拡大しており（K-GCN-G-014）、資産売却は業界一般の必要条件ではない（G15-0130）。H-SHIMIZU-G-03はV-GCN-G-003 inconclusive／V-SHIMIZU-GR-003 mixed（K-GCN-G-014）で旧版、H-SHIMIZU-GR-02へ改訂（G15-0138）。",
+  "prerequisites": [
+   "教材7.4・12.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.4",
+   "12.3"
+  ],
+  "original_location": "G15-0130（reports/general/15_SHIMIZU.md L322-325）; G15-0138（reports/general/15_SHIMIZU.md L344-344）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-008",
+   "C-SHIMIZU-G-011",
+   "C-SHIMIZU-GR-005",
+   "C-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-007",
+   "V-SHIMIZU-GF-001",
+   "K-GCN-G-014",
+   "V-GCN-G-003",
+   "V-SHIMIZU-GR-003"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-G-03",
+   "H-SHIMIZU-GR-02"
+  ],
+  "common_errors": "この反例が清水の観測から見つかったものと誤解する。",
+  "conditions": "この反例は清水の還元の資金源を否定するものではなく、一般化を否定するものである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q033",
+  "answer": "(1) 資金には代替性があり、どの収入がどの支出に充てられたかは開示されていない。(2) CFの「有価証券及び投資有価証券の売却による収入」には政策保有株式以外の有価証券も含まれ、政策保有株式の売却額とは定義が一致しない。",
+  "reasoning": "教材6.3：資金の代替性と、開示がないこと（G15-0079）。5.5：CF科目の売却収入（FY2025 1,095億円）と政策保有株式の売却額（FY2025 1,091億円）は定義が一致しない（G15-0071）。",
+  "prerequisites": [
+   "教材6.3・5.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "5.5"
+  ],
+  "original_location": "G15-0079（reports/general/15_SHIMIZU.md L190-193）; G15-0071（reports/general/15_SHIMIZU.md L166-166）",
+  "evidence_ids": [
+   "C-SHIMIZU-GF-009",
+   "V-SHIMIZU-GF-001",
+   "C-SHIMIZU-GR-005",
+   "C-SHIMIZU-GF-007",
+   "C-SHIMIZU-G-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "金額が近い（1,095億円と1,091億円）ので同じものとみなしてしまう。",
+  "conditions": "同時期の支出（日本道路の完全子会社化、設備投資、増配）も同じ資金の使い道である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q034",
+  "answer": "反証条件は「売却も営業CFも不足する年に借入で自己株式を取得すること」なので、FY2026通期の売却収入と営業CFが不足しているかで決まる。FY2026有報（2027年6月）で判定できる。",
+  "reasoning": "教材9.3・11.2：反証条件（G15-0153）、これが反証条件に当たるかは通期の売却収入と営業CFで決まり、FY2026有報（2027年6月）で判定できる（G15-0154）。16.1シナリオ3：FY2026通期の売却収入と営業CFがこの分岐の最初の判定材料（G15-0196）。",
+  "prerequisites": [
+   "教材11.2・16.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "16.1"
+  ],
+  "original_location": "G15-0154（reports/general/15_SHIMIZU.md L372-376）; G15-0153（reports/general/15_SHIMIZU.md L368-371）; G15-0196（reports/general/15_SHIMIZU.md L482-484）",
+  "evidence_ids": [
+   "V-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-007",
+   "V-SHIMIZU-GR-003",
+   "C-SHIMIZU-GF-005"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-02"
+  ],
+  "common_errors": "社債での調達計画が示された時点で、仮説はすでに反証されたと判断してしまう。",
+  "conditions": "FY2026上期の値は速報値。予測窓の正式な判定はV-VAL-G-046の2029年6月。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q035",
+  "answer": "誤り。",
+  "reasoning": "教材7.5：検出バイアス（発覚しないだけ）は排除できず、データベースの掲載期間は約3年（最古2023-08）、対象は建設業法の監督処分に限られる。H-GCN-G-002の判定は2027年度で、「処分0件」は統治の変更が機能していることを示さない（G15-0131）。17.1：統治の変更の効果は識別されていない（G15-0203）。",
+  "prerequisites": [
+   "教材7.5・17.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.5",
+   "17.3"
+  ],
+  "original_location": "G15-0131（reports/general/15_SHIMIZU.md L326-328）; G15-0203（reports/general/15_SHIMIZU.md L501-501）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-031",
+   "C-SHIMIZU-GR-009",
+   "C-SHIMIZU-GR-011",
+   "V-SHIMIZU-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-002"
+  ],
+  "common_errors": "「処分がない＝違反がない＝統治が効いた」と連鎖させてしまう。",
+  "conditions": "観測できたのは「処分が見当たらない」ことだけである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q036",
+  "answer": "検出方法が実際に違反（処分）を検出できることを、他社の検出例で確かめること。鹿島（営業停止、2026-10-23）と大林（指示、2026-07-24）が同じ検索で検出され、検索方法が処分を検出できることを確かめたうえで、清水は0件だった。",
+  "reasoning": "教材3.2・10.2：陽性対照の定義と鹿島・大林（G15-0155）。5.6：同じ検索で鹿島建設の営業停止（2026-10-23）と大林組の指示（2026-07-24）が検出された（G15-0041）。",
+  "prerequisites": [
+   "教材3.2・10.2・11.3節の内容"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "10.2",
+   "11.3"
+  ],
+  "original_location": "G15-0155（reports/general/15_SHIMIZU.md L377-378）; G15-0041（reports/general/15_SHIMIZU.md L103-103）",
+  "evidence_ids": [
+   "V-SHIMIZU-GR-007",
+   "C-SHIMIZU-GR-011",
+   "C-GCN-G-018"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-002"
+  ],
+  "common_errors": "陽性対照を「処分を受けていない比較対象」と逆に理解する。",
+  "conditions": "陽性対照があっても、データベースの掲載期間・対象範囲の限界は残る。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q037",
+  "answer": "ア",
+  "reasoning": "教材5.6・15.1：リニア事件で係争していた鹿島建設と大成建設の2社に、2026-10-23に民間土木工事業の営業停止が命じられた。大林組が受けたのは営業停止ではなく指示（2026-07-24）で、清水建設は0件（G15-0041）。",
+  "prerequisites": [
+   "教材5.6・15.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "15.1"
+  ],
+  "original_location": "G15-0041（reports/general/15_SHIMIZU.md L103-103）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-011",
+   "C-GCN-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "大林組の「指示」を営業停止と混同する。",
+  "conditions": "検索日は2026-12-06。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q038",
+  "answer": "データベースの掲載期間は約3年（最古2023-08）で、対象は建設業法の監督処分に限られ、指名停止・公取委・刑事は対象外。その範囲内での観測である。H-GCN-G-002 v2はV-SHIMIZU-GR-007でsupports（中間）、予測期間は2027年度まで。",
+  "reasoning": "教材7.5・14.2：掲載期間と対象範囲（G15-0131）。9.4・11.3：H-GCN-G-002はsupports（中間）、予測期間は2027年度まで（G15-0137）、陽性対照を取った検証（G15-0155）。",
+  "prerequisites": [
+   "教材7.5・11.3・14.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.5",
+   "11.3",
+   "14.3"
+  ],
+  "original_location": "G15-0131（reports/general/15_SHIMIZU.md L326-328）; G15-0137（reports/general/15_SHIMIZU.md L343-343）; G15-0155（reports/general/15_SHIMIZU.md L377-378）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-031",
+   "C-SHIMIZU-GR-009",
+   "C-SHIMIZU-GR-011",
+   "V-GCN-G-002",
+   "V-SHIMIZU-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-002"
+  ],
+  "common_errors": "指名停止や公取委の処分もこのデータベースで確認できると考える。",
+  "conditions": "supportsは中間判定であり、最終判定ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q039",
+  "answer": "観測：2018年4月に営業部門を営業総本部へ一元化し、企業倫理室を新設し、外部弁護士3名による会議と約1,800案件の土木入札の臨時監査を行った。対応は教育よりも権限構造の変更として制度化され、その後も維持されている。財務上の直接の負担は引当金20億円程度にとどまった。行政データベース上は2023年以降の処分がない。識別できない点：処分がないことが統治の変更の効果かどうか（検出バイアス、掲載期間・対象範囲の限界）。",
+  "reasoning": "教材4.3（G15-0089）、6.4（G15-0023、G15-0123）、7.5（G15-0131）。",
+  "prerequisites": [
+   "教材4.3・6.4・7.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "6.4",
+   "7.5"
+  ],
+  "original_location": "G15-0089（reports/general/15_SHIMIZU.md L216-216）; G15-0023（reports/general/15_SHIMIZU.md L53-53）; G15-0123（reports/general/15_SHIMIZU.md L300-300）; G15-0131（reports/general/15_SHIMIZU.md L326-328）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-031",
+   "C-SHIMIZU-G-030",
+   "V-SHIMIZU-GR-007",
+   "C-SHIMIZU-GR-009",
+   "C-SHIMIZU-GR-011"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-002"
+  ],
+  "common_errors": "無処分を統治改革の成果と断定する。",
+  "conditions": "公取委の発表は未読で、命令内容・課徴金額は未確認（G15-0121）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q040",
+  "answer": "同業4社も同型の内部昇進であり、企業差を説明しないため。H-GCN-G-003は、2007年以降の社長3名とも支店長経験があり、二系統を区別できないため検証不能とされた。",
+  "reasoning": "教材6.4：同業4社も同型であり、企業差を説明する変数にならない（G15-0094）。9.4：2007年以降の社長3名とも支店長経験があり二系統を区別できない（G15-0140）。4.3の社長の経歴表（G15-0083）。",
+  "prerequisites": [
+   "教材6.4・9.4節の内容"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "9.4"
+  ],
+  "original_location": "G15-0094（reports/general/15_SHIMIZU.md L235-235）; G15-0140（reports/general/15_SHIMIZU.md L346-346）; G15-0083（reports/general/15_SHIMIZU.md L203-206）",
+  "evidence_ids": [
+   "V-GCN-G-004",
+   "V-GCN-G-010",
+   "C-SHIMIZU-GR-010",
+   "C-SHIMIZU-GR-009",
+   "C-SHIMIZU-G-023",
+   "C-SHIMIZU-G-024"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-003"
+  ],
+  "common_errors": "社長交代（2025年）をFY2023の損失の結果と因果づける（原本は順序は観察できるが因果は識別できないとする）。",
+  "conditions": "2007年以前の歴代社長は未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q041",
+  "answer": "①建築工事費の上昇率 ②元請＝コスト上昇の最終負担者 ③固定価格の手持ち工事（受注残） ④工事損失引当金の繰入 ⑤非建設3区分（固有の周期） ⑥自己資本・政策保有株式（売却可能ストック）",
+  "reasoning": "教材13.2の表5（G15-0170、G15-0171、G15-0173、G15-0175、G15-0176、G15-0177）。",
+  "prerequisites": [
+   "教材13.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.2"
+  ],
+  "original_location": "G15-0170（reports/general/15_SHIMIZU.md L435-435）; G15-0171（reports/general/15_SHIMIZU.md L436-436）; G15-0173（reports/general/15_SHIMIZU.md L438-438）; G15-0175（reports/general/15_SHIMIZU.md L440-440）; G15-0176（reports/general/15_SHIMIZU.md L441-441）; G15-0177（reports/general/15_SHIMIZU.md L442-442）",
+  "evidence_ids": [
+   "C-XG-001",
+   "C-XG-002",
+   "C-SHIMIZU-G-037",
+   "C-SHIMIZU-GR-002",
+   "C-SHIMIZU-GF-003",
+   "C-SHIMIZU-GF-008",
+   "C-SHIMIZU-GR-003",
+   "C-SHIMIZU-G-012",
+   "C-SHIMIZU-G-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "C1（受注残）とC2（自己資本・政策保有株式）を取り違える。",
+  "conditions": "熱回路の語彙は役割の整理のためにのみ使われる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q042",
+  "answer": "位置sは5社に共通の条件（元請＝1）なので、5社間の差を生まないため。5社間の深さの差は、未改定の固定価格残高比率uと大型工事の損失認識Lが担う。",
+  "reasoning": "教材13.2・13.3：sは5社で共通、5社間の深さの差はuと損失認識Lが担う（G15-0182）。表5：位置sは5社間の差を説明しない（G15-0171）、u・Lが清水固有の深さ（G15-0172）。7.3：竹中−0.1ptと清水−8.2ptの差は位置では説明できず、検証もinconclusive（G15-0129）。",
+  "prerequisites": [
+   "教材13.2・13.3・7.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "13.3",
+   "7.3"
+  ],
+  "original_location": "G15-0171（reports/general/15_SHIMIZU.md L436-436）; G15-0172（reports/general/15_SHIMIZU.md L437-437）; G15-0182（reports/general/15_SHIMIZU.md L449-450）; G15-0129（reports/general/15_SHIMIZU.md L318-321）",
+  "evidence_ids": [
+   "C-XG-002",
+   "C-SHIMIZU-GR-002",
+   "C-GCN-G-006",
+   "V-XG-006",
+   "V-SHIMIZU-GR-004",
+   "V-VAL-G-012"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-VAL-G-04"
+  ],
+  "common_errors": "元請であることを清水固有の弱点とみなす。",
+  "conditions": "uの直接の系列は未取得で、値は与えられていない（G15-0172）。関係式は記述用で推定式ではない（G15-0180）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q043",
+  "answer": "合計2兆5,687億円で約1.74年分（教材の「約1.7年分」）。容量C1（固定価格の手持ち工事＝受注残）に対応する。",
+  "reasoning": "18,933＋6,754＝25,687億円、25,687÷14,774＝1.738…≒1.74年（G15-0029）。教材13.2：容量C1は固定価格の手持ち工事（受注残）で、繰越2兆5,687億円＝建設売上の約1.7年分（G15-0173）。",
+  "prerequisites": [
+   "教材5.4・13.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "13.2"
+  ],
+  "original_location": "G15-0029（reports/general/15_SHIMIZU.md L75-77）; G15-0173（reports/general/15_SHIMIZU.md L438-438）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-037",
+   "M-SHIMIZU-G-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "建築の繰越高だけで割ってしまう。",
+  "conditions": "「約1.7年分」は原本の算出値。受注残の大きさは、コストが急騰したときに時間遅れで採算を圧縮する部分の大きさを表す（シナリオ1）。",
+  "check": {
+   "expr": "(18933+6754)/14774",
+   "expected": "1.74",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q044",
+  "answer": "(1) 損失は連続的な伝導ではなく引当の離散的な認識であり、経営判断（受注選別・価格交渉・引当の時期）が介在する。(2) 保存則はなく、M&A（日本道路）で連結の容量が不連続に変わる。(3) 法的経路（刑事確定要件）は連続変数ではない。",
+  "reasoning": "教材13.5（G15-0184、G15-0185、G15-0186）。",
+  "prerequisites": [
+   "教材13.5節の内容"
+  ],
+  "textbook_sections": [
+   "13.5"
+  ],
+  "original_location": "G15-0184（reports/general/15_SHIMIZU.md L455-455）; G15-0185（reports/general/15_SHIMIZU.md L456-456）; G15-0186（reports/general/15_SHIMIZU.md L457-457）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "類推を物理法則として扱い、利益が連続的に流れるとみなす。",
+  "conditions": "類推は役割の整理にだけ使う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q045",
+  "answer": "(1) 年次・十数年の小標本で、経常利益率は代理変数でありFY2021の基準変更をまたぐ。(2) 建築・土木別の粗利率の長期系列を欠く。(3) FY2009以前の局面（リーマン後の赤字期）では未検証。(4) 清水の現行の境界（日本道路を含む）を前提とする。",
+  "reasoning": "教材13.5（G15-0189、G15-0190、G15-0191、G15-0192）、14.3の成立条件。",
+  "prerequisites": [
+   "教材13.5・14.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "14.3"
+  ],
+  "original_location": "G15-0189（reports/general/15_SHIMIZU.md L466-466）; G15-0190（reports/general/15_SHIMIZU.md L467-467）; G15-0191（reports/general/15_SHIMIZU.md L468-468）; G15-0192（reports/general/15_SHIMIZU.md L469-469）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "モデルが過去のどの局面にも当てはまると考える。",
+  "conditions": "境界が変われば（M&Aなど）、モデルの前提も変わる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q046",
+  "answer": "(1) セグメント外に計上される引当。(2) 売却可能ストック（政策保有株式）の取り崩し。ただし、後者が自己株式取得の資金源かどうかは未確定（H-SHIMIZU-GR-02、V-SHIMIZU-GF-001 mixed）。",
+  "reasoning": "教材13.4：共通モデルとの差（G15-0187）。",
+  "prerequisites": [
+   "教材13.4節の内容"
+  ],
+  "textbook_sections": [
+   "13.4"
+  ],
+  "original_location": "G15-0187（reports/general/15_SHIMIZU.md L460-462）",
+  "evidence_ids": [
+   "V-SHIMIZU-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-02"
+  ],
+  "common_errors": "政策保有株式の取り崩しを、自己株式取得の確定した資金源として組み込んでしまう。",
+  "conditions": "W7の監査対応で位置sと清水固有の深さも分離された（G15-0216）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q047",
+  "answer": "総合建設5社の利益率は−0.1〜−8.2pt低下し（清水−8.2ptで最大）、専門工事層（空調設備・電気通信工事）では採算の崩落は生じなかった。この層の差は元請という位置と整合する。H-XG-01は未検証で旧版となり、後継はH-ALL-G-05（registered、検証記録なし）。",
+  "reasoning": "教材5.7・15.2（G15-0119）、7.3（G15-0129）、9.1（G15-0148）、12.5（G15-0167）。",
+  "prerequisites": [
+   "教材5.7・15.2・9.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "15.2",
+   "9.1"
+  ],
+  "original_location": "G15-0119（reports/general/15_SHIMIZU.md L291-291）; G15-0129（reports/general/15_SHIMIZU.md L318-321）; G15-0148（reports/general/15_SHIMIZU.md L354-354）; G15-0167（reports/general/15_SHIMIZU.md L424-424）",
+  "evidence_ids": [
+   "C-XG-002",
+   "C-GCN-G-006",
+   "V-XG-006",
+   "V-SHIMIZU-GR-004",
+   "C-SHIMIZU-GR-002",
+   "V-VAL-G-012",
+   "V-ALL-G-011"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-ALL-G-05"
+  ],
+  "common_errors": "層の差が確認されたことで、H-XG-01が支持されたと考える。",
+  "conditions": "位置は5社に共通なので、清水と竹中の差は説明しない。後継版H-ALL-G-05も未検証。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q048",
+  "answer": "ア",
+  "reasoning": "教材12.5：H-ALL-G-02は「受け皿の有無で実行率が分かれる」機構を撤回し、定義を揃えると高砂0.86・兼松0.99は清水0.98と差がない（V-ALL-G-013 contradicts）。影響は限定（読み替え）で、本文の「清水分は順調（経過按分0.98）」は観測事実として維持される（G15-0168）。イは機構の撤回と矛盾、ウは本文そのものは変更していない（G15-0166）ので誤り、エは「差がない」と矛盾する。",
+  "prerequisites": [
+   "教材12.5・15.2節の内容"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "15.2"
+  ],
+  "original_location": "G15-0168（reports/general/15_SHIMIZU.md L425-425）; G15-0150（reports/general/15_SHIMIZU.md L356-356）; G15-0166（reports/general/15_SHIMIZU.md L420-420）; G15-0169（reports/general/15_SHIMIZU.md L427-427）",
+  "evidence_ids": [
+   "V-ALL-G-013",
+   "V-KANEMATSU-GR-007",
+   "V-SHIMIZU-GR-006",
+   "K-KANEMATSU-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-03",
+   "H-ALL-G-02"
+  ],
+  "common_errors": "機構の撤回を、清水の観測事実の否定と取り違える。",
+  "conditions": "後継版は登録済みだが検証記録はない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q049",
+  "answer": "(1) 約65.3%。(2) 約0.98。(3) 期間経過（2/3）を考慮すると不一致ではない、と改訂された（清水分は順調）。",
+  "reasoning": "2,350÷3,600＝65.28%。65.28%÷(2/3)＝0.979≒0.98（11.4：H-XG-03は清水分は順調、経過按分0.98、G15-0150）。7.6・12.4：「成長投資は計画の約65%」という不一致の指摘は、期間経過を考慮すると不一致ではない（G15-0132）。",
+  "prerequisites": [
+   "教材5.4・7.6・12.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "7.6",
+   "12.4"
+  ],
+  "original_location": "G15-0035（reports/general/15_SHIMIZU.md L95-95）; G15-0132（reports/general/15_SHIMIZU.md L329-332）; G15-0150（reports/general/15_SHIMIZU.md L356-356）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-013",
+   "V-SHIMIZU-GR-006",
+   "C-SHIMIZU-G-005",
+   "C-SHIMIZU-G-015",
+   "C-SHIMIZU-GR-007",
+   "V-KANEMATSU-GR-007",
+   "K-KANEMATSU-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "進捗率65%だけを見て未達と判断する。",
+  "conditions": "別枠のM&A等897億円は含めていない（G15-0035）。",
+  "check": {
+   "expr": "2350/3600/(2/3)",
+   "expected": "0.98",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q050",
+  "answer": "3,600×0.8＝2,880億円なので、あと530億円。後継版の下では、達成は清水の計画実行を記述として確認するにとどまり、受け皿の機構の支持には数えない。",
+  "reasoning": "3,600×0.8−2,350＝530億円（G15-0197、G15-0035）。教材16.1：後継版H-ALL-G-02の下では、記述としての確認にとどまる（G15-0168）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G15-0197（reports/general/15_SHIMIZU.md L485-486）; G15-0035（reports/general/15_SHIMIZU.md L95-95）; G15-0168（reports/general/15_SHIMIZU.md L425-425）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-013",
+   "V-ALL-G-013"
+  ],
+  "hypothesis_ids": [
+   "H-XG-03",
+   "H-ALL-G-02"
+  ],
+  "common_errors": "80%到達を仮説の機構の支持とみなす。",
+  "conditions": "M&A枠の扱いで判定が左右される（後継版では分子・分母の定義を揃えて並べると読み替える）。",
+  "check": {
+   "expr": "3600*0.8-2350",
+   "expected": "530",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q051",
+  "answer": "引き金：建築工事費デフレーターが2年連続で+5%以上上昇する。反応：受注残約1.7年分の固定価格部分が時間遅れで採算を圧縮し、工事損失引当金の残高と調整額が先に悪化する。検定される仮説：H-SHIMIZU-GR-01とH-XG-01（後継H-ALL-G-05）。監視指標：工事損失引当金残高（FY2023末1,258億円が比較点、足元FY2025末645億円・2026年9月末406億円）、新規繰入額（FY2025 54億円）、セグメント外調整額。",
+  "reasoning": "教材16.1のシナリオ1（G15-0194）、H-XG-01の後継版の読み替え（G15-0167）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G15-0194（reports/general/15_SHIMIZU.md L475-478）; G15-0167（reports/general/15_SHIMIZU.md L424-424）",
+  "evidence_ids": [
+   "M-SHIMIZU-GR-006",
+   "M-SHIMIZU-GF-006",
+   "M-SHIMIZU-GF-011",
+   "C-SHIMIZU-GF-003",
+   "V-ALL-G-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セグメント利益だけを監視指標にし、調整額・引当金を見落とす。",
+  "conditions": "条件付きの将来像であり、株価の予測ではない（G15-0193）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q052",
+  "answer": "将来像は、観測可能な引き金と、そのとき予想される構造の反応を示したもので、値の予測ではない。シナリオ6は、VISION 2030の非建設35%へ向けて非建設の比重が高まれば建設採算の支配度が下がるはずだが、FY2021〜25の投資開発利益は減少しているため、その条件は満たされていない。",
+  "reasoning": "教材16.1（G15-0193、G15-0199）。5.7：VISION 2030は非建設35%を想定、FY2025の消去前セグメント利益に占める非建設の比率は約39%（G15-0093）。",
+  "prerequisites": [
+   "教材16.1・5.7節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "5.7"
+  ],
+  "original_location": "G15-0193（reports/general/15_SHIMIZU.md L473-473）; G15-0199（reports/general/15_SHIMIZU.md L490-492）; G15-0093（reports/general/15_SHIMIZU.md L232-232）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-004",
+   "C-SHIMIZU-G-038",
+   "V-GCN-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "非建設の比率がすでに約39%であることから、シナリオ6の条件が満たされたと考える（比率は高くても、投資開発利益は減少している）。",
+  "conditions": "シナリオはいずれも「もし引き金が起きれば」という条件付きの形である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q053",
+  "answer": "誤り。",
+  "reasoning": "教材5.4・17.3：純利益が営業利益を上回るのは、主に特別利益の投資有価証券売却益882億円による（G15-0032）。17.1：経常利益1,223億円はFY2019の1,380億円を下回る（G15-0204）。",
+  "prerequisites": [
+   "教材5.4・17.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "17.3"
+  ],
+  "original_location": "G15-0032（reports/general/15_SHIMIZU.md L90-90）; G15-0204（reports/general/15_SHIMIZU.md L502-502）",
+  "evidence_ids": [
+   "C-SHIMIZU-GF-004",
+   "C-SHIMIZU-G-008",
+   "C-SHIMIZU-G-012",
+   "M-GCN-G-159",
+   "C-SHIMIZU-GF-006",
+   "C-SHIMIZU-GF-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "純利益の大きさを本業の採算の回復度とみなす。",
+  "conditions": "特別損失に減損損失245億円も計上されている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q054",
+  "answer": "誤り。",
+  "reasoning": "教材5.6・17.3：FY2026上期は中間期の速報値（決算短信）で、通期の値ではない。半期報告書の本体と決算説明資料は読んでいない（G15-0044、G15-0051）。",
+  "prerequisites": [
+   "教材5.6・17.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "17.3"
+  ],
+  "original_location": "G15-0044（reports/general/15_SHIMIZU.md L112-112）; G15-0051（reports/general/15_SHIMIZU.md L126-126）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "上期の値を通期の値と取り違える。",
+  "conditions": "会社の通期予想（営業利益1,920億円など）も予想値であり、実績ではない（G15-0049）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q055",
+  "answer": "(1) 24.4%で、2026年3月末に20%以下とする目標は未達（売却合意済みを除けば9.1%）。(2) 株価上昇のため、純資産比は30.6%から34.8%へ上がった。(3) FY2023有報は「2027年3月末までに20%以下」、FY2025有報は「2026年3月末20%以下、2027年3月末10%以下」（2024年11月12日の取締役会で設定）と、前倒し・深掘りされた。",
+  "reasoning": "教材5.4（G15-0036）、5.5（G15-0072、G15-0073）。",
+  "prerequisites": [
+   "教材5.4・5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "5.5"
+  ],
+  "original_location": "G15-0036（reports/general/15_SHIMIZU.md L96-96）; G15-0072（reports/general/15_SHIMIZU.md L167-170）; G15-0073（reports/general/15_SHIMIZU.md L171-171）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-015",
+   "C-SHIMIZU-GF-005",
+   "C-SHIMIZU-GR-006",
+   "C-SHIMIZU-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "売却額が大きければ比率は必ず下がると考える（株価変動の影響を見落とす）。",
+  "conditions": "会社は中東情勢などを理由に一部銘柄の売却を2027〜2028年度にかけて行うとしている。前倒し・深掘りの理由は未確認（G15-0081）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q056",
+  "answer": "年間20円を下限とし、連結配当性向40%を目安とする。FY2025は1株当たり72円、配当性向36.7%。",
+  "reasoning": "教材5.5：配当政策と配当の推移（G15-0069）。5.4：1株当たり配当72円、配当性向36.7%（G15-0034）。",
+  "prerequisites": [
+   "教材5.5・5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "5.4"
+  ],
+  "original_location": "G15-0069（reports/general/15_SHIMIZU.md L156-159）; G15-0034（reports/general/15_SHIMIZU.md L92-94）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-008",
+   "C-SHIMIZU-G-011",
+   "C-SHIMIZU-G-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "下限20円と目安40%を逆に覚える。",
+  "conditions": "FY2023の20円（配当性向125.5%）は下限に一致する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q057",
+  "answer": "売上高2兆578億円、営業利益1,186億円（前期比+67.1%）、ROE13.8%、自己資本比率36.8%。",
+  "reasoning": "教材5.4の表（G15-0027、G15-0030）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "G15-0027（reports/general/15_SHIMIZU.md L64-68）; G15-0030（reports/general/15_SHIMIZU.md L78-83）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-008",
+   "M-SHIMIZU-G-001",
+   "C-SHIMIZU-G-012",
+   "C-SHIMIZU-G-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "経常利益1,223億円と営業利益1,186億円を取り違える。",
+  "conditions": "FY2025は2025-04〜2026-03。会社は回復を国内建築工事の採算改善が主因としている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q058",
+  "answer": "FY2026上期の調整額は+86億円（前年同期△33億円）で、FY2023の△1,088億円と逆にプラスになった。当社建設事業は623億円（前年同期184億円）。工事損失引当金は2026年3月末645億円から9月末406億円へ減り、FY2023末の1,258億円から大きく縮小した。",
+  "reasoning": "教材5.6（G15-0046、G15-0047）、5.3（G15-0066）。",
+  "prerequisites": [
+   "教材5.6・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "5.3"
+  ],
+  "original_location": "G15-0046（reports/general/15_SHIMIZU.md L119-119）; G15-0047（reports/general/15_SHIMIZU.md L120-120）; G15-0066（reports/general/15_SHIMIZU.md L149-149）",
+  "evidence_ids": [
+   "M-SHIMIZU-GF-009",
+   "C-SHIMIZU-GF-006",
+   "C-SHIMIZU-GF-008",
+   "M-SHIMIZU-GF-011",
+   "C-SHIMIZU-GR-001",
+   "M-SHIMIZU-GR-004",
+   "M-SHIMIZU-GR-005",
+   "C-SHIMIZU-GR-002",
+   "M-SHIMIZU-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "中間期の値（半年分）とFY2023の通期の値を同じ期間の量として比べてしまう。",
+  "conditions": "FY2026上期は速報値で、2026年10月以降の動きは未確認（G15-0051、G15-0052）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q059",
+  "answer": "(1) W1（snapshot_v1）。(2) W7修正（V-SHIMIZU-GF-001、mixed）。",
+  "reasoning": "教材2.4・10.1：W1は共有仮説を参照する前に凍結（G15-0007）。W7修正で第124期有報の本表・注記・明細表とFY2026上期の決算短信を読み、V-SHIMIZU-GF-001で照合（G15-0008）。",
+  "prerequisites": [
+   "教材2.4・10.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "10.1"
+  ],
+  "original_location": "G15-0007（reports/general/15_SHIMIZU.md L18-21）; G15-0008（reports/general/15_SHIMIZU.md L22-22）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "W5（第122期有報と国交省データベースを使用）とW7修正を混同する。",
+  "conditions": "W1B追補は清水には存在しない（G15-0007）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q060",
+  "answer": "主要なリスクは、固定価格で受注した大型建築の工事採算である。非建設事業は利益規模ではすでに約4割を占めるが、その変動は建設と同期しても逆行してもおらず、独自の周期で動く（証拠の強さは弱・推論）。",
+  "reasoning": "教材4.2（G15-0095）。価値連鎖の段階（G15-0090）、提出会社の従業員の約85%が建設事業に属する（G15-0088）。",
+  "prerequisites": [
+   "教材4.2節の内容"
+  ],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "G15-0095（reports/general/15_SHIMIZU.md L236-236）; G15-0090（reports/general/15_SHIMIZU.md L219-223）; G15-0088（reports/general/15_SHIMIZU.md L215-215）",
+  "evidence_ids": [
+   "C-SHIMIZU-GR-004",
+   "C-SHIMIZU-G-040",
+   "C-SHIMIZU-G-041",
+   "C-SHIMIZU-G-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "非建設事業を建設の逆行（緩衝）として読む。",
+  "conditions": "この考察は推論であり、7.2の知見2で検証結果とあわせて読む。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q061",
+  "answer": "約−90.9%（教材の「91%減」）。契約社員を除く人員は8,360名から11,235名へ約34%増えた。定年延長や雇用区分の変更による振替の可能性はあるが、理由は未確認とされている。",
+  "reasoning": "(199−2,187)÷2,187×100＝−90.90%（G15-0099）。教材6.4：契約社員の91%減と正規人員の34%増が同時に起きている、振替の可能性、理由は未確認（G15-0108）。",
+  "prerequisites": [
+   "教材4.4・6.4節の内容"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "6.4"
+  ],
+  "original_location": "G15-0099（reports/general/15_SHIMIZU.md L248-248）; G15-0108（reports/general/15_SHIMIZU.md L270-270）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-046",
+   "M-SHIMIZU-G-049"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減少率と残存率（9.1%）を混同する。",
+  "conditions": "人員の数値は提出会社のもので、連結従業員とは別である。",
+  "check": {
+   "expr": "(199-2187)/2187*100",
+   "expected": "-90.90",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q062",
+  "answer": "不成立。反例K-GCN-G-001（清水FY2019の特命50.9%後の利益率低下）。",
+  "reasoning": "教材10.3：X-GCN-G-001は不成立（K-GCN-G-001の発見元は清水FY2019）（G15-0157）。12.1：K-GCN-G-001は清水FY2019の特命50.9%後の利益率低下（G15-0165）。9.4：H-GCN-G-016は清水単社では先行性なし（k=1 −0.28）、同年+0.56（G15-0147）。",
+  "prerequisites": [
+   "教材10.3・12.1節の内容"
+  ],
+  "textbook_sections": [
+   "10.3",
+   "12.1"
+  ],
+  "original_location": "G15-0157（reports/general/15_SHIMIZU.md L386-392）; G15-0165（reports/general/15_SHIMIZU.md L412-415）; G15-0147（reports/general/15_SHIMIZU.md L353-353）",
+  "evidence_ids": [
+   "K-GCN-G-012",
+   "K-GCN-G-001",
+   "K-XG-006",
+   "V-SHIMIZU-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-016"
+  ],
+  "common_errors": "特命比率が高いと翌年の利益率が上がる（先行指標）と一般化する。",
+  "conditions": "H-GCN-G-016はinconclusiveのまま登録済み。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q063",
+  "answer": "①V-SHIMIZU-GR-001 ②V-SHIMIZU-GR-003 ③V-SHIMIZU-GR-004 ④V-SHIMIZU-GR-005 ⑤V-SHIMIZU-GR-006",
+  "reasoning": "教材12.1の表（G15-0163）。",
+  "prerequisites": [
+   "教材12.1節の内容"
+  ],
+  "textbook_sections": [
+   "12.1"
+  ],
+  "original_location": "G15-0163（reports/general/15_SHIMIZU.md L405-410）",
+  "evidence_ids": [
+   "K-GCN-G-008",
+   "V-SHIMIZU-GR-001",
+   "K-GCN-G-014",
+   "V-SHIMIZU-GR-003",
+   "K-XG-001",
+   "V-SHIMIZU-GR-004",
+   "K-XG-007",
+   "V-SHIMIZU-GR-005",
+   "K-KANEMATSU-GR-001",
+   "V-SHIMIZU-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "W5が新たに発見したK-SHIMIZU-GR-001（V-SHIMIZU-GR-002）を返却分に含めてしまう。",
+  "conditions": "返却された反例の再検証の記録であり、独立再検証とは別。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q064",
+  "answer": "(1) AUDIT-general-B6-W7でneeds_fix、major 1件・minor 6件（主要数値の転記は原典と一致）。(2) 「売却を資金源とする自己株式取得」の断定を未検証仮説の記述に改めた、FY2024・FY2025のCFと引当金の推移を追加、位置sと清水固有の深さを分離、など。(3) 本文は「再検証は未了」と書くが、監査台帳から自動生成された欄では修正の独立再検証AUDIT-general-R3-W7がpass_with_minorで、未解決の指摘2件（minor）が残るとされ、記述の時点が異なる。",
+  "reasoning": "教材14.4（G15-0215、G15-0216、G15-0217、G15-0218）。",
+  "prerequisites": [
+   "教材14.4節の内容"
+  ],
+  "textbook_sections": [
+   "14.4"
+  ],
+  "original_location": "G15-0215（reports/general/15_SHIMIZU.md L535-535）; G15-0216（reports/general/15_SHIMIZU.md L536-542）; G15-0217（reports/general/15_SHIMIZU.md L543-543）; G15-0218（reports/general/15_SHIMIZU.md L545-557）",
+  "evidence_ids": [
+   "K-GCN-G-008",
+   "K-GCN-G-014",
+   "K-XG-001",
+   "K-XG-007",
+   "K-KANEMATSU-GR-001",
+   "K-KAJIMA-GR-001",
+   "K-TAKASAGO-GR-002",
+   "K-SHIMIZU-GR-001",
+   "V-KRV-G-006",
+   "V-ALL-G-013",
+   "V-ALL-GF-006",
+   "V-KRV-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本文の「未了」だけを読み、再検証が一切行われていないと結論する。",
+  "conditions": "未解決の指摘（AUD-GEN-SHIMIZU-R-01、R-02）はいずれもminor。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q065",
+  "answer": "GR-01（v3）：建設採算＋セグメント外引当が連結を決め、非建設は固有周期で動く。登録済み、V-VAL-G-045 inconclusive（判定2029-06）。GR-02（v2）：配当は方針、自己株式取得は売却連動。登録済み、V-VAL-G-046 inconclusive（判定2029-06）に加え、作成者外のV-SHIMIZU-GF-001でmixed（連動は弱い）。どちらもW5作成の未検証の改訂仮説。",
+  "reasoning": "教材9.2・9.3・17.2（G15-0136、G15-0139）、14.3（G15-0214）。",
+  "prerequisites": [
+   "教材9.2・9.3・14.3・17.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "9.3",
+   "14.3",
+   "17.2"
+  ],
+  "original_location": "G15-0136（reports/general/15_SHIMIZU.md L342-342）; G15-0139（reports/general/15_SHIMIZU.md L345-345）; G15-0214（reports/general/15_SHIMIZU.md L529-532）",
+  "evidence_ids": [
+   "V-VAL-G-045",
+   "V-VAL-G-046",
+   "V-SHIMIZU-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-GR-01",
+   "H-SHIMIZU-GR-02"
+  ],
+  "common_errors": "GR-02の作成者外の照合（mixed）を正式な判定と取り違える。",
+  "conditions": "いずれも法則ではなく、正式な予測窓の判定は未到来。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q066",
+  "answer": "原本は株価の要因分解を行っておらず、同期は因果ではないため。2005〜2012年の下落局面の利益率もFY2010の1.44%以外は未取得である。さらに株価データは二次集約（Yahoo Finance）で、取引所の公式値とは照合していない。",
+  "reasoning": "教材6.1（G15-0076）、5.1・14.2（G15-0082）。",
+  "prerequisites": [
+   "教材6.1・5.1節の内容"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "5.1"
+  ],
+  "original_location": "G15-0076（reports/general/15_SHIMIZU.md L184-187）; G15-0082（reports/general/15_SHIMIZU.md L198-198）",
+  "evidence_ids": [
+   "M-GCN-G-125",
+   "C-GCN-G-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時期が一致したことを因果の証拠とする。",
+  "conditions": "2023〜25年の上昇は回復・還元強化・政策保有縮減と同時期で、どれが要因かは分解されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q067",
+  "answer": "誤り。",
+  "reasoning": "教材6.4・15.2：研究開発0.5〜1.5%という帯は総合建設と空調設備に共通の水準で、電気通信工事には当てはまらない（G15-0122）。清水のFY2025の売上高比は1.12%で5社で最も高い（G15-0112）。",
+  "prerequisites": [
+   "教材6.4・15.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "15.2"
+  ],
+  "original_location": "G15-0122（reports/general/15_SHIMIZU.md L299-299）; G15-0112（reports/general/15_SHIMIZU.md L280-280）",
+  "evidence_ids": [
+   "V-XG-019",
+   "C-SHIMIZU-G-042",
+   "C-GCN-G-023"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-007"
+  ],
+  "common_errors": "「総合建設に固有の帯」（H-GCN-G-007）と「層に共通」を混同する。",
+  "conditions": "H-GCN-G-007はV-XG-019 mixed。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q068",
+  "answer": "①1804 ②1.44 ③8.37 ④中央新幹線",
+  "reasoning": "教材4.1：起源は1804年（G15-0002）。D期：FY2010 1.44%→FY2016 8.37%（G15-0015）。E期：中央新幹線工事の受注調整事件（G15-0016）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G15-0002（reports/general/15_SHIMIZU.md L7-7）; G15-0015（reports/general/15_SHIMIZU.md L37-37）; G15-0016（reports/general/15_SHIMIZU.md L38-38）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-001",
+   "C-SHIMIZU-G-002",
+   "C-SHIMIZU-G-004",
+   "M-GCN-G-125",
+   "M-GCN-G-147",
+   "C-SHIMIZU-G-029",
+   "C-SHIMIZU-G-031",
+   "C-GCN-G-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "1915年（合資会社清水組）を起源と取り違える。",
+  "conditions": "1804〜2000年の内部史は社史の書誌情報しか取得しておらず、詳細は未確認（G15-0024）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q069",
+  "answer": "(1) W7修正版・独立再検証済み（未解決の指摘が残る）。(2) 推論を示す主張は「推論」と明記し、未確認の事項は未確認と書く。(3) 有価証券報告書8期分（ほかに行政資料、国会会議録、求人票、市場データ）。",
+  "reasoning": "教材1.3：版の状態（G15-0001）、推論・未確認の書き分け（G15-0009）。2.4：証拠の基礎と主な一次資料（G15-0006）。",
+  "prerequisites": [
+   "教材1.3・2.4節の内容"
+  ],
+  "textbook_sections": [
+   "1.3",
+   "2.4"
+  ],
+  "original_location": "G15-0001（reports/general/15_SHIMIZU.md L2-2）; G15-0009（reports/general/15_SHIMIZU.md L23-23）; G15-0006（reports/general/15_SHIMIZU.md L13-17）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「独立再検証済み」を「指摘がすべて解決済み」と読む。",
+  "conditions": "未解決の指摘（minor 2件）は14.4で扱う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q070",
+  "answer": "H-GCN-G-011 v2は登録済みでV-XG-008 supports。清水2019・2024の受注急減年に利益率は低下しなかった。H-GCN-G-006 v2は旧版で、V-XG-015 mixed／V-SHIMIZU-GR-005 mixed（K-XG-007）。刑事確定を要件とする経路に限定され（H-XG-05）、H-VAL-G-05に統合された。",
+  "reasoning": "教材9.1・11.4（G15-0145、G15-0142）。",
+  "prerequisites": [
+   "教材9.1・11.4節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "11.4"
+  ],
+  "original_location": "G15-0145（reports/general/15_SHIMIZU.md L351-351）; G15-0142（reports/general/15_SHIMIZU.md L348-348）",
+  "evidence_ids": [
+   "V-XG-008",
+   "C-GCN-G-013",
+   "V-XG-015",
+   "V-SHIMIZU-GR-005",
+   "K-XG-007",
+   "V-VAL-G-015"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-011",
+   "H-GCN-G-006",
+   "H-XG-05"
+  ],
+  "common_errors": "H-GCN-G-011のsupportsを「受注が多いほど利益率が高い」と逆に読む。",
+  "conditions": "supportsも法則の確立ではなく、検証時点のデータでの判定である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q071",
+  "answer": "シナリオ2：引き金はデフレーター上昇率が年2%未満となり、5社平均の特命比率が45%以上を維持すること。利益率は共通局面に沿って維持され、清水固有の変動は個別の大型工事の損失有無に限られる（H-GCN-G-004、H-GCN-G-016）。シナリオ5：引き金は2018年4月以降の行為に起因する独禁法・入札関連の処分の公表。H-GCN-G-002は反証され、営業の一元化という権限構造の効果の評価が覆る。公表がなければ2027年度の判定で支持が強まる。",
+  "reasoning": "教材16.1のシナリオ2（G15-0195）とシナリオ5（G15-0198）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G15-0195（reports/general/15_SHIMIZU.md L479-481）; G15-0198（reports/general/15_SHIMIZU.md L487-489）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-GCN-G-004",
+   "H-GCN-G-016",
+   "H-GCN-G-002"
+  ],
+  "common_errors": "シナリオ5で「公表がない」ことを仮説の確定とみなす（支持が強まるにとどまる）。",
+  "conditions": "いずれも条件付きの将来像で、予測値ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q072",
+  "answer": "FY2009以前の財務、建築・土木別の粗利率の長期系列、銘柄別の政策保有株式の売却益、繰延べ対象銘柄の数と金額、2007年以前の歴代社長、若手・中堅・ベテランの実務の一次記述、FY2026上期の半期報告書本体、1804〜2000年の内部史など。構造モデルに直接かかわるのは、建築・土木別の粗利率の長期系列（またはFY2009以前の財務）の欠測である。",
+  "reasoning": "教材14.1：欠測の一覧（G15-0213）、FY2026上期は決算短信のみ（G15-0212）、内部史は書誌情報のみ（G15-0024）。13.5：モデルは建築・土木別の粗利率の長期系列を欠き、FY2009以前では未検証（G15-0190、G15-0191）。",
+  "prerequisites": [
+   "教材14.1節の内容"
+  ],
+  "textbook_sections": [
+   "14.1"
+  ],
+  "original_location": "G15-0213（reports/general/15_SHIMIZU.md L524-528）; G15-0212（reports/general/15_SHIMIZU.md L523-523）; G15-0024（reports/general/15_SHIMIZU.md L56-56）",
+  "evidence_ids": [
+   "C-SHIMIZU-G-060"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "欠測をゼロ（存在しない）とみなす。",
+  "conditions": "欠測は「値がない」ことであり、「変化がなかった」ことではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G15-Q073",
+  "answer": "554億円の中心は、日本道路を公開買付け等で完全子会社化した対価（現金552億円、所有割合50.11%→100%）。2026年7月・9月の取締役会で上限200億円の自己株式取得を決議。社債の手取金約1,000億円は、M&A（アメリカンエンジニアリングコーポレーションの連結子会社化等）に約900億円、2026年12月末までの自己株式取得に約100億円を充てる予定。",
+  "reasoning": "教材5.4（G15-0031）、5.6（G15-0050）。",
+  "prerequisites": [
+   "教材5.4・5.6節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "5.6"
+  ],
+  "original_location": "G15-0031（reports/general/15_SHIMIZU.md L84-89）; G15-0050（reports/general/15_SHIMIZU.md L123-123）",
+  "evidence_ids": [
+   "C-SHIMIZU-GF-001",
+   "C-SHIMIZU-GF-002",
+   "C-SHIMIZU-GF-007",
+   "M-SHIMIZU-GF-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "554億円を有形固定資産の取得（987億円）と混同する。",
+  "conditions": "FY2026上期の値・計画は速報値・予定であり、実行の結果は未確認。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

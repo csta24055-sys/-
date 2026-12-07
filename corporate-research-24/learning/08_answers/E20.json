@@ -1,0 +1,1782 @@
+[
+ {
+  "id": "E20-Q001",
+  "answer": "提出会社は設備工事事業（設計・施工）だけを営む。①は日本ピーマック㈱、②は TMES㈱。",
+  "reasoning": "4.1 の表が提出会社＝設備工事、日本ピーマック＝空調機器の設計・製造・販売、TMES＝保守・設備総合管理、ヒューコス＝その他（保険代理店等）と分担を示す（原本 E20-0003）。法人の基本情報は E20-0002。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "E20-0002（reports/equipment/20_TAKASAGO.md L7-7）；E20-0003（reports/equipment/20_TAKASAGO.md L8-11）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-001",
+   "C-TAKASAGO-E-043",
+   "C-TAKASAGO-E-002",
+   "C-TAKASAGO-E-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "提出会社が機器製造や保守も自ら営むと考える誤り。保守は子会社 TMES の名義である。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q002",
+  "answer": "ウ",
+  "reasoning": "4.3 の表の1行目は、資金投入・資産所有・運転費負担を担うのは顧客（建築主・産業ユーザー）で、同社は請負だとする（E20-0116）。4.4 も、設備資産と運用費を持つのは顧客で、同社の対価は請負（完成工事）と保守だとする（E20-0093）。有報からは成果連動型 ESCO や自社保有の熱源設備は確認できない（E20-0094）ので、ア・イ・エは誤り。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3",
+   "4.4"
+  ],
+  "original_location": "E20-0116（reports/equipment/20_TAKASAGO.md L303-303）；E20-0093（reports/equipment/20_TAKASAGO.md L261-261）；E20-0094（reports/equipment/20_TAKASAGO.md L262-262）；E20-0092（reports/equipment/20_TAKASAGO.md L260-260）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-047"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "保守を担う TMES や機器を作る日本ピーマックを資産の所有者と取り違えやすい。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q003",
+  "answer": "イ",
+  "reasoning": "4.3 の表では、設計は提出会社の技術本部（E20-0117）、施工・生産管理は提出会社と協力会社で T-Base を使う（E20-0118）、機器の設計・製造は日本ピーマック（E20-0119）、保守・性能検証は TMES とタイのプロンプト（E20-0120）、研究開発・実証は研究開発本部の技術研究所とイノベーションセンター（E20-0122）、気候課題の意思決定はサステナビリティ推進委員会→経営会議→取締役会（E20-0123）。したがってイだけが正しい。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3"
+  ],
+  "original_location": "E20-0117（reports/equipment/20_TAKASAGO.md L304-304）；E20-0118（reports/equipment/20_TAKASAGO.md L305-305）；E20-0119（reports/equipment/20_TAKASAGO.md L306-306）；E20-0120（reports/equipment/20_TAKASAGO.md L307-307）；E20-0122（reports/equipment/20_TAKASAGO.md L309-309）；E20-0123（reports/equipment/20_TAKASAGO.md L310-310）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-037",
+   "C-TAKASAGO-E-042",
+   "C-TAKASAGO-E-003",
+   "C-TAKASAGO-E-028",
+   "C-TAKASAGO-E-023",
+   "C-TAKASAGO-ER-004",
+   "C-TAKASAGO-ER-011",
+   "C-TAKASAGO-E-005",
+   "C-TAKASAGO-E-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "保守・性能検証と機器製造の担い手を入れ替えて覚えやすい。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q004",
+  "answer": "①2025年6月30日、②60%、③現金1,968百万円。連結範囲が変わるので、連結従業員や保守受注などの系列に不連続が生じる。",
+  "reasoning": "4.1 は取得の内容（E20-0004）と、FY2025 に連結従業員が増え、FY2026上期が両社の損益を上期として初めて含む期にあたること（E20-0006）を示す。5.9 では設備工事の増加1,429人のうち1,287人がタイ2社の連結化による（E20-0126）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "5.9"
+  ],
+  "original_location": "E20-0004（reports/equipment/20_TAKASAGO.md L12-14）；E20-0006（reports/equipment/20_TAKASAGO.md L16-18）；E20-0126（reports/equipment/20_TAKASAGO.md L318-318）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-012",
+   "C-TAKASAGO-ER-004",
+   "C-TAKASAGO-E-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結の数字の増加をそのまま有機的な成長と読む誤り。",
+  "conditions": "不連続は連結の系列に生じる。提出会社の単体系列とは基準が違う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q005",
+  "answer": "2020年の高砂熱学イノベーションセンター開設、2022年の T-Base（施工のオフサイト化）開設、水素事業の推進（2026年度に事業本部へ改組）、2025年のタイでの EMS・運用保守会社の取得。",
+  "reasoning": "4.2 の第Ⅲ期の箇条（E20-0016）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "E20-0016（reports/equipment/20_TAKASAGO.md L59-63）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-005",
+   "C-TAKASAGO-E-042",
+   "C-TAKASAGO-E-026",
+   "C-TAKASAGO-E-027",
+   "C-TAKASAGO-E-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "第Ⅱ期の総合研究所設置（1984年）や TMES への統合（2014年）と混同しやすい。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q006",
+  "answer": "会社の自己記載が中心で独立性が低い、公式サイトの記載は WebFetch の要約で逐語確認していない、日経BPの特集は広告的な特集と推定される。書誌メタデータしかない資料だけに依拠する主張は、内容を事実として扱わない。",
+  "reasoning": "2.2 の注意（E20-0008）と、CiNii・求人媒体の扱い（E20-0009）による。資料の範囲は E20-0007、独立性の区別（総合層の報告を読まず、ダイダンの数値は TDnet の原本を再読）は 2.3（E20-0011）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.2",
+   "2.3"
+  ],
+  "original_location": "E20-0007（reports/equipment/20_TAKASAGO.md L21-27）；E20-0008（reports/equipment/20_TAKASAGO.md L28-31）；E20-0009（reports/equipment/20_TAKASAGO.md L32-32）；E20-0011（reports/equipment/20_TAKASAGO.md L37-43）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-011",
+   "C-TAKASAGO-E-040"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "資料の数が多いことを独立性が高いことと取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q007",
+  "answer": "エ",
+  "reasoning": "FY2025 は2025年4月〜2026年3月の第146期で（E20-0010）、アは誤り。上期の連結値と通期の単体系列は基準が異なり、比較は上期同士に限る（E20-0010）のでイは誤り。半期報告書には提出会社の区分別完成工事高・完成工事総利益が載っていない（E20-0047）のでウは誤り。保守・メンテナンスの上期の数字は受注額で売上ではない（E20-0048）のでエが正しい。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.4"
+  ],
+  "original_location": "E20-0010（reports/equipment/20_TAKASAGO.md L33-36）；E20-0047（reports/equipment/20_TAKASAGO.md L145-145）；E20-0048（reports/equipment/20_TAKASAGO.md L146-146）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "FY の数字を終了年と読む誤り、上期と通期を直接比べる誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q008",
+  "answer": "(1) FY2019→FY2022：比率 +13.5pt、利益率 +0.9pt。FY2022→FY2025：比率 +8.2pt、利益率 +11.3pt。(2) 比率の上昇が大きい期に利益率はほとんど動かず、利益率の大幅な上昇は比率の上昇が小さい期に起きている。時期は一致せず、利益率の大幅改善は同業と同期した別の現象と読める。",
+  "reasoning": "表 5.1：比率 32.0→45.5→53.7%、利益率 13.0→13.9→25.2%（E20-0017、E20-0018）。45.5-32.0=13.5、13.9-13.0=0.9、53.7-45.5=8.2、25.2-13.9=11.3。6.2 と知見1は、利益率の最大の上昇が FY2022→FY2025 に3社同時に起き、比率の時期と一致しないとする（E20-0028、E20-0136）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "6.2",
+   "7.1"
+  ],
+  "original_location": "E20-0017（reports/equipment/20_TAKASAGO.md L69-69）；E20-0018（reports/equipment/20_TAKASAGO.md L70-70）；E20-0028（reports/equipment/20_TAKASAGO.md L92-94）；E20-0136（reports/equipment/20_TAKASAGO.md L345-347）",
+  "evidence_ids": [
+   "C-HVC-E-001",
+   "C-HVC-E-002",
+   "C-HVC-E-006",
+   "C-TAKASAGO-E-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "全期間の両端（24.9→53.7%、10.9→25.2%）だけを見て「比率が上がったから利益率が上がった」と読む誤り。",
+  "conditions": "比率の行は台帳上「弱」（算出を含む）。名目値で資材価格を補正していない（14.1）。",
+  "check": {
+   "expr": "25.2-13.9",
+   "expected": "11.3",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q009",
+  "answer": "何を施工するか：一般ビルから産業クリーンルームへ。誰が顧客か：ゼネコンから最終需要家へ。何に資本を置くか：不動産から研究・デジタル・M&A へ。",
+  "reasoning": "6.1 の表（E20-0026）。顧客の層は、10%以上の相手先が FY2014〜FY2023 のゼネコンから FY2024 Rapidus（13.7%）、FY2025 ソニーセミコンダクタマニュファクチャリング（13.9%）に替わった事実（E20-0023）で裏づけられる。一般設備の完成工事高はほぼ横ばいで、成長はほぼ全量が産業設備で生じた（E20-0027、台帳上「弱」）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1",
+   "5.1"
+  ],
+  "original_location": "E20-0026（reports/equipment/20_TAKASAGO.md L87-90）；E20-0023（reports/equipment/20_TAKASAGO.md L79-79）；E20-0027（reports/equipment/20_TAKASAGO.md L91-91）",
+  "evidence_ids": [
+   "C-HVC-E-004",
+   "C-TAKASAGO-E-017",
+   "C-TAKASAGO-E-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「顧客」の層を一般ビル→産業と答え、施工対象の層と混同しやすい。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q010",
+  "answer": "①約4.98倍（790→3,931百万円）、②約0.32%→約0.93%、③約3.5%→約11.9%、④1.21年。",
+  "reasoning": "3931÷790≒4.98（E20-0022。5.8 は「約5倍」と記す、E20-0106）。連結経常利益率は E20-0021、繰越比は E20-0019。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "5.8"
+  ],
+  "original_location": "E20-0022（reports/equipment/20_TAKASAGO.md L78-78）；E20-0021（reports/equipment/20_TAKASAGO.md L74-77）；E20-0019（reports/equipment/20_TAKASAGO.md L71-71）；E20-0106（reports/equipment/20_TAKASAGO.md L280-280）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-006",
+   "C-TAKASAGO-E-007",
+   "C-TAKASAGO-E-048"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "研究開発費の倍率を売上高比の倍率と取り違える誤り。",
+  "conditions": "",
+  "check": {
+   "expr": "3931/790",
+   "expected": "4.98",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q011",
+  "answer": "①約32.9%（1,858→2,469人）、②約90.1%、③平均勤続が約3.4年短くなった原因が採用の拡大か年齢構成の変化かは識別できない。",
+  "reasoning": "(2469-1858)/1858×100≒32.9、1287/1429×100≒90.1（E20-0125、E20-0126）。勤続 18.1→14.7年（E20-0125）、原因は識別できない（E20-0132）。受注と完工の伸びが要員の伸びを上回り、繰越比は0.96→1.21年に上がった（E20-0127）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.9",
+   "6.4",
+   "5.1"
+  ],
+  "original_location": "E20-0125（reports/equipment/20_TAKASAGO.md L314-317）；E20-0126（reports/equipment/20_TAKASAGO.md L318-318）；E20-0127（reports/equipment/20_TAKASAGO.md L319-319）；E20-0132（reports/equipment/20_TAKASAGO.md L335-335）；E20-0020（reports/equipment/20_TAKASAGO.md L72-72）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-038",
+   "C-TAKASAGO-E-004",
+   "C-HVC-E-009",
+   "C-TAKASAGO-E-039",
+   "C-TAKASAGO-E-041",
+   "C-TAKASAGO-E-042"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結従業員の増加を自社の採用増と読む誤り。",
+  "conditions": "",
+  "check": {
+   "expr": "1287/1429*100",
+   "expected": "90.06",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q012",
+  "answer": "①約△12.99%（150,347→130,815百万円）、②約70.6%（252,009÷356,812）、③産業側の受注は減少に転じ、手持ちは一般設備側に偏っている。",
+  "reasoning": "(130815-150347)/150347×100≒-12.99。252009/356812×100≒70.6。いずれも E20-0034 の数値による。連結の主要値は E20-0033。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "E20-0034（reports/equipment/20_TAKASAGO.md L113-113）；E20-0033（reports/equipment/20_TAKASAGO.md L108-112）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "一般設備の受注（211,819百万円、前期157,627）は増えていることを見落とし、全体が減ったと読む誤り。",
+  "conditions": "",
+  "check": {
+   "expr": "(130815-150347)/150347*100",
+   "expected": "-12.99",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q013",
+  "answer": "当期は約54.60%（97,032÷177,721）。前年同期の約65.5%から約10.9pt低下した。",
+  "reasoning": "97032/(80689+97032)×100≒54.60。前年同期は 124925/(65902+124925)×100≒65.5。差は約10.9pt（E20-0040）。主要値は E20-0039。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "E20-0040（reports/equipment/20_TAKASAGO.md L128-128）；E20-0039（reports/equipment/20_TAKASAGO.md L124-127）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-002",
+   "C-TAKASAGO-ER-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に設備工事以外の連結売上高（181,710百万円）を使ってしまう誤り。",
+  "conditions": "連結・上期の値であり、通期の提出会社系列とは比べない（2.4）。",
+  "check": {
+   "expr": "97032/(80689+97032)*100",
+   "expected": "54.60",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q014",
+  "answer": "ア",
+  "reasoning": "5.3 の表は、高砂（連結売上総利益率）約22.8%→約22.1%（△0.7pt、E20-0041）、三機（連結売上総利益率）+4.1pt、ダイダン（連結完成工事総利益率）+4.4pt（E20-0042）。知見2も同じ（E20-0137）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "7.1"
+  ],
+  "original_location": "E20-0041（reports/equipment/20_TAKASAGO.md L129-129）；E20-0042（reports/equipment/20_TAKASAGO.md L130-133）；E20-0137（reports/equipment/20_TAKASAGO.md L348-351）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-003",
+   "C-TAKASAGO-ER-005",
+   "C-TAKASAGO-ER-002",
+   "C-TAKASAGO-ER-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "高砂が同業と同様に上がったと思い込む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q015",
+  "answer": "高砂・三機は連結の売上総利益率（設備機器・その他を含む）、ダイダンは連結の完成工事総利益率で、分母・分子の範囲が異なり、さらにいずれも通期の提出会社完成工事総利益率とも基準が違うから。使えるのは各社の上期の変化幅の方向と大きさの目安だけである。",
+  "reasoning": "5.3 の囲み「定義の違い（W7修正）」と 10.3・15.2 の記述（E20-0042）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "10.3",
+   "15.2"
+  ],
+  "original_location": "E20-0042（reports/equipment/20_TAKASAGO.md L130-133）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-005",
+   "C-TAKASAGO-ER-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "高砂 FY2025 の25.2%（通期・提出会社）と上期の連結値を並べて比べる誤り。",
+  "conditions": "W7 の監査で「利益率の定義の混在」が指摘され、修正された記述である（16.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q016",
+  "answer": "産業比率が採算を牽引するなら、比率が下がった期には利益率も下がる（少なくとも上がらない）はずだが、比率が下がった期に利益率が上がったから。判定は contradicts（V-TAKASAGO-ER-001）で、H-TAKASAGO-E-01 は旧版・棄却（反証済）である。",
+  "reasoning": "10.1 の反証窓の考え方（比率が下がった期の利益率を見る）を 11.1 の数値に当てはめる（E20-0162）。FY2015→FY2017 も同様に成立した。系譜表 9.1 は H-TAKASAGO-E-01 を旧版・棄却とする（E20-0147）。6.2 の観察も同じ（E20-0028）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "6.2",
+   "9.1",
+   "12.1"
+  ],
+  "original_location": "E20-0162（reports/equipment/20_TAKASAGO.md L397-400）；E20-0028（reports/equipment/20_TAKASAGO.md L92-94）；E20-0147（reports/equipment/20_TAKASAGO.md L380-380）",
+  "evidence_ids": [
+   "K-HVC-E-001",
+   "V-TAKASAGO-ER-001",
+   "C-HVC-E-002",
+   "C-HVC-E-006",
+   "V-HVC-E-001",
+   "V-HVC-E-012",
+   "V-TAKASAGO-ER-002"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-E-01"
+  ],
+  "common_errors": "一つの期間の反例を「たまたま」と片づける誤り。原本は2つの期間で成立し、起点再検証でも contradicts とした。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q017",
+  "answer": "①△4.05pt、②+2.52pt、③比率が下がったのに利益率が上がっており、「比率が採算を牽引する」なら起きないはずの動きだから。",
+  "reasoning": "24.99-29.04=-4.05、13.30-10.78=2.52（E20-0162）。反証窓の考え方は 10.1。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "10.1"
+  ],
+  "original_location": "E20-0162（reports/equipment/20_TAKASAGO.md L397-400）",
+  "evidence_ids": [
+   "K-HVC-E-001",
+   "V-TAKASAGO-ER-001"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-E-01"
+  ],
+  "common_errors": "変化幅を比率（%の比）で計算してしまう誤り。ここは pt の差である。",
+  "conditions": "",
+  "check": {
+   "expr": "13.30-10.78",
+   "expected": "2.52",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q018",
+  "answer": "誤",
+  "reasoning": "11.1 によれば予測2は方向が一致したが、ミックス効果の上限（最大△2.2pt）が乖離の半分未満なので、因果命題は回復しない（E20-0162、E20-0111）。原本はこれを「棄却された仮説の予測が方向だけ当たった」事例として記録する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "7.3"
+  ],
+  "original_location": "E20-0162（reports/equipment/20_TAKASAGO.md L397-400）；E20-0111（reports/equipment/20_TAKASAGO.md L287-287）",
+  "evidence_ids": [
+   "K-HVC-E-001",
+   "V-TAKASAGO-ER-001",
+   "C-TAKASAGO-ER-006"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-E-01"
+  ],
+  "common_errors": "予測の方向が当たれば仮説が正しいと考える誤り。量的に足りるかを確かめる必要がある。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q019",
+  "answer": "①約3.616pt（11.3×0.32）、②約7.684pt、③上昇の大部分は区分構成では説明できず、3社同期の同業同期成分（業界共通の受注時再価格設定）が主に効いたと読むのが妥当である。",
+  "reasoning": "11.3×0.32=3.616、11.3-3.616=7.684（E20-0109）。原本は事業価値を同業同期成分と個社成分の重ね合わせとして読む（E20-0112）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.3",
+   "10.2"
+  ],
+  "original_location": "E20-0109（reports/equipment/20_TAKASAGO.md L285-285）；E20-0112（reports/equipment/20_TAKASAGO.md L288-290）",
+  "evidence_ids": [
+   "C-HVC-E-006",
+   "C-HVC-E-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "14%を上限と取り違え、上限を小さく見積もってしまう誤り。上限評価では大きい方（32%）を使う。",
+  "conditions": "",
+  "check": {
+   "expr": "11.3*0.32",
+   "expected": "3.616",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q020",
+  "answer": "①約2.18pt（約2.2pt）、②4.8pt、③約45.42%、④寛大に評価しても乖離の半分に満たないので、ミックス効果（構成の変化）だけでは乖離を説明できない。",
+  "reasoning": "0.2×10.9=2.18（E20-0191。原本の「寄与は最大△2.2pt」E20-0111 と一致）。4.1-(-0.7)=4.8。2.18÷4.8×100≒45.42。原本は「乖離の半分に満たない」とする（E20-0111）。高砂と三機は同じ連結売上総利益率なので変化幅の目安の比較には使える（E20-0042）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.3",
+   "10.2",
+   "7.3",
+   "5.3"
+  ],
+  "original_location": "E20-0191（reports/equipment/20_TAKASAGO.md L477-484）；E20-0111（reports/equipment/20_TAKASAGO.md L287-287）；E20-0110（reports/equipment/20_TAKASAGO.md L286-286）；E20-0042（reports/equipment/20_TAKASAGO.md L130-133）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-018",
+   "C-TAKASAGO-ER-002",
+   "C-HVC-E-006",
+   "C-XE-005",
+   "C-TAKASAGO-ER-006",
+   "C-TAKASAGO-ER-008",
+   "C-TAKASAGO-E-042",
+   "C-TAKASAGO-E-046",
+   "C-TAKASAGO-ER-007",
+   "C-TAKASAGO-E-047",
+   "C-HVC-E-015",
+   "C-TAKASAGO-EF-001",
+   "V-TAKASAGO-ER-012",
+   "C-TAKASAGO-ER-005",
+   "C-TAKASAGO-ER-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "差を 4.1-0.7=3.4 と計算する誤り（高砂は低下なので差は 4.8）。",
+  "conditions": "比較は変化幅の方向と大きさの目安に限る。乖離は大型案件の完工時期の偏りでも生じうる（E20-0110）。",
+  "check": {
+   "expr": "0.2*10.9/(4.1+0.7)*100",
+   "expected": "45.42",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q021",
+  "answer": "同業同期成分は、業界の受注時の再価格設定で決まり、同業と同期する利益率の成分。個社成分は、完工案件の構成（s の寄与は上限約20%×Δs）、大型案件の完工時期、連結範囲で決まる利益率の成分。",
+  "reasoning": "3.1 の用語と 13.3 の関係（E20-0191）。7.3 は事業価値をこの2成分の重ね合わせとして読む（E20-0112）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.1",
+   "13.3",
+   "7.3"
+  ],
+  "original_location": "E20-0191（reports/equipment/20_TAKASAGO.md L477-484）；E20-0112（reports/equipment/20_TAKASAGO.md L288-290）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-018",
+   "C-TAKASAGO-ER-002",
+   "C-HVC-E-006",
+   "C-XE-005",
+   "C-TAKASAGO-ER-006",
+   "C-TAKASAGO-ER-008",
+   "C-TAKASAGO-E-042",
+   "C-TAKASAGO-E-046",
+   "C-TAKASAGO-ER-007",
+   "C-TAKASAGO-E-047",
+   "C-HVC-E-015",
+   "C-TAKASAGO-EF-001",
+   "V-TAKASAGO-ER-012"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "個社成分を「技術力の差」と言い換える誤り。原本は技術の差が利益率データから識別できないとする（7.3）。",
+  "conditions": "m を2成分に分けることは仮説 H-TAKASAGO-ER-01 の命題であり、確立した法則ではない（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q022",
+  "answer": "①基準の差：前者は提出会社単体の通期受注、後者は海外子会社を含む連結の上期売上分解で、同じ系列ではない。②代替説明：前年同期の産業設備工事売上124,925百万円は大型半導体案件の完工集中の結果である可能性があり、比率低下はその反動（完工時期の偏り）でも生じうる。",
+  "reasoning": "6.3（E20-0043）。両説明は案件別の完工時期と区分別の受注・完工の対応が開示されない限り識別できないので、原本は時期が整合する仮説的な経路（考察）として扱う。遅れの長さも推定にとどまる（E20-0044）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "14.2"
+  ],
+  "original_location": "E20-0043（reports/equipment/20_TAKASAGO.md L136-139）；E20-0044（reports/equipment/20_TAKASAGO.md L140-140）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-018",
+   "C-TAKASAGO-ER-002",
+   "C-HVC-E-004",
+   "C-TAKASAGO-E-017",
+   "C-TAKASAGO-ER-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「時期の順序が合う」ことを因果の確認と取り違える誤り。",
+  "conditions": "W7 の監査で「因果の断定」が指摘され、弱められた記述である（16.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q023",
+  "answer": "通期の有報（2027年6月）まで判定できない。",
+  "reasoning": "6.3：上期の採算は同業が上がる中で横ばいからわずかに低下し、2022〜2025年度の同期は直近半期で途切れた（E20-0045）。一時的か構造的かは通期の有報まで判定できない（E20-0046）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3"
+  ],
+  "original_location": "E20-0045（reports/equipment/20_TAKASAGO.md L141-141）；E20-0046（reports/equipment/20_TAKASAGO.md L142-142）",
+  "evidence_ids": [
+   "C-HVC-E-006",
+   "C-XE-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "半期の数値だけで構造的な変化と結論づける誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q024",
+  "answer": "上期の連結値を通期単体の完成工事総利益率 m の代理として読む場合に限って成り立ち、しかも大型案件の完工時期の偏りという代替説明は排除できていない。",
+  "reasoning": "14.2 の条件2（E20-0137、E20-0195）。13.6 は上期の連結値が単体の通期の m の代理にすぎないとし（E20-0195）、14.1 は上期の連結値が通期単体の予測と定義が異なる代理値だとする（E20-0180）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.2",
+   "13.6",
+   "14.1"
+  ],
+  "original_location": "E20-0137（reports/equipment/20_TAKASAGO.md L348-351）；E20-0195（reports/equipment/20_TAKASAGO.md L494-494）；E20-0180（reports/equipment/20_TAKASAGO.md L443-443）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-002",
+   "C-TAKASAGO-ER-005",
+   "C-TAKASAGO-ER-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "上期の連結売上総利益率を、通期の提出会社の完成工事総利益率と同じものとして扱う誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q025",
+  "answer": "①20 ②2 ③5 ④0.5",
+  "reasoning": "9.2 の予測（E20-0172）。命題は E20-0171。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2"
+  ],
+  "original_location": "E20-0172（reports/equipment/20_TAKASAGO.md L425-428）；E20-0171（reports/equipment/20_TAKASAGO.md L423-424）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "④を反証条件の 0.3 と混同する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q026",
+  "answer": "1. FY2026通期の高砂の Δm が三機の Δm 以上になる。2. 3pt以上の低下があり、開示された区分別粗利によって産業比率がその過半を説明する。3. 年差分の相関が0.3未満になる。",
+  "reasoning": "9.2 の反証条件（E20-0173）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2"
+  ],
+  "original_location": "E20-0173（reports/equipment/20_TAKASAGO.md L429-432）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "反証条件2を「3pt以上の低下」だけと覚え、「区分別粗利で産業比率が過半を説明する」という後半を落とす誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q027",
+  "answer": "イ",
+  "reasoning": "11.4 によれば、現行仮説は支持も反証もされておらず、W6V の判定は inconclusive（V-VAL-E-051）、判定期日は2027-07-31、予測3は2028-07-31（E20-0149）。作成者は検証できず、別担当が判定した（E20-0174）のでエは誤り。アとウは現状と逆である。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "11.4",
+   "10.4"
+  ],
+  "original_location": "E20-0149（reports/equipment/20_TAKASAGO.md L382-382）；E20-0174（reports/equipment/20_TAKASAGO.md L433-433）",
+  "evidence_ids": [
+   "V-VAL-E-051"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "「現行仮説」を「支持された仮説」と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q028",
+  "answer": "予測1・2は FY2026通期の有報（2027年6月）、予測3は FY2027 までの系列に依存し、作成者が使っていない独立データが本日時点で存在しないから。FY2026上期は作成者が仮説を作るときに使ったデータなので、独立検定にならない。",
+  "reasoning": "9.2 の現状（E20-0174）と 11.4（E20-0149）。W7 の修正版はこの判定を変更せず、自らの検証も行わない（E20-0174）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "11.4",
+   "10.4"
+  ],
+  "original_location": "E20-0174（reports/equipment/20_TAKASAGO.md L433-433）；E20-0149（reports/equipment/20_TAKASAGO.md L382-382）",
+  "evidence_ids": [
+   "V-VAL-E-051"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "仮説を作るのに使ったデータで、その仮説を検証できると考える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q029",
+  "answer": "①2.7pt（三機 +1.0 に対し高砂 △1.7）。②利益率は20%以上を保ち、変化幅は三機を2pt以上下回るので予測1と整合する。高砂の Δm は三機の Δm 未満なので反証条件1には当たらない。③言えない。予測2（産業比率の5pt以上の低下）と予測3（年差分の相関）が残り、判定は別担当の独立検証による。予測と整合しても仮説は法則にはならない。",
+  "reasoning": "1.0-(23.5-25.2)=2.7。予測1（E20-0172）と反証条件1（E20-0173）を当てはめる。16.2 の手順1のとおり同じ定義の通期値どうしを比べる。判定期日などは 11.4（E20-0149）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "16.2",
+   "11.4"
+  ],
+  "original_location": "E20-0172（reports/equipment/20_TAKASAGO.md L425-428）；E20-0173（reports/equipment/20_TAKASAGO.md L429-432）；E20-0149（reports/equipment/20_TAKASAGO.md L382-382）",
+  "evidence_ids": [
+   "V-VAL-E-051"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "差を 1.0-1.7 と符号を誤って計算する誤り。予測1の一部が合っただけで仮説全体が支持されたとする誤り。",
+  "conditions": "数値は教材用の仮定値。実際の判定は FY2026通期の有報（2027年6月）による。",
+  "check": {
+   "expr": "1.0-(23.5-25.2)",
+   "expected": "2.7",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "教材用の仮定値（実データではない）。高砂の利益率 23.5%、三機の変化幅 +1.0pt は架空の値"
+ },
+ {
+  "id": "E20-Q030",
+  "answer": "予測3（相関0.5以上）は満たさないが、反証条件3（0.3未満）にも当たらない。したがってこの値だけでは、予測3の外れではあっても反証条件の成立にはならず、この項目単独では反証とも支持とも言えない。",
+  "reasoning": "予測3の基準0.5（E20-0172）と反証条件3の基準0.3（E20-0173）の間にある値である。予測の外れと反証条件の成立は別の基準として定められている。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2"
+  ],
+  "original_location": "E20-0172（reports/equipment/20_TAKASAGO.md L425-428）；E20-0173（reports/equipment/20_TAKASAGO.md L429-432）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "予測が外れたことをそのまま「反証された」と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": "教材用の仮定値（実データではない）。相関0.42 は架空の値"
+ },
+ {
+  "id": "E20-Q031",
+  "answer": "完工時期の偏りは個社成分の内訳（構成・完工時期・連結範囲）に含まれる要素で、仮説の命題・予測・反証条件を変えないから。",
+  "reasoning": "9.2 の記述（E20-0175）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2"
+  ],
+  "original_location": "E20-0175（reports/equipment/20_TAKASAGO.md L434-434）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "代替説明を書き加えることを、仮説の内容の変更と同一視する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q032",
+  "answer": "予測1の前提（産業比率の5pt以上の低下）は生じ、連結売上総利益率は22.1%で20%以上を保ち反証条件（3pt以上の低下）も不成立だったが、同業が上がる中で高砂は改善しておらず、命題の中心である「区分共通の採算改善が主因」が直近半期に当てはまらなかったから。このため H-TAKASAGO-ER-01 へ改版された。",
+  "reasoning": "11.2（E20-0167）と系譜表（E20-0148）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "9.1"
+  ],
+  "original_location": "E20-0167（reports/equipment/20_TAKASAGO.md L414-417）；E20-0148（reports/equipment/20_TAKASAGO.md L381-381）",
+  "evidence_ids": [
+   "V-TAKASAGO-ER-006"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-02",
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "数値の条件が外れていなければ supports になると考える誤り。命題の中心が当てはまるかも判定に入る。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q033",
+  "answer": "v1 H-TAKASAGO-E-01（産業比率が採算を牽引）は、比率が下がった期に利益率が上がった反例 K-HVC-E-001 と、三機で比率横ばいのまま利益率が上がった反例 K-HVC-E-002 で反証され、旧版・棄却。v2 H-HVC-E-02（主因は区分共通の採算改善、産業比率は副次）は、FY2026上期に高砂が同業と同期しなかったため mixed で旧版。v3 H-TAKASAGO-ER-01（同業同期成分＋個社成分）は現行で registered、W6V の判定は inconclusive。",
+  "reasoning": "12.2 の採算の系譜と 9.1 の系譜表（E20-0147、E20-0148、E20-0149）。反例の内容は 11.1（E20-0162、E20-0163）、v2 の判定は 11.2（E20-0167）。改訂のたびに、v1 は個社の構成を主因、v2 は業界共通の改善を主因、v3 は両者を成分として分け、どちらがどの時期に効くかを予測と反証条件で問う形になった。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.2",
+   "9.1",
+   "11.1",
+   "11.2"
+  ],
+  "original_location": "E20-0147（reports/equipment/20_TAKASAGO.md L380-380）；E20-0148（reports/equipment/20_TAKASAGO.md L381-381）；E20-0149（reports/equipment/20_TAKASAGO.md L382-382）；E20-0162（reports/equipment/20_TAKASAGO.md L397-400）；E20-0163（reports/equipment/20_TAKASAGO.md L401-403）；E20-0167（reports/equipment/20_TAKASAGO.md L414-417）",
+  "evidence_ids": [
+   "V-HVC-E-001",
+   "V-HVC-E-012",
+   "V-TAKASAGO-ER-001",
+   "V-TAKASAGO-ER-002",
+   "V-TAKASAGO-ER-006",
+   "V-VAL-E-051",
+   "K-HVC-E-001",
+   "K-HVC-E-002"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-E-01",
+   "H-HVC-E-02",
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "v3 を「確立した結論」と書く誤り。v3 は registered で inconclusive である。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q034",
+  "answer": "H-SANKI-E-01（人的容量が上限）に対し、FY2016→FY2018 に要員+5.2%で完工+22.0%となった観測で起点再検証され、contradicts（V-TAKASAGO-ER-003）だった。N は硬い上限ではなく、協力会社を含む「可変の抵抗」とみなす扱いに改められた。",
+  "reasoning": "11.1（E20-0164）、6.2 の要員と工事量の観察（E20-0029）、系譜表（E20-0155）、モデルの変数 N（E20-0190）。工事量は受注時期・外注・案件構成にも左右されてきた。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "6.2",
+   "13.5",
+   "9.1"
+  ],
+  "original_location": "E20-0164（reports/equipment/20_TAKASAGO.md L404-405）；E20-0029（reports/equipment/20_TAKASAGO.md L95-98）；E20-0155（reports/equipment/20_TAKASAGO.md L388-388）；E20-0190（reports/equipment/20_TAKASAGO.md L466-476）",
+  "evidence_ids": [
+   "K-HVC-E-003",
+   "V-TAKASAGO-ER-003",
+   "C-TAKASAGO-ER-008",
+   "C-HVC-E-009"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-01"
+  ],
+  "common_errors": "「抵抗」という比喩から、要員と工事量の関係が測定されたと考える誤り（13.6）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q035",
+  "answer": "約15.97%増えた。人的容量が上限とする H-SANKI-E-01 への反例（K-HVC-E-003）を表している。",
+  "reasoning": "(1.22÷1.052-1)×100≒15.97。要員がほとんど増えなくても工事量が大きく伸びたことを示す（E20-0029、E20-0164）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "11.1"
+  ],
+  "original_location": "E20-0029（reports/equipment/20_TAKASAGO.md L95-98）；E20-0164（reports/equipment/20_TAKASAGO.md L404-405）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-008",
+   "C-HVC-E-009",
+   "K-HVC-E-003",
+   "V-TAKASAGO-ER-003"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-01"
+  ],
+  "common_errors": "22.0-5.2=16.8 と差で済ませる誤り（1人あたりは比で計算する）。",
+  "conditions": "",
+  "check": {
+   "expr": "(1.22/1.052-1)*100",
+   "expected": "15.97",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q036",
+  "answer": "誤",
+  "reasoning": "11.1 によれば高砂単体では繰越比の上昇は採算改善の開始より後で、判定は mixed（V-TAKASAGO-ER-005、E20-0166）。知見3も繰越比は高砂単体では採算改善の先行指標になっていないとする（E20-0138）。さらに後継版確認で H-HVC-E-01 は旧版と判明し、後継は H-SANKI-ER-01（E20-0183、E20-0156）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "7.1",
+   "12.3"
+  ],
+  "original_location": "E20-0166（reports/equipment/20_TAKASAGO.md L408-411）；E20-0138（reports/equipment/20_TAKASAGO.md L352-354）；E20-0183（reports/equipment/20_TAKASAGO.md L453-453）；E20-0156（reports/equipment/20_TAKASAGO.md L389-389）",
+  "evidence_ids": [
+   "K-XE-007",
+   "V-TAKASAGO-ER-005",
+   "C-TAKASAGO-ER-008",
+   "C-TAKASAGO-ER-009",
+   "V-VAL-E-052",
+   "V-SANKI-ER-004",
+   "V-XE-007",
+   "V-XE-008"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-01",
+   "H-SANKI-ER-01"
+  ],
+  "common_errors": "繰越比が高いことと、繰越比が採算改善に先行したことを混同する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q037",
+  "answer": "①7.39%（FY2018）〜8.79%（FY2020）で趨勢はない。②33,299百万円、約7.9%。③クラスタ検証は12年間7.8〜8.4%で横ばいとしたが、本タスクの再計算では範囲が7.39〜8.79%と広い。それでも趨勢はなく、結論（横ばい）は変わらない。",
+  "reasoning": "5.1（E20-0024）、5.8（E20-0095、E20-0098）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "5.8"
+  ],
+  "original_location": "E20-0024（reports/equipment/20_TAKASAGO.md L80-80）；E20-0095（reports/equipment/20_TAKASAGO.md L263-263）；E20-0098（reports/equipment/20_TAKASAGO.md L268-268）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "範囲が広がったことを「変動して上昇した」と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q038",
+  "answer": "約7.86%",
+  "reasoning": "33299÷423923×100≒7.855。原本は約7.9%と記す（E20-0095）。連結売上高は E20-0033。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.8",
+   "5.2"
+  ],
+  "original_location": "E20-0095（reports/equipment/20_TAKASAGO.md L263-263）；E20-0033（reports/equipment/20_TAKASAGO.md L108-112）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "提出会社の受注工事高（342,635百万円）を分母にする誤り。保守比率は連結売上比である。",
+  "conditions": "",
+  "check": {
+   "expr": "33299/423923*100",
+   "expected": "7.86",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q039",
+  "answer": "凍結時点の初期考察は、保守・EMS・水素など運用期の収益化を事業モデル転換の指標として期待し、その出発点が H-TAKASAGO-E-03 だった。しかし保守比率は13期横ばいで（K-HVC-E-006）、範囲を7.39〜8.79%に訂正しても横ばいの結論は変わらず、起点再検証でも contradicts（V-TAKASAGO-ER-004）で旧版・棄却となった。H-HVC-E-04 は「保守比率は約8%で安定、動かすのは買収」で、中間点検では inconclusive。",
+  "reasoning": "8.1（E20-0096）、9.1（E20-0153）、11.1（E20-0165）、9.4（E20-0154）、知見4（E20-0139）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.1",
+   "8.2",
+   "11.1",
+   "12.2",
+   "9.4"
+  ],
+  "original_location": "E20-0096（reports/equipment/20_TAKASAGO.md L266-266）；E20-0153（reports/equipment/20_TAKASAGO.md L386-386）；E20-0165（reports/equipment/20_TAKASAGO.md L406-407）；E20-0154（reports/equipment/20_TAKASAGO.md L387-387）；E20-0139（reports/equipment/20_TAKASAGO.md L355-356）",
+  "evidence_ids": [
+   "V-HVC-E-003",
+   "V-TAKASAGO-ER-004",
+   "K-HVC-E-006",
+   "V-TAKASAGO-ER-008",
+   "C-TAKASAGO-ER-007",
+   "C-TAKASAGO-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-E-03",
+   "H-HVC-E-04"
+  ],
+  "common_errors": "保守・EMS 会社の取得を、運用期への転換がすでに起きた証拠と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q040",
+  "answer": "①この期はタイ子会社の損益を上期として初めて取り込んだ期と重なり、有機的な成長と識別できない。②上期の保守・メンテナンスの数字は受注額であり、売上ではない。",
+  "reasoning": "6.3・14.2（E20-0099）、2.4（E20-0048）、4.1 の連結範囲の不連続（E20-0006）、上期の値（E20-0039）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "2.4",
+   "14.2",
+   "4.1"
+  ],
+  "original_location": "E20-0099（reports/equipment/20_TAKASAGO.md L269-269）；E20-0048（reports/equipment/20_TAKASAGO.md L146-146）；E20-0006（reports/equipment/20_TAKASAGO.md L16-18）；E20-0039（reports/equipment/20_TAKASAGO.md L124-127）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-001",
+   "C-TAKASAGO-ER-004",
+   "C-TAKASAGO-E-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "受注額を売上と取り違える誤り、買収による不連続を見落とす誤り。",
+  "conditions": "「運用期の収益は売上構成に現れない」という結論は、買収による不連続を除いて読む必要がある（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q041",
+  "answer": "①約8.18%。②9%未満なので引き金を満たさない。③後継版 H-ALL-EF-05 の下では、保守売上比9%以上は反証条件ではなく、THS の EMS が成果連動型と開示されても1件では棄却に足りない。",
+  "reasoning": "(41000-5000)÷440000×100≒8.18。シナリオ D の引き金と帰結は 16.1（E20-0202）、読み替えは 12.3・16.1（E20-0188）。H-HVC-E-04 は保守比率約8%・買収で動くとする（E20-0154）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "12.3"
+  ],
+  "original_location": "E20-0202（reports/equipment/20_TAKASAGO.md L515-517）；E20-0188（reports/equipment/20_TAKASAGO.md L458-458）；E20-0154（reports/equipment/20_TAKASAGO.md L387-387）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-007",
+   "V-ALL-EF-005",
+   "V-ALL-E-008",
+   "V-TAKASAGO-ER-012",
+   "V-TAKASAGO-ER-008"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-04",
+   "H-XE-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "買収の寄与を除かずに 41000÷440000（約9.32%）で判断する誤り。",
+  "conditions": "",
+  "check": {
+   "expr": "(41000-5000)/440000*100",
+   "expected": "8.18",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "教材用の仮定値（実データではない）。保守売上 41,000百万円、買収寄与 5,000百万円、連結売上高 440,000百万円は架空の値"
+ },
+ {
+  "id": "E20-Q042",
+  "answer": "①約0.15%、②約99.8%",
+  "reasoning": "(3.8+4.4)÷5402.5×100≒0.15（E20-0083、知見6 E20-0141）。5402.5÷(3.8+4.4+5402.5)×100≒99.8（E20-0076）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "6.4",
+   "7.1"
+  ],
+  "original_location": "E20-0076（reports/equipment/20_TAKASAGO.md L220-220）；E20-0083（reports/equipment/20_TAKASAGO.md L238-238）；E20-0141（reports/equipment/20_TAKASAGO.md L361-363）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-030",
+   "C-TAKASAGO-E-033",
+   "C-HVC-E-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Scope2 を加え忘れる誤り。",
+  "conditions": "",
+  "check": {
+   "expr": "(3.8+4.4)/5402.5*100",
+   "expected": "0.15",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q043",
+  "answer": "①約1,274.4t。②単位が100倍誤っていた（約12.7t は百万円あたりの値）。③本研究者の算出で、有報に原単位の記載はない。",
+  "reasoning": "5,402,500t÷423,923百万円≒12.74t/百万円。1億円＝100百万円なので×100 で約1,274t（E20-0077）。誤りは正本の C-HVC-E-015 の文言に由来し、C-TAKASAGO-EF-001 で読み替える。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "E20-0077（reports/equipment/20_TAKASAGO.md L221-221）",
+  "evidence_ids": [
+   "C-HVC-E-015",
+   "C-TAKASAGO-EF-001",
+   "C-TAKASAGO-ER-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "千t を t に直し忘れる、百万円と億円の換算を誤る。",
+  "conditions": "Scope3 は二次データ（原単位）による推計の速報値に基づく（14.1）。",
+  "check": {
+   "expr": "5402500/423923*100",
+   "expected": "1274.4",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q044",
+  "answer": "自社の Scope1,2 は Scope3 の約0.15%にすぎず、建物設備の運用排出は顧客の使用段階として Scope3 側に置かれるので、気候価値は引き渡した設備の効率に宿る。しかし Scope3 は二次データ（原単位）で推計され、施工高と推計方法に連動するため、効率改善が排出値の変化として現れにくい。",
+  "reasoning": "6.4 の排出の会計回路（E20-0083、E20-0084）、知見6（E20-0141）、モデルの E3（E20-0191）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "7.1",
+   "13.3"
+  ],
+  "original_location": "E20-0083（reports/equipment/20_TAKASAGO.md L238-238）；E20-0084（reports/equipment/20_TAKASAGO.md L239-239）；E20-0141（reports/equipment/20_TAKASAGO.md L361-363）；E20-0191（reports/equipment/20_TAKASAGO.md L477-484）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-030",
+   "C-TAKASAGO-E-033",
+   "C-HVC-E-022",
+   "C-TAKASAGO-E-018",
+   "C-TAKASAGO-ER-002",
+   "C-HVC-E-006",
+   "C-XE-005",
+   "C-TAKASAGO-ER-006",
+   "C-TAKASAGO-ER-008",
+   "C-TAKASAGO-E-042",
+   "C-TAKASAGO-E-046",
+   "C-TAKASAGO-ER-007",
+   "C-TAKASAGO-E-047",
+   "C-HVC-E-015",
+   "C-TAKASAGO-EF-001",
+   "V-TAKASAGO-ER-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Scope3 の数値の増減が、そのまま設備の効率の変化を表すと考える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q045",
+  "answer": "①約54.5%。②目標水準と実績を本研究者が比べた評価であり、会社の自己評価ではない。",
+  "reasoning": "15.0÷27.5×100≒54.5（E20-0078 の数値による計算）。評価の主体は E20-0091。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "14.1"
+  ],
+  "original_location": "E20-0078（reports/equipment/20_TAKASAGO.md L222-224）；E20-0091（reports/equipment/20_TAKASAGO.md L255-255）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-031"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "評価を有報の記載と取り違える誤り。",
+  "conditions": "",
+  "check": {
+   "expr": "15.0/27.5*100",
+   "expected": "54.5",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q046",
+  "answer": "①鉄・鋼材への炭素コスト転嫁リスクとグリーン鋼材の機会は記載されているが、建物のホールライフカーボンの算定・開示は確認できない。②「2028年度を見据えた建物LCA対応の検討」。③2028年度を目途に建築物 LCA の制度を始めることを目指している。",
+  "reasoning": "5.7（E20-0081）。WLC を算定する主体として同社が制度開始前に動く証拠はまだない（E20-0085）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "6.4"
+  ],
+  "original_location": "E20-0081（reports/equipment/20_TAKASAGO.md L229-231）；E20-0085（reports/equipment/20_TAKASAGO.md L240-240）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-032",
+   "C-TAKASAGO-E-033",
+   "C-HVC-E-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "検討の議題があることを、算定・開示が始まったと読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q047",
+  "answer": "ウ",
+  "reasoning": "11.3 によれば、新菱がイノベーションハブ本館の WLC を段階別内訳とともに公表し、反証条件（3社のいずれかの公表）が期限前に成立した。判定は V-SHINRYO-ER-004 で contradicts、V-ALL-E-004 でも contradicts（E20-0087、E20-0151）。後継版 H-SHINRYO-ER-02 は registered・未確立（E20-0184）。高砂の資料だけによる判定（V-TAKASAGO-ER-007、inconclusive）は「高砂については反証に当たる公表を確認していない」範囲でしか成り立たないので、アは誤り。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3",
+   "11.3",
+   "12.3"
+  ],
+  "original_location": "E20-0087（reports/equipment/20_TAKASAGO.md L244-249）；E20-0151（reports/equipment/20_TAKASAGO.md L384-384）；E20-0184（reports/equipment/20_TAKASAGO.md L454-454）",
+  "evidence_ids": [
+   "C-SHINRYO-ER-010",
+   "K-SHINRYO-ER-001",
+   "V-SHINRYO-ER-004",
+   "V-ALL-E-004",
+   "V-TAKASAGO-ER-007",
+   "V-VAL-E-055",
+   "V-SANKI-EF-001"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-03",
+   "H-SHINRYO-ER-02"
+  ],
+  "common_errors": "高砂の資料に公表がないことを、3社共通の命題がまだ有効である根拠と取り違える誤り（W7FIX2 で訂正された旧記述の誤り）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q048",
+  "answer": "反証にならない。後継版は、制度開始前の開示が自社（グループ）保有の研究・実証施設について表彰・認証の審査資料と自社ニュースを経路とする形にとどまるとしており、この公表はその予測と整合する。反証になるのは、2028年3月末までに3社のいずれかが顧客の施工物件（自社・グループ保有でない建物）の段階別 LCA/WLC 結果を算定条件とともに公表するか、統合報告書で建物 WLC を定常KPIとして開示する場合である。",
+  "reasoning": "9.3 の後継版の命題と反証条件（E20-0087）、12.3（E20-0184）、16.1 のシナリオ E（E20-0203）、16.2 の手順3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3",
+   "12.3",
+   "16.1",
+   "16.2",
+   "9.1"
+  ],
+  "original_location": "E20-0087（reports/equipment/20_TAKASAGO.md L244-249）；E20-0184（reports/equipment/20_TAKASAGO.md L454-454）；E20-0203（reports/equipment/20_TAKASAGO.md L518-522）；E20-0152（reports/equipment/20_TAKASAGO.md L385-385）",
+  "evidence_ids": [
+   "C-SHINRYO-ER-010",
+   "K-SHINRYO-ER-001",
+   "V-SHINRYO-ER-004",
+   "V-ALL-E-004",
+   "V-TAKASAGO-ER-007",
+   "V-VAL-E-055",
+   "V-SANKI-EF-001",
+   "C-TAKASAGO-E-032"
+  ],
+  "hypothesis_ids": [
+   "H-SHINRYO-ER-02"
+  ],
+  "common_errors": "WLC の公表であれば何でも反証になると考える誤り。対象（自社保有か顧客物件か）と経路（表彰・ニュースか統合報告書の定常KPIか）を確かめる。",
+  "conditions": "事後修正で対象を狭めたので、検定には2026-12以降に公表される新しいデータだけを使う（10.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q049",
+  "answer": "誤",
+  "reasoning": "11.3 によれば、高砂の観察は後継版の予測1・2と矛盾しないが、後継版登録（2026-12-06）以前のデータなので後継版の支持には数えない（E20-0087）。事後修正の仮説の検定には、2026-12以降に公表される新しいデータだけを使う（10.4）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.3",
+   "10.4"
+  ],
+  "original_location": "E20-0087（reports/equipment/20_TAKASAGO.md L244-249）",
+  "evidence_ids": [
+   "C-SHINRYO-ER-010",
+   "K-SHINRYO-ER-001",
+   "V-SHINRYO-ER-004",
+   "V-ALL-E-004",
+   "V-TAKASAGO-ER-007",
+   "V-VAL-E-055",
+   "V-SANKI-EF-001"
+  ],
+  "hypothesis_ids": [
+   "H-SHINRYO-ER-02"
+  ],
+  "common_errors": "矛盾しないことを支持と同じに扱う誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q050",
+  "answer": "旋回流で周囲の空気を巻き込み、熱上昇気流で上方へ運び、居住域・作業域だけを直接空調して送風温度を高く保つ方式（クリーンルーム向けに TCR-SWIT が派生）。約50%減は社内試算で、機能単位・境界・負荷条件が示されず第三者検証もないので、確かめられた値として扱わない。",
+  "reasoning": "3.2・5.4 の記述（E20-0049）。16.2 の手順4。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.2",
+   "5.4",
+   "16.2"
+  ],
+  "original_location": "E20-0049（reports/equipment/20_TAKASAGO.md L151-154）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-012",
+   "C-TAKASAGO-E-014",
+   "C-TAKASAGO-E-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "社内試算の値を検証済みの性能値として引用する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q051",
+  "answer": "①9機種。②R410A（GWP2090）から R454B（GWP465）へ。③約77.75%（原本は約78%と記す）。",
+  "reasoning": "(2090-465)÷2090×100≒77.75（E20-0053）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "E20-0053（reports/equipment/20_TAKASAGO.md L161-163）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-028",
+   "C-TAKASAGO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "GWP の比（465÷2090）を低下率と取り違える誤り。",
+  "conditions": "",
+  "check": {
+   "expr": "(2090-465)/2090*100",
+   "expected": "77.75",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q052",
+  "answer": "空間全体を均一に制御するのではなく、保証領域を限定して駆動差を小さくする方向（成層化・パーソナル空調・潜顕分離）。しかし性能値が開示されておらず、清浄度クラス・粒子濃度・フィルタ性能や、室内環境（温度分布・換気量・清浄度）、運用性能（一次エネルギー削減率・COP・自家消費率）の実測値も得られないため、「技術性能→顧客便益→受注単価」の回路は推定にとどまる。",
+  "reasoning": "6.4（E20-0058、E20-0060）、5.4（E20-0051、有報上の位置づけ E20-0050）、14.1（E20-0061、E20-0074）、13.6（E20-0196）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "5.4",
+   "14.1",
+   "13.6"
+  ],
+  "original_location": "E20-0058（reports/equipment/20_TAKASAGO.md L174-174）；E20-0060（reports/equipment/20_TAKASAGO.md L176-176）；E20-0051（reports/equipment/20_TAKASAGO.md L156-159）；E20-0061（reports/equipment/20_TAKASAGO.md L179-179）；E20-0074（reports/equipment/20_TAKASAGO.md L214-214）；E20-0196（reports/equipment/20_TAKASAGO.md L495-495）；E20-0050（reports/equipment/20_TAKASAGO.md L155-155）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-009",
+   "C-TAKASAGO-E-012",
+   "C-TAKASAGO-E-016",
+   "C-TAKASAGO-E-017",
+   "C-TAKASAGO-ER-012",
+   "C-TAKASAGO-E-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "有報が SWIT 等を「収益機会（影響度：大）」と記すことを、性能の実証と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q053",
+  "answer": "初期考察は有報の範囲だけで「事業接続は未確認」とした。新しい証拠では、研究・性能検証の層（保守子会社 TMES を含む）で接続を確認できたが、受注案件・売上の層では有報に案件名がなく未確認のままである。",
+  "reasoning": "5.5（E20-0054、E20-0057）、結論（E20-0209）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5",
+   "8.2",
+   "7.4"
+  ],
+  "original_location": "E20-0054（reports/equipment/20_TAKASAGO.md L166-166）；E20-0057（reports/equipment/20_TAKASAGO.md L171-171）；E20-0209（reports/equipment/20_TAKASAGO.md L541-541）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-045",
+   "C-TAKASAGO-ER-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "研究・性能検証の層の接続を、データセンター事業の売上があることと取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q054",
+  "answer": "顧客設備に組み込む技術（SWIT、熱源の高温化、潜顕分離）は、便益が顧客の運用費として現れ、同社の収益には工事として一度だけ現れる。自社が実証主体となる技術（イノベーションセンター、水素、地域の排熱利用）は、同社が設備を運転する立場に立ち性能データを自ら持つ可能性があるが、企業開示には容量しか出ていない。",
+  "reasoning": "6.4 の表（E20-0070、E20-0071、E20-0072）。5.6 では実測のエネルギー消費や COP が開示されていない（E20-0064）。7.2 は後者を変換構造から外れうる唯一の経路とし、規模は開示されていないとする（E20-0146）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "5.6",
+   "7.2"
+  ],
+  "original_location": "E20-0070（reports/equipment/20_TAKASAGO.md L206-208）；E20-0071（reports/equipment/20_TAKASAGO.md L209-209）；E20-0072（reports/equipment/20_TAKASAGO.md L210-210）；E20-0064（reports/equipment/20_TAKASAGO.md L186-189）；E20-0066（reports/equipment/20_TAKASAGO.md L195-197）；E20-0146（reports/equipment/20_TAKASAGO.md L372-372）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-047",
+   "C-TAKASAGO-E-009",
+   "C-TAKASAGO-E-010",
+   "C-TAKASAGO-E-029",
+   "C-TAKASAGO-E-020",
+   "C-TAKASAGO-E-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "自社実証の領域がすでに収益化していると読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q055",
+  "answer": "引き金：千歳工場の初号機の運用実績と、事業本部の売上の別掲。帰結：自社が設備運転・所有の側に立つ収益が初めて定量化される。反対の帰結：別掲がなく連結売上の1%未満にとどまれば、請負の変換構造は維持される。初号機が運用を開始したかどうかは確認していない。",
+  "reasoning": "16.1（E20-0204）、5.6・14.3（E20-0065）。初号機はキリンビール北海道千歳工場で2026年6月に運用開始予定とされた。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "5.6",
+   "14.3"
+  ],
+  "original_location": "E20-0204（reports/equipment/20_TAKASAGO.md L523-526）；E20-0065（reports/equipment/20_TAKASAGO.md L190-194）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-026",
+   "C-TAKASAGO-E-027"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "予定を実績と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q056",
+  "answer": "「運転段階の検証という種類の知見が、保守子会社の名義に偏って現れる」ことに限定された。本体名義の論文（211件）にも空調方式の開発・実証が含まれ、件数は本体が圧倒的に多いので、性能に関する知見が運転・保守の側だけに現れるとは言えないから。また書誌は所属一致で数え本文を読んでいないため、各論文の性能値・役割分担は未確認である。",
+  "reasoning": "知見5（E20-0140）と 6.4 の知識の所在（本体211件、ピーマック20件、TMES11件、E20-0129）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "6.4"
+  ],
+  "original_location": "E20-0140（reports/equipment/20_TAKASAGO.md L357-360）；E20-0129（reports/equipment/20_TAKASAGO.md L323-326）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-010",
+   "C-TAKASAGO-ER-011",
+   "C-TAKASAGO-E-009",
+   "C-TAKASAGO-E-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "TMES 名義の論文があることから、性能の知見は保守子会社にあると一般化する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q057",
+  "answer": "直接の経路（受注時の提案力と採算の確保）、間接の経路（大口の産業顧客との関係維持と保守の継続）、将来の選択肢（水素・地域熱）。",
+  "reasoning": "6.4（E20-0131）。知識の所在は法人ごとの役割に沿って分かれる（E20-0129）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4"
+  ],
+  "original_location": "E20-0131（reports/equipment/20_TAKASAGO.md L331-334）；E20-0129（reports/equipment/20_TAKASAGO.md L323-326）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「運用期の省エネ便益を自社が受け取る経路」を加える誤り。運用便益は顧客に帰属する。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q058",
+  "answer": "(a) 正 (b) 誤 (c) 誤",
+  "reasoning": "(a) は 6.4 の記述（E20-0132）。(b) 報酬に組み込まれているのは Scope1,2 の削減率で、Scope3 の削減は報酬指標の外にある（E20-0133、E20-0080）。(c) 内部炭素価格は投資判断には正式に導入されていない（E20-0080）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "5.7"
+  ],
+  "original_location": "E20-0132（reports/equipment/20_TAKASAGO.md L335-335）；E20-0133（reports/equipment/20_TAKASAGO.md L336-336）；E20-0080（reports/equipment/20_TAKASAGO.md L226-228）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-039",
+   "C-TAKASAGO-E-041",
+   "C-TAKASAGO-E-042",
+   "C-TAKASAGO-E-035",
+   "C-TAKASAGO-E-034"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Scope1,2 と Scope3 を取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q059",
+  "answer": "顧客の設備資産に組み込まれる技術が、請負の一回の対価（完成工事）と約8%の保守に変換される構造である。技術は受注時の提案と価格を支えるが、運用期の便益は顧客に帰属する。この下で利益率は、業界の受注時再価格設定（同期成分）と、完工案件の構成と時期（個社成分）の2つで主に決まる。技術の効果は工事の受注・価格を通じてしか利益に現れないので、利益率の時系列からは技術の固有の差が見えにくい。",
+  "reasoning": "7.2（E20-0142、E20-0143、E20-0144、E20-0145）、結論の構造（E20-0205）、13.3 の導出4。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.2",
+   "1.1",
+   "13.3",
+   "7.4"
+  ],
+  "original_location": "E20-0142（reports/equipment/20_TAKASAGO.md L366-366）；E20-0143（reports/equipment/20_TAKASAGO.md L367-367）；E20-0144（reports/equipment/20_TAKASAGO.md L368-370）；E20-0145（reports/equipment/20_TAKASAGO.md L371-371）；E20-0205（reports/equipment/20_TAKASAGO.md L529-530）",
+  "evidence_ids": [
+   "V-TAKASAGO-ER-012",
+   "C-TAKASAGO-E-012",
+   "C-TAKASAGO-E-047",
+   "C-TAKASAGO-ER-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「変換構造」を、技術が自社の運用収益に変わる構造と逆に理解する誤り。",
+  "conditions": "同社が運転者・所有者の立場に立つ領域は、この構造から外れうる唯一の経路だが、規模は開示されていない（7.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q060",
+  "answer": "構造：空気・熱の保証領域を限定して効率を上げる技術を顧客の設備資産に組み込み、その対価を請負の完成工事と約8%の保守で受け取る変換構造。歴史的全期間：顧客は一般ビルから産業へ、相手先はゼネコンから最終需要家へ移ったが、利益率の大きな変化は産業比率ではなく同業同期の採算改善で説明される。最新時点：産業比率が約11pt下がり、同業が採算を伸ばす中で高砂だけが横ばいからわずかに低下した。これを同期成分と個社成分の分解として H-TAKASAGO-ER-01 に登録したが判定は inconclusive で、通期の有報（2027年6月）に委ねる。利益率の定義の違いと完工時期の偏りに注意する。気候・WLC：価値は Scope3（顧客の使用段階）に宿るが二次データ推計で識別しにくく、WLC/LCA は制度待ちの検討段階。H-HVC-E-03 は新菱の公表で反証され、後継 H-SHINRYO-ER-02 は registered・未確立。高砂について確認できたのは、2026年11月までの有報・半期報告書に算定結果がないことだけ。",
+  "reasoning": "7.4 の結論（E20-0205〜E20-0208）。成立条件は 14.2。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.4",
+   "14.2"
+  ],
+  "original_location": "E20-0205（reports/equipment/20_TAKASAGO.md L529-530）；E20-0206（reports/equipment/20_TAKASAGO.md L531-533）；E20-0207（reports/equipment/20_TAKASAGO.md L534-536）；E20-0208（reports/equipment/20_TAKASAGO.md L537-540）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-012",
+   "C-TAKASAGO-E-047",
+   "C-TAKASAGO-ER-007",
+   "C-TAKASAGO-E-016",
+   "C-HVC-E-004",
+   "C-HVC-E-002",
+   "C-HVC-E-003",
+   "C-HVC-E-006",
+   "C-TAKASAGO-ER-002",
+   "C-TAKASAGO-ER-005",
+   "V-VAL-E-051",
+   "C-TAKASAGO-E-030",
+   "C-TAKASAGO-E-033",
+   "V-SHINRYO-ER-004",
+   "V-VAL-E-055",
+   "V-TAKASAGO-ER-007"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01",
+   "H-HVC-E-03",
+   "H-SHINRYO-ER-02"
+  ],
+  "common_errors": "最新時点の項目を「個社成分の負が確認された」と強めて書く誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q061",
+  "answer": "受注→完工は1〜2期、産業受注の減少→売上構成は約0.5〜1年。後者は時期の順序は整合するが、基準差と完工時期の代替説明があり、未検定の仮置き値である。",
+  "reasoning": "13.4（E20-0192）。遅れの長さは本データでは推定にとどまる（E20-0044）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.4",
+   "6.3"
+  ],
+  "original_location": "E20-0192（reports/equipment/20_TAKASAGO.md L485-489）；E20-0044（reports/equipment/20_TAKASAGO.md L140-140）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "仮置き値を測定値と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q062",
+  "answer": "①回路では流れる量が保存されるが、資金や知識は保存則に従わず、顧客集中や契約条件（元請・下請）が m を直接動かしうる。②N を抵抗と呼んでも、要員と工事量の関係は硬くなく、抵抗の値を測ったわけではない。したがって比喩から数量的な結論を引き出してはいけない。",
+  "reasoning": "13.6（E20-0194）と囲み（E20-0029）。性能と収益の回路も推定にとどまる（E20-0196）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.6"
+  ],
+  "original_location": "E20-0194（reports/equipment/20_TAKASAGO.md L493-493）；E20-0029（reports/equipment/20_TAKASAGO.md L95-98）；E20-0196（reports/equipment/20_TAKASAGO.md L495-495）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-008",
+   "C-HVC-E-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "語彙が物理の言葉なので、物理法則と同じ精度の予測ができると考える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q063",
+  "answer": "新菱は開示が粗く検定から外れるが、高砂は区分の開示と半期の売上分解があるため、分解を検定できる唯一の社である。共通モデル M2 は高砂で方向は整合するが、先行指標の順序は一致しない。",
+  "reasoning": "13.6・15.1（E20-0197）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.6",
+   "15.1"
+  ],
+  "original_location": "E20-0197（reports/equipment/20_TAKASAGO.md L496-499）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "高砂が唯一検定できることを、高砂で仮説が支持されたことと混同する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q064",
+  "answer": "(a) 正 (b) 誤 (c) 誤",
+  "reasoning": "(a) 12.1（E20-0176）。(b) その点検は求められているが、本修正では未点検である（E20-0178）。(c) 「空調専門工事の採算は同期する」型の記述に対する半期単位の反例候補で、登録は統括の判断に委ねられ、まだ登録された反例ではない（E20-0179）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.1"
+  ],
+  "original_location": "E20-0176（reports/equipment/20_TAKASAGO.md L437-437）；E20-0178（reports/equipment/20_TAKASAGO.md L439-439）；E20-0179（reports/equipment/20_TAKASAGO.md L440-440）",
+  "evidence_ids": [
+   "K-HVC-E-001",
+   "K-HVC-E-002",
+   "K-HVC-E-003",
+   "K-HVC-E-006",
+   "K-XE-007",
+   "K-SHINRYO-ER-001",
+   "V-SHINRYO-ER-004",
+   "V-ALL-E-004",
+   "C-TAKASAGO-ER-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "反例候補を登録済みの反例と取り違える誤り、未点検を「なし」と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q065",
+  "answer": "影響なし2件・限定3件・結論に影響1件。結論に影響したのは H-HVC-E-03 → H-SHINRYO-ER-02。",
+  "reasoning": "12.3（E20-0189、E20-0184）。確認は本文と仮説の作成者でない担当が行い、仮説の再検証も本文の変更もしていない（E20-0182）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "10.4"
+  ],
+  "original_location": "E20-0189（reports/equipment/20_TAKASAGO.md L460-460）；E20-0184（reports/equipment/20_TAKASAGO.md L454-454）；E20-0182（reports/equipment/20_TAKASAGO.md L449-449）",
+  "evidence_ids": [
+   "C-SHINRYO-ER-010",
+   "K-SHINRYO-ER-001",
+   "V-VAL-E-055",
+   "V-SANKI-EF-001",
+   "V-SHINRYO-ER-004",
+   "V-TAKASAGO-ER-007"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-03",
+   "H-SHINRYO-ER-02"
+  ],
+  "common_errors": "後継版確認を「仮説の再検証」と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q066",
+  "answer": "高砂の Δm が三機の Δm 以上なので反証条件1に当たり、個社成分の主張は棄却される（シナリオ B：上期の乖離は一時的）。帰結は、本文では「2022〜2025年の同期モデルがそのまま有効」とされるが、後継版確認により「同期成分（受注時の価格再設定が1〜2期遅れて完成工事に現れる）が有効になる」と読み替え、繰越比の上昇局面を採算化の先行条件とする読みは採らない。",
+  "reasoning": "反証条件1（E20-0173）、シナリオ B（E20-0200）、読み替え（E20-0183）。16.2 の手順1。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "9.2",
+   "12.3"
+  ],
+  "original_location": "E20-0173（reports/equipment/20_TAKASAGO.md L429-432）；E20-0200（reports/equipment/20_TAKASAGO.md L509-511）；E20-0183（reports/equipment/20_TAKASAGO.md L453-453）",
+  "evidence_ids": [
+   "K-XE-007",
+   "V-VAL-E-052",
+   "V-SANKI-ER-004",
+   "V-TAKASAGO-ER-005"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01",
+   "H-HVC-E-01",
+   "H-SANKI-ER-01"
+  ],
+  "common_errors": "繰越比の上昇を先行条件とする旧版 H-HVC-E-01 の読みをそのまま使う誤り。",
+  "conditions": "比べるのは同じ定義の通期値どうしである（16.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q067",
+  "answer": "3類型は (a) 顧客がエネルギーを調達するユーティリティ・ES 型では省エネ便益は顧客に帰属、(b) 燃料を自ら調達して熱を売る地域冷暖房では便益が事業者に帰属しうる、(c) 設計・施工・保守の請負主体には工事・保守売上として戻る。高砂・TMES は (c) 型（請負）に当たる。H-XE-05 の supports は旧版に対する1回の判定で、後継版 H-ALL-EF-05 は未検証なので、法則として扱わない。",
+  "reasoning": "12.3（E20-0188）、系譜表（E20-0161）、11.2（買収前の保守比率は10%未満、TMES は所有者ではない、E20-0170）、9.1 の注意。「便益は所有・運転主体に帰属」という中核は (a) 型で成り立たないと訂正された。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "9.1",
+   "11.2"
+  ],
+  "original_location": "E20-0188（reports/equipment/20_TAKASAGO.md L458-458）；E20-0161（reports/equipment/20_TAKASAGO.md L394-394）；E20-0170（reports/equipment/20_TAKASAGO.md L420-420）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-007",
+   "V-ALL-EF-005",
+   "V-ALL-E-008",
+   "V-TAKASAGO-ER-012"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "旧版の supports を後継版の支持と読み替える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q068",
+  "answer": "H-XE-01 は supports・弱（V-TAKASAGO-ER-009）で、グループ内に資本保有だけを担う本体がなく対照の検定ができない。H-XE-02 は mixed（V-TAKASAGO-ER-010）で、資材高騰期の小幅な低下とその後の採算化の順序は整合したが、先行指標（繰越比）の順序と直近半期の個社の時期は一致しない。後継版の下では、高砂の繰越構成が事前分類されていないため、この観察は反証にも支持にも数えられない。",
+  "reasoning": "11.2（E20-0168、E20-0169）、12.3（E20-0186）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "12.3"
+  ],
+  "original_location": "E20-0168（reports/equipment/20_TAKASAGO.md L418-418）；E20-0169（reports/equipment/20_TAKASAGO.md L419-419）；E20-0186（reports/equipment/20_TAKASAGO.md L456-456）",
+  "evidence_ids": [
+   "V-TAKASAGO-ER-009",
+   "V-TAKASAGO-ER-010",
+   "K-XE-007",
+   "V-ALL-E-001"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-02",
+   "H-ALL-E-02"
+  ],
+  "common_errors": "mixed を「半分支持された」と強めて読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q069",
+  "answer": "H-TAKASAGO-ER-01、高砂についての H-HVC-E-05、H-SHINRYO-ER-02。H-HVC-E-05 は、同社に Scope3 のカテゴリ別の系列がないため検定できない。",
+  "reasoning": "9.4（E20-0214、E20-0088）、系譜表（E20-0157）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.4",
+   "11.3"
+  ],
+  "original_location": "E20-0214（reports/equipment/20_TAKASAGO.md L568-568）；E20-0088（reports/equipment/20_TAKASAGO.md L250-250）；E20-0157（reports/equipment/20_TAKASAGO.md L390-390）",
+  "evidence_ids": [
+   "V-VAL-E-051",
+   "V-VAL-E-055",
+   "V-XE-013"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01",
+   "H-HVC-E-05",
+   "H-SHINRYO-ER-02"
+  ],
+  "common_errors": "検定できないことを「反証された」と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q070",
+  "answer": "シナリオは予測ではなく、引き金（観測可能な条件）ごとの条件付きシナリオで、株価の見通しは扱わない。A：FY2026有報（2027年6月）で産業比率が5pt以上低下し、完成工事総利益率の改善幅が三機を2pt以上下回れば、H-TAKASAGO-ER-01 の予測1・2が成立し、一般設備の手持ち（252,009百万円）が再価格設定後の採算で完工するかを監視する。C：FY2026上期の受注+35.8%が産業設備の受注増を含むことが通期で確認されれば、1〜2期遅れで s が再上昇し、そのとき m が同業より改善するかで産業ミックスの寄与を再検定できる。",
+  "reasoning": "16.1（E20-0198、E20-0199、E20-0201）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "E20-0198（reports/equipment/20_TAKASAGO.md L503-503）；E20-0199（reports/equipment/20_TAKASAGO.md L505-508）；E20-0201（reports/equipment/20_TAKASAGO.md L512-514）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-018",
+   "C-TAKASAGO-ER-001"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01"
+  ],
+  "common_errors": "シナリオを将来の予測や株価の見通しとして読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q071",
+  "answer": "未開示事項：区分別の粗利、案件別の採算、協力会社への外注比率、顧客が成層空調などで得る運用費削減の実額。長期系列：FY2010以前の区分別系列が EDINET で取得できず、2000年代の産業設備の局面は検定していない。このため、技術の差別化（SWIT 等）が採算に効いているかは利益率データから識別できず、仮説の判定の多くは FY2026〜FY2028 の通期有報と統合報告書を待つ。",
+  "reasoning": "14.1（E20-0114、E20-0115、E20-0030、E20-0181）、主な限界のまとめ（E20-0212）、7.3（E20-0113）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.1",
+   "7.3"
+  ],
+  "original_location": "E20-0114（reports/equipment/20_TAKASAGO.md L294-294）；E20-0115（reports/equipment/20_TAKASAGO.md L295-295）；E20-0030（reports/equipment/20_TAKASAGO.md L101-101）；E20-0181（reports/equipment/20_TAKASAGO.md L444-444）；E20-0212（reports/equipment/20_TAKASAGO.md L556-566）；E20-0113（reports/equipment/20_TAKASAGO.md L291-291）",
+  "evidence_ids": [
+   "K-HVC-E-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "未開示であることを、差が無いことの証拠と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q072",
+  "answer": "電気集塵、清浄度の実測、運用性能の実測値、職種・育成の体系。電気集塵は FY2014 と FY2025 の有報の全文検索で該当語が見当たらなかったが、有報以外（技報・特許）は未検索だから。",
+  "reasoning": "7.4・14.3（E20-0210）、5.4（E20-0052）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.4",
+   "14.3",
+   "5.4"
+  ],
+  "original_location": "E20-0210（reports/equipment/20_TAKASAGO.md L542-542）；E20-0052（reports/equipment/20_TAKASAGO.md L160-160）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-045",
+   "C-TAKASAGO-E-040"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "検索した範囲で見つからないことを「存在しない」と言い換える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q073",
+  "answer": "①物理的な機械設備ではなく BIM や施工DX の基盤（設備投資5,030百万円のうち4,887百万円が BIM 関連のソフトウェア開発）。②900億円超。",
+  "reasoning": "5.8（E20-0104、E20-0105）、5.2（E20-0038）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.8",
+   "5.2"
+  ],
+  "original_location": "E20-0104（reports/equipment/20_TAKASAGO.md L278-278）；E20-0105（reports/equipment/20_TAKASAGO.md L279-279）；E20-0038（reports/equipment/20_TAKASAGO.md L121-121）",
+  "evidence_ids": [
+   "C-TAKASAGO-E-041",
+   "C-TAKASAGO-E-025"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "設備投資を工場や機械への投資と思い込む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E20-Q074",
+  "answer": "H-XE-01（知識の所在は役割で決まる）：supports・弱（V-TAKASAGO-ER-009）。H-XE-02（採算は価格再設定の時点で分かれる）：mixed（V-TAKASAGO-ER-010）。H-XE-03（運用炭素の会計回路）：inconclusive（V-TAKASAGO-ER-011）。H-XE-05（運用価値は所有・運転主体に帰属）：supports（V-TAKASAGO-ER-012）。いずれも後継版確認で旧版と判明し、後継版（H-ALL-E-01、H-ALL-E-02、H-ALL-EF-03、H-ALL-EF-05）は registered・未検証である。",
+  "reasoning": "8.3 の一覧と 9.1 の系譜表（E20-0158〜E20-0161）、12.3 の後継版の表。判定はいずれも旧版に対する1回の判定で、法則ではない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.3",
+   "9.1",
+   "12.3"
+  ],
+  "original_location": "E20-0158（reports/equipment/20_TAKASAGO.md L391-391）；E20-0159（reports/equipment/20_TAKASAGO.md L392-392）；E20-0160（reports/equipment/20_TAKASAGO.md L393-393）；E20-0161（reports/equipment/20_TAKASAGO.md L394-394）",
+  "evidence_ids": [
+   "V-TAKASAGO-ER-009",
+   "V-TAKASAGO-ER-010",
+   "V-TAKASAGO-ER-011",
+   "V-TAKASAGO-ER-012"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-02",
+   "H-XE-03",
+   "H-XE-05"
+  ],
+  "common_errors": "旧版への supports を、後継版も支持されたと読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]
