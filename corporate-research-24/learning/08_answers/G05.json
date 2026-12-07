@@ -270,7 +270,7 @@
   ],
   "hypothesis_ids": [],
   "common_errors": "株主資本の増加388億円を利益の積み上げの結果と読む。",
-  "conditions": "利益の積み上げが主な源泉になったのは確認できる範囲で2007年3月期以降とされる（G05-0037）。",
+  "conditions": "利益の積み上げが主な源泉になったのは確認できる範囲で2007年3月期以降とされる（G05-0037）。 なお588−159＝429億円で、株主資本の増加388億円とは約41億円合わない。この差の内訳は教材・原本に示されていない。",
   "check": {
    "expr": "2250-2409",
    "expected": "-159",
@@ -412,7 +412,7 @@
   ],
   "hypothesis_ids": [],
   "common_errors": "中計2020の実績（約2,600億円）と計画（3,000億円）を取り違える。",
-  "conditions": "計画額であり実行額ではない。原資内訳と実行額の突合はできていない（G05-0097）。",
+  "conditions": "計画額であり実行額ではない。原資内訳と実行額の突合はできていない（G05-0097）。 教材の「倍増」は中計2017・中計2020の3,000億円に対する比で、中計2023比では約1.82倍である。",
   "check": {
    "expr": "6000/3300",
    "expected": "1.82",
@@ -582,7 +582,8 @@
   "reasoning": "教材5.3（G05-0054、G05-0055）による。6.3（G05-0097）も原資内訳と実行額の突合ができていないとする。",
   "prerequisites": [],
   "textbook_sections": [
-   "5.3"
+   "5.3",
+   "6.3"
   ],
   "original_location": "G05-0054（reports/general/05_SOJITZ.md L140-140）；G05-0055（reports/general/05_SOJITZ.md L141-141）",
   "evidence_ids": [
@@ -947,7 +948,7 @@
    "H-SOJITZ-GR-04"
   ],
   "common_errors": "2026年6月の「社内取締役」を代表取締役と読み違える。",
-  "conditions": "V-SOJITZ-GR-003はmixed。出身系統が2系統だけではなかった点が旧版の改訂理由。",
+  "conditions": "V-SOJITZ-GR-003はmixed。出身系統が2系統だけではなかった点が旧版の改訂理由。 観測点は2016年6月（在任）と2021年6月（不在）で、約18年は2021年の観測点による値。実際の退出時期はその間である。",
   "check": {
    "expr": "2021-2003",
    "expected": "18",
@@ -1332,7 +1333,8 @@
   "textbook_sections": [
    "2.4",
    "8.1",
-   "10.3"
+   "10.3",
+   "14.4"
   ],
   "original_location": "G05-0015（reports/general/05_SOJITZ.md L31-31）；G05-0217（reports/general/05_SOJITZ.md L543-543）；G05-0218（reports/general/05_SOJITZ.md L544-549）",
   "evidence_ids": [
@@ -2065,7 +2067,7 @@
    "H-SOJITZ-GR-04"
   ],
   "common_errors": "mixedの結論を無条件の結論として述べる。",
-  "conditions": "資源ショックの緩衝（supports、n=1）とFY2020（inconclusive）も条件付きである。",
+  "conditions": "資源ショックの緩衝（supports、n=1）とFY2020（inconclusive）も条件付きである。 改訂仮説（いずれもv2・登録済み）のW6V判定（H-SOJITZ-GR-01はV-VAL-G-004でsupports、H-SOJITZ-GR-04はV-VAL-G-032でinconclusive・予測窓未到来）は結論の節の判定とは別に記録されている。",
   "check": null,
   "assumed_values_note": ""
  },

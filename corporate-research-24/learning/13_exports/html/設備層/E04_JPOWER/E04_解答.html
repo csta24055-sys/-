@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E04 電源開発（J-POWER）　解答と解説（設備層（設備・環境工学））</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+  <style type="text/css">
+html { font-size: 16px; }
+body { font-family: "IPAGothic", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; line-height: 1.75;
+max-width: 48rem; margin: 0 auto; padding: 0.8rem 1rem 3rem; color: #111; background: #fff; word-break: break-word; }
+h1 { font-size: 1.5rem; border-bottom: 2px solid #333; padding-bottom: .3rem; }
+h2 { font-size: 1.25rem; border-left: 5px solid #444; padding-left: .5rem; margin-top: 2rem; }
+h3 { font-size: 1.05rem; margin-top: 1.4rem; }
+table { display: block; overflow-x: auto; border-collapse: collapse; margin: .6rem 0; font-size: .9rem; max-width: 100%; }
+th, td { border: 1px solid #999; padding: .25rem .45rem; vertical-align: top; min-width: 4rem; }
+th { background: #eee; }
+blockquote { border: 1px solid #333; margin: .8rem 0; padding: .3rem .8rem; background: #fafafa; }
+.small, small { font-size: .85rem; color: #333; }
+nav#TOC { border: 1px solid #ccc; padding: .5rem 1rem; font-size: .9rem; background: #fcfcfc; }
+nav#TOC ul { padding-left: 1.1rem; }
+a { color: #0645ad; }
+@media (max-width: 600px) { html { font-size: 15px; } body { padding: .5rem .7rem 2rem; } }
+@media print { nav#TOC { display: none; } body { max-width: none; } }
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">E04
+電源開発（J-POWER）　解答と解説（設備層（設備・環境工学））</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#e04-電源開発j-power-解答と解説設備層設備環境工学" id="toc-e04-電源開発j-power-解答と解説設備層設備環境工学">E04
+電源開発（J-POWER）　解答と解説（設備層（設備・環境工学））</a>
+<ul>
+<li><a href="#暗記の問題" id="toc-暗記の問題">暗記の問題</a></li>
+<li><a href="#構造理解の問題" id="toc-構造理解の問題">構造理解の問題</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="e04-電源開発j-power-解答と解説設備層設備環境工学">E04
+電源開発（J-POWER）　解答と解説（設備層（設備・環境工学））</h1>
+<p class="small">
+問題文は別冊にある。解答の根拠は、教材の節と原本の単位
+ID（〔G15-0042〕の形）で示す。
+</p>
+<h2 id="暗記の問題">暗記の問題</h2>
+<h3 id="e04-q001">E04-Q001</h3>
+<p><strong>正解</strong>：電源開発送変電ネットワーク㈱（2019年4月設立、議決権100%）が担う。提出会社自身は送変電事業・電力周辺関連事業を行っていない。</p>
+<p><strong>考え方</strong>：3.1節の用語と4.1節の法人の境界に、送変電事業は2019年4月設立の電源開発送変電ネットワーク㈱（議決権100%）が担い、提出会社は送変電事業・電力周辺関連事業を行っていないと書かれている（原本
+E04-0004）。</p>
+<p><strong>教材の節</strong>：3.1、4.1</p>
+<p><strong>原本の位置</strong>：E04-0004（reports/equipment/04_JPOWER.md
+L9-9）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-E-004、C-JPOWER-E-042</p>
+<p><strong>誤答しやすい点</strong>：「J-POWER」を一つの法人と見て、本体が送変電も営むと考える誤り。</p>
+<h3 id="e04-q002">E04-Q002</h3>
+<p><strong>正解</strong>：ウ</p>
+<p><strong>考え方</strong>：3.1節・4.1節に、環境・GHG データは J-POWER
+と国内外の連結子会社・持分法適用会社の出資比率相当分で集計され、有報の連結範囲と一致しないとある（原本
+E04-0006）。ア・イ・エはこの記述と矛盾する。</p>
+<p><strong>教材の節</strong>：3.1、4.1</p>
+<p><strong>原本の位置</strong>：E04-0006（reports/equipment/04_JPOWER.md
+L11-11）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-ER-006</p>
+<p><strong>誤答しやすい点</strong>：排出データと有報の連結数値が同じ『グループ』を指すと思い込む誤り。</p>
+<p><strong>成立条件・注意</strong>：有報の数字と排出の数字を並べるときは、範囲が違うことを前提に読む。</p>
+<h3 id="e04-q004">E04-Q004</h3>
+<p><strong>正解</strong>：中心は建物の空調・換気ではなく、大規模発電所の燃焼・排煙処理・熱交換・揚水である。対応しない領域は無理に肯定せず、「非関連」または「未確認」と記す。</p>
+<p><strong>考え方</strong>：1.1節（原本
+E04-0011）が原本の出発点の観察と方針を述べ、17.1節の要点一覧も同じ内容をまとめている。</p>
+<p><strong>教材の節</strong>：1.1、17.1</p>
+<p><strong>原本の位置</strong>：E04-0011（reports/equipment/04_JPOWER.md
+L20-20）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-008、C-JPOWER-E-012、C-JPOWER-E-013</p>
+<p><strong>誤答しやすい点</strong>：建築設備の視点の研究だから、建物の空調が中心にあるはずだと考える誤り。</p>
+<h3 id="e04-q005">E04-Q005</h3>
+<p><strong>正解</strong>：連結7,127人、提出会社1,899人（出向人員1,153人を含まない）。単体と連結の差が大きいので、「本体」（提出会社）と「グループ」（連結子会社を含む）を書き分ける。</p>
+<p><strong>考え方</strong>：4.1節の人員表と2.2節の説明による（原本
+E04-0005）。</p>
+<p><strong>教材の節</strong>：2.2、4.1</p>
+<p><strong>原本の位置</strong>：E04-0005（reports/equipment/04_JPOWER.md
+L10-10）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-E-031、C-JPOWER-E-032</p>
+<p><strong>誤答しやすい点</strong>：提出会社の人数に出向人員を含めて数える誤り。</p>
+<h3 id="e04-q006">E04-Q006</h3>
+<p><strong>正解</strong>：①政府出資期、②民営化・再編期、③高効率更新・移行期、④送変電分離期、⑤脱炭素移行期。2004年4月に
+J-POWER ビジネスサービス、J-POWER ハイテック、J-POWER
+ジェネレーションサービスの3社に集約された。</p>
+<p><strong>考え方</strong>：4.2節の時期区分の表による（原本
+E04-0012〜E04-0016）。②と③は期間が重なるが、原本の表のとおりである。</p>
+<p><strong>教材の節</strong>：4.2</p>
+<p><strong>原本の位置</strong>：E04-0012（reports/equipment/04_JPOWER.md
+L27-27）；E04-0013（reports/equipment/04_JPOWER.md
+L28-28）；E04-0014（reports/equipment/04_JPOWER.md
+L29-29）；E04-0015（reports/equipment/04_JPOWER.md
+L30-30）；E04-0016（reports/equipment/04_JPOWER.md L31-31）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-001、C-JPOWER-E-008、C-JPOWER-E-002、C-JPOWER-E-003、C-JPOWER-E-009、C-JPOWER-E-010、C-JPOWER-E-011、C-JPOWER-E-004、C-JPOWER-E-038、C-JPOWER-E-037</p>
+<p><strong>誤答しやすい点</strong>：②と③の期間の重なりを誤記と考えて期を並べ替える誤り。</p>
+<h3 id="e04-q007">E04-Q007</h3>
+<p><strong>正解</strong>：一貫して使用開始「未定」で、工事費支出計画も公表されていない。大型新設が停止するなかで改良工事費が増加傾向にあり、設備資産の「維持更新相」が長期化している、という読みの前提になる。</p>
+<p><strong>考え方</strong>：5.1節に大間原子力（2008年着工）・大間幹線（2006年着工）が使用開始「未定」とあり（原本
+E04-0031）、6.2節でこれを前提に維持更新相の長期化を示唆する、と読む（原本
+E04-0037）。</p>
+<p><strong>教材の節</strong>：5.1、6.2</p>
+<p><strong>原本の位置</strong>：E04-0031（reports/equipment/04_JPOWER.md
+L53-53）；E04-0037（reports/equipment/04_JPOWER.md L65-65）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-005、C-JPOWER-ER-009、C-JPOWER-EF-003、C-VAL-E-001</p>
+<p><strong>誤答しやすい点</strong>：「示唆する」という原本の水準を「証明した」と強める誤り。</p>
+<p><strong>成立条件・注意</strong>：原本自身が、単年では減少も起こり単調な逓増ではない、という条件を付けている（E04-0037）。</p>
+<h3 id="e04-q009">E04-Q009</h3>
+<p><strong>正解</strong>：約42.38%（教材では42.4%）。</p>
+<p><strong>考え方</strong>：79,922÷188,576×100＝42.38%。5.5節（原本
+E04-0047）の「総額に占める比率は42.4%」と一致する。5.1節の表（原本
+E04-0025）にも同じ値がある。</p>
+<p><strong>教材の節</strong>：5.1、5.5</p>
+<p><strong>原本の位置</strong>：E04-0025（reports/equipment/04_JPOWER.md
+L45-45）；E04-0047（reports/equipment/04_JPOWER.md L81-81）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-EF-002、C-JPOWER-E-007</p>
+<p><strong>誤答しやすい点</strong>：前年（FY2024）の総額132,475百万円で割ってしまう誤り。</p>
+<p><strong>検算</strong>：79922/188576*100 → 期待値 42.38（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q010">E04-Q010</h3>
+<p><strong>正解</strong>：約12.5%。</p>
+<p><strong>考え方</strong>：(79,922−71,023)÷71,023×100＝12.53%。5.5節（原本
+E04-0047）の「前年比+12.5%」と一致する。</p>
+<p><strong>教材の節</strong>：5.1、5.5</p>
+<p><strong>原本の位置</strong>：E04-0024（reports/equipment/04_JPOWER.md
+L44-44）；E04-0025（reports/equipment/04_JPOWER.md
+L45-45）；E04-0047（reports/equipment/04_JPOWER.md L81-81）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-EF-002、C-JPOWER-E-007</p>
+<p><strong>誤答しやすい点</strong>：差を FY2025
+の値で割ってしまう誤り（11.1%になる）。</p>
+<p><strong>検算</strong>：(79922-71023)/71023*100 → 期待値 12.53（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q012">E04-Q012</h3>
+<p><strong>正解</strong>：誤り。</p>
+<p><strong>考え方</strong>：5.1節・7.4節に、前年比の減少は FY2022
+の−3.5%のみとある（原本 E04-0027,
+E04-0124）。したがって「一度もない」は誤り。</p>
+<p><strong>教材の節</strong>：5.1、7.4</p>
+<p><strong>原本の位置</strong>：E04-0027（reports/equipment/04_JPOWER.md
+L49-49）；E04-0124（reports/equipment/04_JPOWER.md L221-221）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-004、C-JPOWER-EF-001、C-JPOWER-E-006、C-JPOWER-EF-002、C-JPOWER-EF-003</p>
+<p><strong>誤答しやすい点</strong>：年率約6.2%の増加という要約だけを覚えて、毎年増えたと考える誤り。</p>
+<p><strong>成立条件・注意</strong>：この期間外の FY2017
+にも−18.1%の減少がある（E04-0029）。</p>
+<h3 id="e04-q017">E04-Q017</h3>
+<p><strong>正解</strong>：比較する系列の期間をそろえること。W5
+草稿の値は改良工事費6年（FY2023
+欠測）と総額8年という異なる窓の比較だったため置き換えた。FY2018〜FY2025
+の同一窓では改良工事費0.131対設備投資総額0.188（FY2018〜FY2024
+では0.094対0.159）。</p>
+<p><strong>考え方</strong>：3.3節の用語と、5.1節・10.5節の記述による（原本
+E04-0028）。変動係数は「母標準偏差/平均」で計算されている（2.2節）。</p>
+<p><strong>教材の節</strong>：3.3、5.1、10.5</p>
+<p><strong>原本の位置</strong>：E04-0028（reports/equipment/04_JPOWER.md
+L50-50）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-EF-003</p>
+<p><strong>誤答しやすい点</strong>：期間の違う系列の変動係数をそのまま比べてよいと考える誤り。</p>
+<h3 id="e04-q021">E04-Q021</h3>
+<p><strong>正解</strong>：約10.38%（教材の10.4%）。前年の9.6%から動いており、炭種などの変化の可能性を示す指標として、段差を松島停止だけに帰属できない理由の一つになる。</p>
+<p><strong>考え方</strong>：142÷1,368×100＝10.38%。数値は5.3節（原本
+E04-0041,
+E04-0043）。6.3節は同年度に石炭灰/石炭使用量が9.6%→10.4%と動いたことを、代替説明を排除できない事情として挙げる（原本
+E04-0051）。</p>
+<p><strong>教材の節</strong>：5.3、6.3</p>
+<p><strong>原本の位置</strong>：E04-0041（reports/equipment/04_JPOWER.md
+L75-75）；E04-0043（reports/equipment/04_JPOWER.md
+L77-77）；E04-0051（reports/equipment/04_JPOWER.md L87-87）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-020、C-JPOWER-ER-007、C-JPOWER-E-016、C-JPOWER-E-017、C-JPOWER-E-037、C-JPOWER-EF-004、C-JPOWER-E-019</p>
+<p><strong>誤答しやすい点</strong>：INPUT/OUTPUT
+図の132万tを使うと値が変わる。資料間で石炭灰量は一致しない（5.3節）。</p>
+<p><strong>成立条件・注意</strong>：石炭灰量の資料間不一致は未解決である（E04-0207）。</p>
+<p><strong>検算</strong>：142/1368*100 → 期待値 10.38（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q022">E04-Q022</h3>
+<p><strong>正解</strong>：①FY2025
+の石炭灰は、産業廃棄物の内訳では142万t（有効利用率93%）、INPUT/OUTPUT
+図では132万t（93.2%）で一致しない。②FY2022 の157万tと FY2023
+の127万tの差が、集計定義によるものか実量によるものか未確認である。原本はこれを未解決の限界として挙げる。</p>
+<p><strong>考え方</strong>：5.3節（原本 E04-0043）と14.1節の2（原本
+E04-0207）による。</p>
+<p><strong>教材の節</strong>：5.3、14.1</p>
+<p><strong>原本の位置</strong>：E04-0043（reports/equipment/04_JPOWER.md
+L77-77）；E04-0207（reports/equipment/04_JPOWER.md L409-409）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-016、C-JPOWER-E-017、C-PWR-E-015、C-JPOWER-ER-007</p>
+<p><strong>誤答しやすい点</strong>：どちらか一方の値を正しいと決めて、差を無視する誤り。</p>
+<h3 id="e04-q030">E04-Q030</h3>
+<p><strong>正解</strong>：時期が一致していることを指し、因果が確定したことは意味しない。原本は独立監査の指摘（AUD-EQU-JPOWER-04）を受けて、排出段差の代替説明を列挙し、松島停止との関係を「同期」の水準に改めた。</p>
+<p><strong>考え方</strong>：3.3節の用語、7.1節（原本
+E04-0119）、16.3節の監査と修正の表（原本 E04-0213）による。</p>
+<p><strong>教材の節</strong>：3.3、7.1、16.3</p>
+<p><strong>原本の位置</strong>：E04-0213（reports/equipment/04_JPOWER.md
+L417-417）；E04-0119（reports/equipment/04_JPOWER.md L210-210）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-ER-007、C-JPOWER-E-037</p>
+<p><strong>誤答しやすい点</strong>：「同期」を「同時に起きたので原因である」と読む誤り。</p>
+<h3 id="e04-q033">E04-Q033</h3>
+<p><strong>正解</strong>：索引観測は、J-STAGE
+の索引の件数と題名だけを見て本文を読まずに得た観測で、所属の部分一致によるため本文・著者内訳は未確認である。通読範囲は原本の執筆者が実際に読んだ資料の範囲である。「確認できない」は通読範囲内で確認できなかったという意味で、不存在の証明ではない。</p>
+<p><strong>考え方</strong>：3.3節の用語（原本 E04-0008, E04-0208,
+E04-0210）と、1.3節の読み方の注意、14.1節の5による。</p>
+<p><strong>教材の節</strong>：3.3、1.3、14.1</p>
+<p><strong>原本の位置</strong>：E04-0008（reports/equipment/04_JPOWER.md
+L15-15）；E04-0208（reports/equipment/04_JPOWER.md
+L410-410）；E04-0210（reports/equipment/04_JPOWER.md L412-412）</p>
+<p><strong>誤答しやすい点</strong>：「確認できない」を「存在しない」と読み替える誤り。</p>
+<h3 id="e04-q034">E04-Q034</h3>
+<p><strong>正解</strong>：ウ</p>
+<p><strong>考え方</strong>：9.1節の表は H-JPOWER-E-01
+を「反証（改訂済）＝旧版」とし、検証は
+V-PWR-E-012・V-JPOWER-ER-001（いずれも contradicts）、反例は K-PWR-E-008
+とする（原本 E04-0127）。9.2節・12.2節(1)は後継を
+H-PWR-E-10（v2、registered・未検証）とする（原本
+E04-0128）。ア・イ・エは表の記載と合わない。</p>
+<p><strong>教材の節</strong>：9.1、9.2、12.2</p>
+<p><strong>原本の位置</strong>：E04-0127（reports/equipment/04_JPOWER.md
+L232-232）；E04-0128（reports/equipment/04_JPOWER.md L233-233）</p>
+<p><strong>証拠・仮説の ID</strong>：H-JPOWER-E-01、H-PWR-E-10</p>
+<p><strong>誤答しやすい点</strong>：後継版 H-PWR-E-10
+の状態（未検証）を旧版の状態と取り違える誤り。</p>
+<h3 id="e04-q035">E04-Q035</h3>
+<p><strong>正解</strong>：主張：NOx・SOx
+は設備群の構成で段差的に変わり、灰利用は90〜97%にとどまる。状態：registered・未検証。予測：FY2026
+の NOx/石炭1.25 kg/t 以下、灰利用90〜97%、CO2/石炭2.55〜2.75
+t/t。予測の対象である FY2026
+の環境データが公表前（2027年以降）だから検定できない。</p>
+<p><strong>考え方</strong>：9.2節（原本 E04-0128,
+E04-0145）と11.6節の表（原本 E04-0145）による。10.4節は、FY2023〜FY2025
+の値は作成者の引用期間に近いので検証に使っていないとする。</p>
+<p><strong>教材の節</strong>：9.2、11.6、10.4</p>
+<p><strong>原本の位置</strong>：E04-0128（reports/equipment/04_JPOWER.md
+L233-233）；E04-0145（reports/equipment/04_JPOWER.md L270-270）</p>
+<p><strong>証拠・仮説の ID</strong>：H-PWR-E-10</p>
+<p><strong>誤答しやすい点</strong>：FY2025 の段差（1.08 kg/t）を
+H-PWR-E-10 の検証結果と考える誤り。FY2023〜FY2025
+の値は検証に用いていない。</p>
+<h3 id="e04-q041">E04-Q041</h3>
+<p><strong>正解</strong>：イ</p>
+<p><strong>考え方</strong>：9.1節の表は H-JPOWER-ER-001
+を「版2、registered・W6V で mixed（外部標本）、V-VAL-E-012、分岐統合 →
+H-VAL-E-001」とする（原本 E04-0135）。7.3節も同旨（原本 E04-0123）。アは
+supports でなく mixed なので誤り、ウは W5
+は自作の仮説を検証していないので誤り、エは V-VAL-E-012
+の検証記録があるので誤り。</p>
+<p><strong>教材の節</strong>：9.1、7.3</p>
+<p><strong>原本の位置</strong>：E04-0135（reports/equipment/04_JPOWER.md
+L240-240）；E04-0123（reports/equipment/04_JPOWER.md L218-218）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-VAL-E-002、H-JPOWER-ER-001、H-VAL-E-001</p>
+<p><strong>誤答しやすい点</strong>：統合版 H-VAL-E-001 の「未検証」を
+H-JPOWER-ER-001 の状態と取り違える誤り。</p>
+<h3 id="e04-q042">E04-Q042</h3>
+<p><strong>正解</strong>：版3、registered・未検証（H-PWR-E-12
+の後継）、判定期日は2029年（2028年発行分の索引登載後）。原本は電源開発を統合版の「技術判断『無』の本体」の候補として扱い、分類は未凍結とする。</p>
+<p><strong>考え方</strong>：9.1節の表と9.3節（原本
+E04-0136）、7.3節（原本 E04-0123）による。</p>
+<p><strong>教材の節</strong>：9.1、9.3、7.3</p>
+<p><strong>原本の位置</strong>：E04-0136（reports/equipment/04_JPOWER.md
+L241-241）；E04-0123（reports/equipment/04_JPOWER.md L218-218）</p>
+<p><strong>証拠・仮説の ID</strong>：C-VAL-E-002、H-VAL-E-001</p>
+<p><strong>誤答しやすい点</strong>：電源開発の分類が既に確定していると考える誤り。分類は未凍結である。</p>
+<h3 id="e04-q044">E04-Q044</h3>
+<p><strong>正解</strong>：版2、registered・未検証（H-JPOWER-ER-002
+の後継）。主張：既存設備改良工事費は、単調ではないが中期的に増加する傾向をもち、海外・移行投資に比べて変動が小さい。変更点：①判定を単年ではなく3年平均に改めた（「逓増」を「単調ではないが中期的に増加する傾向」に弱めた）。②予測を
+FY2026 以降に限った。</p>
+<p><strong>考え方</strong>：9.1節の表（原本 E04-0140）、9.4節（原本
+E04-0149）、12.2節(3)（原本 E04-0125）による。</p>
+<p><strong>教材の節</strong>：9.4、12.2</p>
+<p><strong>原本の位置</strong>：E04-0140（reports/equipment/04_JPOWER.md
+L245-245）；E04-0149（reports/equipment/04_JPOWER.md
+L278-282）；E04-0125（reports/equipment/04_JPOWER.md L222-222）</p>
+<p><strong>証拠・仮説の
+ID</strong>：H-JPOWER-EF-001、H-JPOWER-ER-002</p>
+<p><strong>誤答しやすい点</strong>：改訂版を「観測された規則性」や法則として扱う誤り。原本は断定しない（7.4節）。</p>
+<h3 id="e04-q046">E04-Q046</h3>
+<p><strong>正解</strong>：H-JPOWER-E-02（GHG
+は石炭消費に連動）は「情報量小」、H-JPOWER-E-03（Scope2
+急増は揚水境界の見かけ）は「期間内算術」、H-JPOWER-E-04（建築設備職務の不可視）は「一部未検証」である。</p>
+<p><strong>考え方</strong>：9.1節の表と本文（原本 E04-0129, E04-0130,
+E04-0131）による。</p>
+<p><strong>教材の節</strong>：9.1</p>
+<p><strong>原本の位置</strong>：E04-0129（reports/equipment/04_JPOWER.md
+L234-234）；E04-0130（reports/equipment/04_JPOWER.md
+L235-235）；E04-0131（reports/equipment/04_JPOWER.md L236-236）</p>
+<p><strong>証拠・仮説の
+ID</strong>：H-JPOWER-E-02、H-JPOWER-E-03、H-JPOWER-E-04</p>
+<p><strong>誤答しやすい点</strong>：「支持」を無条件の支持と読む誤り。</p>
+<h3 id="e04-q047">E04-Q047</h3>
+<p><strong>正解</strong>：本文の執筆者でも仮説の作成者でもない確認者が、旧版と後継版の差分を独立に照合した（仮説の再検証はせず、本文も変更していない）。要約は「影響なし2件・限定0件・結論に影響0件」。H-XE-01
+の後継は H-ALL-E-01（H-XE-03 の後継は H-ALL-E-03 を経て
+H-ALL-EF-03）。</p>
+<p><strong>考え方</strong>：12.3節（原本
+E04-0151〜E04-0154）による。</p>
+<p><strong>教材の節</strong>：12.3</p>
+<p><strong>原本の位置</strong>：E04-0151（reports/equipment/04_JPOWER.md
+L290-290）；E04-0152（reports/equipment/04_JPOWER.md
+L294-294）；E04-0153（reports/equipment/04_JPOWER.md
+L295-295）；E04-0154（reports/equipment/04_JPOWER.md L297-297）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-MEC-ER-005、H-XE-01、H-ALL-E-01、H-XE-03、H-ALL-EF-03</p>
+<p><strong>誤答しやすい点</strong>：後継版の確認で仮説そのものが再検証された、と考える誤り。</p>
+<h3 id="e04-q050">E04-Q050</h3>
+<p><strong>正解</strong>：割合は約1.32%（13.5節の1.3%）。ダムは空調の約19.07倍（13.5節の19倍）。注意：索引の件数と題名による観測で本文は読まれておらず、所属の部分一致によるので本文・著者内訳は未確認である（空調ヒット15件のうち建物の室内・設備環境を主題とするのは題名から5件）。</p>
+<p><strong>考え方</strong>：15÷1,140×100＝1.32%、286÷15＝19.07。数値は5.2節（原本
+E04-0032）、13.5節の表（原本 E04-0174）。注意は5.2節末尾と3.3節（原本
+E04-0035）。</p>
+<p><strong>教材の節</strong>：5.2、13.5、3.3</p>
+<p><strong>原本の位置</strong>：E04-0032（reports/equipment/04_JPOWER.md
+L56-56）；E04-0174（reports/equipment/04_JPOWER.md
+L339-339）；E04-0035（reports/equipment/04_JPOWER.md L63-63）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-001、C-JPOWER-ER-002</p>
+<p><strong>誤答しやすい点</strong>：索引件数を研究内容の確認とみなす誤り。</p>
+<p><strong>検算</strong>：286/15 → 期待値 19.07（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q051">E04-Q051</h3>
+<p><strong>正解</strong>：①J-POWER
+ハイテック、②ジェイパワー・エンテック、③JM 活性コークス、④J-POWER
+ビジネスサービス、⑤本体（提出会社、発電1,808人）。</p>
+<p><strong>考え方</strong>：4.3節の表（原本 E04-0091, E04-0093,
+E04-0095, E04-0096）と、環境対策設備の補足（原本 E04-0062）による。</p>
+<p><strong>教材の節</strong>：4.3</p>
+<p><strong>原本の位置</strong>：E04-0091（reports/equipment/04_JPOWER.md
+L163-163）；E04-0093（reports/equipment/04_JPOWER.md
+L165-165）；E04-0095（reports/equipment/04_JPOWER.md
+L167-167）；E04-0096（reports/equipment/04_JPOWER.md
+L168-168）；E04-0062（reports/equipment/04_JPOWER.md L106-106）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-042、C-JPOWER-E-006、C-JPOWER-E-030、C-JPOWER-E-028</p>
+<p><strong>誤答しやすい点</strong>：環境対策設備を本体が自ら施工・保守すると考える誤り。</p>
+<p><strong>成立条件・注意</strong>：電気集じん器そのものの製造主体（メーカー）は未確認である（E04-0062）。</p>
+<h3 id="e04-q060">E04-Q060</h3>
+<p><strong>正解</strong>：イ</p>
+<p><strong>考え方</strong>：6.7節の表は、建設資材を「直接」（原本
+E04-0103）、需要側の建物エネルギー（DR・VPP・オンサイト
+PPA）を「潜在」（メニューはあるが本体が顧客設備の技術判断を担う証拠はない、原本
+E04-0106）、地域冷暖房・熱供給・地熱の熱利用を「未確認」（原本
+E04-0108）、建物の室内環境を「非関連（事業として）」（原本
+E04-0109）とする。</p>
+<p><strong>教材の節</strong>：6.7</p>
+<p><strong>原本の位置</strong>：E04-0103（reports/equipment/04_JPOWER.md
+L181-181）；E04-0106（reports/equipment/04_JPOWER.md
+L184-184）；E04-0108（reports/equipment/04_JPOWER.md
+L186-186）；E04-0109（reports/equipment/04_JPOWER.md L187-187）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-016、C-JPOWER-E-039、C-JPOWER-E-036、C-JPOWER-E-027、C-JPOWER-ER-002</p>
+<p><strong>誤答しやすい点</strong>：「未確認」と「非関連」と「潜在」を混同する誤り。</p>
+<h3 id="e04-q061">E04-Q061</h3>
+<p><strong>正解</strong>：源泉は
+kWh・調整力・環境適合性（排出・灰の処理能力）である。設備性能の改善は、kWh
+当たりの省エネとしてよりも、主に「設備群の稼働可能性と規制適合」として価値化される。</p>
+<p><strong>考え方</strong>：6.7節（原本 E04-0110）による。</p>
+<p><strong>教材の節</strong>：6.7</p>
+<p><strong>原本の位置</strong>：E04-0110（reports/equipment/04_JPOWER.md
+L189-189）</p>
+<p><strong>誤答しやすい点</strong>：設備性能の改善を主に kWh
+当たりの省エネとして評価する誤り。</p>
+<h3 id="e04-q062">E04-Q062</h3>
+<p><strong>正解</strong>：脱硫石こうは建材として、フライアッシュはセメント原料・混和材として、ほぼ全量が外部の建設資材市場へ流れる。灰有効利用率は
+FY2022 95.8%、FY2023 95%、FY2024 92%、FY2025
+93%。副産物が建材として売却され、灰有効利用率が外部需要に依存するので「直接」とされる。</p>
+<p><strong>考え方</strong>：5.9節（原本
+E04-0099）、5.6節（排煙脱硫で生じる石こうは建材としてほぼ全量売却、原本
+E04-0059）、5.3節（原本 E04-0084）、6.7節の表（原本
+E04-0103）による。</p>
+<p><strong>教材の節</strong>：5.3、5.6、5.9、6.7</p>
+<p><strong>原本の位置</strong>：E04-0099（reports/equipment/04_JPOWER.md
+L173-173）；E04-0059（reports/equipment/04_JPOWER.md
+L103-103）；E04-0084（reports/equipment/04_JPOWER.md
+L146-146）；E04-0103（reports/equipment/04_JPOWER.md L181-181）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-012、C-JPOWER-E-016、C-PWR-E-015、C-JPOWER-ER-007、C-JPOWER-E-029</p>
+<p><strong>誤答しやすい点</strong>：有効利用率の動きを灰の需要上限の証拠とする誤り。需要上限の直接証拠は未取得である（14.3節）。</p>
+<h3 id="e04-q063">E04-Q063</h3>
+<p><strong>正解</strong>：発信に対し、国内原単位は短期で横ばい（0.67→0.68→0.68
+kg/kWh）である。磯子火力の「主要先進国の火力より大気汚染物質を一桁低く抑える」という説明は、比較対象・指標が示されず検証できない。この不一致は稼働構成・炭種・境界で説明できる可能性があり、原本は意図や虚偽を推定しない。</p>
+<p><strong>考え方</strong>：7.5節（原本 E04-0126）と5.6節（原本
+E04-0061）、5.7節の原単位による。</p>
+<p><strong>教材の節</strong>：7.5、5.6</p>
+<p><strong>原本の位置</strong>：E04-0126（reports/equipment/04_JPOWER.md
+L225-225）；E04-0061（reports/equipment/04_JPOWER.md L105-105）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-010、C-JPOWER-E-045、C-JPOWER-E-009</p>
+<p><strong>誤答しやすい点</strong>：不一致を企業の誇張や虚偽と断定する誤り。</p>
+<h3 id="e04-q064">E04-Q064</h3>
+<p><strong>正解</strong>：Φ：構成（稼働可能な設備群、機齢・方式）。停止・休止・更新で離散的に変化する。A：活動量（石炭使用量・発電量・揚水動力）。年次値で発電所別は未取得。e：排出係数（CO2/石炭、t/t）。ほぼ一定（2.62〜2.68
+t/t）。B：境界（Scope
+区分、揚水動力の購入/内部、資本財の金額按分、出資比率按分）。定義変更で離散的に動く。I_r：維持更新フロー＝改良工事費。注記の範囲の同一性は未確認。I_n：新設・移行フロー＝大間・GENESIS・海外。不連続に入る。</p>
+<p><strong>考え方</strong>：13.2節の変数表（原本
+E04-0156〜E04-0160）による。</p>
+<p><strong>教材の節</strong>：13.2</p>
+<p><strong>原本の位置</strong>：E04-0156（reports/equipment/04_JPOWER.md
+L304-304）；E04-0157（reports/equipment/04_JPOWER.md
+L305-305）；E04-0158（reports/equipment/04_JPOWER.md
+L306-306）；E04-0159（reports/equipment/04_JPOWER.md
+L307-307）；E04-0160（reports/equipment/04_JPOWER.md L308-308）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-037、C-JPOWER-E-008、C-JPOWER-ER-007、C-PWR-E-014、C-JPOWER-E-019、C-PWR-E-013、C-JPOWER-ER-006、C-JPOWER-ER-004、C-JPOWER-EF-001、C-JPOWER-EF-002、C-JPOWER-ER-005</p>
+<p><strong>誤答しやすい点</strong>：Φ
+を連続的に変わる量と考える誤り。</p>
+<h3 id="e04-q065">E04-Q065</h3>
+<p><strong>正解</strong>：① e（排出係数 CO2/石炭、ほぼ一定）、②
+A（活動量＝石炭使用量）、③ ΔB（算定定義の変更）、④ e_x(Φ)（構成 Φ
+に依存する NOx などの係数）。</p>
+<p><strong>考え方</strong>：13.4節（原本 E04-0165）による。</p>
+<p><strong>教材の節</strong>：13.4</p>
+<p><strong>原本の位置</strong>：E04-0165（reports/equipment/04_JPOWER.md
+L327-327）</p>
+<p><strong>誤答しやすい点</strong>：ΔB
+を物理的な排出の増減と取り違える誤り。ΔB は算定定義の変更である。</p>
+<h3 id="e04-q066">E04-Q066</h3>
+<p><strong>正解</strong>：C_ext
+は外部吸収容量（灰・石こうの建材需要）で、灰は C_ext
+に流れて有効利用率（観測範囲92〜96%）として現れるが、直接証拠は未取得である。L
+は知識所在で、技術判断を担う領域
+D（プラント・土木）に本体名義の成果が集中することを表し、索引件数の比で代理している（索引観測による代理）。</p>
+<p><strong>考え方</strong>：13.2節の変数表（原本 E04-0161,
+E04-0162）と13.3節の関係（原本 E04-0164）による。</p>
+<p><strong>教材の節</strong>：13.2、13.3</p>
+<p><strong>原本の位置</strong>：E04-0161（reports/equipment/04_JPOWER.md
+L309-309）；E04-0162（reports/equipment/04_JPOWER.md
+L310-310）；E04-0164（reports/equipment/04_JPOWER.md L313-326）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-E-016、C-JPOWER-ER-001</p>
+<p><strong>誤答しやすい点</strong>：L
+を研究内容まで確かめた指標と考える誤り。</p>
+<h3 id="e04-q067">E04-Q067</h3>
+<p><strong>正解</strong>：①規制・市場（GX-ETS・容量/脱炭素オークション）は遅れ1〜3年で
+I_r / I_n
+に効く。②計画〜実施で数年の遅れがあり、設備寿命は20〜60年である。</p>
+<p><strong>考え方</strong>：13.3節（原本 E04-0164）による。</p>
+<p><strong>教材の節</strong>：13.3</p>
+<p><strong>原本の位置</strong>：E04-0164（reports/equipment/04_JPOWER.md
+L313-326）</p>
+<p><strong>誤答しやすい点</strong>：規制の効果がすぐに排出に現れると考える誤り。</p>
+<h3 id="e04-q075">E04-Q075</h3>
+<p><strong>正解</strong>：未検証：H-PWR-E-10、H-PWR-E-09（電源開発部分）、H-PWR-E-07（FY2026
+予測）。H-JPOWER-ER-002 は mixed（予測1は in-sample）で、改訂版
+H-JPOWER-EF-001 は第75期以降で検定する。</p>
+<p><strong>考え方</strong>：7.6節の仮説の状態（原本
+E04-0196）と11.6節の表による。</p>
+<p><strong>教材の節</strong>：7.6、11.6</p>
+<p><strong>原本の位置</strong>：E04-0196（reports/equipment/04_JPOWER.md
+L390-390）</p>
+<p><strong>証拠・仮説の
+ID</strong>：H-PWR-E-10、H-PWR-E-09、H-PWR-E-07、H-JPOWER-ER-002、H-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：H-JPOWER-ER-002
+の予測1の一致をもって「支持」と答える誤り。</p>
+<h3 id="e04-q077">E04-Q077</h3>
+<p><strong>正解</strong>：予測は「FY2026 も40%未満」。FY2025
+の送変電比率は23.5%で、電源開発は「火力を連結内に持つ側」。FY2018〜FY2022
+の有報は設備投資を「電気事業」一括で示し送変電の内訳がない（過去期の分離開示がない）ため、時系列で検定できない。</p>
+<p><strong>考え方</strong>：9.6節・11.6節（原本 E04-0146,
+E04-0182）と5.5節の比率（原本 E04-0045）による。</p>
+<p><strong>教材の節</strong>：9.6、11.6、15.1</p>
+<p><strong>原本の位置</strong>：E04-0146（reports/equipment/04_JPOWER.md
+L271-271）；E04-0182（reports/equipment/04_JPOWER.md
+L351-351）；E04-0045（reports/equipment/04_JPOWER.md L79-79）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-005、C-JPOWER-EF-002、C-JPOWER-E-006、H-PWR-E-09</p>
+<p><strong>誤答しやすい点</strong>：FY2025 の23.5%をもって H-PWR-E-09
+の電源開発部分が検証済みとする誤り。電源開発部分は未検証である。</p>
+<h3 id="e04-q083">E04-Q083</h3>
+<p><strong>正解</strong>：1952年9月に電源開発促進法に基づく政府出資の株式会社として設立。2003年11月に
+J-POWER
+民営化ファンドが政府保有株を譲り受け、2004年10月に東証一部へ上場した。本体の発電事業1,808人、海外事業89人。平均年齢41.4歳、平均勤続18.6年（職種別の人員は非開示）。</p>
+<p><strong>考え方</strong>：4.1節（原本 E04-0002, E04-0111）による。</p>
+<p><strong>教材の節</strong>：4.1</p>
+<p><strong>原本の位置</strong>：E04-0002（reports/equipment/04_JPOWER.md
+L7-7）；E04-0111（reports/equipment/04_JPOWER.md L194-194）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-001、C-JPOWER-E-002、C-JPOWER-E-042、C-JPOWER-E-031</p>
+<p><strong>誤答しやすい点</strong>：送変電（280人）や電力周辺関連（1,266人）の人員を本体に含める誤り。これらは連結子会社に属する。</p>
+<h3 id="e04-q086">E04-Q086</h3>
+<p><strong>正解</strong>：竹原新1号機は発電端効率（LHV）約48%で、発電電力量当たり
+CO2 を約2割削減し、バイオマスを約10%混焼する。大崎クールジェンの酸素吹
+IGCC 実証は17万kW級で発電効率51.9%、CO2
+回収率90%以上を確認した。発電所別の熱効率・所内率・温排水温度差が未開示なので、効果を稼働構成から分離できない。</p>
+<p><strong>考え方</strong>：5.7節（原本 E04-0069）と14.1節の表（原本
+E04-0078）による。</p>
+<p><strong>教材の節</strong>：5.7、14.1</p>
+<p><strong>原本の位置</strong>：E04-0069（reports/equipment/04_JPOWER.md
+L123-123）；E04-0078（reports/equipment/04_JPOWER.md L136-136）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-010、C-JPOWER-E-011、C-JPOWER-E-045</p>
+<p><strong>誤答しやすい点</strong>：公式説明の効率値が、そのまま開示原単位の改善として現れると考える誤り（国内原単位は横ばい）。</p>
+<h3 id="e04-q088">E04-Q088</h3>
+<p><strong>正解</strong>：①本体の運転センター（多くの社員の初期配属）と
+J-POWER ジェネレーションサービス（火力の運営）、②J-POWER
+設計コンサルタント、③J-POWER
+ジェネレーションサービス、④開発肥料。地域環境は「直接」（排出・温排水・境界測定の責任を本体が負う）、低炭素建設材料・ブルーカーボンは「間接」（Jブルーコンクリートを適用するが開示
+WLC には写らない）。</p>
+<p><strong>考え方</strong>：4.3節の表（原本 E04-0092, E04-0094,
+E04-0097）と6.7節の表（原本 E04-0104, E04-0105）による。</p>
+<p><strong>教材の節</strong>：4.3、6.7</p>
+<p><strong>原本の位置</strong>：E04-0092（reports/equipment/04_JPOWER.md
+L164-164）；E04-0094（reports/equipment/04_JPOWER.md
+L166-166）；E04-0097（reports/equipment/04_JPOWER.md
+L169-169）；E04-0104（reports/equipment/04_JPOWER.md
+L182-182）；E04-0105（reports/equipment/04_JPOWER.md L183-183）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-026、C-JPOWER-E-029、C-JPOWER-E-030、C-JPOWER-E-013、C-JPOWER-E-014、C-JPOWER-E-024</p>
+<p><strong>誤答しやすい点</strong>：Jブルーコンクリートの適用を「直接」の接続とする誤り。</p>
+<h3 id="e04-q089">E04-Q089</h3>
+<p><strong>正解</strong>：FY2025 は NOx 0.34、SOx 0.15、ばいじん0.01
+g/kWh（FY2024 は NOx 0.47、SOx 0.21
+g/kWh）。リスクは長期脱炭素電源オークション、GX-ETS（2026年度本格稼働予定）、非効率石炭火力の低減方針。なお松島は2024年度末に停止済みだが、2025年3月末の出力表には含まれる。</p>
+<p><strong>考え方</strong>：5.3節（原本 E04-0042）、5.9節（原本
+E04-0102）、5.5節（原本 E04-0048）による。</p>
+<p><strong>教材の節</strong>：5.3、5.9、5.5</p>
+<p><strong>原本の位置</strong>：E04-0042（reports/equipment/04_JPOWER.md
+L76-76）；E04-0102（reports/equipment/04_JPOWER.md
+L176-176）；E04-0048（reports/equipment/04_JPOWER.md L82-82）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-015、C-JPOWER-E-038、C-JPOWER-E-008、C-JPOWER-E-037</p>
+<p><strong>誤答しやすい点</strong>：ばいじんの kWh 当たり値が3年間0.01
+g/kWh
+で変わらないことから、段差がないと読む誤り。石炭1t当たりでは0.045→0.029
+kg と動いている（丸め誤差の問題）。</p>
+<h3 id="e04-q090">E04-Q090</h3>
+<p><strong>正解</strong>：判定はいずれも
+mixed（M1＝V-JPOWER-ER-003、M3＝V-JPOWER-ER-004）で、反例2件（K-JPOWER-ER-001、K-JPOWER-ER-002）を発見元へ返した。後継は
+M1 が H-ALL-E-01（registered、後継版自体の検証記録なし）、M3 が
+H-ALL-E-03 を経て H-ALL-EF-03（registered、検証記録なし）。旧版
+H-XE-01・H-XE-03 は後継版がある旧版である。</p>
+<p><strong>考え方</strong>：9.1節の表・9.5節（原本 E04-0137, E04-0138,
+E04-0152, E04-0153）と7.6節の仮説の状態（原本 E04-0195）による。</p>
+<p><strong>教材の節</strong>：9.1、9.5、7.6</p>
+<p><strong>原本の位置</strong>：E04-0137（reports/equipment/04_JPOWER.md
+L242-242）；E04-0138（reports/equipment/04_JPOWER.md
+L243-243）；E04-0195（reports/equipment/04_JPOWER.md
+L389-389）；E04-0152（reports/equipment/04_JPOWER.md
+L294-294）；E04-0153（reports/equipment/04_JPOWER.md L295-295）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-MEC-ER-005、H-XE-01、H-XE-03、H-ALL-E-01、H-ALL-E-03、H-ALL-EF-03</p>
+<p><strong>誤答しやすい点</strong>：mixed
+を「反証されて廃棄された」と読む誤り。</p>
+<h3 id="e04-q093">E04-Q093</h3>
+<p><strong>正解</strong>：正しい。</p>
+<p><strong>考え方</strong>：16.1節冒頭に、原本の将来像は予測や株価見通しではなく、引き金と観測指標を伴う条件付きの筋書きであるとある（原本
+E04-0183）。</p>
+<p><strong>教材の節</strong>：16.1</p>
+<p><strong>原本の位置</strong>：E04-0183（reports/equipment/04_JPOWER.md
+L355-355）</p>
+<p><strong>誤答しやすい点</strong>：将来像を原本の予言や見通しとして扱う誤り。</p>
+<h3 id="e04-q094">E04-Q094</h3>
+<p><strong>正解</strong>：構造物・設備のホールライフカーボン（資材製造〜解体）、LCA、LCC
+の数値を体系的に開示した資料は通読範囲で確認できなかった（索引上は2005年の本体所属を含む1件があるが本文未読）。全体として、発電所別データ、所内率・圧損・ファン動力、建屋の換気仕様、組織図、LCA
+個別資料が未取得で、不在の確認はいずれも通読範囲に限られる。</p>
+<p><strong>考え方</strong>：5.8節（原本 E04-0085）と14.1節の表（原本
+E04-0197）による。</p>
+<p><strong>教材の節</strong>：5.8、14.1</p>
+<p><strong>原本の位置</strong>：E04-0085（reports/equipment/04_JPOWER.md
+L147-147）；E04-0197（reports/equipment/04_JPOWER.md L393-393）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-E-023、C-JPOWER-ER-002</p>
+<p><strong>誤答しやすい点</strong>：索引上の1件を、WLC
+の体系的な開示があった証拠とする誤り。</p>
+<h2 id="構造理解の問題">構造理解の問題</h2>
+<h3 id="e04-q003">E04-Q003</h3>
+<p><strong>正解</strong>：報告セグメントは FY2024
+から現区分（発電・送変電・電力周辺関連・海外・その他の5区分）になったが、FY2018〜FY2022
+の有報は設備投資を「電気事業」一括で示し、FY2023（第72期）も同じ旧区分だから。</p>
+<p><strong>考え方</strong>：2.4節に、現区分は FY2024
+からで、FY2018〜FY2022 は「電気事業」一括、FY2023
+も旧区分なのでセグメント比較は FY2024 の前後で連続しない、とある（原本
+E04-0003）。</p>
+<p><strong>教材の節</strong>：2.4、4.1</p>
+<p><strong>原本の位置</strong>：E04-0003（reports/equipment/04_JPOWER.md
+L8-8）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-005、C-JPOWER-ER-005、C-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：FY2023
+から現区分になったと誤る。FY2023（第72期）は旧区分である。</p>
+<p><strong>成立条件・注意</strong>：この不連続のため、送変電比率の時系列検定もできない（9.6節）。</p>
+<h3 id="e04-q008">E04-Q008</h3>
+<p><strong>正解</strong>：最も低いのは FY2019 の33.3%。47%を下回るのは
+FY2019（33.3%）、FY2020（35.6%）、FY2025（42.4%）で、いずれも海外新設の大きい年である。</p>
+<p><strong>考え方</strong>：5.1節の表（原本 E04-0019, E04-0020,
+E04-0025）を読む。FY2021
+は47.4%で47%以上。6.2節は、比率は海外新設の大きい年（FY2019・FY2020
+の33〜36%、FY2025 の42.4%）を除くと47〜54%と述べ（原本
+E04-0052）、5.1節は FY2020
+に海外の設備投資が60,279百万円へ膨らんだと述べる（原本 E04-0030）。</p>
+<p><strong>教材の節</strong>：5.1、6.2</p>
+<p><strong>原本の位置</strong>：E04-0019（reports/equipment/04_JPOWER.md
+L39-39）；E04-0020（reports/equipment/04_JPOWER.md
+L40-40）；E04-0025（reports/equipment/04_JPOWER.md
+L45-45）；E04-0030（reports/equipment/04_JPOWER.md
+L52-52）；E04-0052（reports/equipment/04_JPOWER.md L88-88）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-004、C-JPOWER-ER-005、C-JPOWER-ER-009、C-JPOWER-EF-003</p>
+<p><strong>誤答しやすい点</strong>：FY2021（47.4%）を47%未満に含める読み違い。</p>
+<p><strong>成立条件・注意</strong>：比率は原本執筆者の算出で、注記範囲の同一性は未確認（E04-0026）。</p>
+<h3 id="e04-q011">E04-Q011</h3>
+<p><strong>正解</strong>：約−18.1%。改良工事費の推移が単調な増加ではないこと、つまり「逓増」は単調な推移を意味しないことを示し、V-VAL-E-013
+では反証条件の後段に字義上該当した。H-JPOWER-ER-002 は mixed
+となり、改訂版 H-JPOWER-EF-001 につながった。</p>
+<p><strong>考え方</strong>：(47,595−58,120)÷58,120×100＝−18.11%（5.1節、原本
+E04-0029）。11.5節は FY2017
+の−18.1%が反証条件の後段に字義上該当したとし（原本
+E04-0148）、12.2節(3)はこれで「逓増」が単調でないとわかったとする（原本
+E04-0125）。9.4節は旧版 H-JPOWER-ER-002 を W6V で mixed・予測1は
+in-sample とし（原本 E04-0139）、13.5節の表も I_r
+の増加傾向について同じ検証状態を示す（原本 E04-0173）。</p>
+<p><strong>教材の節</strong>：5.1、11.5、12.2、9.4、13.5</p>
+<p><strong>原本の位置</strong>：E04-0029（reports/equipment/04_JPOWER.md
+L51-51）；E04-0125（reports/equipment/04_JPOWER.md
+L222-222）；E04-0148（reports/equipment/04_JPOWER.md
+L273-275）；E04-0139（reports/equipment/04_JPOWER.md
+L244-244）；E04-0173（reports/equipment/04_JPOWER.md L338-338）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-VAL-E-001、C-JPOWER-EF-002、C-JPOWER-EF-003、H-JPOWER-ER-002、H-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：この値を W5
+の観測期間（FY2018〜FY2025）の値と取り違える誤り。FY2014〜FY2017 は W5
+の未使用期間である。</p>
+<p><strong>成立条件・注意</strong>：値は名目で、注記範囲の同一性は未確認である。</p>
+<p><strong>検算</strong>：(47595-58120)/58120*100 → 期待値
+-18.11（許容差 0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q013">E04-Q013</h3>
+<p><strong>正解</strong>：約65,003百万円。</p>
+<p><strong>考え方</strong>：(60,399＋63,586＋71,023)÷3＝65,002.7。9.4節の予測②の基準値65,003百万円と一致する（原本
+E04-0149）。数値は5.1節の表（原本 E04-0022〜E04-0024）。</p>
+<p><strong>教材の節</strong>：5.1、9.4</p>
+<p><strong>原本の位置</strong>：E04-0022（reports/equipment/04_JPOWER.md
+L42-42）；E04-0023（reports/equipment/04_JPOWER.md
+L43-43）；E04-0024（reports/equipment/04_JPOWER.md
+L44-44）；E04-0149（reports/equipment/04_JPOWER.md L278-282）</p>
+<p><strong>証拠・仮説の ID</strong>：H-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：FY2023 を W5
+草稿のように欠測として扱い、2年平均にしてしまう誤り（FY2023 は W7
+で補われた）。</p>
+<p><strong>検算</strong>：(60399+63586+71023)/3 → 期待値
+65002.67（許容差 0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q014">E04-Q014</h3>
+<p><strong>正解</strong>：①64,000百万円。②前段：3年平均64,000百万円は
+FY2022〜FY2024 平均65,003百万円を下回るので該当する。後段：前年比は
+FY2027 が約−14.3%、FY2028
+が約＋3.3%で、−15%以上の減少が2年以上という条件には該当しない。前段に該当するので、この仮定値のもとでは反証条件に当たる。</p>
+<p><strong>考え方</strong>：(70,000＋60,000＋62,000)÷3＝64,000。9.4節の反証条件は「FY2026〜FY2028
+の3年平均が FY2022〜FY2024
+平均を下回る場合、または注記範囲の変更で説明できない前年比−15%以上の減少が2年以上ある場合」（原本
+E04-0149）。16.2節は単年でなく3年平均で照らし、注記の範囲表記も確認するよう述べる。</p>
+<p><strong>教材の節</strong>：9.4、16.2</p>
+<p><strong>原本の位置</strong>：E04-0149（reports/equipment/04_JPOWER.md
+L278-282）</p>
+<p><strong>証拠・仮説の ID</strong>：H-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：単年の減少（FY2027）だけを見て判定する誤り。判定は3年平均で行う。</p>
+<p><strong>成立条件・注意</strong>：実際の検定は FY2026
+以降のデータで本名前空間以外のタスクが行う。ここでの値は実データではない。</p>
+<p><strong>検算</strong>：(70000+60000+62000)/3 → 期待値 64000（許容差
+0）。validate.py で有理数計算により確認。</p>
+<p><strong>仮定値の注意</strong>：FY2026〜FY2028
+の改良工事費70,000・60,000・62,000百万円は教材用の仮定値で、実データではない。</p>
+<h3 id="e04-q015">E04-Q015</h3>
+<p><strong>正解</strong>：約95.4%。増加の大半は海外と送変電で、国内発電は+2,789百万円にとどまるので、移行投資の顕在化（シナリオ2の引き金）の観測とはみなさない。</p>
+<p><strong>考え方</strong>：(37,983＋15,557)÷56,101×100＝95.44%。7.4節は「総額増の95%は海外と送変電による」（原本
+E04-0124）、16.1節シナリオ2の「区別」は、この増加を移行投資顕在化の観測とはみなさないとする（原本
+E04-0185）。前年差の内訳は5.5節（原本 E04-0046）。</p>
+<p><strong>教材の節</strong>：5.5、7.4、16.1</p>
+<p><strong>原本の位置</strong>：E04-0046（reports/equipment/04_JPOWER.md
+L80-80）；E04-0124（reports/equipment/04_JPOWER.md
+L221-221）；E04-0185（reports/equipment/04_JPOWER.md L362-366）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-EF-003、C-JPOWER-ER-004、C-JPOWER-EF-002、C-JPOWER-E-037、C-PWR-E-013、H-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：総額の増加をそのまま脱炭素の移行投資の始まりと読む誤り（17.2節の誤解の一つ）。</p>
+<p><strong>成立条件・注意</strong>：FY2025 の総額増が移行投資（GENESIS
+松島等）によるものかは、この節の開示からは未確認（E04-0052）。</p>
+<p><strong>検算</strong>：(37983+15557)/56101*100 → 期待値 95.44（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q016">E04-Q016</h3>
+<p><strong>正解</strong>：誤り。</p>
+<p><strong>考え方</strong>：3.1節・5.1節・14.1節に、FY2023
+以前は「電気事業」、FY2024
+以降は「発電事業及び送変電事業」で、範囲の同一性は未確認とある（原本
+E04-0026,
+E04-0209）。同一性は第75期で確認が必要とされている（9.4節）。</p>
+<p><strong>教材の節</strong>：3.1、5.1、14.1</p>
+<p><strong>原本の位置</strong>：E04-0026（reports/equipment/04_JPOWER.md
+L47-47）；E04-0209（reports/equipment/04_JPOWER.md L411-411）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-004、C-JPOWER-EF-001、C-JPOWER-E-006、C-JPOWER-EF-002</p>
+<p><strong>誤答しやすい点</strong>：表記の変化を単なる言い換えとみなす誤り。</p>
+<p><strong>成立条件・注意</strong>：「改良工事費の増加傾向」という読みは、この同一性と名目値であることを前提にしている（14.2節）。</p>
+<h3 id="e04-q018">E04-Q018</h3>
+<p><strong>正解</strong>：約−28.48%（教材の−28%）。反証されたのは W1
+の「性能は安定」仮説
+H-JPOWER-E-01。段差は松島停止と時期が一致する（同期）までで、因果は未確定である。</p>
+<p><strong>考え方</strong>：(1.08−1.51)÷1.51×100＝−28.48%。7.1節は-28%の段差が松島停止と同期し、H-JPOWER-E-01
+が段差そのものによって反証されたとする（原本
+E04-0119）。同節は因果を未確定とし、代替説明を挙げる（原本
+E04-0120）。</p>
+<p><strong>教材の節</strong>：5.3、7.1、11.1</p>
+<p><strong>原本の位置</strong>：E04-0050（reports/equipment/04_JPOWER.md
+L86-86）；E04-0119（reports/equipment/04_JPOWER.md
+L210-210）；E04-0120（reports/equipment/04_JPOWER.md L211-211）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-007、C-JPOWER-E-044、C-PWR-E-016、C-JPOWER-E-037、C-JPOWER-EF-004、C-JPOWER-E-019、H-JPOWER-E-01</p>
+<p><strong>誤答しやすい点</strong>：反証（観測による・強い）と原因の帰属（同期・弱い）を同じ強さで扱う誤り。</p>
+<p><strong>成立条件・注意</strong>：NOx 14.8千t
+は丸め値で、比にも丸め誤差を含む（E04-0120）。</p>
+<p><strong>検算</strong>：(1.08-1.51)/1.51*100 → 期待値 -28.48（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q019">E04-Q019</h3>
+<p><strong>正解</strong>：誤り。</p>
+<p><strong>考え方</strong>：6.3節・7.1節は、段差は松島停止と時期が一致する（同期）が原因は確定していないとし、14.1節は発電所別データがないため判別できないとする（原本
+E04-0051, E04-0120, E04-0211）。</p>
+<p><strong>教材の節</strong>：6.3、7.1、14.1</p>
+<p><strong>原本の位置</strong>：E04-0051（reports/equipment/04_JPOWER.md
+L87-87）；E04-0120（reports/equipment/04_JPOWER.md
+L211-211）；E04-0211（reports/equipment/04_JPOWER.md L413-413）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-037、C-JPOWER-EF-004、C-JPOWER-E-019</p>
+<p><strong>誤答しやすい点</strong>：「同期」を因果の確定と読む誤り。原本は監査を受けて表現を「同期」の水準に改めた（3.3節）。</p>
+<h3 id="e04-q020">E04-Q020</h3>
+<p><strong>正解</strong>：①炭種（灰分・硫黄分・窒素分）の変化、②発電所間の負荷配分の変化、③他発電所の脱硝・脱硫・集じん設備の更新、④FY2025
+からの第三者保証の適用や省エネ法定期報告の取扱い変更に伴う算定の変化。判別には発電所別の排出・燃料データが必要である。同年度は石炭使用量が+1.5%増え、石炭灰/石炭使用量も9.6%→10.4%と動いていた。</p>
+<p><strong>考え方</strong>：7.1節（原本
+E04-0120）が4つの代替説明と、発電所別データがない限り判別できないことを述べる。6.3節（原本
+E04-0051）と14.1節の6（原本 E04-0211）も同旨。</p>
+<p><strong>教材の節</strong>：6.3、7.1、14.1</p>
+<p><strong>原本の位置</strong>：E04-0051（reports/equipment/04_JPOWER.md
+L87-87）；E04-0120（reports/equipment/04_JPOWER.md
+L211-211）；E04-0211（reports/equipment/04_JPOWER.md L413-413）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-037、C-JPOWER-EF-004、C-JPOWER-E-019</p>
+<p><strong>誤答しやすい点</strong>：代替説明を「炭種」だけにまとめてしまい、算定の変化（第三者保証・算定取扱い）を落とす誤り。</p>
+<h3 id="e04-q023">E04-Q023</h3>
+<p><strong>正解</strong>：約−28.6%（教材の約29%減）。FY2025
+から揚水動力用電力を全量購入電力として Scope2
+に計上した境界の変更による見かけの急増で、揚水動力を除けばむしろ減っている。</p>
+<p><strong>考え方</strong>：(10−14)÷14×100＝−28.57%（5.4節、原本
+E04-0072）。揚水動力分はロケーション基準97万tで、計上の変更は FY2025
+から（原本 E04-0044）。6.3節は Scope2
+の急増を会計境界の変更によるとする（原本 E04-0051）。</p>
+<p><strong>教材の節</strong>：5.4、6.3、7.2</p>
+<p><strong>原本の位置</strong>：E04-0044（reports/equipment/04_JPOWER.md
+L78-78）；E04-0072（reports/equipment/04_JPOWER.md
+L126-126）；E04-0051（reports/equipment/04_JPOWER.md L87-87）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-018、C-JPOWER-ER-006、C-JPOWER-E-019、C-JPOWER-ER-007、C-PWR-E-016、C-JPOWER-E-037、C-JPOWER-EF-004、H-JPOWER-E-03</p>
+<p><strong>誤答しやすい点</strong>：Scope2
+の急増を、電力購入の増加による排出の悪化と読む誤り（17.2節）。</p>
+<p><strong>検算</strong>：(10-14)/14*100 → 期待値 -28.57（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q024">E04-Q024</h3>
+<p><strong>正解</strong>：関西電力は揚水動力を自社発受電の控除として内部処理するが、J-POWER
+は FY2025 から揚水動力用電力を購入電力として Scope2
+に計上した。揚水動力の購入計上は卸電気事業者に固有の境界問題なので、H-JPOWER-E-03
+の関西電力への転用（X-PWR-E-009）は not_applicable とされた。</p>
+<p><strong>考え方</strong>：5.7節・15.1節（原本
+E04-0072）と9.1節の表（原本 E04-0130）による。H-JPOWER-E-03
+自体は「支持（期間内算術）」である。</p>
+<p><strong>教材の節</strong>：5.7、15.1、9.1</p>
+<p><strong>原本の位置</strong>：E04-0072（reports/equipment/04_JPOWER.md
+L126-126）；E04-0130（reports/equipment/04_JPOWER.md L235-235）</p>
+<p><strong>証拠・仮説の ID</strong>：C-PWR-E-016、H-JPOWER-E-03</p>
+<p><strong>誤答しやすい点</strong>：転用結果を
+refuted（反証）と誤る。not_applicable
+は「当てはまらない」であり、反証とは異なる。</p>
+<h3 id="e04-q025">E04-Q025</h3>
+<p><strong>正解</strong>：約2.616 t/t で、5.7節の FY2025 の値2.616 t/t
+と一致する。CO2/石炭は2.684〜2.616 t/t
+で変動係数0.95%とほぼ定数なので、国内 Scope1
+の年変化の主項は稼働（活動量）である。</p>
+<p><strong>考え方</strong>：3,578÷1,368＝2.6155（5.3節・5.4節、原本
+E04-0041, E04-0044）。5.7節は国内 CO2/石炭を2.684〜2.616
+t/t、変動係数0.95%とし（原本
+E04-0070）、7.2節は年変化の主項を活動量とする（原本 E04-0121）。</p>
+<p><strong>教材の節</strong>：5.4、5.7、7.2</p>
+<p><strong>原本の位置</strong>：E04-0041（reports/equipment/04_JPOWER.md
+L75-75）；E04-0044（reports/equipment/04_JPOWER.md
+L78-78）；E04-0070（reports/equipment/04_JPOWER.md
+L124-124）；E04-0121（reports/equipment/04_JPOWER.md L214-214）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-020、C-JPOWER-ER-007、C-JPOWER-E-018、C-JPOWER-ER-006、C-JPOWER-E-019、C-PWR-E-014、C-JPOWER-ER-008、C-JPOWER-E-045、C-PWR-E-013</p>
+<p><strong>誤答しやすい点</strong>：CO2/石炭の一定性を、設備の効率が改善しなかった証拠と読む誤り。原本はこれを炭素含有による恒等式に近い関係とする（6.5節）。</p>
+<p><strong>検算</strong>：3578/1368 → 期待値 2.6155（許容差
+0.0005）。validate.py で有理数計算により確認。</p>
+<h3 id="e04-q026">E04-Q026</h3>
+<p><strong>正解</strong>：①CO2/石炭比がほぼ定数であるのは炭素含有による恒等式に近い。②FY2023→FY2024
+の国内 Scope1
++6.4%は、石炭使用+5.6%・発電+4.2%を伴っていた。運転制御の性能（最低出力引下げ、出力変更の迅速化）の効果は
+kWh
+当たり原単位ではなく調整力・市場価値の側に現れると考えられるが、この連関は未検証である。</p>
+<p><strong>考え方</strong>：6.5節（原本 E04-0075,
+E04-0076）による。13.2節の仮定も CO2
+は石炭の炭素含有でほぼ決まるとする。</p>
+<p><strong>教材の節</strong>：6.5、13.2</p>
+<p><strong>原本の位置</strong>：E04-0075（reports/equipment/04_JPOWER.md
+L131-131）；E04-0076（reports/equipment/04_JPOWER.md L132-132）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-ER-008</p>
+<p><strong>誤答しやすい点</strong>：調整力への効果を確認済みの事実として書く誤り。原本は未検証としている。</p>
+<h3 id="e04-q027">E04-Q027</h3>
+<p><strong>正解</strong>：国内 CO2
+は石炭使用量（CO2/石炭はほぼ定数）、Scope2
+は揚水動力の計上境界、カテゴリ2 は設備投資額（金額按分）、カテゴリ11
+は販売した石炭の量で動く。全体として、開示指標は物理性能より活動量と算定境界で動き、設備の物理性能の改善が開示指標に写る経路は細い。</p>
+<p><strong>考え方</strong>：7.2節の表と本文（原本 E04-0121, E04-0070,
+E04-0044, E04-0080, E04-0081）による。</p>
+<p><strong>教材の節</strong>：7.2、5.8</p>
+<p><strong>原本の位置</strong>：E04-0121（reports/equipment/04_JPOWER.md
+L214-214）；E04-0070（reports/equipment/04_JPOWER.md
+L124-124）；E04-0044（reports/equipment/04_JPOWER.md
+L78-78）；E04-0080（reports/equipment/04_JPOWER.md
+L142-142）；E04-0081（reports/equipment/04_JPOWER.md L143-143）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-PWR-E-014、C-JPOWER-ER-008、C-JPOWER-E-019、C-PWR-E-013、C-JPOWER-E-045、C-JPOWER-E-018、C-JPOWER-ER-006、C-JPOWER-ER-007、C-JPOWER-E-022、C-JPOWER-E-021</p>
+<p><strong>誤答しやすい点</strong>：カテゴリ11を売電量に連動すると誤る。J-POWER
+のカテゴリ11は販売した石炭の量に原単位を乗じる数量連動型である。</p>
+<h3 id="e04-q028">E04-Q028</h3>
+<p><strong>正解</strong>：5%。e がほぼ一定なので、年変化は活動量 A
+と算定定義の変更 ΔB で決まる。</p>
+<p><strong>考え方</strong>：(2.65×1,365−2.65×1,300)÷(2.65×1,300)×100＝5%。e
+が一定なら増加率は A の増加率に等しい。13.4節は、e
+がほぼ一定なので年変化は A と ΔB
+で決まり、これが知見2の式による表現だとする（原本 E04-0165,
+E04-0121）。</p>
+<p><strong>教材の節</strong>：13.4、7.2</p>
+<p><strong>原本の位置</strong>：E04-0165（reports/equipment/04_JPOWER.md
+L327-327）；E04-0121（reports/equipment/04_JPOWER.md L214-214）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-PWR-E-014、C-JPOWER-ER-008、C-JPOWER-E-019、C-PWR-E-013</p>
+<p><strong>誤答しやすい点</strong>：e
+の値によって増加率が変わると考える誤り。e が一定なら e
+は約分されて消える。</p>
+<p><strong>成立条件・注意</strong>：式は近似（≈）であり、実際の e
+は2.62〜2.68 t/t の幅で動く。</p>
+<p><strong>検算</strong>：(2.65<em>1365-2.65</em>1300)/(2.65<em>1300)</em>100
+→ 期待値 5（許容差 0）。validate.py で有理数計算により確認。</p>
+<p><strong>仮定値の注意</strong>：e＝2.65
+t/t、A＝1,300万t→1,365万t、ΔB＝0
+は教材用の仮定値で、実データではない。</p>
+<h3 id="e04-q029">E04-Q029</h3>
+<p><strong>正解</strong>：①約−26.67%。②A は一定なので、構成 Φ
+に依存する係数 e_x(Φ)
+の変化として表される。③断定できない。原本でも段差は観測されたが因果は未確定で、炭種・負荷配分・他所の設備更新・算定変更という代替説明を発電所別データで排除するまでは「同期」の水準にとどまる。</p>
+<p><strong>考え方</strong>：(1.10−1.50)÷1.50×100＝−26.67%。13.4節の2本目の式は
+Φ の離散的変化で e_x が段差的に変わりうることを表す（原本
+E04-0165）。13.5節は NOx
+の関係について「段差は観測、因果は未確定」とする（原本
+E04-0169）。16.2節も、一致しても「同期」であり因果としないとする。</p>
+<p><strong>教材の節</strong>：13.4、13.5、16.2</p>
+<p><strong>原本の位置</strong>：E04-0165（reports/equipment/04_JPOWER.md
+L327-327）；E04-0169（reports/equipment/04_JPOWER.md L334-334）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-007、C-JPOWER-EF-004</p>
+<p><strong>誤答しやすい点</strong>：式の形が Φ 依存だから、e_x
+の変化はすべて Φ の変化によると考える誤り。</p>
+<p><strong>検算</strong>：(1.10-1.50)/1.50*100 → 期待値 -26.67（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<p><strong>仮定値の注意</strong>：A＝1,000万t、e_x＝1.50→1.10 kg/t
+は教材用の仮定値で、実データではない。</p>
+<h3 id="e04-q031">E04-Q031</h3>
+<p><strong>正解</strong>：FY2025 の改良工事費は、W5 が FY2025
+設備投資の典拠とした第74期【設備投資等の概要】の表直下の注にあり、作成者が参照していた資料に答えが含まれていた（in-sample）からである。作った人が答えを見られる状態だった予測は、事前登録予測の検定としての重みをもたない。これは独立監査
+AUD-EQU-JPOWER-01 の指摘による。</p>
+<p><strong>考え方</strong>：10.4節・11.5節（原本
+E04-0148）による。3.3節は in-sample の予測を定義している。</p>
+<p><strong>教材の節</strong>：10.4、11.5、3.3</p>
+<p><strong>原本の位置</strong>：E04-0148（reports/equipment/04_JPOWER.md
+L273-275）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-EF-002、C-VAL-E-001、H-JPOWER-ER-002</p>
+<p><strong>誤答しやすい点</strong>：「当たった予測は支持の根拠になる」と考える誤り。W5
+草稿の「第74期の注記を未読のまま事前登録した」という記述をうのみにする誤りもある。</p>
+<h3 id="e04-q032">E04-Q032</h3>
+<p><strong>正解</strong>：W5
+自身が作成した仮説だからで、作った者が自分の仮説を検証しない手続きが守られた。別のタスク
+W6V が外部標本で検証した。H-JPOWER-ER-001
+は電源開発以外の電力本体（日本原子力発電、JERA、北陸・中国・九州電力）の空調比率で（V-VAL-E-012）、H-JPOWER-ER-002
+は W5 の未使用期間 FY2014〜FY2017 で（V-VAL-E-013）検証された。</p>
+<p><strong>考え方</strong>：8.3節・10.2節・10.3節（原本 E04-0148,
+E04-0123）による。</p>
+<p><strong>教材の節</strong>：8.3、10.2、10.3</p>
+<p><strong>原本の位置</strong>：E04-0148（reports/equipment/04_JPOWER.md
+L273-275）；E04-0123（reports/equipment/04_JPOWER.md L218-218）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-EF-002、C-VAL-E-001、C-VAL-E-002、H-JPOWER-ER-001、H-JPOWER-ER-002</p>
+<p><strong>誤答しやすい点</strong>：W5 が自作の仮説を W5
+の観測期間で検証した、と考える誤り。</p>
+<h3 id="e04-q036">E04-Q036</h3>
+<p><strong>正解</strong>：FY2023 を加えると NOx/石炭は1.47→1.51→1.08
+kg/t で、FY2023→FY2024 は小幅変動、FY2025
+に段差があり、予測「0.2倍を超えて増減しない」の不成立が維持された（contradicts）。灰有効利用率は95%→92%→93%で、FY2022
+の95.8%とあわせ予測範囲92〜95%の上端を超えるが、反証条件の97%には届かない。改訂版は既に
+H-PWR-E-10（v2）があり、それで足りるため追加改訂は行わない。</p>
+<p><strong>考え方</strong>：11.1節と12.1節の表（原本
+E04-0141）による。10.1節は、反例を受けた再検証が元の判定とは別にデータを足して行われたことを説明する。</p>
+<p><strong>教材の節</strong>：10.1、11.1、12.1</p>
+<p><strong>原本の位置</strong>：E04-0141（reports/equipment/04_JPOWER.md
+L248-251）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-007、C-JPOWER-E-028、C-JPOWER-E-029、C-JPOWER-EF-004、H-JPOWER-E-01、H-PWR-E-10</p>
+<p><strong>誤答しやすい点</strong>：灰有効利用率が予測範囲を超えたことを、反証条件（97%）に達したと混同する誤り。</p>
+<p><strong>成立条件・注意</strong>：元仮説の責任分担部分（環境設備の責任の子会社分担）は関係会社記載と矛盾しないが、検定されていない（E04-0141）。</p>
+<h3 id="e04-q037">E04-Q037</h3>
+<p><strong>正解</strong>：電源開発を例外とする部分は維持された（空調比率1.3%、2015〜2025年1.7%）。一方、本体は技術者・運転者型で、自らの領域（ダム・ボイラ・ガス化・揚水）に発表が集中し、子会社名義でも空調は0件だった。そこで駆動差を「需要側事業の有無」から「建物・需要側領域での本体の技術判断」へ書き換え、H-JPOWER-ER-001（v2）とした。</p>
+<p><strong>考え方</strong>：11.2節・12.2節(2)・9.3節（原本 E04-0142,
+E04-0134）による。</p>
+<p><strong>教材の節</strong>：11.2、12.2、9.3</p>
+<p><strong>原本の位置</strong>：E04-0142（reports/equipment/04_JPOWER.md
+L252-257）；E04-0134（reports/equipment/04_JPOWER.md L239-239）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-001、C-JPOWER-ER-003、C-VAL-E-002、H-PWR-E-12、H-JPOWER-ER-001</p>
+<p><strong>誤答しやすい点</strong>：電源開発の本体は研究が全般に「薄い」と読む誤り。研究は自らの領域に集中している。</p>
+<h3 id="e04-q038">E04-Q038</h3>
+<p><strong>正解</strong>：支持された点：技術成果は技術判断を担う法人の名義に現れるという関係は、電源開発がプラント・土木領域で本体名義の成果を多く出していることで支持され、反証条件（運転者型本体で研究が途絶し子会社へ移る）にも当たらない。支持されない点：役割を領域横断で分類すると、電源開発は「技術者・運転者型なのに空調成果が少ない」例外になる。返した反例は
+K-JPOWER-ER-001 で、役割は設備領域ごとに定義すべきという内容である。</p>
+<p><strong>考え方</strong>：11.3節（原本
+E04-0143）と12.1節の表、12.2節(4)（原本 E04-0180）による。</p>
+<p><strong>教材の節</strong>：11.3、12.1、12.2</p>
+<p><strong>原本の位置</strong>：E04-0143（reports/equipment/04_JPOWER.md
+L260-262）；E04-0180（reports/equipment/04_JPOWER.md L349-349）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-001、C-JPOWER-ER-003、H-XE-01</p>
+<p><strong>誤答しやすい点</strong>：M1
+が反証されて破棄された、と読む誤り。判定は mixed
+で、定義の仕方の修正を求める反例である。</p>
+<h3 id="e04-q039">E04-Q039</h3>
+<p><strong>正解</strong>：Scope1+2
+の年変化は+3.5%、−3.7%で、予測の対象である「年5%超」の合計変化は存在しない。内部では、国内
+Scope1 +6.4%（FY2024）の主項は活動量（稼働）であり、FY2025 の Scope1
+−5.7%（海外−25.8%、原因は未確認）は Scope2
+の境界変更（+93万t）と相殺していた。カテゴリ11は数量連動型で、仮説の2類型（竣工コホート型・金額原単位型）のいずれでもない。K-JPOWER-ER-002
+は、発電事業者では分解式に活動量項を加えるべきという反例である。</p>
+<p><strong>考え方</strong>：11.4節（原本
+E04-0144）、12.1節の表による。13.6節は、モデルで活動量 A
+を主項に置く理由をこの反例とする。</p>
+<p><strong>教材の節</strong>：11.4、12.1、13.6</p>
+<p><strong>原本の位置</strong>：E04-0144（reports/equipment/04_JPOWER.md
+L263-267）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-019、C-JPOWER-ER-008、C-JPOWER-E-021、H-XE-03</p>
+<p><strong>誤答しやすい点</strong>：海外 Scope1
+の−25.8%の原因を特定済みとする誤り。原因は未確認である。</p>
+<h3 id="e04-q040">E04-Q040</h3>
+<p><strong>正解</strong>：整合した点：電源開発の2025年0/23・2026年0/12（照会時点）は予測の途中経過と整合し、発電専業の本体（日本原子力発電0%、JERA
+9.1%）も低比率だった。整合しなかった点：小売・需要側事業をもつ北陸・中国・九州電力の本体でも空調比率は電源開発並みに低かった。技術判断の有無を文献件数と独立に（組織・職務資料で）事前に分類しないと、低比率の社を事後的に「役割なし」と分類する循環になるため、事前分類が必要とされた。</p>
+<p><strong>考え方</strong>：7.3節・11.5節（原本 E04-0123,
+E04-0142）と10.5節、15.1節の表による。</p>
+<p><strong>教材の節</strong>：7.3、10.5、11.5、15.1</p>
+<p><strong>原本の位置</strong>：E04-0123（reports/equipment/04_JPOWER.md
+L218-218）；E04-0142（reports/equipment/04_JPOWER.md L252-257）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-VAL-E-002、C-JPOWER-ER-001、C-JPOWER-ER-003、H-JPOWER-ER-001、H-VAL-E-001</p>
+<p><strong>誤答しやすい点</strong>：空調比率が低いことから「技術判断がない」と分類し、それで仮説が支持されたとみなす（循環の）誤り。</p>
+<h3 id="e04-q043">E04-Q043</h3>
+<p><strong>正解</strong>：予測③：需要側設備の技術判断を本体が担う体制を開示した場合に限り、3年以内に本体の空調文献が年2件以上に増える。反証条件：建物・需要側の技術判断を担わないまま、空調比率が10%を超えること。予測③の前提は、本体が需要側設備の技術判断を担う体制を開示することで、資本参加・卸供給にとどまる場合は増えないとされる。</p>
+<p><strong>考え方</strong>：9.3節（原本
+E04-0142）と16.1節のシナリオ4（原本 E04-0187）による。</p>
+<p><strong>教材の節</strong>：9.3、16.1</p>
+<p><strong>原本の位置</strong>：E04-0142（reports/equipment/04_JPOWER.md
+L252-257）；E04-0187（reports/equipment/04_JPOWER.md L370-372）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-001、C-JPOWER-ER-003、C-VAL-E-002、C-JPOWER-E-039、H-JPOWER-ER-001</p>
+<p><strong>誤答しやすい点</strong>：体制の開示がなくても空調文献が増えれば予測③が当たった、と考える誤り。</p>
+<h3 id="e04-q045">E04-Q045</h3>
+<p><strong>正解</strong>：FY2014〜FY2025
+の値は改訂時に参照済みのため検定に用いない。検定は FY2026
+以降のデータ（第75〜77期有報）で、本名前空間以外のタスクが行う。注記の範囲表記（FY2023
+以前「電気事業」、FY2024
+以降「発電事業及び送変電事業」）の同一性も第75期で確認が必要。競合仮説：規制対応・点検周期によるイベント集中、工事単価上昇の写像、注記範囲・送変電子会社投資の拡大による見かけの増加。</p>
+<p><strong>考え方</strong>：9.4節（原本 E04-0149）と10.6節（原本
+E04-0054）による。</p>
+<p><strong>教材の節</strong>：9.4、10.6</p>
+<p><strong>原本の位置</strong>：E04-0149（reports/equipment/04_JPOWER.md
+L278-282）；E04-0054（reports/equipment/04_JPOWER.md L92-92）</p>
+<p><strong>証拠・仮説の ID</strong>：H-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：FY2025
+までのデータで改訂版を検定できると考える誤り（in-sample になる）。</p>
+<h3 id="e04-q048">E04-Q048</h3>
+<p><strong>正解</strong>：誤り。</p>
+<p><strong>考え方</strong>：6.4節・7.3節は、空調の研究が本体・子会社とも乏しく（設計・施工・環境設備子会社の名義では0件）、空調知識が「子会社に移った」という説明とは合わないとする（原本
+E04-0066, E04-0122）。17.2節のよくある誤解にも挙がっている。</p>
+<p><strong>教材の節</strong>：6.4、7.3、17.2</p>
+<p><strong>原本の位置</strong>：E04-0066（reports/equipment/04_JPOWER.md
+L114-114）；E04-0122（reports/equipment/04_JPOWER.md L217-217）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-001、C-JPOWER-ER-002、C-JPOWER-ER-003、C-JPOWER-E-027、C-JPOWER-E-034</p>
+<p><strong>誤答しやすい点</strong>：施工・保守・設計が子会社にあることから、知識も子会社に移ったと推論する誤り。</p>
+<h3 id="e04-q049">E04-Q049</h3>
+<p><strong>正解</strong>：エ</p>
+<p><strong>考え方</strong>：7.3節は、建物設備の技術判断を担う部門・職務は採用ページ・有報の通読範囲で確認できず、これは不存在の証明ではないとする（原本
+E04-0122）。14.1節の5（原本 E04-0210）、14.2節（原本
+E04-0035）も同旨。アは不存在の証明とする点、イは子会社に移ったとする点、ウは社内技術資料を読んでいない（14.2節）点で誤り。</p>
+<p><strong>教材の節</strong>：7.3、14.1、14.2</p>
+<p><strong>原本の位置</strong>：E04-0122（reports/equipment/04_JPOWER.md
+L217-217）；E04-0210（reports/equipment/04_JPOWER.md
+L412-412）；E04-0035（reports/equipment/04_JPOWER.md L63-63）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-001、C-JPOWER-ER-002、C-JPOWER-ER-003、C-JPOWER-E-027、C-JPOWER-E-034</p>
+<p><strong>誤答しやすい点</strong>：「確認できない」を「存在しない」と読む誤り。</p>
+<h3 id="e04-q052">E04-Q052</h3>
+<p><strong>正解</strong>：四つは「発電所設備（機電）」「土木・建築」「環境対策設備」「施工・保守・設計の子会社」。本体は設備の発注者・所有者・運転者で、性能の評価責任（排出・効率・規制適合）を負い、子会社は施工・保守・設計（環境設備・ビル管理を含む）を受け持つ。建築設備は独立した職務として現れず、土木・建築部門の長寿命化計画、または子会社の施工・保守・ビル管理に埋め込まれていると推定される。</p>
+<p><strong>考え方</strong>：6.8節（原本 E04-0114,
+E04-0116）と7.6節の結論5（原本 E04-0193）による。</p>
+<p><strong>教材の節</strong>：6.8、7.6</p>
+<p><strong>原本の位置</strong>：E04-0114（reports/equipment/04_JPOWER.md
+L199-199）；E04-0116（reports/equipment/04_JPOWER.md
+L201-201）；E04-0193（reports/equipment/04_JPOWER.md L385-385）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-043、C-JPOWER-E-025、C-JPOWER-E-030、C-JPOWER-E-028、H-JPOWER-E-04</p>
+<p><strong>誤答しやすい点</strong>：「埋め込まれていると推定される」を確認済みの事実と書く誤り。</p>
+<p><strong>成立条件・注意</strong>：H-JPOWER-E-04 は V-PWR-E-015
+で支持されたが、「プラント一体型ローテーション」の部分は未検証（E04-0116）。</p>
+<h3 id="e04-q053">E04-Q053</h3>
+<p><strong>正解</strong>：東京電力では建築設備の研究・職務が
+HD・PG・JFS・東電設計で可視化されており、H-JPOWER-E-04
+の東京電力への転用（X-PWR-E-021）は refuted
+とされた。中部電力型の「系列設備工事会社」は電源開発には存在せず、施工は連結子会社の
+J-POWER ハイテックが担う。したがって、「J-POWER
+で建築設備職務が見えないこと」を電力会社一般の性質として一般化してはいけない。</p>
+<p><strong>考え方</strong>：15.1節の表と15.2節の注意（原本
+E04-0117）、9.1節の表（原本 E04-0131）による。</p>
+<p><strong>教材の節</strong>：15.1、15.2、6.8</p>
+<p><strong>原本の位置</strong>：E04-0117（reports/equipment/04_JPOWER.md
+L202-202）；E04-0131（reports/equipment/04_JPOWER.md L236-236）</p>
+<p><strong>証拠・仮説の ID</strong>：H-JPOWER-E-04</p>
+<p><strong>誤答しやすい点</strong>：建築設備職務の不可視を電力業界共通の性質とみなす誤り（17.2節）。</p>
+<h3 id="e04-q054">E04-Q054</h3>
+<p><strong>正解</strong>：施工・保守・設計・建物管理を本体外の法人に置く境界が固定された。建物設備の機能がグループに無いという意味ではなく、「ビル管理」（J-POWER
+ビジネスサービス）や「一般建築施設の設計・監理」（J-POWER
+設計コンサルタント）として子会社に残っている。ただしその規模は未確認である。</p>
+<p><strong>考え方</strong>：6.1節（原本
+E04-0036）と6.7節の表の子会社の行（原本 E04-0107）による。</p>
+<p><strong>教材の節</strong>：6.1、6.7</p>
+<p><strong>原本の位置</strong>：E04-0036（reports/equipment/04_JPOWER.md
+L64-64）；E04-0107（reports/equipment/04_JPOWER.md L185-185）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-003、C-JPOWER-E-004、C-JPOWER-E-030</p>
+<p><strong>誤答しやすい点</strong>：境界の固定を、建物設備の機能の消滅と読む誤り。</p>
+<h3 id="e04-q055">E04-Q055</h3>
+<p><strong>正解</strong>：室内清浄度は室内濃度＝発生量/換気量で決まり、便益は在室者に帰属する。排煙処理は排出量＝発生量×(1−除去率)で決まり、便益は周辺地域と規制当局に帰属する（両者は粒子除去・圧力損失・送風動力という共通の物理をもつ）。集じん器・脱硫装置の圧損とファン動力（所内率）が開示されていないので、トレードオフを定量化できない。</p>
+<p><strong>考え方</strong>：6.4節の表と本文（原本 E04-0064,
+E04-0065）による。</p>
+<p><strong>教材の節</strong>：6.4</p>
+<p><strong>原本の位置</strong>：E04-0064（reports/equipment/04_JPOWER.md
+L110-112）；E04-0065（reports/equipment/04_JPOWER.md L113-113）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-E-023</p>
+<p><strong>誤答しやすい点</strong>：J-POWER
+の「空気清浄度」を発電所建屋の室内空調の話と取り違える誤り。</p>
+<h3 id="e04-q056">E04-Q056</h3>
+<p><strong>正解</strong>：①使用段階の排出は自社 Scope1
+で、石炭燃焼量に連動する。②建設段階の体化炭素は資本財として金額按分され、資材・設計の選択（Jブルーコンクリート等）は開示値に写らない。③製品使用（カテゴリ11）は販売石炭の量に連動する。機能単位（床面積×年）に相当するのは「kWh」または「kW・年（調整力）」だが、資本財排出を
+kWh へ配分する開示がないため、WLC は成立していない。</p>
+<p><strong>考え方</strong>：6.6節（原本 E04-0086,
+E04-0087）と5.8節による。</p>
+<p><strong>教材の節</strong>：6.6、5.8</p>
+<p><strong>原本の位置</strong>：E04-0086（reports/equipment/04_JPOWER.md
+L150-150）；E04-0087（reports/equipment/04_JPOWER.md L151-151）</p>
+<p><strong>誤答しやすい点</strong>：Jブルーコンクリートの採用が資本財排出の開示値を下げると考える誤り。金額按分なので写らない。</p>
+<h3 id="e04-q057">E04-Q057</h3>
+<p><strong>正解</strong>：「新設より延命・更新」の選択が続いていることを示す。延命は新設に比べて体化炭素を抑えうる一方、高経年機の運転継続は使用段階の排出を固定する。このトレードオフは開示上、評価されていない。</p>
+<p><strong>考え方</strong>：6.6節（原本 E04-0088）による。</p>
+<p><strong>教材の節</strong>：6.6</p>
+<p><strong>原本の位置</strong>：E04-0088（reports/equipment/04_JPOWER.md
+L152-152）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-009、C-JPOWER-EF-003</p>
+<p><strong>誤答しやすい点</strong>：延命を炭素の面で一方的に有利（または不利）と断定する誤り。</p>
+<h3 id="e04-q058">E04-Q058</h3>
+<p><strong>正解</strong>：①660,000
+t-CO2。②設備投資額が同じなら開示値は変わらない。金額按分では資材・設計の選択（Jブルーコンクリート等）は開示値に写らない。</p>
+<p><strong>考え方</strong>：3.3×200,000＝660,000。5.8節は資本財排出/設備投資が3.339〜3.288
+t-CO2/百万円でほぼ一定とし（原本 E04-0080）、13.5節は「資本財＝3.3
+t/百万円×設備投資」を電力の算定慣行として支持とする（原本
+E04-0171）。6.6節は資材選択が開示値に写らないとする（原本
+E04-0086）。</p>
+<p><strong>教材の節</strong>：5.8、6.6、13.5</p>
+<p><strong>原本の位置</strong>：E04-0080（reports/equipment/04_JPOWER.md
+L142-142）；E04-0086（reports/equipment/04_JPOWER.md
+L150-150）；E04-0171（reports/equipment/04_JPOWER.md L336-336）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-E-022、C-PWR-E-013</p>
+<p><strong>誤答しやすい点</strong>：物理的な資材の低炭素化が、そのまま開示値の減少になると考える誤り。</p>
+<p><strong>成立条件・注意</strong>：金額按分の原単位の出典・版は未確認（E04-0089）。</p>
+<p><strong>検算</strong>：3.3*200000 → 期待値 660000（許容差
+0）。validate.py で有理数計算により確認。</p>
+<p><strong>仮定値の注意</strong>：設備投資額200,000百万円と原単位3.3
+t-CO2/百万円の組合せは教材用の仮定値で、実データではない。</p>
+<h3 id="e04-q059">E04-Q059</h3>
+<p><strong>正解</strong>：電力の算定慣行としての性質であり、業種横断の性質ではない。三菱地所では比が大きく動いており、H-PWR-E-07
+の三菱地所への転用（X-XE-005）は refuted、他業種での検証 V-XE-005 は
+inconclusive である。金額按分の原単位の出典・版も未確認である。</p>
+<p><strong>考え方</strong>：13.5節・15.2節（原本
+E04-0089）と9.1節の表・9.6節（原本 E04-0132）による。</p>
+<p><strong>教材の節</strong>：13.5、15.2、9.6</p>
+<p><strong>原本の位置</strong>：E04-0089（reports/equipment/04_JPOWER.md
+L155-155）；E04-0132（reports/equipment/04_JPOWER.md L237-237）</p>
+<p><strong>証拠・仮説の ID</strong>：H-PWR-E-07</p>
+<p><strong>誤答しやすい点</strong>：一定比を資本財の一般的な物理法則とみなす誤り。</p>
+<h3 id="e04-q068">E04-Q068</h3>
+<p><strong>正解</strong>：エ</p>
+<p><strong>考え方</strong>：13.5節の表は、CO2＝e×石炭を「支持（恒等式的）」（原本
+E04-0168）、ΔScope2＝ΔB を「支持」（原本 E04-0170）、資本財＝3.3
+t/百万円×設備投資を「支持（電力の算定慣行）」（原本
+E04-0171）とし、NOx＝e_x(Φ)×石炭は「段差は観測、因果は未確定、持続は
+H-PWR-E-10 で未検証」とする（原本 E04-0169）。</p>
+<p><strong>教材の節</strong>：13.5</p>
+<p><strong>原本の位置</strong>：E04-0168（reports/equipment/04_JPOWER.md
+L333-333）；E04-0169（reports/equipment/04_JPOWER.md
+L334-334）；E04-0170（reports/equipment/04_JPOWER.md
+L335-335）；E04-0171（reports/equipment/04_JPOWER.md L336-336）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-PWR-E-014、C-JPOWER-ER-007、C-JPOWER-EF-004、C-JPOWER-E-019、C-PWR-E-013、H-PWR-E-10</p>
+<p><strong>誤答しやすい点</strong>：NOx
+の段差が観測されたことを、関係が支持されたことと混同する誤り。</p>
+<h3 id="e04-q069">E04-Q069</h3>
+<p><strong>正解</strong>：CO2
+が石炭の炭素含有でほぼ決まるという、定義に近い関係が確かめられたという意味であり、設備について新しい因果がわかったという意味ではない。</p>
+<p><strong>考え方</strong>：13.5節（原本 E04-0168）と6.5節（原本
+E04-0075）による。</p>
+<p><strong>教材の節</strong>：13.5、6.5</p>
+<p><strong>原本の位置</strong>：E04-0168（reports/equipment/04_JPOWER.md
+L333-333）；E04-0075（reports/equipment/04_JPOWER.md L131-131）</p>
+<p><strong>証拠・仮説の ID</strong>：C-PWR-E-014、C-JPOWER-ER-008</p>
+<p><strong>誤答しやすい点</strong>：「支持」を設備性能に関する発見と読む誤り。</p>
+<h3 id="e04-q070">E04-Q070</h3>
+<p><strong>正解</strong>：①排出の会計値は物理的な熱流ではなく、境界 B
+の変更は物理量が不変でも指標を大きく動かす。②構成 Φ
+は連続的な「抵抗」ではなく離散的な停止・更新で変化し、線形回路の比喩では段差を表せない。③室内環境（温度分布・換気量・清浄度）の変数は存在せず、建物単位の回路は作れない。④知識の「流れ」は索引件数で代理しており、本文・著者所属の内訳は未確認である。</p>
+<p><strong>考え方</strong>：13.7節（原本
+E04-0175〜E04-0178）による。</p>
+<p><strong>教材の節</strong>：13.7</p>
+<p><strong>原本の位置</strong>：E04-0175（reports/equipment/04_JPOWER.md
+L342-342）；E04-0176（reports/equipment/04_JPOWER.md
+L343-343）；E04-0177（reports/equipment/04_JPOWER.md
+L344-344）；E04-0178（reports/equipment/04_JPOWER.md L345-345）</p>
+<p><strong>証拠・仮説の ID</strong>：C-JPOWER-E-019、C-JPOWER-E-023</p>
+<p><strong>誤答しやすい点</strong>：類比を物理モデルとしてそのまま計算に使えると考える誤り。類比は変数の役割整理のためだけに使う。</p>
+<h3 id="e04-q071">E04-Q071</h3>
+<p><strong>正解</strong>：①「安定」仮説 H-JPOWER-E-01 が FY2025
+の段差で反証されたため（K-PWR-E-008、V-JPOWER-ER-001）。②共通モデル M3
+に対する反例
+K-JPOWER-ER-002（発電事業者では活動量項を加えるべき）による。③FY2017
+の−18.1%により単調な増加ではないとわかったため。</p>
+<p><strong>考え方</strong>：13.6節と12.2節（原本 E04-0141, E04-0156,
+E04-0144, E04-0125）による。</p>
+<p><strong>教材の節</strong>：13.6、12.2</p>
+<p><strong>原本の位置</strong>：E04-0141（reports/equipment/04_JPOWER.md
+L248-251）；E04-0156（reports/equipment/04_JPOWER.md
+L304-304）；E04-0144（reports/equipment/04_JPOWER.md
+L263-267）；E04-0125（reports/equipment/04_JPOWER.md L222-222）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-007、C-JPOWER-E-028、C-JPOWER-E-029、C-JPOWER-EF-004、C-JPOWER-E-037、C-JPOWER-E-008、C-JPOWER-E-019、C-JPOWER-ER-008、C-JPOWER-E-021、H-JPOWER-E-01、H-XE-03、H-JPOWER-ER-002</p>
+<p><strong>誤答しやすい点</strong>：モデルを最初から完成していたものと見て、反例との対応を落とす誤り。</p>
+<h3 id="e04-q072">E04-Q072</h3>
+<p><strong>正解</strong>：M3
+は建物の運用排出を想定しているが、電源開発のように燃焼資産を持つ主体では活動量項が支配的になる。共通モデル§4は住友商事を燃焼資産の例外として挙げており、電源開発も同じ側に属する。</p>
+<p><strong>考え方</strong>：9.5節・12.2節(4)・15.2節（原本
+E04-0181）による。</p>
+<p><strong>教材の節</strong>：9.5、12.2、15.2</p>
+<p><strong>原本の位置</strong>：E04-0181（reports/equipment/04_JPOWER.md
+L350-350）</p>
+<p><strong>証拠・仮説の ID</strong>：H-XE-03</p>
+<p><strong>誤答しやすい点</strong>：M3
+の会計回路が燃焼資産の主体にもそのまま当てはまると考える誤り。</p>
+<h3 id="e04-q073">E04-Q073</h3>
+<p><strong>正解</strong>：有報・公式事業ページ・採用ページの通読範囲と、J-STAGE
+索引の観測（本文未読）の範囲に限って成り立つ。索引に現れない社内技術資料・部門史・発電所建屋の設計記録は読んでおらず、本体が建物設備の技術判断をどの程度担ってきたかは未確認で、全期間についての不存在の確認ではない。</p>
+<p><strong>考え方</strong>：14.2節と7.6節の結論1（原本 E04-0189,
+E04-0035）による。</p>
+<p><strong>教材の節</strong>：14.2、7.6</p>
+<p><strong>原本の位置</strong>：E04-0189（reports/equipment/04_JPOWER.md
+L381-381）；E04-0035（reports/equipment/04_JPOWER.md L63-63）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-027、C-JPOWER-E-039、C-JPOWER-ER-001、C-JPOWER-ER-002</p>
+<p><strong>誤答しやすい点</strong>：結論を J-POWER
+の全期間・全資料に通じる不存在の証明と読む誤り。</p>
+<h3 id="e04-q074">E04-Q074</h3>
+<p><strong>正解</strong>：①会社開示への依存が大きく独立性は低い（第三者保証は
+FY2025 の
+GHG・環境データのみ）。②石炭灰量の資料間不一致は未解決で、FY2022
+の157万tと FY2023 の127万tの差の原因も未確認。③J-STAGE
+件数は所属の部分一致による索引観測で、本文・著者内訳は未確認。④FY2018〜FY2023
+は送変電投資が分離開示されず、注記の範囲表記の変化前後の同一性は未確認。⑤建屋の空調・換気、熱供給、WLC・LCA・LCC
+の不在記述は通読範囲内の確認で、不存在の証明ではない。⑥段差の原因は発電所別データがないため判別できない。</p>
+<p><strong>考え方</strong>：14.1節（原本
+E04-0206〜E04-0211）による。</p>
+<p><strong>教材の節</strong>：14.1</p>
+<p><strong>原本の位置</strong>：E04-0206（reports/equipment/04_JPOWER.md
+L408-408）；E04-0207（reports/equipment/04_JPOWER.md
+L409-409）；E04-0208（reports/equipment/04_JPOWER.md
+L410-410）；E04-0209（reports/equipment/04_JPOWER.md
+L411-411）；E04-0210（reports/equipment/04_JPOWER.md
+L412-412）；E04-0211（reports/equipment/04_JPOWER.md L413-413）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-017、C-PWR-E-015、C-JPOWER-ER-007、C-JPOWER-EF-001、C-JPOWER-EF-004</p>
+<p><strong>誤答しやすい点</strong>：限界を「データが少ない」とひとまとめにし、どの結論のどの部分に効くかを区別しない誤り。</p>
+<h3 id="e04-q076">E04-Q076</h3>
+<p><strong>正解</strong>：観測事実：資本配分は、既存設備の維持更新（改良工事費：FY2018〜FY2025
+に年率約6.2%で増加、前年比の減少は FY2022
+のみ、同一窓の変動係数は総額0.188より小さい0.131）と、海外・送変電・移行の不連続投資からなる。仮説の状態：この規則性を「逓増」と一般化する仮説
+H-JPOWER-ER-002 は mixed で、改訂版 H-JPOWER-EF-001
+は未検証である。原本はこれを観測された規則性として断定しない。</p>
+<p><strong>考え方</strong>：7.4節（原本 E04-0124,
+E04-0125）と7.6節の結論4（原本 E04-0192）による。</p>
+<p><strong>教材の節</strong>：7.4、7.6</p>
+<p><strong>原本の位置</strong>：E04-0124（reports/equipment/04_JPOWER.md
+L221-221）；E04-0192（reports/equipment/04_JPOWER.md
+L384-384）；E04-0125（reports/equipment/04_JPOWER.md L222-222）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-EF-003、C-JPOWER-ER-004、C-JPOWER-EF-002、C-JPOWER-ER-009、H-JPOWER-ER-002、H-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：二層の読みを「逓増の法則」として述べる誤り。</p>
+<h3 id="e04-q078">E04-Q078</h3>
+<p><strong>正解</strong>：シナリオ1（構成変化の継続）の反対条件「停止がなく炭種拡大が進めば、FY2025
+の段差が一部戻る（NOx/石炭1.40 kg/t
+以上）」に当たる観測である。H-PWR-E-10 の予測（FY2026 の NOx/石炭1.25
+kg/t
+以下）とは一致しない。ただし原因の判定には、構成・活動量・境界の変化を確かめ、炭種・負荷配分・他所の設備更新・算定変更を発電所別データで区別する必要があり、H-PWR-E-10
+の正式な判定は検証の手続きで行われる。</p>
+<p><strong>考え方</strong>：16.1節のシナリオ1（原本
+E04-0184）、9.2節の予測（原本 E04-0145）、16.2節と13.5節の NOx
+の扱い（原本 E04-0169）による。</p>
+<p><strong>教材の節</strong>：16.1、9.2、16.2</p>
+<p><strong>原本の位置</strong>：E04-0184（reports/equipment/04_JPOWER.md
+L357-361）；E04-0145（reports/equipment/04_JPOWER.md
+L270-270）；E04-0169（reports/equipment/04_JPOWER.md L334-334）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-038、C-JPOWER-E-026、C-JPOWER-ER-007、C-JPOWER-EF-004、H-PWR-E-10</p>
+<p><strong>誤答しやすい点</strong>：FY2025
+の段差が一時的だったと直ちに因果を確定する誤り。将来像は予言ではなく条件付き筋書きである（E04-0183）。</p>
+<p><strong>成立条件・注意</strong>：将来像は引き金と観測指標を伴う条件付き筋書きであり、予測や株価見通しではない。</p>
+<p><strong>仮定値の注意</strong>：FY2026 の NOx/石炭1.45 kg/t
+と停止なし・炭種拡大の状況は教材用の仮定値で、実データではない。</p>
+<h3 id="e04-q079">E04-Q079</h3>
+<p><strong>正解</strong>：区分別の内訳で海外・送変電・発電のどれが増えたかを見て、発電事業の設備投資と移行案件（GENESIS
+松島、CCS・アンモニア等）の工事費支出計画が増えたときに、移行投資の顕在化の観測とする。改良工事費は単年ではなく3年平均で、H-JPOWER-EF-001
+の予測（移行投資が増えても改良工事費は維持される）と反証条件（FY2026〜FY2028
+の3年平均で圧縮されれば棄却）に照らし、注記の範囲表記が同じかも確認する。</p>
+<p><strong>考え方</strong>：16.1節のシナリオ2と16.2節（原本 E04-0185,
+E04-0149）による。</p>
+<p><strong>教材の節</strong>：16.1、16.2、5.5</p>
+<p><strong>原本の位置</strong>：E04-0185（reports/equipment/04_JPOWER.md
+L362-366）；E04-0149（reports/equipment/04_JPOWER.md L278-282）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-037、C-JPOWER-EF-002、C-JPOWER-EF-003、C-PWR-E-013、H-JPOWER-EF-001</p>
+<p><strong>誤答しやすい点</strong>：総額の増加をすぐに移行投資の証拠とする誤り（AUD-EQU-JPOWER-03
+の教訓）。</p>
+<h3 id="e04-q080">E04-Q080</h3>
+<p><strong>正解</strong>：先に組織資料で、本体が需要側設備の技術判断を担う体制の開示を記録し、それとは独立に文献件数を数える必要がある（統合版
+H-VAL-E-001
+の要件）。予測③は、体制を開示した場合に限り3年以内に本体の空調文献が年2件以上に増えるというもので、資本参加・卸供給にとどまる場合は増えないとされる。体制の有無を文献件数を見てから決めると、事後的に分類する循環になり検定にならない。</p>
+<p><strong>考え方</strong>：16.1節のシナリオ4・16.2節（原本
+E04-0187）と10.5節（原本 E04-0123）による。</p>
+<p><strong>教材の節</strong>：16.1、16.2、10.5</p>
+<p><strong>原本の位置</strong>：E04-0187（reports/equipment/04_JPOWER.md
+L370-372）；E04-0123（reports/equipment/04_JPOWER.md L218-218）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-039、C-VAL-E-002、H-JPOWER-ER-001、H-VAL-E-001</p>
+<p><strong>誤答しやすい点</strong>：文献件数の増加だけで「本体が技術判断を担うようになった」と判定する誤り。</p>
+<h3 id="e04-q081">E04-Q081</h3>
+<p><strong>正解</strong>：揚水動力の場合と同様に、物理量が不変でも開示値が動く（境界の再変更）。資本財が資材別・LCA
+ベースに移れば
+H-PWR-E-07（資本財の金額按分）の反証条件に当たり、Jブルーコンクリート等の資材選択が開示に写り始める。</p>
+<p><strong>考え方</strong>：16.1節のシナリオ3（原本
+E04-0186）と6.6節（原本 E04-0086）による。</p>
+<p><strong>教材の節</strong>：16.1、6.6</p>
+<p><strong>原本の位置</strong>：E04-0186（reports/equipment/04_JPOWER.md
+L367-369）；E04-0086（reports/equipment/04_JPOWER.md L150-150）</p>
+<p><strong>証拠・仮説の ID</strong>：H-PWR-E-07</p>
+<p><strong>誤答しやすい点</strong>：算定方式の変更による開示値の変化を、設備・資材の物理的な変化と読む誤り。</p>
+<h3 id="e04-q082">E04-Q082</h3>
+<p><strong>正解</strong>：引き金：セメント・建材の国内需要の縮小により、有効利用率が90%を割り込む。筋書き：灰処分の容量（処分場）が新たな制約変数となり、維持費用が増える。留意点：現時点で需要上限の直接証拠はなく、この筋書きは未確認の前提に立つ（灰利用
+≤ C_ext は範囲が観測されただけで、需要上限の直接証拠は未取得）。</p>
+<p><strong>考え方</strong>：16.1節（原本
+E04-0188）と13.5節・14.3節（原本 E04-0172）による。</p>
+<p><strong>教材の節</strong>：16.1、14.3</p>
+<p><strong>原本の位置</strong>：E04-0188（reports/equipment/04_JPOWER.md
+L373-376）；E04-0172（reports/equipment/04_JPOWER.md L337-337）</p>
+<p><strong>証拠・仮説の ID</strong>：C-PWR-E-015、C-JPOWER-ER-007</p>
+<p><strong>誤答しやすい点</strong>：灰有効利用率の低下を、需要上限が確認された証拠と扱う誤り。</p>
+<h3 id="e04-q084">E04-Q084</h3>
+<p><strong>正解</strong>：最小は FY2018（107,780百万円）、最大は
+FY2025（188,576百万円）。W7 修正で、FY2023 と FY2025
+の既存設備改良工事費（63,586、79,922百万円）が、独立監査を受けて第72期・第74期の【設備投資等の概要】を再取得し、既に引用していた資料の注記から補われた（W5
+草稿では欠測）。</p>
+<p><strong>考え方</strong>：5.1節の表（原本
+E04-0017〜E04-0025）、2.3節の W7 修正の説明（原本
+E04-0009）、5.1節の注意（原本 E04-0209）による。FY2021
+は132,116百万円で、最小でも最大でもない。</p>
+<p><strong>教材の節</strong>：5.1、2.3</p>
+<p><strong>原本の位置</strong>：E04-0017（reports/equipment/04_JPOWER.md
+L34-34）；E04-0018（reports/equipment/04_JPOWER.md
+L38-38）；E04-0021（reports/equipment/04_JPOWER.md
+L41-41）；E04-0025（reports/equipment/04_JPOWER.md
+L45-45）；E04-0009（reports/equipment/04_JPOWER.md
+L16-16）；E04-0209（reports/equipment/04_JPOWER.md L411-411）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-004、C-JPOWER-EF-001、C-JPOWER-EF-002</p>
+<p><strong>誤答しやすい点</strong>：FY2023
+の改良工事費が最初から原本にあったと考える誤り（同一窓の再計算もこの補完に伴う）。</p>
+<h3 id="e04-q085">E04-Q085</h3>
+<p><strong>正解</strong>：①卸供給・VPP 参画・小売・DR・オンサイト PPA
+はメニューにあるが、地域冷暖房・熱供給事業や建築設備（空調）事業の記載は有報と公式事業ページの通読範囲で確認できない。②採用ページの部門区分は7部門（水力・風力、火力・地熱・バイオマス、原子力、送電・変電、土木・建築・地質、情報通信、事務）で、建築設備・空調を独立の部門・職務として示す記載や専攻・業務タグは確認できない。③室内環境（温度分布・換気量・室内空気質）の性能値はどの開示単位にも見当たらない。④本体名義の建物空調・換気を主題とする研究は索引上1992〜2020年の5件で、設計・施工・環境設備子会社の名義では0件。</p>
+<p><strong>考え方</strong>：4.4節（原本 E04-0055）、5.6節（原本
+E04-0056〜E04-0058）、5.2節による。</p>
+<p><strong>教材の節</strong>：4.4、5.6、5.2</p>
+<p><strong>原本の位置</strong>：E04-0055（reports/equipment/04_JPOWER.md
+L97-97）；E04-0056（reports/equipment/04_JPOWER.md
+L98-98）；E04-0057（reports/equipment/04_JPOWER.md
+L99-99）；E04-0058（reports/equipment/04_JPOWER.md L100-100）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-E-027、C-JPOWER-E-034、C-JPOWER-E-039、C-JPOWER-E-023、C-JPOWER-ER-002、C-JPOWER-ER-003</p>
+<p><strong>誤答しやすい点</strong>：いずれも通読範囲・索引観測の水準であることを落とし、不存在と書く誤り。</p>
+<h3 id="e04-q087">E04-Q087</h3>
+<p><strong>正解</strong>：熱源は電源そのもの、負荷は系統需要で自社建物ではない。熱は温排水（海域）と煙突排熱として地域環境へ出る。類比では、抵抗＝伝熱損失・集じん/脱硫の圧損、容量＝灰サイロ・揚水上池・設備簿価に対応づけられる。</p>
+<p><strong>考え方</strong>：6.5節（原本 E04-0077）と13.4節の対応表（原本
+E04-0166、初期考察 snapshot_v1 による）による。</p>
+<p><strong>教材の節</strong>：6.5、13.4</p>
+<p><strong>原本の位置</strong>：E04-0077（reports/equipment/04_JPOWER.md
+L133-133）；E04-0166（reports/equipment/04_JPOWER.md L328-328）</p>
+<p><strong>誤答しやすい点</strong>：負荷を自社の発電所建屋の空調負荷と考える誤り。</p>
+<p><strong>成立条件・注意</strong>：類比は変数の役割を整理するためだけに使う（13.7節）。</p>
+<h3 id="e04-q091">E04-Q091</h3>
+<p><strong>正解</strong>：三層回路は、本体が需要側の技術判断を担う3社にのみ当てはまる。電源開発は「層が欠ける」のではなく、技術判断の領域がプラント・土木に限られると読める。ただし電源開発の「領域
+D＝プラント・土木」は採用ページの部門区分と索引件数からの推定で、組織資料による分類は未凍結である。</p>
+<p><strong>考え方</strong>：12.2節(2)（原本 E04-0179）と14.2節、9.3節の
+H-PWR-E-12（原本 E04-0134）による。</p>
+<p><strong>教材の節</strong>：12.2、14.2</p>
+<p><strong>原本の位置</strong>：E04-0179（reports/equipment/04_JPOWER.md
+L348-348）；E04-0134（reports/equipment/04_JPOWER.md L239-239）</p>
+<p><strong>証拠・仮説の ID</strong>：H-PWR-E-12、H-VAL-E-001</p>
+<p><strong>誤答しやすい点</strong>：領域 D
+の分類を組織資料で確定したものと考える誤り。</p>
+<h3 id="e04-q092">E04-Q092</h3>
+<p><strong>正解</strong>：結論2：「空気清浄度」は排煙の粒子・NOx・SOx
+除去として実装されている。FY2025 の石炭当たり排出には段差があり、W1
+の「安定」仮説は反証された。段差は松島停止と同期するが、代替説明は排除できておらず因果は未確定。結論3：排出・WLC
+の開示値は活動量と算定境界に強く支配され、物理的な設備性能や資材選択の差は写りにくい。知識所在：駆動差を「需要側領域での本体の技術判断」へ改訂した
+H-JPOWER-ER-001 を W6V が mixed と判定し、事前分類を要件とする統合版
+H-VAL-E-001 に統合した（未検証）。</p>
+<p><strong>考え方</strong>：7.6節（原本 E04-0190, E04-0191,
+E04-0194）による。</p>
+<p><strong>教材の節</strong>：7.6</p>
+<p><strong>原本の位置</strong>：E04-0190（reports/equipment/04_JPOWER.md
+L382-382）；E04-0191（reports/equipment/04_JPOWER.md
+L383-383）；E04-0194（reports/equipment/04_JPOWER.md L388-388）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-JPOWER-ER-007、C-JPOWER-EF-004、C-PWR-E-014、C-JPOWER-E-019、C-PWR-E-013、C-JPOWER-ER-008、H-JPOWER-E-01、H-JPOWER-ER-001、H-VAL-E-001</p>
+<p><strong>誤答しやすい点</strong>：結論2の「反証」と「因果未確定」を混ぜ、段差の原因まで確定したと書く誤り。</p>
+</body>
+</html>

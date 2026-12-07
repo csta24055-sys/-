@@ -1,0 +1,13 @@
+{
+ "label": "cross-write:E",
+ "run": "agent（Opus・medium）",
+ "result": {
+  "report_id": "E-X",
+  "files": [
+   "learning/07_questions/E-X.json",
+   "learning/08_answers/E-X.json"
+  ],
+  "validator_ok": true,
+  "notes": "53問（暗記8・構造理解45、初級5・中級18・上級30）。仮説は ID・状態・判定を添え法則として問わない。仮定値は Q018・Q030 の2問で問題文と assumed_values_note に明記。計算問題 Q017・Q018 は check 付きで検算一致。一般層の内容は使わず、E25 12.5 節の記述範囲のみ Q016 で扱う。textbook_sections は E25 と各社の15節。"
+ }
+}

@@ -1,0 +1,1197 @@
+[
+ {
+  "id": "E-X-Q001",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "E25 の7クラスタの区分で、三菱地所設計はどのクラスタに入るか。一つ選べ。",
+  "choices": [
+   "ア 総合建設（GCN）",
+   "イ 不動産・設計（RED）",
+   "ウ 空調設備工事（HVC）",
+   "エ 専門商社（TRS）"
+  ],
+  "textbook_sections": [
+   "E25:2.1"
+  ],
+  "unit_ids": [
+   "E25-0002"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q002",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "再符号化後（RUN-ALL-EF-02）の24社の「本体→グループ」の組合せで、最も多い組合せと2番目に多い組合せを、社数とともに答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:4.4"
+  ],
+  "unit_ids": [
+   "E25-0126"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q003",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "「本体が設計または施工を担う11社は11社とも本体で直接接続し、担わない13社では0社」という観測を、原本は独立の検定ではなく「符号化の整合の確認」にとどめる。その理由を二つ述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:7.1",
+   "E25:11.5",
+   "E25:16.3"
+  ],
+  "unit_ids": [
+   "E25-0267",
+   "E25-0132"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-07"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q004",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "11.5 の規則比較の表で、「伊藤忠の Q（本体候補）を本体の実施とみなす」再符号化の行について、役割規則・クラスタ規則・業種規則の例外の社数を読み取れ。また、クラスタ規則の例外が他の二つより多くなりやすい理由を、原本の読み方に沿って述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:11.5",
+   "E25:15.1"
+  ],
+  "unit_ids": [
+   "E25-0131",
+   "E25-0132"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q005",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "役割×会社の表（再符号化後）で、電力・総合商社の各社と、総合建設・空調設備工事の各社とでは、設計・施工の列の符号と本体→グループの組合せがどう違うか。共通構造として比べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:4.3",
+   "E25:15.2"
+  ],
+  "unit_ids": [
+   "E25-0126",
+   "E25-0068",
+   "E25-0069",
+   "E25-0159"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q006",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "双日の有報9文書には、空調・熱供給・建築設備士などの語が一度も現れない。それでも原本が双日を「技術と無関係」とせず、本体→グループを分けて書くのはなぜか。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:6.5",
+   "E25:4.5"
+  ],
+  "unit_ids": [
+   "E25-0136",
+   "E25-0134"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q007",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "双日と高砂熱学は、どちらも空調・運用保守の会社を取得・連結化した。原本は、この「同じ出来事」を両社で異なる意味に読む。それぞれの意味と、高砂の読みに付く限定を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:15.5",
+   "E25:6.3"
+  ],
+  "unit_ids": [
+   "E25-0163",
+   "E25-0161"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q008",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "三菱地所本体と電源開発本体は、いずれも「本体名義の空調文献」の読み方で原本 M1′（H-ALL-E-01）の考え方を示す例になる。両社の違いを述べ、原本がどのような基準で知識の所在を読むかを答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:15.5",
+   "E25:9.2"
+  ],
+  "unit_ids": [
+   "E25-0140",
+   "E25-0034"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-01",
+   "H-XE-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q009",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "技術語の分布について原本は「業種ではなく（ ① ）に沿う」と考察する。熱供給・蓄熱は（ ② ）、ZEB・LCA は（ ③ ）、保守・産業空調は（ ④ ）、再エネ・データセンターは（ ⑤ ）に偏る。①〜⑤を埋めよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:6.2"
+  ],
+  "unit_ids": [
+   "E25-0100"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q010",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "技術×会社の表で、電源開発の「保守」は8件あり、高砂熱学（10件）に近い。この数字から「電源開発は建物設備の保守で高砂に近い」と言えるか。原本の記述に基づいて答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:6.2",
+   "E25:5.5"
+  ],
+  "unit_ids": [
+   "E25-0100",
+   "E25-0079",
+   "E25-0095"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q011",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "会社×変数表（W7 のスナップショット）で、読める一次資料の比（一次比）のクラスタ平均が最も高いクラスタと最も低いクラスタを、値とともに答えよ。また索引比が高い二つのクラスタを答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:5.4"
+  ],
+  "unit_ids": [
+   "E25-0067"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q012",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "会社固有仮説の判定で、総合建設は未決が多い（W7 で支持3・混合17・反証13・未決20）。原本はこの未決の多さをどう解釈し、何を意味しないと注意しているか。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:5.4"
+  ],
+  "unit_ids": [
+   "E25-0067"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q013",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "総合建設と専門工事会社の連結経常利益率の変化を、FY2019→2023 と FY2022→2025 で比べると、方向の関係はどう違うか。そこから原本が導く「構造判定の原則」を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:5.1",
+   "E25:5.3",
+   "E25:6.1",
+   "E25:7.4"
+  ],
+  "unit_ids": [
+   "E25-0174",
+   "E25-0036",
+   "E25-0041",
+   "E25-0270"
+  ],
+  "hypothesis_ids": [
+   "H-XE-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q014",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "W7 版は FY2019→2023 の元請と専門工事会社の分岐を「元請による投入物価上昇の吸収」で説明し、検証を「支持」とした。清水建設と大成建設の観測は、この説明にどのような問題を投げかけたか。またその結果、原本は何を登録したか（仮説の状態を添えて）。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:8.4",
+   "E25:9.3",
+   "E15:15.4"
+  ],
+  "unit_ids": [
+   "E25-0174",
+   "E25-0194",
+   "E15-0139"
+  ],
+  "hypothesis_ids": [
+   "H-XE-02",
+   "H-ALL-E-02",
+   "H-ALL-EF-08"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q015",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "今後、投入物価が再び2年続けて上がる局面が来たとする。H-ALL-E-02 と競合仮説 H-ALL-EF-08 は、元請（総合建設）の利益率低下について、それぞれ何を予測するか。また二つを区別するために原本が求める判定の手続きを述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:14.5",
+   "E25:9.3"
+  ],
+  "unit_ids": [
+   "E25-0264",
+   "E25-0184",
+   "E25-0194"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-02",
+   "H-ALL-EF-08"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q016",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-XE-02 には「利益率の先行指標は電気では受注伸び、空調では繰越」という業種による割当てが含まれていた。エクシオの観測（反例 K-EXEO-ER-002）はこれをどう崩し、後継版 H-ALL-E-02 は先行指標を何で決める形に改めたか。さらに一般層の照合から出た適用範囲の限定も述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E23:15.3",
+   "E24:15.1",
+   "E25:11.1",
+   "E25:12.5"
+  ],
+  "unit_ids": [
+   "E23-0144",
+   "E23-0176",
+   "E25-0174",
+   "E25-0234",
+   "E25-0206"
+  ],
+  "hypothesis_ids": [
+   "H-XE-02",
+   "H-ALL-E-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q017",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本の支持比率は、支持=1、混合=0.5、反証=0 として平均し、未決は除く。取り直し後、H-XE-01 の検証のうち当該社以外による3件（V-ALL-E-006、V-KRV-E-001、V-KRV-E-006）はすべて混合である。この3件だけで支持比率を計算し、方向の判定閾値0.50との関係を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:2.5",
+   "E25:11.4",
+   "E25:11.7"
+  ],
+  "unit_ids": [
+   "E25-0256",
+   "E25-0179",
+   "E25-0240"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q018",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材用の仮定値として、ある横断仮説の検証が支持2件・混合1件・反証1件・未決2件だったとする。原本の支持比率の定義で値を計算し、方向の判定閾値と比べよ。また、この値が「独立に検証された」ことを意味するかを判断するために、原本ならさらに何を確かめるか一つ挙げよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:2.5",
+   "E25:10.2"
+  ],
+  "unit_ids": [
+   "E25-0256",
+   "E25-0026"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q019",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "W7 版は「6方式で反転なし」と書いたが、W7FIX 以降の原本はこれを訂正した。訂正の中身を二点述べ、検証者の独立性を変える方式（S6）がなぜ必要かを説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:8.1",
+   "E25:10.2",
+   "E25:11.6",
+   "E25:12.8"
+  ],
+  "unit_ids": [
+   "E25-0138",
+   "E25-0256",
+   "E25-0240"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-03",
+   "H-XE-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q020",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "11.6 の感度表で、5本の層横断仮説のうち、方向が「不安定」と判定されたものはどれか。その根拠となる数値（独立原典のみ、取り直し後、S6）を挙げて説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:11.6",
+   "E25:11.7"
+  ],
+  "unit_ids": [
+   "E25-0251",
+   "E25-0239",
+   "E25-0240"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03",
+   "H-ALL-EF-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q021",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "大林組の連結 Scope1+2 は2021→22年度に−83.7千t（−22.6%）減った（反例 K-OBAYASHI-ER-001 の対象）。原本の分解結果を述べ、この年度について「活動量比例の支配」がどう評価されたかを答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:11.2"
+  ],
+  "unit_ids": [
+   "E25-0175"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q022",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "総合建設3社の±5%超の変化9件のうち8件で、Scope1 は現場燃料と同じ向きに動いた。原本がこれを活動量の証拠と認めない理由を説明し、この見分け方が仮説の作り方について何を教えるかを述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:11.2",
+   "E25:16.1",
+   "E25:9.4"
+  ],
+  "unit_ids": [
+   "E25-0175",
+   "E25-0185"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-03",
+   "H-ALL-EF-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q023",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-XE-03 への反例 K-TAKENAKA-ER-001（竹中）と K-KAJIMA-ER-001（鹿島）は、独立再検証で真の反例とされた。しかし原本は「原因を活動量とする一般化」をとらない。二つの反例の中身の違いに注目して理由を説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:11.2",
+   "E25:7.3"
+  ],
+  "unit_ids": [
+   "E25-0175",
+   "E25-0269"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q024",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "現行の H-ALL-EF-03（v3、登録済み・現行、検証は V-KRV2-E-004 の inconclusive 1件）を予測の窓（2026〜2028年度）で検定する前に、何を固定しておく必要があるか。在標本の結果がなぜ支持にならないかもあわせて述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:9.4",
+   "E25:7.2"
+  ],
+  "unit_ids": [
+   "E25-0191",
+   "E25-0268",
+   "E25-0283"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q025",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "個社の章で使われる層横断仮説 H-XE-01〜H-XE-05 は、統合の時点で旧版である。それぞれの現在の（最新の）後継版の ID を答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:9.1",
+   "E25:12.6"
+  ],
+  "unit_ids": [
+   "E25-0283",
+   "E25-0207"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-02",
+   "H-XE-03",
+   "H-XE-04",
+   "H-XE-05",
+   "H-ALL-E-01",
+   "H-ALL-E-02",
+   "H-ALL-EF-03",
+   "H-ALL-EF-04",
+   "H-ALL-EF-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q026",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "原本が登録・改訂した統合仮説のうち、検証記録を持つものは二つだけである。どの仮説で、判定と検証記録は何か。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:9.1",
+   "E25:9.7"
+  ],
+  "unit_ids": [
+   "E25-0283",
+   "E25-0188",
+   "E25-0191"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-03",
+   "H-ALL-E-06"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q027",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "トーエネックの空調管工事の中部電力グループ向け比率12.5%（2025年度、反例 K-CHUBU-ER-001）は、H-XE-04 にどのような改訂をもたらしたか。また、この12.5%がなぜ「下限値」なのかを説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:9.5",
+   "E25:5.3",
+   "E03:15.2"
+  ],
+  "unit_ids": [
+   "E25-0236",
+   "E25-0038",
+   "E25-0180",
+   "E03-0087"
+  ],
+  "hypothesis_ids": [
+   "H-XE-04",
+   "H-ALL-E-04",
+   "H-ALL-EF-04"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q028",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "次の観測を読み、議決権比率（資本関係）と空調工種のアンカー比率の関係について原本が何と言っているかを答えよ。また、H-ALL-EF-04 の反証条件のうちこの関係に関わるものを述べよ。\n・九電工：議決権22.55%、空調管0.62%\n・ユアテック：議決権41.8%、空調管4.7%\n・関電工：東京電力HD の議決権所有割合47.2%（2025年3月末）・35.3%（2026年3月末）、空調工種約1%",
+  "choices": [],
+  "textbook_sections": [
+   "E25:11.4",
+   "E25:15.5",
+   "E25:9.5",
+   "E03:15.2"
+  ],
+  "unit_ids": [
+   "E25-0180",
+   "E25-0192",
+   "E03-0104",
+   "E03-0121"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-04"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q029",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材用の仮定値として、クラスタ外の電力系設備工事会社2社について、空調・建築設備のアンカー比率が次のように得られたとする。A社：狭義15%、事前定義どおり再構成した広義22%。B社：狭義21%、広義は再構成できない。現行 H-ALL-EF-04 の反証条件に照らすと、どう判定されるか。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:9.5",
+   "E25:11.4"
+  ],
+  "unit_ids": [
+   "E25-0192",
+   "E25-0180"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-04"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q030",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-ALL-EF-05（運用価値の帰属、v3、登録済み・現行、検証記録なし）の3類型について、次の主体がどの類型に入るかを答え、便益・収入の帰属の違いを述べよ。関西電力の Kenes、鹿島 ES、熱供給事業者が燃料・電力を自ら調達する DHC、三菱地所設計。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:9.6",
+   "E14:15.2"
+  ],
+  "unit_ids": [
+   "E25-0144",
+   "E25-0193",
+   "E14-0161"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q031",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "ある会社が次の契約を始めたとする。提供者が顧客の建物の熱源を設計・所有・運転し、電力・燃料は顧客が調達して支払う。提供者は毎月の基本料金に加えて、省エネ実績に連動する料金を受け取る。H-ALL-EF-05 の3類型でこの契約をどう位置づけ、仮説にとってどんな意味を持ちうるか。当てはめの手順に沿って答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:16.2",
+   "E25:9.6"
+  ],
+  "unit_ids": [
+   "E25-0193",
+   "E25-0144",
+   "E25-0187"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q032",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "東京電力グループの JFS（効果保証型 ESCO）と双日の McClure（保証型省エネ契約）は、H-ALL-EF-05 の「反例候補（未判定）」とされる。なぜ原本はどちらも判定しないのか。それぞれ、どうなれば反例候補として効いてくるかを述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:9.6",
+   "E25:16.2"
+  ],
+  "unit_ids": [
+   "E25-0144",
+   "E25-0193",
+   "E25-0268"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q033",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "三菱地所本体と三菱地所設計による建物側の性能指標（窓の熱貫流率実測、改修後 BEI）の公表（K-MEC-ER-003）は、H-XE-05 への反例として台帳に回付されたが、原本は反例に数えない。その理由と、それでもこの事例が改訂に与えた影響を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:8.1",
+   "E25:12.2",
+   "E25:11.4"
+  ],
+  "unit_ids": [
+   "E25-0138",
+   "E25-0181",
+   "E25-0237"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-E-05",
+   "H-ALL-EF-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q034",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "統合の担当が見つけた新規の反例 K-ALL-E-001（空調専業の繰越比との相関が FY2020 以降に限られる）について、台帳の状態の変遷と現在の判断を述べよ。この経緯から研究手続きについて何を学べるか。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:12.3",
+   "E25:14.3"
+  ],
+  "unit_ids": [
+   "E25-0195",
+   "E25-0261"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-007",
+   "H-TAKASAGO-ER-01",
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q035",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "大成の会社仮説 H-TAISEI-E-02 への反例 K-TAISEI-ER-001 は、総合建設クラスタの「顧客建物の運用実測は公表されない」という見方をどう修正したか。修正後に登録されたクラスタ版仮説の主張と、その検証の現状も述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:11.3",
+   "E25:9.7",
+   "E25:15.3"
+  ],
+  "unit_ids": [
+   "E25-0178",
+   "E25-0188",
+   "E25-0156"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-E-02",
+   "H-ALL-E-06"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q036",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "空調設備工事クラスタ（高砂・新菱・三機）の旧版仮説 H-HVC-E-03（3社とも2028年度前に建物 LCA を開示しない）は、どの企業の観測で反証され、他の2社ではどうだったか。後継の会社仮説の性格もあわせて述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:11.3",
+   "E22:15.2",
+   "E20:15.1"
+  ],
+  "unit_ids": [
+   "E25-0177",
+   "E22-0143",
+   "E20-0087"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-03",
+   "H-SHINRYO-ER-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q037",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "「カテゴリ11比率9割超」は、空調設備工事の同業に共通する構造的な定数と言えるか。三機工業の観測、棄却された H-HVC-E-06、その後継版の位置づけをもとに説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:12.4",
+   "E25:12.7",
+   "E22:15.2",
+   "E21:15.2"
+  ],
+  "unit_ids": [
+   "E25-0200",
+   "E25-0244",
+   "E22-0142",
+   "E21-0197"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-06",
+   "H-SHINRYO-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q038",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "専門商社クラスタの兼松と伊藤忠丸紅鉄鋼（MISI）は、排出構造（Scope2 比率、燃焼資産、Scope1+2/Scope3）がほぼ同じなのに、削減目標の型が分かれる。この比較が仮説にどう効いたかを述べよ。クラスタ外の企業との比較（K-XE-008）の結果と、H-TRS-E-009 の現在の読み替えも含めること。",
+  "choices": [],
+  "textbook_sections": [
+   "E07:15.1",
+   "E07:15.2",
+   "E11:15.1",
+   "E25:12.7"
+  ],
+  "unit_ids": [
+   "E07-0170",
+   "E07-0184",
+   "E07-0266",
+   "E11-0163",
+   "E25-0246"
+  ],
+  "hypothesis_ids": [
+   "H-TRS-E-009",
+   "H-VAL-E-005",
+   "H-KANEMATSU-ER-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q039",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "専門商社の仮説 H-TRS-E-008（商社の Scope1+2/Scope3 は小さい）は、総合商社の住友商事の観測で反例 K-XE-009 を受けた。住友商事の何が反例になり、後継版で適用範囲はどう決め直されたか。",
+  "choices": [],
+  "textbook_sections": [
+   "E09:15.3",
+   "E11:15.2",
+   "E09:15.2"
+  ],
+  "unit_ids": [
+   "E09-0142",
+   "E09-0145",
+   "E11-0161",
+   "E09-0165"
+  ],
+  "hypothesis_ids": [
+   "H-TRS-E-008",
+   "H-KANEMATSU-ER-002",
+   "H-MISI-ER-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q040",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "総合商社の DC（データセンター）事業で、運営子会社が性能を開示した事例（双日、住友商事）と、丸紅の開示はどう違うか。原本はこの差を何の差として読むか。豊田通商発の仮説への影響もあわせて述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E06:15.1",
+   "E09:15.3",
+   "E05:15.1"
+  ],
+  "unit_ids": [
+   "E06-0144",
+   "E06-0145",
+   "E06-0147",
+   "E09-0141"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-06",
+   "H-TRG-E-09"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q041",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "電源開発で立てた「建築設備の職務は不可視」という見方を東京電力へ転用した結果はどうだったか。また、北陸・中国・九州電力の本体の観測は、中部電力の本体名義の空調研究をどう位置づけるか。電力クラスタ内の共通構造と固有構造の観点から答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E04:15.1",
+   "E03:15.1"
+  ],
+  "unit_ids": [
+   "E04-0117",
+   "E04-0123",
+   "E03-0118"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q042",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "電気・通信工事クラスタの関電工とエクシオは、空調能力の持ち方と空調研究の有無が分かれる。違いを述べ、原本がこの分岐をどう仮説化したか（状態を添えて）、また統合の M1′ でエクシオがどう扱われるかを答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E23:15.3",
+   "E24:15.1",
+   "E25:15.4"
+  ],
+  "unit_ids": [
+   "E23-0110",
+   "E23-0136",
+   "E24-0098",
+   "E25-0147"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-006",
+   "H-EXEO-ER-001",
+   "H-ALL-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q043",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "森ビル本体の空調論文65件と、三菱地所本体の論文件数（2015〜2025年に3件）の対比は、デベロッパーの知識の所在についてどんな境界を示したか。この見方が法則ではない理由も述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E13:15.1",
+   "E12:15.3"
+  ],
+  "unit_ids": [
+   "E13-0122",
+   "E13-0097",
+   "E12-0160",
+   "E13-0139"
+  ],
+  "hypothesis_ids": [
+   "H-TOBU_REAL_ESTATE-ER-01",
+   "H-ALL-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q044",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "鹿島 ES（ゼネコンが熱源設備を所有し15年定額で運転する所有型サービス）は、総合建設クラスタの比較でどのような役割を果たしたか。清水建設・大林組との対比と、統合の H-ALL-EF-05 での位置づけを答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E15:15.1",
+   "E18:15.1",
+   "E25:15.3",
+   "E25:9.6"
+  ],
+  "unit_ids": [
+   "E15-0135",
+   "E15-0147",
+   "E18-0107",
+   "E25-0156",
+   "E25-0144"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-02",
+   "H-ALL-EF-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q045",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "資本保有型の本体（たとえば総合商社）が空調・設備会社を取得したとする。H-ALL-E-07（登録済み・現行、検証記録なし）に従う限り、本体の接続区分はどうなるはずか。どんな場合に区分が変わるか。また、この仮説の検定力が弱いとされる理由を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:14.5",
+   "E25:9.7"
+  ],
+  "unit_ids": [
+   "E25-0266",
+   "E25-0189",
+   "E25-0145"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-07"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q046",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本の統合モデルは、本体の役割を構造変数として四つの回路を置く。四つの回路と、それぞれで何が決まるとされるかを述べよ。そのうえで、このモデルの現状（検証の段階）と、「回路」という比喩が破綻する点を説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:13.5",
+   "E25:13.7",
+   "E25:13.10"
+  ],
+  "unit_ids": [
+   "E25-0248"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-01",
+   "H-ALL-E-02",
+   "H-ALL-EF-03",
+   "H-ALL-EF-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q047",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "会社固有仮説（対象3社以下）への反証判定をクラスタ×主題に粗く符号化すると、どの組合せの反証が多かったか。そのうち役割の変数で説明に関われるものと、説明できないものを分け、これが「5本のモデルを一つの説明変数で統合する」主張に何を意味するかを述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:12.4",
+   "E25:8.2"
+  ],
+  "unit_ids": [
+   "E25-0205"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q048",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "H-ALL-E-01（M1′）を RUN-ALL-EF-02 の役割符号で標本内に当てはめると、設計・施工・運転（または所有者計測）に限る符号では5社が合わない。その5社を、予測とのずれの向き（多すぎる・少なすぎる）と件数を添えて答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:9.2",
+   "E25:13.8"
+  ],
+  "unit_ids": [
+   "E25-0140",
+   "E25-0148"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q049",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "空調設備工事の3社（高砂・三機・新菱）は FY2022→FY2025 に粗利率（売上総利益率）がそろって上がった。各社の上昇幅を答え、この「同期」から言えることと言えないことを述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E22:15.1",
+   "E21:15.1",
+   "E20:15.2",
+   "E22:15.3"
+  ],
+  "unit_ids": [
+   "E22-0123",
+   "E21-0097",
+   "E20-0113",
+   "E20-0042"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q050",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本の統合モデル（13.5）で、本体の役割から決まるとされる「四つの回路」に含まれないものを一つ選べ。",
+  "choices": [
+   "ア 知識の回路",
+   "イ 採算の回路",
+   "ウ アンカー顧客の回路",
+   "エ 運用価値の回路"
+  ],
+  "textbook_sections": [
+   "E25:13.5"
+  ],
+  "unit_ids": [
+   "E25-0248"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q051",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "住友商事は FY2025 にデータセンター利用者が管理権原を持つ機器の電力をグループの集計から外し、カテゴリ13へ移した。この境界変更を、統合の M3′（炭素の回路）で「建物設備の運用排出の境界外化」の実例として扱えるか。理由を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:15.4",
+   "E25:5.3",
+   "E09:15.2"
+  ],
+  "unit_ids": [
+   "E25-0152",
+   "E25-0039",
+   "E09-0165"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q052",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "FY2025 の自社排出の大きな変化として、電源開発の Scope2 が14万tから107万tになったことと、東武グループの FY2024→2025 の−7.7%がある。それぞれ何による変化か。この二例を踏まえ、最新年度の単年比較についての原本の注意を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:15.5",
+   "E25:6.1",
+   "E25:5.3"
+  ],
+  "unit_ids": [
+   "E25-0039",
+   "E25-0041"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E-X-Q053",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "総合商社クラスタの自社排出の主項は「資産・境界イベント」とされていたが、後継版確認で条件づけて読むことになった。Scope2 比率 s2 で各社をどう分け、どの社で調達属性項が単独で±5%超の段差を生みうるとされるか。仮説の検証状態も添えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "E25:4.2",
+   "E25:12.7",
+   "E10:15.1"
+  ],
+  "unit_ids": [
+   "E25-0245",
+   "E10-0098"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10",
+   "H-VAL-E-004"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ }
+]
