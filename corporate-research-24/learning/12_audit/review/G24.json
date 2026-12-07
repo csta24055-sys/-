@@ -1,0 +1,124 @@
+{
+ "report_id": "G24",
+ "flagged": [
+  {
+   "id": "G24-Q018",
+   "verdict": "fixed",
+   "defect": "教材の未確認条件のうち「FY2024取得3社の通年寄与の分離」と「案件要因との比率」はほぼ同じ内容で、2点の選び方が複数ありうる。解き手の答えは公式解答と一致。",
+   "action": "解答conditionsに、①を比率の未確認として書いても同じ条件として可、と採点の幅を明記。"
+  },
+  {
+   "id": "G24-Q019",
+   "verdict": "fixed",
+   "defect": "3社の個別比率の和は28.5%だが、原本G24-0057は合計を28.4%と記す（原本の記載の揺れ）。",
+   "action": "教材5.6に、和は28.5%だが原本は28.4%と記し差の説明は無い旨を注記（原本の値は維持）。解答conditionsに答えは原本の記載値とする旨を追記。"
+  },
+  {
+   "id": "G24-Q021",
+   "verdict": "fixed",
+   "defect": "表の3区分の利益増加の和は8,303百万円で、原本G24-0065・問題の8,304百万円と1百万円ずれる。",
+   "action": "教材5.7に1百万円のずれを注記（原本の値は維持）。解答conditionsにも追記。答えへの影響は小数第2位で無い。"
+  },
+  {
+   "id": "G24-Q042",
+   "verdict": "fixed",
+   "defect": "関電工の+0.9歳の期間が教材・原本（G24-0131）に示されず、EXEOの12年間と同じ期間の比較か分からない。",
+   "action": "教材6.5に、期間が原本に示されず同期間か確かめられない旨を注記。解答conditionsにも追記。"
+  },
+  {
+   "id": "G24-Q043",
+   "verdict": "fixed",
+   "defect": "③は表の語（買収以外の要因）でも、7.1・12.2に沿った具体的な記述でも書けるが、採点の幅が示されていなかった。",
+   "action": "解答conditionsに③の許容表現を明記。"
+  },
+  {
+   "id": "G24-Q057",
+   "verdict": "fixed",
+   "defect": "H-EXEO-GR-02の現状を詳しく書いた9.2が問題のtextbook_sectionsに無かった（解答は可能）。",
+   "action": "問題・解答のtextbook_sectionsに9.2を追加。"
+  },
+  {
+   "id": "G24-Q065",
+   "verdict": "fixed",
+   "defect": "H-EXEO-GR-02の予測1・予測2の文言と、Nが減らないことが予測1を崩す理由が教材に無い。原本（G24-0160・0162・0187）も本文で示していない。公式解答は原本の反証の観察点に沿っており、解き手の答えとも整合する。",
+   "action": "教材9.2に、原本本文が予測の文言とその理由を示していない旨を注記（原本に無い説明は足さない）。解答conditionsに観察点（G24-0187）の記載に従って答える旨を追記。"
+  }
+ ],
+ "compare_samples": [
+  {
+   "id": "G24-Q049",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "FY2025で予測1不成立（K-EXEO-GR-002）、分母の増加、NとPの成長率差への置き換え（H-EXEO-GR-02 v3）、予測2は支持、で一致。"
+  },
+  {
+   "id": "G24-Q074",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "同じ材料で確かめても検証にならないという理由が一致。"
+  }
+ ],
+ "solve_samples": [],
+ "audit_candidates": [],
+ "fixes": [
+  {
+   "file": "learning/03_general/G24_EXEO.md",
+   "change": "5.6 3社合計28.4%と個別値の和28.5%の差の注記",
+   "reason": "G24-Q019",
+   "unit_ids": [
+    "G24-0057"
+   ]
+  },
+  {
+   "file": "learning/03_general/G24_EXEO.md",
+   "change": "5.7 利益増加合計8,304百万円と表の和8,303百万円の差の注記",
+   "reason": "G24-Q021",
+   "unit_ids": [
+    "G24-0065",
+    "G24-0062",
+    "G24-0063",
+    "G24-0064"
+   ]
+  },
+  {
+   "file": "learning/03_general/G24_EXEO.md",
+   "change": "6.5 関電工+0.9歳の期間が原本に無い旨の注記",
+   "reason": "G24-Q042",
+   "unit_ids": [
+    "G24-0131"
+   ]
+  },
+  {
+   "file": "learning/03_general/G24_EXEO.md",
+   "change": "9.2 予測1・2の文言と崩れる理由が原本本文に無い旨の注記",
+   "reason": "G24-Q065",
+   "unit_ids": [
+    "G24-0160",
+    "G24-0162",
+    "G24-0187"
+   ]
+  },
+  {
+   "file": "learning/07_questions/G24.json",
+   "change": "Q057のtextbook_sectionsに9.2を追加",
+   "reason": "G24-Q057",
+   "unit_ids": [
+    "G24-0166"
+   ]
+  },
+  {
+   "file": "learning/08_answers/G24.json",
+   "change": "Q057のtextbook_sections、Q018・Q019・Q021・Q042・Q043・Q065のconditionsに注記",
+   "reason": "上記各問",
+   "unit_ids": [
+    "G24-0056",
+    "G24-0057",
+    "G24-0065",
+    "G24-0131",
+    "G24-0139",
+    "G24-0187"
+   ]
+  }
+ ],
+ "validator_ok": true
+}
