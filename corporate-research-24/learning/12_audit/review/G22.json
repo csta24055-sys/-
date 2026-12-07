@@ -1,0 +1,70 @@
+{
+ "report_id": "G22",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G22-Q053",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "15.1の4点（単位・事業構成、受注残カバー0.7〜0.85年、弾性約0.56、人材形成の型は新菱と同じ）が一致。"
+  },
+  {
+   "id": "G22-Q029",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "29.5%と0.396で一致。"
+  },
+  {
+   "id": "G22-Q059",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "2.1の価値連鎖と約49%の観測で一致。"
+  },
+  {
+   "id": "G22-Q011",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "96.34%と0.8%、知見1との整合で一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 386,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G22-0084と同文。続く文で「構造とみられる」「設備層の研究に委ねる」と限定も保っている。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 682,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "fixed",
+   "detail": "R3寄り：H-HVC-G-009・H-XG-03はいずれも旧版（後継H-ALL-G-03・H-ALL-G-02）だが、未検証の一覧で版・状態を添えずに現行の判定対象のように書いていた。版・旧版・後継と、後継版の予測で読み替える旨（12.5、G22-0124・0126）を添えた。",
+   "before": "- H-HVC-G-009とH-XG-03の三機への確定判定：FY2027有報で判定する〔G22-0116〕。",
+   "after": "- H-HVC-G-009（v1・旧版、後継H-ALL-G-03）とH-XG-03（v1・旧版、後継H-ALL-G-02）の三機への確定判定：FY2027有報で判定する〔G22-0116〕。後継版のもとでは、この判定は後継版の予測で行うと読み替える〔G22-0124, G22-0126〕（12.5 節）。"
+  }
+ ],
+ "fixes": [
+  {
+   "file": "learning/03_general/G22_SANKI.md",
+   "change": "11.8 旧版2仮説に版・状態・後継と読み替えを添えた",
+   "reason": "仮説の状態の明示（R1/R3）",
+   "unit_ids": [
+    "G22-0116",
+    "G22-0124",
+    "G22-0126"
+   ]
+  }
+ ],
+ "validator_ok": true
+}
