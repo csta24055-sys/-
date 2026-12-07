@@ -1,0 +1,1971 @@
+{
+ "definitions": "、互いに別の指標として示す（読了記録では網羅を保証しない）。\n  網羅率     単位が教材の節に割り当てられ（重要度表）、かつ教材本文の〔単位ID〕で実際に引かれている割合\n  対応率     S・A の単位のうち、教材の節 → 問題 → 解答 の経路がある割合\n  問題確認率 問題のうち、最後の独立解答で「教材だけで解けた」かつ「公式解答と一致」と判定された割合",
+ "all": {
+  "units": 10283,
+  "by_importance": {
+   "S": {
+    "units": 1176,
+    "covered": 1176,
+    "coverage_rate": 1.0
+   },
+   "A": {
+    "units": 2418,
+    "covered": 2418,
+    "coverage_rate": 1.0
+   },
+   "B": {
+    "units": 1183,
+    "covered": 1182,
+    "coverage_rate": 0.9992
+   },
+   "C": {
+    "units": 342,
+    "covered": 140,
+    "coverage_rate": 0.4094
+   },
+   "未判定": {
+    "units": 5164,
+    "covered": 1106,
+    "coverage_rate": 0.2142
+   }
+  },
+  "coverage_rate_all": 0.5856,
+  "coverage_rate_SA": 1.0,
+  "correspondence_rate_SA": 0.0829,
+  "questions": 147,
+  "questions_judged": 147,
+  "questions_verified": 147,
+  "question_confirmation_rate": 1.0
+ },
+ "general": {
+  "units": 5055,
+  "by_importance": {
+   "S": {
+    "units": 370,
+    "covered": 370,
+    "coverage_rate": 1.0
+   },
+   "A": {
+    "units": 720,
+    "covered": 720,
+    "coverage_rate": 1.0
+   },
+   "B": {
+    "units": 403,
+    "covered": 403,
+    "coverage_rate": 1.0
+   },
+   "C": {
+    "units": 162,
+    "covered": 41,
+    "coverage_rate": 0.2531
+   },
+   "未判定": {
+    "units": 3400,
+    "covered": 641,
+    "coverage_rate": 0.1885
+   }
+  },
+  "coverage_rate_all": 0.4303,
+  "coverage_rate_SA": 1.0,
+  "correspondence_rate_SA": 0.1257,
+  "questions": 73,
+  "questions_judged": 73,
+  "questions_verified": 73,
+  "question_confirmation_rate": 1.0
+ },
+ "equipment": {
+  "units": 5228,
+  "by_importance": {
+   "S": {
+    "units": 806,
+    "covered": 806,
+    "coverage_rate": 1.0
+   },
+   "A": {
+    "units": 1698,
+    "covered": 1698,
+    "coverage_rate": 1.0
+   },
+   "B": {
+    "units": 780,
+    "covered": 779,
+    "coverage_rate": 0.9987
+   },
+   "C": {
+    "units": 180,
+    "covered": 99,
+    "coverage_rate": 0.55
+   },
+   "未判定": {
+    "units": 1764,
+    "covered": 465,
+    "coverage_rate": 0.2636
+   }
+  },
+  "coverage_rate_all": 0.7358,
+  "coverage_rate_SA": 1.0,
+  "correspondence_rate_SA": 0.0643,
+  "questions": 74,
+  "questions_judged": 74,
+  "questions_verified": 74,
+  "question_confirmation_rate": 1.0
+ },
+ "by_report": {
+  "E01": {
+   "units": 141,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 139,
+     "covered": 115,
+     "coverage_rate": 0.8273
+    }
+   },
+   "coverage_rate_all": 0.8156,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E02": {
+   "units": 215,
+   "by_importance": {
+    "S": {
+     "units": 53,
+     "covered": 53,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 105,
+     "covered": 105,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 48,
+     "covered": 48,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 9,
+     "covered": 2,
+     "coverage_rate": 0.2222
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9674,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E03": {
+   "units": 153,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 151,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E04": {
+   "units": 217,
+   "by_importance": {
+    "S": {
+     "units": 48,
+     "covered": 48,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 110,
+     "covered": 110,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 42,
+     "covered": 42,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 17,
+     "covered": 9,
+     "coverage_rate": 0.5294
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9631,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E05": {
+   "units": 177,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 175,
+     "covered": 174,
+     "coverage_rate": 0.9943
+    }
+   },
+   "coverage_rate_all": 0.9831,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E06": {
+   "units": 279,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 277,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E07": {
+   "units": 266,
+   "by_importance": {
+    "S": {
+     "units": 62,
+     "covered": 62,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 134,
+     "covered": 134,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 53,
+     "covered": 53,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 17,
+     "covered": 5,
+     "coverage_rate": 0.2941
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9549,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E08": {
+   "units": 201,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 199,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E09": {
+   "units": 194,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 192,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E10": {
+   "units": 174,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 172,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E11": {
+   "units": 235,
+   "by_importance": {
+    "S": {
+     "units": 58,
+     "covered": 58,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 127,
+     "covered": 127,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 36,
+     "covered": 36,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 14,
+     "covered": 11,
+     "coverage_rate": 0.7857
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9872,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E12": {
+   "units": 230,
+   "by_importance": {
+    "S": {
+     "units": 93,
+     "covered": 93,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 86,
+     "covered": 86,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 39,
+     "covered": 39,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 12,
+     "covered": 10,
+     "coverage_rate": 0.8333
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9913,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E13": {
+   "units": 180,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 1,
+     "coverage_rate": 0.5
+    },
+    "未判定": {
+     "units": 178,
+     "covered": 176,
+     "coverage_rate": 0.9888
+    }
+   },
+   "coverage_rate_all": 0.9833,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E14": {
+   "units": 199,
+   "by_importance": {
+    "S": {
+     "units": 42,
+     "covered": 42,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 83,
+     "covered": 83,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 70,
+     "covered": 70,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 4,
+     "covered": 2,
+     "coverage_rate": 0.5
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9899,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E15": {
+   "units": 212,
+   "by_importance": {
+    "S": {
+     "units": 41,
+     "covered": 41,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 110,
+     "covered": 110,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 48,
+     "covered": 48,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 13,
+     "covered": 7,
+     "coverage_rate": 0.5385
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9717,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E16": {
+   "units": 196,
+   "by_importance": {
+    "S": {
+     "units": 36,
+     "covered": 36,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 104,
+     "covered": 104,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 51,
+     "covered": 51,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 5,
+     "covered": 4,
+     "coverage_rate": 0.8
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9949,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E17": {
+   "units": 238,
+   "by_importance": {
+    "S": {
+     "units": 60,
+     "covered": 60,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 104,
+     "covered": 104,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 60,
+     "covered": 60,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 14,
+     "covered": 11,
+     "coverage_rate": 0.7857
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9874,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E18": {
+   "units": 217,
+   "by_importance": {
+    "S": {
+     "units": 36,
+     "covered": 36,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 104,
+     "covered": 104,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 73,
+     "covered": 73,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 4,
+     "covered": 1,
+     "coverage_rate": 0.25
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9862,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E19": {
+   "units": 205,
+   "by_importance": {
+    "S": {
+     "units": 54,
+     "covered": 54,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 95,
+     "covered": 95,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 35,
+     "covered": 34,
+     "coverage_rate": 0.9714
+    },
+    "C": {
+     "units": 21,
+     "covered": 12,
+     "coverage_rate": 0.5714
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9512,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E20": {
+   "units": 219,
+   "by_importance": {
+    "S": {
+     "units": 44,
+     "covered": 44,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 117,
+     "covered": 117,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 47,
+     "covered": 47,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 11,
+     "covered": 9,
+     "coverage_rate": 0.8182
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9909,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 1.0,
+   "questions": 74,
+   "questions_judged": 74,
+   "questions_verified": 74,
+   "question_confirmation_rate": 1.0
+  },
+  "E21": {
+   "units": 220,
+   "by_importance": {
+    "S": {
+     "units": 43,
+     "covered": 43,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 106,
+     "covered": 106,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 65,
+     "covered": 65,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 6,
+     "covered": 6,
+     "coverage_rate": 1.0
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 1.0,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E22": {
+   "units": 220,
+   "by_importance": {
+    "S": {
+     "units": 55,
+     "covered": 55,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 113,
+     "covered": 113,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 46,
+     "covered": 46,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 6,
+     "covered": 5,
+     "coverage_rate": 0.8333
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9955,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E23": {
+   "units": 207,
+   "by_importance": {
+    "S": {
+     "units": 49,
+     "covered": 49,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 107,
+     "covered": 107,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 47,
+     "covered": 47,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 4,
+     "covered": 2,
+     "coverage_rate": 0.5
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9903,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E24": {
+   "units": 150,
+   "by_importance": {
+    "S": {
+     "units": 32,
+     "covered": 32,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 93,
+     "covered": 93,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 20,
+     "covered": 20,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 5,
+     "covered": 2,
+     "coverage_rate": 0.4
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.98,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "E25": {
+   "units": 283,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 281,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G01": {
+   "units": 148,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 146,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G02": {
+   "units": 269,
+   "by_importance": {
+    "S": {
+     "units": 61,
+     "covered": 61,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 144,
+     "covered": 144,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 47,
+     "covered": 47,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 17,
+     "covered": 15,
+     "coverage_rate": 0.8824
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9926,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G03": {
+   "units": 243,
+   "by_importance": {
+    "S": {
+     "units": 55,
+     "covered": 55,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 112,
+     "covered": 112,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 64,
+     "covered": 64,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 12,
+     "covered": 2,
+     "coverage_rate": 0.1667
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9588,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G04": {
+   "units": 162,
+   "by_importance": {
+    "S": {
+     "units": 48,
+     "covered": 48,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 59,
+     "covered": 59,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 45,
+     "covered": 45,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 10,
+     "covered": 8,
+     "coverage_rate": 0.8
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9877,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G05": {
+   "units": 222,
+   "by_importance": {
+    "S": {
+     "units": 47,
+     "covered": 47,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 99,
+     "covered": 99,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 68,
+     "covered": 68,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 8,
+     "covered": 7,
+     "coverage_rate": 0.875
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9955,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G06": {
+   "units": 232,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 1,
+     "coverage_rate": 0.5
+    },
+    "未判定": {
+     "units": 230,
+     "covered": 222,
+     "coverage_rate": 0.9652
+    }
+   },
+   "coverage_rate_all": 0.9612,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G07": {
+   "units": 164,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 162,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G08": {
+   "units": 134,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 132,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G09": {
+   "units": 157,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 155,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G10": {
+   "units": 141,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 139,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G11": {
+   "units": 252,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 1,
+     "coverage_rate": 0.5
+    },
+    "未判定": {
+     "units": 250,
+     "covered": 220,
+     "coverage_rate": 0.88
+    }
+   },
+   "coverage_rate_all": 0.877,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G12": {
+   "units": 131,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 129,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G13": {
+   "units": 185,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 183,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G14": {
+   "units": 309,
+   "by_importance": {
+    "S": {
+     "units": 58,
+     "covered": 58,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 107,
+     "covered": 107,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 80,
+     "covered": 80,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 64,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.7929,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G15": {
+   "units": 219,
+   "by_importance": {
+    "S": {
+     "units": 51,
+     "covered": 51,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 101,
+     "covered": 101,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 60,
+     "covered": 60,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 7,
+     "covered": 1,
+     "coverage_rate": 0.1429
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9726,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.9013,
+   "questions": 73,
+   "questions_judged": 73,
+   "questions_verified": 73,
+   "question_confirmation_rate": 1.0
+  },
+  "G16": {
+   "units": 150,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 148,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G17": {
+   "units": 236,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 234,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G18": {
+   "units": 195,
+   "by_importance": {
+    "S": {
+     "units": 50,
+     "covered": 50,
+     "coverage_rate": 1.0
+    },
+    "A": {
+     "units": 98,
+     "covered": 98,
+     "coverage_rate": 1.0
+    },
+    "B": {
+     "units": 39,
+     "covered": 39,
+     "coverage_rate": 1.0
+    },
+    "C": {
+     "units": 8,
+     "covered": 6,
+     "coverage_rate": 0.75
+    },
+    "未判定": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    }
+   },
+   "coverage_rate_all": 0.9897,
+   "coverage_rate_SA": 1.0,
+   "correspondence_rate_SA": 0.0,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G19": {
+   "units": 181,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 179,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G20": {
+   "units": 197,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 195,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G21": {
+   "units": 176,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 174,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G22": {
+   "units": 157,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 155,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G23": {
+   "units": 173,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 171,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G24": {
+   "units": 207,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 205,
+     "covered": 199,
+     "coverage_rate": 0.9707
+    }
+   },
+   "coverage_rate_all": 0.9614,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  },
+  "G25": {
+   "units": 415,
+   "by_importance": {
+    "S": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "A": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "B": {
+     "units": 0,
+     "covered": 0,
+     "coverage_rate": null
+    },
+    "C": {
+     "units": 2,
+     "covered": 0,
+     "coverage_rate": 0.0
+    },
+    "未判定": {
+     "units": 413,
+     "covered": 0,
+     "coverage_rate": 0.0
+    }
+   },
+   "coverage_rate_all": 0.0,
+   "coverage_rate_SA": null,
+   "correspondence_rate_SA": null,
+   "questions": 0,
+   "questions_judged": 0,
+   "questions_verified": 0,
+   "question_confirmation_rate": null
+  }
+ },
+ "hypotheses": {
+  "yes": 347,
+  "no": 125,
+  "報告書で言及なし": 1
+ }
+}
