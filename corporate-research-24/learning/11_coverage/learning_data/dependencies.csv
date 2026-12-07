@@ -1,10 +1,50 @@
 from,to,kind,layer,note
 G02,G04,前提,general,G02
 G03,G04,前提,general,G03
+G06,G07,前提,general,G06 丸紅：総合企業構造（総合商社の構造と比較）
+G11,G07,前提,general,G11 伊藤忠丸紅鉄鋼：総合企業構造（同じ専門・中堅商社クラスタ、H-MISI-G-01・H-TRS-G-04・H-TRS-G-07）
+G05,G08,前提,general,G05
+G06,G08,前提,general,G06
+G09,G08,前提,general,G09
+G10,G08,前提,general,G10
+G02,G08,前提,general,G02
+G06,G09,前提,general,G06
+G05,G09,前提,general,G05
+G13,G12,前提,general,G13
 G15,G17,前提,general,G15
 G15,G18,前提,general,G15（清水建設：同じ総合建設5社クラスタの章）
+G15,G19,前提,general,G15（清水建設：同じ総合建設5社クラスタの章）
+G18,G19,前提,general,G18（大林組：同じ総合建設5社クラスタの章）
+G18,G21,前提,general,G18（大林組：総合建設の固定価格契約と採算の圧縮）
+G23,G21,前提,general,G23（関電工：専門工事層としての電気設備工事会社）
+E22,G22,参考（層をまたぐ）,general,E22（三機工業の設備・環境工学の章：本章の技術の論点を委ねる先）
+G23,G22,前提,general,G23（関電工：設備工事会社の比較）
 G23,G24,前提,general,G23
 E24,G24,参考（層をまたぐ）,general,E24
+G01,G25,前提,general,G01
+G02,G25,前提,general,G02
+G03,G25,前提,general,G03
+G04,G25,前提,general,G04
+G05,G25,前提,general,G05
+G06,G25,前提,general,G06
+G07,G25,前提,general,G07
+G08,G25,前提,general,G08
+G09,G25,前提,general,G09
+G10,G25,前提,general,G10
+G11,G25,前提,general,G11
+G12,G25,前提,general,G12
+G13,G25,前提,general,G13
+G14,G25,前提,general,G14
+G15,G25,前提,general,G15
+G16,G25,前提,general,G16
+G17,G25,前提,general,G17
+G18,G25,前提,general,G18
+G19,G25,前提,general,G19
+G20,G25,前提,general,G20
+G21,G25,前提,general,G21
+G22,G25,前提,general,G22
+G23,G25,前提,general,G23
+G24,G25,前提,general,G24
 G01,G25,前提（統合章）,general,統合章は企業章の 13〜15 節を前提にする
 G02,G25,前提（統合章）,general,統合章は企業章の 13〜15 節を前提にする
 G03,G25,前提（統合章）,general,統合章は企業章の 13〜15 節を前提にする
@@ -30,9 +70,17 @@ G22,G25,前提（統合章）,general,統合章は企業章の 13〜15 節を前
 G23,G25,前提（統合章）,general,統合章は企業章の 13〜15 節を前提にする
 G24,G25,前提（統合章）,general,統合章は企業章の 13〜15 節を前提にする
 G25,G-X,前提（横断問題）,general,横断問題は統合章と各社の 13〜17 節を前提にする
+E01,E03,前提,equipment,E01
+E02,E03,前提,equipment,E02
+E04,E03,前提,equipment,E04
+E23,E03,前提,equipment,E23
 E07,E06,前提,equipment,E07（兼松：設備・環境工学。商社の設備接続と排出会計の同型の論点）
 E11,E06,前提,equipment,E11（MISI：設備・環境工学）
 E20,E07,前提,equipment,E20（設備層の別章：設備工事会社の構造。比較のための参考）
+E05,E08,前提,equipment,E05（双日：同じ総合商社クラスタの章）
+E07,E08,前提,equipment,E07（兼松：商社と設備・環境工学の章）
+E11,E10,前提,equipment,E11
+E05,E10,前提,equipment,E05
 E20,E11,前提,equipment,E20（設備工事会社の章：設備層の章の読み方）
 E13,E12,前提,equipment,E13（MEC：H-TOBU_REAL_ESTATE-ER-01を共有する報告）
 E14,E12,前提,equipment,E14（MJD：H-TOBU_REAL_ESTATE-ER-01を共有する報告）
@@ -64,6 +112,30 @@ E22,E23,前提,equipment,E22
 E24,E23,前提,equipment,E24
 E23,E24,前提,equipment,E23
 E03,E24,前提,equipment,E03
+E01,E25,前提,equipment,E01
+E02,E25,前提,equipment,E02
+E03,E25,前提,equipment,E03
+E04,E25,前提,equipment,E04
+E05,E25,前提,equipment,E05
+E06,E25,前提,equipment,E06
+E07,E25,前提,equipment,E07
+E08,E25,前提,equipment,E08
+E09,E25,前提,equipment,E09
+E10,E25,前提,equipment,E10
+E11,E25,前提,equipment,E11
+E12,E25,前提,equipment,E12
+E13,E25,前提,equipment,E13
+E14,E25,前提,equipment,E14
+E15,E25,前提,equipment,E15
+E16,E25,前提,equipment,E16
+E17,E25,前提,equipment,E17
+E18,E25,前提,equipment,E18
+E19,E25,前提,equipment,E19
+E20,E25,前提,equipment,E20
+E21,E25,前提,equipment,E21
+E22,E25,前提,equipment,E22
+E23,E25,前提,equipment,E23
+E24,E25,前提,equipment,E24
 E01,E25,前提（統合章）,equipment,統合章は企業章の 13〜15 節を前提にする
 E02,E25,前提（統合章）,equipment,統合章は企業章の 13〜15 節を前提にする
 E03,E25,前提（統合章）,equipment,統合章は企業章の 13〜15 節を前提にする
