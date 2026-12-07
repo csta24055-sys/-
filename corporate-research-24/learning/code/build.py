@@ -152,9 +152,19 @@ def literal_dollars(text: str, esc: str = "＄") -> str:
     return INLINE_RX.sub(lambda m: m.group(0) if keep(m.group(1)) else f"{esc}{m.group(1)}{esc}", text)
 
 
+# 組版用の字形置換（PDF・Word のフォントに無い合字単位を同じ意味の文字列で表示する。Markdown 原稿は変えない）
+GLYPHS = {"㎥": "m³", "㎡": "m²"}
+
+
+def glyphs(text: str) -> str:
+    for a, b in GLYPHS.items():
+        text = text.replace(a, b)
+    return text
+
+
 def _deep(x):
     if isinstance(x, str):
-        return literal_dollars(x)
+        return glyphs(literal_dollars(x))
     if isinstance(x, list):
         return [_deep(y) for y in x]
     if isinstance(x, dict):

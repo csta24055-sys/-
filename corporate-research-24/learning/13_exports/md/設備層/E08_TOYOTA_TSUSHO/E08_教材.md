@@ -656,6 +656,13 @@ H-VAL-E-004は登録済み・未検証であり、原本はこれを支持の根
 
 ## 11. 検証結果
 
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-TOYOTA_TSUSHO-E-04（v1）：候補・現行（inconclusive 1・supports 1）　検証記録：V-TRG-E-010:inconclusive；V-TRG-E-030:supports
+> - H-XE-03（v1）：旧版（後継: H-ALL-E-03；contradicts 4・inconclusive 7・mixed 13・supports 7）　検証記録：V-MISI-ER-011:inconclusive；V-MARUBENI-ER-007:inconclusive；V-TOYOTA_TSUSHO-ER-007:inconclusive；V-SUMITOMO_CORP-ER-005:supports；V-TOBU_REAL_ESTATE-ER-007:mixed；V-JPOWER-ER-004:mixed；V-KANEMATSU-ER-013:mixed；V-TEPCO-ER-012:inconclusive；V-ITOCHU-ER-007:supports；V-SOJITZ-ER-007:supports；V-KEPCO-ER-011:supports；V-OBAYASHI-ER-006:mixed；V-SHIMIZU-ER-009:supports；V-TAKENAKA-ER-007:mixed；V-TAISEI-ER-004:inconclusive；V-EXEO-ER-014:supports；V-KAJIMA-ER-006:mixed；V-MEC-ER-009:mixed；V-TAKASAGO-ER-011:inconclusive；V-SANKI-ER-009:mixed；V-SHINRYO-ER-007:mixed；V-KANEMATSU-EF-001:inconclusive；V-SUMITOMO_CORP-EF-001:supports；V-ALL-E-002:mixed；V-KRV-E-002:mixed；V-KRV-E-009:contradicts；V-KRV-E-012:contradicts；V-KRV-E-013:mixed；V-ALL-EF-002:mixed；V-KRV2-E-002:contradicts；V-KRV2-E-003:contradicts
+<!-- LEDGER-STATUS:END -->
+
 ### 11.1 検証結果の要点【中級】
 
 原本は、検証結果の要点を四つにまとめる。

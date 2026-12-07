@@ -708,6 +708,14 @@ W7修正（TAISEI-equipment-W7FIX）は、独立監査の指摘（AUD-EQU-TAISEI
 
 ## 11. 検証結果
 
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-GCN-E-01（v1）：登録済み・現行（mixed 1）　検証記録：V-XE-012:mixed
+> - H-TAISEI-ER-01（v2）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-E-039:inconclusive
+> - H-VAL-E-007（v3）：登録済み・現行（inconclusive 1・mixed 2）　検証記録：V-ALL-E-009:mixed；V-ALL-EF-006:mixed；V-KRV2-E-001:inconclusive
+<!-- LEDGER-STATUS:END -->
+
 ### 11.1 反例 K-GCN-E-005 の発見元再検証【中級】
 
 **対象**：H-TAISEI-E-04（「損失は設備固有の問題ではない」、既に H-GCN-E-09 へ改訂済み）〔E17-0149〕。

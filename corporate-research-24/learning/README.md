@@ -47,8 +47,17 @@ HTML の索引は `13_exports/html/index.html` にある（スマートフォン
 | `11_coverage/diff_table.csv` | 教材本文で引用していない単位と、その理由・誤解の恐れ |
 | `11_coverage/coverage_summary.json` | 網羅率・対応率・問題確認率（別々の指標） |
 | `11_coverage/learning_data/` | lessons・questions・evidence map・prioritization・curriculum |
-| `12_audit/rounds/` | 独立の解き手の解答（solve）と照合の判定（judge） |
-| `12_audit/fixes/` | 指摘と修正の記録 |
+| `11_coverage/question_verification.csv` | 問題ごとの確認状態（機械検査のみ／独立解答／機械照合で一致／確認担当の判定／抜き取り） |
+| `12_audit/網羅・問題対応監査表.md` | ⑥ の本体（指標・報告書別の対応・欠落・確認の結果・修正の全件・仮説の扱い） |
+| `12_audit/rounds/` | 独立の解き手の解答（solve1・抜き取り sample）と、パイロット章の照合の判定（judge） |
+| `12_audit/review_queue/`・`12_audit/review/` | 機械で抽出した確認対象（指摘・不一致・論理監査の候補・抜き取り）と、確認担当の判定・修正 |
+| `12_audit/fixes/` | パイロット章の指摘と修正の記録 |
+| `12_audit/final_audit/candidates/` | 論理監査の候補（仮説の法則扱い・原本より強い説明・棄却仮説・状態語・未引用数値・層の混同・仮定値）の機械抽出 |
+| `12_audit/solver_match.csv`・`answer_sections*.csv` | 解き手と公式解答の機械照合、解答の根拠 ID と指定節の照合（補正の記録を含む） |
+| `12_audit/ledger_status_note.csv` | 本文の「未検証」と台帳の判定記録が並ぶ仮説（教材 11 節冒頭に注記） |
+| `12_audit/原本の不明点.md` | 原本の記載揺れ・未記載・確認不能の箇所（教材本文と所見からの機械抽出） |
+| `12_audit/agent_reports/` | 各エージェントの工程報告 |
+| `02_learning_design/知識依存関係.md` | 学習順序と章間・章内の依存（機械生成） |
 
 ## 再生成
 
@@ -57,13 +66,27 @@ python3 -B learning/code/manifest.py --check   # 原本の不変の確認
 python3 -B learning/code/decompose.py          # 完全分解・仮説目録
 python3 -B learning/code/packets.py            # 執筆者・照合者に渡す分解済み原本
 python3 -B learning/code/validate.py --all     # 教材・重要度表・問題・解答の機械検査
+python3 -B learning/code/answer_sections.py [--fix]  # 解答の根拠 ID と指定節の照合（--fix で節の指定を補う）
+python3 -B learning/code/ledger_status_note.py  # 本文の「未検証」と台帳の判定記録の注記
+python3 -B learning/code/review_queue.py       # 解き手と公式解答の機械照合・確認対象の抽出
+python3 -B learning/code/audit_candidates.py   # 論理監査の候補の機械抽出
 python3 -B learning/code/questions_io.py       # 問題集・解答集の Markdown
 python3 -B learning/code/connections.py        # ③
 python3 -B learning/code/sheets.py             # ②・模擬試験
 python3 -B learning/code/coverage.py           # 網羅・対応表
 python3 -B learning/code/export.py --at=<UTC> --reviewer=<確認者>   # 学習設計台帳・学習データ
 python3 -B learning/code/make_audit.py         # ⑥
+python3 -B learning/code/dependencies.py       # 知識の依存関係
+python3 -B learning/code/source_issues.py      # 原本の不明点の一覧
 python3 -B learning/code/build.py --layers --global   # Markdown・PDF・Word・HTML と品質検査
 ```
 
-教材本文・問題・解答はエージェントが書き、検査・照合を経て保存したものである。手順は `code/workflows/` と `00_management/plan.md` にある。
+教材本文・問題・解答はエージェントが書き、機械検査と確認を経て保存したものである。手順は `code/workflows/` と `00_management/plan.md`（3.1 節に計画の変更）にある。
+PDF・Word の組版では、フォントに無い「㎥」「㎡」を「m³」「m²」と表示し、式として組めない `$…$`（通貨の US$ など）は `$` を文字として表示する。Markdown の原稿は変えない。
+
+## 確認の範囲（要点）
+
+- 全章・全問：機械検査（validate.py）、解答の根拠 ID と指定節の照合、論理監査の候補の機械抽出。
+- 独立の解き手が全問を解いた章：26 章（うちパイロット 2 章は照合・再解答まで）。その他の章と横断問題は抜き取り。
+- AI の確認は、解き手の指摘・機械照合の不一致・機械で判断できない論理監査の候補・抜き取りに限った（Opus・medium）。
+- 確認状態ごとの問題数と、問題確認率・独立解答率・網羅率・対応率は ⑥ 監査表の 1 節と 5 節にある。確認者が直した問題は再解答していないので確認済みに数えていない。

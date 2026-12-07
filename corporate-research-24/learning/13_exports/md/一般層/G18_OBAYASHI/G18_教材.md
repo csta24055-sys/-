@@ -478,7 +478,7 @@
 | H-OBAYASHI-GR-03 | v1 | 登録済み・現行。W6V（V-VAL-G-034）でinconclusive | 容量制約下の選別受注 | 〔G18-0036, G18-0135〕 |
 | H-VAL-G-04 | v3 | 登録済み・未検証（W6Vが登録した統合仮説） | 引当金の急増はトラフの前後1年以内に現れる表れの一つ | 〔G18-0133, G18-0136〕 |
 | H-VAL-G-05 | v4 | 登録済み・未検証（W6Vが登録した統合仮説） | 受入れ企業は確定後3〜4か月、係争企業は約1か月で監督処分 | 〔G18-0134, G18-0136〕 |
-| H-GCN-G-004 | v2 | 登録済み・現行。V-OBAYASHI-GR-006でsupports | 5社の利益率は共通局面で大半が決まり、企業固有成分は損失計上の集中年に限られる | 〔G18-0125〕 |
+| H-GCN-G-004 | v2 | 登録済み・現行。V-OBAYASHI-GR-006でsupports（台帳では V-XG-006 の mixed も記録されている） | 5社の利益率は共通局面で大半が決まり、企業固有成分は損失計上の集中年に限られる | 〔G18-0125〕 |
 | H-XG-05 | v1 | 登録済み・現行。V-OBAYASHI-GR-007でsupports | 処分時期の分岐は刑事確定を要件とする経路に限られる | 〔G18-0126〕 |
 | H-XG-03 | v1 | 旧版（後継 H-ALL-G-02）。大林分はV-OBAYASHI-GR-008でsupports | 中計投資の実行率は受け皿の有無で分かれる | 〔G18-0127, G18-0145〕 |
 | H-XG-02 | v1 | 登録済み・現行。V-OBAYASHI-GR-009でsupports | 本体人員の弾性は成長経路で決まる | 〔G18-0128〕 |
@@ -549,6 +549,14 @@
 - 事件・逸脱に関する仮説の検証は公表事案だけを扱うため、発覚・公表の偏りを除けない〔G18-0141〕。
 
 ## 11. 検証結果
+
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-GCN-G-016（v1）：登録済み・現行（inconclusive 2・mixed 2）　検証記録：V-TAISEI-GR-007:inconclusive；V-KAJIMA-GR-008:mixed；V-SHIMIZU-GR-008:inconclusive；V-KRV-G-006:mixed
+> - H-OBAYASHI-GR-03（v1）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-G-034:inconclusive
+> - H-XG-01（v1）：旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）　検証記録：V-TAISEI-GR-008:inconclusive；V-KANDENKO-GR-010:inconclusive；V-SHINRYO-GR-008:mixed；V-SANKI-GR-011:mixed；V-KAJIMA-GR-009:supports；V-TAKASAGO-GR-010:inconclusive；V-EXEO-GR-009:mixed；V-ALL-G-011:mixed；V-KRV-G-008:contradicts
+<!-- LEDGER-STATUS:END -->
 
 ### 11.1 表2：反例の発見元への還元（W5）【中級】
 

@@ -230,7 +230,7 @@ def main() -> int:
             w = csv.DictWriter(f, fieldnames=list(vrows[0]))
             w.writeheader()
             w.writerows(vrows)
-    summary = {"definitions": __doc__.split("3 つの率を")[1].split("python3")[0].strip(),
+    summary = {"definitions": "3 つの率を" + __doc__.split("3 つの率を")[1].split("python3")[0].strip(),
                "cross_questions": cross,
                "all": rates(list(per.values())),
                "general": rates([per[r] for r in per if r.startswith("G")]),
