@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E21 新菱冷熱工業　解答と解説（設備層（設備・環境工学））</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+  <style type="text/css">
+html { font-size: 16px; }
+body { font-family: "IPAGothic", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; line-height: 1.75;
+max-width: 48rem; margin: 0 auto; padding: 0.8rem 1rem 3rem; color: #111; background: #fff; word-break: break-word; }
+h1 { font-size: 1.5rem; border-bottom: 2px solid #333; padding-bottom: .3rem; }
+h2 { font-size: 1.25rem; border-left: 5px solid #444; padding-left: .5rem; margin-top: 2rem; }
+h3 { font-size: 1.05rem; margin-top: 1.4rem; }
+table { display: block; overflow-x: auto; border-collapse: collapse; margin: .6rem 0; font-size: .9rem; max-width: 100%; }
+th, td { border: 1px solid #999; padding: .25rem .45rem; vertical-align: top; min-width: 4rem; }
+th { background: #eee; }
+blockquote { border: 1px solid #333; margin: .8rem 0; padding: .3rem .8rem; background: #fafafa; }
+.small, small { font-size: .85rem; color: #333; }
+nav#TOC { border: 1px solid #ccc; padding: .5rem 1rem; font-size: .9rem; background: #fcfcfc; }
+nav#TOC ul { padding-left: 1.1rem; }
+a { color: #0645ad; }
+@media (max-width: 600px) { html { font-size: 15px; } body { padding: .5rem .7rem 2rem; } }
+@media print { nav#TOC { display: none; } body { max-width: none; } }
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">E21
+新菱冷熱工業　解答と解説（設備層（設備・環境工学））</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#e21-新菱冷熱工業-解答と解説設備層設備環境工学" id="toc-e21-新菱冷熱工業-解答と解説設備層設備環境工学">E21
+新菱冷熱工業　解答と解説（設備層（設備・環境工学））</a>
+<ul>
+<li><a href="#暗記の問題" id="toc-暗記の問題">暗記の問題</a></li>
+<li><a href="#構造理解の問題" id="toc-構造理解の問題">構造理解の問題</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="e21-新菱冷熱工業-解答と解説設備層設備環境工学">E21
+新菱冷熱工業　解答と解説（設備層（設備・環境工学））</h1>
+<p class="small">
+問題文は別冊にある。解答の根拠は、教材の節と原本の単位
+ID（〔G15-0042〕の形）で示す。
+</p>
+<h2 id="暗記の問題">暗記の問題</h2>
+<h3 id="e21-q001">E21-Q001</h3>
+<p><strong>正解</strong>：財務の「N年」は前年10月〜N年9月（9月決算）、GHGの「N年度」は前年4月〜当年3月の集計で、両者は6か月しか重ならない。</p>
+<p><strong>考え方</strong>：2.4
+は、新菱が9月決算で財務のN年が前年10月〜N年9月、統合報告書のGHG・エネルギーのN年度が前年4月〜当年3月であり、両者が6か月しか重ならないため、原本はGHG年度を「2025年度表記（2024-04〜2025-03）」のように併記するとしている（原本
+E21-0006）。</p>
+<p><strong>教材の節</strong>：2.4</p>
+<p><strong>原本の位置</strong>：E21-0006（reports/equipment/21_SHINRYO.md
+L14-14）</p>
+<p><strong>証拠・仮説の ID</strong>：C-SHINRYO-ER-003</p>
+<p><strong>誤答しやすい点</strong>：同じ「2025」というラベルなら同じ12か月を指すと考える誤り。</p>
+<p><strong>成立条件・注意</strong>：このずれは、5.2
+の記録の不整合の解消と、9.2 の受注連動仮説に不利な証拠の両方に効く。</p>
+<h3 id="e21-q002">E21-Q002</h3>
+<p><strong>正解</strong>：①非上場で、有価証券報告書の提出は確認できず、株価は扱われていない。②自社サイトに掲載された決算公告用のBS/PL（第65〜70期、単体・連結）。③FY2025（第70期）。第71期（2026年9月期）が2026-12-06時点で未掲載のため。資料の大半が自社発行で成功側に偏りうるので、外部の審査を経た表彰資料、政府データ、学術索引で補った（ただし表彰資料の数値も応募者の自己報告）。</p>
+<p><strong>考え方</strong>：2.3
+が非上場・株価を扱わないこと（E21-0003）と決算公告用BS/PLが一次資料であること（E21-0004）を示し、2.4
+が第71期未掲載のため最新がFY2025であるとする（E21-0004）。資料の偏りと補い方は
+2.3 の囲み（E21-0010）。5.1
+の限界は、FY2026の決算が未掲載で利益水準の持続は未確認とする（E21-0026）。</p>
+<p><strong>教材の節</strong>：2.3、2.4、5.1</p>
+<p><strong>原本の位置</strong>：E21-0003（reports/equipment/21_SHINRYO.md
+L8-8）；E21-0004（reports/equipment/21_SHINRYO.md
+L9-9）；E21-0010（reports/equipment/21_SHINRYO.md
+L27-27）；E21-0026（reports/equipment/21_SHINRYO.md L78-78）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-003、C-SHINRYO-ER-018</p>
+<p><strong>誤答しやすい点</strong>：表彰資料は外部審査を経ているから数値も第三者検証済みと考える誤り。数値自体は自己報告である。</p>
+<p><strong>成立条件・注意</strong>：FY2025の利益水準が持続しているかは未確認（E21-0026）。</p>
+<h3 id="e21-q003">E21-Q003</h3>
+<p><strong>正解</strong>：イ</p>
+<p><strong>考え方</strong>：4.1
+の表は、新菱ホールディングスについて「施主であることは事実。持株会社か、資本関係は未確認」とする（E21-0005）。アは、持株会社であることは未確認なので誤り。ウは、METIの事業再編計画認定の原本（S-SHINRYO-E-024）は
+not_retrieved
+で検索要約のみなので誤り（E21-0005）。エは、連結は国内6社と海外現地法人であり、新菱ホールディングスを連結子会社とする記述は教材に無く、資本関係自体が未確認なので誤り。4.1
+の囲みは、資産減少（事実）・移転先（推論）・持株会社（未確認）を同じ確度で書かないよう求める（E21-0094）。</p>
+<p><strong>教材の節</strong>：4.1、1.2</p>
+<p><strong>原本の位置</strong>：E21-0005（reports/equipment/21_SHINRYO.md
+L10-13）；E21-0094（reports/equipment/21_SHINRYO.md L229-229）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-019、C-SHINRYO-E-013、C-SHINRYO-ER-013、C-SHINRYO-E-004、C-HVC-E-018、C-SHINRYO-EF-003</p>
+<p><strong>誤答しやすい点</strong>：「ホールディングス」という社名から持株会社と決めつける誤り。</p>
+<p><strong>成立条件・注意</strong>：資本関係・移転方式を直接示す資料が得られるまで推論のまま（14.2）。</p>
+<h3 id="e21-q004">E21-Q004</h3>
+<p><strong>正解</strong>：イ</p>
+<p><strong>考え方</strong>：4.3
+の表の最後の行は、地域冷暖房の所有・運営は熱供給事業者（名古屋・丸の内）で、新菱は施工と技術提供だとする（E21-0090）。熱供給事業者に対して新菱は施工者・技術提供者の立場にある（E21-0107）。新菱テクニカルサービスは自社の運用・保守、新菱ホールディングスは新本社の施主として現れるだけなので、ア・ウ・エは誤り。</p>
+<p><strong>教材の節</strong>：4.3</p>
+<p><strong>原本の位置</strong>：E21-0090（reports/equipment/21_SHINRYO.md
+L222-222）；E21-0107（reports/equipment/21_SHINRYO.md L250-250）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-021、C-SHINRYO-E-020、C-SHINRYO-E-018</p>
+<p><strong>誤答しやすい点</strong>：S-pAilotなどの運転技術を提供していることから、新菱が地域冷暖房を運営していると考える誤り。</p>
+<p><strong>成立条件・注意</strong>：新菱は建物の所有者でも運転者でもない位置にあり、これが知見6（帰属）の出発点になる。</p>
+<h3 id="e21-q008">E21-Q008</h3>
+<p><strong>正解</strong>：①施工と研究・実証建物の結合（1970研究所→1990筑波→2023本館）、②施工と都市エネルギー基盤の結合（1973都市設備部、地域冷暖房）、③施工と資産保有の分離（2024〜2025）。①②は技術の出口を広げる方向、③は法人の境界を狭める方向に働いた。③は「推論が正しければ」という条件付きで読む（単体資産の減少は事実だが、移転先と資本関係は推論・未確認）。</p>
+<p><strong>考え方</strong>：6.1
+が3つの変化を挙げ（E21-0015）、前の2つは技術の出口を広げ、3つ目は推論が正しければ法人の境界を狭める方向に働いたとする（E21-0016）。</p>
+<p><strong>教材の節</strong>：6.1、4.2</p>
+<p><strong>原本の位置</strong>：E21-0015（reports/equipment/21_SHINRYO.md
+L41-44）；E21-0016（reports/equipment/21_SHINRYO.md L45-45）</p>
+<p><strong>証拠・仮説の ID</strong>：C-SHINRYO-EF-003</p>
+<p><strong>誤答しやすい点</strong>：3つ目の変化を条件なしの事実として述べる誤り。</p>
+<p><strong>成立条件・注意</strong>：財務を比較できるのはFY2020〜FY2025の6期に限られ、全期間の構造は自社編集の年表に依存する（4.2）。</p>
+<h3 id="e21-q011">E21-Q011</h3>
+<p><strong>正解</strong>：①Scope1は813t、Scope2は1,291t（Scope1+2は2,104t）。②52%。③Scope3は8,434,420t（Scope1+2の約4,000倍）で、カテゴリ11が95.5%（8,056,710t、運用期間15年）。④基準年度を2017年へ変更し、Scope3にも2030年32.5%削減の目標を新設した。</p>
+<p><strong>考え方</strong>：5.5
+の総量（E21-0021、E21-0051、E21-0052）と内訳表のカテゴリ11の行（E21-0054）による。</p>
+<p><strong>教材の節</strong>：5.5</p>
+<p><strong>原本の位置</strong>：E21-0021（reports/equipment/21_SHINRYO.md
+L62-65）；E21-0051（reports/equipment/21_SHINRYO.md
+L146-146）；E21-0052（reports/equipment/21_SHINRYO.md
+L147-147）；E21-0054（reports/equipment/21_SHINRYO.md L152-152）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-003、C-SHINRYO-ER-006、C-SHINRYO-ER-005</p>
+<p><strong>誤答しやすい点</strong>：Scope3の95%がカテゴリ1（購入した製品）だと取り違える誤り。カテゴリ1は3.8%。</p>
+<p><strong>成立条件・注意</strong>：GHGは4〜3月集計。単体の値。2024年度から国内グループ会社6社をすべて算定範囲に加えた（E21-0060）。</p>
+<h3 id="e21-q013">E21-Q013</h3>
+<p><strong>正解</strong>：①2023年4月〜2024年3月 ②2024年4月〜2025年3月
+③「2024年度」 ④解釈</p>
+<p><strong>考え方</strong>：5.2
+の表と本文（E21-0024）。確度の欄は「解釈。会社による明示的な訂正ではない」。17.2
+の誤解の項も同じ。</p>
+<p><strong>教材の節</strong>：5.2、17.2</p>
+<p><strong>原本の位置</strong>：E21-0024（reports/equipment/21_SHINRYO.md
+L74-74）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-035、C-SHINRYO-ER-004</p>
+<p><strong>誤答しやすい点</strong>：43%と52%のどちらかを会社のデータの誤りと考える誤り。</p>
+<p><strong>成立条件・注意</strong>：「数値の矛盾」に見えるものの一部は年度ラベルの付け方の違いである（知見5）。</p>
+<h3 id="e21-q015">E21-Q015</h3>
+<p><strong>正解</strong>：誤り。</p>
+<p><strong>考え方</strong>：5.5
+は、この注記がスコープ1〜3の表全体について施工現場の算定境界を示すもので、カテゴリ11の算定対象（受注・竣工・引渡しのどのコホートか）や原単位は記載されていないとする（E21-0059）。9.2
+は、この注記がCat11の算定式を示すものではないことを、受注連動仮説に不利な証拠の一つとして挙げる（E21-0077）。5.6
+の限界も、Cat11の算定方法は未確認とする（E21-0083）。</p>
+<p><strong>教材の節</strong>：5.5、9.2、5.6</p>
+<p><strong>原本の位置</strong>：E21-0059（reports/equipment/21_SHINRYO.md
+L158-158）；E21-0077（reports/equipment/21_SHINRYO.md
+L194-198）；E21-0083（reports/equipment/21_SHINRYO.md L208-208）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-006、C-SHINRYO-EF-002</p>
+<p><strong>誤答しやすい点</strong>：「受注」という語があるので、Cat11の算定式の手がかりだと読む誤り。</p>
+<p><strong>成立条件・注意</strong>：Cat11の算定対象と原単位は未確認のまま残る（14.3）。</p>
+<h3 id="e21-q020">E21-Q020</h3>
+<p><strong>正解</strong>：①v3、登録済み（現行）。②inconclusive（V-VAL-E-054）。③予測窓が未到来のため。判定期日は2027-12-31で、SHINRYO
+Report 2027を待つ。</p>
+<p><strong>考え方</strong>：9.1 の一覧、9.2
+の状態（E21-0077、E21-0214）、11.4 の表（E21-0168）による。</p>
+<p><strong>教材の節</strong>：9.2、11.4、9.1</p>
+<p><strong>原本の位置</strong>：E21-0168（reports/equipment/21_SHINRYO.md
+L371-371）；E21-0077（reports/equipment/21_SHINRYO.md
+L194-198）；E21-0214（reports/equipment/21_SHINRYO.md L459-459）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-002、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：「登録済み・現行」を「正しいと確かめられた」と読む誤り（9.1
+の注意）。</p>
+<p><strong>成立条件・注意</strong>：本タスクが登録した仮説は自己検証が禁止されており、W6Vだけが判定する（10.4）。</p>
+<h3 id="e21-q030">E21-Q030</h3>
+<p><strong>正解</strong>：段階別の内訳は建築設備技術者協会の公開応募資料（外部表彰の応募資料）に、WLC値と60年前提は自社ニュースに掲載された。新本社ビルの竣工発表と統合報告書にはWLC値がない（統合報告書はBIMデータをLCA評価の精度向上に活用するという能力の記述にとどまる）。三重の役割は、研究の実験場、顧客2,000名超が訪れる展示の場、WLC段階別開示の対象。</p>
+<p><strong>考え方</strong>：5.6
+の公表の経路（E21-0073、E21-0074）、知見3（E21-0144）。</p>
+<p><strong>教材の節</strong>：5.6、7.1</p>
+<p><strong>原本の位置</strong>：E21-0073（reports/equipment/21_SHINRYO.md
+L184-184）；E21-0074（reports/equipment/21_SHINRYO.md
+L185-185）；E21-0144（reports/equipment/21_SHINRYO.md L320-324）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-013、C-SHINRYO-ER-010、C-SHINRYO-ER-012</p>
+<p><strong>誤答しやすい点</strong>：統合報告書の定常KPIとしてWLCが開示されていると考える誤り。</p>
+<p><strong>成立条件・注意</strong>：同業のWLC開示との体系的な比較はしておらず、開示の先行性は判断しない（E21-0144）。</p>
+<h3 id="e21-q031">E21-Q031</h3>
+<p><strong>正解</strong>：誤り。</p>
+<p><strong>考え方</strong>：5.3
+は、広告特集では平均20〜30%の効率化と約50件の実績、統合報告書では「最大40%」削減できるとしている、と会社の記載として紹介する（E21-0027）。6.2
+は、産業空調型の効率値（平均20〜30%、最大40%、24%）はいずれも自社主張で比較条件が記載されていないため、性能の大きさは確定できないとする（E21-0032）。</p>
+<p><strong>教材の節</strong>：5.3、6.2、17.2</p>
+<p><strong>原本の位置</strong>：E21-0027（reports/equipment/21_SHINRYO.md
+L83-87）；E21-0032（reports/equipment/21_SHINRYO.md L98-98）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-027、C-SHINRYO-E-025、C-SHINRYO-ER-008、C-SHINRYO-E-026、C-SHINRYO-E-028</p>
+<p><strong>誤答しやすい点</strong>：統合報告書に書かれた数値を検証済みの値と読む誤り。</p>
+<p><strong>成立条件・注意</strong>：この章の技術の効率値・削減率は、ほぼすべて自社主張として読む（2.3）。</p>
+<h3 id="e21-q033">E21-Q033</h3>
+<p><strong>正解</strong>：会社は、全国の地域冷暖房施設の52%を自社技術が支えると主張し、「国内シェアNO.1」とも記載する。分母の定義や独立した順位根拠は未確認で、原本は自社主張として扱う。丸の内とS-pAilotの効果は数値が記載されていない。</p>
+<p><strong>考え方</strong>：5.4
+の地域冷暖房（E21-0041）と限界（E21-0049）、14.3（E21-0041）。</p>
+<p><strong>教材の節</strong>：5.4、14.3</p>
+<p><strong>原本の位置</strong>：E21-0041（reports/equipment/21_SHINRYO.md
+L125-128）；E21-0049（reports/equipment/21_SHINRYO.md L140-140）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-016、C-SHINRYO-E-017、C-SHINRYO-E-018、C-SHINRYO-E-020、C-SHINRYO-ER-015、M-SHINRYO-E-029</p>
+<p><strong>誤答しやすい点</strong>：「52%」を地域冷暖房市場の公式統計上のシェアと読む誤り。</p>
+<p><strong>成立条件・注意</strong>：S-pAilotは2026年に発表され、2026年春から地域冷暖房施設へ導入するとされた（E21-0041）。</p>
+<h3 id="e21-q034">E21-Q034</h3>
+<p><strong>正解</strong>：①683件（空調483件）。②該当なし（0件）。城口研究所は9件。③H-XE-01（知識の所在は技術判断の役割で決まる）が
+V-SHINRYO-ER-006 で supports。</p>
+<p><strong>考え方</strong>：5.8 の知識の名義（E21-0135、E21-0136）、6.5
+の技術責任の所在（E21-0137）、11.1 の表（E21-0156）。13.5
+は、知識所在（M1）が「本体が知識を担う型」として典型的に成立するとする（E21-0198）。</p>
+<p><strong>教材の節</strong>：5.8、6.5、11.1、13.5</p>
+<p><strong>原本の位置</strong>：E21-0135（reports/equipment/21_SHINRYO.md
+L301-301）；E21-0136（reports/equipment/21_SHINRYO.md
+L302-302）；E21-0156（reports/equipment/21_SHINRYO.md
+L353-353）；E21-0137（reports/equipment/21_SHINRYO.md
+L305-305）；E21-0198（reports/equipment/21_SHINRYO.md L420-420）</p>
+<p><strong>証拠・仮説の ID</strong>：C-SHINRYO-ER-017、H-XE-01</p>
+<p><strong>誤答しやすい点</strong>：城口研究所も0件と覚える誤り（9件ある）。</p>
+<p><strong>成立条件・注意</strong>：supports
+は、所属名一致の件数を知識の代理とすることが条件（14.2）。H-XE-01の後継版は
+H-ALL-E-01。</p>
+<h3 id="e21-q036">E21-Q036</h3>
+<p><strong>正解</strong>：ア</p>
+<p><strong>考え方</strong>：9.1 の表で H-HVC-E-06 は
+v2・棄却で、最新の後継は H-SHINRYO-ER-01（E21-0151
+の改訂の流れ）。イは、H-HVC-E-03 は旧版で、後継 H-SHINRYO-ER-02
+に改訂され、判定は contradicts（E21-0154）なので誤り。ウは、H-HVC-E-07
+は検証不能で検証記録なし（E21-0171）なので誤り（mixed 4 は
+H-HVC-E-05）。エは、H-SHINRYO-ER-02 は登録済み・現行で
+inconclusive（E21-0169）なので誤り。</p>
+<p><strong>教材の節</strong>：9.1、12.2</p>
+<p><strong>原本の位置</strong>：E21-0151（reports/equipment/21_SHINRYO.md
+L343-343）；E21-0154（reports/equipment/21_SHINRYO.md
+L351-351）；E21-0171（reports/equipment/21_SHINRYO.md
+L376-376）；E21-0169（reports/equipment/21_SHINRYO.md L372-372）</p>
+<p><strong>証拠・仮説の
+ID</strong>：H-HVC-E-06、H-HVC-E-03、H-HVC-E-07、H-SHINRYO-ER-02、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：旧版・棄却・検証不能・登録済みの区別をあいまいにする誤り。</p>
+<p><strong>成立条件・注意</strong>：「登録済み・現行」は正しいと確かめられたという意味ではない（9.1
+の注意）。</p>
+<h3 id="e21-q039">E21-Q039</h3>
+<p><strong>正解</strong>：主張：FY2025の受注急増（受注高502,592百万円、前年度比+52.8%、受注/売上1.47）は受注時点の価格再設定を通じて1〜2期遅れで完成工事の採算に反映され、連結売上総利益率はFY2026〜FY2027にFY2025水準（23.6%）から大きく低下しない。W6Vは
+inconclusive（V-VAL-E-056）、判定期日は第71期2027-07-31、第72期2028-07-31。「1〜2期遅れ」は新菱のデータでは確定していない（同期の相関が最も強く、1期遅れは負）。</p>
+<p><strong>考え方</strong>：9.4（E21-0018、E21-0170）、11.4（E21-0170）、遅れの相関（E21-0153）。</p>
+<p><strong>教材の節</strong>：9.4、11.4、8.4</p>
+<p><strong>原本の位置</strong>：E21-0170（reports/equipment/21_SHINRYO.md
+L373-373）；E21-0018（reports/equipment/21_SHINRYO.md
+L51-55）；E21-0153（reports/equipment/21_SHINRYO.md L345-345）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-HVC-E-019、C-SHINRYO-ER-001、C-SHINRYO-ER-019、M-SHINRYO-E-001、M-SHINRYO-E-002、M-SHINRYO-E-003、H-SHINRYO-ER-03</p>
+<p><strong>誤答しやすい点</strong>：仮説が登録済みなので採算の持続が確かめられたと読む誤り。判定期日はまだ来ていない。</p>
+<p><strong>成立条件・注意</strong>：予測型の仮説で、第71期・第72期の決算を待つ。</p>
+<h3 id="e21-q041">E21-Q041</h3>
+<p><strong>正解</strong>：発見元再検証：反例を見つけた側ではなく、その反例の元になった会社のデータで、反例が本当に成り立つかを確かめ直すこと。W6V：報告担当とは別の担当が行う仮説の独立検証で、本タスクが登録した仮説は自己検証が禁止されているので
+W6V だけが判定する。対象の反例は
+K-HVC-E-005、K-HVC-E-007、K-XE-007。</p>
+<p><strong>考え方</strong>：3.3
+の用語（E21-0007、E21-0168）、10.1（E21-0007）。</p>
+<p><strong>教材の節</strong>：3.3、10.1、10.4</p>
+<p><strong>原本の位置</strong>：E21-0007（reports/equipment/21_SHINRYO.md
+L17-20）；E21-0168（reports/equipment/21_SHINRYO.md L371-371）</p>
+<p><strong>証拠・仮説の ID</strong>：C-SHINRYO-EF-002</p>
+<p><strong>誤答しやすい点</strong>：発見元再検証を「反例の発見者が自分で再確認すること」と取り違える誤り。</p>
+<h3 id="e21-q045">E21-Q045</h3>
+<p><strong>正解</strong>：①supports（弱、留保付き）：投入物価の上昇局面で新菱の粗利率変化は0.0pt（FY2020→FY2023）にとどまり、総合建設（−1.7〜−7.7pt）より小さかった。②supports。③mixed。④mixed。⑤supports（部分的）。</p>
+<p><strong>考え方</strong>：11.1 の表（E21-0155〜E21-0159）。</p>
+<p><strong>教材の節</strong>：11.1</p>
+<p><strong>原本の位置</strong>：E21-0155（reports/equipment/21_SHINRYO.md
+L352-352）；E21-0156（reports/equipment/21_SHINRYO.md
+L353-353）；E21-0157（reports/equipment/21_SHINRYO.md
+L354-354）；E21-0158（reports/equipment/21_SHINRYO.md
+L355-355）；E21-0159（reports/equipment/21_SHINRYO.md L356-356）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-003、H-XE-02、H-XE-01、H-XE-03、H-HVC-E-05、H-SHINRYO-E-04</p>
+<p><strong>誤答しやすい点</strong>：H-SHINRYO-E-04 を完全な supports
+と覚える誤り。直接の根拠のMETI資料は not_retrieved
+で、部分的な支持である。</p>
+<p><strong>成立条件・注意</strong>：①の留保：遅れの相関はn=4〜5で、「1〜2期遅れ」の部分は新菱データでは確定しない（E21-0155）。</p>
+<h3 id="e21-q046">E21-Q046</h3>
+<p><strong>正解</strong>：イ</p>
+<p><strong>考え方</strong>：11.1 の表は V-SHINRYO-ER-009 を
+supports（部分的）とし、施主の一次資料は資産保有機能の分離と整合する独立の証拠だが、移転の相手方・方式と資本関係は未確認とする（E21-0159）。直接の根拠であるMETI資料は
+not_retrieved
+で、予測1は第71期待ち（E21-0159）。アは施主が新菱ホールディングスなので誤り。ウは
+inconclusive ではないので誤り。エはMETI資料が not_retrieved
+なので誤り。11.2 の V-HVC-E-007
+も「2024-10-01分割予定」は検索要約のみの未確認情報とする（E21-0160）。</p>
+<p><strong>教材の節</strong>：11.1、11.2、9.5</p>
+<p><strong>原本の位置</strong>：E21-0159（reports/equipment/21_SHINRYO.md
+L356-356）；E21-0160（reports/equipment/21_SHINRYO.md L359-359）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-003、H-SHINRYO-E-04</p>
+<p><strong>誤答しやすい点</strong>：supports
+を「すべて確認された」と読む誤り。</p>
+<p><strong>成立条件・注意</strong>：判定の確度はBSの利益剰余金ブリッジに依存する（E21-0160）。</p>
+<h3 id="e21-q048">E21-Q048</h3>
+<p><strong>正解</strong>：K-HVC-E-005（三機でCat11比率94→80%）→
+H-SHINRYO-E-03、V-SHINRYO-ER-001、mixed。K-HVC-E-007（採算の同業同期）→
+H-SHINRYO-E-01、V-SHINRYO-ER-002、inconclusive。K-XE-007（関電工の遅れ相関なし）→
+H-HVC-E-01、V-SHINRYO-ER-003、mixed。</p>
+<p><strong>考え方</strong>：12.1
+の表（E21-0148、E21-0149、E21-0150）。V-SHINRYO-ER-002
+は反例を再確認し、会社自身が市況要因を挙げているとして
+H-HVC-E-07（検定不能）を維持した（E21-0152）。</p>
+<p><strong>教材の節</strong>：12.1</p>
+<p><strong>原本の位置</strong>：E21-0148（reports/equipment/21_SHINRYO.md
+L339-339）；E21-0149（reports/equipment/21_SHINRYO.md
+L340-340）；E21-0150（reports/equipment/21_SHINRYO.md
+L341-341）；E21-0152（reports/equipment/21_SHINRYO.md L344-344）</p>
+<p><strong>証拠・仮説の
+ID</strong>：H-SHINRYO-E-03、H-SHINRYO-E-01、H-HVC-E-01、H-HVC-E-07</p>
+<p><strong>誤答しやすい点</strong>：K-HVC-E-007 の判定を contradicts
+と覚える誤り。</p>
+<h3 id="e21-q049">E21-Q049</h3>
+<p><strong>正解</strong>：①supports（V-XE-007、ダイダン）と
+contradicts（V-XE-008、関電工）に分かれた。②inconclusive（V-HVC-E-004、V-HVC-E-005）で、H-HVC-E-07・08（untestable）として保存された。③mixed・contradicts（V-HVC-E-006、V-HVC-E-016）で、後継の
+H-HVC-E-06 は rejected（棄却）。</p>
+<p><strong>考え方</strong>：11.2
+の表（E21-0161、E21-0162、E21-0163）。</p>
+<p><strong>教材の節</strong>：11.2</p>
+<p><strong>原本の位置</strong>：E21-0163（reports/equipment/21_SHINRYO.md
+L362-362）；E21-0161（reports/equipment/21_SHINRYO.md
+L360-360）；E21-0162（reports/equipment/21_SHINRYO.md L361-361）</p>
+<p><strong>証拠・仮説の
+ID</strong>：H-HVC-E-01、H-SHINRYO-E-01、H-SHINRYO-E-02、H-SHINRYO-E-03、H-HVC-E-06</p>
+<p><strong>誤答しやすい点</strong>：H-HVC-E-01
+の判定を一つにまとめてしまう誤り。</p>
+<p><strong>成立条件・注意</strong>：H-HVC-E-01
+には後にV-SANKI-ER-004（contradicts）が加わり、現行版は
+H-SANKI-ER-01（12.3）。</p>
+<h3 id="e21-q056">E21-Q056</h3>
+<p><strong>正解</strong>：①非上場で、部門別・案件別・受注残のデータがない。②GHGと財務の集計期間が6か月ずれる。③資料は自社発行に偏り、表彰資料の数値も自己報告である。④METI認定の原本（S-SHINRYO-E-024）は
+not_retrieved
+で未読であり、新菱ホールディングスが持株会社であること、不動産の移転先が同社であることは推論・未確認。登記・株主構成も未取得。⑤第71期の決算は未掲載。⑥電気集塵と室内空気質の実測は未確認。</p>
+<p><strong>考え方</strong>：14.1 の箇条（E21-0217）。</p>
+<p><strong>教材の節</strong>：14.1</p>
+<p><strong>原本の位置</strong>：E21-0217（reports/equipment/21_SHINRYO.md
+L476-482）</p>
+<p><strong>誤答しやすい点</strong>：限界を「データが少ない」とまとめてしまい、どの結論に効くかを区別しない誤り。</p>
+<h3 id="e21-q062">E21-Q062</h3>
+<p><strong>正解</strong>：D（駆動差）：国内の設備投資需要（産業・データセンター・再開発）と、受注時の価格転嫁の余地（直接は観測されない）。Q_in（流入）：連結の受注高。Q_out（流出）：売上（完成工事）。m（採算）：連結の売上総利益率。N（可変抵抗）：施工管理の人材（資格者1,157名）と協力会社で、バックオフィス化とオフサイト生産で実効的な抵抗を下げている。「抵抗」は比喩。K（技術資産）：研究拠点、実証建物、制御ソフト、特許34件、論文683件。件数は知識の代理にすぎない。</p>
+<p><strong>考え方</strong>：13.2
+の変数表（E21-0180、E21-0181、E21-0183、E21-0184、E21-0185、E21-0186）。</p>
+<p><strong>教材の節</strong>：13.2</p>
+<p><strong>原本の位置</strong>：E21-0180（reports/equipment/21_SHINRYO.md
+L398-398）；E21-0181（reports/equipment/21_SHINRYO.md
+L399-399）；E21-0183（reports/equipment/21_SHINRYO.md
+L401-401）；E21-0184（reports/equipment/21_SHINRYO.md
+L402-402）；E21-0185（reports/equipment/21_SHINRYO.md
+L403-403）；E21-0186（reports/equipment/21_SHINRYO.md L404-404）</p>
+<p><strong>証拠・仮説の ID</strong>：C-SHINRYO-ER-001</p>
+<p><strong>誤答しやすい点</strong>：N
+の「抵抗」を測定された値と考える誤り。</p>
+<h3 id="e21-q063">E21-Q063</h3>
+<p><strong>正解</strong>：①1956年2月23日設立、資本金35億円、本社は東京都新宿区。②新菱テクニカルサービス（自社とともに運用・保守を担う）。③城口研究所（機械設備の共同企業体）と大栄電気（電気設備）。</p>
+<p><strong>考え方</strong>：3.1・4.1 の基本情報（E21-0002）、4.3
+の表（E21-0089）、3.1 の用語と 4.3 の本文（E21-0106）。</p>
+<p><strong>教材の節</strong>：3.1、4.1、4.3</p>
+<p><strong>原本の位置</strong>：E21-0002（reports/equipment/21_SHINRYO.md
+L7-7）；E21-0089（reports/equipment/21_SHINRYO.md
+L221-221）；E21-0106（reports/equipment/21_SHINRYO.md L249-249）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-001、C-SHINRYO-E-019、C-SHINRYO-E-032、C-SHINRYO-ER-013</p>
+<p><strong>誤答しやすい点</strong>：新本社ビルの建築（清水建設）とグループ会社の担当を混同する誤り。</p>
+<h3 id="e21-q064">E21-Q064</h3>
+<p><strong>正解</strong>：①FY2020〜FY2025の6期に限られる。第64期以前の決算と官報公告は未取得で、売上・利益率の長期推移は欠測である（全期間の構造は自社編集の年表に依存する）。②2025年の基準年変更の前後で表記が混在したものとして整理した（整合する）。③国内グループ会社6社をすべて算定範囲に加えた。</p>
+<p><strong>考え方</strong>：4.2（E21-0017）、5.2 の表（E21-0025）、5.5
+の算定境界（E21-0060）。</p>
+<p><strong>教材の節</strong>：4.2、5.2、5.5</p>
+<p><strong>原本の位置</strong>：E21-0017（reports/equipment/21_SHINRYO.md
+L46-46）；E21-0025（reports/equipment/21_SHINRYO.md
+L75-75）；E21-0060（reports/equipment/21_SHINRYO.md L159-159）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-034、C-SHINRYO-ER-005、C-SHINRYO-ER-006</p>
+<p><strong>誤答しやすい点</strong>：欠測を「変化が無かった」と扱う誤り。</p>
+<p><strong>成立条件・注意</strong>：算定範囲の変更は、Scope3などの年次比較を読むときの注意になる。</p>
+<h3 id="e21-q065">E21-Q065</h3>
+<p><strong>正解</strong>：①67%減少。研究活動のCO2は2023年度59%、2024年度62%の削減とされる。②A4〜A5は2.5kg-CO2e/m²・年（4.1%）、C1〜C4は1.5kg-CO2e/m²・年（2.4%）。</p>
+<p><strong>考え方</strong>：5.4 のCO2（E21-0039）、5.6
+の表（E21-0067、E21-0070）。</p>
+<p><strong>教材の節</strong>：5.4、5.6</p>
+<p><strong>原本の位置</strong>：E21-0039（reports/equipment/21_SHINRYO.md
+L117-119）；E21-0067（reports/equipment/21_SHINRYO.md
+L177-177）；E21-0070（reports/equipment/21_SHINRYO.md L180-180）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-009、C-SHINRYO-ER-008</p>
+<p><strong>誤答しやすい点</strong>：本館の67%と研究活動の59%・62%を同じ指標と混同する誤り。</p>
+<p><strong>成立条件・注意</strong>：いずれも自社公表の値。</p>
+<h3 id="e21-q067">E21-Q067</h3>
+<p><strong>正解</strong>：施工業務のバックオフィス化、オフサイト生産、BIMを核とするDXによる「生産プロセス改革」。4年目に全員が海外の施工現場で約1週間の研修を受ける。</p>
+<p><strong>考え方</strong>：5.8（E21-0134、E21-0130）。</p>
+<p><strong>教材の節</strong>：5.8</p>
+<p><strong>原本の位置</strong>：E21-0134（reports/equipment/21_SHINRYO.md
+L298-298）；E21-0130（reports/equipment/21_SHINRYO.md L294-294）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-019、C-SHINRYO-E-047</p>
+<p><strong>誤答しやすい点</strong>：DXを研究開発の計画と取り違える誤り。中心は生産プロセス改革である。</p>
+<p><strong>成立条件・注意</strong>：バックオフィス化とオフサイト生産は、モデルの
+N（可変抵抗）を下げる要素として扱われる（13.2）。</p>
+<h2 id="構造理解の問題">構造理解の問題</h2>
+<h3 id="e21-q005">E21-Q005</h3>
+<p><strong>正解</strong>：①502,592÷341,475＝1.47。②47,880÷341,475×100＝14.0%。いずれも教材の値（受注/売上比1.47、営業利益率14.0%）と一致する。</p>
+<p><strong>考え方</strong>：5.1
+の表の値（E21-0018）を使う。502592/341475＝1.4718…≒1.47。47880/341475×100＝14.02…≒14.0。</p>
+<p><strong>教材の節</strong>：5.1</p>
+<p><strong>原本の位置</strong>：E21-0018（reports/equipment/21_SHINRYO.md
+L51-55）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-HVC-E-019、C-SHINRYO-ER-001、C-SHINRYO-ER-019、M-SHINRYO-E-001、M-SHINRYO-E-002、M-SHINRYO-E-003</p>
+<p><strong>誤答しやすい点</strong>：受注/売上比を売上÷受注と逆に計算する誤り（0.68になる）。</p>
+<p><strong>成立条件・注意</strong>：連結の値。FY2024の営業利益率は8.5%。</p>
+<p><strong>検算</strong>：502592/341475 → 期待値 1.47（許容差
+0.005）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q006">E21-Q006</h3>
+<p><strong>正解</strong>：①(2,886−31,744)÷31,744×100＝−90.9%（約−91%）。②事実：単体の有形固定資産が帳簿上約91%減ったこと（決算公告で観測）。推論：その移転先が新菱ホールディングスであること。未確認：新菱ホールディングスが新菱冷熱の持株会社であるか（資本関係）、移転の相手方・方式・時期。</p>
+<p><strong>考え方</strong>：5.1 の資産の値（E21-0019）から
+(2886-31744)/31744×100＝−90.91。5.7
+は91%が帳簿上流出したとし（E21-0092）、移転先は推論として扱う（E21-0094）。4.2
+も帳簿価額での資産移転と整合するが移転先は推論とする（E21-0014）。4.1
+の囲みは3つを同じ確度で書かないよう求める。</p>
+<p><strong>教材の節</strong>：5.1、5.7、4.2、4.1</p>
+<p><strong>原本の位置</strong>：E21-0019（reports/equipment/21_SHINRYO.md
+L56-58）；E21-0092（reports/equipment/21_SHINRYO.md
+L227-227）；E21-0014（reports/equipment/21_SHINRYO.md
+L38-38）；E21-0094（reports/equipment/21_SHINRYO.md L229-229）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-005、C-HVC-E-017、C-SHINRYO-ER-001、C-SHINRYO-E-014、C-SHINRYO-E-024、C-SHINRYO-E-012、C-SHINRYO-ER-019、C-SHINRYO-EF-003、C-SHINRYO-ER-013</p>
+<p><strong>誤答しやすい点</strong>：減少率を (31744-2886)/2886
+のように分母を取り違える誤り。また移転先を事実と書く誤り。</p>
+<p><strong>成立条件・注意</strong>：連結は36,536→9,307百万円、自己資本は191,058→165,466百万円に減少（E21-0019）。</p>
+<p><strong>検算</strong>：(2886-31744)/31744*100 → 期待値 -90.91（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q007">E21-Q007</h3>
+<p><strong>正解</strong>：誤り。</p>
+<p><strong>考え方</strong>：5.7
+は2点が不動産の新菱ホールディングス側への移転と「整合する」とするが、移転の相手方・方式・時期と資本関係を直接示す資料は未取得で、移転先は推論として扱う（E21-0094）。知見1も推論と未確認を分け、直接示す唯一の資料（METI資料
+S-SHINRYO-E-024）は not_retrieved
+だとする（E21-0142）。結論2も「推論であり、資本関係は未確認」（E21-0212）。新本社の施主が新菱ホールディングスであることは事実（E21-0093）だが、持株会社であることは未確認。</p>
+<p><strong>教材の節</strong>：5.7、7.1、7.3、17.2</p>
+<p><strong>原本の位置</strong>：E21-0094（reports/equipment/21_SHINRYO.md
+L229-229）；E21-0142（reports/equipment/21_SHINRYO.md
+L315-318）；E21-0212（reports/equipment/21_SHINRYO.md
+L455-455）；E21-0093（reports/equipment/21_SHINRYO.md L228-228）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-003、C-HVC-E-017、C-SHINRYO-ER-013、C-SHINRYO-ER-014、C-SHINRYO-ER-017</p>
+<p><strong>誤答しやすい点</strong>：観測（資産の段差、施主名）が事実であることから、そこから導いた解釈まで事実だと考える誤り。</p>
+<p><strong>成立条件・注意</strong>：同社の開示や登記で資本関係が判明すれば推論が事実に置き換わる（16.1
+将来像E）。</p>
+<h3 id="e21-q009">E21-Q009</h3>
+<p><strong>正解</strong>：①同業との同期：FY2022→FY2025に新菱の売上総利益率は+7.9pt上がったが、これは高砂（+11.3pt）・三機（+8.7pt）と同時期の上昇だった。②会社自身の説明：会社は好業績を「好況な国内市場が追い風」と市況で説明している。この2点から、上昇は業界共通の要因と区別できず、技術差別化の効果としては識別できない。案件別の利益率が開示されれば、判断が変わりうる。</p>
+<p><strong>考え方</strong>：知見2（E21-0143）は利益率の急上昇が同業と同期し、会社自身も市況を挙げているため技術差別化の効果として識別できないとする。同業の上昇幅は
+5.7（E21-0097）、会社の説明は 5.1（E21-0018）。結論3（E21-0213）。14.2
+は案件別の利益率が開示されれば判断が変わりうるとする（E21-0114）。</p>
+<p><strong>教材の節</strong>：7.1、5.7、5.1、14.2</p>
+<p><strong>原本の位置</strong>：E21-0143（reports/equipment/21_SHINRYO.md
+L319-319）；E21-0097（reports/equipment/21_SHINRYO.md
+L234-234）；E21-0018（reports/equipment/21_SHINRYO.md
+L51-55）；E21-0213（reports/equipment/21_SHINRYO.md
+L456-458）；E21-0114（reports/equipment/21_SHINRYO.md L261-261）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-019、C-HVC-E-006、C-HVC-E-019、C-SHINRYO-ER-001、M-SHINRYO-E-001、M-SHINRYO-E-002、M-SHINRYO-E-003、C-SHINRYO-ER-008、H-HVC-E-07</p>
+<p><strong>誤答しやすい点</strong>：新菱の上昇幅が同業より大きいと思い込む誤り（実際は+7.9ptで高砂・三機より小さい）。</p>
+<p><strong>成立条件・注意</strong>：「帰属できない」は「技術に効果が無い」という意味ではない。技術差別化（H-HVC-E-07）は検定不能として残る。</p>
+<h3 id="e21-q010">E21-Q010</h3>
+<p><strong>正解</strong>：①23.6−17.5＝6.1pt。②11.3−7.9＝3.4pt（高砂のほうが大きい）。③言えない。新菱の上昇は同業（高砂+11.3pt、三機+8.7pt）と同時期で、上昇幅は両社より小さい。</p>
+<p><strong>考え方</strong>：5.1
+の表（E21-0018）：23.6%、FY2024は17.5%。5.7・15.1
+の同業比較（E21-0097）：新菱+7.9pt、高砂+11.3pt、三機+8.7pt。</p>
+<p><strong>教材の節</strong>：5.1、5.7、15.1</p>
+<p><strong>原本の位置</strong>：E21-0018（reports/equipment/21_SHINRYO.md
+L51-55）；E21-0097（reports/equipment/21_SHINRYO.md L234-234）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-HVC-E-019、C-SHINRYO-ER-001、C-SHINRYO-ER-019、M-SHINRYO-E-001、M-SHINRYO-E-002、M-SHINRYO-E-003、C-HVC-E-006</p>
+<p><strong>誤答しやすい点</strong>：pt（ポイント差）と%（変化率）を混同し、(23.6−17.5)/17.5
+を答える誤り。</p>
+<p><strong>成立条件・注意</strong>：同業比較では、新菱が受注残・部門別売上を開示していない点にも注意（15.2）。</p>
+<p><strong>検算</strong>：23.6-17.5 → 期待値 6.1（許容差
+0.001）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q012">E21-Q012</h3>
+<p><strong>正解</strong>：①8,434,420÷(813+1,291)＝8,434,420÷2,104＝4,008.76倍（教材の「約4,000倍」）。②8,056,710÷8,434,420×100＝95.52%（教材の95.5%）。③318,640÷8,434,420×100＝3.78%（教材の3.8%）。</p>
+<p><strong>考え方</strong>：5.5
+の値（E21-0051、E21-0052、E21-0054、E21-0055）を使う。</p>
+<p><strong>教材の節</strong>：5.5</p>
+<p><strong>原本の位置</strong>：E21-0051（reports/equipment/21_SHINRYO.md
+L146-146）；E21-0052（reports/equipment/21_SHINRYO.md
+L147-147）；E21-0054（reports/equipment/21_SHINRYO.md
+L152-152）；E21-0055（reports/equipment/21_SHINRYO.md L153-153）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-003、C-SHINRYO-ER-006</p>
+<p><strong>誤答しやすい点</strong>：Scope2だけで割る（6,533倍）など、分母をScope1+2にしない誤り。</p>
+<p><strong>成立条件・注意</strong>：カテゴリ1が3.8%にとどまるのは金額ベースの二次データ算定によるとみられる（未確認、6.4）。</p>
+<p><strong>検算</strong>：8434420/(813+1291) → 期待値 4008.75（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q014">E21-Q014</h3>
+<p><strong>正解</strong>：連結：6,037−842＝5,195名、単体：2,292−35＝2,257名。統合報告書2025の値と一致するので、2系列は2025年度と2024年度の時点差で説明できるという原本の解消と整合する。</p>
+<p><strong>考え方</strong>：5.1 の従業員の値（E21-0020）と 5.2
+の表の1行目（E21-0023：時点差で説明できる、確度は事実〈中〉）。</p>
+<p><strong>教材の節</strong>：5.1、5.2</p>
+<p><strong>原本の位置</strong>：E21-0020（reports/equipment/21_SHINRYO.md
+L59-61）；E21-0023（reports/equipment/21_SHINRYO.md L73-73）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-002、C-SHINRYO-E-048、C-SHINRYO-EF-001、C-SHINRYO-E-002</p>
+<p><strong>誤答しやすい点</strong>：2系列のどちらかを誤りとする、または前年度比を足してしまう誤り。</p>
+<p><strong>成立条件・注意</strong>：平均残業時間31.3時間もGHGと同じ4〜3月集計で、表記が「2025年度」と「2024年度」に分かれる（E21-0020）。</p>
+<p><strong>検算</strong>：6037-842 → 期待値 5195（許容差
+0）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q016">E21-Q016</h3>
+<p><strong>正解</strong>：①示唆：2023〜2025年度のScope3/受注比が17.61、17.07、16.78千t/十億円で変動係数0.02と安定し、Scope3/売上比（変動係数0.13）より安定している。2025年度の前年比はScope3+50.3%、受注+52.8%で、売上+10.7%より受注と同じような伸びだった。②不利：受注比が安定するのは2022→2023年度の段差の後の3点に限られる（2020〜2022年度の受注比は30〜40）。全期間6点の変動係数は対受注0.349で、対売上0.320よりむしろ大きい。Scope3は4〜3月、受注・売上は10〜9月の集計で、同じ年度ラベルの比は6か月しか重ならない期間の比である。推移：7.37百万→10.71→8.34→5.59→5.61→8.43百万tと大きく揺れた。</p>
+<p><strong>考え方</strong>：5.5
+の表と本文（E21-0063）、推移（E21-0061）。9.2
+の不利な証拠（E21-0077）も同じ内容を挙げる。</p>
+<p><strong>教材の節</strong>：5.5、9.2</p>
+<p><strong>原本の位置</strong>：E21-0063（reports/equipment/21_SHINRYO.md
+L162-168）；E21-0061（reports/equipment/21_SHINRYO.md
+L160-160）；E21-0077（reports/equipment/21_SHINRYO.md L194-198）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-007、C-SHINRYO-ER-003、C-SHINRYO-EF-002、C-SHINRYO-E-038、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：段差後の3点だけを見て「受注連動が示された」と結論する誤り。</p>
+<p><strong>成立条件・注意</strong>：標本が少なく、区間の選び方で結論が逆になる。選ばなかった区間の結果も併記するのが原本の作法（10.2）。</p>
+<h3 id="e21-q017">E21-Q017</h3>
+<p><strong>正解</strong>：平均は(17.61+17.07+16.78)÷3＝17.15千t/十億円。範囲は17.15×0.85＝14.58から17.15×1.15＝19.72まで。</p>
+<p><strong>考え方</strong>：5.5
+の表（E21-0063）の3点の和は51.46、÷3＝17.153…≒17.15。将来像B（E21-0207）の範囲：17.15×0.85＝14.5775、17.15×1.15＝19.7225。</p>
+<p><strong>教材の節</strong>：5.5、16.1</p>
+<p><strong>原本の位置</strong>：E21-0063（reports/equipment/21_SHINRYO.md
+L162-168）；E21-0207（reports/equipment/21_SHINRYO.md L438-441）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-007、C-SHINRYO-ER-003、C-SHINRYO-EF-002、C-HVC-E-022、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：±15%を±15（千t/十億円）と取り違える誤り。</p>
+<p><strong>成立条件・注意</strong>：この範囲は判定のためのトリガーで、範囲内に収まっても受注連動が「証明」されるわけではない（仮説は未検証）。</p>
+<p><strong>検算</strong>：(17.61+17.07+16.78)/3 → 期待値 17.15（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q018">E21-Q018</h3>
+<p><strong>正解</strong>：①8,500÷400＝21.25千t/十億円。②上限19.72（17.15×1.15）を超えるので範囲から外れ、将来像Bのトリガーが観測されたことになる。受注連動仮説（H-SHINRYO-ER-01）が判定できる状況になる。③範囲から外れることは、算定様式の変更か、仮説の不成立を示す（どちらかは算定注記がないと区別できない）。判定は独立検証W6Vが行い、判定期日は2027-12-31。仮に範囲内だったとしても受注連動と「整合する」にとどまり、それは算定式の写像であって顧客施設の実際の効率を示すものではない。</p>
+<p><strong>考え方</strong>：将来像B（E21-0207）：比が17.15±15%から外れるか算定注記が開示されれば判定できる。16.2
+の導出：範囲内なら整合、外れれば算定様式の変更か仮説の不成立。E_corp≒k×Q_in
+は未検証（E21-0188）。判定はW6V、期日2027-12-31（E21-0168）。適用範囲：算定式の写像（E21-0200）。</p>
+<p><strong>教材の節</strong>：16.1、16.2、9.2、13.6</p>
+<p><strong>原本の位置</strong>：E21-0207（reports/equipment/21_SHINRYO.md
+L438-441）；E21-0188（reports/equipment/21_SHINRYO.md
+L406-406）；E21-0168（reports/equipment/21_SHINRYO.md
+L371-371）；E21-0200（reports/equipment/21_SHINRYO.md L424-424）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-HVC-E-022、C-SHINRYO-EF-002、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：範囲から外れたことだけで「仮説は棄却された」と断定する、または判定を自分（報告担当）で下せると考える誤り。</p>
+<p><strong>成立条件・注意</strong>：数値は教材用の仮定値で、実際の公表値ではない。H-SHINRYO-ER-01は現時点で未検証（W6V
+inconclusive）。</p>
+<p><strong>検算</strong>：8500/400 → 期待値 21.25（許容差
+0.001）。validate.py で有理数計算により確認。</p>
+<p><strong>仮定値の注意</strong>：Scope3＝8,500千t、受注高＝400十億円は教材用の仮定値（実データではない）。17.15±15%は原本の将来像Bの値。</p>
+<h3 id="e21-q019">E21-Q019</h3>
+<p><strong>正解</strong>：①全期間6点では対受注の変動係数（0.349）が対売上（0.320）より大きい：全期間では受注のほうが売上よりScope3をよく説明するとは言えない。②段差（2022→2023年度）の後の3点だけを選ぶと安定して見える：都合のよい区間を選んだ結果である可能性があり、n=3で根拠が弱い。③Scope3と受注は集計期間が6か月ずれる：同じ年度ラベルどうしの比は、半分しか重ならない期間の比で、比例関係の検定として不正確。④「受注3,000万円以上」の注記は施工現場の境界で、Cat11の算定式を示すものではない：算定式が受注連動だという直接の証拠にはならない。</p>
+<p><strong>考え方</strong>：9.2 の不利な証拠（E21-0077）、5.5
+の表（E21-0063）と注記の位置づけ（E21-0059）、11.4（E21-0168）による。</p>
+<p><strong>教材の節</strong>：9.2、11.4、5.5</p>
+<p><strong>原本の位置</strong>：E21-0077（reports/equipment/21_SHINRYO.md
+L194-198）；E21-0063（reports/equipment/21_SHINRYO.md
+L162-168）；E21-0059（reports/equipment/21_SHINRYO.md
+L158-158）；E21-0168（reports/equipment/21_SHINRYO.md L371-371）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-002、C-SHINRYO-ER-007、C-SHINRYO-ER-003、C-SHINRYO-ER-006、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：不利な証拠を「仮説が否定された」と読む誤り。これらは仮説を未検証にとどめる理由であり、判定はW6Vが待つ次年度データで行う。</p>
+<p><strong>成立条件・注意</strong>：算定方法が非開示のため仮説にとどまる（E21-0077）。</p>
+<h3 id="e21-q021">E21-Q021</h3>
+<p><strong>正解</strong>：①GHGは4〜3月、財務は10〜9月で集計されるため、同じ値に複数の年度ラベルが付く。これにより「43%と52%」のような数値の矛盾に見えるものが、年度ラベルの違い（43%は2023年4月〜2024年3月、52%は2024年4月〜2025年3月）として解消された。②Scope3（4〜3月）と受注（10〜9月）の比は6か月しか重ならない期間の比になるため、比の安定を比例関係の証拠とみなす力が弱まり、受注連動仮説に不利な証拠となる。</p>
+<p><strong>考え方</strong>：知見5（E21-0146）、5.2
+の解消（E21-0024）、5.5 の集計期間の注記（E21-0063）。7.2
+は知見5が受注連動仮説に不利な証拠を生むとする。</p>
+<p><strong>教材の節</strong>：7.1、7.2、5.2、5.5</p>
+<p><strong>原本の位置</strong>：E21-0146（reports/equipment/21_SHINRYO.md
+L326-326）；E21-0024（reports/equipment/21_SHINRYO.md
+L74-74）；E21-0063（reports/equipment/21_SHINRYO.md L162-168）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-004、C-SHINRYO-E-035、C-SHINRYO-ER-007、C-SHINRYO-ER-003、C-SHINRYO-EF-002</p>
+<p><strong>誤答しやすい点</strong>：期間のずれを単なる表記の問題とみなし、比の計算への影響を見落とす誤り。</p>
+<p><strong>成立条件・注意</strong>：同業比較でもこの期間ずれを常に考慮する必要がある（15.2）。</p>
+<h3 id="e21-q022">E21-Q022</h3>
+<p><strong>正解</strong>：①(23.7+28.3)÷61.8×100＝84.14%（教材の「84%」）。②9.5%。③(121.9−61.8)÷121.9×100＝49.3%（教材の「49%低い」）。</p>
+<p><strong>考え方</strong>：5.6
+の表（E21-0065、E21-0066、E21-0068、E21-0069）と比較（E21-0071）。WLCの条件はJ-CAT、評価期間60年、CO2＋HFCs（E21-0064）。6.4
+は資材製造と更新等が84%とする。</p>
+<p><strong>教材の節</strong>：5.6、6.4</p>
+<p><strong>原本の位置</strong>：E21-0064（reports/equipment/21_SHINRYO.md
+L171-171）；E21-0065（reports/equipment/21_SHINRYO.md
+L172-172）；E21-0066（reports/equipment/21_SHINRYO.md
+L176-176）；E21-0068（reports/equipment/21_SHINRYO.md
+L178-178）；E21-0069（reports/equipment/21_SHINRYO.md
+L179-179）；E21-0071（reports/equipment/21_SHINRYO.md L182-182）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-010、M-SHINRYO-ER-017、M-SHINRYO-ER-018、M-SHINRYO-ER-019、M-SHINRYO-ER-020</p>
+<p><strong>誤答しやすい点</strong>：構成比を足して 38.3+45.7＝84.0
+とする方法でもよいが、WLCをScope3のカテゴリ11と同じ会計だと考える誤りに注意。</p>
+<p><strong>成立条件・注意</strong>：事務所平均の母集団はn=11と小さい（E21-0082）。応募資料は画像読取り（E21-0081）。</p>
+<p><strong>検算</strong>：(23.7+28.3)/61.8*100 → 期待値 84.14（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q023">E21-Q023</h3>
+<p><strong>正解</strong>：企業の棚卸しではCat11（顧客の運用段階）が95%を占め、削減に効く手段は「顧客の運用エネルギー」になる。ZEBの自社建物のWLCでは運用（B6〜B7）は9.5%にすぎず、資材製造（A1〜A3）と更新等（B1〜B5）が84%を占め、削減に効く手段は「設備・資材と更新周期のエンボディド」になる。二つの会計が別の削減レバーを指すことが「ねじれ」である。長寿命化・再利用・冷媒削減は、建物WLCでしか効果を表示できず、Cat11の算定式にもCat1の金額算定にもほとんど反映されないと推定される。</p>
+<p><strong>考え方</strong>：6.4
+の表と箇条（E21-0076）、知見4（E21-0145）。</p>
+<p><strong>教材の節</strong>：6.4、7.1、13.3</p>
+<p><strong>原本の位置</strong>：E21-0076（reports/equipment/21_SHINRYO.md
+L189-193）；E21-0145（reports/equipment/21_SHINRYO.md L325-325）</p>
+<p><strong>誤答しやすい点</strong>：Cat11を減らせば建物WLCも同じように減ると考える誤り（17.2）。</p>
+<p><strong>成立条件・注意</strong>：「ほとんど反映されない」は推定。Cat1が3.8%にとどまる理由（金額ベースの二次データ算定）も未確認。建築物LCA制度で算定が標準化されれば、ねじれが縮む可能性がある（16.1）。</p>
+<h3 id="e21-q024">E21-Q024</h3>
+<p><strong>正解</strong>：運用期のエネルギー費・快適性・製品歩留まりの便益と設備故障のリスクは、設備を所有・運転する顧客や熱供給事業者が負う。一方、その運用期の排出は、新菱が「販売した製品の使用」（Scope3カテゴリ11）として自社の棚卸しに計上する。しかし運転・更新の判断（削減の権限）は新菱にはなく、新菱の削減手段は設計提案（実施率100%）にとどまり、採用と運用は顧客側が決める。だから算定値の責任と制御権限が一致しない。この構造は、Cat11が効率改善を映しにくいことの背景になりうる（考察）。</p>
+<p><strong>考え方</strong>：知見6の表と本文（E21-0147）、価値の帰属（E21-0112）、設計提案実施率（E21-0062：2021年度の97%を除き100%）。</p>
+<p><strong>教材の節</strong>：7.1、6.5、5.5</p>
+<p><strong>原本の位置</strong>：E21-0147（reports/equipment/21_SHINRYO.md
+L327-331）；E21-0112（reports/equipment/21_SHINRYO.md
+L259-259）；E21-0062（reports/equipment/21_SHINRYO.md L161-161）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-013、C-SHINRYO-E-021、C-SHINRYO-E-050、C-SHINRYO-E-039、C-SHINRYO-ER-003、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：Cat11が受注量に連動することまで確定した事実として述べる誤り。その部分は
+H-SHINRYO-ER-01（未検証）である。</p>
+<p><strong>成立条件・注意</strong>：「背景になりうる」は考察であり、検証された結論ではない。</p>
+<h3 id="e21-q025">E21-Q025</h3>
+<p><strong>正解</strong>：イ</p>
+<p><strong>考え方</strong>：6.3
+は、114%は省エネ基準の基準一次エネルギーに対する削減率、100.6%はDECCの研究機関平均に対する削減率で他プロジェクトへの電力活用分を控除しており、両者の差を設計と実績の乖離として直接比べられないとする（E21-0044）。アは乖離として比べているので誤り。ウは、87.6%の実績についても第三者による実測検証の資料ではないとされ（E21-0045）、100.6%を第三者実測とする記述は無いので誤り。エは、1,887MJ/m²・年は実績の参照値（研究機関平均）で、設計の114%の基準ではない（E21-0035）ので誤り。100.6%は余剰電力の他プロジェクトでの活用分も含む実績（E21-0038）。</p>
+<p><strong>教材の節</strong>：6.3、5.4、17.2</p>
+<p><strong>原本の位置</strong>：E21-0044（reports/equipment/21_SHINRYO.md
+L133-133）；E21-0035（reports/equipment/21_SHINRYO.md
+L107-109）；E21-0038（reports/equipment/21_SHINRYO.md L115-115）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-029、C-SHINRYO-ER-009、M-SHINRYO-ER-014、M-SHINRYO-ER-015、M-SHINRYO-ER-016</p>
+<p><strong>誤答しやすい点</strong>：数字の大小だけを比べて「実績が設計に劣った」と読む誤り（17.2）。</p>
+<p><strong>成立条件・注意</strong>：実績の値はいずれも自社公表の値。</p>
+<h3 id="e21-q026">E21-Q026</h3>
+<p><strong>正解</strong>：(1,887−597)÷1,887×100＝68.4%、(1,887−233)÷1,887×100＝87.7%（教材の表は87.6%）。87.6%（建物単体で自家消費分を考慮）は、ZEBの設計意図と同じ方向の運用実績だが、第三者による実測検証の資料ではない。</p>
+<p><strong>考え方</strong>：5.4
+の表（E21-0035、E21-0036、E21-0037）。1290/1887＝0.68362、1654/1887＝0.87652。教材の87.6%は原本の表記で、計算上は87.65%。6.3
+の位置づけ（E21-0045）。</p>
+<p><strong>教材の節</strong>：5.4、6.3</p>
+<p><strong>原本の位置</strong>：E21-0035（reports/equipment/21_SHINRYO.md
+L107-109）；E21-0036（reports/equipment/21_SHINRYO.md
+L113-113）；E21-0037（reports/equipment/21_SHINRYO.md
+L114-114）；E21-0045（reports/equipment/21_SHINRYO.md L134-134）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-029、C-SHINRYO-ER-009、M-SHINRYO-ER-014、M-SHINRYO-ER-015、M-SHINRYO-ER-016</p>
+<p><strong>誤答しやすい点</strong>：削減率を実績÷参照値（31.6%など）と取り違える誤り。</p>
+<p><strong>成立条件・注意</strong>：直近1年間（2024年10月〜2025年9月）の実績。</p>
+<p><strong>検算</strong>：(1887-597)/1887*100 → 期待値 68.36（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q027">E21-Q027</h3>
+<p><strong>正解</strong>：①13÷20＝0.65（約3分の2）。②効果の約3分の2は機器ではなく最適制御によるもので、制御の中核の汎用表計算ソフトのプログラムは運用開始から1年間に100回以上変更された。省エネ量の相当部分は、施工後の運用段階で技術者が継続的に手を入れることに依存している。③実負荷に基づく年間試算であり、実測ではない。</p>
+<p><strong>考え方</strong>：5.4（E21-0040）、6.3
+の制御の比重（E21-0046）、5.4 の限界（E21-0050）。</p>
+<p><strong>教材の節</strong>：5.4、6.3</p>
+<p><strong>原本の位置</strong>：E21-0040（reports/equipment/21_SHINRYO.md
+L120-124）；E21-0046（reports/equipment/21_SHINRYO.md
+L135-135）；E21-0050（reports/equipment/21_SHINRYO.md L141-141）</p>
+<p><strong>証拠・仮説の ID</strong>：C-SHINRYO-ER-011</p>
+<p><strong>誤答しやすい点</strong>：20%と13%を足して33%とする誤り。13%は20%の内数である。</p>
+<p><strong>成立条件・注意</strong>：運用段階の技術サービスが売上としてどの程度計上されているかは非開示（H-HVC-E-08、検証不能）。</p>
+<p><strong>検算</strong>：13/20 → 期待値 0.65（許容差 0）。validate.py
+で有理数計算により確認。</p>
+<h3 id="e21-q028">E21-Q028</h3>
+<p><strong>正解</strong>：熱源の効果の約3分の2が最適制御によるもので、プログラムは運用後も100回以上改修された
+→ 省エネ量の相当部分は運用段階での継続的な技術介入に依存する →
+熱源AI運転の地域冷暖房への展開（S-pAilot）も同じ構造をもつ →
+その運用便益（エネルギー費・快適性・歩留まり）は設備を所有・運転する顧客や熱供給事業者に帰属し、新菱へは工事代金・保守・システム提供として戻る（K
+→ 運用改善 → 顧客の便益） →
+しかし運用段階の技術サービスの売上は非開示で、還流の規模は観測できない →
+そのため運用期サービスの収益化（H-HVC-E-08）は検定不能として残る。</p>
+<p><strong>考え方</strong>：6.3（E21-0046、E21-0047）、6.5
+の価値の流れ（E21-0112）、13.3 の関係（E21-0194）、9.5
+の検定不能（E21-0172）、結論5（E21-0215）。</p>
+<p><strong>教材の節</strong>：6.3、6.5、13.3、9.5</p>
+<p><strong>原本の位置</strong>：E21-0046（reports/equipment/21_SHINRYO.md
+L135-135）；E21-0047（reports/equipment/21_SHINRYO.md
+L136-136）；E21-0112（reports/equipment/21_SHINRYO.md
+L259-259）；E21-0194（reports/equipment/21_SHINRYO.md
+L414-414）；E21-0172（reports/equipment/21_SHINRYO.md
+L377-377）；E21-0215（reports/equipment/21_SHINRYO.md L460-460）</p>
+<p><strong>証拠・仮説の ID</strong>：H-HVC-E-08</p>
+<p><strong>誤答しやすい点</strong>：運用で価値が生まれることから、新菱の収益も運用サービスで伸びていると推測する誤り。規模は観測できない。</p>
+<p><strong>成立条件・注意</strong>：これは共通モデルM5（運用価値は所有・運転主体に帰属）と同じ型。</p>
+<h3 id="e21-q029">E21-Q029</h3>
+<p><strong>正解</strong>：①更新周期を延ばし、更新時のエンボディドカーボンと工事費を同時に減らす（本館では30年超使用した配管と一部熱源機器を再利用）。②施工会社にとっては更新工事の機会を減らす方向にも働く。会社は防食・診断・長期保全計画を保守の商品としても提示している。③更新工事の減少と保守・診断の収益のどちらが大きいかは、売上の内訳がなく判断できない。15年は顧客施設の運用排出を数える会計上の期間、60年は建物のLCA上の期間で、どちらも設備の実際の更新周期（物理寿命）を直接表す値ではない。更新の実績周期は未取得である。</p>
+<p><strong>考え方</strong>：6.4
+の長寿命化の含意（E21-0079）と期間（E21-0080）、5.6
+の再利用の観測（E21-0078、E21-0072）。</p>
+<p><strong>教材の節</strong>：6.4、5.6、14.3</p>
+<p><strong>原本の位置</strong>：E21-0079（reports/equipment/21_SHINRYO.md
+L202-202）；E21-0080（reports/equipment/21_SHINRYO.md
+L203-203）；E21-0078（reports/equipment/21_SHINRYO.md
+L201-201）；E21-0072（reports/equipment/21_SHINRYO.md L183-183）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-032、C-SHINRYO-ER-006、C-SHINRYO-ER-010、C-SHINRYO-E-041、C-SHINRYO-ER-013</p>
+<p><strong>誤答しやすい点</strong>：15年や60年を設備の寿命と読む誤り。</p>
+<p><strong>成立条件・注意</strong>：同じ防食システムは新本社ビルの熱源配管にも採用された（E21-0078）。</p>
+<h3 id="e21-q032">E21-Q032</h3>
+<p><strong>正解</strong>：オフィス型は、在室に応じて外気量を制御し、外気負荷と送風動力を減らす（例：新本社ビルの画像解析型センサーで在室人数と分布を把握し「人がいる場所に必要な量の外気」を供給する制御）。弱点は、在室推定の誤差や局所的なCO2上昇への余裕を小さくすることで、空気質の結果指標（換気量の実測、CO2濃度の超過時間）は未開示である。そのため省エネと空気質の両立は、設計意図としては確認できるが、実際の運用結果としては未確認である。</p>
+<p><strong>考え方</strong>：6.2 の表と本文（E21-0030、E21-0031）、5.3
+の新本社ビルの制御（E21-0028）。</p>
+<p><strong>教材の節</strong>：6.2、5.3</p>
+<p><strong>原本の位置</strong>：E21-0031（reports/equipment/21_SHINRYO.md
+L97-97）；E21-0030（reports/equipment/21_SHINRYO.md
+L96-96）；E21-0028（reports/equipment/21_SHINRYO.md L88-92）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-E-023、C-SHINRYO-E-030、C-SHINRYO-ER-002、C-SHINRYO-ER-013、C-SHINRYO-ER-016</p>
+<p><strong>誤答しやすい点</strong>：制御の設計意図を運用結果と混同する誤り。</p>
+<p><strong>成立条件・注意</strong>：産業空調型は製品品質が制約でエネルギーが最小化の対象だが、効率値は自社主張（E21-0032）。</p>
+<h3 id="e21-q035">E21-Q035</h3>
+<p><strong>正解</strong>：①1,157÷2,292×100＝50.5%（約半数）。②施工管理が人材の中核を担う一方、運用段階の性能検証を担う資格者（CxPE
+5名）は小さい母数にとどまる。本館の熱源制御は運用1年で100回以上の改修を要し、運用段階の技術が施工後も研究・制御の技術者を必要とすることを示す。そこから、人材形成の重心（施工管理）と性能を出す仕事の所在（運用・制御）が一部ずれている可能性がある、とする。ただし配属・職務時間の実態データはなく、未確認である。</p>
+<p><strong>考え方</strong>：4.4 の資格者数（E21-0122）、5.1
+の従業員数（E21-0020）、6.5
+の人材の構成と人材形成（E21-0138、E21-0139）。</p>
+<p><strong>教材の節</strong>：4.4、5.1、6.5</p>
+<p><strong>原本の位置</strong>：E21-0122（reports/equipment/21_SHINRYO.md
+L283-283）；E21-0020（reports/equipment/21_SHINRYO.md
+L59-61）；E21-0138（reports/equipment/21_SHINRYO.md
+L306-306）；E21-0139（reports/equipment/21_SHINRYO.md L307-307）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-002、C-SHINRYO-E-048、C-SHINRYO-EF-001</p>
+<p><strong>誤答しやすい点</strong>：「ずれている」と断定する誤り。原本は可能性とし、未確認とする。</p>
+<p><strong>成立条件・注意</strong>：資格者数は資格保有者数で、職務の実態ではない。</p>
+<p><strong>検算</strong>：1157/2292*100 → 期待値 50.48（許容差
+0.01）。validate.py で有理数計算により確認。</p>
+<h3 id="e21-q037">E21-Q037</h3>
+<p><strong>正解</strong>：①空調設備工事3社は、2028年度目途の建築物LCA制度開始より前（2028年3月末まで）には自社施工建物のLCA結果を開示しない、と予測した。②新菱が本館のWLC段階別値を公表していたことが確認され、V-SHINRYO-ER-004
+で反証条件が成立した（contradicts）。③H-SHINRYO-ER-02：制度開始前の段階別開示は、自社（グループ）保有の研究・実証施設について、外部表彰・認証の審査資料と自社ニュースを経路とする形にとどまり、顧客の施工物件や統合報告書の定常KPIとしては開示されない。④反例
+K-SHINRYO-ER-001 を高砂・三機へ還元した。⑤W6Vは
+inconclusive（V-VAL-E-055）とし、反例を見た後に対象を「顧客の施工物件」へ狭めた事後的な修正にあたると指摘して、2026-12以降に公表される新しいデータだけで検定すべきとした。反例を見てから仮説を狭めると、その反例は新しい仮説を検定する証拠には使えないためである。</p>
+<p><strong>考え方</strong>：8.3・11.1（E21-0154）、9.3・11.4（E21-0169）、結論3（E21-0213）。</p>
+<p><strong>教材の節</strong>：8.3、9.3、11.1、12.2</p>
+<p><strong>原本の位置</strong>：E21-0154（reports/equipment/21_SHINRYO.md
+L351-351）；E21-0169（reports/equipment/21_SHINRYO.md
+L372-372）；E21-0213（reports/equipment/21_SHINRYO.md L456-458）</p>
+<p><strong>証拠・仮説の ID</strong>：H-HVC-E-03、H-SHINRYO-ER-02</p>
+<p><strong>誤答しやすい点</strong>：反証のきっかけになった本館の公表を、改訂版
+H-SHINRYO-ER-02 を支持する証拠として数える誤り。</p>
+<p><strong>成立条件・注意</strong>：H-SHINRYO-ER-02
+は登録済みだが未検証（inconclusive）。</p>
+<h3 id="e21-q038">E21-Q038</h3>
+<p><strong>正解</strong>：①将来像C（開示経路の拡大）のトリガーにあたる。顧客の施工物件または新本社ビルについてWLC段階別値が公表されれば、H-SHINRYO-ER-02
+は棄却され、開示は実証施設に限定されないことになる。②本館は自社保有の実証施設なので、将来像Cのトリガーには当たらない。H-SHINRYO-ER-02
+の主張（自社保有の実証施設・表彰経路にとどまる）と矛盾しない観測であり、W6Vの指摘どおり2026-12以降の新データとして検定に使うことになる（判定は独立検証が行う）。</p>
+<p><strong>考え方</strong>：将来像C（E21-0208）、W6Vの指摘（E21-0169）。</p>
+<p><strong>教材の節</strong>：16.1、9.3、11.4</p>
+<p><strong>原本の位置</strong>：E21-0208（reports/equipment/21_SHINRYO.md
+L442-444）；E21-0169（reports/equipment/21_SHINRYO.md L372-372）</p>
+<p><strong>証拠・仮説の ID</strong>：H-SHINRYO-ER-02</p>
+<p><strong>誤答しやすい点</strong>：新本社ビルも「自社グループの建物」だから実証施設と同じ扱いになると考える誤り。原本の将来像Cは新本社ビルを明示的にトリガーに含めている。</p>
+<p><strong>成立条件・注意</strong>：これは仮定の状況で、実際の公表の有無を述べるものではない。</p>
+<h3 id="e21-q040">E21-Q040</h3>
+<p><strong>正解</strong>：本タスクが登録した仮説は自己検証が禁止されているため、本タスクでは検証せず、判定は独立検証W6Vが行った（3件ともinconclusive）。「登録済み・現行」は正しいと確かめられたという意味ではなく、この章の現行仮説は
+H-SHINRYO-E-04（supports）と H-HVC-E-05（mixed）を除き判定が
+inconclusive か検証記録がないので、いずれも法則として扱わない。</p>
+<p><strong>考え方</strong>：10.4（E21-0168、E21-0169、E21-0170）、9.1
+の注意。</p>
+<p><strong>教材の節</strong>：10.4、9.1</p>
+<p><strong>原本の位置</strong>：E21-0168（reports/equipment/21_SHINRYO.md
+L371-371）；E21-0169（reports/equipment/21_SHINRYO.md
+L372-372）；E21-0170（reports/equipment/21_SHINRYO.md L373-373）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-002、H-SHINRYO-ER-01、H-SHINRYO-ER-02、H-SHINRYO-ER-03</p>
+<p><strong>誤答しやすい点</strong>：W6Vの inconclusive
+を「仮説が否定された」と読む誤り。判定不能であって反証ではない。</p>
+<p><strong>成立条件・注意</strong>：判定期日：ER-01は2027-12-31、ER-03は2027-07-31・2028-07-31、ER-02は2026-12以降の新データ。</p>
+<h3 id="e21-q042">E21-Q042</h3>
+<p><strong>正解</strong>：①新菱ではCat11比率が9割超で続いている（93.6%、95.5%）。②それでも反例は有効で、9割超は業界の定数ではない（三機では80%まで下がった）。③旧版の「採用率に律速される」という機構の部分は、Cat11が受注量で動くため観測できない。④旧版の棄却（H-HVC-E-06）は維持し、検証できる部分を
+H-SHINRYO-ER-01（受注連動、未検証）に置き換えた。</p>
+<p><strong>考え方</strong>：12.1 の表（E21-0148）と V-SHINRYO-ER-001
+の説明（E21-0151）、8.2、12.2 の改訂の流れ。</p>
+<p><strong>教材の節</strong>：12.1、12.2、8.2</p>
+<p><strong>原本の位置</strong>：E21-0148（reports/equipment/21_SHINRYO.md
+L339-339）；E21-0151（reports/equipment/21_SHINRYO.md L343-343）</p>
+<p><strong>証拠・仮説の
+ID</strong>：H-SHINRYO-E-03、H-HVC-E-06、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：新菱で9割超が続いていることを、反例が無効だった証拠と読む誤り。</p>
+<p><strong>成立条件・注意</strong>：「Cat11が受注量で動く」部分は
+H-SHINRYO-ER-01 として未検証。</p>
+<h3 id="e21-q043">E21-Q043</h3>
+<p><strong>正解</strong>：①同期の相関が最も強く、遅れ構造を支持するのはn=4の2期遅れだけである。②遅れの長さは確定できない（標本が4〜5点で、どの相関も不安定。同期の+0.95もFY2025の1点が支配する）。受注残が非開示のため、容量逼迫と受注時の再価格設定を識別できない。③判定は
+mixed。版は上げず、横断仮説 H-XE-02 の扱いに委ねた。</p>
+<p><strong>考え方</strong>：12.1 の V-SHINRYO-ER-003（E21-0153）、13.3
+の B/Q_out → m（E21-0191）、13.4。</p>
+<p><strong>教材の節</strong>：12.1、13.3、13.4</p>
+<p><strong>原本の位置</strong>：E21-0153（reports/equipment/21_SHINRYO.md
+L345-345）；E21-0191（reports/equipment/21_SHINRYO.md L411-411）</p>
+<p><strong>証拠・仮説の ID</strong>：H-HVC-E-01、H-XE-02</p>
+<p><strong>誤答しやすい点</strong>：同期+0.95を「受注が採算を決めることが示された」と強く読む誤り。1点が支配している。</p>
+<p><strong>成立条件・注意</strong>：相関は因果を示さず、標本は4〜5点。</p>
+<h3 id="e21-q044">E21-Q044</h3>
+<p><strong>正解</strong>：誤り。</p>
+<p><strong>考え方</strong>：12.1 の V-SHINRYO-ER-003
+では同期の相関が最大（+0.95）で、1期遅れは負（−0.40）、遅れ構造を支持するのはn=4の2期遅れだけで、遅れは未確定である（E21-0153）。H-SHINRYO-ER-03
+は W6V で
+inconclusive（V-VAL-E-056）で、判定期日（2027-07-31、2028-07-31）は未到来（E21-0170）。</p>
+<p><strong>教材の節</strong>：12.1、9.4、11.4、17.2</p>
+<p><strong>原本の位置</strong>：E21-0153（reports/equipment/21_SHINRYO.md
+L345-345）；E21-0170（reports/equipment/21_SHINRYO.md L373-373）</p>
+<p><strong>証拠・仮説の ID</strong>：H-SHINRYO-ER-03</p>
+<p><strong>誤答しやすい点</strong>：相関の一部（2期遅れ+0.75）だけを取り出して遅れ構造が確認されたと読む誤り。</p>
+<h3 id="e21-q047">E21-Q047</h3>
+<p><strong>正解</strong>：①新菱では原単位の非単調が成立するので、三機の単調減少は、主命題（売上原単位は単調に推移しない）が会社横断の一般則ではないことを示すにとどまり、mixedと両立する。②その数値はCat11の絶対量の前年比で、原単位の前年比は−15〜−37%である。③三機のCat11は売上の伸びと逆に単調に減少し、新菱のCat11は受注と同率で動いたので、同じ空調工事会社のCat11でも算定様式が異なるとみられる。排出モデルは業種単位ではなく算定アルゴリズム単位で層別するよう修正を提案した。</p>
+<p><strong>考え方</strong>：11.1 の H-HVC-E-05
+の留保（E21-0158）、13.5・13.6（E21-0197）。</p>
+<p><strong>教材の節</strong>：11.1、13.5、13.6</p>
+<p><strong>原本の位置</strong>：E21-0158（reports/equipment/21_SHINRYO.md
+L355-355）；E21-0197（reports/equipment/21_SHINRYO.md L419-419）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-HVC-E-012、C-SHINRYO-ER-007、H-HVC-E-05、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：絶対量の前年比と原単位の前年比を混同する誤り。</p>
+<p><strong>成立条件・注意</strong>：「新菱のCat11は受注と同率で動いた」は2023〜2025年度の観測で、受注連動の算定様式は
+H-SHINRYO-ER-01（未検証）。</p>
+<h3 id="e21-q050">E21-Q050</h3>
+<p><strong>正解</strong>：①影響なし4件、限定0件、結論に影響0件。②後継版は「1〜2期遅れ」を予測から外し、短工期型は受注伸び(t)と同時に動くとしたため、本文の留保（同期の相関が最大）が後継版では反証的でなくなるから。③仮説そのものの再検証は行っていない（本文の執筆者でも仮説の作成者でもない確認者が、旧版と後継版の差分と本文への影響を照合しただけ）。</p>
+<p><strong>考え方</strong>：12.3（E21-0174、E21-0177、E21-0179）。H-HVC-E-01
+→ H-SANKI-ER-01 も影響なし（E21-0175）。</p>
+<p><strong>教材の節</strong>：12.3</p>
+<p><strong>原本の位置</strong>：E21-0174（reports/equipment/21_SHINRYO.md
+L383-383）；E21-0177（reports/equipment/21_SHINRYO.md
+L389-389）；E21-0179（reports/equipment/21_SHINRYO.md
+L392-392）；E21-0175（reports/equipment/21_SHINRYO.md L387-387）</p>
+<p><strong>証拠・仮説の
+ID</strong>：H-XE-02、H-ALL-E-02、H-HVC-E-01、H-SANKI-ER-01</p>
+<p><strong>誤答しやすい点</strong>：後継版の登録を、後継版が検証済みになったことと読む誤り（H-ALL-E-02
+は後継版の検証記録なし）。</p>
+<h3 id="e21-q051">E21-Q051</h3>
+<p><strong>正解</strong>：B：受注残。非開示のため受注−売上の累積で代理する（FY2020起点で+291,891百万円）。代理値であり実測ではない。A：単体の有形固定資産の段差（31,744→2,886百万円）は観測値だが、移転先が新菱ホールディングスであることと資本関係は未確認の推論で、推論を含む変数である。E_corp：企業のScope3。仮説関係として
+Scope3≒k×Q_in（未検証）を置く。kは2023〜2025年度の3点で約17千t/十億円だが、全期間6点では成り立たない。</p>
+<p><strong>考え方</strong>：13.2
+の変数表（E21-0182、E21-0187、E21-0188）。</p>
+<p><strong>教材の節</strong>：13.2</p>
+<p><strong>原本の位置</strong>：E21-0182（reports/equipment/21_SHINRYO.md
+L400-400）；E21-0187（reports/equipment/21_SHINRYO.md
+L405-405）；E21-0188（reports/equipment/21_SHINRYO.md L406-406）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-003、C-SHINRYO-EF-002、H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：Bを実際の受注残と思い込む、A
+を観測値だけの変数と考える誤り。</p>
+<h3 id="e21-q052">E21-Q052</h3>
+<p><strong>正解</strong>：経路1：K → 運用改善 →
+顧客の便益。便益は所有者に帰属し、新菱へは保守・システム収入として戻るが、その規模は未観測。経路2：K
+→ 指名・提案機会 →
+Q_in（受注の入口）。実証施設の見学者2,000名超・表彰・学会発表が作用している可能性はあるが未観測（検証されていない考察）。どちらの規模も公開データでは観測できず、さらに
+m の上昇は同業と同期しているので、m
+の時系列からは技術の効果を識別できない。これが
+H-HVC-E-07（技術差別化）が検定不能とされる背景である（案件別の利益率データがない）。</p>
+<p><strong>考え方</strong>：13.3
+の関係と導出2（E21-0193、E21-0194、E21-0143）、9.5（E21-0171）、6.5（E21-0114）。</p>
+<p><strong>教材の節</strong>：13.3、9.5、6.5</p>
+<p><strong>原本の位置</strong>：E21-0193（reports/equipment/21_SHINRYO.md
+L413-413）；E21-0194（reports/equipment/21_SHINRYO.md
+L414-414）；E21-0143（reports/equipment/21_SHINRYO.md
+L319-319）；E21-0171（reports/equipment/21_SHINRYO.md
+L376-376）；E21-0114（reports/equipment/21_SHINRYO.md L261-261）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-ER-019、C-SHINRYO-ER-008、H-HVC-E-07</p>
+<p><strong>誤答しやすい点</strong>：技術の効果が無いと結論する誤り。識別できないのであって、効果の有無は判定されていない。</p>
+<h3 id="e21-q053">E21-Q053</h3>
+<p><strong>正解</strong>：①排出の計上は物理的な熱の流れではなく算定式の写像であり、E_corpは顧客施設の実際の効率を映さない。②法人の再編は連続的な流れではなく、境界の段差である。③知識は保存されない（共有されても減らず、件数で代理している）。標本は6期で、受注残と部門の内訳がない。したがってこれらの語彙は役割を整理するためだけの言葉で、回路のような保存則を当てはめたり、比喩から数量的な結論を引き出したりしてはいけない（N
+を「抵抗」と呼んでも値を測ったわけではない）。</p>
+<p><strong>考え方</strong>：13.6
+の適用範囲と囲み（E21-0200、E21-0201、E21-0202、E21-0203）。</p>
+<p><strong>教材の節</strong>：13.6</p>
+<p><strong>原本の位置</strong>：E21-0200（reports/equipment/21_SHINRYO.md
+L424-424）；E21-0201（reports/equipment/21_SHINRYO.md
+L425-425）；E21-0202（reports/equipment/21_SHINRYO.md
+L426-426）；E21-0203（reports/equipment/21_SHINRYO.md L427-427）</p>
+<p><strong>誤答しやすい点</strong>：回路の保存則をそのまま当てはめ、たとえば排出が受注から売上へ「流れる」と読む誤り。</p>
+<h3 id="e21-q054">E21-Q054</h3>
+<p><strong>正解</strong>：①向きは共通。②新菱は受注残を開示していないため容量変数を直接観測できず、受注−売上の累積で代理するしかない。③FY2025は受注の急増と採算の急上昇が同じ期に起きたので、クラスタモデルが想定する「1〜2期遅れ」とは一部合わない（修正として遅れの長さは未確定のまま残した）。新菱固有の要素：単体資産の大幅な切り離し（移転先は推論、資本関係は未確認）と、自社実証建物を経由した定量開示。</p>
+<p><strong>考え方</strong>：13.5（E21-0196、E21-0199）、13.6
+の修正（E21-0191）。</p>
+<p><strong>教材の節</strong>：13.5、13.6</p>
+<p><strong>原本の位置</strong>：E21-0196（reports/equipment/21_SHINRYO.md
+L418-418）；E21-0199（reports/equipment/21_SHINRYO.md
+L421-421）；E21-0191（reports/equipment/21_SHINRYO.md L411-411）</p>
+<p><strong>誤答しやすい点</strong>：「1〜2期遅れが新菱で否定された」と強く言う誤り。原本は一部合わない・未確定とする。</p>
+<h3 id="e21-q055">E21-Q055</h3>
+<p><strong>正解</strong>：根拠：単体の有形固定資産の段差（FY2025に31,744→2,886百万円）と、新本社ビルの施主名（新菱ホールディングス）という2つの観測と整合する推論である。事実への格上げの条件：資本関係・移転方式を直接示す資料が得られること（将来像E：同社の開示、登記で資本関係・賃貸借が判明する、METI資料の原本が取得できる）。否定されれば単体資産の減少の解釈と境界Aを見直す。監査後に原本を再取得して読んだ結果、施主名・所在地・認証・制御方式・施工体制は裏づけられたが、資本関係、持株会社かどうか、土地・建物の所有・賃貸関係、旧本社の土地の移転元・方式・時期は原文に書かれていなかった。</p>
+<p><strong>考え方</strong>：14.2（E21-0094、E21-0210）、14.1（E21-0217）、16.3（E21-0216）。</p>
+<p><strong>教材の節</strong>：14.2、14.1、16.1、16.3</p>
+<p><strong>原本の位置</strong>：E21-0094（reports/equipment/21_SHINRYO.md
+L229-229）；E21-0210（reports/equipment/21_SHINRYO.md
+L448-450）；E21-0217（reports/equipment/21_SHINRYO.md
+L476-482）；E21-0216（reports/equipment/21_SHINRYO.md L464-475）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-003、C-SHINRYO-ER-013、C-SHINRYO-ER-014、C-SHINRYO-ER-001、C-SHINRYO-ER-002、C-SHINRYO-ER-003、C-SHINRYO-ER-004、C-SHINRYO-ER-005、C-SHINRYO-ER-006、C-SHINRYO-ER-007、C-SHINRYO-ER-008、C-SHINRYO-ER-009、C-SHINRYO-ER-010、C-SHINRYO-ER-011、C-SHINRYO-ER-012、C-SHINRYO-ER-015、C-SHINRYO-ER-016、C-SHINRYO-ER-017、C-SHINRYO-ER-018、C-SHINRYO-ER-019、C-SHINRYO-ER-020、C-SHINRYO-ER-021、C-SHINRYO-E-001、C-SHINRYO-E-002、C-SHINRYO-E-003、C-SHINRYO-E-004、C-SHINRYO-E-005、C-SHINRYO-E-006、C-SHINRYO-E-007、C-SHINRYO-E-008、C-SHINRYO-E-009、C-SHINRYO-E-010、C-SHINRYO-E-011、C-SHINRYO-E-012、C-SHINRYO-E-013、C-SHINRYO-E-014、C-SHINRYO-E-015、C-SHINRYO-E-016、C-SHINRYO-E-017、C-SHINRYO-E-018、C-SHINRYO-E-019、C-SHINRYO-E-020、C-SHINRYO-E-021、C-SHINRYO-E-022、C-SHINRYO-E-023、C-SHINRYO-E-024、C-SHINRYO-E-025、C-SHINRYO-E-026、C-SHINRYO-E-027、C-SHINRYO-E-028、C-SHINRYO-E-029、C-SHINRYO-E-030、C-SHINRYO-E-031、C-SHINRYO-E-032、C-SHINRYO-E-033、C-SHINRYO-E-034、C-SHINRYO-E-035、C-SHINRYO-E-036、C-SHINRYO-E-037、C-SHINRYO-E-038、C-SHINRYO-E-039、C-SHINRYO-E-040、C-SHINRYO-E-041、C-SHINRYO-E-042、C-SHINRYO-E-043、C-SHINRYO-E-044、C-SHINRYO-E-045、C-SHINRYO-E-046、C-SHINRYO-E-047、C-SHINRYO-E-048、C-SHINRYO-E-049、C-SHINRYO-E-050、C-SHINRYO-E-051、C-SHINRYO-E-052、C-SHINRYO-E-053、C-SHINRYO-E-054、C-SHINRYO-E-055、C-HVC-E-017、C-HVC-E-019、C-TAKASAGO-ER-007、C-SHINRYO-EF-001、C-SHINRYO-EF-002、H-SHINRYO-E-04</p>
+<p><strong>誤答しやすい点</strong>：施主名が裏づけられたことで、移転先も裏づけられたと考える誤り。</p>
+<p><strong>成立条件・注意</strong>：確認・否定のどちらの場合も本体の固定費と資本効率の解釈が変わる（E21-0210）。</p>
+<h3 id="e21-q057">E21-Q057</h3>
+<p><strong>正解</strong>：①トリガー（21%以上で受注−売上が正）の一方に当たる（原本のトリガーは第71期・第72期の両方）。受注時の再価格設定が完成工事に反映される構造（H-SHINRYO-ER-03、H-XE-02）が支持される方向の観測で、第72期も同様なら将来像Aが成立する。②20%未満に戻り同業が低下していないので、反対方向に当たり、FY2025は一時的要因だったことになる。どちらの場合も、遅れの長さ（同期か1〜2期か）は未確定のまま残る（同期+0.95、1期遅れ−0.40、2期遅れ+0.75、n=4〜5）。また判定は独立検証W6Vが判定期日（2027-07-31、2028-07-31）に行う。</p>
+<p><strong>考え方</strong>：将来像A（E21-0206）、16.1
+の前置き（E21-0205：予測ではなくトリガーを観測したときにどの構造が支持されるか）、16.2
+の遅れの注意（E21-0191）、9.4（E21-0170）。</p>
+<p><strong>教材の節</strong>：16.1、16.2、9.4</p>
+<p><strong>原本の位置</strong>：E21-0206（reports/equipment/21_SHINRYO.md
+L434-437）；E21-0205（reports/equipment/21_SHINRYO.md
+L432-432）；E21-0191（reports/equipment/21_SHINRYO.md
+L411-411）；E21-0170（reports/equipment/21_SHINRYO.md L373-373）</p>
+<p><strong>証拠・仮説の ID</strong>：H-SHINRYO-ER-03、H-XE-02</p>
+<p><strong>誤答しやすい点</strong>：第71期の1期だけで将来像Aが確定したと考える誤り。また将来像を業績予測として読む誤り。</p>
+<p><strong>成立条件・注意</strong>：数値は教材用の仮定値で、第71期の実績ではない。</p>
+<p><strong>仮定値の注意</strong>：FY2026の連結売上総利益率21.5%・19.0%、受注−売上が正、同業が低下していないことは教材用の仮定値（実データではない）。21%・20%のトリガーは原本の値。</p>
+<h3 id="e21-q058">E21-Q058</h3>
+<p><strong>正解</strong>：開示された場合：H-HVC-E-08（運用段階サービスの収益化）を再登録して検定できる。開示されないままの場合：運用価値は顧客側（所有・運転主体）に帰属する型（共通モデルM5）が続くと読む。</p>
+<p><strong>考え方</strong>：将来像D（E21-0209）、9.5
+の検定不能（E21-0172）、6.5 の価値の流れ（E21-0112）。</p>
+<p><strong>教材の節</strong>：16.1、9.5、6.5</p>
+<p><strong>原本の位置</strong>：E21-0209（reports/equipment/21_SHINRYO.md
+L445-447）；E21-0172（reports/equipment/21_SHINRYO.md
+L377-377）；E21-0112（reports/equipment/21_SHINRYO.md L259-259）</p>
+<p><strong>証拠・仮説の ID</strong>：H-HVC-E-08</p>
+<p><strong>誤答しやすい点</strong>：開示されれば H-HVC-E-08
+が支持されると決めつける誤り。開示は検定を可能にするだけである。</p>
+<h3 id="e21-q059">E21-Q059</h3>
+<p><strong>正解</strong>：採算：新菱はFY2022→FY2025に+7.9ptで、高砂+11.3pt・三機+8.7ptと同時期の上昇。保守比率：新菱は開示なし。高砂は13期で7.39%〜8.79%、三機ファシリティ部門は2〜7%。不動産：新菱は単体資産の大幅な減少（移転先は推論）。三機は不動産事業を部門として保持し、そのような減少の証拠はない。学術成果：新菱212件、高砂211件、三機104件で新菱は上場2社と同等以上。Cat11：新菱は受注と同率で動き、三機は売上の伸びと逆に単調に減少。注意：GHG（4〜3月）と財務（10〜9月）の集計期間のずれを常に考慮すること、新菱は受注残・部門別売上・保守比率を開示しておらず同じ変数で比べられない項目が多いこと（ほか、Cat11は会社で算定様式が違うとみられること、WLC開示の先行性は判断しないこと）。</p>
+<p><strong>考え方</strong>：15.1
+の表（E21-0097、E21-0098、E21-0109、E21-0110、E21-0111、E21-0197）と
+15.2。</p>
+<p><strong>教材の節</strong>：15.1、15.2</p>
+<p><strong>原本の位置</strong>：E21-0097（reports/equipment/21_SHINRYO.md
+L234-234）；E21-0098（reports/equipment/21_SHINRYO.md
+L235-237）；E21-0109（reports/equipment/21_SHINRYO.md
+L254-254）；E21-0110（reports/equipment/21_SHINRYO.md
+L255-255）；E21-0111（reports/equipment/21_SHINRYO.md
+L256-256）；E21-0197（reports/equipment/21_SHINRYO.md L419-419）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-HVC-E-006、C-HVC-E-019、C-TAKASAGO-ER-007、C-HVC-E-023、C-HVC-E-024、C-SHINRYO-EF-003、C-SHINRYO-ER-017、C-XE-015、C-HVC-E-012、C-SHINRYO-ER-007</p>
+<p><strong>誤答しやすい点</strong>：高砂の保守比率を旧記録の「12年間7.8〜8.4%」で覚える誤り（抜粋年の範囲で訂正済み）。</p>
+<h3 id="e21-q060">E21-Q060</h3>
+<p><strong>正解</strong>：①観測：新菱冷熱は空調・熱源・クリーン/ドライ環境の設計施工を本体で担う技術判断型の法人で、研究拠点と自社実証建物を通じて制御技術と定量開示を外部へ出している。②推論：FY2025に利益率と受注が急上昇し単体の有形固定資産が91%減少、翌年新本社が新菱ホールディングスを施主として竣工した。不動産保有が同社側へ移ったという解釈は推論で、資本関係は未確認。③検証の結果：採算の上昇は同業と同期し技術差別化に帰属できない。H-HVC-E-03
+は新菱自身の公表で反証（contradicts）された。④仮説（未検証）：Scope3は受注に連動して計上され、顧客施設の運用改善を映す指標として機能していない可能性がある（H-SHINRYO-ER-01）。根拠は3点だけで、全期間の変動係数と集計期間のずれは不利。⑤考察：設備の技術的な価値の多くは顧客と熱供給事業者の運用段階で生じ、新菱への還流の規模は公開データでは観測できない。</p>
+<p><strong>考え方</strong>：1.1 の5点（E21-0211〜E21-0215）と 7.3
+の強さの表。</p>
+<p><strong>教材の節</strong>：1.1、7.3</p>
+<p><strong>原本の位置</strong>：E21-0211（reports/equipment/21_SHINRYO.md
+L454-454）；E21-0212（reports/equipment/21_SHINRYO.md
+L455-455）；E21-0213（reports/equipment/21_SHINRYO.md
+L456-458）；E21-0214（reports/equipment/21_SHINRYO.md
+L459-459）；E21-0215（reports/equipment/21_SHINRYO.md L460-460）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-003、H-SHINRYO-ER-01、H-HVC-E-03</p>
+<p><strong>誤答しやすい点</strong>：②の移転や④の受注連動を確定した事実として書く誤り。</p>
+<h3 id="e21-q061">E21-Q061</h3>
+<p><strong>正解</strong>：①約1年 ②同期 ③仮説（H-SHINRYO-ER-01、未検証）
+④段差（段差は観測、移転先は推論） ⑤エンボディド ⑥仮定</p>
+<p><strong>考え方</strong>：13.3 の関係（E21-0190：D→Q_in→B→Q_out
+で約1年、E21-0192：Q_in→E_corp は同期で仮説、E21-0195：A
+は段差として作用）と E_bldg＝エンボディド＋運用（E21-0189）。13.2
+の仮定は、矢印は因果の仮定で括弧は遅れを示すとする（E21-0190）。</p>
+<p><strong>教材の節</strong>：13.2、13.3</p>
+<p><strong>原本の位置</strong>：E21-0190（reports/equipment/21_SHINRYO.md
+L410-410）；E21-0192（reports/equipment/21_SHINRYO.md
+L412-412）；E21-0195（reports/equipment/21_SHINRYO.md
+L415-415）；E21-0189（reports/equipment/21_SHINRYO.md L407-407）</p>
+<p><strong>証拠・仮説の ID</strong>：H-SHINRYO-ER-01</p>
+<p><strong>誤答しやすい点</strong>：矢印を検証済みの因果と読む誤り。</p>
+<p><strong>成立条件・注意</strong>：B/Q_out → m
+の遅れ構造は未確定（E21-0191）。</p>
+<h3 id="e21-q066">E21-Q066</h3>
+<p><strong>正解</strong>：資産の移転先が新菱ホールディングスであるという推論が正しければ、資産を持つ側（新菱ホールディングス）と技術を売る側（新菱冷熱）が分かれたことになる。新本社のように、グループの建物でもゼネコン・設計事務所を介した外部と同じ契約構造で設備工事を受ける形が見える（新本社の資金・所有は施主の新菱ホールディングス）。ただし、これは推論が正しいことを条件とした見方で、賃貸借関係や費用負担は未確認である。</p>
+<p><strong>考え方</strong>：6.5（E21-0113）、4.3 の表（E21-0085）。</p>
+<p><strong>教材の節</strong>：6.5、4.3</p>
+<p><strong>原本の位置</strong>：E21-0113（reports/equipment/21_SHINRYO.md
+L260-260）；E21-0085（reports/equipment/21_SHINRYO.md L217-217）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-SHINRYO-EF-003、C-SHINRYO-ER-013</p>
+<p><strong>誤答しやすい点</strong>：グループ内取引の構造を確認済みの事実として書く誤り。</p>
+<h3 id="e21-q068">E21-Q068</h3>
+<p><strong>正解</strong>：①後継版は役割を「建物設備の領域での」技術判断に限定した。新菱本体は建物設備の設計・施工を担うので、後継版でも本体名義に現れる側に入り、保守子会社の0件は後継版の役割に保守だけの受託が含まれないことと整合する（保守子会社が運転まで受託しているかは未確認だが判定は変わらない）。②後継版は現場燃料を活動量ではないとして外し、活動量代理と原単位のどちらが支配するかで判定する。2025年度の−16.8%を係数・調達属性で説明する部分は調達属性項として維持され、2022年度のScope1+176%は事前定義の活動量代理と照合するまで「開示事象も活動量の変化も伴わない変化」の候補である。カテゴリ11が算定アルゴリズムで決まるという部分も維持される。いずれも影響なし。</p>
+<p><strong>考え方</strong>：12.3
+の表と各行の読み替え（E21-0176、E21-0178）。</p>
+<p><strong>教材の節</strong>：12.3</p>
+<p><strong>原本の位置</strong>：E21-0176（reports/equipment/21_SHINRYO.md
+L388-388）；E21-0178（reports/equipment/21_SHINRYO.md L390-390）</p>
+<p><strong>証拠・仮説の
+ID</strong>：C-MEC-ER-005、H-XE-01、H-ALL-E-01、H-XE-03、H-ALL-EF-03</p>
+<p><strong>誤答しやすい点</strong>：後継版が登録されたことで本文の判定が無効になったと考える誤り。</p>
+<p><strong>成立条件・注意</strong>：後継版の H-ALL-E-01・H-ALL-EF-03
+は検証記録なし。</p>
+</body>
+</html>

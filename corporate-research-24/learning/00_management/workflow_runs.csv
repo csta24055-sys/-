@@ -10,10 +10,11 @@ wf_0f20e461-393,wmx3jids2,learn_full2.js,E23;E11;G11;G04;G10;E25,同上,同上,2
 wf_b80fd49c-432,wpvabhmgl,learn_full2.js,G02;E16;G24;E13;G20;E03,同上,同上,2026-12-06T23:57Z,stopped 2026-12-07T00:55Z（利用者の指示で重複・反復の監査を縮小。write・qa は全章完了。solve1 は完了分を保存し、未完了の solve1 と judge1・solve2・judge2 は実行しない）
 wf_09f0fd3d-64a,w12d23n57,learn_full2.js,E19;E04;E14;E01;G19;G25,同上,同上,2026-12-06T23:57Z,stopped 2026-12-07T00:55Z（利用者の指示で重複・反復の監査を縮小。write・qa は全章完了。solve1 は完了分を保存し、未完了の solve1 と judge1・solve2・judge2 は実行しない）
 wf_13c5dead-44a,w2rc6tp93,learn_full.js（skip_write・skip_qa）,G15;E20,solve1;judge1;solve2;judge2,opus-high,2026-12-07T00:01Z,completed（G15 73問・E20 74問すべて最終 pass）
-agent:cross-G,（Agent）,—,G-X,write,opus-medium,2026-12-07T00:56Z,running
+agent:cross-G,（Agent）,—,G-X,write,opus-medium,2026-12-07T00:56Z,completed（53問、validate 合格）
 agent:cross-E,（Agent）,—,E-X,write,opus-medium,2026-12-07T00:56Z,completed（53問、validate 合格）
 agent:review-1,（Agent）,—,E08;E10;E12;E17;E20;E23;E24;E25,review（指摘・不一致・抜き取り・監査候補のみ）,opus-medium,2026-12-07T00:59Z,running
 agent:review-2,（Agent）,—,E03;E04;E07;E09;E13;E14;E16;E21;E22,同上,opus-medium,2026-12-07T00:59Z,running
 agent:review-3,（Agent）,—,E01;E02;E05;E06;E11;E15;E18;E19,同上,opus-medium,2026-12-07T00:59Z,running
 agent:review-4,（Agent）,—,G01;G04;G05;G06;G07;G08;G12;G17;G18;G19;G22;G24,同上,opus-medium,2026-12-07T00:59Z,running
 agent:review-5,（Agent）,—,G02;G03;G09;G10;G11;G13;G14;G15;G16;G20;G21;G23;G25,同上,opus-medium,2026-12-07T00:59Z,running
+agent:cross-sample,（Agent）,—,G-X;E-X,抜き取り確認（各層6問）,opus-medium,2026-12-07T01:03Z,running

@@ -1,0 +1,14 @@
+{
+ "label": "cross-write:G",
+ "run": "agent（Opus・medium）",
+ "result": {
+  "report_id": "G-X",
+  "files": [
+   "learning/07_questions/G-X.json",
+   "learning/08_answers/G-X.json",
+   "learning/code/cross/gen_gx.py（作成者の生成スクリプトの写し）"
+  ],
+  "validator_ok": true,
+  "notes": "53問（構造理解42・暗記11、初級3・中級23・上級27）。仮説は版と検証状態を添え法則として問わない。仮定値は2問（二峰の中央値、ΔlnER の分解）で問題文と assumed_values_note に明記。check 付き4問。企業間比較は G25 と各社15節に書かれたものだけ。設備層の内容は含めない。in_textbook は全問 false。"
+ }
+}

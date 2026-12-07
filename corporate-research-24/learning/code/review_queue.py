@@ -22,7 +22,7 @@
 4. 抜き取り（決定的。問題 ID のハッシュ順）
    - machine_only の章：各章 4 問（構造理解・上級／構造理解・中級／暗記・初級／計算または応用）
    - 解き手が解いた章：solver_ok_unverified から各章 2 問（解き手の答えと公式解答の照合）
-   - 横断問題：各層 6 問
+   - 横断問題：各層 6 問（暗記は水準を問わない。初級の問題が少ないため）
 出力：12_audit/solver_match.csv、12_audit/review_queue/<ID>.json、12_audit/review_queue/summary.json
 """
 import csv, hashlib, json, os, re, sys
@@ -232,7 +232,7 @@ def main():
             picks = []
             for cond in (lambda q: q.get("category") == "構造理解" and q.get("level") == "上級",
                          lambda q: q.get("category") == "構造理解" and q.get("level") == "中級",
-                         lambda q: q.get("category") == "暗記" and q.get("level") == "初級",
+                         (lambda q: q.get("category") == "暗記") if rid.endswith("-X") else (lambda q: q.get("category") == "暗記" and q.get("level") == "初級"),
                          lambda q: q.get("type") in ("数理モデル計算", "新条件への応用", "反例解釈")):
                 c = [q for q in pick([x for x in mo if cond(x)], 3, "smp") if q not in picks]
                 if c:
