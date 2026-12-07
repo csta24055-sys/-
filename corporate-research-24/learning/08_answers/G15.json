@@ -339,12 +339,15 @@
    "5.3",
    "7.1"
   ],
-  "original_location": "G15-0067（reports/general/15_SHIMIZU.md L150-152）; G15-0127（reports/general/15_SHIMIZU.md L310-314）",
+  "original_location": "G15-0067（reports/general/15_SHIMIZU.md L150-152）; G15-0127（reports/general/15_SHIMIZU.md L310-314）; G15-0017（reports/general/15_SHIMIZU.md L39-39）",
   "evidence_ids": [
    "C-SHIMIZU-GR-003",
    "C-SHIMIZU-GR-002",
    "C-SHIMIZU-GF-003",
-   "C-SHIMIZU-GF-008"
+   "C-SHIMIZU-GF-008",
+   "C-SHIMIZU-G-005",
+   "C-SHIMIZU-G-007",
+   "C-SHIMIZU-G-008"
   ],
   "hypothesis_ids": [],
   "common_errors": "「865億円が793億円の内訳」なので100%以下になるはずと考える。",
@@ -1104,7 +1107,7 @@
    "13.3",
    "7.3"
   ],
-  "original_location": "G15-0171（reports/general/15_SHIMIZU.md L436-436）; G15-0172（reports/general/15_SHIMIZU.md L437-437）; G15-0182（reports/general/15_SHIMIZU.md L449-450）; G15-0129（reports/general/15_SHIMIZU.md L318-321）",
+  "original_location": "G15-0171（reports/general/15_SHIMIZU.md L436-436）; G15-0172（reports/general/15_SHIMIZU.md L437-437）; G15-0182（reports/general/15_SHIMIZU.md L449-450）; G15-0129（reports/general/15_SHIMIZU.md L318-321）; G15-0180（reports/general/15_SHIMIZU.md L446-446）",
   "evidence_ids": [
    "C-XG-002",
    "C-SHIMIZU-GR-002",
@@ -1124,7 +1127,7 @@
  },
  {
   "id": "G15-Q043",
-  "answer": "合計2兆5,687億円で約1.74年分（教材の「約1.7年分」）。容量C1（固定価格の手持ち工事＝受注残）に対応する。",
+  "answer": "合計2兆5,687億円で約1.74年分（教材の「約1.7年分」）。容量C1（固定価格の手持ち工事＝受注残）に対応する。この受注残が時間遅れτ（1〜3年）を経て損失認識に至る。",
   "reasoning": "18,933＋6,754＝25,687億円、25,687÷14,774＝1.738…≒1.74年（G15-0029）。教材13.2：容量C1は固定価格の手持ち工事（受注残）で、繰越2兆5,687億円＝建設売上の約1.7年分（G15-0173）。",
   "prerequisites": [
    "教材5.4・13.2節の内容"
@@ -1133,10 +1136,11 @@
    "5.4",
    "13.2"
   ],
-  "original_location": "G15-0029（reports/general/15_SHIMIZU.md L75-77）; G15-0173（reports/general/15_SHIMIZU.md L438-438）",
+  "original_location": "G15-0029（reports/general/15_SHIMIZU.md L75-77）; G15-0173（reports/general/15_SHIMIZU.md L438-438）; G15-0174（reports/general/15_SHIMIZU.md L439-439）",
   "evidence_ids": [
    "C-SHIMIZU-G-037",
-   "M-SHIMIZU-G-036"
+   "M-SHIMIZU-G-036",
+   "C-GCN-G-026"
   ],
   "hypothesis_ids": [],
   "common_errors": "建築の繰越高だけで割ってしまう。",

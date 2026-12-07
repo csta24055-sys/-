@@ -1,0 +1,16 @@
+{
+ "label": "qa:G15",
+ "run": "wf_0a72f9be-daa",
+ "agent_id": "a0a06cd13f5736002",
+ "result": {
+  "report_id": "G15",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G15.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G15.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G15.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "G15 の問題・解答・暗記カードを書き、`python3 -B learning/code/validate.py G15 --stage=qa` は problems 空（ok=true、終了コード 0）で通った。他のファイルは変えておらず、git 操作もしていない。\n\n問題数は 73 問。暗記 19 問、構造理解 54 問。教材 18 節に差し込む in_textbook=true の問題は 8 問で、初級が中心。\n\n形式の内訳：\n- 数理モデル計算 11\n- 一問一答 9\n- 理由説明 9\n- 正誤 7\n- 成立条件 6\n- 選択 5\n- 資料・グラフ読み取り 5\n- 新条件への応用 5\n- 穴埋め 4\n- 比較 4\n- 記述 3\n- 用語説明 2\n- 反例解釈 2\n- 因果 1\n14 形式をすべて使っている。\n\n計算問題：\n- 11 問すべてに check（式と期待値）を付け、検査器の検算で全件一致した。\n- 9 問は原本の数値で計算する。例は、経常利益の倍率 6.51、建設セグメントの変化率 −57.2%、引当金残高の倍率 1.92、受注残 1.74 年分、成長投資の経過按分 0.98、契約社員の減少率 −90.9%。\n- 2 問は教材用の仮定値で計算する。H-SHIMIZU-GR-01 の予測 1 を当てはめる問題と、還元式の計算問題である。問題文に「教材用の仮定値（実データではない）」と明記し、uses_assumed_values を true にした。\n\n網羅：\n- 重要度表の S・A の単位は、問題・解答・暗記カードのどれかですべて扱った（スクリプトで確認）。\n- S の単位は、すべて問題の unit_ids に入っている。\n- 主要な反例（K-SHIMIZU-GR-001、K-GCN-G-014、返却された 5 件）、類推が破綻する 3 点、適用範囲、統治データベースの限界、監査状況を問題にした。\n\n仮説の扱い：\n- 現状と判定は原本のとおりに書いた。例：H-GCN-G-001 は棄却で contradicts、H-SHIMIZU-GR-01・GR-02 は登録済みで判定は 2029-06、H-GCN-G-002 は supports（中間）、H-GCN-G-003 は検証不能、H-XG-01 と H-XG-03 は旧版で後継版がある。\n- どれも法則としては問わず、解答の conditions で注意を書いた。\n\n選択・正誤は、教材の記述だけで他の選択肢が誤りと言える作りにした。\n\n解答の reasoning には、教材の節と単位 ID を書いた。original_location（原本の行番号）と evidence_ids は、packets/G15.md から機械的に入れた。\n\n暗記カードは 70 枚で、S・A の論点から作った。\n\n教材の扱いで気づいた点（教材はそのまま）：\n- 教材 12.2 と 14.4 が引く G15-0218 は、原本の自動生成ブロック（監査状況）である。重要度表には載っていないが、単位としては実在するので検査は通る。問題では、K-SHIMIZU-GR-001 の独立再検証と監査状況を説明する根拠として使った。\n\n問題生成スクリプト（作業用）：/tmp/claude-0/s/525046745842/scratchpad/gen_g15.py"
+ }
+}

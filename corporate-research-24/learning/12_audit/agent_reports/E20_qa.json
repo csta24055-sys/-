@@ -1,0 +1,16 @@
+{
+ "label": "qa:E20",
+ "run": "wf_0a72f9be-daa",
+ "agent_id": "a9f5c468f1921ae70",
+ "result": {
+  "report_id": "E20",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E20.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E20.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E20.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E20 の問題・解答・暗記カードを書き、検査を通した。\n\n- 問題数：74 問（暗記 34 問、構造理解 40 問）。水準は初級・中級・上級を混ぜた（作成時点では初級 28・中級 33・上級 12。その後に足した 1 問は中級）。\n- 形式の内訳（14 形式すべてを使った）：一問一答 22、理由説明 10、数理モデル計算 9、選択 6、正誤 5、新条件への応用 5、資料・グラフ読み取り 4、反例解釈 3、記述 3、成立条件 2、比較 2、用語説明 1、因果 1、穴埋め 1。\n- 確認問題（in_textbook: true）：7 問（Q001, Q002, Q007, Q014, Q022, Q040, Q050）。ほとんどが初級。\n- 暗記カード：45 枚。S・A の論点から作った。\n\n**網羅**\n- 重要度表の S の単位は、すべてどこかの問題で扱った。A の単位もすべて扱った。\n- 主要な反例を扱った：K-HVC-E-001・002・003・006、K-XE-007、K-SHINRYO-ER-001。登録されていない反例候補（FY2026上期の同業非同期）も扱った。\n- 主要な成立条件・限界を扱った：利益率の定義の違い、上期の連結値は代理値であること、因果を断定できないこと、買収による不連続、未開示事項、比喩の破綻点。\n\n**仮説の扱い**\n仮説は現状のまま問い、法則としては問わない。\n- 旧版・棄却：H-TAKASAGO-E-01、H-TAKASAGO-E-03、H-HVC-E-03。\n- mixed のため改版：H-HVC-E-02。\n- 登録済み・判定は inconclusive：H-TAKASAGO-ER-01。\n- 登録済み・未確立：H-SHINRYO-ER-02。\n- 後継版確認による読み替え：H-HVC-E-01→H-SANKI-ER-01、H-XE 系→H-ALL 系。\n\n**計算問題**\n- 検算式 check は 16 問に付け、16 件すべてが期待値と一致した。\n- 原本の数値で計算したもの：上期の産業比率 54.60%、ミックス効果の上限 2.18pt が乖離 4.8pt の約 45.42%、Scope1,2 は Scope3 の約 0.15%、Scope3 原単位 約 1,274t/億円、GWP の低下 約 77.75%、保守比率 約 7.86% など。\n- 教材用の仮定値を使った問題は 3 問（Q029, Q030, Q041）。問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にし、解答の assumed_values_note にも記した。\n\n**解答の書き方**\n- reasoning には教材の節と原本の単位 ID を示した。\n- original_location は units.jsonl から機械的に作った（原本 reports/equipment/20_TAKASAGO.md の行範囲）。\n- evidence_ids は、単位に付いている claims・counterexamples・validations の ID を入れた。\n\n**検査結果**\n`python3 -B learning/code/validate.py E20 --stage=qa` の結果は ok: true、problems は空。\n\n**その他**\n- 生成スクリプトは作業用の /tmp/claude-0/s/525046745842/scratchpad/gen_e20.py に置いた（成果物ではない）。\n- 上の 3 ファイル以外は変えていない。git 操作もしていない。"
+ }
+}
