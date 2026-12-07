@@ -505,6 +505,14 @@ W1 は共有仮説を見ずに独立初期考察を作って凍結した〔G17-0
 
 ## 11. 検証結果
 
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-TAISEI-GR-01（v2）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-G-013:inconclusive
+> - H-TAISEI-GR-02（v3）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-G-016:inconclusive
+> - H-XG-01（v1）：旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）　検証記録：V-TAISEI-GR-008:inconclusive；V-KANDENKO-GR-010:inconclusive；V-SHINRYO-GR-008:mixed；V-SANKI-GR-011:mixed；V-KAJIMA-GR-009:supports；V-TAKASAGO-GR-010:inconclusive；V-EXEO-GR-009:mixed；V-ALL-G-011:mixed；V-KRV-G-008:contradicts
+<!-- LEDGER-STATUS:END -->
+
 ### 11.1 判定の一覧（表3の要約）【中級】
 
 | 判定 | 該当する仮説 | 単位 |

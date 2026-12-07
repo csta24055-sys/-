@@ -1,0 +1,8 @@
+{
+ "label": "review-4",
+ "run": "agent（Opus・medium）",
+ "result": {
+  "report_id": "G01;G04;G05;G06;G07;G08;G12;G17;G18;G19;G22;G24",
+  "notes": "全項目記録、validate 全章合格。flagged 計 pass 15・fixed 42・solver_error 0（G05 2/11、G06 3/6、G17 8/10、G18 2/8、G24 0/7）。抜き取り独立解答 28/28 一致、比較サンプル 10/10 一致。候補 no_issue 24・fixed 6（G01 2：H-PWR-G-06 を v1 旧版・総合判定 mixed と明記、G18 1：シナリオ4の仮説帰属の復元、G19 1：観測点の判定未確定の復元、G22 1：H-HVC-G-009・H-XG-03 の版・旧版・後継の付記）。G24 は原本内の合計の不一致（28.5% と 28.4%、8,303 と 8,304）を原本の値のまま注記。所見：G17 469 行の H-TAISEI-GR-02「未検証」と台帳 inconclusive 1、G18 479 行の H-GCN-G-004 の判定（台帳は mixed 1・supports 1）が食い違う（キュー外のため未変更）。"
+ }
+}

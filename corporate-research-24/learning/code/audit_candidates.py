@@ -99,8 +99,13 @@ def scan(rid, U, H):
         return None
     lines = open(p, encoding="utf-8").read().split("\n")
     pre = rid[0]
-    out, sec, in_pre = [], "", False
+    out, sec, in_pre, in_led = [], "", False, False
     for i, ln in enumerate(lines):
+        if "LEDGER-STATUS:BEGIN" in ln or "LEDGER-STATUS:END" in ln:  # 機械生成の台帳注記は対象外
+            in_led = "BEGIN" in ln
+            continue
+        if in_led:
+            continue
         if ln.startswith("```"):
             in_pre = not in_pre
             continue

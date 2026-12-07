@@ -27,7 +27,7 @@
    "rules": [
     "R1"
    ],
-   "sentence": "- H-HVC-G-009とH-XG-03の三機への確定判定：FY2027有報で判定する〔G22-0116〕。",
+   "sentence": "- H-HVC-G-009（v1・旧版、後継H-ALL-G-03）とH-XG-03（v1・旧版、後継H-ALL-G-02）の三機への確定判定：FY2027有報で判定する〔G22-0116〕。",
    "cited_units": [
     {
      "unit_id": "G22-0116",
@@ -45,6 +45,22 @@
     }
    ],
    "hypotheses": [
+    {
+     "hypothesis_id": "H-ALL-G-02",
+     "current_state": "登録済み・現行（検証記録なし）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    },
+    {
+     "hypothesis_id": "H-ALL-G-03",
+     "current_state": "登録済み・現行（検証記録なし）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    },
     {
      "hypothesis_id": "H-HVC-G-009",
      "current_state": "旧版（後継: H-ALL-G-03；contradicts 1・mixed 3）",

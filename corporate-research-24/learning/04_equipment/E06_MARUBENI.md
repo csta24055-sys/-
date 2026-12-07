@@ -759,6 +759,15 @@ $$\ln\frac{E_2'}{E_2} = \ln\frac{Q'}{Q} + \ln\frac{1-r'}{1-r} + \ln\frac{f'}{f}$
 
 ## 11. 検証結果
 
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-MARUBENI-ER-001（v3）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-E-004:inconclusive
+> - H-MARUBENI-ER-002（v2）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-E-005:inconclusive
+> - H-TRG-E-06（v2）：登録済み・現行（supports 1）　検証記録：V-MARUBENI-ER-005:supports
+> - H-TRG-E-09（v1）：登録済み・現行（mixed 1・supports 2）　検証記録：V-XE-018:supports；V-TOYOTA_TSUSHO-ER-008:mixed；V-SUMITOMO_CORP-ER-008:supports
+<!-- LEDGER-STATUS:END -->
+
 ### 11.1 本タスクの判定一覧【中級】
 
 仮説ごとの版・状態と検証結果は次のとおりである〔E06-0174〕。

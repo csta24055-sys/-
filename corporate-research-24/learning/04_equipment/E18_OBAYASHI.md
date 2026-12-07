@@ -597,6 +597,14 @@ Scope1 全体の減少45.6千tは減少全体の54%を占めるが、その約61
 
 ## 11. 検証結果
 
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-GCN-E-02（v2）：旧版（後継: H-OBAYASHI-ER-02；contradicts 2）　検証記録：V-OBAYASHI-ER-004:contradicts；V-ALL-E-003:contradicts
+> - H-OBAYASHI-ER-02（v3）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-E-031:inconclusive
+> - H-XE-02（v1）：旧版（後継: H-ALL-E-02；mixed 9・supports 2）　検証記録：V-SHIMIZU-ER-008:mixed；V-TAKENAKA-ER-006:mixed；V-TAISEI-ER-003:supports；V-EXEO-ER-009:mixed；V-KAJIMA-ER-005:mixed；V-KANDENKO-ER-009:mixed；V-TAKASAGO-ER-010:mixed；V-SANKI-ER-008:mixed；V-SHINRYO-ER-005:supports；V-ALL-E-001:mixed；V-ALL-EF-001:mixed
+<!-- LEDGER-STATUS:END -->
+
 ### 11.1 反例の還元の結果【中級】
 
 | 反例 → 仮説 | 検証 | 判定 | 結果 | 根拠 |

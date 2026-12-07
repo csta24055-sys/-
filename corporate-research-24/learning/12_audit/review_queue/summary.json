@@ -349,25 +349,39 @@
    "compare_samples": 0,
    "solve_samples": 4,
    "audit_candidates": 4
+  },
+  "G-X": {
+   "questions": 53,
+   "flagged": 0,
+   "compare_samples": 0,
+   "solve_samples": 6,
+   "audit_candidates": 0
+  },
+  "E-X": {
+   "questions": 53,
+   "flagged": 0,
+   "compare_samples": 0,
+   "solve_samples": 6,
+   "audit_candidates": 0
   }
  },
  "total": {
-  "questions": 4169,
+  "questions": 4275,
   "flagged": 297,
   "compare_samples": 48,
-  "solve_samples": 96,
+  "solve_samples": 108,
   "audit_candidates": 224
  },
  "verification_status": {
-  "machine_only": 2086,
+  "machine_only": 2192,
   "solver_mech_match": 824,
   "solver_ok_unverified": 815,
   "flagged": 297,
   "judged_pass": 147
  },
  "mech": {
-  "(True, True)": 940,
+  "(True, True)": 936,
   "(False, None)": 962,
-  "(True, False)": 34
+  "(True, False)": 38
  }
 }

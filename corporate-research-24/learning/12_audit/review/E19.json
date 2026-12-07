@@ -1,0 +1,152 @@
+{
+ "report_id": "E19",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "E19-Q027",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "r=0.97 は定義的な関係で、意味をもつのは r=0.44 の弱さのほう、という点で一致（7.3）"
+  },
+  {
+   "id": "E19-Q040",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "年次件数24・33・38件と2018年の題目、方法規則「有報に記載なし≠不存在」で一致（6.1、5.9）"
+  },
+  {
+   "id": "E19-Q014",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "10,224÷1,614,700×100≒0.63%で一致"
+  },
+  {
+   "id": "E19-Q054",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "鹿島 ES は反証ではないが、所有者経路を見落としていたため mixed とし、H-TAKENAKA-ER-01 へ改版した、という点で一致（11.1、12.2）"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 41,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "原本 E19-0107 の「断定ではなく、各項の根拠と限界を併記する」と同じ",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 92,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "原本 E19-0010 の4作業をすべて挙げている。補充収集のID（S-/R-TAKENAKA-ER）を省いているが、条件や限定は落としていない",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 524,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "原本 E19-0047 の「3系統が整合する」と同じ強さ",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 532,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "原本 E19-0107 と同じ",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 698,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "根拠が危機期1回だけであること（E19-0183）から導いた、限定の注意書き。主張を強めるものではない",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 771,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "fixed",
+   "detail": "H-TAKENAKA-ER-02 に版と検証状態がなかった",
+   "before": "規則性を H-TAKENAKA-ER-02 として再定式化した。",
+   "after": "規則性を H-TAKENAKA-ER-02（v3・登録済み、V-VAL-E-037 で inconclusive）として再定式化した。"
+  },
+  {
+   "line": 835,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "fixed",
+   "detail": "表のセルの H-TAKENAKA-ER-02 に版と状態がなかった",
+   "before": "規則性を H-TAKENAKA-ER-02 へ",
+   "after": "規則性を H-TAKENAKA-ER-02（v3・登録済み、V-VAL-E-037 で inconclusive）へ"
+  },
+  {
+   "line": 859,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "fixed",
+   "detail": "版（v3）はあったが、状態と検証判定がなかった",
+   "before": "H-TAKENAKA-ER-02（v3）「比率の帯の中での慣性と遅れた規模調整」",
+   "after": "H-TAKENAKA-ER-02（v3・登録済み、V-VAL-E-037 で inconclusive）「比率の帯の中での慣性と遅れた規模調整」"
+  },
+  {
+   "line": 1049,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "原本 E19-0075 は「取得資料に見当たらない」、E19-0177 は「改版の対象になる」としており、教材の「不在の証明ではなく」は限定を明示する方向で、主張を強めていない",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 1140,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "fixed",
+   "detail": "H-TAKENAKA-ER-02 に版と状態がなかった",
+   "before": "研究開発費なら H-TAKENAKA-ER-02 の反証条件",
+   "after": "研究開発費なら H-TAKENAKA-ER-02（v3・登録済み、V-VAL-E-037 で inconclusive）の反証条件"
+  }
+ ],
+ "fixes": [
+  {
+   "file": "04_equipment/E19_TAKENAKA.md",
+   "change": "11.1・12.1表・12.2・16.2 の H-TAKENAKA-ER-02 に「（v3・登録済み、V-VAL-E-037 で inconclusive）」を併記",
+   "reason": "R4：仮説に版と検証状態を付けるため",
+   "unit_ids": [
+    "E19-0117",
+    "E19-0132",
+    "E19-0140",
+    "E19-0119",
+    "E19-0176"
+   ]
+  }
+ ],
+ "validator_ok": true
+}

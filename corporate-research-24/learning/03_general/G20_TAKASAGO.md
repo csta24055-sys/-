@@ -640,6 +640,15 @@ W1の三つの仮説が「高砂固有」の説明を求めたのに対し、W2�
 
 ## 11. 検証結果
 
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-SHINRYO-GR-01（v2）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-G-038:inconclusive
+> - H-TAKASAGO-GR-001（v3）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-G-043:inconclusive
+> - H-TAKASAGO-GR-002（v2）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-G-044:inconclusive
+> - H-XG-01（v1）：旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）　検証記録：V-TAISEI-GR-008:inconclusive；V-KANDENKO-GR-010:inconclusive；V-SHINRYO-GR-008:mixed；V-SANKI-GR-011:mixed；V-KAJIMA-GR-009:supports；V-TAKASAGO-GR-010:inconclusive；V-EXEO-GR-009:mixed；V-ALL-G-011:mixed；V-KRV-G-008:contradicts
+<!-- LEDGER-STATUS:END -->
+
 ### 11.1 利益率：固有成分は識別できない（mixed）【中級】
 
 - **V-TAKASAGO-GR-001（判定 mixed）**：反例 K-HVC-G-001（新日本空調は受注残が増えても粗利率が低下）について、高砂の反証条件は未発動である。2026年4〜9月の単体粗利率は−1.8ptだった。しかし、連結で同業と比べると固有成分を識別できない。このため、原仮説を「固有成分の大きさ」を検定する形（H-TAKASAGO-GR-002）に改めた〔G20-0146〕。

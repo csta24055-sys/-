@@ -3,7 +3,7 @@
  "file": "03_general/G18_OBAYASHI.md",
  "candidates": [
   {
-   "line": 492,
+   "line": 494,
    "section": "9.1 仮説の一覧と現状【中級】",
    "rules": [
     "R1"
@@ -25,7 +25,7 @@
    "hypotheses": []
   },
   {
-   "line": 583,
+   "line": 593,
    "section": "11.4 表4：W5登録仮説の独立検証（W6V）と統合仮説【中級】",
    "rules": [
     "R1"
@@ -56,12 +56,13 @@
    ]
   },
   {
-   "line": 840,
+   "line": 850,
    "section": "16.2 五つのシナリオ【上級】",
    "rules": [
+    "R1",
     "R2"
    ],
-   "sentence": "措置は告発段階で同日に課され、監督処分は確定から6か月以内（受入れ企業は3〜4か月、係争企業は約1か月） | これらの予測で照合。",
+   "sentence": "H-OBAYASHI-GR-01（v3・登録済み、W6V判定supports、V-VAL-G-015）と統合仮説H-VAL-G-05（登録済み、検証記録なし）によれば、措置は告発段階で同日に課され、監督処分は確定から6か月以内に来る（受入れ企業は3〜4か月、係争企業は約1か月） | これらの予測で照合。",
    "cited_units": [
     {
      "unit_id": "G18-0168",
@@ -76,7 +77,24 @@
      "content": "4. **法令・安全事案（引き金：新たな告発・行政処分）**\n   - 現れ方：H-GCN-G-012によれば、案件類型は官公庁・準公共の大型土木に偏る。H-OBAYASHI-GR-01（W6V判定 supports、V-VAL-G-015）と統合仮説H-VAL-G-05によれば、措置は告発段階で同日に課され、監督処分は確定から6か月以内に来る（受入れ企業は3〜4か月、係争企業は約1か月）。\n   - 判定：これらの予測で照合する。疑惑段階の国会質疑（C-OBAYASHI-G2-022）は、事実認定が出るまでシナリオの引き金として扱わない。"
     }
    ],
-   "hypotheses": []
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-OBAYASHI-GR-01",
+     "current_state": "登録済み・現行（supports 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    },
+    {
+     "hypothesis_id": "H-VAL-G-05",
+     "current_state": "登録済み・現行（検証記録なし）",
+     "ledger_status": "registered",
+     "version": "4",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
   }
  ],
  "assumed_value_issues": []

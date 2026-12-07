@@ -651,6 +651,15 @@ W5では、反例の還元を受けて原仮説を再検証した〔G19-0006〕�
 
 ## 11. 検証結果
 
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-GCN-G-016（v1）：登録済み・現行（inconclusive 2・mixed 2）　検証記録：V-TAISEI-GR-007:inconclusive；V-KAJIMA-GR-008:mixed；V-SHIMIZU-GR-008:inconclusive；V-KRV-G-006:mixed
+> - H-TAKENAKA-GR-01（v3）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-G-041:inconclusive
+> - H-TAKENAKA-GR-02（v3）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-G-042:inconclusive
+> - H-XG-01（v1）：旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）　検証記録：V-TAISEI-GR-008:inconclusive；V-KANDENKO-GR-010:inconclusive；V-SHINRYO-GR-008:mixed；V-SANKI-GR-011:mixed；V-KAJIMA-GR-009:supports；V-TAKASAGO-GR-010:inconclusive；V-EXEO-GR-009:mixed；V-ALL-G-011:mixed；V-KRV-G-008:contradicts
+<!-- LEDGER-STATUS:END -->
+
 ### 11.1 反例の還元と原仮説の再検証【中級】
 
 | 反例 → 仮説 | 検証・判定 | 要点 | 根拠 |

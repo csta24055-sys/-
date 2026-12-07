@@ -775,6 +775,18 @@ W7 修正では、ESGデータ2026 と第102期有報を再取得して数値を
 
 ## 11. 検証結果
 
+<!-- LEDGER-STATUS:BEGIN -->
+> **台帳上の最新の検証状態（機械生成の注記）**
+> 本文で「未検証」と書かれている次の仮説には、台帳（研究台帳の仮説目録）に独立検証の判定が記録されている。本文の「未検証」は原本の記述どおり（その記述の時点の状態）であり、書き換えていない。判定はどれも仮説を法則として確定させるものではない。
+> - H-HVC-E-01（v2）：旧版（後継: H-SANKI-ER-01；contradicts 2・mixed 2・supports 1）　検証記録：V-XE-007:supports；V-XE-008:contradicts；V-TAKASAGO-ER-005:mixed；V-SANKI-ER-004:contradicts；V-SHINRYO-ER-003:mixed
+> - H-HVC-E-03（v2）：旧版（後継: H-SHINRYO-ER-02；contradicts 2・inconclusive 2）　検証記録：V-TAKASAGO-ER-007:inconclusive；V-SANKI-ER-005:inconclusive；V-SHINRYO-ER-004:contradicts；V-ALL-E-004:contradicts
+> - H-HVC-E-05（v2）：登録済み・現行（mixed 4）　検証記録：V-XE-013:mixed；V-SANKI-ER-011:mixed；V-SHINRYO-ER-008:mixed；V-KRV-E-016:mixed
+> - H-SANKI-ER-01（v3）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-E-052:inconclusive
+> - H-SANKI-ER-02（v1）：登録済み・現行（inconclusive 1）　検証記録：V-VAL-E-053:inconclusive
+> - H-SHINRYO-ER-02（v3）：登録済み・現行（inconclusive 2）　検証記録：V-VAL-E-055:inconclusive；V-SANKI-EF-001:inconclusive
+> - H-VAL-E-007（v3）：登録済み・現行（inconclusive 1・mixed 2）　検証記録：V-ALL-E-009:mixed；V-ALL-EF-006:mixed；V-KRV2-E-001:inconclusive
+<!-- LEDGER-STATUS:END -->
+
 ### 11.1 反例の再検証（V-SANKI-ER-001〜004）【中級】
 
 | 反例 → 仮説 | 検証 | 判定 | 要旨 | 単位 |

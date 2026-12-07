@@ -13,7 +13,7 @@
    "hypotheses": []
   },
   {
-   "line": 444,
+   "line": 447,
    "section": "6.4 公式発信と行動の一致・不一致【初級】",
    "rules": [
     "R5"
@@ -23,7 +23,7 @@
    "hypotheses": []
   },
   {
-   "line": 552,
+   "line": 556,
    "section": "8.1 出発点：初期考察とその後の検証の流れ【中級】",
    "rules": [
     "R5"
@@ -33,7 +33,7 @@
    "hypotheses": []
   },
   {
-   "line": 594,
+   "line": 598,
    "section": "9.1 仮説の一覧と現状【中級】",
    "rules": [
     "R1"
@@ -43,7 +43,17 @@
    "hypotheses": []
   },
   {
-   "line": 872,
+   "line": 614,
+   "section": "9.2 現行の改訂仮説 H-SOJITZ-ER-01（v2）【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "読み方の注意：この予測は「属性項が5%を超える」場合がどこに限られるかを述べる形（必要条件の形）であり、「Scope2 比率が30%以上なら属性項は必ず5%を超える」とは述べていない。予測に反するのは、Scope2 比率30%未満の社・年度（本社単体を除く）で属性項が5%を超える観測である。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 879,
    "section": "14.3 データと資料の限界【上級】",
    "rules": [
     "R5"
@@ -53,7 +63,38 @@
    "hypotheses": []
   },
   {
-   "line": 974,
+   "line": 945,
+   "section": "16.2 モデルを新しい観測に当てはめる手順【上級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "属性項が5%を超えるのは Scope2 比率30%以上の社・年度か本社単体に限られる、というのは H-SOJITZ-ER-01 の未確立の予測で、比率が高ければ必ず属性項が大きくなるという意味ではない〔E05-0141〕。",
+   "cited_units": [
+    {
+     "unit_id": "E05-0141",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/05_SOJITZ.md:359-359",
+     "hypothesis_states": {
+      "H-SOJITZ-ER-01": "登録済み・現行（inconclusive 1）",
+      "H-TRG-E-10": "旧版（後継: H-MARUBENI-ER-002・H-TOYOTA_TSUSHO-ER-02・H-SUMITOMO_CORP-ER-003・H-ITOCHU-ER-001・H-SOJITZ-ER-01・H-VAL-E-004；contradicts 1・mixed 5）"
+     },
+     "content": "- H-SOJITZ-ER-01（v2、H-TRG-E-10を置換）：ΔE ≒ 資産＋定義＋調達属性＋運用効率。属性項が5%を超えるのは、Scope2比率30%以上の社・年度か本社単体に限られる、と予測する。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-SOJITZ-ER-01",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 981,
    "section": "17.2 よくある誤解【中級】",
    "rules": [
     "R2"
