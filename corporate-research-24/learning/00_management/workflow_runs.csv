@@ -1,5 +1,5 @@
 run_id,task_id,script,reports,stages,models,started_utc,status
-wf_0a72f9be-daa,wv1rieyg4,learn-write-pilot,G15;E20,write;qa,opus/medium,2026-12-06T23:46Z,running
+wf_0a72f9be-daa,wv1rieyg4,learn-write-pilot,G15;E20,write;qa,opus/medium,2026-12-06T23:46Z,completed（G15・E20 とも執筆・QA 完了、検査 ok）
 wf_de9941cb-d58,won4ozr82,learn_full.js,E18;G05;E09;E05;G07;G21,write;qa;solve1;judge1;solve2;judge2,write/qa opus-medium; solve/judge opus-high,2026-12-06T23:56Z,running
 wf_923024b5-846,wr34d5krn,learn_full.js,E17;G14;E21;G13;G01;G09,—,—,2026-12-06T23:56Z,stopped（起動引数の G14 の題名を誤記したため直後に停止。成果物なし。題名を報告書台帳から埋め込む learn_full2.js で再起動）
 wf_c820cd83-def,wcgy6bi5j,learn_full2.js,E17;G14;E21;G13;G01;G09,write;qa;solve1;judge1;solve2;judge2,同上,2026-12-06T23:57Z,running
@@ -9,3 +9,4 @@ wf_dd17e043-1b2,welo6rkas,learn_full2.js,E15;E24;G06;E06;G22;G08,同上,同上,2
 wf_0f20e461-393,wmx3jids2,learn_full2.js,E23;E11;G11;G04;G10;E25,同上,同上,2026-12-06T23:57Z,running
 wf_b80fd49c-432,wpvabhmgl,learn_full2.js,G02;E16;G24;E13;G20;E03,同上,同上,2026-12-06T23:57Z,running
 wf_09f0fd3d-64a,w12d23n57,learn_full2.js,E19;E04;E14;E01;G19;G25,同上,同上,2026-12-06T23:57Z,running
+wf_13c5dead-44a,w2rc6tp93,learn_full.js（skip_write・skip_qa）,G15;E20,solve1;judge1;solve2;judge2,opus-high,2026-12-07T00:01Z,completed（G15 73問・E20 74問すべて最終 pass）
