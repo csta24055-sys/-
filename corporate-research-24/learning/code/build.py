@@ -41,6 +41,16 @@ from mathrender import render_all  # noqa: E402
 from questions_io import section18  # noqa: E402
 from validate import UID, textbook_path, units  # noqa: E402
 
+
+def _spacer_no_spill() -> None:
+    """段落間の空き（Spacer）がページ末に収まらないとき、次のページへ送らず残りの高さに縮める。
+    送られた空きの直後に改ページが来ると、本文の無いページができるため（描画内容は変わらない）。"""
+    from reportlab.platypus import flowables
+    flowables.Spacer.wrap = lambda self, aw, ah: (self.width, max(0.0, min(self.height, ah)))
+
+
+_spacer_no_spill()
+
 EXP = LEARN / "13_exports"
 CACHE = HERE / "_cache"
 REPS = {r["report_id"]: r for r in json.loads((LEARN / "02_learning_design/reports.json").read_text(encoding="utf-8"))}

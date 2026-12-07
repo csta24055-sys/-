@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>研究理解資料</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+  <style type="text/css">
+html { font-size: 16px; }
+body { font-family: "IPAGothic", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; line-height: 1.75;
+max-width: 48rem; margin: 0 auto; padding: 0.8rem 1rem 3rem; color: #111; background: #fff; word-break: break-word; }
+h1 { font-size: 1.5rem; border-bottom: 2px solid #333; padding-bottom: .3rem; }
+h2 { font-size: 1.25rem; border-left: 5px solid #444; padding-left: .5rem; margin-top: 2rem; }
+h3 { font-size: 1.05rem; margin-top: 1.4rem; }
+table { display: block; overflow-x: auto; border-collapse: collapse; margin: .6rem 0; font-size: .9rem; max-width: 100%; }
+th, td { border: 1px solid #999; padding: .25rem .45rem; vertical-align: top; min-width: 4rem; }
+th { background: #eee; }
+blockquote { border: 1px solid #333; margin: .8rem 0; padding: .3rem .8rem; background: #fafafa; }
+.small, small { font-size: .85rem; color: #333; }
+nav#TOC { border: 1px solid #ccc; padding: .5rem 1rem; font-size: .9rem; background: #fcfcfc; }
+nav#TOC ul { padding-left: 1.1rem; }
+a { color: #0645ad; }
+@media (max-width: 600px) { html { font-size: 15px; } body { padding: .5rem .7rem 2rem; } }
+@media print { nav#TOC { display: none; } body { max-width: none; } }
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">研究理解資料</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#研究理解資料24-社50-報告書の研究はどう設計されどう進められどう検証されたか" id="toc-研究理解資料24-社50-報告書の研究はどう設計されどう進められどう検証されたか">研究理解資料：24
+社・50 報告書の研究はどう設計され、どう進められ、どう検証されたか</a>
+<ul>
+<li><a href="#この資料の使い方" id="toc-この資料の使い方">1.
+この資料の使い方</a></li>
+<li><a href="#研究の目的と二つの層" id="toc-研究の目的と二つの層">2.
+研究の目的と二つの層</a></li>
+<li><a href="#対象-24-社と業種の区分" id="toc-対象-24-社と業種の区分">3.
+対象 24 社と業種の区分</a></li>
+<li><a href="#証拠の体系" id="toc-証拠の体系">4. 証拠の体系</a></li>
+<li><a href="#研究の工程w0w7" id="toc-研究の工程w0w7">5.
+研究の工程：W0〜W7</a></li>
+<li><a href="#仮説のライフサイクル" id="toc-仮説のライフサイクル">6.
+仮説のライフサイクル</a></li>
+<li><a href="#報告書の読み方" id="toc-報告書の読み方">7.
+報告書の読み方</a></li>
+<li><a href="#研究の限界原本に書かれている範囲で" id="toc-研究の限界原本に書かれている範囲で">8.
+研究の限界（原本に書かれている範囲で）</a></li>
+<li><a href="#用語集" id="toc-用語集">9. 用語集</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="研究理解資料24-社50-報告書の研究はどう設計されどう進められどう検証されたか">研究理解資料：24
+社・50 報告書の研究はどう設計され、どう進められ、どう検証されたか</h1>
+<p>この資料は成果物⑤である。各章の教材（報告書の教材化）を読む前に、研究の設計・工程・検証の仕組みを理解するために使う〔learning/README.md〕〔learning/00_management/plan.md〕。新しい研究や評価は含まない。どの記述も、末尾の〔
+〕に示した原本（規約・設定・台帳・分解済み原本の単位
+ID）までたどれる。</p>
+<blockquote>
+<p><strong>この資料の根拠の書き方</strong>
+〔docs/02_hypotheses.md〕のようなパスは、研究の規約・設定・台帳・コードのファイルを指す。
+〔G01-0006〕のような ID
+は、分解済み原本（learning/02_learning_design/packets/）の単位を指し、原本の報告書の行までたどれる。
+〔packets/G01.md
+付録〕は、分解済み原本の末尾に付いた「仮説の台帳上の現状」の表を指す（原本の報告書には無く、分解のときに台帳から作った表である〔learning/code/packets.py〕）。</p>
+</blockquote>
+<h2 id="この資料の使い方">1. この資料の使い方</h2>
+<h3 id="成果物の全体とこの資料の位置初級">1.1
+成果物の全体と、この資料の位置【初級】</h3>
+<p>教材化の成果物は次の 6
+つである〔learning/README.md〕〔learning/00_management/plan.md〕。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>成果物</th>
+<th>内容</th>
+<th>置き場所</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>① 完全理解教材</td>
+<td>報告書 1 本＝教材 1 章。24 社 × 2 層と、各層の 24 社統合</td>
+<td>03_general・04_equipment・05_integrated_general・06_integrated_equipment</td>
+</tr>
+<tr class="even">
+<td>② 重要事項・原理シート、暗記カード</td>
+<td>見直し用</td>
+<td>09_flashcards</td>
+</tr>
+<tr class="odd">
+<td>③ 構造・導出・企業間接続資料</td>
+<td>見直し用</td>
+<td>10_figures</td>
+</tr>
+<tr class="even">
+<td>④ 問題集・模擬試験・解答集</td>
+<td>問題と解答は別ファイル・別文書</td>
+<td>07_questions・08_answers</td>
+</tr>
+<tr class="odd">
+<td>⑤ 研究理解資料</td>
+<td>この資料</td>
+<td>02_learning_design/研究理解資料.md</td>
+</tr>
+<tr class="even">
+<td>⑥ 網羅・問題対応監査表</td>
+<td>原本 → 論点 → 節 → 問題 → 解答 → 検証の対応</td>
+<td>11_coverage・12_audit</td>
+</tr>
+</tbody>
+</table>
+<p>README
+は、最初にこの資料で「研究の進め方と証拠・仮説の読み方」を知り、それから各社の教材を読む順序を示している〔learning/README.md〕。</p>
+<h3 id="教材問題集解答集監査表の関係初級">1.2
+教材・問題集・解答集・監査表の関係【初級】</h3>
+<ul>
+<li><strong>教材（①）</strong>：どの章も 18 節で構成する。1〜6
+節は初級、7〜13 節は中級、14〜16 節は上級、18
+節は確認問題である〔learning/02_learning_design/執筆規約.md〕。原本に由来する文には〔G15-0042〕のような単位
+ID
+が付き、原本の行まで逆にたどれる〔learning/02_learning_design/執筆規約.md〕。</li>
+<li><strong>問題集（④の問題）</strong>：問題は「教材本文だけで解ける」ように作られ、解答に使う教材の節が示される〔learning/02_learning_design/執筆規約.md〕。問題には答えを書かない〔learning/02_learning_design/執筆規約.md〕。</li>
+<li><strong>解答集（④の解答）</strong>：問題とは別のファイル・別の文書である。解答には、正解に至る論理、原本の位置、証拠
+ID、誤答しやすい理由、成立条件が付く〔learning/02_learning_design/執筆規約.md〕。</li>
+<li><strong>監査表（⑥）</strong>：網羅率（原本の単位が教材で実際に引かれている割合）、対応率（S・A
+の単位から節→問題→解答の経路がたどれる割合）、問題確認率（独立の解き手が教材だけで解け、公式解答と一致した割合）を、別々の指標として示す〔learning/00_management/plan.md〕。教材で使っていない単位とその理由は差分表に残る〔learning/README.md〕。</li>
+</ul>
+<h3 id="解答は最初に見ない初級">1.3 解答は最初に見ない【初級】</h3>
+<p>README
+は、章末の確認問題と問題集を「教材だけで解く。そのあとで解答集を見る」と定めている〔learning/README.md〕。問題確認率も、解答と原本を渡されない独立の解き手が教材と問題だけで解く方法で測られている〔learning/00_management/plan.md〕。学習者も同じ順序で、まず教材だけで解き、そのあとで解答集と照らすこと。</p>
+<h3 id="重要度と証拠の強さは別のもの初級">1.4
+重要度と証拠の強さは別のもの【初級】</h3>
+<p>教材の各単位には、二つの別の印がある〔learning/02_learning_design/執筆規約.md〕。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>印</th>
+<th>誰が決めるか</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>重要度 S/A/B/C</td>
+<td>教材執筆者が理由つきで付ける</td>
+<td>学習上の重み。S は核心・前提、A は実務・応用上の重要論点、B
+は補足、C は未確認・旧仕様・棄却された仮説の主張そのもの・対象外</td>
+</tr>
+<tr class="even">
+<td>証拠の強さ（強・中・弱など）</td>
+<td>台帳から機械的に決まる</td>
+<td>原本の記述を支える証拠の性質（4 節で説明）</td>
+</tr>
+</tbody>
+</table>
+<p>証拠が弱くても重要な論点は S/A
+になり、その場合は教材に「証拠が弱い」と明記される〔learning/02_learning_design/執筆規約.md〕。重要度が高いことは、証拠が強いことを意味しない。</p>
+<h2 id="研究の目的と二つの層">2. 研究の目的と二つの層</h2>
+<h3 id="研究の目的初級">2.1 研究の目的【初級】</h3>
+<p>研究の目的は、客観的な企業構造の解明と、設備・環境工学視点の独立研究である。企業の優劣や結論を先取りしない〔CLAUDE.md〕。統合実行指示書は、企業の行動原理を解明する総合企業構造研究と、建築設備・環境工学を起点とする独立企業研究の二層を構築すること、結論を事前に設定しないこと、特定人物への助言を成果物に含めないことを定めている〔RUNBOOK.md〕。人事・採用も、客観的な構造として研究する対象である〔RUNBOOK.md〕。</p>
+<h3 id="一般層第一層総合企業構造研究初級">2.2
+一般層（第一層）：総合企業構造研究【初級】</h3>
+<ul>
+<li>対象は、<code>config/areas.json</code> の 14
+領域である〔RUNBOOK.md〕〔config/areas.json〕。</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>一般層の 14 領域〔config/areas.json〕</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>創業・沿革・変革・危機・失敗</td>
+</tr>
+<tr class="even">
+<td>株価・資本市場・株主・評価</td>
+</tr>
+<tr class="odd">
+<td>財務・資本配分・設備投資</td>
+</tr>
+<tr class="even">
+<td>歴代社長・公開経歴・経営判断</td>
+</tr>
+<tr class="odd">
+<td>経営幹部・組織・権限・ガバナンス</td>
+</tr>
+<tr class="even">
+<td>事業・商流・顧客・収益・技術・委託</td>
+</tr>
+<tr class="odd">
+<td>若手社員・実際の業務・育成</td>
+</tr>
+<tr class="even">
+<td>中堅社員・職務・異動・専門性</td>
+</tr>
+<tr class="odd">
+<td>ベテラン・専門職・管理職・技術継承</td>
+</tr>
+<tr class="even">
+<td>雇用・採用・人事・配置・待遇・離職</td>
+</tr>
+<tr class="odd">
+<td>企業文化・理念・現場・安全・行動</td>
+</tr>
+<tr class="even">
+<td>法規制・政策・競合・産業環境</td>
+</tr>
+<tr class="odd">
+<td>技術・研究・特許・共同研究・実証</td>
+</tr>
+<tr class="even">
+<td>公文書・学術・報道・反証・補助情報</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>個別分野の羅列で終わらせず、資本配分・事業需要・権限・人材・技術・リスク・時間遅れなどの相互依存を探り、企業固有の構造モデルを作ることが求められた〔RUNBOOK.md〕。</li>
+<li>個人の内心は推定しない。公式発信と実際の経営行動の一致・不一致を比べる〔RUNBOOK.md〕。</li>
+</ul>
+<h3 id="設備層第二層建築設備環境工学視点の独立研究初級">2.3
+設備層（第二層）：建築設備・環境工学視点の独立研究【初級】</h3>
+<ul>
+<li>中心は、建築設備、空調、換気、空気清浄度（電気集塵、粒子、室内空気質）、熱環境・温度分布・熱移動、送風電力・排熱・設備制御・エネルギー、WLC/LCA/LCC
+である〔docs/03_equipment_lens.md〕。設定上は 6
+領域に分かれる〔config/areas.json〕。</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>設備層の 6 領域〔config/areas.json〕</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>空調・換気・空気清浄度・電気集塵</td>
+</tr>
+<tr class="even">
+<td>熱環境・熱移動・排熱・熱源</td>
+</tr>
+<tr class="odd">
+<td>エネルギー・制御・運用・計測</td>
+</tr>
+<tr class="even">
+<td>ホールライフカーボン・LCA・LCC</td>
+</tr>
+<tr class="odd">
+<td>事業・都市・施設・設備の接続と価値連鎖</td>
+</tr>
+<tr class="even">
+<td>設備関連の組織・職務・人材形成・責任分担</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>都市計画、資材調達、発電、工場、データセンター、不動産開発などは、中心領域との具体的な因果・技術・経済・制度上の接続があるときだけ広げる。接続は「直接・間接・潜在・未確認・非関連」を区別する〔docs/03_equipment_lens.md〕。</li>
+<li>全社について「技術 → 性能指標 → 運用/資産/事業価値 →
+資本配分/意思決定 →
+実際の業務・責任主体」の連鎖を調べ、価値が成立しない場合や逆効果も保存する〔docs/03_equipment_lens.md〕。</li>
+<li>直接的な事業が無い場合も、その結論を尊重する。接続しない場合は無理に肯定しない〔docs/03_equipment_lens.md〕〔RUNBOOK.md〕。</li>
+</ul>
+<h3 id="二つの層を混同しないこと初級">2.4
+二つの層を混同しないこと【初級】</h3>
+<blockquote>
+<p><strong>注意：設備層は一般層の短縮版ではない</strong>
+設備層の個別報告は「総合報告の短縮版は禁止」とされ〔docs/05_report_contract.md〕、総合研究からの引継ぎだけで済ませず、設備固有の資料収集・独立考察・仮説・検証を行うことが定められている〔docs/03_equipment_lens.md〕〔RUNBOOK.md〕。
+実際に、東京電力の設備層報告は「総合層の資料・報告を読まずに作成し、総合報告の短縮版ではない」と書いている〔E01-0006〕。設備層の統合報告も「第一層（一般層）の記録は、層の独立性を保つため読んでいない」と書いている〔E25-0005〕。</p>
+</blockquote>
+<p>混同しないための目印は次のとおりである。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>目印</th>
+<th>一般層</th>
+<th>設備層</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>教材・分解済み原本の ID</td>
+<td>G01〜G25</td>
+<td>E01〜E25</td>
+</tr>
+<tr class="even">
+<td>原本の場所</td>
+<td>reports/general/</td>
+<td>reports/equipment/</td>
+</tr>
+<tr class="odd">
+<td>台帳 ID の名前空間（例）</td>
+<td><code>TEPCO-G</code>（東電の総合）〔docs/04_parallel_and_quality.md〕</td>
+<td><code>TEPCO-E</code>（東電の設備）〔docs/04_parallel_and_quality.md〕</td>
+</tr>
+<tr class="even">
+<td>仮説 ID の例</td>
+<td>H-PWR-G-01〔G01-0102〕</td>
+<td>H-PWR-E-04〔E01-0008〕</td>
+</tr>
+<tr class="odd">
+<td>必須見出し</td>
+<td>「歴史・株価・財務」「若手・中堅・ベテラン・人事・雇用」など</td>
+<td>「空調・換気・空気清浄度」「WLC・LCA・LCC」など（7
+節）〔config/report_sections.json〕</td>
+</tr>
+</tbody>
+</table>
+<p>同じ会社でも、二つの層は別の問いを立て、別の仮説を立てている。たとえば東京電力について、一般層は資本配分や損益の主変数を扱い〔G01-0102〕〔G01-0110〕、設備層は技術判断と知識がどの法人の名義に現れるかを扱う〔E01-0094〕。設備層の統合報告の問いは、各社が建物の空調・熱源設備の価値連鎖のどこにいるか、技術判断と知識がどの法人の名義に現れるか、運用炭素と採算の変動がどの会計回路で決まるか、の
+3 点である〔E25-0002〕。</p>
+<p>また、設備層の規約は「技術需要と社員の担当可能性を混同しない」ことを求めている〔docs/03_equipment_lens.md〕。ある会社に設備技術の需要があることは、その会社の社員がその技術を担当することを意味しない。</p>
+<h2 id="対象-24-社と業種の区分">3. 対象 24 社と業種の区分</h2>
+<h3 id="社とクラスタ初級">3.1 24 社とクラスタ【初級】</h3>
+<p>対象企業は <code>config/companies.json</code>
+に列挙されている〔RUNBOOK.md〕。相互学習・転用検証の初期単位として、7
+つのクラスタに分ける〔config/clusters.json〕。報告書の番号（G01〜G24、E01〜E24）は会社の並びに対応する〔packets/G01.md〜G24.md・E01.md〜E24.md
+の冒頭〕。</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>番号</th>
+<th>ID</th>
+<th>会社名（config/companies.json）</th>
+<th>industry</th>
+<th>クラスタ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>01</td>
+<td>TEPCO</td>
+<td>東京電力ホールディングス</td>
+<td>power</td>
+<td>PWR 電力</td>
+</tr>
+<tr class="even">
+<td>02</td>
+<td>KEPCO</td>
+<td>関西電力</td>
+<td>power</td>
+<td>PWR 電力</td>
+</tr>
+<tr class="odd">
+<td>03</td>
+<td>CHUBU</td>
+<td>中部電力</td>
+<td>power</td>
+<td>PWR 電力</td>
+</tr>
+<tr class="even">
+<td>04</td>
+<td>JPOWER</td>
+<td>電源開発（J-POWER）</td>
+<td>power</td>
+<td>PWR 電力</td>
+</tr>
+<tr class="odd">
+<td>05</td>
+<td>SOJITZ</td>
+<td>双日</td>
+<td>trading</td>
+<td>TRG 総合商社</td>
+</tr>
+<tr class="even">
+<td>06</td>
+<td>MARUBENI</td>
+<td>丸紅</td>
+<td>trading</td>
+<td>TRG 総合商社</td>
+</tr>
+<tr class="odd">
+<td>07</td>
+<td>KANEMATSU</td>
+<td>兼松</td>
+<td>trading</td>
+<td>TRS 専門・中堅商社</td>
+</tr>
+<tr class="even">
+<td>08</td>
+<td>TOYOTA_TSUSHO</td>
+<td>豊田通商</td>
+<td>trading</td>
+<td>TRG 総合商社</td>
+</tr>
+<tr class="odd">
+<td>09</td>
+<td>SUMITOMO_CORP</td>
+<td>住友商事</td>
+<td>trading</td>
+<td>TRG 総合商社</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>ITOCHU</td>
+<td>伊藤忠商事</td>
+<td>trading</td>
+<td>TRG 総合商社</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>MISI</td>
+<td>伊藤忠丸紅鉄鋼</td>
+<td>trading</td>
+<td>TRS 専門・中堅商社</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>TOBU_REAL_ESTATE</td>
+<td>東武不動産</td>
+<td>real_estate</td>
+<td>RED 不動産・設計</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>MEC</td>
+<td>三菱地所</td>
+<td>real_estate</td>
+<td>RED 不動産・設計</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>MJD</td>
+<td>三菱地所設計</td>
+<td>design</td>
+<td>RED 不動産・設計</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>SHIMIZU</td>
+<td>清水建設</td>
+<td>general_contractor</td>
+<td>GCN 総合建設</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>KAJIMA</td>
+<td>鹿島建設</td>
+<td>general_contractor</td>
+<td>GCN 総合建設</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>TAISEI</td>
+<td>大成建設</td>
+<td>general_contractor</td>
+<td>GCN 総合建設</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>OBAYASHI</td>
+<td>大林組</td>
+<td>general_contractor</td>
+<td>GCN 総合建設</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>TAKENAKA</td>
+<td>竹中工務店</td>
+<td>general_contractor</td>
+<td>GCN 総合建設</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>TAKASAGO</td>
+<td>高砂熱学工業</td>
+<td>hvac</td>
+<td>HVC 空調設備工事</td>
+</tr>
+<tr class="odd">
+<td>21</td>
+<td>SHINRYO</td>
+<td>新菱冷熱工業</td>
+<td>hvac</td>
+<td>HVC 空調設備工事</td>
+</tr>
+<tr class="even">
+<td>22</td>
+<td>SANKI</td>
+<td>三機工業</td>
+<td>hvac</td>
+<td>HVC 空調設備工事</td>
+</tr>
+<tr class="odd">
+<td>23</td>
+<td>KANDENKO</td>
+<td>関電工</td>
+<td>electrical_ict</td>
+<td>EIC 電気・情報通信工事</td>
+</tr>
+<tr class="even">
+<td>24</td>
+<td>EXEO</td>
+<td>エクシオグループ</td>
+<td>electrical_ict</td>
+<td>EIC 電気・情報通信工事</td>
+</tr>
+</tbody>
+</table>
+<p>クラスタの人数は、電力 4、総合商社 5、専門商社 2、不動産 3、総合建設
+5、空調設備工事 3、電気・通信工事 2
+である〔G25-0002〕〔G25-0003〕〔G25-0004〕〔G25-0005〕〔G25-0006〕〔G25-0007〕〔G25-0008〕〔G25-0009〕。</p>
+<h3 id="区分を読むときの注意中級">3.2 区分を読むときの注意【中級】</h3>
+<ul>
+<li><strong>区分は暫定である</strong>：clusters.json
+は「業界分類は暫定であり、異業種転用（cross）は全クラスタ完了後に実施する」と注記している〔config/clusters.json〕。</li>
+<li><strong>呼び名の揺れ</strong>：clusters.json
+の名称（「専門・中堅商社」「不動産・設計」「電気・情報通信工事」）と、統合報告の名称（「専門商社」「不動産」「電気・通信工事」）は少し異なる〔config/clusters.json〕〔G25-0005〕〔G25-0006〕〔G25-0009〕。どちらも同じ記号（TRS・RED・EIC）を指す。</li>
+<li><strong>industry と クラスタは別の列である</strong>：三菱地所設計は
+industry が design、クラスタは RED である。伊藤忠丸紅鉄鋼と兼松は
+industry が trading、クラスタは TRS
+である〔config/companies.json〕〔config/clusters.json〕。</li>
+<li><strong>非上場 5
+社</strong>：伊藤忠丸紅鉄鋼、三菱地所設計、東武不動産、竹中工務店、新菱冷熱工業の
+5
+社は非上場で、開示の範囲が上場会社と異なる〔G25-0010〕。非上場は株価が欠測であり、別法人の株価で代用しない〔docs/01_evidence.md〕。</li>
+<li><strong>法人の同定</strong>：24 社すべての identity_status は
+verified
+である〔config/companies.json〕。法人名、上場有無、事業会社の境界と期間、親子関係は
+<code>companies/&lt;ID&gt;/identity.json</code>
+に検証・保存することが求められ、東武不動産の法人同定は特に注意するよう指示されている〔RUNBOOK.md〕。</li>
+</ul>
+<h3 id="企業の境界は章ごとに最初に確かめる中級">3.3
+企業の境界は章ごとに最初に確かめる【中級】</h3>
+<p>各個別報告の最初の必須見出しは「企業境界と研究方法」である〔config/report_sections.json〕。同じ会社でも、時期によって連結の範囲が変わる。たとえば東京電力の総合層報告は、連結の頂点が
+FY2015 以前と FY2016 以降で異なり、JERA
+への段階的移管で連結範囲とセグメント構成が変わったこと、JERA
+は持分法適用関連会社で連結の外にあることを、最初に示している〔G01-0003〕。設備層報告も同じ節で、設備層で扱う法人を列挙している〔E01-0005〕。規約は、法人・時点・単体連結・会計期・制度変更・株式分割/配当調整を統一し、比較できないものは明記することを求めている〔docs/01_evidence.md〕。</p>
+<h2 id="証拠の体系">4. 証拠の体系</h2>
+<h3 id="種類の記録と-id初級">4.1 8 種類の記録と ID【初級】</h3>
+<p>研究の正本は <code>evidence/</code> である〔CLAUDE.md〕。記録は ID
+で互いに接続される。ID は
+<code>&lt;種別&gt;-&lt;名前空間&gt;-&lt;連番&gt;</code>
+の形をとる〔docs/04_parallel_and_quality.md〕。</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>種別</th>
+<th>意味</th>
+<th>台帳</th>
+<th>主な項目（台帳の先頭行の形から）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S</td>
+<td>資料（出典）</td>
+<td>evidence/sources.jsonl</td>
+<td>題名、所在（locator）、発行者、発行日、対象期間、取得日、法人、資料種別、原典系統（origin_family）、取得状態（access_status）、保存可否（storage_permission）〔evidence/sources.jsonl〕</td>
+</tr>
+<tr class="even">
+<td>R</td>
+<td>レビュー（査読）</td>
+<td>evidence/reviews.jsonl</td>
+<td>どの資料を、どの頁・範囲（locations）で、どの読了度（coverage）で読み、何が分からないか（limitations）〔evidence/reviews.jsonl〕</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>主張</td>
+<td>evidence/claims.jsonl</td>
+<td>原子的な主張文、種類（kind）、根拠（evidence：資料
+ID・所在・関係・重み・理由）、限界、期間〔evidence/claims.jsonl〕</td>
+</tr>
+<tr class="even">
+<td>M</td>
+<td>指標（数値）</td>
+<td>evidence/metrics.jsonl</td>
+<td>指標名、期間、値、単位、範囲（scope）、資料
+ID、所在、基準（basis）〔evidence/metrics.jsonl〕</td>
+</tr>
+<tr class="odd">
+<td>H</td>
+<td>仮説</td>
+<td>evidence/hypotheses.jsonl</td>
+<td>主張文、変数、予測、反証条件、根拠の主張
+ID、版、状態、競合仮説、検証の設計、置き換える旧版（supersedes）、改訂理由〔evidence/hypotheses.jsonl〕</td>
+</tr>
+<tr class="even">
+<td>V</td>
+<td>検証</td>
+<td>evidence/validations.jsonl</td>
+<td>対象仮説、方法、使ったデータ、結果、判定（verdict）、標本外か（is_out_of_sample）、データ期間、限界、独立の検証者〔evidence/validations.jsonl〕</td>
+</tr>
+<tr class="odd">
+<td>X</td>
+<td>転用</td>
+<td>shared/transfers.jsonl</td>
+<td>仮説、発見元の会社（origin）、転用先（destination）、状態、検証
+ID、影響を受ける報告〔shared/transfers.jsonl〕</td>
+</tr>
+<tr class="even">
+<td>K</td>
+<td>反例</td>
+<td>shared/counterexamples.jsonl</td>
+<td>対象仮説、発見元、影響する会社、内容、根拠の主張
+ID、状態、還元先タスク、状態の履歴〔shared/counterexamples.jsonl〕</td>
+</tr>
+</tbody>
+</table>
+<p>どの記録にも、作成したタスク（provenance_task）とマージ日時（merged_at）が付く〔docs/04_parallel_and_quality.md〕。</p>
+<p>関係を一行で書くと次のようになる。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>（</mi><mi>資</mi><mi>料</mi><mi>）</mi><mo>→</mo><mi>R</mi><mi>（</mi><mi>読</mi><mi>ん</mi><mi>だ</mi><mi>範</mi><mi>囲</mi><mi>）</mi><mo>→</mo><mi>C</mi><mi>・</mi><mi>M</mi><mi>（</mi><mi>主</mi><mi>張</mi><mi>・</mi><mi>数</mi><mi>値</mi><mi>）</mi><mo>→</mo><mi>H</mi><mi>（</mi><mi>仮</mi><mi>説</mi><mi>）</mi><mo>→</mo><mi>V</mi><mi>（</mi><mi>検</mi><mi>証</mi><mi>）</mi><mo>→</mo><mi>K</mi><mi>（</mi><mi>反</mi><mi>例</mi><mi>）</mi><mi>・</mi><mi>X</mi><mi>（</mi><mi>転</mi><mi>用</mi><mi>）</mi><mo>→</mo><mi>改</mi><mi>訂</mi><mi>し</mi><mi>た</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">S（資料）\rightarrow R（読んだ範囲）\rightarrow C・M（主張・数値）\rightarrow H（仮説）\rightarrow V（検証）\rightarrow K（反例）・X（転用）\rightarrow 改訂した H</annotation></semantics></math></p>
+<p>これは記録のつながりを整理した図式であり、研究の結論ではない。規約は、出典・査読・主張・数値を
+ID
+で接続し、仮説・検証・転用の証拠鎖を記録することを求めている〔RUNBOOK.md〕〔docs/02_hypotheses.md〕。報告書も「証拠は正本台帳の記録ID（資料S、主張C、数値M、仮説H、検証V、転用X、反例K）で示す」と書いている〔G01-0007〕。</p>
+<h3 id="資料sとレビューrを読むときの区別中級">4.2
+資料（S）とレビュー（R）を読むときの区別【中級】</h3>
+<ul>
+<li><strong>発行日・対象期・取得日・事件日を区別する</strong>〔RUNBOOK.md〕〔CLAUDE.md〕。資料台帳には発行日（published_at）、対象期間（period）、取得日（retrieved_at）が別の項目として並ぶ〔evidence/sources.jsonl〕。</li>
+<li><strong>取得状態</strong>：全文・部分・未取得・対象外を明示する〔docs/01_evidence.md〕。語彙は
+full／partial／metadata_only／not_retrieved／out_of_scope
+である〔tools/common.py〕。</li>
+<li><strong>読了の範囲</strong>：レビューの coverage は
+full／partial／excerpt／metadata
+である〔tools/common.py〕。アクセス不能な資料の読了報告は禁止されている〔CLAUDE.md〕。</li>
+<li><strong>保存可否</strong>：full_copy_allowed／excerpt_only／index_only／prohibited／unknown。原本は
+evidence/raw/
+にキャッシュしてもコミットせず、正本には書誌・URL・確認範囲・要約・短い引用位置だけを置く〔docs/01_evidence.md〕。</li>
+<li><strong>未取得の資料は使わない</strong>：たとえば東京電力の総合層報告は、取得できなかった自社サイトと求人票の内容は使っていないと明記している〔G01-0010〕。統合報告は、未確認資料（metadata_only・not_retrieved・索引要約）だけに依拠する内容を事実として書かない〔G25-0034〕。</li>
+<li><strong>同一原典は重ねて数えない</strong>：転載や同一原典は独立証拠として加算しない〔docs/01_evidence.md〕。マージのとき、正規化した所在が一致する同一原典には
+duplicate_of が付く〔docs/04_parallel_and_quality.md〕。</li>
+</ul>
+<h3 id="主張の種類factinferenceestimateinterpretation中級">4.3
+主張の種類：fact／inference／estimate／interpretation【中級】</h3>
+<p>主張台帳の種類（kind）は fact・inference・interpretation・estimate の
+4
+つである〔tools/common.py〕。規約は、主張に「事実/推論の区分」を持たせ、観測事実・考察・仮説・検証結果・限界・結論を分けることを求めている〔docs/01_evidence.md〕〔docs/05_report_contract.md〕。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>kind</th>
+<th>訳</th>
+<th>原本での用例</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>fact</td>
+<td>事実</td>
+<td>資料で確認された観測。例：法人番号・本店所在地〔evidence/claims.jsonl〕</td>
+</tr>
+<tr class="even">
+<td>inference</td>
+<td>推論</td>
+<td>〔docs/01_evidence.md〕の「事実/推論の区分」の推論側</td>
+</tr>
+<tr class="odd">
+<td>estimate</td>
+<td>推計</td>
+<td>設備層統合は、自らの新しい主張を「推計5件・解釈1件、既存資料の再計算と符号化」と書いている〔E25-0274〕</td>
+</tr>
+<tr class="even">
+<td>interpretation</td>
+<td>解釈</td>
+<td>同上〔E25-0274〕</td>
+</tr>
+</tbody>
+</table>
+<p>inference・estimate・interpretation
+の細かい定義は、読んだ規約の範囲には書かれていない。上の訳は、原本の用例に合わせた一般的な訳語である（一般的な定義）。教材の証拠の強さでは、fact
+以外の 3
+種類はすべて「弱（推論・推定・解釈）」にまとめられる（4.5）〔learning/code/decompose.py〕。</p>
+<h3 id="証拠の重み5-つの観点中級">4.4 証拠の重み：5
+つの観点【中級】</h3>
+<p>主張の根拠（claims.evidence[]）には、資料ごとに重みが付く〔docs/01_evidence.md〕。</p>
+<table>
+<thead>
+<tr class="header">
+<th>観点</th>
+<th>台帳の項目</th>
+<th>範囲</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>信頼性</td>
+<td>reliability</td>
+<td>0–3（未評価は null）</td>
+</tr>
+<tr class="even">
+<td>独立性</td>
+<td>independence</td>
+<td>0–3（未評価は null）</td>
+</tr>
+<tr class="odd">
+<td>直接性</td>
+<td>directness</td>
+<td>0–3（未評価は null）</td>
+</tr>
+<tr class="even">
+<td>時間的適合</td>
+<td>temporal_fit</td>
+<td>0–3（未評価は null）</td>
+</tr>
+<tr class="odd">
+<td>定量的裏付け</td>
+<td>quantitative_support</td>
+<td>0–3（未評価は null）</td>
+</tr>
+</tbody>
+</table>
+<p>根拠と主張の関係（relation）は
+support（支持）／contradict（反証）／context（文脈）のいずれかである〔docs/01_evidence.md〕。</p>
+<p>規約の要点は次のとおりである〔docs/01_evidence.md〕〔RUNBOOK.md〕。</p>
+<ul>
+<li>重みは、各主張・仮説との関係で評価し、理由を書く。</li>
+<li>信頼性と重要性を別に扱う。資料の信頼性と、研究上の関連性・重要性を別に評価する。</li>
+<li>数値化は順序尺度の補助に限る。</li>
+<li>複数の重み設定で結論の感度を調べる。</li>
+<li>資料件数に比例して確信を増やさない。</li>
+<li>反証にも同じ基準を適用する。</li>
+<li>一次資料優先は絶対ではなく、独立性・偏り・関連性を評価する〔CLAUDE.md〕。</li>
+</ul>
+<blockquote>
+<p><strong>例：同じ事実を支える二つの資料の重み</strong>
+主張台帳の先頭の記録（清水建設の法人番号・本店）には、二つの根拠がある。官公庁の公表は
+信頼性 3・独立性 3・直接性 3・時間的適合 3・定量 1
+で、理由は「第三者（官公庁）による公表」。自社の有価証券報告書は 信頼性
+3・独立性 1・直接性 3・時間的適合 3・定量 2
+で、理由は「自社開示（法定開示/公式発表）で信頼性は高いが独立性は低い」〔evidence/claims.jsonl〕。
+信頼性が高くても、独立性は低いことがある。この二つは別の軸である。</p>
+</blockquote>
+<h3 id="教材の証拠の強さはどう決まったか中級">4.5
+教材の「証拠の強さ」はどう決まったか【中級】</h3>
+<p>分解済み原本の各単位の見出し行は、<code>[単位ID] 種類 | 証拠の強さ | 注意 | 原本の行 | 章 &gt; 節</code>
+の形である〔packets/G01.md
+冒頭〕。証拠の強さは、教材執筆者の判断ではなく、<code>learning/code/decompose.py</code>
+が台帳から機械的に付けた〔learning/02_learning_design/執筆規約.md〕〔learning/code/decompose.py〕。</p>
+<p><strong>手順
+1：主張ごとの等級（claim_grade）</strong>〔learning/code/decompose.py〕</p>
+<ol type="1">
+<li>主張の根拠のうち、relation が support
+で重みの付いたものだけを見る。</li>
+<li>主張の kind が fact でなければ、等級 C（弱）。</li>
+<li>fact で、支持する根拠のどれか一つが「信頼性 3 以上かつ直接性 3
+以上」なら、等級 A（強）。</li>
+<li>それ以外の fact は、等級 B（中）。</li>
+<li>あわせて、支持する根拠のどれかの独立性が 2
+以上か（第三者の支持があるか）を記録する。</li>
+</ol>
+<p><strong>手順
+2：単位ごとの表示（evidence_of）</strong>〔learning/code/decompose.py〕</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>単位が引く ID</th>
+<th>表示</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>主張（C）を 1 つ以上引く</td>
+<td>引いた主張のうち<strong>最も弱い</strong>等級で表示。A＝「強（一次資料で直接確認された事実）」、B＝「中（事実だが資料の信頼性か直接性が中位・算出を含む）」、C＝「弱（推論・推定・解釈）」</td>
+</tr>
+<tr class="even">
+<td>主張は引かず、指標（M）を引く</td>
+<td>「強（一次資料で直接確認された数値（指標台帳））」</td>
+</tr>
+<tr class="odd">
+<td>主張も指標も引かず、仮説（H）か検証（V）を引く</td>
+<td>「仮説・検証（主張の引用なし）」</td>
+</tr>
+<tr class="even">
+<td>どれも引かない</td>
+<td>「引用IDなし（報告書の整理・方法・考察）」</td>
+</tr>
+</tbody>
+</table>
+<p>教材の「強・中・弱・仮説・引用なし」は、この 5
+種類の表示を短く呼んだものである。見出し行には「（主張 A2）」「（主張
+A1・C1）」のように、等級ごとの件数も示される〔G01-0002〕〔G01-0003〕。</p>
+<p><strong>手順 3：注意の欄</strong>〔learning/code/decompose.py〕</p>
+<ul>
+<li>引いた主張のどれにも第三者（独立性 2
+以上）の支持がなければ「第三者資料による支持なし（企業自身の開示のみ）」。</li>
+<li>引いた検証に contradicts があれば「反証の検証結果を含む」。</li>
+<li>引いた仮説が棄却・旧版・検証不能なら「H-… は旧版」などと書く。</li>
+<li>仮説・検証を引き、主張を引かなければ「仮説・検証の記述（法則として扱わない）」。</li>
+</ul>
+<blockquote>
+<p><strong>注意：「強」を読みすぎない</strong> -
+「強」は、等級の計算に使う根拠の性質（fact
+で、信頼性と直接性が高い）を表すだけで、研究の結論が正しいことを意味しない。
+- 等級の計算に使われるのは
+kind・信頼性・直接性だけで、時間的適合と定量的裏付けは使われない。独立性は等級ではなく注意の欄に出る〔learning/code/decompose.py〕。
+-
+たとえば東京電力の総合層報告の対象法人の記述は「強」だが、注意の欄は「第三者資料による支持なし（企業自身の開示のみ）」である〔G01-0002〕。
+-
+指標だけを引く単位の「強」は、主張の重みからではなく、指標台帳を引いていることから付く〔learning/code/decompose.py〕。
+- 1
+つの単位が強い主張と弱い主張を引くと、表示は弱い方になる。たとえば〔G01-0003〕は「弱（主張
+A1・C1）」と表示されている。 -
+「引用IDなし」は、報告書の整理・方法・考察の文であることを示し、根拠が無い誤りという意味ではない。</p>
+</blockquote>
+<h2 id="研究の工程w0w7">5. 研究の工程：W0〜W7</h2>
+<h3 id="規約が定める-8-つの波中級">5.1 規約が定める 8
+つの波【中級】</h3>
+<p>並列実行の規約は、研究を 8
+つの波で進めると定めている〔docs/04_parallel_and_quality.md〕。右の列は、原本の報告書や台帳に実際に記録されたタスク名の例である。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>波</th>
+<th>規約の定義〔docs/04_parallel_and_quality.md〕</th>
+<th>原本に記録された例</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>W0</td>
+<td>法人同定、初期計画、空白検出</td>
+<td>株価データの資料 S-CORE-001 は CORE-market-W0
+で作られた〔evidence/sources.jsonl〕</td>
+</tr>
+<tr class="even">
+<td>W1</td>
+<td>各社独立収集・査読</td>
+<td>各社×層の収集・査読（例：SHIMIZU-equipment-W1）〔evidence/claims.jsonl〕。W1
+の独立初期考察は snapshot_v1 として凍結〔G01-0008〕</td>
+</tr>
+<tr class="odd">
+<td>W2</td>
+<td>初期知見と仮説の凍結</td>
+<td>報告書は、電力クラスタの横断検証を XFER-general-PWR-W2、設備層では
+XFER-equipment-PWR-W2 として記録している〔G01-0008〕〔E01-0006〕</td>
+</tr>
+<tr class="even">
+<td>W3</td>
+<td>同業他社へ移植・独立検証</td>
+<td>（同上の W2
+の名前のタスクがクラスタ内検証を担っている。規約の番号と、タスク名の番号は一対一には対応していない）</td>
+</tr>
+<tr class="odd">
+<td>W4</td>
+<td>異業種/反例検証、元の研究へ還元</td>
+<td>異業種横断検証
+XFER-general-CROSS-W4、XFER-equipment-CROSS-W4〔G01-0008〕〔E01-0006〕</td>
+</tr>
+<tr class="even">
+<td>W5</td>
+<td>総合個別と設備個別の深掘り</td>
+<td>個別報告の執筆と、反例の発見元での再検証・未検証仮説の検証（「本タスク（W5）」）〔G01-0008〕〔E01-0006〕</td>
+</tr>
+<tr class="odd">
+<td>W6</td>
+<td>構造モデルの更新と両層横断比較</td>
+<td>W5 で登録された改版を、作成者が使っていない他社データで独立検証した
+W6V〔E01-0094〕</td>
+</tr>
+<tr class="even">
+<td>W7</td>
+<td>独立監査、全報告書の依存関係更新、最終統合</td>
+<td>個別報告の独立監査（AUDIT-…-W7）と修正（…-W7FIX）、後継確認（XFER-general-W7S2
+など）、反例の独立再検証（W7K3）、統合報告（ALL-…-W7）〔G01-0001〕〔E01-0008〕〔G01-0114〕〔G25-0017〕〔G25-0001〕</td>
+</tr>
+</tbody>
+</table>
+<p>規約上の波の番号と、原本のタスク名に付いた番号は、必ずしも同じ意味ではない。教材を読むときは、原本の報告書が「本タスク（W5）」のように自ら書いている工程の説明を優先すること〔G01-0008〕。</p>
+<h3 id="独立初期考察の凍結中級">5.2 独立初期考察の凍結【中級】</h3>
+<ul>
+<li>独立初期考察を
+<code>companies/&lt;ID&gt;/&lt;layer&gt;/independent_snapshot/</code>
+に凍結するまで、共有仮説を読ませない〔RUNBOOK.md〕〔CLAUDE.md〕。</li>
+<li>凍結は、マージ時に <code>snapshot_vN.md</code> へ複写し、sha256 を
+<code>control/freeze_log.csv</code>
+に記録する。<code>read_shared:false</code>
+の宣言が無ければ凍結しない。改変は検査ツールが検出する〔docs/04_parallel_and_quality.md〕。</li>
+<li>共有後の検証は別記録とする〔CLAUDE.md〕。転用（X）は、宛先の会社の凍結前には記録できない〔docs/04_parallel_and_quality.md〕。</li>
+<li>他社での検証は初期考察の凍結後に行い、仮説の移植を独立証拠と数えない〔docs/02_hypotheses.md〕。</li>
+</ul>
+<p>報告書はこの順序を自ら書いている。東京電力の総合層報告は「W1の独立初期考察（凍結済みのsnapshot_v1）、電力クラスタの横断検証（XFER-general-PWR-W2）、異業種横断検証（XFER-general-CROSS-W4）の記録を引き継ぐ」と書く〔G01-0008〕。W1B
+の補遺（凍結スナップショットとの矛盾を報告するもの）の有無も確認されている〔G01-0009〕。</p>
+<h3 id="同業異業種の検証と転用x中級">5.3
+同業・異業種の検証と転用（X）【中級】</h3>
+<ul>
+<li>一社から得た仮説は <code>shared/transfers.jsonl</code>
+で管理し、同業・異業種へ適用する。電力 4 社、商社 7
+社、建築・不動産・設計・施工・設備・通信を相互につなぐ〔RUNBOOK.md〕。</li>
+<li>別企業への転用では、適用条件と差分を記録する〔docs/02_hypotheses.md〕。</li>
+<li>転用の状態は
+proposed／testing／supported／partially_supported／refuted／not_applicable
+である〔tools/common.py〕。</li>
+<li>例：台帳の先頭の転用記録は、高砂熱学の仮説を三機工業へ転用し、状態は
+partially_supported、「三機の受注残カバレッジは薄く、受注残水準を条件とする機構は転用できない」と注記している〔shared/transfers.jsonl〕。</li>
+<li>共通モデルが成立しない業種・企業は固有モデルを維持する〔docs/02_hypotheses.md〕。</li>
+</ul>
+<h3 id="反例kの発見元への還元中級">5.4
+反例（K）の発見元への還元【中級】</h3>
+<ul>
+<li>後続企業で発見した反例を、前の企業にも還元する〔RUNBOOK.md〕。反例は発見元へ戻す〔CLAUDE.md〕。</li>
+<li>反例の状態は open／returned／revalidated／resolved
+である〔tools/common.py〕。監査状況の自動ブロックは「returned
+は独立再検証が未了であることを示す」と注記している〔G01-0147〕。</li>
+<li>反例台帳には、還元先タスク（return_tasks）と状態の履歴（例：open →
+returned → revalidated）が残る〔shared/counterexamples.jsonl〕。</li>
+<li>例：東京電力の総合層報告は、東電に影響する反例 6
+件について、元の仮説を東電の証拠で再検証した〔G01-0095〕。そのうち
+K-PWR-G-003 に対しては、元の仮説 H-TEPCO-G-01 を V-TEPCO-GR-001
+で検証して「反証」と判定し、第 3 版 H-TEPCO-GR-01
+へ改訂した〔G01-0096〕。</li>
+<li>反例自体も、発見元以外の担当が独立に再検証する。監査状況のブロックには「反例の独立再検証（発見元以外による）」の欄があり、発見者の判定と独立判定が一致しない場合はそう書かれる〔G01-0147〕〔G25-0414〕。</li>
+</ul>
+<h3 id="報告書の執筆と並列作業の管理中級">5.5
+報告書の執筆と並列作業の管理【中級】</h3>
+<ul>
+<li>ワーカーは自分のタスクの <code>control/inbox/&lt;task_id&gt;/</code>
+にだけ書き、正本・registry・control 台帳・git
+操作は統括だけが行う〔CLAUDE.md〕〔docs/04_parallel_and_quality.md〕。</li>
+<li>受け箱の manifest.json に <code>complete:true</code>
+が無いものはマージしない（クラッシュ・中断の識別）。マージは型・語彙・名前空間・参照整合を検査し、全件成功のときだけ追記する（all-or-nothing）〔docs/04_parallel_and_quality.md〕。</li>
+<li>タスクの状態は planned → running → reviewed → verified →
+done、または blocked／stale である。<strong>verified
+は根拠・反証・限界が確認済みであることを示し、仮説の成立を意味しない</strong>〔docs/04_parallel_and_quality.md〕。</li>
+<li>共有知見が更新されたら、依存する報告書を stale
+に戻し、差分を再検証する〔docs/02_hypotheses.md〕〔docs/04_parallel_and_quality.md〕。</li>
+<li>資源の配分は run_policy に記録され、収集・査読は
+sonnet（medium）、考察・検証は opus（high）、最終は
+opus（xhigh）に解決された。週次の利用率はこの環境から観測できず、推定しないと記録されている〔config/run_policy.json〕。</li>
+</ul>
+<h3 id="独立監査と修正中級">5.6 独立監査と修正【中級】</h3>
+<ul>
+<li>完成前に、別担当者が独立監査する。指摘は
+<code>audit/issues.csv</code>
+に記録し、修正し、再検証する。重大な未解決指摘や未検証の根拠が残る報告書は完成扱いにしない〔RUNBOOK.md〕〔docs/04_parallel_and_quality.md〕。</li>
+<li>指摘の重大度は critical／major／minor、状態は
+open／fixed／rechecked／resolved／wontfix
+である〔tools/common.py〕。</li>
+<li>機械監査は、人間や独立モデルによる実質審査の代用ではない〔docs/04_parallel_and_quality.md〕〔RUNBOOK.md〕。</li>
+<li>例：東京電力の設備層報告は、独立監査の判定が needs_fix（major
+1、minor 5）で、W7 修正版で対応し、修正の独立再検証の判定は
+pass、未解決の指摘は無い〔E01-0139〕〔E01-0140〕。総合層報告は
+pass_with_minor で minor 7 件が open のままであり、minor
+だけの指摘は資源規則により修正担当を起動していない場合がある〔G01-0001〕〔G01-0147〕。</li>
+</ul>
+<h3 id="統合報告書g25e25中級">5.7 統合報告書（G25・E25）【中級】</h3>
+<ul>
+<li>横断統合は各社要約を並べず、全社の証拠・知見・仮説を再解析する〔RUNBOOK.md〕〔docs/05_report_contract.md〕。</li>
+<li>一般層の統合は、正本台帳を直接再分析し、24
+本の個別報告は索引としてだけ使った。報告と台帳が食い違う箇所は台帳に従った〔G25-0016〕。設備層の統合も、結論を台帳の記録と検証に置いた〔E25-0005〕。</li>
+<li>統合は、再現可能なモデルラン（コード・入力スナップショット・出力・README）を付けた〔G25-0018〕〔E25-0278〕。</li>
+<li>統合の状態行は、監査 → 修正 → 再検証 → 第 2 次修正 → 再検証 →
+最終監査の修正 →
+再検証、の連鎖を示している〔G25-0001〕〔E25-0001〕。</li>
+</ul>
+<h2 id="仮説のライフサイクル">6. 仮説のライフサイクル</h2>
+<h3 id="仮説は法則ではない中級">6.1 仮説は法則ではない【中級】</h3>
+<p>研究は、熱現象を熱抵抗・熱容量・温度差・熱流で等価化する発想を応用するが、「物理法則を企業に強制しない」。資本・需要・人員・専門性・権限・リスク・規制・時間遅れ等は「候補にすぎない」〔docs/02_hypotheses.md〕〔RUNBOOK.md〕。</p>
+<blockquote>
+<p><strong>判定語の意味（原本の定義）</strong>
+「支持」は、事前登録の反証条件に照らして棄却されなかったことに留まり、仮説の真を意味しない〔E01-0009〕。
+検証の「支持」は反証条件を生き延びたことを意味し、真であることの確定ではない〔E25-0030〕。
+「未確認」は、資料が得られないか索引情報のみで本文を読んでいない状態を指し、不存在を意味しない〔E01-0009〕。</p>
+</blockquote>
+<p>教材の規約も、仮説を「〜という法則」「常に〜」と書かないこと、「仮説」を「法則」に強めないことを定めている〔learning/02_learning_design/執筆規約.md〕。分解済み原本の注意欄の「仮説・検証の記述（法則として扱わない）」は、この扱いの機械的な表示である〔learning/code/decompose.py〕。</p>
+<h3 id="事前登録予測と反証条件中級">6.2
+事前登録：予測と反証条件【中級】</h3>
+<p>仮説の手順は次のとおりである〔docs/02_hypotheses.md〕〔RUNBOOK.md〕。</p>
+<ol type="1">
+<li>独立観察 → 最小変数仮説 → 観測可能な予測 →
+反証条件を事前登録する。</li>
+<li>単純なベースラインと比べる。時系列順で学習区間と検証区間を分け、将来情報の混入を防ぐ。</li>
+<li>競合仮説・交絡・逆因果・選択バイアス・欠測・制度変更・多重比較を点検する。少標本では無理に推定せず、定性的プロセストレーシングへ移る。</li>
+<li>不成立なら棄却または版を更新し、失敗記録を残す。成立なら未使用期間・異業種・別部門で検証する。検証データを見て修正した場合は、新しい検証セットを使う。</li>
+<li>定量モデルはコード・入力スナップショット・実行手順・結果を保存する。</li>
+</ol>
+<p>仮説台帳の記録は、変数（variables）、予測（predictions）、反証条件（falsifier）、競合仮説（competing_hypotheses）、検証の設計（test_design）を持つ〔evidence/hypotheses.jsonl〕。報告書の例では、改訂仮説
+H-TEPCO-GR-01 が「FCF が赤字の FY2026〜FY2028 には、毎年度少なくとも 1
+件の外部化が起き」と予測し、反証条件を「FCF
+が赤字の年度に外部化がないこと、または取得額が売却額を上回ること」と登録している〔G01-0110〕。改訂仮説の予測の多くは、2027〜2029
+年に判定期日がある〔G25-0404〕。</p>
+<h3 id="版と-supersedes中級">6.3 版と supersedes【中級】</h3>
+<ul>
+<li>仮説は上書きしない。改訂は新しい ID ＋ version の増分 ＋
+supersedes（置き換える旧版の
+ID）で記録する。旧版も残す（棄却仮説の保存）〔docs/04_parallel_and_quality.md〕。</li>
+<li>改訂の理由は change_reason に書かれる。例：H-HVC-G-001（version
+2）は H-TAKASAGO-G-02 を置き換え、理由として検証 V-HVC-G-002
+の結果を挙げている〔evidence/hypotheses.jsonl〕。</li>
+<li>報告書が旧版を引用していれば、研究側の final 検査で失敗する（stale
+の伝播）〔docs/04_parallel_and_quality.md〕。ただし本文の執筆後に改訂された場合の扱いは、7.4
+の「後継確認」を見ること。</li>
+</ul>
+<blockquote>
+<p><strong>例：一つの仮説の系譜（東京電力・総合層）</strong> 1.
+H-PWR-G-01（v2）：非中核資産の外部化は、国の認定計画（総特）に連動して離散的に起こる〔packets/G01.md
+付録〕。 2. 東電のデータで検証 V-TEPCO-GR-007 → 反証。外部化があった 8
+年度のうち窓の内側は 3 年度にとどまり、反証条件を満たした。反例
+K-TEPCO-GR-002 を登録〔G01-0102〕。 3. H-TEPCO-GR-01（第 3
+版）で置き換え：外部化は総特の年度に集中する離散的なイベントではなく、資金制約の下で続くポートフォリオの整理である〔G01-0110〕。
+4. 台帳上の現状：H-PWR-G-01 は「旧版（後継: H-TEPCO-GR-01；contradicts
+2）」、H-TEPCO-GR-01 は「登録済み・現行（inconclusive
+1）」〔packets/G01.md 付録〕。 現行版も検証の判定は inconclusive
+であり、成立が示されたわけではない。</p>
+</blockquote>
+<h3 id="状態registeredcandidaterejecteduntestable-と旧版中級">6.4
+状態：registered／candidate／rejected／untestable
+と「旧版」【中級】</h3>
+<p>仮説台帳の status
+として使われている値は、registered（登録）、candidate（候補）、rejected（棄却）、untestable（検証不能）である〔evidence/hypotheses.jsonl〕。語彙の正本はこのほかに
+supported・partially_supported・refuted・revised・superseded
+も許している〔tools/common.py〕。</p>
+<p>教材と分解済み原本での「現状」の表示は、次の順で決まる〔learning/code/decompose.py〕。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>優先</th>
+<th>条件</th>
+<th>表示</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>status が rejected</td>
+<td>棄却</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>他の仮説の supersedes がこの仮説を指す（後継がある）</td>
+<td>旧版（後継: …）</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>status が untestable</td>
+<td>検証不能</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>status が registered</td>
+<td>登録済み・現行</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>それ以外（candidate）</td>
+<td>候補・現行</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>注意：「旧版」は status の値ではない</strong>
+旧版かどうかは、後継の記録の supersedes から決まる。たとえば
+H-TEPCO-G-01 は台帳の status が candidate
+のままだが、後継があるため「旧版」と表示される〔packets/G01.md
+付録〕。教材では、台帳の状態（candidate）と現状（旧版）の両方を見ること。</p>
+</blockquote>
+<p>棄却の記録の例として、H-PWR-G-11
+は「棄却記録」として登録され、代替の機構は別系統の仮説へ移された〔G01-0115〕。棄却された仮説の主張そのものは、教材では重要度
+C だが、「なぜ棄却・改訂されたか」は S/A
+として扱われる〔learning/02_learning_design/執筆規約.md〕。</p>
+<h3 id="検証の判定supportsmixedcontradictsinconclusive中級">6.5
+検証の判定：supports／mixed／contradicts／inconclusive【中級】</h3>
+<p>検証台帳の判定（verdict）は 4
+つである〔tools/common.py〕〔evidence/validations.jsonl〕。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>判定</th>
+<th>報告書での呼び方の例</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>supports</td>
+<td>支持</td>
+<td>事前登録の反証条件に照らして棄却されなかった。真の確定ではない〔E01-0009〕〔E25-0030〕</td>
+</tr>
+<tr class="even">
+<td>mixed</td>
+<td>混合</td>
+<td>一部の予測が成立し、一部が不成立。例：H-PWR-G-06 は予測 1
+が不成立、予測 3 が成立で「混合」〔G01-0103〕</td>
+</tr>
+<tr class="odd">
+<td>contradicts</td>
+<td>反証</td>
+<td>反証条件を満たした。例：V-TEPCO-GR-007〔G01-0102〕</td>
+</tr>
+<tr class="even">
+<td>inconclusive</td>
+<td>未決・判定不能</td>
+<td>判定できない。例：判定期日が 2029-06-30 の検証〔E01-0094〕</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>検証は独立であることが求められる。検証記録の作成タスクは、仮説の作成タスクと異なること。independent_reviewer
+は必須である〔docs/04_parallel_and_quality.md〕。</li>
+<li>統合報告は、統合仮説の形成に使ったデータでの整合確認を「標本内」と明記し、検証の件数に数えない〔G25-0032〕。</li>
+<li>登録しただけで独立の検証を経ていない仮説は【仮説】として書き、【観測事実】や【結論】としては書かない〔G25-0032〕。統合で登録した
+H-ALL-G-01〜H-ALL-G-06
+は、旧版の作成者も修正版も検証していない〔G25-0413〕。</li>
+</ul>
+<h3 id="標本外検証is_out_of_sampleの限界上級">6.6
+標本外検証（is_out_of_sample）の限界【上級】</h3>
+<p>検証記録の is_out_of_sample は二値である。true
+は「仮説の作成者が形成時に使わなかったデータを主に用いた」ことを示すにとどまり、形成時の主張を併用した混在標本を区別しない。標本外の記録だけに限る感度分析では、true
+を厳密な標本外と読まない。混在かどうかは各記録の
+method・data_refs・limitations
+で確認する〔docs/02_hypotheses.md〕。この限界は最終独立監査（AUD-FIN-EQU-09）の指摘から追補されたもので、既存の記録は書き換えず、集計と報告で開示するとされた〔docs/02_hypotheses.md〕。設備層の統合報告も、感度分析の「標本外」をこの意味に限定している〔E25-0022〕。</p>
+<h2 id="報告書の読み方">7. 報告書の読み方</h2>
+<h3 id="必須見出し初級">7.1 必須見出し【初級】</h3>
+<p>正式報告書の必須見出し（##
+レベル）は設定ファイルで決まっている。本文が空の見出しは研究側の final
+検査で不合格となり、見出しの追加は可、削除・改名は不可である〔config/report_sections.json〕。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>一般層・個別（13）</th>
+<th>設備層・個別（14）</th>
+<th>統合（両層とも 9）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>企業境界と研究方法</td>
+<td>企業境界と研究方法</td>
+<td>研究範囲と方法</td>
+</tr>
+<tr class="even">
+<td>歴史的全期間</td>
+<td>歴史的全期間</td>
+<td>歴史的全期間と最新年度</td>
+</tr>
+<tr class="odd">
+<td>最新年度・現況</td>
+<td>最新年度・現況</td>
+<td>企業別・業界別マトリクス</td>
+</tr>
+<tr class="even">
+<td>歴史・株価・財務</td>
+<td>空調・換気・空気清浄度</td>
+<td>共通構造と固有構造</td>
+</tr>
+<tr class="odd">
+<td>経営者・組織・事業</td>
+<td>熱環境・エネルギー・制御</td>
+<td>価値連鎖と組織・人材</td>
+</tr>
+<tr class="even">
+<td>若手・中堅・ベテラン・人事・雇用</td>
+<td>WLC・LCA・LCC</td>
+<td>横断仮説・検証・反例</td>
+</tr>
+<tr class="odd">
+<td>技術・文化・外部環境</td>
+<td>事業価値・都市/施設との接続</td>
+<td>統合モデル・限界・感度</td>
+</tr>
+<tr class="even">
+<td>知見と考察</td>
+<td>責任主体・実務・組織・人材形成</td>
+<td>結論</td>
+</tr>
+<tr class="odd">
+<td>仮説・検証・反例</td>
+<td>知見と考察</td>
+<td>出典・独立監査</td>
+</tr>
+<tr class="even">
+<td>構造モデル・適用限界</td>
+<td>仮説・検証・反例</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>条件付き将来像</td>
+<td>構造モデル・適用限界</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>結論</td>
+<td>条件付き将来像</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>出典・証拠ID・独立監査</td>
+<td>結論</td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td>出典・証拠ID・独立監査</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>全報告書に、歴史全期間と最新時点を区別する章を設けることが求められている〔docs/05_report_contract.md〕。数値・重要主張には証拠
+ID とページ/節を付記し、出典表で
+URL・書誌へ解決する〔docs/05_report_contract.md〕。</p>
+<h3 id="記述の区分を見分ける初級">7.2 記述の区分を見分ける【初級】</h3>
+<p>規約は、観測事実・考察・仮説・検証結果・限界・結論を明示的に分けることを求めている〔docs/05_report_contract.md〕。報告書は節の見出しにこれを書く（例：「対象法人と境界（観測事実）」「知見1：資本の三層構造（観測事実→考察）」）〔packets/G01.md〕。一般層の統合は、【観測事実】【考察】【仮説】【検証】【限界】【結論】の区分を見出しで分ける〔G25-0024〕〔G25-0025〕〔G25-0026〕〔G25-0027〕〔G25-0028〕〔G25-0029〕〔G25-0030〕。将来については条件付きの見通しだけを述べ、個別企業の推奨や優劣の順位付けはしない〔G25-0031〕。</p>
+<h3 id="状態行初級">7.3 状態行【初級】</h3>
+<p>各報告書は、表題の直後に 1 行の「状態」を置く。</p>
+<ul>
+<li>東京電力の総合層：「状態：独立監査済み（監査
+AUDIT-general-B3-W7：pass_with_minor；修正担当は起動せず）・未解決の指摘は末尾「独立監査の状況」」〔G01-0001〕。</li>
+<li>一般層の統合：監査（needs_fix）→ 修正 → 再検証（pass_with_minor）→
+第 2 次修正 → 再検証 → 最終監査の修正 →
+再検証（pass_with_minor）の連鎖〔G25-0001〕。</li>
+<li>設備層の統合：同様の連鎖で、最後の再検証の判定は
+pass〔E25-0001〕。</li>
+</ul>
+<p>状態行は、その報告書がどこまで監査・修正・再検証を経たかを示す。未解決の指摘の中身は、末尾の監査状況のブロックで確かめる。</p>
+<h3 id="自動生成ブロック中級">7.4 自動生成ブロック【中級】</h3>
+<p>報告書の末尾近くには、統括が台帳から自動で付けたブロックがある。分解済み原本では、単位の見出し行に「自動ブロック」と書かれるか、短い要約に置き換えられている〔packets/G01.md〕〔learning/code/decompose.py〕。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>ブロック</th>
+<th>内容</th>
+<th>読み方</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>独立監査の状況</td>
+<td>監査 ID と判定、指摘件数（重大度 ×
+状態）、修正と再検証、層の最終監査、未解決の指摘、関わる反例とその状態、反例の独立再検証〔G01-0147〕〔E01-0140〕</td>
+<td>本文の反例の扱いが発見者の判定に基づく場合は、独立判定とあわせて読む〔G01-0147〕</td>
+</tr>
+<tr class="even">
+<td>出典表</td>
+<td>本文の引用 ID を正本台帳で資料へ解決した表。同一原典は duplicate_of
+を表示。例：本文引用 ID 233 件、解決された資料 18 件〔G01-0148〕</td>
+<td>分解済み原本では「教材の本文には使わない。原本参照」と省略されている〔G01-0148〕</td>
+</tr>
+<tr class="odd">
+<td>本文執筆後の後継確認</td>
+<td>本文が引用する仮説が、執筆後に他の担当・独立検証・統合で改訂された場合に、旧版と後継版の差分が本文に与える影響を、作成者でない担当が確認した記録〔G01-0114〕〔E01-0094〕</td>
+<td>本文そのものは変更していない。影響は「影響なし・限定・結論に影響」で示される。例：影響なし
+2 件・限定 3 件・結論に影響 0 件〔G01-0114〕〔G01-0120〕</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>注意：後継確認は再検証ではない</strong>
+後継確認のブロックは「仮説の再検証は行っていない。本文そのものは変更していない」と書いている〔G01-0114〕。本文が旧版を引いている場合、「読み替え・注記」の欄を読んで、どの範囲で本文の記述を読むべきかを確かめる。例：本文の「改訂せず登録を維持」は「本文執筆時点の東電側の処理としてのみ読む」〔G01-0116〕。
+一般層では、置き換えられた旧版を後継と併記せずに引用する個別報告が 13
+本・24 件あり、別の独立タスクが影響を確かめた。結論に影響するとされた 1
+件は、修正と独立の再確認を経て解消済みとされている〔G25-0406〕。</p>
+</blockquote>
+<h3 id="記録訂正中級">7.5 記録訂正【中級】</h3>
+<ul>
+<li>研究記録は追記専用で、原記録は変更しない。誤りは訂正記録または
+<code>shared/record_corrections.md</code>
+の一覧で参照し、報告書・統合・監査は誤記録を単独の根拠にしない〔shared/record_corrections.md〕。</li>
+<li>統合報告は、訂正された記録を訂正後の記録と併せてのみ引用する〔G25-0036〕。</li>
+<li>出典表の自動ブロックには「記録訂正の注記」があり、本文が引く記録のうち訂正記録があるものを示す〔G01-0148〕。</li>
+<li>例：中部電力の配当性向 61.1% は単体の値で、連結の配当性向は 23.2%
+である。統合報告は 61.1%
+を連結の値として用いていない〔G25-0398〕〔shared/record_corrections.md〕。</li>
+<li>例：設備層の統合は、高砂の保守比率を訂正後の記録で読み、東武の
+Scope2 寄与を保証付き系列の値で読んだ〔E25-0005〕。</li>
+</ul>
+<p>教材で数値を見たら、その数値が記録訂正の対象でないかを、章の該当箇所の注記で確かめること。</p>
+<h3 id="分解済み原本の付録仮説の台帳上の現状中級">7.6
+分解済み原本の付録「仮説の台帳上の現状」【中級】</h3>
+<p>分解済み原本の末尾には、報告書が言及する仮説について、版・台帳の状態・現状（後継・検証の判定）・反例・要旨の表が付く〔packets/G01.md
+付録〕〔learning/code/packets.py〕。これは原本の報告書には無い表で、台帳から作られた〔learning/code/packets.py〕。本文が書かれた時点の仮説の扱いと、現在の台帳の現状が異なることがあるので、教材の仮説の節はこの表と照らして読む。</p>
+<h2 id="研究の限界原本に書かれている範囲で">8.
+研究の限界（原本に書かれている範囲で）</h2>
+<h3 id="証拠の独立性と自社開示への依存上級">8.1
+証拠の独立性と自社開示への依存【上級】</h3>
+<ul>
+<li>東京電力の総合層報告は、財務・人事・組織の大半が自社作成の法定開示に依存し、独立した資料は国会会議録・市場統計・二次集約の株価データに限られると書いている〔G01-0010〕。主な限界として、自社開示への依存、FY2026
+は上期のみであること、株価が配当非調整の二次データであることなどを挙げる〔G01-0146〕。</li>
+<li>統合報告は、第三者サービス経由で読んだ資料を単独の根拠にしていない〔G25-0035〕〔G25-0375〕。</li>
+</ul>
+<h3 id="未読未確認の資料上級">8.2 未読・未確認の資料【上級】</h3>
+<ul>
+<li>設備層報告では、コーポレートサイトが取得できず統合報告書・ESG
+データ集などが未読であること、建物単位の室内環境実測値が企業開示の単位では得られていないことが、最初に明示されている〔E01-0010〕。</li>
+<li>書誌索引（J-STAGE）は題名・所属・発行年の書誌情報としてのみ使い、研究内容は本文未読のため未確認として扱う〔E01-0009〕〔E01-0133〕。文献件数は索引上の観測で、本文を読んでいないものを含む〔E25-0259〕。</li>
+<li>「未確認」は不存在を意味しない〔E01-0009〕。欠測をゼロ扱いしない〔CLAUDE.md〕。非上場
+5 社と不動産 2
+社は変数の欠測が多く、欠測をゼロとは扱っていない〔G25-0402〕。</li>
+</ul>
+<h3 id="標本の小ささと検証の水準上級">8.3
+標本の小ささと検証の水準【上級】</h3>
+<ul>
+<li>一般層の統合で、総合層の検証 406 件（入力時点）の判定内訳は、mixed
+161、contradicts 86、判定不能 85、支持 74 である〔G25-0337〕。</li>
+<li>会社水準の仮説の検証は contradicts 69 件、支持 24
+件で、個別企業の仮説は横断の規則よりも反証されやすい〔G25-0370〕。</li>
+<li>連関の探索は n=12〜21 の 66
+対で、補正後に残る対は少ない〔G25-0372〕。設備層では、総合建設 3
+社の排出系列は 4〜6 点、採算の部分期間は 4〜8
+点で、相関は記述統計にとどまる〔E25-0257〕。</li>
+<li>人材変数は単年度の断面で、歴史的な因果は識別できない〔G25-0371〕〔G25-0401〕。</li>
+<li>帰無シミュレーションは単純なモデルで、規則の否定を証明するものではない〔G25-0374〕。</li>
+</ul>
+<h3 id="担当者の判断と独立性上級">8.4 担当者の判断と独立性【上級】</h3>
+<ul>
+<li>経営者の出自と結論群の符号化は統合担当の判断で、第三者による再符号化は行っていない〔G25-0405〕。</li>
+<li>設備層の統合は単一の担当による再解析で、役割表の符号化、開示事象の判定、局面の区切りに担当の判断が入る〔E25-0280〕。役割表・技術
+×
+会社の行列は、技術の重要度や事業規模の比較には使えない〔E25-0260〕。</li>
+<li>訂正検証と再符号化の独立性は、計算と判定の再現にとどまる〔E25-0262〕。</li>
+<li>標本外の記録は厳密な標本外ではない（6.6）〔docs/02_hypotheses.md〕。</li>
+</ul>
+<h3 id="件数と時点の扱い上級">8.5 件数と時点の扱い【上級】</h3>
+<ul>
+<li>一般層の台帳の規模（資料約 655、レビュー約 698、主張約 2,073、指標約
+4,973、仮説 222、検証約 407、反例
+105）は、旧版の作成時の概数である〔G25-0017〕。</li>
+<li>設備層は、W7 のスナップショット時点で仮説 233 件・検証 449 件・反例
+90 件、訂正記録のマージ後の取り直しで仮説 241 件・検証 490 件・反例 91
+件であり、並行マージ中のため統括のマージ時点の正本とは件数が異なりうる〔E25-0003〕〔E25-0004〕。</li>
+<li>還元反例への判定には、通期の確定前の暫定判定がある〔G25-0403〕。改訂仮説の予測の多くは判定期日が
+2027〜2029 年である〔G25-0404〕。</li>
+<li>条件付きの見通しは登録仮説の予測を条件づけて述べたもので、将来の結果を約束しない〔E25-0280〕。</li>
+</ul>
+<blockquote>
+<p><strong>まとめ：限界を読むときの姿勢</strong>
+原本は、限界を本文の各節と「出典・証拠ID・独立監査」の節に書いている。教材は「重要な条件・反例・限界を削らない」ことを規約としている〔learning/02_learning_design/執筆規約.md〕。結論を読むときは、必ず同じ章の限界の節とあわせて読むこと。</p>
+</blockquote>
+<h2 id="用語集">9. 用語集</h2>
+<h3 id="研究の構成初級">9.1 研究の構成【初級】</h3>
+<ul>
+<li><strong>一般層（第一層）</strong>：総合企業構造研究。14
+領域を全社で研究する〔RUNBOOK.md〕〔config/areas.json〕。</li>
+<li><strong>設備層（第二層）</strong>：建築設備・環境工学視点の独立企業研究。一般層の短縮版ではない〔docs/03_equipment_lens.md〕〔docs/05_report_contract.md〕。</li>
+<li><strong>50 報告書</strong>：一般層の個別 24、設備層の個別
+24、両層の全社統合各 1〔docs/05_report_contract.md〕。</li>
+<li><strong>クラスタ</strong>：相互学習・転用検証の初期単位となる業界区分（PWR・TRG・TRS・RED・GCN・HVC・EIC）。分類は暫定〔config/clusters.json〕。</li>
+<li><strong>接続区分（直接・間接・潜在・未確認・非関連）</strong>：設備層で、会社と設備技術の関係を分ける区分〔docs/03_equipment_lens.md〕〔E25-0030〕。</li>
+<li><strong>正本</strong>：<code>evidence/</code>
+の台帳。統括だけが書き込む〔CLAUDE.md〕〔docs/04_parallel_and_quality.md〕。</li>
+</ul>
+<h3 id="証拠初級">9.2 証拠【初級】</h3>
+<ul>
+<li><strong>S／R／C／M／H／V／X／K</strong>：資料／レビュー／主張／指標／仮説／検証／転用／反例の記録
+ID の種別〔docs/04_parallel_and_quality.md〕〔G01-0007〕。</li>
+<li><strong>名前空間</strong>：ID
+の中央の部分。作業単位ごとに一意（例：TEPCO-G、TEPCO-E、PWR-G、XG、CORE）〔docs/04_parallel_and_quality.md〕。</li>
+<li><strong>fact／inference／estimate／interpretation</strong>：主張の種類。教材では
+fact
+以外を「弱（推論・推定・解釈）」にまとめる〔tools/common.py〕〔learning/code/decompose.py〕。</li>
+<li><strong>重み（信頼性・独立性・直接性・時間的適合・定量的裏付け）</strong>：根拠ごとの
+0–3/null の順序尺度。理由を書く〔docs/01_evidence.md〕。</li>
+<li><strong>relation（support／contradict／context）</strong>：根拠と主張の関係〔docs/01_evidence.md〕。</li>
+<li><strong>証拠の強さ（強・中・弱・仮説・引用なし）</strong>：decompose.py
+が台帳から機械的に付けた表示。重要度とは別〔learning/code/decompose.py〕〔learning/02_learning_design/執筆規約.md〕。</li>
+<li><strong>第三者資料による支持なし</strong>：引いた主張のどれにも独立性
+2 以上の支持根拠が無いことの注意〔learning/code/decompose.py〕。</li>
+<li><strong>duplicate_of</strong>：同一原典であることの印。独立証拠として加算しない〔docs/04_parallel_and_quality.md〕。</li>
+<li><strong>記録訂正</strong>：誤りが判明した記録を、原記録を変えずに訂正記録または一覧で参照すること〔shared/record_corrections.md〕。</li>
+</ul>
+<h3 id="工程中級">9.3 工程【中級】</h3>
+<ul>
+<li><strong>W0〜W7</strong>：研究の 8
+つの波〔docs/04_parallel_and_quality.md〕。</li>
+<li><strong>独立初期考察・凍結</strong>：共有仮説を読む前の考察を
+snapshot として固定し、sha256
+を記録すること〔docs/04_parallel_and_quality.md〕〔RUNBOOK.md〕。</li>
+<li><strong>転用</strong>：一社の仮説を同業・異業種に適用し検証すること。状態は
+proposed〜not_applicable〔RUNBOOK.md〕〔tools/common.py〕。</li>
+<li><strong>反例の還元</strong>：後続企業で見つけた反例を、発見元の研究に戻して再検証すること〔RUNBOOK.md〕〔G01-0095〕。</li>
+<li><strong>returned／revalidated</strong>：反例の状態。returned
+は独立再検証が未了〔G01-0147〕。</li>
+<li><strong>stale</strong>：依存する仮説が更新され、再検証が必要になった状態〔docs/04_parallel_and_quality.md〕。</li>
+<li><strong>verified</strong>：根拠・反証・限界が確認済みの状態。仮説の成立は意味しない〔docs/04_parallel_and_quality.md〕。</li>
+<li><strong>独立監査</strong>：作成者と別の担当による監査。判定は
+needs_fix・pass_with_minor・pass などで、指摘は
+critical／major／minor〔RUNBOOK.md〕〔tools/common.py〕〔G25-0001〕。</li>
+</ul>
+<h3 id="仮説と検証中級">9.4 仮説と検証【中級】</h3>
+<ul>
+<li><strong>事前登録</strong>：予測と反証条件を、検証の前に登録すること〔docs/02_hypotheses.md〕。</li>
+<li><strong>反証条件（falsifier）</strong>：満たされれば仮説が不成立となる条件〔evidence/hypotheses.jsonl〕〔G01-0110〕。</li>
+<li><strong>版・supersedes</strong>：改訂は新 ID ＋版の増分
+＋置き換える旧版の ID
+で記録し、旧版を残す〔docs/04_parallel_and_quality.md〕。</li>
+<li><strong>旧版</strong>：後継の supersedes に指されている仮説。台帳の
+status とは別に決まる〔learning/code/decompose.py〕〔packets/G01.md
+付録〕。</li>
+<li><strong>registered／candidate／rejected／untestable</strong>：仮説台帳の状態（登録・候補・棄却・検証不能）〔evidence/hypotheses.jsonl〕。</li>
+<li><strong>supports／mixed／contradicts／inconclusive</strong>：検証の判定。supports
+は真の確定ではない〔tools/common.py〕〔E01-0009〕〔E25-0030〕。</li>
+<li><strong>標本外（is_out_of_sample）</strong>：作成者が形成時に使わなかったデータを主に用いたこと。厳密な標本外ではない〔docs/02_hypotheses.md〕。</li>
+<li><strong>標本内</strong>：仮説の形成に使ったデータでの整合確認。検証の件数に数えない〔G25-0032〕。</li>
+<li><strong>等価構造モデル</strong>：熱回路の等価化の発想を、少数の本質変数と関係へ還元するために借りたもの。物理法則を企業に強制しない〔docs/02_hypotheses.md〕。</li>
+</ul>
+<h3 id="報告書の部品中級">9.5 報告書の部品【中級】</h3>
+<ul>
+<li><strong>必須見出し</strong>：設定ファイルが定める ##
+見出し。削除・改名不可〔config/report_sections.json〕。</li>
+<li><strong>状態行</strong>：表題直後の 1
+行。監査・修正・再検証の到達点を示す〔G01-0001〕〔G25-0001〕。</li>
+<li><strong>自動生成ブロック</strong>：独立監査の状況・出典表・本文執筆後の後継確認。統括が台帳から付けたもの〔G01-0114〕〔G01-0147〕〔G01-0148〕。</li>
+<li><strong>後継確認</strong>：本文執筆後に改訂された仮説について、旧版と後継版の差分の影響を作成者でない担当が確かめた記録。再検証ではない〔G01-0114〕。</li>
+<li><strong>単位 ID</strong>：分解済み原本の単位の
+ID（例：G01-0006）。教材の文から原本の行へたどる手がかり〔learning/02_learning_design/執筆規約.md〕。</li>
+</ul>
+</body>
+</html>

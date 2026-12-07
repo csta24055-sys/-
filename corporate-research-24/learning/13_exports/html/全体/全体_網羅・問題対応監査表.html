@@ -1,0 +1,4439 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>網羅・問題対応監査表</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+  <style type="text/css">
+html { font-size: 16px; }
+body { font-family: "IPAGothic", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; line-height: 1.75;
+max-width: 48rem; margin: 0 auto; padding: 0.8rem 1rem 3rem; color: #111; background: #fff; word-break: break-word; }
+h1 { font-size: 1.5rem; border-bottom: 2px solid #333; padding-bottom: .3rem; }
+h2 { font-size: 1.25rem; border-left: 5px solid #444; padding-left: .5rem; margin-top: 2rem; }
+h3 { font-size: 1.05rem; margin-top: 1.4rem; }
+table { display: block; overflow-x: auto; border-collapse: collapse; margin: .6rem 0; font-size: .9rem; max-width: 100%; }
+th, td { border: 1px solid #999; padding: .25rem .45rem; vertical-align: top; min-width: 4rem; }
+th { background: #eee; }
+blockquote { border: 1px solid #333; margin: .8rem 0; padding: .3rem .8rem; background: #fafafa; }
+.small, small { font-size: .85rem; color: #333; }
+nav#TOC { border: 1px solid #ccc; padding: .5rem 1rem; font-size: .9rem; background: #fcfcfc; }
+nav#TOC ul { padding-left: 1.1rem; }
+a { color: #0645ad; }
+@media (max-width: 600px) { html { font-size: 15px; } body { padding: .5rem .7rem 2rem; } }
+@media print { nav#TOC { display: none; } body { max-width: none; } }
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">網羅・問題対応監査表</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#網羅問題対応監査表" id="toc-網羅問題対応監査表">網羅・問題対応監査表</a>
+<ul>
+<li><a href="#三つの指標" id="toc-三つの指標">1. 三つの指標</a></li>
+<li><a href="#報告書別の対応" id="toc-報告書別の対応">2.
+報告書別の対応</a></li>
+<li><a href="#論点の欠落sa-で教材本文に引用の無い単位" id="toc-論点の欠落sa-で教材本文に引用の無い単位">3. 論点の欠落（S・A
+で教材本文に引用の無い単位）</a></li>
+<li><a href="#差分表教材本文で引用していない単位の要約" id="toc-差分表教材本文で引用していない単位の要約">4.
+差分表（教材本文で引用していない単位）の要約</a></li>
+<li><a href="#問題の確認機械検査を優先しai-の確認は指摘箇所抜き取りに限定" id="toc-問題の確認機械検査を優先しai-の確認は指摘箇所抜き取りに限定">5.
+問題の確認（機械検査を優先し、AI
+の確認は指摘箇所・抜き取りに限定）</a></li>
+<li><a href="#監査で見つかった不足と反映全件" id="toc-監査で見つかった不足と反映全件">6.
+監査で見つかった不足と反映（全件）</a></li>
+<li><a href="#論理監査の候補機械抽出と判定" id="toc-論理監査の候補機械抽出と判定">6.1
+論理監査の候補（機械抽出）と判定</a></li>
+<li><a href="#全-473-仮説の扱い" id="toc-全-473-仮説の扱い">7. 全 473
+仮説の扱い</a></li>
+<li><a href="#c-判定消去せず保存した知識" id="toc-c-判定消去せず保存した知識">8. C
+判定（消去せず保存した知識）</a></li>
+<li><a href="#公開してよいかの機械的な点検" id="toc-公開してよいかの機械的な点検">9.
+公開してよいかの機械的な点検</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="網羅問題対応監査表">網羅・問題対応監査表</h1>
+<p class="small">
+原本（固定コミット 3ec7222 の報告書 50 本）→ 論点（単位）→ 教材の節 →
+問題 → 解答 → 独立の解き手による検証、の対応を機械的に集計した。全行は
+11_coverage/correspondence.csv（単位ごと）にある。網羅は「読んだ記録」ではなく、教材本文の〔単位ID〕による実際の引用と、問題・解答・独立解答の経路で測る。
+</p>
+<h2 id="三つの指標">1. 三つの指標</h2>
+<blockquote>
+<p><strong>指標の定義</strong> 3
+つの率を、互いに別の指標として示す（読了記録では網羅を保証しない）。
+網羅率
+単位が教材の節に割り当てられ（重要度表）、かつ教材本文の〔単位ID〕で実際に引かれている割合
+対応率 S・A の単位のうち、教材の節 → 問題 → 解答 の経路がある割合
+問題確認率
+問題のうち、独立の解き手が教材だけで解き、その答えが公式解答と一致すると確認された割合
+（一致の確認は、照合担当の判定・機械照合・確認担当の照合・抜き取りのいずれか）
+問題ごとの確認状態（11_coverage/question_verification.csv）は次の順で決める。後のものほど優先する。
+machine_only 機械検査（validate.py）のみ solver_ok_unverified
+独立解答で「教材だけで解けた」・指摘なし。公式解答との照合は機械照合の対象外の形式
+solver_mech_match
+独立解答で「教材だけで解けた」・指摘なし・機械照合で一致（review_queue.py）
+flagged_pending 独立解答で指摘・不一致があり、確認担当の判定がまだ無い
+review_pass
+確認担当が、指摘・不一致・抜き取りを照合して一致（欠陥なし）と判定
+review_fixed
+確認担当が問題・解答・教材を直した（直した後の再解答はしていない）
+review_solver_error 確認担当が、問題・解答は妥当で解き手の誤りと判定
+sample_pass / sample_fixed
+抜き取りの独立解答（教材だけで解いた後に照合）で一致／修正 judged_pass /
+judged_fixed 独立解答・照合・再解答の 2
+回の照合（パイロット章）の最終判定 確認済み（問題確認率の分子）は
+solver_mech_match・review_pass・sample_pass・judged_pass。</p>
+</blockquote>
+<p>機械検査（validate.py：18
+節の順序・水準・引用単位の実在・数値の一致・重要度表・問題と解答の 1 対
+1・節の実在・解答の漏れ・計算の検算）：50/50 章が合格。</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>範囲</th>
+<th>単位</th>
+<th>網羅率（全単位）</th>
+<th>網羅率（S・A）</th>
+<th>対応率（S・A：節→問題→解答）</th>
+<th>問題</th>
+<th>独立解答あり</th>
+<th>独立解答率</th>
+<th>確認済み</th>
+<th>問題確認率</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>全体</td>
+<td>10283</td>
+<td>97.9%</td>
+<td>100.0%</td>
+<td>99.6%</td>
+<td>4169</td>
+<td>2179</td>
+<td>52.3%</td>
+<td>1250</td>
+<td>30.0%</td>
+</tr>
+<tr class="even">
+<td>一般層</td>
+<td>5055</td>
+<td>97.3%</td>
+<td>100.0%</td>
+<td>99.4%</td>
+<td>2249</td>
+<td>948</td>
+<td>42.1%</td>
+<td>558</td>
+<td>24.8%</td>
+</tr>
+<tr class="odd">
+<td>設備層</td>
+<td>5228</td>
+<td>98.5%</td>
+<td>100.0%</td>
+<td>99.8%</td>
+<td>1920</td>
+<td>1231</td>
+<td>64.1%</td>
+<td>692</td>
+<td>36.0%</td>
+</tr>
+<tr class="even">
+<td>24 社横断問題 G-X</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>53</td>
+<td>6</td>
+<td>11.3%</td>
+<td>3</td>
+<td>5.7%</td>
+</tr>
+<tr class="odd">
+<td>24 社横断問題 E-X</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>53</td>
+<td>6</td>
+<td>11.3%</td>
+<td>3</td>
+<td>5.7%</td>
+</tr>
+</tbody>
+</table>
+<h3 id="重要度別の網羅全体">1.1 重要度別の網羅（全体）</h3>
+<table>
+<thead>
+<tr class="header">
+<th>重要度</th>
+<th>単位</th>
+<th>教材本文で引用</th>
+<th>網羅率</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S</td>
+<td>2507</td>
+<td>2507</td>
+<td>100.0%</td>
+</tr>
+<tr class="even">
+<td>A</td>
+<td>4694</td>
+<td>4694</td>
+<td>100.0%</td>
+</tr>
+<tr class="odd">
+<td>B</td>
+<td>2577</td>
+<td>2564</td>
+<td>99.5%</td>
+</tr>
+<tr class="even">
+<td>C</td>
+<td>505</td>
+<td>302</td>
+<td>59.8%</td>
+</tr>
+</tbody>
+</table>
+<p class="small">
+C
+は「未確認・旧仕様・否定された仮説の主張・対象外」で、消去せず理由とともに
+correspondence.csv に残している（自動生成の出典表・監査状況の 100
+単位を含む）。
+</p>
+<h2 id="報告書別の対応">2. 報告書別の対応</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+<col style="width: 6%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>報告書</th>
+<th>企業</th>
+<th>単位</th>
+<th>S</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>網羅率 S・A</th>
+<th>対応率 S・A</th>
+<th>問題</th>
+<th>独立解答あり</th>
+<th>確認済み</th>
+<th>問題確認率</th>
+<th>修正件数</th>
+<th>機械検査</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>E01</td>
+<td>東京電力ホールディングス</td>
+<td>141</td>
+<td>36</td>
+<td>71</td>
+<td>22</td>
+<td>12</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>72</td>
+<td>4</td>
+<td>4</td>
+<td>5.6%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E02</td>
+<td>関西電力</td>
+<td>215</td>
+<td>53</td>
+<td>105</td>
+<td>48</td>
+<td>9</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>75</td>
+<td>75</td>
+<td>38</td>
+<td>50.7%</td>
+<td>7</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E03</td>
+<td>中部電力</td>
+<td>153</td>
+<td>31</td>
+<td>81</td>
+<td>37</td>
+<td>4</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>71</td>
+<td>4</td>
+<td>3</td>
+<td>4.2%</td>
+<td>1</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E04</td>
+<td>電源開発（J-POWER）</td>
+<td>217</td>
+<td>48</td>
+<td>110</td>
+<td>42</td>
+<td>17</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>94</td>
+<td>94</td>
+<td>47</td>
+<td>50.0%</td>
+<td>8</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E05</td>
+<td>双日</td>
+<td>177</td>
+<td>41</td>
+<td>79</td>
+<td>52</td>
+<td>5</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>72</td>
+<td>72</td>
+<td>31</td>
+<td>43.1%</td>
+<td>10</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E06</td>
+<td>丸紅</td>
+<td>279</td>
+<td>47</td>
+<td>121</td>
+<td>107</td>
+<td>4</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>88</td>
+<td>4</td>
+<td>4</td>
+<td>4.5%</td>
+<td>1</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E07</td>
+<td>兼松</td>
+<td>266</td>
+<td>62</td>
+<td>134</td>
+<td>53</td>
+<td>17</td>
+<td>100.0%</td>
+<td>98.0%</td>
+<td>76</td>
+<td>76</td>
+<td>42</td>
+<td>55.3%</td>
+<td>7</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E08</td>
+<td>豊田通商</td>
+<td>201</td>
+<td>49</td>
+<td>94</td>
+<td>49</td>
+<td>9</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>76</td>
+<td>4</td>
+<td>4</td>
+<td>5.3%</td>
+<td>2</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E09</td>
+<td>住友商事</td>
+<td>194</td>
+<td>44</td>
+<td>124</td>
+<td>22</td>
+<td>4</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>97</td>
+<td>4</td>
+<td>4</td>
+<td>4.1%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E10</td>
+<td>伊藤忠商事</td>
+<td>174</td>
+<td>60</td>
+<td>58</td>
+<td>46</td>
+<td>10</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>69</td>
+<td>4</td>
+<td>4</td>
+<td>5.8%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E11</td>
+<td>伊藤忠丸紅鉄鋼</td>
+<td>235</td>
+<td>58</td>
+<td>127</td>
+<td>36</td>
+<td>14</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>79</td>
+<td>79</td>
+<td>34</td>
+<td>43.0%</td>
+<td>7</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E12</td>
+<td>東武不動産</td>
+<td>230</td>
+<td>93</td>
+<td>86</td>
+<td>39</td>
+<td>12</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>77</td>
+<td>77</td>
+<td>39</td>
+<td>50.6%</td>
+<td>4</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E13</td>
+<td>三菱地所</td>
+<td>180</td>
+<td>52</td>
+<td>71</td>
+<td>45</td>
+<td>12</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>66</td>
+<td>4</td>
+<td>4</td>
+<td>6.1%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E14</td>
+<td>三菱地所設計</td>
+<td>199</td>
+<td>42</td>
+<td>83</td>
+<td>70</td>
+<td>4</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>56</td>
+<td>56</td>
+<td>32</td>
+<td>57.1%</td>
+<td>5</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E15</td>
+<td>清水建設</td>
+<td>212</td>
+<td>41</td>
+<td>110</td>
+<td>48</td>
+<td>13</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>85</td>
+<td>85</td>
+<td>45</td>
+<td>52.9%</td>
+<td>4</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E16</td>
+<td>鹿島建設</td>
+<td>196</td>
+<td>36</td>
+<td>104</td>
+<td>51</td>
+<td>5</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>79</td>
+<td>79</td>
+<td>46</td>
+<td>58.2%</td>
+<td>4</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E17</td>
+<td>大成建設</td>
+<td>238</td>
+<td>60</td>
+<td>104</td>
+<td>60</td>
+<td>14</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>65</td>
+<td>65</td>
+<td>34</td>
+<td>52.3%</td>
+<td>6</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E18</td>
+<td>大林組</td>
+<td>217</td>
+<td>36</td>
+<td>104</td>
+<td>73</td>
+<td>4</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>71</td>
+<td>71</td>
+<td>34</td>
+<td>47.9%</td>
+<td>6</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E19</td>
+<td>竹中工務店</td>
+<td>205</td>
+<td>54</td>
+<td>95</td>
+<td>35</td>
+<td>21</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>92</td>
+<td>4</td>
+<td>4</td>
+<td>4.3%</td>
+<td>1</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>高砂熱学工業</td>
+<td>219</td>
+<td>44</td>
+<td>117</td>
+<td>47</td>
+<td>11</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>74</td>
+<td>74</td>
+<td>74</td>
+<td>100.0%</td>
+<td>20</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E21</td>
+<td>新菱冷熱工業</td>
+<td>220</td>
+<td>43</td>
+<td>106</td>
+<td>65</td>
+<td>6</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>68</td>
+<td>68</td>
+<td>40</td>
+<td>58.8%</td>
+<td>5</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E22</td>
+<td>三機工業</td>
+<td>220</td>
+<td>55</td>
+<td>113</td>
+<td>46</td>
+<td>6</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>63</td>
+<td>63</td>
+<td>33</td>
+<td>52.4%</td>
+<td>5</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E23</td>
+<td>関電工</td>
+<td>207</td>
+<td>49</td>
+<td>107</td>
+<td>47</td>
+<td>4</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>83</td>
+<td>83</td>
+<td>46</td>
+<td>55.4%</td>
+<td>3</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>E24</td>
+<td>エクシオグループ</td>
+<td>150</td>
+<td>32</td>
+<td>93</td>
+<td>20</td>
+<td>5</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>78</td>
+<td>78</td>
+<td>42</td>
+<td>53.8%</td>
+<td>3</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>E25</td>
+<td>24社統合</td>
+<td>283</td>
+<td>39</td>
+<td>109</td>
+<td>131</td>
+<td>4</td>
+<td>100.0%</td>
+<td>98.7%</td>
+<td>94</td>
+<td>4</td>
+<td>4</td>
+<td>4.3%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G01</td>
+<td>東京電力ホールディングス</td>
+<td>148</td>
+<td>38</td>
+<td>71</td>
+<td>29</td>
+<td>10</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>93</td>
+<td>4</td>
+<td>4</td>
+<td>4.3%</td>
+<td>1</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G02</td>
+<td>関西電力</td>
+<td>269</td>
+<td>61</td>
+<td>144</td>
+<td>47</td>
+<td>17</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>107</td>
+<td>107</td>
+<td>52</td>
+<td>48.6%</td>
+<td>7</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G03</td>
+<td>中部電力</td>
+<td>243</td>
+<td>55</td>
+<td>112</td>
+<td>64</td>
+<td>12</td>
+<td>100.0%</td>
+<td>98.2%</td>
+<td>102</td>
+<td>102</td>
+<td>53</td>
+<td>52.0%</td>
+<td>8</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G04</td>
+<td>電源開発（J-POWER）</td>
+<td>162</td>
+<td>48</td>
+<td>59</td>
+<td>45</td>
+<td>10</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>85</td>
+<td>4</td>
+<td>4</td>
+<td>4.7%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G05</td>
+<td>双日</td>
+<td>222</td>
+<td>47</td>
+<td>99</td>
+<td>68</td>
+<td>8</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>93</td>
+<td>93</td>
+<td>47</td>
+<td>50.5%</td>
+<td>9</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G06</td>
+<td>丸紅</td>
+<td>232</td>
+<td>63</td>
+<td>93</td>
+<td>66</td>
+<td>10</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>109</td>
+<td>109</td>
+<td>65</td>
+<td>59.6%</td>
+<td>7</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G07</td>
+<td>兼松</td>
+<td>164</td>
+<td>42</td>
+<td>66</td>
+<td>48</td>
+<td>8</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>97</td>
+<td>4</td>
+<td>4</td>
+<td>4.1%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G08</td>
+<td>豊田通商</td>
+<td>134</td>
+<td>46</td>
+<td>64</td>
+<td>19</td>
+<td>5</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>87</td>
+<td>4</td>
+<td>4</td>
+<td>4.6%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G09</td>
+<td>住友商事</td>
+<td>157</td>
+<td>42</td>
+<td>71</td>
+<td>40</td>
+<td>4</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>87</td>
+<td>4</td>
+<td>4</td>
+<td>4.6%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G10</td>
+<td>伊藤忠商事</td>
+<td>141</td>
+<td>51</td>
+<td>50</td>
+<td>35</td>
+<td>5</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>93</td>
+<td>4</td>
+<td>4</td>
+<td>4.3%</td>
+<td>1</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G11</td>
+<td>伊藤忠丸紅鉄鋼</td>
+<td>252</td>
+<td>73</td>
+<td>103</td>
+<td>65</td>
+<td>11</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>107</td>
+<td>4</td>
+<td>4</td>
+<td>3.7%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G12</td>
+<td>東武不動産</td>
+<td>131</td>
+<td>48</td>
+<td>51</td>
+<td>25</td>
+<td>7</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>84</td>
+<td>4</td>
+<td>4</td>
+<td>4.8%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G13</td>
+<td>三菱地所</td>
+<td>185</td>
+<td>50</td>
+<td>81</td>
+<td>49</td>
+<td>5</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>103</td>
+<td>4</td>
+<td>4</td>
+<td>3.9%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G14</td>
+<td>三菱地所設計</td>
+<td>309</td>
+<td>58</td>
+<td>107</td>
+<td>80</td>
+<td>64</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>95</td>
+<td>95</td>
+<td>50</td>
+<td>52.6%</td>
+<td>2</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G15</td>
+<td>清水建設</td>
+<td>219</td>
+<td>51</td>
+<td>101</td>
+<td>60</td>
+<td>7</td>
+<td>100.0%</td>
+<td>90.1%</td>
+<td>73</td>
+<td>73</td>
+<td>73</td>
+<td>100.0%</td>
+<td>13</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G16</td>
+<td>鹿島建設</td>
+<td>150</td>
+<td>37</td>
+<td>62</td>
+<td>45</td>
+<td>6</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>89</td>
+<td>4</td>
+<td>4</td>
+<td>4.5%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G17</td>
+<td>大成建設</td>
+<td>236</td>
+<td>48</td>
+<td>114</td>
+<td>64</td>
+<td>10</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>89</td>
+<td>89</td>
+<td>44</td>
+<td>49.4%</td>
+<td>9</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G18</td>
+<td>大林組</td>
+<td>195</td>
+<td>50</td>
+<td>98</td>
+<td>39</td>
+<td>8</td>
+<td>100.0%</td>
+<td>99.3%</td>
+<td>76</td>
+<td>76</td>
+<td>40</td>
+<td>52.6%</td>
+<td>8</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G19</td>
+<td>竹中工務店</td>
+<td>181</td>
+<td>56</td>
+<td>87</td>
+<td>25</td>
+<td>13</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>93</td>
+<td>4</td>
+<td>4</td>
+<td>4.3%</td>
+<td>1</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G20</td>
+<td>高砂熱学工業</td>
+<td>197</td>
+<td>42</td>
+<td>84</td>
+<td>66</td>
+<td>5</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>82</td>
+<td>4</td>
+<td>4</td>
+<td>4.9%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G21</td>
+<td>新菱冷熱工業</td>
+<td>176</td>
+<td>35</td>
+<td>64</td>
+<td>69</td>
+<td>8</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>72</td>
+<td>4</td>
+<td>4</td>
+<td>5.6%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G22</td>
+<td>三機工業</td>
+<td>157</td>
+<td>54</td>
+<td>63</td>
+<td>34</td>
+<td>6</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>65</td>
+<td>4</td>
+<td>4</td>
+<td>6.2%</td>
+<td>1</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G23</td>
+<td>関電工</td>
+<td>173</td>
+<td>71</td>
+<td>63</td>
+<td>24</td>
+<td>15</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>69</td>
+<td>69</td>
+<td>36</td>
+<td>52.2%</td>
+<td>4</td>
+<td>合格</td>
+</tr>
+<tr class="odd">
+<td>G24</td>
+<td>エクシオグループ</td>
+<td>207</td>
+<td>47</td>
+<td>82</td>
+<td>61</td>
+<td>17</td>
+<td>100.0%</td>
+<td>100.0%</td>
+<td>75</td>
+<td>75</td>
+<td>38</td>
+<td>50.7%</td>
+<td>6</td>
+<td>合格</td>
+</tr>
+<tr class="even">
+<td>G25</td>
+<td>24社統合</td>
+<td>415</td>
+<td>89</td>
+<td>199</td>
+<td>119</td>
+<td>8</td>
+<td>100.0%</td>
+<td>99.3%</td>
+<td>124</td>
+<td>4</td>
+<td>4</td>
+<td>3.2%</td>
+<td>0</td>
+<td>合格</td>
+</tr>
+</tbody>
+</table>
+<h2 id="論点の欠落sa-で教材本文に引用の無い単位">3. 論点の欠落（S・A
+で教材本文に引用の無い単位）</h2>
+<p>該当 0 単位。無い。</p>
+<p>重要な反例・制約（種類が反例または限界・条件、かつ
+S・A）で教材本文に無いもの：0 単位。</p>
+<h2 id="差分表教材本文で引用していない単位の要約">4.
+差分表（教材本文で引用していない単位）の要約</h2>
+<p>全 216 単位（全行は
+11_coverage/diff_table.csv）。省略による誤解の恐れ：低 216。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>重要度</th>
+<th>単位数</th>
+<th>主な扱い（重要度表の treatment の上位）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>B</td>
+<td>13</td>
+<td>扱わない：見出し・導入文で内容は前後の単位で扱う（9）、導入句のみで内容は後続単位で扱う（2）、
+で表と本体役割に含めて扱う（1）、扱わない：見出し的な単位で内容は前後の単位に含まれる（1）</td>
+</tr>
+<tr class="even">
+<td>C</td>
+<td>203</td>
+<td>自動生成ブロック（59）、C：区分の見出し。内容は後続の単位で扱う（53）、見出しのみ（10）、C：出典の列挙（作業記録）。教材の本文では扱わない（9）</td>
+</tr>
+</tbody>
+</table>
+<h2 id="問題の確認機械検査を優先しai-の確認は指摘箇所抜き取りに限定">5.
+問題の確認（機械検査を優先し、AI の確認は指摘箇所・抜き取りに限定）</h2>
+<p>確認は次の順で行った。全問を機械検査し、AI
+による確認は、機械で判断できない箇所・解き手が指摘した箇所・代表的な問題の抜き取りに限った。
+1. 機械検査：全 50 章と横断問題で validate.py を実行した（問題と解答の 1
+対 1、節の実在、解答の漏れ、計算問題の検算、引用単位と数値の一致）。 2.
+パイロット 2
+章（G15・E20）：独立の解き手が教材と問題だけで全問を解き、照合担当が判定・修正し、再解答と最終判定まで行った（2
+回）。 3. 26 章：独立の解き手が教材と問題だけで全問を解いた（第 1
+回）。その答えを公式解答と機械照合し（review_queue.py：選択・正誤・計算・短答）、解き手が「教材だけでは一部しか解けない」とした問題、欠陥を指摘した問題、機械照合で不一致の問題を、確認担当が原本と照らして判定・修正した。指摘の無い記述式からは各章
+2 問を抜き取り、解き手の答えと公式解答を照合した。 4. 残る 22
+章と横断問題：機械検査に加え、各章 4 問（横断問題は各層 6
+問）を抜き取り、確認担当が教材だけで解いた後に公式解答と照合した。 5.
+当初計画の第 1 回照合・第 2 回再解答・最終照合（26
+章分）は、重複する反復検査として省略した（2026-12-07、利用者の指示による）。</p>
+<p>確認状態の定義は 11_coverage/coverage_summary.json の
+definitions、問題ごとの状態は 11_coverage/question_verification.csv
+にある。確認者が直した問題（review_fixed・sample_fixed・judged_fixed）は、直した後の再解答をしていないため確認済みには数えない。</p>
+<table>
+<thead>
+<tr class="header">
+<th>確認状態</th>
+<th>問題数</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>judged_pass</td>
+<td>147</td>
+</tr>
+<tr class="even">
+<td>machine_only</td>
+<td>2084</td>
+</tr>
+<tr class="odd">
+<td>review_fixed</td>
+<td>161</td>
+</tr>
+<tr class="even">
+<td>review_pass</td>
+<td>184</td>
+</tr>
+<tr class="odd">
+<td>sample_fixed</td>
+<td>7</td>
+</tr>
+<tr class="even">
+<td>sample_pass</td>
+<td>101</td>
+</tr>
+<tr class="odd">
+<td>solver_mech_match</td>
+<td>824</td>
+</tr>
+<tr class="even">
+<td>solver_ok_unverified</td>
+<td>767</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>欠陥の種類（照合・確認担当の判定、全章）</th>
+<th>件数</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>根拠の曖昧さ</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。内容一致。</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>原本より強い説明</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。機械照合の不一致のみで、内容は公式解答と一致。</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>H-PWR-E-02
+の主張が教材では「研究は親、実装は子」の略記のみで、①の…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>9.1 は台帳どおり H-KEPCO-E-01 の後継を H-PWR-E-08…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>機械照合の不一致のみ。解き手の答え（原本作成時は未検証、台帳付録に各1件：00…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ（「平準化」と「運転の平準化」の表記差）。内容は一致。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本（E02-0117）は「補助金が…契約期間に収まるかどうかを左右する」とす…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>13.8 の「Save-Air の効果は販売主体の自己申告」（E02-0192…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本の「約3年」に対し、2021→2025年は約4年、Save-Air の20…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>②の候補が複数ある点は、公式解答が既に「中之島、堺・姫路、東南アジアの日系工場…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>V-KEPCO-ER-012 は台帳上 H-XE-04 の検定（E02-016…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。解き手の答え5項目は公式解答と内容が一致。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>13.4 の表（原本の図 E02-0182）では カテゴリ13 への矢印の起点…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。原本 E04-0004 が『2019年4月設立』と記し、時期区分の行（E…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>textbook_sections に 4.1 が挙がるが、区分変更の記述は …</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。6.2 節（E04-0052）が『海外新設の大きい年（FY2019・FY…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>旧版の反証条件の文言（『後段』の中身）は原本自体にも記載がない（E04-014…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>FY2026 の前年比の基準（FY2025
+値）の扱いは教材に明示がないが、解…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文が142万tを指定しており、142/1,368=10.38% は教材の1…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>公式解答は『構成 Φ に依存する係数 e_x(Φ) の変化』で、e_x・Φ の…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>機械照合の不一致は変更点の並べ方の違い（逓増の弱化・3年平均・FY2026以降…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題が中部電力についても『建築設備職務の可視性』の比較を求めるが、教材・原本（…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>積の順序の違いは軽微で、教材 13.4
+の式の順（e×A）が公式解答。採点上の…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>7.6 節（E04-0194・0196）は統合版 H-VAL-E-001 と改…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>11.6（E04-0146）の FY2018〜FY2022 は過去期の検定で確…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>H-PWR-E-10
+の反証条件は原本にも記載がない。公式解答は『予測とは一致…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>4.1
+の表で発電1,808人・海外89人が何の内訳か（時点）が示されず、合計…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題文の『FY2025 時点で』は、リスク記載の出典期（E04-0102、C-…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題が『どの会社に』と社名を求めるが、原本 E04-0179
+自体が『本体が需…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致は解き手の補足（LCC
+評価手法の公表資料も未確認）によるもの…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>(3) 排出算定の境界は全連結子会社を含むため請負会社は (3)
+の内側でもあ…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「旧双日」の定義が教材に無いとの指摘。原本 E05-0002
+も定義しておらず…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>Climatech について原本自体が「取得した」（E05-0015）と「取得…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。解き手の答えは公式解答と内容一致。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>「当期」の年度と約124〜125億円の時点が教材で不明確（原本
+E05-009…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本は約450億円を 5.9
+の表では米豪の事業会社の行に「2社合計」と置き（…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>単体1.13千t の基準が教材に無いとの指摘。原本 E05-0034 も基準を…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>属性項を水準差の比率で比べてよいかとの指摘。教材 10.3 は
+RUN-SOJ…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本自体が知見4・結論4で「唯一の経路」（E05-0119・E05-0172）…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>七段階表で廃棄段階も担い手未確認のため、「欠けている段階」の問い方では複数の答…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>2022→2023年度の段差に対応する資産売却の中身が教材に無いとの指摘。原本…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>改訂+8.9万t の原因を「冷媒 HFC 等」とすると HFC（4.8千t）で…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>(2) で Cat14 と H-TRG-E-11 の構造の関係が教材に無かった…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「現時点で成り立つ条件」が結論5の成立条件か現時点の状態かが曖昧。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>13.3
+の「流れ」は範囲の異なる会社群の数値（のれん・人員・豪州2社の売上）…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>ΔE の基準（ロケーション／マーケット）が原本で定義されていない。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>「開示」の主体や「稼働」の起点が未定義との指摘。原本
+E05-0142・E05…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>予測の論理形式（必要条件の形）が教材で説明されておらず、16.2
+手順5の「属…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文が『それぞれの想定削減量』を求めるが、2018年案件は教材・原本（E07…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>『歴史全期間を通じて一貫』は原本 E07-0086
+の記載どおりで、問いは原本…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本の式（E07-0199）は i(t) を Scope2/電力と定義したうえ…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>5.2 の『目標800,000t』がどの年度の目標か教材に説明がなく、5.3 …</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>教材は弾性を一般的な定義（%変化の比）で説明するが、原本の0.17
+は5年間の…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。原本（E07-0168、台帳の改訂理由）は、カテゴリー1
+の算定範囲のグ…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>公式解答は原本 E07-0185 の反証条件（範囲内で Scope1+2/Sc…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本 E07-0221
+自体が『残る差は次の2点』の項に二つの観測不能を並べ、…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問いは原本の挙げる項目を問うので解答可能で、解き手の答えは公式解答と一致。ただ…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>教材が倍率を小数第1位で示すだけとの指摘だが、設問は計算を求めており
+5.1 …</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>0.105% の分母（Scope3）の合計値が教材に無く、5.8 の「取扱物の…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「円の対ドルレートの変化率」は円/US$
+の数値の変化率（+9.13%）とも円…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>機械照合の不一致のみ（販管費／販売管理費の表記差）。内容一致。</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本自体が v1 の予測1を「2%未満」（E11-0171）、v2 の内容を「…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文の「仮説の他の予測」が教材の範囲（中心の予測と予測2）を超えて読めた。閾…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>解き手は partial としたが、答えは公式解答と一致し、11.3・16.2…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>H-TRS-E-005 が v2・旧版なのに予測2が未決として残る関係と、期限…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題文の「技術職がない」は教材・原本（E11-0127「上位ページに現れない」…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>16.3
+の導入が4例すべてを「強めすぎた書き方を弱めた例」とまとめていたが、…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「確認の状態」の対象が曖昧との指摘だが、公式解答は出来事と付随事項（取得完了は…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>証書付き電力を RE・EF
+のどちらの項とするか、電動フォークリフトの電力側へ…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>13.2 の表は P$・FX・π
+について単位のみで観測状況を記していない（原…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。公式解答は①に『部署（執行役員の肩書にも設備・技術担当は無い）』と肩…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。公式解答は既に『4資格のうち任意の二つ』と許容範囲を示している。解き…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>(3)
+が第1号と第2・3号を一括し、第1号の『空調・換気の語』を問うていたが…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。公式解答は未確認事項3つのうち二つと許容範囲を明示済み。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。公式解答は『から三つ』と候補を列挙済み。解き手の答えは正答。</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>計算に FY2022 値（5.6 節の表、E12-0061）が必要なのに te…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。E-03 の二つの表示（registered／candidate・現…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>教材 16.1
+は『以下は予測ではない』と述べつつ同じ箇所で『H-RED-E-…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。反証条件の全文は原本（E12-0166）にも『3年5件の閾値』と『複…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>公式解答が『τ_t ≪ τ_e
+が成り立つことを確かめる例になる』と述べ、比5…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題は3領域すべてに『何が判断できないか』を求めるが、原本・教材 14.2
+で…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題が熱供給子会社の M5 上の位置付けまで求めるように読めたが、教材
+15.…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。公式解答は読み違いを『例』として挙げ、ほかの候補も括弧で許容している…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本 E14-0154 は『F24特許23件のうち、名義を確認できたのは4件』…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本は第3期を考察（E14-0055）では『2020年以降』、観測事実の見出し…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。2.66% は教材の約2.7%と整合し、計算値である点も教材
+5.10（…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文が割合の使用を指定しており、解は一意。丸めの影響は公式解答の条件欄で注記…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>教材 12.1
+末尾（出典なしの教材の整理）と公式解答が『実測は誰が公表し、ど…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。M1・M3・M5 は 13.8
+で括弧書き（知識所在・会計回路・運用価値…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。公式解答は当社を『共著者』とし、高砂の案件での担当範囲は未確認と条件欄で…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本 E14-0086 も『連系すると8,961kWから8,723kWへ』と書…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本 E14-0185 は帰結を『H-RED-E-12 の反証、または強化』と…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本 E14-0065 自体が『件数の長期系列はない』としつつ、FY2019・…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>7.6 の『H-MJD-E-01 予測1』に版と状態が添えられておらず、旧版で…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>機械照合の不一致のみ。解き手の答えは公式解答と一致。</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「▲326」の負号表記のまま「創エネルギーを消費から差し引く」と書いており、3…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>H-GCN-E-01
+の「竣工コホート型の一括計上」の中身が教材で定義されてい…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>KAM のどの記述が H-TAISEI-E-04 のどの部分に反するかの論理が…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>説明が短いとの指摘。公式解答・教材は原本 E15-0094
+の3場合どおりで、…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>M1〜M3 の中身の定義が教材に無いとの指摘だが、13.7・12.4 で H-…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>14.2 の表には学会論文に関わる限界が複数（図中数値の判読
+E15-0068…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>予測窓途中の判定規則が教材に無いとの指摘だが、公式解答は「教材は1年で棄却する…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>60.6% と原本表記 +60.7%
+の差は、公式解答が既に丸めによる差として…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題文が②まで『4.4 節の価値連鎖の表で』とするが、2.4%は 4.4
+の表…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本 E16-0026 自体が『2020〜2021年度に一時上がった』と記す。…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。3項目とも公式解答と一致。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>機械照合の不一致のみ。同定が推論にとどまる点も一致。</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>年換算削減比の分母の層は原本 E16-0074
+にも明記がなく、問題文が単体を…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>6.1 の『設計側の効率指標は改善』は原本 E16-0041
+の記載どおり。同…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。3項目とも一致。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>予測1・2の内容と ／r／&lt;0.3
+がどの予測の条件かは原本（E16-0121…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。mixed・1/2・現場燃料消費の項の限定で一致。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本 E16-0136・0166 は『単体の変化率相関（0.77）』とだけ書き…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>『5社の中で最も低い水準』に対し、原本 E16-0091
+が数値を示すのは鹿島…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>『鹿島の設備価値は請負から運用へ一部移る』は原本 E16-0170
+の条件付き…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。機械照合の不一致のみで、解き手の答えは公式解答と同内容（建築事業売上…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。機械照合の不一致のみで、内容は公式解答と一致（選択公表の可能性の付記…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。生産施設の空調単独の計画比は原本（E17-0068）にも無く、問題は…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文が『5.2
+の単体の建築事業について』と括っていたが、③外注費比率は単体…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。繰越の恒等関係は公式解答が『受注が売上を上回った分だけ繰越が積み上が…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文が Scope3カテゴリ1+11 に『2024年度』『2022→2024…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。『上限の目安』とする理由は原本 E17-0233・E17-0121 …</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。原本 E17-0131/E17-0195 は『過半がグループ外』と『…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。『3社中1社』の3社の社名は原本 E17-0151
+にも記載が無く、…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。建築の損失（−66億円、−561億円）の損益段階は原本
+E17-00…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題が『5つ挙げよ』とするが 9.4
+の表は5行で仮説は6件（ER-01・02…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>改修前 BEI 0.70 の創エネの扱いは原本 E17-0019 にも記載が無…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。『追加報が続けば用途差の部分は棄却される』は原本 E17-0212
+…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。将来像5は原本 E17-0213
+が旧来の類型の語で書いており、公式…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本 E17-0128
+は大成設備の3件が本体の253件と同じ検索条件（『空調…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。大成3.9%の分母の値は原本 E17-0201
+にも無く（比率のみ）…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>C3 の約9,900万m2 は、原本内で E17-0183（『既存ストック（築…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>教材 1.1 の結論3が断定形のみで、原本 E17-0216 にある『設計値中…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。0.012 は原本 E17-0046 の値（1語対17・65語）で、…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題が用途『それぞれ』の要件を求めるが、原本 E17-0058・教材 6.3
+…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>1.1・7.6 は H-TAISEI-ER-01 を『未検証』とし、9.2 は…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文の「単体の電力使用量」は、原本で範囲が明記されていない電力使用量を単体と…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「変化率が最も小さくなる」は、絶対値の最小とも読めて曖昧だった</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>②の問い方が曖昧。①は、年度別の燃料属性データが原本にないのに同時性を問うていた</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>教材6.6第4段が「算定アルゴリズムによる帰結」を、仮説の版と状態を書かずに断…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。選択肢の一つが未棄却のまま判定が contradicts
+になっているの…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。土壌汚染の規制年が示されていないのは原本も同じで、原本自身が確認3事例に…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本が「三層」を2通り（E18-0122 と E18-0203）に定義しており…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。公式解答は項目1を「限定。ただし
+W5草稿の『5社共通で公開なし』は撤回…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>σ の「可能性が高い」は原本どおり（E18-0195）だが、σ
+の寄与が未検証…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「未検証のもの二つ」の正解が複数あるのに、採点基準がなかった</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>「設計値中心の性能公表」が法定開示経路に限った観察であることが書かれていなかった</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>反証条件「変化幅の比0.7〜1.4」は、原本でも分子・分母や判定方向が定義され…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題と解答の不一致</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。3つの変化・働きの向き・条件『推論が正しければ』が一致。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文が『新菱冷熱単体のGHG棚卸し』として Scope3
+まで問うが、原本・…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本 E21-0207 の『17.15±15%』は相対値か値の差かが明記されて…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>仮定の状況として『対応する受注高』を与えており、6か月のずれは解き手も公式解答…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。v3・登録済み、inconclusive（V-VAL-E…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>段階別の値の合計61.9とWLC 61.8の0.1のずれ（原本 E21-006…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>233で計算すると87.65%（小数第1位で87.7%）だが、原本 E21-0…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本 E21-0046 自体が『約3分の2（20%中13%）』とポイントで解釈…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>資格者数（E21-0122）が単体か連結かは原本にも明記がないが、原本
+E21…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>指摘の V-ALL-E-004 の contradicts の意味は原本（E2…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>将来像Cのトリガーに新本社ビルが含まれることは原本 E21-0208
+の記載で…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>『Cat11が受注量で動くため観測できない』（E21-0151）は原本どおりだ…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本 E21-0206 のトリガーは21%以上（両期）と20%未満の二つで、2…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>『技術差別化には帰属できない』を『検証の結果』とするのは原本
+E21-0213…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題文の『同じ期間』が、滞留時間（FY2015→FY2025）と従業員数（FY…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>『比率横ばいのまま粗利率+7.3pt』（E22-0141・0152）の期間は原…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>繰越比水準(t−1) が何の代理かは原本（E22-0176・0153）にも説明…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>反証条件（E22-0153）は『前期の受注伸びが負の期の翌期に三機・高砂の両方…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本 E22-0192 自体が、H-SANKI-ER-01 の予測どおりの動き…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>区別の理由は原本 E22-0120 も明記しないが、教材 6.6
+は同節に数量…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>9.1 の表では H-HVC-E-01 の検証 V-XE-007 も『支持』と…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>歴史の限界は E22-0029（3項目）と E22-0030（1項目）で計4項…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題は『正誤を答え、理由を述べよ』だが、公式解答が『誤り。』だけで理由を欠いて…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。問いは差の計算と『何の比率をいつ測ったかをそろえる』注意を求めるだけ…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。公式解答の conditions
+が『比率は丸めた値なので逆算額は概…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。原本 E23-0204
+も『研究の場の移行時期を2020年代以降に直…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>丸めの桁指定が無く、93.6%と94%のどちらを答えるか曖昧だった。</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>公式解答は『誤り』とだけ述べ、根拠（47%が基準間の差）だけでは『主に省エネ』…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。V-KANDENKO-ER-003 の対象が H-KANDENKO-…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>仮定値の受注の伸び（約+14.1%）は将来像1の契機（+15%以上、E23-0…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。原本 E23-0181
+は『完成が受注並みに伸びた場合は遅れ仮説を棄…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。機械照合の不一致のみで、内容は公式解答と一致（解き手はベイテクノも挙…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。公式解答の⑤は『相互保有（政策保有）』で、教材の表現の範囲内。『パー…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。分母寄与・分子寄与の算出方法・単位は原本 E24-0126
+にも記載…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。『成長局面』の定義は原本 E24-0092
+にも無いが、問いは表と『…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。知見6の見出しは原本 E24-0083
+の表現そのもので、公式解答は…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>公式解答が FY2026 計画値の比率上昇（27.7%→30.5%）を否定の『…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。問いは還元の結果と改訂先を求めるもので、反例
+K-EIC-E-004…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>欠陥なし。W6V の supports
+の根拠（外部標本：通信系同業も本体名義…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>欠陥なし。予測2の文言は原本 E24-0091 にも無く、『Cat11が売上と…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>②で関電工側の扱いの比較を求めるが、エクシオの原本・教材 15.1
+は関電工自…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし（機械照合の不一致は①②の順序表記の差。公式解答は①②順不同）</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>教材4.2の「四つのまとめは考察、五区分は資料整理の枠」という性格づけに単位I…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。配当再開年度は設問で問うていない（指摘は派生問題への注意）</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。措置の主体は原本にも記載がなく、設問は時系列と社数のみを問う</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。原本〔G02-0091〕が「増加は2回の新株発行による」と述べ、教材5.…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「統治改革を三つ」に送配電分社（4月）を含めるかで正解が一意でなかった</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。「総供給」の定義は無いが、公式解答は比率を計算せず「他社受電が大きな部分…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>公式解答が「何が言えるか」の範囲を明示しておらず、解き手が原本に無い理由（規制…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>(3)は「未確認」の事項を正誤二択で誤とする判定基準が問題文に無かった。また教…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本が同じ感応度を「1%悪化した場合」と「億円/pt」の両方で表記しているのに…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>(1)(3)は未確認の事項で、正誤の判定基準が問題文に無かった</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。解き手は
+r=2.5pt/年の根拠が教材に無いとしたが、教材13.3は「…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>V-VAL-G-020の対象H-CHUBU-GR-03の内容・版・状態が教材に…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。弾性の定義は原本〔G02-0142〕にも無いが、設問は値の読み取りで定義…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>背景の対応づけは教材の整理（8.1で明示）なのに、公式解答が原本の記述のように…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。設問は要旨・判定・予測1の検証を問い、予測2の内容は要さない。解答は公式…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>教材9.2が「H-PWR-G-03とH-PWR-G-02のどちらもH-KEPC…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>感応度（1%悪化／億円/pt）を10ptに線形に掛ける目安であることと表記の揺…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文の状態区分（棄却・改訂・未検証・混合）に、公式解答が使う「支持」や「判定…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本〔G03-0138〕は「部分的に相殺」と書くが、セグメント値〔G03-00…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。教材9.2の注意書きで判定でき、解き手の解答も公式と一致</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>判定時期が原本の箇所により「2027年6月」〔G03-0147〕と「2027年…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。公式解答は反証条件への該当と、反例候補→発見元以外の再検証→見直しの手順…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>教材9.4（V-VAL-G-020の要点〔G03-0168〕）が「差は発電の境…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。公式解答が「単年の値だけでは維持されたとは言えない」と扱っており、「維持…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>防護設備の事案の年を、原本自身が「2014年」〔G03-0140〕と「2015…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本〔G03-0202〕は「発覚から是正まで」とするが、起点の2024年4月は…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題文の「登録が維持」が、台帳上の状態（候補・現行、candidate）と取り…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。原本〔G03-0217〕が「1件棄却・2件改訂・1件支持」とし、H-CH…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>問題文の領域（設備投資比率・最新時点・配当）に、公式解答の③燃料価格のIMF指…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>教材13.3が「FY2015・FY2023型の増益＝第三項」と書いていたが、引…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>条件4の「予測2」の内容と「1年以内」の起点が原本〔G03-0211〕に無いの…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>588−159＝429億円と株主資本の増加388億円の差（約41億円）が教材・…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>教材5.2の「2024年以降に倍増」（原本G05-0026の表現）は中計201…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>後半「何の判断を難しくするか」の根拠は6.3（G05-0097）にあるが、問題…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本の期間表記で第2の経路（2005〜2007年）と第3の経路（2007年3月…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>「約18年」は2021年6月の観測点による値で、実際の退出は2016年6月〜2…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「社長経路の部分」の意味が教材で定義されていないとの指摘。原本G05-0128…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>指摘01〜05の内容は教材14.4にしか無いが、問題のtextbook_sec…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>同じ反例K-TRG-G-07の本体の増加率が12.1で+20%、12.4で+2…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>反証条件の「5社」がどの5社か教材で定義されていない（原本G05-0159にも…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>13.4の「2007年3月・6月」の買入のうち6月は5.1に記載がなく教材内で…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>9.2の反証条件に総資産の伸びの条件が無いとの指摘。成立条件は14.2・16.…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2.4は独立資料に月次株価の集約データを挙げ、14.1は独立資料を二つに限ると…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>(2)(3)の「判定」が結論の節の旧仮説判定か改訂仮説のW6V判定か問題文から…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。解き手の答え（324社・153社・計477社・10セグメ…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>教材4.3はFY2015を7つの名称を並べて「5区分」としており区切り方が不明…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>機械照合の不一致のみ。解き手は問われた審議経路と評価指標を正しく答えている（公…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>帯の範囲が6.4（約4,200〜4,460人）、8.1（旧版要旨 約4,200…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「ライフスタイル」セグメントが4.3で導入されていないとの指摘。原本でもG06…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>1.3の「検証結果＝作成者と別のタスクによる判定」とW5の丸紅内の点検の関係が…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本の表（G06-0151）は分割先をH-TRG-G-03とし、本文（G06-…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>12.6（原本G06-0185）は「丸紅の3事例で1〜3年に当たった」とする一…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>13.2の変数表はOCIを「包括損益」（原本G06-0190の呼び方）とし、2…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。解き手自身が教材7.1・10.2で解けると述べ、解答も公式と一致（FY2…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。2.447…の小数第2位は2.45で、公式解答も「約2.45倍（教材の表…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。問題文が分母1,654人を指定しており、解き手の解答も公式と一致</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。教材1.2・14.4の書き分け（G14-0290とG14-0291）で一…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>仮定値18.18%は実績の利益率上限の範囲（15.9〜19.3%〔G14-01…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。設問は方法の名称と値を問うだけで、解き手の解答は公式と一致</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本の「163億円以上」〔G14-0288〕は16,278百万円（約162.8…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。公式解答は「確認できていない」で、解き手も同じ答えに達している。問い方は…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>2.2は配当を単体の値とするが、5.2表2（見出し「財務（連結）」）に1株配当…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>訂正の根拠はFY2024のROE（13.8%）との比較だが、表2のFY2025…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>表1（G17-0034）は連結化をピーエス三菱・東洋建設とするが、4.1は前中…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>純資産を比率から逆算する手順は一般的な算術で足り、公式解答も約182億円（原本…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文は「月末終値」とするが終点が2026年12月4日（原本G17-0063の…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>国会質疑は原本G17-0140でも一文のみで、審議会や事件との関係は原本に無い…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>「約8年半」の起点が7.5（G17-0157）では示されず、表5（G17-02…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>表2の億円値からは22.05%、教材6.4（原本G17-0108）は22.0%…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>弾性ε=0.55の分母（内部成長の指標）と推計方法、単年への当てはめの可否が教…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>5.4の特命比率「27.9%→48.4%」（原本G17-0060）は起点の時点…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>ΔPに単位が無いとの指摘。問題は教材用の仮定値と明示しており、公式解答も式が推…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>τ_Bは表5に無いが、13.4の2番目で「残高の消化期間（1〜3年）の時間遅れ…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>問題文は「教材16.2の5つのシナリオ」を問うが、textbook_secti…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>9.5ptの由来と中間域（4.75〜9.5pt）の読み替えが教材に明示されない…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>自己資本比率の目標「40%程度」の出典説明が無いとの指摘。原本G17-0227…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>崩落の深さは清水（9.4pt）とほぼ同じで固有と呼ぶには弱いとの指摘。原本G1…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>設計施工率「68.6%→39.0%」の比較の起点が教材・原本（G17-0103…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>原本の表3（G17-0164〜0166）は3仮説がどの観測から立てられたかを明…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>⑤⑥（海外土木・不動産）は順不同でも正しいが、解答に明記がなかった。</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>反例K-GCN-G-013の中身が教材に無いとの指摘。原本でも表2の判定の要点…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>予測と反証条件の間の値の扱いの規則が教材に無いとの指摘。公式解答は「支持も反証…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>7.1（G18-0108）は「売上の約2年分」、13.2（G18-0148）は…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>10.2の「経過按分で予測帯（上限1.0）に収まるか」は、上限を超えた1.09…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>12.3の「竹中の反例」とV-OBAYASHI-GR-002の反例K-GCN-…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>非国内建設の利益比率の分母が教材で定義されておらず、実績値26.2%は列挙5区…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>「残差−2.3pt」の残差の定義と、V-OBAYASHI-GR-006が構造モ…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>Q054と同じく、約26.2%の分母が示されず列挙5区分からは約25.7%とな…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>首位が「信託銀行の信託口（15.51%、7.26%）」と二つの値で書かれ、発行…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>反証条件（投資拡大期に比率低下が分子主導〔G23-0145〕）がなぜH-EIC…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。機械照合の不一致は子会社TLCの期間の付記の有無による。解き手の(1)(…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。公式解答は報告値・総額近似の両方とFY2025の有償支給額を示しており、…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>FY2025は東電PG分を除いても配当が設備投資の1.31倍〔G23-0042…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>H-TRG-G-10の行は原本の表3で影響の判定が明記されていない〔G23-0…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。設問は採算の違いと仮説の現状を問い、閾値（年+5%以上が2年連続）の適用…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>原本の構造モデル〔G23-0136〕は基礎研修を「4〜6か月」とまとめるが、4…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>なし。機械照合の不一致は表現の差（「既存の改訂版で吸収できる」の詳しさ）による…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>なし。機械照合の不一致は番号表記の差による。三つの要因は公式と一致</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>教材の未確認条件のうち「FY2024取得3社の通年寄与の分離」と「案件要因との…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3社の個別比率の和は28.5%だが、原本G24-0057は合計を28.4%と記…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>表の3区分の利益増加の和は8,303百万円で、原本G24-0065・問題の8,…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>関電工の+0.9歳の期間が教材・原本（G24-0131）に示されず、EXEOの…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>③は表の語（買収以外の要因）でも、7.1・12.2に沿った具体的な記述でも書け…</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>H-EXEO-GR-02の現状を詳しく書いた9.2が問題のtextbook_s…</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>H-EXEO-GR-02の予測1・予測2の文言と、Nが減らないことが予測1を崩…</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>報告書</th>
+<th>独立解答（第 1 回）</th>
+<th>パイロットの照合（第 1 回・第 2
+回：判定数・pass・fixed・solver_error）</th>
+<th>指摘の確認（pass・fixed・solver_error）</th>
+<th>抜き取り</th>
+<th>最終監査候補（no_issue・fixed・left）</th>
+<th>修正件数</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>E01</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>3・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>E02</td>
+<td>全問</td>
+<td>—／—</td>
+<td>4・7・0</td>
+<td>2 問（一致 2）</td>
+<td>0・0・0</td>
+<td>7</td>
+</tr>
+<tr class="odd">
+<td>E03</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 3）</td>
+<td>6・0・0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>E04</td>
+<td>全問</td>
+<td>—／—</td>
+<td>11・6・0</td>
+<td>2 問（一致 2）</td>
+<td>0・1・0</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td>E05</td>
+<td>全問</td>
+<td>—／—</td>
+<td>7・12・0</td>
+<td>2 問（一致 2）</td>
+<td>2・0・0</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td>E06</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>3・1・0</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>E07</td>
+<td>全問</td>
+<td>—／—</td>
+<td>3・6・0</td>
+<td>2 問（一致 2）</td>
+<td>8・3・0</td>
+<td>7</td>
+</tr>
+<tr class="even">
+<td>E08</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>5・2・0</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>E09</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>0・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>E10</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>2・0・0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>E11</td>
+<td>全問</td>
+<td>—／—</td>
+<td>4・9・0</td>
+<td>2 問（一致 2）</td>
+<td>12・1・0</td>
+<td>7</td>
+</tr>
+<tr class="even">
+<td>E12</td>
+<td>全問</td>
+<td>—／—</td>
+<td>7・6・0</td>
+<td>2 問（一致 2）</td>
+<td>4・1・0</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>E13</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>0・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>E14</td>
+<td>全問</td>
+<td>—／—</td>
+<td>6・5・0</td>
+<td>2 問（一致 2）</td>
+<td>1・0・0</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td>E15</td>
+<td>全問</td>
+<td>—／—</td>
+<td>7・3・0</td>
+<td>2 問（一致 2）</td>
+<td>12・2・0</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>E16</td>
+<td>全問</td>
+<td>—／—</td>
+<td>9・3・0</td>
+<td>2 問（一致 2）</td>
+<td>11・0・0</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>E17</td>
+<td>全問</td>
+<td>—／—</td>
+<td>12・9・0</td>
+<td>2 問（一致 2）</td>
+<td>15・1・0</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td>E18</td>
+<td>全問</td>
+<td>—／—</td>
+<td>3・9・0</td>
+<td>2 問（一致 2）</td>
+<td>5・0・0</td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td>E19</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>6・4・0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>全問</td>
+<td>74・72・2・0／2・2・0・0</td>
+<td>0・0・0</td>
+<td>0 問（一致 0）</td>
+<td>10・3・0</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>E21</td>
+<td>全問</td>
+<td>—／—</td>
+<td>8・6・0</td>
+<td>2 問（一致 2）</td>
+<td>13・1・0</td>
+<td>5</td>
+</tr>
+<tr class="even">
+<td>E22</td>
+<td>全問</td>
+<td>—／—</td>
+<td>2・7・0</td>
+<td>2 問（一致 2）</td>
+<td>0・0・0</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td>E23</td>
+<td>全問</td>
+<td>—／—</td>
+<td>7・3・0</td>
+<td>2 問（一致 2）</td>
+<td>11・0・0</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>E24</td>
+<td>全問</td>
+<td>—／—</td>
+<td>8・2・0</td>
+<td>2 問（一致 2）</td>
+<td>4・1・0</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>E25</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>5・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>G01</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>3・2・0</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>G02</td>
+<td>全問</td>
+<td>—／—</td>
+<td>8・11・0</td>
+<td>2 問（一致 2）</td>
+<td>2・0・0</td>
+<td>7</td>
+</tr>
+<tr class="even">
+<td>G03</td>
+<td>全問</td>
+<td>—／—</td>
+<td>4・9・0</td>
+<td>2 問（一致 2）</td>
+<td>2・0・0</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td>G04</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>1・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>G05</td>
+<td>全問</td>
+<td>—／—</td>
+<td>2・11・0</td>
+<td>2 問（一致 2）</td>
+<td>0・0・0</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td>G06</td>
+<td>全問</td>
+<td>—／—</td>
+<td>3・6・0</td>
+<td>2 問（一致 2）</td>
+<td>1・0・0</td>
+<td>7</td>
+</tr>
+<tr class="even">
+<td>G07</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>7・0・0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>G08</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>2・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>G09</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>10・0・0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>G10</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>0・1・0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>G11</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>0・0・0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>G12</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>1・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>G13</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>4・0・0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>G14</td>
+<td>全問</td>
+<td>—／—</td>
+<td>6・2・0</td>
+<td>2 問（一致 2）</td>
+<td>1・0・0</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>G15</td>
+<td>全問</td>
+<td>73・69・4・0／4・4・0・0</td>
+<td>0・0・0</td>
+<td>0 問（一致 0）</td>
+<td>2・0・0</td>
+<td>13</td>
+</tr>
+<tr class="odd">
+<td>G16</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>2・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>G17</td>
+<td>全問</td>
+<td>—／—</td>
+<td>8・10・0</td>
+<td>2 問（一致 2）</td>
+<td>5・0・0</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td>G18</td>
+<td>全問</td>
+<td>—／—</td>
+<td>2・8・0</td>
+<td>2 問（一致 2）</td>
+<td>2・1・0</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td>G19</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>1・1・0</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>G20</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>1・0・0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>G21</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>6・0・0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>G22</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>1・1・0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>G23</td>
+<td>全問</td>
+<td>—／—</td>
+<td>5・4・0</td>
+<td>2 問（一致 2）</td>
+<td>1・0・0</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>G24</td>
+<td>全問</td>
+<td>—／—</td>
+<td>0・7・0</td>
+<td>2 問（一致 2）</td>
+<td>0・0・0</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td>G25</td>
+<td>—</td>
+<td>—／—</td>
+<td>0・0・0</td>
+<td>4 問（一致 4）</td>
+<td>4・0・0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="監査で見つかった不足と反映全件">6.
+監査で見つかった不足と反映（全件）</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>報告書</th>
+<th>段階</th>
+<th>指摘</th>
+<th>反映</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>E02</td>
+<td>確認</td>
+<td>E02-Q007 の根拠が略記のみだったため</td>
+<td>learning/04_equipment/E02_KEPCO.md：9.5 に
+H-PWR-E-02（v2・旧版）の台帳要旨と判定を追加</td>
+</tr>
+<tr class="even">
+<td>E02</td>
+<td>確認</td>
+<td>原本の数値表記の揺れを注記（E02-Q032）</td>
+<td>learning/04_equipment/E02_KEPCO.md：6.4
+に「約3年」の年の差（約4年／約3年、Save-Air は受賞年）の注記</td>
+</tr>
+<tr class="odd">
+<td>E02</td>
+<td>確認</td>
+<td>E02-Q023 の③の曖昧さ解消（原本表現は維持）</td>
+<td>learning/04_equipment/E02_KEPCO.md：6.5
+に補助金ありの15.4年も15年を0.4年上回る旨の注記</td>
+</tr>
+<tr class="even">
+<td>E02</td>
+<td>確認</td>
+<td>E02-Q075 の表と要約の不一致</td>
+<td>learning/04_equipment/E02_KEPCO.md：13.4
+の排出の流れの要約の起点名を図に合わせて修正</td>
+</tr>
+<tr class="odd">
+<td>E02</td>
+<td>確認</td>
+<td>E02-Q027</td>
+<td>learning/04_equipment/E02_KEPCO.md：13.8 に Save-Air
+の2種類の数値と「自己申告」の関係の注記</td>
+</tr>
+<tr class="even">
+<td>E02</td>
+<td>確認</td>
+<td>E02-Q062</td>
+<td>learning/04_equipment/E02_KEPCO.md：15.2 に V-KEPCO-ER-012 が台帳上
+H-XE-04 の検定である旨の注記</td>
+</tr>
+<tr class="odd">
+<td>E02</td>
+<td>確認</td>
+<td>上記の flagged 対応</td>
+<td>learning/08_answers/E02.json：Q007 解答①に H-PWR-E-02
+要旨を追加、Q008・Q023・Q027・Q032 の conditions に注記、Q062
+解答②に注記</td>
+</tr>
+<tr class="even">
+<td>E03</td>
+<td>確認</td>
+<td>発見元再検証の目的は教材・原本単位に記載がなく、公式解答も述べていないため、問いを教材で答えられる範囲に合わせた</td>
+<td>learning/07_questions/E03.json：E03-Q053
+の問題文末尾を『それぞれ、どのような手続きで、何のために行うのかを説明せよ。』から『それぞれどのような手続きかを説明し、後者（作成に使わなかった期間での確認）…</td>
+</tr>
+<tr class="odd">
+<td>E04</td>
+<td>確認</td>
+<td>区分変更の記述は 4.1 に無い</td>
+<td>learning/07_questions/E04.json：E04-Q003 の textbook_sections を
+[‘2.4’] に</td>
+</tr>
+<tr class="even">
+<td>E04</td>
+<td>確認</td>
+<td>問題と一致させる</td>
+<td>learning/08_answers/E04.json：E04-Q003 の textbook_sections を
+[‘2.4’] に</td>
+</tr>
+<tr class="odd">
+<td>E04</td>
+<td>確認</td>
+<td>中部電力の可視性は原本・教材に無い</td>
+<td>learning/07_questions/E04.json：E04-Q053
+の問題文を、東京電力とは可視性、中部電力とは施工会社の構造で比べる形に</td>
+</tr>
+<tr class="even">
+<td>E04</td>
+<td>確認</td>
+<td>リスク記載の出典期が原本単位で示されていない</td>
+<td>learning/07_questions/E04.json：E04-Q089 の問題文から『FY2025
+時点で』を削除</td>
+</tr>
+<tr class="odd">
+<td>E04</td>
+<td>確認</td>
+<td>原本は3社の社名を示さない</td>
+<td>learning/07_questions/E04.json：E04-Q091
+の『どの会社に』を『どのような会社に』に</td>
+</tr>
+<tr class="even">
+<td>E04</td>
+<td>確認</td>
+<td>正答範囲の曖昧さの解消</td>
+<td>learning/08_answers/E04.json：E04-Q075 の解答に、同節で
+H-VAL-E-001・H-JPOWER-EF-001 も未検証とされる旨を追記</td>
+</tr>
+<tr class="odd">
+<td>E04</td>
+<td>確認</td>
+<td>内訳の母数と差を原本どおりに明示</td>
+<td>learning/04_equipment/E04_JPOWER.md：4.1
+の人員表の発電・海外の行を『本体（提出会社1,899人）のうち』とし、合計の差の内訳が原本に無い旨の注記を追加</td>
+</tr>
+<tr class="even">
+<td>E04</td>
+<td>確認</td>
+<td>仮説に版と検証状態を添える</td>
+<td>learning/04_equipment/E04_JPOWER.md：16.1 シナリオ2 の
+H-JPOWER-EF-001 に『（v2、registered・未検証）』を追記</td>
+</tr>
+<tr class="odd">
+<td>E05</td>
+<td>確認</td>
+<td>E05-Q003</td>
+<td>learning/04_equipment/E05_SOJITZ.md：5.4 に Climatech
+の「取得」「取得を契約」の表記の揺れの注記</td>
+</tr>
+<tr class="even">
+<td>E05</td>
+<td>確認</td>
+<td>E05-Q012</td>
+<td>learning/04_equipment/E05_SOJITZ.md：5.9
+の表の後に約450億円がどの2社の値かの揺れの注記</td>
+</tr>
+<tr class="odd">
+<td>E05</td>
+<td>確認</td>
+<td>E05-Q021</td>
+<td>learning/04_equipment/E05_SOJITZ.md：7.2
+に「唯一の経路」「数少ない回路」の表現の揺れの注記</td>
+</tr>
+<tr class="even">
+<td>E05</td>
+<td>確認</td>
+<td>E05-Q050（教材の表現の食い違い）</td>
+<td>learning/04_equipment/E05_SOJITZ.md：8.2 の H-TRG-E-11
+の行にクラスタ仮説で双日には現れない旨を追記</td>
+</tr>
+<tr class="odd">
+<td>E05</td>
+<td>確認</td>
+<td>E05-Q065</td>
+<td>learning/04_equipment/E05_SOJITZ.md：9.2 に H-SOJITZ-ER-01
+の予測の読み方（必要条件の形）を追加</td>
+</tr>
+<tr class="even">
+<td>E05</td>
+<td>確認</td>
+<td>E05-Q050</td>
+<td>learning/04_equipment/E05_SOJITZ.md：11.2 に H-TRG-E-11 の台帳要旨と
+Cat14 の経路を追加</td>
+</tr>
+<tr class="odd">
+<td>E05</td>
+<td>確認</td>
+<td>E05-Q055</td>
+<td>learning/04_equipment/E05_SOJITZ.md：13.3
+に回路Aの流れの数値の範囲の注意を追加</td>
+</tr>
+<tr class="even">
+<td>E05</td>
+<td>確認</td>
+<td>E05-Q065（原本より強い説明の修正）</td>
+<td>learning/04_equipment/E05_SOJITZ.md：16.2
+手順5を原本の記述に戻し、Scope2 比率の条件は未確立の予測と明記</td>
+</tr>
+<tr class="odd">
+<td>E05</td>
+<td>確認</td>
+<td>上記 flagged</td>
+<td>learning/07_questions/E05.json：Q012・Q026・Q053
+の問題文を限定・明確化</td>
+</tr>
+<tr class="even">
+<td>E05</td>
+<td>確認</td>
+<td>上記 flagged</td>
+<td>learning/08_answers/E05.json：Q001・Q012・Q021・Q050
+の解答に追記、Q001・Q003・Q011・Q021・Q043・Q063 の conditions
+に注記</td>
+</tr>
+<tr class="odd">
+<td>E06</td>
+<td>確認</td>
+<td>監査候補 line 808（R1/R2）</td>
+<td>learning/04_equipment/E06_MARUBENI.md：12.1 の K-XE-010
+の行を原本の要点どおりに弱め、H-TRG-E-10 の版・状態と検証 ID
+を添えた</td>
+</tr>
+<tr class="even">
+<td>E07</td>
+<td>確認</td>
+<td>2018年案件の想定値は冷凍機部分しか原本に無い</td>
+<td>learning/07_questions/E07.json：E07-Q011
+の問題文に『（2018年案件は冷凍機部分）』を追加</td>
+</tr>
+<tr class="odd">
+<td>E07</td>
+<td>確認</td>
+<td>成立条件の注意を落とさない</td>
+<td>learning/04_equipment/E07_KANEMATSU.md：6.3
+の『歴史全期間を通じて一貫している事実』に、2003年以降の資料依存・1990年代以前未確認の注意を追記</td>
+</tr>
+<tr class="even">
+<td>E07</td>
+<td>確認</td>
+<td>数値の算出根拠の揺れを注記</td>
+<td>learning/04_equipment/E07_KANEMATSU.md：5.6
+の弾性の説明に、原本が算出式を示しておらず単純比と一致しない旨を注記</td>
+</tr>
+<tr class="odd">
+<td>E07</td>
+<td>確認</td>
+<td>目標値の表記の揺れを注記</td>
+<td>learning/04_equipment/E07_KANEMATSU.md：5.2
+の削減貢献量の行に、目標800,000tの対象年度が原本に無く2030年度100万tとは別の値である旨を注記</td>
+</tr>
+<tr class="even">
+<td>E07</td>
+<td>確認</td>
+<td>原本の式の解釈の揺れを注記</td>
+<td>learning/04_equipment/E07_KANEMATSU.md：13.3 回路A の後に、i(t) と
+(1−r) の関係を原本が説明していない旨を注記</td>
+</tr>
+<tr class="odd">
+<td>E07</td>
+<td>確認</td>
+<td>原本の記載の揺れを注記</td>
+<td>learning/04_equipment/E07_KANEMATSU.md：13.6
+に『2点』の数え方が原本の書き方から一意に決まらない旨を注記</td>
+</tr>
+<tr class="even">
+<td>E07</td>
+<td>確認</td>
+<td>仮説に版と検証状態を添える</td>
+<td>learning/04_equipment/E07_KANEMATSU.md：16.1 シナリオ2・3 と 16.2
+の仮説に版・検証状態を追記</td>
+</tr>
+<tr class="odd">
+<td>E08</td>
+<td>確認</td>
+<td>R2：原本より強い説明（監査・修正の状態の省略）</td>
+<td>04_equipment/E08_TOYOTA_TSUSHO.md：1.3 節：独立監査の判定 needs_fix
+と、修正が再検証待ちであることを追記</td>
+</tr>
+<tr class="even">
+<td>E08</td>
+<td>確認</td>
+<td>仮説に版と検証状態を添える</td>
+<td>04_equipment/E08_TOYOTA_TSUSHO.md：16.1 節
+経路A：H-TOYOTA_TSUSHO-ER-01 に版（v2）と検証状態（V-VAL-E-006
+inconclusive）を添えた</td>
+</tr>
+<tr class="odd">
+<td>E11</td>
+<td>確認</td>
+<td>E11-Q008</td>
+<td>learning/04_equipment/E11_MISI.md：5.8 に 0.105%
+の分母（Scope3、下流カテゴリー10を含む）の注意を追加</td>
+</tr>
+<tr class="even">
+<td>E11</td>
+<td>確認</td>
+<td>E11-Q039（原本の記載の揺れ）</td>
+<td>learning/04_equipment/E11_MISI.md：9.6 に v1 予測1（2%未満）と
+v2（1%未満）の閾値の注意を追加</td>
+</tr>
+<tr class="odd">
+<td>E11</td>
+<td>確認</td>
+<td>E11-Q048</td>
+<td>learning/04_equipment/E11_MISI.md：11.3 に H-TRS-E-005 が
+v2・旧版であることと期限の注記を追加</td>
+</tr>
+<tr class="even">
+<td>E11</td>
+<td>確認</td>
+<td>監査候補 line 913（R4）</td>
+<td>learning/04_equipment/E11_MISI.md：16.1 将来像2の H-MISI-ER-01
+に版・状態を添えた</td>
+</tr>
+<tr class="odd">
+<td>E11</td>
+<td>確認</td>
+<td>E11-Q063</td>
+<td>learning/04_equipment/E11_MISI.md：16.3
+の導入を例の性格に合わせて修正</td>
+</tr>
+<tr class="even">
+<td>E11</td>
+<td>確認</td>
+<td>上記 flagged</td>
+<td>learning/07_questions/E11.json：Q012・Q044・Q061・Q063・Q078
+の問題文を限定・修正</td>
+</tr>
+<tr class="odd">
+<td>E11</td>
+<td>確認</td>
+<td>上記 flagged</td>
+<td>learning/08_answers/E11.json：Q008・Q039・Q048・Q063・Q074 の
+conditions に注記</td>
+</tr>
+<tr class="even">
+<td>E12</td>
+<td>確認</td>
+<td>仮説に版と検証状態を添える（R1 候補）</td>
+<td>04_equipment/E12_TOBU_REAL_ESTATE.md：12.4 節：H-RED-E-08
+に版と検証状態を添えた</td>
+</tr>
+<tr class="odd">
+<td>E12</td>
+<td>確認</td>
+<td>E12-Q047 の指摘（『予測ではない』と『予測2』の混同）</td>
+<td>04_equipment/E12_TOBU_REAL_ESTATE.md：16.1
+節冒頭：『予測2』は仮説に登録された検定用の予測であり、トリガー成立を見通すものではないとの注記を追加</td>
+</tr>
+<tr class="even">
+<td>E12</td>
+<td>確認</td>
+<td>flagged の問題文の不備</td>
+<td>07_questions/E12.json：Q013 (3) を案件ごとの観点に分割、Q027 の
+textbook_sections に 5.6 追加、Q069・Q071
+の問いを原本の記載範囲に合わせた</td>
+</tr>
+<tr class="odd">
+<td>E12</td>
+<td>確認</td>
+<td>flagged の解答の不備・強すぎる説明</td>
+<td>08_answers/E12.json：Q013 (3) 解答を問いに対応、Q027 の
+textbook_sections、Q047 conditions に注記、Q060
+の『≪』の確認を弱めた</td>
+</tr>
+<tr class="even">
+<td>E14</td>
+<td>確認</td>
+<td>原本の件数の書き方の揺れを注記</td>
+<td>learning/04_equipment/E14_MJD.md：14.2 に確認4件と F24
+23件の包含関係が原本に無い旨を注記</td>
+</tr>
+<tr class="odd">
+<td>E14</td>
+<td>確認</td>
+<td>原本内の呼び名の揺れを示す</td>
+<td>learning/04_equipment/E14_MJD.md：6.1
+の第3期に原本の見出し名『環境性能訴求期』を併記</td>
+</tr>
+<tr class="even">
+<td>E14</td>
+<td>確認</td>
+<td>旧版に無い要素を『残した』としていた</td>
+<td>learning/04_equipment/E14_MJD.md：12.1
+の改訂の論理の説明を、捨てた部分・残した部分・加えた部分に分けて修正</td>
+</tr>
+<tr class="odd">
+<td>E14</td>
+<td>確認</td>
+<td>仮説に版と状態を添える</td>
+<td>learning/04_equipment/E14_MJD.md：7.6 の H-MJD-E-01
+に『v1・置換された旧版』を添えた</td>
+</tr>
+<tr class="even">
+<td>E14</td>
+<td>確認</td>
+<td>教材の修正と原本の記載に合わせる</td>
+<td>learning/08_answers/E14.json：E14-Q010
+の③に環境性能訴求期を併記、E14-Q031 の(3)を修正、E14-Q049
+の条件欄に正答範囲の限定を追記</td>
+</tr>
+<tr class="odd">
+<td>E15</td>
+<td>確認</td>
+<td>E15-Q040</td>
+<td>learning/04_equipment/E15_SHIMIZU.md：9.4 の表の下に H-GCN-E-01
+の台帳要旨（竣工コホート型の意味）を追加</td>
+</tr>
+<tr class="even">
+<td>E15</td>
+<td>確認</td>
+<td>監査候補 line 835・842（R4）</td>
+<td>learning/04_equipment/E15_SHIMIZU.md：12.2
+流れ3・流れ4で維持された仮説 H-GCN-E-05・H-GCN-E-10
+に版と検証状態を添えた</td>
+</tr>
+<tr class="odd">
+<td>E15</td>
+<td>確認</td>
+<td>E15-Q028</td>
+<td>learning/07_questions/E15.json：Q028
+の問題文に▲の意味と差し引く向きを明記</td>
+</tr>
+<tr class="even">
+<td>E15</td>
+<td>確認</td>
+<td>E15-Q040・Q070</td>
+<td>learning/08_answers/E15.json：Q040 の reasoning・conditions、Q070 の
+conditions に追記</td>
+</tr>
+<tr class="odd">
+<td>E16</td>
+<td>確認</td>
+<td>②の数値は 5.10 にある</td>
+<td>learning/07_questions/E16.json：E16-Q005 の問題文を『4.4
+節の価値連鎖の表と 5.10 節をもとに』に</td>
+</tr>
+<tr class="even">
+<td>E16</td>
+<td>確認</td>
+<td>原本の表記の揺れを注記</td>
+<td>learning/04_equipment/E16_KAJIMA.md：5.10
+にクリマテック比率の分母の表記の揺れを注記</td>
+</tr>
+<tr class="odd">
+<td>E16</td>
+<td>確認</td>
+<td>原本の記載の不足を明示</td>
+<td>learning/04_equipment/E16_KAJIMA.md：11.5 に 0.77
+の対象と符号不安定の理由が原本に明記されていない旨を注記</td>
+</tr>
+<tr class="even">
+<td>E16</td>
+<td>確認</td>
+<td>『5社で最も低い』の根拠の範囲を明示</td>
+<td>learning/04_equipment/E16_KAJIMA.md：15.1
+に空調系語の比率は鹿島と清水の値しか原本に無い旨を注記</td>
+</tr>
+<tr class="odd">
+<td>E17</td>
+<td>確認</td>
+<td>E17-Q064：未検証と inconclusive の区別</td>
+<td>04_equipment/E17_TAISEI.md：1.1 結論2 と 7.6 表：H-TAISEI-ER-01
+に版と W6V の inconclusive を添え E17-0152 を引用追加</td>
+</tr>
+<tr class="even">
+<td>E17</td>
+<td>確認</td>
+<td>E17-Q056：原本より強い説明</td>
+<td>04_equipment/E17_TAISEI.md：1.1
+結論3：原本の限定『用途構成に依存する可能性がある』を戻した</td>
+</tr>
+<tr class="odd">
+<td>E17</td>
+<td>確認</td>
+<td>E17-Q046：原本内の表記揺れ</td>
+<td>04_equipment/E17_TAISEI.md：13.2 C3 行：9,900万m2
+の性格の表記が原本内で揺れることを注記</td>
+</tr>
+<tr class="even">
+<td>E17</td>
+<td>確認</td>
+<td>R4 候補：仮説に版と検証状態を添える</td>
+<td>04_equipment/E17_TAISEI.md：16.1 将来像4：H-TAISEI-ER-01
+に版と検証状態を添えた</td>
+</tr>
+<tr class="odd">
+<td>E17</td>
+<td>確認</td>
+<td>flagged の問題文の不備</td>
+<td>07_questions/E17.json：Q007 範囲の明示、Q009 カテゴリ1+11
+の年度を削除、Q026 表の5行に沿う形へ、Q062
+用途ごとの割当を求めない形へ</td>
+</tr>
+<tr class="even">
+<td>E17</td>
+<td>確認</td>
+<td>flagged の解答の不備</td>
+<td>08_answers/E17.json：Q009・Q043・Q046 の conditions に注記、Q029 ③
+と Q064 ② に追記</td>
+</tr>
+<tr class="odd">
+<td>E18</td>
+<td>確認</td>
+<td>仮説の版と検証状態を明示するため（Q024）</td>
+<td>04_equipment/E18_OBAYASHI.md：6.6第4段で、H-GCN-E-01
+に版と状態（v1・登録済み、V-XE-012 で mixed）を併記</td>
+</tr>
+<tr class="even">
+<td>E18</td>
+<td>確認</td>
+<td>原本で定義されていない数値を、説明なしに出さないため（Q068）</td>
+<td>04_equipment/E18_OBAYASHI.md：12.5の H-ALL-E-02
+反証条件の後に、「変化幅の比」が原本で定義されていない旨の注を追加</td>
+</tr>
+<tr class="odd">
+<td>E18</td>
+<td>確認</td>
+<td>強すぎる読み取りを防ぐため（Q056）</td>
+<td>04_equipment/E18_OBAYASHI.md：13.5修正段に、σ「可能性が高い」は原本の表現で、σ
+の寄与は未検証・未識別である旨の注記を追加</td>
+</tr>
+<tr class="even">
+<td>E18</td>
+<td>確認</td>
+<td>W7修正の経路限定と整合させるため（Q063）</td>
+<td>04_equipment/E18_OBAYASHI.md：15.1共通点の後に、「設計値中心の性能公表」は法定開示・ESGデータ経路に限った観察である旨を追加</td>
+</tr>
+<tr class="odd">
+<td>E18</td>
+<td>確認</td>
+<td>問題文の曖昧さを除き、原本で範囲が明記されていない点を前提にしないため</td>
+<td>07_questions/E18.json：Q013（単体の→削除）、Q015（最も負になる）、Q018（②推移と構成）の問題文を修正</td>
+</tr>
+<tr class="even">
+<td>E18</td>
+<td>確認</td>
+<td>別解の受け入れ、採点基準の明示、原本に書かれていない点の明示</td>
+<td>08_answers/E18.json：Q013・Q015・Q018・Q024・Q041・Q056・Q060・Q063・Q068
+の conditions を追記</td>
+</tr>
+<tr class="odd">
+<td>E19</td>
+<td>確認</td>
+<td>R4：仮説に版と検証状態を付けるため</td>
+<td>04_equipment/E19_TAKENAKA.md：11.1・12.1表・12.2・16.2 の
+H-TAKENAKA-ER-02 に「（v3・登録済み、V-VAL-E-037 で
+inconclusive）」を併記</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>E20-Q038 の公式解答が 7.86%
+だった（33299÷423923×100=7.85496…で正しくは 7.85%）。</td>
+<td>answer・reasoning・check.expected を 7.85 に訂正。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>E20-Q071
+の問題文・解答が、未開示事項のために技術差別化の採算寄与が識別できないという因果を置いていたが、原本（E20-0113）の根拠は同業同期の反例
+K-HVC-E-007 で、原本より強い説明だった。期待解答も一意でなかった。</td>
+<td>問題文を①技術差別化についての原本の判断と根拠、②判定の多くが待つもの、を問う形に改め、解答・reasoning・common_errors
+を原本どおりに修正。長期系列の限界に E20-0031・E20-0032 を加え
+unit_id…</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 3.1・7.1・13.2 で保守比率 k
+の「約8%で、買収で不連続に動く」を確定事項のように書き、同じ命題の
+H-HVC-E-04 が inconclusive
+であることに触れていなかった（解き手の指摘）。</td>
+<td>3.1・7.1・13.2 に、H-HVC-E-04 の命題と重なり中間点検で inconclusive
+である旨を E20-0154 付きで注記。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 5.9 の繰越比 0.96→1.21 年の起点年度が不明で、5.1
+の表と結びつかない（解き手の指摘）。</td>
+<td>原本が起点年度を示していないこと、表と結びつけて読まないことを注記（E20-0127）。</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 5.8
+でクラスタ検証の「12年間」と本タスクの「13期」の違いが説明されていない（解き手の指摘）。</td>
+<td>原本がその違いと範囲拡大の原因を説明していない旨を注記（E20-0097,
+E20-0098）。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 11.2 で H-HVC-E-02
+の予測・反証条件が定義されず、上期連結値（代理値）を使っている注意もなかった（解き手の指摘）。</td>
+<td>原本が全文を示していないこと、分かる範囲、22.1%
+が代理値であること、H-TAKASAGO-ER-01
+の予測と混同しない注意を追加（E20-0167, E20-0195）。</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 13.6
+の「分解を検定できる唯一の社」が、区分別粗利の未開示（14.1）との関係を示さず強く読める（解き手の指摘）。</td>
+<td>区分別粗利が未開示で半期報告書に区分別完成工事総利益がないことを併記し、限界の範囲で読むよう注記（E20-0114,
+E20-0047）。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 7.3
+の「乖離」の基準が定義されず、「高砂だけ」の比較対象も明示されていない（解き手の指摘）。</td>
+<td>比較対象が三機・ダイダンの2社であること、原本が乖離の基準を明示していないこと、5.3
+の値で三機基準 4.8pt・ダイダン基準 5.1pt（定義差あり）のどちらでも 2.2pt
+は半分未満であることを注記（E20-0042, E20-0…</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 3.1
+のミックス効果の上限が幅（14〜32%）である理由が説明されていない（解き手の指摘）。</td>
+<td>原本に理由が示されていない旨を注記。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 13.4 の「受注→完工
+1〜2期」の「期」の定義が不明（解き手の指摘）。</td>
+<td>原本が年度か半期かを明示していない旨を注記（E20-0192）。</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 7.2
+の「変換構造から外れうる唯一の経路」が事実のように読める（解き手の指摘）。</td>
+<td>証拠 ID の引用がない原本の考察である旨を注記（E20-0146）。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 5.7 の目標と進捗の表で Scope3
+実績の対象年度が書かれていない（解き手の指摘）。</td>
+<td>原本が Scope3 実績の年度を明記していない旨を注記（E20-0078）。</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第1回</td>
+<td>教材 6.2
+の「最大の上昇は3社同時」について、三機・ダイダンの長期系列が教材にない（解き手の指摘）。</td>
+<td>他2社の系列は教材に載せておらず、原本はクラスタ検証の主張
+C-HVC-E-006 を引用している旨を注記（E20-0028）。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第2回</td>
+<td>教材 7.3・12.1 で K-HVC-E-007
+が技術差別化の識別不能の根拠として引かれるが、対象仮説の
+ID・命題と論理のつながりが書かれていないことが明示されていない（解き手の指摘）。</td>
+<td>7.3 と 12.1 に、原本が対象仮説の
+ID・内容と、同業同期が識別不能につながる論理を説明していない旨を注記（E20-0113,
+E20-0177）。</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第2回</td>
+<td>教材 13.3（関係式と導出3）と 17.1
+の要点表で「k（保守比率）を動かすのは買収」が、H-HVC-E-04 の命題で
+inconclusive
+であることに触れず事実のように書かれていた（解き手の指摘）。</td>
+<td>13.3 の関係・導出3 と 17.1 の保守の行に、H-HVC-E-04
+の命題と重なり判定は inconclusive である旨を E20-0154 付きで併記。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第2回</td>
+<td>教材 15.1 の「分解を検定できる唯一の社」に、13.6
+で付けた区分別粗利未開示の限定が付いていなかった（解き手の指摘）。</td>
+<td>15.1
+に、区分別粗利が未開示で半期報告書に区分別完成工事総利益がないこと、限界の範囲で読むことを併記（E20-0114,
+E20-0047）。</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>照合 第2回</td>
+<td>教材 11.2 の H-XE-05 の supports
+の根拠（買収前の保守比率10%未満等）が命題をどう支持するか説明がない（解き手の指摘）。</td>
+<td>原本がその論理を説明していないこと、supports
+は旧版に対する1回の判定で後継版 H-ALL-EF-05
+は未検証であることを注記（E20-0170, E20-0188）。</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>照合 第2回</td>
+<td>教材 5.8
+で保守比率の範囲が「7.4〜8.8%」「7.39〜8.79%」「12年間7.8〜8.4%」と3通り載り、対応が分かりにくい（解き手の指摘）。</td>
+<td>前2者はどちらも本タスクの13期の範囲で表記の桁が違うだけ、後者は別の検証（クラスタ検証）の値である旨を注記（E20-0095,
+E20-0097, E20-0098）。</td>
+</tr>
+<tr class="even">
+<td>E20</td>
+<td>確認</td>
+<td>R5：引用のない数値の表記を原本に合わせる</td>
+<td>04_equipment/E20_TAKASAGO.md：13.3 導出1：B
+の大きさを原本の『約1.0〜1.2年分』に合わせ〔E20-0190〕を付けた</td>
+</tr>
+<tr class="odd">
+<td>E20</td>
+<td>確認</td>
+<td>R4 候補：仮説に版と検証状態を添える</td>
+<td>04_equipment/E20_TAKASAGO.md：16.1 シナリオ E
+の注記：H-SHINRYO-ER-02 に版と検証状態を添えた</td>
+</tr>
+<tr class="even">
+<td>E21</td>
+<td>確認</td>
+<td>Scope3 の算定境界は単体と原本に書かれていない</td>
+<td>learning/07_questions/E21.json：E21-Q011 の問題文の『単体』を
+Scope1・2 に限定</td>
+</tr>
+<tr class="odd">
+<td>E21</td>
+<td>確認</td>
+<td>原本の表記の揺れを注記</td>
+<td>learning/04_equipment/E21_SHINRYO.md：16.1
+に『17.15±15%』の意味が原本に明記されていない旨を注記</td>
+</tr>
+<tr class="even">
+<td>E21</td>
+<td>確認</td>
+<td>仮説に版と検証状態を添え、事実として扱わない</td>
+<td>learning/04_equipment/E21_SHINRYO.md：8.2・12.1
+の『Cat11が受注量で動く』に
+H-SHINRYO-ER-01（v3、登録済み・未検証）の内容である旨を追記</td>
+</tr>
+<tr class="odd">
+<td>E21</td>
+<td>確認</td>
+<td>仮説に版と検証状態を添える</td>
+<td>learning/04_equipment/E21_SHINRYO.md：16.1 将来像Cの H-SHINRYO-ER-02
+に版・状態を追記</td>
+</tr>
+<tr class="even">
+<td>E21</td>
+<td>確認</td>
+<td>原本の記載に従い揺れを注記</td>
+<td>learning/08_answers/E21.json：E21-Q017・Q022・Q026・Q035
+の条件欄に、原本の表記の揺れ・丸め・前提の注記を追記</td>
+</tr>
+<tr class="odd">
+<td>E22</td>
+<td>確認</td>
+<td>期間・主語の曖昧さを解消</td>
+<td>learning/07_questions/E22.json：E22-Q005
+の『同じ期間、』を『また、』に、E22-Q040
+の前期受注伸びを『三機・高砂とも』に</td>
+</tr>
+<tr class="even">
+<td>E22</td>
+<td>確認</td>
+<td>原本の記載の不足を明示</td>
+<td>learning/04_equipment/E22_SANKI.md：12.3
+に『比率横ばいのまま+7.3pt』と比率上昇の期間が原本に明記されていない旨を注記</td>
+</tr>
+<tr class="odd">
+<td>E22</td>
+<td>確認</td>
+<td>原本の書き方の揺れを注記</td>
+<td>learning/04_equipment/E22_SANKI.md：16.2 将来像1
+に『反証となる兆候』の見出しと内容の対応の揺れについての注意を追加</td>
+</tr>
+<tr class="even">
+<td>E22</td>
+<td>確認</td>
+<td>原本内の記載の揺れを注記</td>
+<td>learning/04_equipment/E22_SANKI.md：14.1
+の歴史の限界に、単体系列の取得範囲の書き方の揺れを注記</td>
+</tr>
+<tr class="odd">
+<td>E22</td>
+<td>確認</td>
+<td>正答範囲の曖昧さと理由の欠落を解消</td>
+<td>learning/08_answers/E22.json：E22-Q050・Q055
+に正答の範囲を追記、E22-Q057 に理由を追記</td>
+</tr>
+<tr class="even">
+<td>E23</td>
+<td>確認</td>
+<td>E23-Q029：根拠の範囲を正確にする</td>
+<td>04_equipment/E23_KANDENKO.md：17.2 よくある誤解（Scope2
+と省エネ）：残りの内訳は原本に無く省エネの根拠が無い旨を追記</td>
+</tr>
+<tr class="odd">
+<td>E23</td>
+<td>確認</td>
+<td>E23-Q028：問題文の不備</td>
+<td>07_questions/E23.json：Q028 に丸めの桁（小数第1位）を指定</td>
+</tr>
+<tr class="even">
+<td>E23</td>
+<td>確認</td>
+<td>E23-Q029・Q047 の指摘</td>
+<td>08_answers/E23.json：Q029 の解答と conditions
+を原本の範囲に合わせて修正、Q047 の conditions
+に将来像1の契機に当たらない旨を追記</td>
+</tr>
+<tr class="odd">
+<td>E24</td>
+<td>確認</td>
+<td>R1 候補：旧版の supports を現行の支持と読ませない</td>
+<td>04_equipment/E24_EXEO.md：11.2 節：H-XE-02〜05
+の判定が旧版（v1）についてのものである旨の注記を追加</td>
+</tr>
+<tr class="even">
+<td>E24</td>
+<td>確認</td>
+<td>E24-Q062：教材に無い知識の要求</td>
+<td>07_questions/E24.json：Q062 を 15.1 の表の範囲での比較に限定</td>
+</tr>
+<tr class="odd">
+<td>E24</td>
+<td>確認</td>
+<td>E24-Q048：原本より強い説明・系列の混同</td>
+<td>08_answers/E24.json：Q048
+の『決め手』を弱め、二系列が接続できない旨を解答と conditions
+に追記</td>
+</tr>
+<tr class="even">
+<td>G01</td>
+<td>確認</td>
+<td>仮説の状態（R3）と仮説全体の反証と誤読される表現の是正</td>
+<td>learning/03_general/G01_TEPCO.md：12.1と17.1のH-PWR-G-06に関する記述に版・旧版・全体判定（混合）を添え、17.1は原文の「同符号で動くこと」に戻した</td>
+</tr>
+<tr class="odd">
+<td>G02</td>
+<td>確認</td>
+<td>単位IDの無い性格づけが設問の核心になっていた</td>
+<td>learning/03_general/G02_KEPCO.md：4.2：五区分／四つのまとめの性格づけに〔G02-0014〕〔G02-0049〕の根拠を付け、教材の整理と明記</td>
+</tr>
+<tr class="even">
+<td>G02</td>
+<td>確認</td>
+<td>原本は6月24日を総会の前日とする。教材内（4.4・14.1）とも食い違っていた</td>
+<td>learning/03_general/G02_KEPCO.md：5.5：「6月24日時点」を「（有報提出日、定時株主総会の前日）」と補い、「同日の総会」を「その総会」に修正</td>
+</tr>
+<tr class="odd">
+<td>G02</td>
+<td>確認</td>
+<td>数値の表記の揺れの注記</td>
+<td>learning/03_general/G02_KEPCO.md：3.2：開示感応度の「1%悪化」と「億円/pt」の表記の揺れを原本どおり注記</td>
+</tr>
+<tr class="even">
+<td>G02</td>
+<td>確認</td>
+<td>引用単位より強い説明（R2）</td>
+<td>learning/03_general/G02_KEPCO.md：9.2：H-PWR-G-02もH-KEPCO-G-01を置き換えるとした記述を、置換はH-PWR-G-03のみと修正</td>
+</tr>
+<tr class="odd">
+<td>G02</td>
+<td>確認</td>
+<td>検証V-VAL-G-020の対象仮説の版・状態が教材に無かった</td>
+<td>learning/03_general/G02_KEPCO.md：11.5：H-CHUBU-GR-03（H-PWR-G-07の後継、v3・登録済み・現行、supports
+1）の要旨を付録（台帳）から追記</td>
+</tr>
+<tr class="even">
+<td>G02</td>
+<td>確認</td>
+<td>正解の一意性・判定基準の明示・教材修正への追随</td>
+<td>learning/07_questions/G02.json：Q024に分社を除く旨、Q029・Q043に正誤の判定基準、Q073(3)を置換記録の正誤に、Q105の状態区分に支持・判定不能を追加</td>
+</tr>
+<tr class="odd">
+<td>G02</td>
+<td>確認</td>
+<td>上記の修正と根拠範囲の明示</td>
+<td>learning/08_answers/G02.json：Q024・Q027・Q053・Q071・Q095に注記（版・状態、限界、教材の整理、線形の目安）を追加、Q073(3)を誤に変更</td>
+</tr>
+<tr class="even">
+<td>G03</td>
+<td>確認</td>
+<td>原本の記載の揺れの注記</td>
+<td>learning/03_general/G03_CHUBU.md：7.2：「部分的に相殺」と数値の揺れ、判定時期（2027年6月／5〜6月）の揺れを注記</td>
+</tr>
+<tr class="odd">
+<td>G03</td>
+<td>確認</td>
+<td>原本の年表記の揺れ</td>
+<td>learning/03_general/G03_CHUBU.md：7.4：防護設備の事案の年（2014年／2015年）の揺れを注記</td>
+</tr>
+<tr class="even">
+<td>G03</td>
+<td>確認</td>
+<td>全差が説明されると読める書き方の是正（原本の単位どうしの併記）</td>
+<td>learning/03_general/G03_CHUBU.md：9.4：V-VAL-G-020の「差は境界で説明できる」に、境界で説明されるのは38.5ptのうち約27ptと注記</td>
+</tr>
+<tr class="odd">
+<td>G03</td>
+<td>確認</td>
+<td>仮説の状態の取り違え防止（R3）</td>
+<td>learning/03_general/G03_CHUBU.md：9.5：「登録を維持」は原本の表現で台帳上は候補・現行と注記</td>
+</tr>
+<tr class="even">
+<td>G03</td>
+<td>確認</td>
+<td>引用単位より強い説明（R2）の是正と起点の揺れの注記</td>
+<td>learning/03_general/G03_CHUBU.md：13.3：FY2015・FY2023型の増益を第三項と断定していた記述を、原本は項の対応を明示せず第一項・第三項のどちらとも読めると修正。料金の遅れの起点の揺れを注記</td>
+</tr>
+<tr class="odd">
+<td>G03</td>
+<td>確認</td>
+<td>問題が依存する未定義事項の明示</td>
+<td>learning/03_general/G03_CHUBU.md：16.1補足：条件4の予測2の内容と「1年以内」の起点が原本に無いことを注記</td>
+</tr>
+<tr class="even">
+<td>G03</td>
+<td>確認</td>
+<td>正誤の揺れ・正解の一意性</td>
+<td>learning/07_questions/G03.json：Q079の「登録が維持」を「現行の仮説として維持」に、Q094の領域に「燃料価格の指標」を追加</td>
+</tr>
+<tr class="odd">
+<td>G03</td>
+<td>確認</td>
+<td>教材修正への追随と原本の揺れの明示</td>
+<td>learning/08_answers/G03.json：Q015・Q021・Q068・Q076・Q096・Q098の解答に、原本の表記の揺れ・項の対応の両読み・判定の前提を注記</td>
+</tr>
+<tr class="even">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q018</td>
+<td>learning/03_general/G05_SOJITZ.md：5.2に倍増の比較基準の算術注記</td>
+</tr>
+<tr class="odd">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q039</td>
+<td>learning/03_general/G05_SOJITZ.md：7.2に2007年3月期が第2・第3の経路の境目に掛かる注記</td>
+</tr>
+<tr class="even">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q041</td>
+<td>learning/03_general/G05_SOJITZ.md：7.6に「約18年」の観測点の注意</td>
+</tr>
+<tr class="odd">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q072</td>
+<td>learning/03_general/G05_SOJITZ.md：9.4に「5社」の範囲の注記</td>
+</tr>
+<tr class="even">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q060</td>
+<td>learning/03_general/G05_SOJITZ.md：12.4に+20%/+21%の表記の揺れの注記</td>
+</tr>
+<tr class="odd">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q081</td>
+<td>learning/03_general/G05_SOJITZ.md：13.4に2007年6月の買入が原本の他の箇所に無い旨の注記</td>
+</tr>
+<tr class="even">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q087</td>
+<td>learning/03_general/G05_SOJITZ.md：14.1に独立資料の数え方の揺れの注記</td>
+</tr>
+<tr class="odd">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q026・Q058・Q089</td>
+<td>learning/07_questions/G05.json：Q026に6.3、Q058に14.4をtextbook_sectionsへ追加。Q089の問題文で判定の出所を限定</td>
+</tr>
+<tr class="even">
+<td>G05</td>
+<td>確認</td>
+<td>G05-Q012・Q018・Q026・Q041・Q058・Q089</td>
+<td>learning/08_answers/G05.json：Q026・Q058のtextbook_sections追加、Q012・Q018・Q041・Q089のconditionsに注記</td>
+</tr>
+<tr class="odd">
+<td>G06</td>
+<td>確認</td>
+<td>G06-Q011</td>
+<td>learning/03_general/G06_MARUBENI.md：4.3
+FY2015の5区分の名称の注記</td>
+</tr>
+<tr class="even">
+<td>G06</td>
+<td>確認</td>
+<td>G06-Q051</td>
+<td>learning/03_general/G06_MARUBENI.md：6.4
+帯の範囲の表記の揺れの注記</td>
+</tr>
+<tr class="odd">
+<td>G06</td>
+<td>確認</td>
+<td>G06-Q071</td>
+<td>learning/03_general/G06_MARUBENI.md：10.1
+W5の検証の独立性の補足</td>
+</tr>
+<tr class="even">
+<td>G06</td>
+<td>確認</td>
+<td>G06-Q076</td>
+<td>learning/03_general/G06_MARUBENI.md：12.1
+分割先の記載（H-TRG-G-03とH-MARUBENI-GR-02）の注記</td>
+</tr>
+<tr class="odd">
+<td>G06</td>
+<td>確認</td>
+<td>G06-Q082</td>
+<td>learning/03_general/G06_MARUBENI.md：12.6
+3事例と対象外事例の食い違いの注記</td>
+</tr>
+<tr class="even">
+<td>G06</td>
+<td>確認</td>
+<td>G06-Q087</td>
+<td>learning/03_general/G06_MARUBENI.md：13.2 変数表OCIの意味の注記</td>
+</tr>
+<tr class="odd">
+<td>G06</td>
+<td>確認</td>
+<td>G06-Q011・Q071・Q076・Q082・Q087</td>
+<td>learning/08_answers/G06.json：Q076の解答を修正、Q011・Q071・Q076・Q082・Q087のconditionsに注記</td>
+</tr>
+<tr class="even">
+<td>G10</td>
+<td>確認</td>
+<td>原本の主張としての帰属を弱める（R2）</td>
+<td>learning/03_general/G10_ITOCHU.md：6.6の囲み：矛盾処理の三分類を教材の整理と明記</td>
+</tr>
+<tr class="odd">
+<td>G14</td>
+<td>確認</td>
+<td>数値の表記の揺れの注記</td>
+<td>learning/03_general/G14_MJD.md：1.2：「163億円以上」が原本の丸め表記（16,278百万円＝約162.8億円）であることを注記</td>
+</tr>
+<tr class="even">
+<td>G14</td>
+<td>確認</td>
+<td>機械照合の不一致の解消と解答の根拠範囲の明示</td>
+<td>learning/08_answers/G14.json：Q087に丸め表記の注記と許容答、Q066に仮定値だけでは上限の上昇を判定できない旨を追記</td>
+</tr>
+<tr class="odd">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>G15-Q017：原本は引当金2倍・1.8倍基準の対象指標（残高か繰入か）と清水の該当を明記していないのに、問題・解答は残高1.92倍で「1.8倍基準を満たす」と断定していた（原本より強い説明・複数正解の余地）。</td>
+<td>問題を数値比較と判断可否を問う形に改め、解答に原本が明記していない旨を追加。教材11.4・15.1に注記〔G15-0144〕。</td>
+</tr>
+<tr class="even">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>G15-Q015：解答conditionsが建設・調整額・非建設の合計と連結−793億円の1億円差を「丸めの影響」と断定（原本に無い説明）。</td>
+<td>原本どおり「ほぼ説明される」とだけ書き差の理由は説明されていない、に修正。教材5.3にも注記〔G15-0067〕。</td>
+</tr>
+<tr class="odd">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>教材7.1：考察の「進捗に伴う取崩し」が3.1の「必要額の減少による取崩し」と語が衝突。内訳の数値はFY2025個別分のみ。「6割超」の分母も不明示（G15-0127）。</td>
+<td>7.1に用語対応（目的使用を指す）、根拠の範囲（FY2025個別のみ）、6割超の分母が不明示である旨の注記を追加。Q018の解答conditionsにも根拠の範囲を明記〔G15-0033,
+G15-0127〕。</td>
+</tr>
+<tr class="even">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>教材16.1シナリオ6：FY2025の非建設比率約39%がVISION
+2030の35%を既に上回るのに条件未充足とされる理由が投資開発利益の減少のみで、関係の説明がない（Q052）。</td>
+<td>16.1に、39%と35%の関係を原本が説明していない旨の注記を追加〔G15-0093,
+G15-0199〕。</td>
+</tr>
+<tr class="odd">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>教材9.4：H-XG-05を「登録済み・未検証」と記載。原本の表3（G15-0151）は未検証・現状「—」で、9.1と食い違う。</td>
+<td>9.4を「未検証。原本の表3の現状欄は「—」」に改めた〔G15-0151,
+G15-0214〕。</td>
+</tr>
+<tr class="even">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>教材11.2：予測1の形が「FY2022〜FY2025のすべてで成立」とあるが、FY2022は取得が無く条件の対象外で、予測期間はFY2026〜28（当てはめは登録前データ）。</td>
+<td>11.2に読み方の注意を追加〔G15-0070, G15-0153,
+G15-0154〕。原本の記述自体は変更せず。</td>
+</tr>
+<tr class="odd">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>教材6.4・15.2（研究開発の帯は総合建設と空調設備に共通、G15-0122）と9.1・11.4（総合建設に固有の帯、G15-0143）の言い方の違いが未説明。</td>
+<td>11.4に、原本の二つの記述が異なり原本は関係を説明していない旨を注記。</td>
+</tr>
+<tr class="even">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>教材15.1：清水の低下幅9.4pt（ピーク→トラフ、5社中2番目）と−8.2pt（FY2020→FY2023、5社で最大）の測り方の違いが説明されず混同しやすい。</td>
+<td>15.1の表の下に二つの数値の期間の違いを注記〔G15-0021, G15-0118,
+G15-0119〕。</td>
+</tr>
+<tr class="odd">
+<td>G15</td>
+<td>照合 第1回</td>
+<td>教材4.1：E期（2018〜2021）とF期（2020〜2026）の重なりが未説明。教材12.1：K-GCN-G-001の反例としての論理（仮説の予測）が不明。</td>
+<td>4.1に原本の区分のままで理由は原本に無い旨、12.1に原本は予測の中身を書いていない旨を注記〔G15-0016,
+G15-0017, G15-0157, G15-0165〕。</td>
+</tr>
+<tr class="even">
+<td>G15</td>
+<td>照合 第2回</td>
+<td>教材5.3：調整額の水準（△502億円→△1,088億円）から差を取った値は、表の調整額の変化−587億円と1億円ずれ、差を取った値を使うと3区分の合計が連結−793億円と一致する。教材はこの点を書いていなかった（解き手の
+textboo…</td>
+<td>5.3に、水準の差と表の−587億円が1億円ずれること、原本はこの食い違いを説明していないこと、計算問題では指定された値を使うことを注記〔G15-0066,
+G15-0067〕。原因は推測しない。</td>
+</tr>
+<tr class="odd">
+<td>G15</td>
+<td>照合 第2回</td>
+<td>教材7.1：目的使用・取崩しの内訳は個別の明細、残高は連結の値で基準が違うことと、2026年9月末406億円への減少にも内訳が無いことが書かれていなかった（Q018関連）。</td>
+<td>7.1の注意枠に、2026年9月末への減少の内訳も原本に無いこと、回復局面全体を主に目的使用とするのは原本の考察（弱）であること、連結の残高の減少幅と個別の目的使用430億円を直接比べない注意を追加〔G15-0033,
+G15-0127〕。</td>
+</tr>
+<tr class="even">
+<td>G15</td>
+<td>照合 第2回</td>
+<td>教材17.1：「非建設事業は利益の約4割」の基準が示されず、5.7の約39%・VISION
+2030の35%・16.1のシナリオ6との関係が追いにくい（Q052関連）。</td>
+<td>17.1に、原本は「約4割」の年度・基準を結論で明示していないが、引用する検証ID（V-GCN-G-013）は5.7の約39%と同じであること、16.1の注記を参照することを追記〔G15-0093,
+G15-0201〕。</td>
+</tr>
+<tr class="odd">
+<td>G15</td>
+<td>照合 第2回</td>
+<td>教材15.1・13.1：5.1の利益率の表には証拠の強さ「弱」を注記しているのに、15.1の比較表と13.1の9.4pt・−8.2pt・+6.4pt・−3.0ptには強さの表示が無かった。</td>
+<td>15.1の表の下と13.1に、出典単位（G15-0021, G15-0119,
+G15-0022）の証拠の強さが「弱（推論・推定・解釈）」である旨を追記。</td>
+</tr>
+<tr class="even">
+<td>G17</td>
+<td>確認</td>
+<td>G17-Q003</td>
+<td>learning/03_general/G17_TAISEI.md：5.2
+表の注記に配当も単体値である旨</td>
+</tr>
+<tr class="odd">
+<td>G17</td>
+<td>確認</td>
+<td>G17-Q011（原本より強い一般化の是正）</td>
+<td>learning/03_general/G17_TAISEI.md：16.5
+ROEの「史上最高」の読みの訂正の範囲を原本どおりに限定</td>
+</tr>
+<tr class="even">
+<td>G17</td>
+<td>確認</td>
+<td>G17-Q043</td>
+<td>learning/03_general/G17_TAISEI.md：7.5 「約8年半」の起点の注記</td>
+</tr>
+<tr class="odd">
+<td>G17</td>
+<td>確認</td>
+<td>G17-Q054</td>
+<td>learning/03_general/G17_TAISEI.md：6.6
+弾性εの定義が原本に無い旨の注記</td>
+</tr>
+<tr class="even">
+<td>G17</td>
+<td>確認</td>
+<td>G17-Q065</td>
+<td>learning/03_general/G17_TAISEI.md：5.4
+特命比率の比較の起点の注記</td>
+</tr>
+<tr class="odd">
+<td>G17</td>
+<td>確認</td>
+<td>G17-Q088</td>
+<td>learning/03_general/G17_TAISEI.md：4.5 設計施工率の起点の注記</td>
+</tr>
+<tr class="even">
+<td>G17</td>
+<td>確認</td>
+<td>G17-Q089（原本に無い因果の事実化の是正）</td>
+<td>learning/03_general/G17_TAISEI.md：8.1
+3仮説と観測の対応は教材の整理である旨の注意、G-02・G-03の表現修正</td>
+</tr>
+<tr class="odd">
+<td>G17</td>
+<td>確認</td>
+<td>G17-Q037・Q077</td>
+<td>learning/07_questions/G17.json：Q037の問題文、Q077のtextbook_sections</td>
+</tr>
+<tr class="even">
+<td>G17</td>
+<td>確認</td>
+<td>上記各問</td>
+<td>learning/08_answers/G17.json：Q003・Q011・Q016・Q043・Q054・Q065・Q088・Q089のconditions（Q089はreasoningも）、Q077のtextbook_sections</td>
+</tr>
+<tr class="odd">
+<td>G18</td>
+<td>確認</td>
+<td>G18-Q031</td>
+<td>learning/03_general/G18_OBAYASHI.md：7.1
+論点8の分母の表記の揺れの注記</td>
+</tr>
+<tr class="even">
+<td>G18</td>
+<td>確認</td>
+<td>G18-Q040</td>
+<td>learning/03_general/G18_OBAYASHI.md：10.2
+H-XG-03の予測の要約を原本どおりに修正</td>
+</tr>
+<tr class="odd">
+<td>G18</td>
+<td>確認</td>
+<td>G18-Q053</td>
+<td>learning/03_general/G18_OBAYASHI.md：12.3 竹中の反例IDを追加</td>
+</tr>
+<tr class="even">
+<td>G18</td>
+<td>確認</td>
+<td>G18-Q054・Q073</td>
+<td>learning/03_general/G18_OBAYASHI.md：5.4
+約26.2%の分母が原本に無い旨の注記</td>
+</tr>
+<tr class="odd">
+<td>G18</td>
+<td>確認</td>
+<td>G18-Q057</td>
+<td>learning/03_general/G18_OBAYASHI.md：11.2 表の「残差」の注記</td>
+</tr>
+<tr class="even">
+<td>G18</td>
+<td>確認</td>
+<td>G18-Q075</td>
+<td>learning/03_general/G18_OBAYASHI.md：5.5
+首位株主の二つの値の注記</td>
+</tr>
+<tr class="odd">
+<td>G18</td>
+<td>確認</td>
+<td>監査候補 840行（R1・R2）</td>
+<td>learning/03_general/G18_OBAYASHI.md：16.2
+シナリオ4に仮説の帰属・版・検証状態を復元</td>
+</tr>
+<tr class="even">
+<td>G18</td>
+<td>確認</td>
+<td>上記各問</td>
+<td>learning/08_answers/G18.json：Q005・Q031・Q040・Q053・Q054・Q057・Q073・Q075のconditionsに注記</td>
+</tr>
+<tr class="odd">
+<td>G19</td>
+<td>確認</td>
+<td>原本の注意の脱落（R2）</td>
+<td>learning/03_general/G19_TAKENAKA.md：16.2
+シナリオ6に「観察点」と「結果は未確認である」を復元</td>
+</tr>
+<tr class="even">
+<td>G22</td>
+<td>確認</td>
+<td>仮説の状態の明示（R1/R3）</td>
+<td>learning/03_general/G22_SANKI.md：11.8
+旧版2仮説に版・状態・後継と読み替えを添えた</td>
+</tr>
+<tr class="odd">
+<td>G23</td>
+<td>確認</td>
+<td>反証条件の意味が教材から読めなかった</td>
+<td>learning/03_general/G23_KANDENKO.md：9.5：H-EIC-G-009の台帳の要旨（局面と主導する経路の対応）と台帳上の状態を付録から追記し、反証条件との関係を教材の整理として明記</td>
+</tr>
+<tr class="even">
+<td>G23</td>
+<td>確認</td>
+<td>原本の結論が説明しない不整合の明示（研究結果を強めない）</td>
+<td>learning/03_general/G23_KANDENKO.md：6.6：FY2025の配当が東電PG分を除いても設備投資の1.31倍で長期の型と逆向きであること、原本が関係を説明していないことを注記</td>
+</tr>
+<tr class="odd">
+<td>G23</td>
+<td>確認</td>
+<td>原本の記載の揺れの注記</td>
+<td>learning/03_general/G23_KANDENKO.md：13.5：基礎研修「4〜6か月」と4.7の掲載期間（1か月等）の揺れを注記</td>
+</tr>
+<tr class="even">
+<td>G23</td>
+<td>確認</td>
+<td>教材修正への追随と留保の明示</td>
+<td>learning/08_answers/G23.json：Q014・Q026・Q038・Q051の解答に、反証条件の意味、1.31倍の留保、影響判定の未明記、研修期間の揺れを追記</td>
+</tr>
+<tr class="odd">
+<td>G24</td>
+<td>確認</td>
+<td>G24-Q019</td>
+<td>learning/03_general/G24_EXEO.md：5.6
+3社合計28.4%と個別値の和28.5%の差の注記</td>
+</tr>
+<tr class="even">
+<td>G24</td>
+<td>確認</td>
+<td>G24-Q021</td>
+<td>learning/03_general/G24_EXEO.md：5.7
+利益増加合計8,304百万円と表の和8,303百万円の差の注記</td>
+</tr>
+<tr class="odd">
+<td>G24</td>
+<td>確認</td>
+<td>G24-Q042</td>
+<td>learning/03_general/G24_EXEO.md：6.5
+関電工+0.9歳の期間が原本に無い旨の注記</td>
+</tr>
+<tr class="even">
+<td>G24</td>
+<td>確認</td>
+<td>G24-Q065</td>
+<td>learning/03_general/G24_EXEO.md：9.2
+予測1・2の文言と崩れる理由が原本本文に無い旨の注記</td>
+</tr>
+<tr class="odd">
+<td>G24</td>
+<td>確認</td>
+<td>G24-Q057</td>
+<td>learning/07_questions/G24.json：Q057のtextbook_sectionsに9.2を追加</td>
+</tr>
+<tr class="even">
+<td>G24</td>
+<td>確認</td>
+<td>上記各問</td>
+<td>learning/08_answers/G24.json：Q057のtextbook_sections、Q018・Q019・Q021・Q042・Q043・Q065のconditionsに注記</td>
+</tr>
+<tr class="odd">
+<td>G-X</td>
+<td>確認</td>
+<td>公式解答の
+V-KANDENKO-GR-006（mixed）と持分・取引の識別不能が指定節に無かった（教材に無い知識が必要）</td>
+<td>learning/07_questions/G-X.json：G-X-Q039 の textbook_sections に
+G23:11.4 を追加</td>
+</tr>
+<tr class="even">
+<td>G-X</td>
+<td>確認</td>
+<td>同上</td>
+<td>learning/08_answers/G-X.json：G-X-Q039 の textbook_sections に
+G23:11.4 を追加（問題と一致させる）</td>
+</tr>
+<tr class="odd">
+<td>G-X</td>
+<td>確認</td>
+<td>公式解答の H-TOBU_REAL_ESTATE-GR-001 と「両立する会社別分岐」が
+G14:15.1 に無かった</td>
+<td>learning/07_questions/G-X.json：G-X-Q014 の textbook_sections に
+G14:9.3 を追加</td>
+</tr>
+<tr class="even">
+<td>G-X</td>
+<td>確認</td>
+<td>同上</td>
+<td>learning/08_answers/G-X.json：G-X-Q014 の textbook_sections に
+G14:9.3 を追加（問題と一致させる）</td>
+</tr>
+<tr class="odd">
+<td>G-X</td>
+<td>確認</td>
+<td>公式解答の H-TRS-G-07（負債削減・還元へ）と
+H-XG-01（専門工事層は−1pt以内）の要旨が指定節に無かった</td>
+<td>learning/07_questions/G-X.json：G-X-Q043 の textbook_sections に
+G07:9.6・G25:12.4、unit_ids に G07-0126 を追加</td>
+</tr>
+<tr class="even">
+<td>G-X</td>
+<td>確認</td>
+<td>G21:15.3（G21-0129）は還元先を高砂・三機・関電工とし、新菱は発見元（企業の混同）</td>
+<td>learning/08_answers/G-X.json：G-X-Q043 の textbook_sections に
+G07:9.6・G25:12.4
+を追加し、解答の「高砂・三機・関電工・新菱へ還元された」を「高砂・三機・関電工へ還元…</td>
+</tr>
+<tr class="odd">
+<td>E-X</td>
+<td>確認</td>
+<td>公式解答の「間接→直接」は 4.3 の役割×会社表にあり、指定節
+4.5（双日＝間接）とは層（本体/グループ）が違って見える</td>
+<td>learning/07_questions/E-X.json：E-X-Q006 の textbook_sections に
+E25:4.3、unit_ids に E25-0106 を追加</td>
+</tr>
+<tr class="even">
+<td>E-X</td>
+<td>確認</td>
+<td>同上</td>
+<td>learning/08_answers/E-X.json：E-X-Q006 の textbook_sections に
+E25:4.3 を追加（問題と一致させる）</td>
+</tr>
+<tr class="odd">
+<td>E-X</td>
+<td>確認</td>
+<td>5%の反証条件は指定節に無い（教材に無い知識が必要）。指定節
+E09:15.2・15.3 の記述に合わせた</td>
+<td>learning/08_answers/E-X.json：E-X-Q039
+の解答「大型火力を連結しているため…反証条件（5%以上）が成立した」を「大型燃焼資産（発電資産）を連結しており、Scope1+2
+が発電資産に支配されるため…反例…</td>
+</tr>
+<tr class="even">
+<td>E-X</td>
+<td>確認</td>
+<td>指定節に無い企業の記述（教材に無い知識が必要）</td>
+<td>learning/08_answers/E-X.json：E-X-Q042
+の解答から「（九電工・きんでん・トーエネック・ユアテックも同様）」を削除</td>
+</tr>
+</tbody>
+</table>
+<h2 id="論理監査の候補機械抽出と判定">6.1
+論理監査の候補（機械抽出）と判定</h2>
+<p>audit_candidates.py
+が、仮説を法則扱いしている疑い（R1）、原本より強い説明の疑い（R2）、棄却・旧版仮説の扱い（R3）、仮説の状態語の食い違い（R4）、根拠未引用の数値（R5）、層の混同（R6）、仮定値の明示（R7）を全章から機械抽出した。R3・R7
+は機械判定、R5
+は数値が同じ章の原本単位に現れるかを機械で確かめ、現れない数値だけを確認に回した。R1・R2・R4・R6
+は確認担当が引用単位の原文と照合して判定した。</p>
+<ul>
+<li>機械抽出（最新）：{“R1”: 43, “R2”: 144, “R4”: 26, “R5”: 159, “R6”:
+12, “R7”: 0}</li>
+<li>確認に回した件数（review_queue）：224</li>
+</ul>
+<h2 id="全-473-仮説の扱い">7. 全 473 仮説の扱い</h2>
+<p>仮説ごとの台帳上の現状（登録済み・候補・旧版・棄却・検証不能と判定）と、教材の節・問題への反映は
+11_coverage/hypotheses_reflection.csv
+にある。教材ではどの仮説も法則として教えず、ID・版・現状・判定とともに示す。</p>
+<table>
+<thead>
+<tr class="header">
+<th>台帳上の現状</th>
+<th>教材に反映</th>
+<th>件数</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>候補・現行</td>
+<td>yes</td>
+<td>35</td>
+</tr>
+<tr class="even">
+<td>旧版</td>
+<td>yes</td>
+<td>200</td>
+</tr>
+<tr class="odd">
+<td>旧版</td>
+<td>報告書で言及なし</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>棄却</td>
+<td>yes</td>
+<td>13</td>
+</tr>
+<tr class="odd">
+<td>検証不能</td>
+<td>yes</td>
+<td>7</td>
+</tr>
+<tr class="even">
+<td>登録済み・現行</td>
+<td>yes</td>
+<td>217</td>
+</tr>
+</tbody>
+</table>
+<h2 id="c-判定消去せず保存した知識">8. C
+判定（消去せず保存した知識）</h2>
+<p>C 505 単位。種類別：出典・監査 287、考察 93、事実 36、検証 34、仮説
+19、限界・条件 14、構造モデル 11、方法 6、反例 3、転用 1、結論 1。理由は
+correspondence.csv の importance_reason 列にある。</p>
+<h2 id="公開してよいかの機械的な点検">9.
+公開してよいかの機械的な点検</h2>
+<p>問題なし（秘密らしい文字列なし）。</p>
+<p>原本の不変：<code>python3 -B learning/code/manifest.py --check</code>
+で、報告書・台帳 1,025
+ファイルが固定時点と同一であることを確かめる。</p>
+</body>
+</html>
