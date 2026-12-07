@@ -1,0 +1,1635 @@
+[
+ {
+  "id": "E08-Q001",
+  "answer": "①提出会社（単体）と②豊田通商グループ連結。FY2025の連結は、当社と連結子会社815社・持分法適用会社227社で構成される。",
+  "reasoning": "4.1 節が分析単位を①提出会社（単体）、②グループ連結に分け、FY2025の連結の構成を示す（原本 E08-0002）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "E08-0002（reports/equipment/08_TOYOTA_TSUSHO.md L7-7）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-006",
+   "C-TOYOTA_TSUSHO-E-004",
+   "C-TOYOTA_TSUSHO-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結子会社数だけを答えて持分法適用会社（227社）を落とす誤り。単体と連結を同じものとして扱う誤り。",
+  "conditions": "連結は FY2015 以前が日本基準、比較は IFRS で行うので、範囲だけでなく基準も異なる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q002",
+  "answer": "誤。トヨタ自動車は議決権被所有割合21.8%の「その他の関係会社」で、親会社として連結されていない。トヨタグループ向け収益比率は20.0%（FY2025）で、事業等のリスクとして開示される。",
+  "reasoning": "4.1 節と 17.2 節の「よくある誤解」が、トヨタ自動車は議決権被所有割合21.8%の「その他の関係会社」で親会社として連結されていないと述べる（原本 E08-0002）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "17.2"
+  ],
+  "original_location": "E08-0002（reports/equipment/08_TOYOTA_TSUSHO.md L7-7）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-006",
+   "C-TOYOTA_TSUSHO-E-004",
+   "C-TOYOTA_TSUSHO-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "社名と取引の深さ（収益比率20.0%）から親子関係と思い込む誤り。",
+  "conditions": "関係は取引と資本の両面で深いが、別の企業として扱う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q003",
+  "answer": "旧トーメンが1987年に電力供給事業と米国での風力発電を始め、2001年に電力事業の一部を Tomen Power Holdings（現ユーラスエナジーホールディングス）に分割した。豊田通商は2006年4月にトーメンと合併し、2012年1月にユーラス株式を追加取得し、2022年8月にユーラスを完全子会社化した。つまり、エネルギー事業の入口は空調・建築設備ではなく、合併で取り込んだ旧トーメンの電力事業（発電資産）である。",
+  "reasoning": "4.2 節の年表と解説（原本 E08-0007）が、トーメンの電力事業→Tomen Power Holdings→ユーラス→完全子会社化の流れを示し、そこから「エネルギーの系譜は商社の電力事業から入る」と整理する。3.1 節がユーラスの位置づけを示す。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2",
+   "3.1"
+  ],
+  "original_location": "E08-0007（reports/equipment/08_TOYOTA_TSUSHO.md L20-20）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-001",
+   "C-TOYOTA_TSUSHO-E-002",
+   "C-TOYOTA_TSUSHO-E-027",
+   "C-TOYOTA_TSUSHO-E-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "豊田通商がもともと設備会社のように空調・熱供給を事業としていたと考える誤り。ユーラスを当初からの子会社と考える誤り（完全子会社化は2022年8月）。",
+  "conditions": "CFAOの施設設備事業の有無、旧トーメン機械・プラント事業の行方、1990年代以前の設備関連事業の記述は未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q004",
+  "answer": "a 日新通商、b トーメン、c CFAO、d ユーラス（ユーラスエナジーホールディングス）",
+  "reasoning": "4.2 節の年表による（原本 E08-0007）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "E08-0007（reports/equipment/08_TOYOTA_TSUSHO.md L20-20）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-001",
+   "C-TOYOTA_TSUSHO-E-002",
+   "C-TOYOTA_TSUSHO-E-027",
+   "C-TOYOTA_TSUSHO-E-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "2000年の加商との合併とトーメンとの合併（2006年）を取り違える誤り。",
+  "conditions": "CFAOは2016年12月に完全子会社化された。CFAOの施設設備事業の有無は未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q005",
+  "answer": "①1,050億61百万円で主に太陽光発電施設。②「特記すべき事項はありません」。③賃借オフィス（本社年間賃借料1,611百万円、東京本社2,715百万円）と、保有する共同住宅5棟・賃貸倉庫・物流センター・社員寮。④ユーラス各社の太陽光・風力発電設備（ユーラス六ヶ所太陽光の機械装置33,412百万円など）。",
+  "reasoning": "5.1 節（原本 E08-0009, E08-0010）。同節は、同期の事業記述にエネ・ビジョンの江津バイオマス発電所の完工・稼働やラオスDCの実証開始が並ぶことも示す（E08-0011）。売上高・従業員は E08-0008。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "E08-0008（reports/equipment/08_TOYOTA_TSUSHO.md L23-23）；E08-0009（reports/equipment/08_TOYOTA_TSUSHO.md L24-24）；E08-0010（reports/equipment/08_TOYOTA_TSUSHO.md L25-25）；E08-0011（reports/equipment/08_TOYOTA_TSUSHO.md L26-26）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-002",
+   "C-TOYOTA_TSUSHO-ER-001",
+   "C-TOYOTA_TSUSHO-ER-003",
+   "C-TOYOTA_TSUSHO-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-E-01"
+  ],
+  "common_errors": "研究開発欄に設備関係の研究が記載されていたと考える誤り。提出会社の主要設備を発電設備と取り違える誤り（発電設備は国内子会社の主要設備）。",
+  "conditions": "FY2015は日本基準で、FY2020以降のIFRSの値とは定義が異なる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q006",
+  "answer": "イ",
+  "reasoning": "5.3 節の表1で研究開発欄は3時点とも「特記事項なし」（原本 E08-0017）。アは誤り：FY2015は日本基準、FY2020以降は使用権資産を含むIFRSで定義が違う（E08-0013, E08-0026）。ウは誤り：提出会社従業員は2,829→2,692→2,466人と減少（E08-0016）。エは誤り：エネルギー系セグメントは名称と範囲がFY2025で「グリーンインフラ」に変わった（E08-0015）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "E08-0013（reports/equipment/08_TOYOTA_TSUSHO.md L34-34）；E08-0014（reports/equipment/08_TOYOTA_TSUSHO.md L35-35）；E08-0015（reports/equipment/08_TOYOTA_TSUSHO.md L36-36）；E08-0016（reports/equipment/08_TOYOTA_TSUSHO.md L37-37）；E08-0017（reports/equipment/08_TOYOTA_TSUSHO.md L38-38）；E08-0026（reports/equipment/08_TOYOTA_TSUSHO.md L54-54）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "設備投資の数値の増加を、同じ定義の系列の増加と読む誤り。連結従業員（増加）と提出会社従業員（減少）を混同する誤り。",
+  "conditions": "3時点は中間年度（FY2016〜FY2019、FY2021〜FY2024）を読んでいないので、変動の途中経過は分からない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q007",
+  "answer": "約−12.83%（提出会社は減少）。連結従業員は増えているので、グループ全体が拡大する一方で、提出会社（本体）の人員は減っている。",
+  "reasoning": "(2,466−2,829)÷2,829×100 ≒ −12.83%（5.3 節、原本 E08-0016）。連結は58,082→74,927人で増加（E08-0014）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "E08-0016（reports/equipment/08_TOYOTA_TSUSHO.md L37-37）；E08-0014（reports/equipment/08_TOYOTA_TSUSHO.md L35-35）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "分母をFY2025の値にする誤り。単体と連結の人数を同じ範囲として比べる誤り。",
+  "conditions": "これは3時点の両端の比較で、中間年度の推移は分からない。",
+  "check": {
+   "expr": "(2466-2829)/2829*100",
+   "expected": "-12.83",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q008",
+  "answer": "①豊田通商・IIJ・三菱UFJモルガン・スタンレー証券（NEDO委託のJCM実証）。②IIJのモジュール型DC（20フィートコンテナにIT機器と間接外気冷却の空調設備を一体搭載）。③一般的DC比約40%の省エネ性（見込み）。④2017年7月にラオス第1号のJCMプロジェクトとして登録された。",
+  "reasoning": "5.2 節（原本 E08-0012）。用語は 3.2 節。NEDOのアジア事業一覧も実施者・期間・相手機関（ラオス科学技術省）を独立に記載する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "3.2"
+  ],
+  "original_location": "E08-0012（reports/equipment/08_TOYOTA_TSUSHO.md L29-29）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-005",
+   "C-TOYOTA_TSUSHO-ER-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "約40%を実測値と取り違える誤り。技術提供者（IIJ）を豊田通商自身と取り違える誤り。",
+  "conditions": "この単位の証拠の強さは「弱」で、約40%は見込み値、PUE実測値は未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q009",
+  "answer": "誤。約40%は見込み値であり、PUE値は取得資料に現れず実測値は未確認である。また性能は豊田通商自身の技術ではなく、IIJの技術として記述されている。",
+  "reasoning": "5.2 節（原本 E08-0012）は、性能がIIJの技術として記述され、PUE値は取得資料に現れないとする。14.3 節（E08-0196）は、ラオスDCの性能値は見込み値でPUE実測値は未確認とする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "14.3"
+  ],
+  "original_location": "E08-0012（reports/equipment/08_TOYOTA_TSUSHO.md L29-29）；E08-0196（reports/equipment/08_TOYOTA_TSUSHO.md L403-403）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-005",
+   "C-TOYOTA_TSUSHO-ER-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「省エネ性能が公表の主題になった」ことを「実測で実証された」と読み替える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q010",
+  "answer": "約67.58%（原本の研究者算定では約68%）。",
+  "reasoning": "両端間の減少額は 20,554−7,223＝13,331百万円、最終年度の減少額は 16,232−7,223＝9,009百万円。9,009÷13,331×100 ≒ 67.58%（5.4 節、原本 E08-0019）。6.1 節は、この分解によって「10年をかけた漸進的な移行」ではないと読めることを示す。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "6.1"
+  ],
+  "original_location": "E08-0019（reports/equipment/08_TOYOTA_TSUSHO.md L43-43）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に2016年3月末の帳簿価額（20,554）を使ってしまう誤り（それは両端の減少率約65%の計算）。",
+  "conditions": "単体（日本基準）の帳簿価額の値であり、連結（IFRS）の投資不動産とは範囲が異なる。",
+  "check": {
+   "expr": "(16232-7223)/(20554-7223)*100",
+   "expected": "67.58",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q011",
+  "answer": "約62.41%減（原本は約62%）。土地では最終年度の割合は約39%で、建物の約68%より小さい。",
+  "reasoning": "(21,106−7,933)÷21,106×100 ≒ 62.41%。最終年度の割合は (13,105−7,933)÷13,173 ≒ 39%（5.4 節、原本 E08-0019 の研究者算定）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "E08-0019（reports/equipment/08_TOYOTA_TSUSHO.md L43-43）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "建物と土地の数値を取り違える誤り。最終年度の割合の分母を取り違える誤り。",
+  "conditions": "研究者算定値であり、売却物件の名称は未確認である。",
+  "check": {
+   "expr": "(21106-7933)/21106*100",
+   "expected": "62.41",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q012",
+  "answer": "研究者算定では両端間の減少額のうち建物の約68%（土地の約39%）が最終年度に生じており、減少の大きな部分は、FY2025にライフスタイル本部が営業用固定資産として保有する賃貸マンション計9棟を、事業戦略の変更による資産圧縮を目的として売却した単年の出来事による。したがって漸進的な移行ではない。なお、FY2015の「共同住宅5棟」がこの9棟に含まれるかは物件名の記載がなく未確認であり、主要設備欄から消えたこと自体は売却の証明にならない。",
+  "reasoning": "6.1 節の変化①（原本 E08-0023）と、5.4 節の帳簿価額・研究者算定（E08-0019）、売却の記載（E08-0020）による。17.2 節がこの誤解を挙げる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1",
+   "5.4",
+   "17.2"
+  ],
+  "original_location": "E08-0019（reports/equipment/08_TOYOTA_TSUSHO.md L43-43）；E08-0020（reports/equipment/08_TOYOTA_TSUSHO.md L44-44）；E08-0023（reports/equipment/08_TOYOTA_TSUSHO.md L49-49）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-EF-001",
+   "C-TOYOTA_TSUSHO-E-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "両端の値だけを見て、毎年一定に減ったと読む誤り。主要設備欄から消えたことを売却の証拠とする誤り。",
+  "conditions": "単体貸借対照表は両端（FY2015末・FY2024末・FY2025末）だけを読んでいる（14.3 節）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q013",
+  "answer": "誤。連結の投資不動産は連結範囲（IFRS）の値で、提出会社（単体）の建物・土地とは範囲が異なり、比べてはいけない。",
+  "reasoning": "5.4 節と 4.1 節の注意（原本 E08-0021）。この単体と連結の混同は独立監査の minor 指摘の一つだった（E08-0198）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "4.1"
+  ],
+  "original_location": "E08-0021（reports/equipment/08_TOYOTA_TSUSHO.md L45-45）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-037"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "数値が同時期に減っていることから、同じ対象の値だと考える誤り。",
+  "conditions": "FY2015の連結の賃貸等不動産（日本基準）とFY2025の投資不動産（IFRS）も、定義・範囲が異なるため直接比較しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q014",
+  "answer": "①設備投資の重心が発電（太陽光→風力）にあること、②研究開発欄が特記事項なしであること、③省エネ・発電設備の施工がエネ・ビジョン等の子会社に置かれること。限定：中間年度の有報は読んでいないため、3時点の一致を「約10年間一貫」とまでは言えない。",
+  "reasoning": "6.1 節（原本 E08-0022）。この限定は独立監査の「3時点観測の一般化」の指摘を受けて明記された（E08-0198）。17.2 節もこの誤解を挙げる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1",
+   "17.2"
+  ],
+  "original_location": "E08-0022（reports/equipment/08_TOYOTA_TSUSHO.md L48-48）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-E-01"
+  ],
+  "common_errors": "「約10年間一貫して」と一般化してしまう誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q015",
+  "answer": "①提出会社の保有不動産の縮小：単体の建物・土地が大きく減り、FY2025の主要設備欄には賃借オフィス3件だけが記載される。減少の大きな部分はFY2025の賃貸マンション9棟の売却という単年の資産圧縮による。②DCの価値源泉の移動：ラオスDCの「省エネ技術の実証」から、宗谷DCの「電力直結」へ移った。③気候ガバナンスの社内制度化：CN推進部（2022年4月設置）、部長評価への反映（2025年度から）、社内炭素価格・投資助成・報酬連動。これらは2020年代の制度で、FY2015の時点には観測されない。",
+  "reasoning": "6.1 節の変化①②③（原本 E08-0023, E08-0024, E08-0025）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1"
+  ],
+  "original_location": "E08-0023（reports/equipment/08_TOYOTA_TSUSHO.md L49-49）；E08-0024（reports/equipment/08_TOYOTA_TSUSHO.md L50-50）；E08-0025（reports/equipment/08_TOYOTA_TSUSHO.md L51-51）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-013",
+   "C-TOYOTA_TSUSHO-EF-001",
+   "C-TOYOTA_TSUSHO-E-015",
+   "C-TOYOTA_TSUSHO-E-016",
+   "C-TOYOTA_TSUSHO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "③の制度化を約10年前から存在したものと考える誤り。①を漸進的な減少と読む誤り。",
+  "conditions": "3時点の比較であり、中間年度の変化は捉えていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q016",
+  "answer": "①会計基準の非連続：FY2015は日本基準、FY2020以降はIFRSで、売上高と収益、設備投資の定義（使用権資産を含むか）が異なる。②中間年度の欠落：FY2016〜FY2019、FY2021〜FY2024の有報は読んでいないので、中間年度の変動を捉えない。③セグメントの範囲の変化：エネルギー系セグメントは名称と範囲がFY2025で「グリーンインフラ」に変わった。",
+  "reasoning": "2.4 節・5.3 節の注意と 14.3 節の限界表（原本 E08-0026, E08-0013, E08-0015）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "2.4",
+   "14.3"
+  ],
+  "original_location": "E08-0026（reports/equipment/08_TOYOTA_TSUSHO.md L54-54）；E08-0013（reports/equipment/08_TOYOTA_TSUSHO.md L34-34）；E08-0015（reports/equipment/08_TOYOTA_TSUSHO.md L36-36）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "数値が並んでいるだけで、同じものさしの系列と考える誤り。",
+  "conditions": "このため3時点の数値は「同じものさしで測った系列」ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q017",
+  "answer": "Scope1 499千t、Scope2 ロケーション基準385千t・マーケット基準250千t、Scope3 113,024千t（うちカテゴリ1 70,832千t、カテゴリ11 35,038千t）。",
+  "reasoning": "5.6 節の表（原本 E08-0029）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6"
+  ],
+  "original_location": "E08-0029（reports/equipment/08_TOYOTA_TSUSHO.md L61-61）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-019",
+   "C-TOYOTA_TSUSHO-E-020",
+   "C-TOYOTA_TSUSHO-ER-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "統合報告書の丸め値（Scope1、2 約78万t、Scope3 約1.1億t）と確定値を混同する誤り。",
+  "conditions": "統合報告書の丸め値は算定基準の記載がなく、有報の確定値と一致しない（6.2 節）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q018",
+  "answer": "①884千t、②135千t、③約15.27%（原本は15.3%）。",
+  "reasoning": "16.3 節の式：Scope1+2（ロケーション）＝499＋385＝884千t、属性差＝385−250＝135千t、135÷884×100 ≒ 15.27%（5.9 節・13.4 節、原本 E08-0047, E08-0029）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.3",
+   "5.9",
+   "13.4"
+  ],
+  "original_location": "E08-0047（reports/equipment/08_TOYOTA_TSUSHO.md L100-100）；E08-0029（reports/equipment/08_TOYOTA_TSUSHO.md L61-61）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-014",
+   "C-TOYOTA_TSUSHO-E-019",
+   "C-TOYOTA_TSUSHO-E-020",
+   "C-TOYOTA_TSUSHO-ER-009"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-02"
+  ],
+  "common_errors": "分母にマーケット基準のScope1+2（749千t）を使う誤り。Scope1も差に含めてしまう誤り（Scope1は両基準で同じ）。",
+  "conditions": "両基準の Scope2 が同じ年度・同じ境界で算定されていることが成立条件である。これは研究者算定値。",
+  "check": {
+   "expr": "(385-250)/(499+385)*100",
+   "expected": "15.27",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q019",
+  "answer": "約0.65倍。H-TOYOTA_TSUSHO-ER-02 の W6V 独立検証 V-VAL-E-007 で、この比0.65は作成者の起点と同じ値であり、予測窓（FY2028まで）が未到来のため判定は未決とされた。",
+  "reasoning": "250÷385 ≒ 0.649（5.9 節、原本 E08-0047）。9.3 節・11.2 節（E08-0138）が、V-VAL-E-007 は FY2025 の比0.65が起点と同じで未決、判定期日2029-09-30とする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.9",
+   "9.3",
+   "11.2"
+  ],
+  "original_location": "E08-0047（reports/equipment/08_TOYOTA_TSUSHO.md L100-100）；E08-0138（reports/equipment/08_TOYOTA_TSUSHO.md L275-275）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-014"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-02"
+  ],
+  "common_errors": "比が0.65であることを、予測（0.5未満）がすでに満たされた、または外れたと判定する誤り。",
+  "conditions": "研究者算定値。予測は FY2028 までの値で判定される。",
+  "check": {
+   "expr": "250/385",
+   "expected": "0.65",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q020",
+  "answer": "マーケット基準で約−6.375%（原本：約−6.4%）、ロケーション基準で約+10.5%。基準によって増減の符号さえ定まらないので、Scope1+2の2019年比の変化量（横ばいか増減か）は、基準が開示されるまで確定できない。",
+  "reasoning": "(749−800)÷800×100 ＝ −6.375%、(884−800)÷800×100 ＝ +10.5%（6.2 節・16.3 節、原本 E08-0033）。分母の2019基準値も丸め値で基準不明なので、変化率はすべて基準の混在を含む（E08-0034）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "16.3"
+  ],
+  "original_location": "E08-0033（reports/equipment/08_TOYOTA_TSUSHO.md L67-67）；E08-0034（reports/equipment/08_TOYOTA_TSUSHO.md L70-70）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-009",
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-E-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "どちらか一方の基準の値だけを見て「減った」「増えた」と結論する誤り。",
+  "conditions": "2019基準値は統合報告書の丸め値（約80万t）を800千tとして計算した研究者算定。",
+  "check": {
+   "expr": "(749-800)/800*100",
+   "expected": "-6.375",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q021",
+  "answer": "基準を問わず成り立つ主張：「自社排出の半減はこれから、サプライチェーン排出は目標に近づいている」という非対称。Scope1+2はどちらの基準でも2030年予想約40万tまで約47〜55%の削減が残る一方、Scope3は丸め値で約−27%、確定値でも2019基準値比約−24.7%で2030年予想を約4.7%上回る程度まで近づいているから。確定できない主張：Scope1+2の2019年比の変化量（横ばいか増減か）。確定値を当てるとマーケット基準で約−6.4%、ロケーション基準で約+10.5%と符号が定まらず、2019基準値も丸め値で基準不明だから。",
+  "reasoning": "6.2 節（原本 E08-0033）と限界（E08-0034）、17.1 節の要点。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "17.1"
+  ],
+  "original_location": "E08-0033（reports/equipment/08_TOYOTA_TSUSHO.md L67-67）；E08-0034（reports/equipment/08_TOYOTA_TSUSHO.md L70-70）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-009",
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-E-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "丸め値どうしの比較（約−2.5%）から「ほぼ横ばい」を確定した事実とみなす誤り。",
+  "conditions": "統合報告書の約78万tと有報確定値の差の理由（基準・境界・時点）は未確認。FY2020〜FY2024の年度別GHG系列は取得していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q022",
+  "answer": "誤。それは算定基準の記載のない丸め値どうしの比較である。有報の確定値に置き換えると、基準により約−6.4%（マーケット）〜約+10.5%（ロケーション）で符号さえ定まらず、変化量は基準が開示されるまで確定できない。",
+  "reasoning": "6.2 節（原本 E08-0033, E08-0034）と 17.2 節の誤解の項。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "17.2"
+  ],
+  "original_location": "E08-0033（reports/equipment/08_TOYOTA_TSUSHO.md L67-67）；E08-0034（reports/equipment/08_TOYOTA_TSUSHO.md L70-70）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-009",
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-E-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "丸め値を確定値と同じ扱いにする誤り（独立監査で「GHGの丸め値の無条件使用」が指摘された）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q023",
+  "answer": "約54.75%（原本は約55%。マーケット基準749千tからなら約47%）。",
+  "reasoning": "(884−400)÷884×100 ≒ 54.75%（6.2 節、原本 E08-0033）。7.3 節（E08-0100）は、どちらの基準でも約47〜55%の削減が残るとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "7.3"
+  ],
+  "original_location": "E08-0033（reports/equipment/08_TOYOTA_TSUSHO.md L67-67）；E08-0100（reports/equipment/08_TOYOTA_TSUSHO.md L211-211）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-009",
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-E-019",
+   "C-TOYOTA_TSUSHO-ER-008",
+   "C-TOYOTA_TSUSHO-ER-014"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-02"
+  ],
+  "common_errors": "削減後の値の割合（400÷884≒45%）を削減率と答える誤り。",
+  "conditions": "2030年予想約40万tは統合報告書の丸め値で、基準は記載されていない。",
+  "check": {
+   "expr": "(884-400)/884*100",
+   "expected": "54.75",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q024",
+  "answer": "約4.65%上回る（原本は約4.7%）。",
+  "reasoning": "(113,024−108,000)÷108,000×100 ≒ 4.65%（6.2 節、原本 E08-0033）。6.4 節（E08-0116）は、Scope3は目標に近づいたが要因は未開示とする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "6.4"
+  ],
+  "original_location": "E08-0033（reports/equipment/08_TOYOTA_TSUSHO.md L67-67）；E08-0116（reports/equipment/08_TOYOTA_TSUSHO.md L237-237）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-009",
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-E-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母を113,024千tにしてしまう誤り（約4.4%になる）。",
+  "conditions": "2030年予想は丸め値で、確定値と基準の混在を含む研究者算定。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q025",
+  "answer": "①SBTi認定（2025年7月）の2030年 Scope1+2 −50%・Scope3 −27.5%（2019年比）。②2050年ネットゼロ。③2026年5月にRE100へ加盟し、2040年に使用電力の100%再エネ化。④グループ工場への太陽光、蓄電池・EMS、再エネメニュー、非化石証書。",
+  "reasoning": "5.6 節（原本 E08-0030, E08-0046）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6"
+  ],
+  "original_location": "E08-0030（reports/equipment/08_TOYOTA_TSUSHO.md L62-62）；E08-0046（reports/equipment/08_TOYOTA_TSUSHO.md L99-99）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-007",
+   "C-TOYOTA_TSUSHO-ER-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Scope1+2とScope3の削減率を取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q026",
+  "answer": "①2026年4月着工（7月立柱式）、2027年度中の稼働開始を目指す。②樺岡ウインドファームと直結し、受電容量3MW・再エネ100%を掲げる。③冷却方式・PUE・排熱利用は記載されない。④豊田通商は営業とコンテナ型DC・IT設備の運営を担い、ユーラスは土地・建屋・電力設備の運営を担い、空調設備工事も受け持つ。",
+  "reasoning": "5.7 節（原本 E08-0032, E08-0080）、5.12 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "5.12"
+  ],
+  "original_location": "E08-0032（reports/equipment/08_TOYOTA_TSUSHO.md L64-64）；E08-0080（reports/equipment/08_TOYOTA_TSUSHO.md L159-159）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-023",
+   "C-TRG-E-020",
+   "C-TOYOTA_TSUSHO-E-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "空調設備工事を豊田通商本体の担当と考える誤り。",
+  "conditions": "投資額・顧客は記載されていない（E08-0086）。役割は公表資料の記載で判定し、契約は確認していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q027",
+  "answer": "ウ",
+  "reasoning": "5.8 節（原本 E08-0036）によれば、空調が具体的に現れるのは2件で、①宗谷DCの工程表の「空調設備工事」（ユーラス側の担当）と、②ラオスDCでIIJの間接外気冷却一体型コンテナとして記述されたもの。アは誤り：本体の空調・ZEB・ESCO事例は公開検索でも出なかった（E08-0035）。イは誤り：有報の事業区分等に空調・地域冷暖房を事業として掲げる記載はない（E08-0035）。エは誤り：空調を担うのは豊田通商本体ではなくユーラス・IIJである。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.8"
+  ],
+  "original_location": "E08-0035（reports/equipment/08_TOYOTA_TSUSHO.md L75-75）；E08-0036（reports/equipment/08_TOYOTA_TSUSHO.md L76-76）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-007",
+   "C-TOYOTA_TSUSHO-E-040",
+   "C-TRG-E-020",
+   "C-TOYOTA_TSUSHO-ER-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本体が空調事業を持つと推測で補う誤り。",
+  "conditions": "不在の記述は抽出テキストとキーワード検索に依存する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q028",
+  "answer": "記載がないことの確認（不在の観察）は、存在しないことの証明ではないからである。原本の不在の記述は抽出テキストとキーワード検索に依存しており、子会社単位の施設管理・テナント設備は有報に現れない。統合報告書全編は多段組の抽出が崩れて頁未確定の箇所もあった。したがって空調・空気清浄度については「記載がないことの確認」にとどまる。",
+  "reasoning": "1.2 節の読み方の注意と 10.3 節（原本 E08-0006）、5.8 節（E08-0042）、14.3 節の限界（E08-0191）、17.2 節の誤解の項。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.2",
+   "10.3",
+   "5.8",
+   "17.2"
+  ],
+  "original_location": "E08-0006（reports/equipment/08_TOYOTA_TSUSHO.md L15-15）；E08-0042（reports/equipment/08_TOYOTA_TSUSHO.md L91-91）；E08-0191（reports/equipment/08_TOYOTA_TSUSHO.md L398-398）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-007",
+   "C-TOYOTA_TSUSHO-E-040"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "検索で見つからないことを、事業がないことの証拠とする誤り。",
+  "conditions": "空調が他事業の構成要素として技術法人の名義で現れる例（宗谷DC、ラオスDC）はある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q029",
+  "answer": "①コージェネ・省エネ設備の提案・設計・施工・保守。②豊田通商56.5%、ヤンマー26.1%、豊通マシナリー8.7%、東邦瓦斯8.7%。③FY2015に江津バイオマス発電所、2017年11月に100%子会社が松山バイオマス発電所（12.5MW、年間予定約87,000MWh）を竣工。",
+  "reasoning": "5.9 節と 3.1 節（原本 E08-0044, E08-0045）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.9",
+   "3.1"
+  ],
+  "original_location": "E08-0044（reports/equipment/08_TOYOTA_TSUSHO.md L97-97）；E08-0045（reports/equipment/08_TOYOTA_TSUSHO.md L98-98）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-032",
+   "C-TOYOTA_TSUSHO-ER-004",
+   "C-TOYOTA_TSUSHO-E-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "松山バイオマスをエネ・ビジョン本体の竣工とする誤り（100%子会社が竣工）。",
+  "conditions": "バイオマス発電の排熱利用の記載はない。エネ・ビジョンの現況（資本構成・規模）は未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q030",
+  "answer": "再エネを「つくる」機能と、蓄電所・エネルギーマネジメントで「集め、整え、届ける」機能を一体で強化する。ユーラスは2025年4月にテラスエナジーと統合し、国内の風力・太陽光発電容量で首位になったと記載される。",
+  "reasoning": "5.9 節・3.1 節（原本 E08-0043）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.9",
+   "3.1"
+  ],
+  "original_location": "E08-0043（reports/equipment/08_TOYOTA_TSUSHO.md L96-96）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-026"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "エネルギーマネジメントを建物内の空調制御と混同する誤り（制御は系統側で行われる、7.6 節）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q031",
+  "answer": "①11,561,935百万円。②224,934百万円で主に風力発電関連施設。③合同会社道北風力の機械装置81,840百万円などの発電・送電設備。④2021〜2030年に2兆円規模の計画で、2026年3月期累計9,170億円、うち再エネ・エネマネWG 6,120億円。",
+  "reasoning": "5.5 節（原本 E08-0027, E08-0028, E08-0031）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "E08-0027（reports/equipment/08_TOYOTA_TSUSHO.md L59-59）；E08-0028（reports/equipment/08_TOYOTA_TSUSHO.md L60-60）；E08-0031（reports/equipment/08_TOYOTA_TSUSHO.md L63-63）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-012",
+   "C-TOYOTA_TSUSHO-E-014",
+   "C-TOYOTA_TSUSHO-ER-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "設備投資額を FY2015 の日本基準の値と同じ定義で比べる誤り。",
+  "conditions": "FY2025の設備投資は使用権資産を含むIFRSの値。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q032",
+  "answer": "Q は、Scope2のマーケット基準とロケーション基準の差として表される、契約・証書（再エネメニュー・非化石証書など）による電力の属性である（単位は t-CO2 換算）。電力の使用量が同じでも、契約や証書の購入でマーケット基準の値が変わるため、物理的なエネルギーの流れではなく契約上の属性である。",
+  "reasoning": "3.2 節・13.2 節の表5（原本 E08-0156）、13.7 節（E08-0165）。2.2 節がマーケット基準とロケーション基準の一般的な違いを示す。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.2",
+   "13.2",
+   "13.7"
+  ],
+  "original_location": "E08-0156（reports/equipment/08_TOYOTA_TSUSHO.md L310-310）；E08-0165（reports/equipment/08_TOYOTA_TSUSHO.md L331-331）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-014"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-02"
+  ],
+  "common_errors": "Q の減少を物理的な省エネと同じものと考える誤り。",
+  "conditions": "Scope2マーケット基準の値の変化は、物理的な省エネを意味しないことがある（16.4 節）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q033",
+  "answer": "約127.85倍（原本は約128倍）。カテゴリ1の割合は約62.7%。",
+  "reasoning": "113,024÷884 ≒ 127.85、70,832÷113,024×100 ≒ 62.67%（5.10 節、原本 E08-0055 の研究者算定。カテゴリ11は31.0%で、合計93.7%）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.10"
+  ],
+  "original_location": "E08-0055（reports/equipment/08_TOYOTA_TSUSHO.md L117-117）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-021",
+   "C-TOYOTA_TSUSHO-ER-014",
+   "C-TOYOTA_TSUSHO-E-020"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-E-02"
+  ],
+  "common_errors": "分母にマーケット基準の749千tを使う誤り（約151倍になる）。",
+  "conditions": "この比の大きさは旧仮説 H-TOYOTA_TSUSHO-E-02 の根拠だったが、反例 K-TRG-E-008 で機構の証拠にならないとされた（12.2 節）。",
+  "check": {
+   "expr": "113024/884",
+   "expected": "127.85",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q034",
+  "answer": "①30,000円/t-CO2で、排出量の増減を営業本部の業績に反映し、取締役・本部CEOの報酬へつなげる。②削減投資の減価償却費・金利を全社で支援する。③投融資委員会等に上がる一定要件以上の案件でCN事前評価が必須で、投資によるScope1・2の増加とその削減方法、Scope3削減効果、社会の削減貢献を確認する。",
+  "reasoning": "5.10 節（原本 E08-0056, E08-0057）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.10"
+  ],
+  "original_location": "E08-0056（reports/equipment/08_TOYOTA_TSUSHO.md L118-118）；E08-0057（reports/equipment/08_TOYOTA_TSUSHO.md L119-119）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-017",
+   "C-TOYOTA_TSUSHO-ER-010",
+   "C-TOYOTA_TSUSHO-E-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "炭素価格を外部への支払い（税）と誤解する誤り。",
+  "conditions": "事前評価の閾値とLCA手法の使用の有無は未確認、炭素価格の課金範囲・反映額は非開示（14.1 節）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q035",
+  "answer": "約265.2億円（原本は約265億円。マーケット基準では約225億円）。課金範囲（Scope1+2のみか、どの基準か、連結のどこまでか）と業績への実際の反映額が開示されていないので、この額は単価の桁を示す研究者算定の仮想値にとどまるからである。",
+  "reasoning": "884,000t × 30,000円 ＝ 265.2億円（7.7 節・13.4 節、原本 E08-0059）。16.3 節・17.2 節も、名目額は機械的な積で実際の課金額ではないとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.7",
+   "13.4",
+   "16.3"
+  ],
+  "original_location": "E08-0059（reports/equipment/08_TOYOTA_TSUSHO.md L123-123）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-014",
+   "C-TOYOTA_TSUSHO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "千tの単位を t に直し忘れる誤り。名目額を実額と読む誤り。",
+  "conditions": "設備投資額との比較（約1割）も、規模の目安以上の意味を持たない。",
+  "check": {
+   "expr": "884000*30000/100000000",
+   "expected": "265.2",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q036",
+  "answer": "①LCC相当の社内計算（脱炭素設備投資助成と炭素価格で、削減投資の資本コストを社内で付け替える）、②埋込炭素の上流側の境界（鋼材・資材の取扱いがScope3カテゴリ1に計上される）、③案件単位の評価（投融資のCN事前評価）。運用段階に効くのは①だけで、②は資材供給側の商品構成として現れる。いずれも「建物の性能」ではなく、「会計境界の中の炭素の帰属」として働く。",
+  "reasoning": "7.7 節（原本 E08-0060, E08-0061, E08-0062）。結論4は、これを「帰属と資本コストの装置」と要約する（E08-0182）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.7",
+   "3.2"
+  ],
+  "original_location": "E08-0060（reports/equipment/08_TOYOTA_TSUSHO.md L124-124）；E08-0061（reports/equipment/08_TOYOTA_TSUSHO.md L125-128）；E08-0062（reports/equipment/08_TOYOTA_TSUSHO.md L129-129）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "豊田通商が建物のWLCを算定していると考える誤り。",
+  "conditions": "事前評価の閾値とLCA手法の使用の有無は未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q037",
+  "answer": "開示：発電容量・受電容量、年間発電量、冷却方式・省エネ率（ラオスDC、3社連名でIIJ技術に帰属）、Scope1・2・3。不在：PUE、排熱利用、建物エネルギー原単位（賃借料のみ開示）。規則性：性能指標は「電力量」側（MW、MWh、Scope区分）では開示されるが、「熱・空気」側（冷却方式、PUE、排熱利用、建物エネルギー原単位）ではほとんど開示されない。唯一の熱・空気側の開示（ラオスDC）も連名で技術保有者IIJの技術に帰属させた記述である。",
+  "reasoning": "5.11 節の表2（原本 E08-0066〜E08-0072）と 6.3 節の考察（E08-0079）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.11",
+   "6.3"
+  ],
+  "original_location": "E08-0066（reports/equipment/08_TOYOTA_TSUSHO.md L139-139）；E08-0067（reports/equipment/08_TOYOTA_TSUSHO.md L140-140）；E08-0068（reports/equipment/08_TOYOTA_TSUSHO.md L141-141）；E08-0069（reports/equipment/08_TOYOTA_TSUSHO.md L142-142）；E08-0070（reports/equipment/08_TOYOTA_TSUSHO.md L143-143）；E08-0071（reports/equipment/08_TOYOTA_TSUSHO.md L144-144）；E08-0072（reports/equipment/08_TOYOTA_TSUSHO.md L145-145）；E08-0079（reports/equipment/08_TOYOTA_TSUSHO.md L154-154）",
+  "evidence_ids": [
+   "C-TRG-E-020",
+   "C-TOYOTA_TSUSHO-E-032",
+   "C-TOYOTA_TSUSHO-ER-005",
+   "C-TOYOTA_TSUSHO-E-025",
+   "C-TOYOTA_TSUSHO-ER-006",
+   "C-TOYOTA_TSUSHO-E-013",
+   "C-TOYOTA_TSUSHO-E-019",
+   "C-TOYOTA_TSUSHO-E-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ラオスDCの冷却方式の開示を、本体単独の性能開示と読む誤り。",
+  "conditions": "「不在」は取得資料に現れないという意味で、不存在の証明ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q038",
+  "answer": "本体が管理する変数（MW・排出量・投資額）と、技術法人が管理する変数（冷却・熱・空気）の境界、つまり法人の境界と一致する。この観察が、DCの公表変数を価値源泉と技術法人で説明する仮説（H-TOYOTA_TSUSHO-ER-01）と、性能 P は技術法人 O の名義に現れ本体には A と B に変換されて現れるという構造モデル（13節）の出発点になった。",
+  "reasoning": "6.3 節（原本 E08-0079, E08-0068）と 13.1 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "13.1"
+  ],
+  "original_location": "E08-0079（reports/equipment/08_TOYOTA_TSUSHO.md L154-154）；E08-0068（reports/equipment/08_TOYOTA_TSUSHO.md L141-141）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-005"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-01"
+  ],
+  "common_errors": "非対称を、熱・空気の性能が存在しない証拠と読む誤り。",
+  "conditions": "これは原本の考察であり、役割は公表資料の記載で判定し、契約は確認していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q039",
+  "answer": "層1：本体（豊田通商）—資本配分・営業・会計境界の管理（責任は会議体・炭素価格・評価指標で配分）。層2：運転・建設法人（ユーラス）—発電・建屋・空調工事。層3：施工法人（エネ・ビジョン）—省エネ・コージェネの設計施工。提携先の技術保有者として IIJ（ラオスDC）が加わる。",
+  "reasoning": "4.3 節の分担表（原本 E08-0093, E08-0083）、7.8 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3",
+   "7.8"
+  ],
+  "original_location": "E08-0093（reports/equipment/08_TOYOTA_TSUSHO.md L191-194）；E08-0083（reports/equipment/08_TOYOTA_TSUSHO.md L162-166）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-005",
+   "C-TOYOTA_TSUSHO-E-028",
+   "C-TOYOTA_TSUSHO-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本体が空調の技術判断を担うと考える誤り。",
+  "conditions": "三層の整理は原本の考察で、運転責任と技術保有は公表資料の役割記載で判定し、契約は確認していない（E08-0171）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q040",
+  "answer": "エ",
+  "reasoning": "6.4 節によれば、留保する点は「グリーン」DCの冷却・PUEが未公表であること（E08-0115）、Scope3は目標に近づいたが要因は未開示であること（E08-0116）、統合報告書と有報でScope1+2の値が食い違うこと（E08-0117）。ア（CN発信と風力中心の設備投資）とウ（炭素価格の報酬への連結）は「一致する点」である（E08-0112, E08-0113）。イは誤り：宗谷DCの冷却・PUEは公表されていない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4"
+  ],
+  "original_location": "E08-0115（reports/equipment/08_TOYOTA_TSUSHO.md L236-236）；E08-0116（reports/equipment/08_TOYOTA_TSUSHO.md L237-237）；E08-0117（reports/equipment/08_TOYOTA_TSUSHO.md L238-238）；E08-0112（reports/equipment/08_TOYOTA_TSUSHO.md L232-232）；E08-0113（reports/equipment/08_TOYOTA_TSUSHO.md L233-233）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-025",
+   "C-TOYOTA_TSUSHO-ER-009",
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-E-012",
+   "C-TOYOTA_TSUSHO-E-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "一致点と留保点を取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q041",
+  "answer": "観測：3時点のいずれでも設備投資の重心は発電にあり、研究開発欄は特記事項なしで、空調・熱供給を事業として掲げた記載はない。限定：3時点の一致であり毎年度の連続ではない。解釈：設備・環境工学の知識が本体の価値に直接変換される経路は乏しい。間接経路：①子会社の発電・施工能力を資本として保有すること（3時点とも観測される）、②排出の会計境界を管理すること（炭素価格・事前評価・CN推進部。2020年代に制度化された比較的新しい経路）。",
+  "reasoning": "7.1 節（原本 E08-0098）。証拠の強さは「弱：推論・推定・解釈」とされる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1"
+  ],
+  "original_location": "E08-0098（reports/equipment/08_TOYOTA_TSUSHO.md L205-205）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-001",
+   "C-TOYOTA_TSUSHO-E-012",
+   "C-TOYOTA_TSUSHO-E-011",
+   "C-TOYOTA_TSUSHO-E-007",
+   "C-TOYOTA_TSUSHO-E-015",
+   "C-TOYOTA_TSUSHO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "②の経路を約10年前から存在したと考える誤り。",
+  "conditions": "原本の考察であり、確立した事実ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q042",
+  "answer": "ウ",
+  "reasoning": "9.1 節の表による。H-TOYOTA_TSUSHO-E-03 は旧版（後継 H-TOYOTA_TSUSHO-ER-01）である（E08-0120）。アは誤り：H-TOYOTA_TSUSHO-E-02 は旧版（後継 H-TRG-E-07）で棄却側として保存（E08-0119）。イは誤り：H-TOYOTA_TSUSHO-ER-01 は登録済み・現行で、W6V 独立検証 V-VAL-E-006 は未決（E08-0128）。エは誤り：H-VAL-E-004 は登録済み・未検証（E08-0139）。オは誤り：H-TRG-E-10 は旧版で、発見元再検証 V-TOYOTA_TSUSHO-ER-004 で反証（E08-0124）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1"
+  ],
+  "original_location": "E08-0119（reports/equipment/08_TOYOTA_TSUSHO.md L246-246）；E08-0120（reports/equipment/08_TOYOTA_TSUSHO.md L247-247）；E08-0124（reports/equipment/08_TOYOTA_TSUSHO.md L251-251）；E08-0128（reports/equipment/08_TOYOTA_TSUSHO.md L255-255）；E08-0139（reports/equipment/08_TOYOTA_TSUSHO.md L276-276）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-E-02",
+   "H-TOYOTA_TSUSHO-E-03",
+   "H-TRG-E-10",
+   "H-TOYOTA_TSUSHO-ER-01",
+   "H-VAL-E-004"
+  ],
+  "common_errors": "「登録済み」を「支持された」と読む誤り。旧版と現行を取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q043",
+  "answer": "E-01：設備価値は電力・製造設備側、建築設備系は子会社に局在。候補・現行で、V-TRG-E-007（宗谷）と V-TOYOTA_TSUSHO-ER-009（FY2015の歴史期間）で支持。E-04：設備系職務は子会社に集約、本体は非技術指標。候補・現行で、V-TRG-E-010 で未決（転用先の伊藤忠では構造が類似したが、豊田通商での独立証拠は不足）。本体側の予測は採用・配属データが未取得のため未検証。",
+  "reasoning": "9.1 節の表と 9.5 節（原本 E08-0118, E08-0121, E08-0142）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1",
+   "9.5"
+  ],
+  "original_location": "E08-0118（reports/equipment/08_TOYOTA_TSUSHO.md L245-245）；E08-0121（reports/equipment/08_TOYOTA_TSUSHO.md L248-248）；E08-0142（reports/equipment/08_TOYOTA_TSUSHO.md L281-281）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-E-01",
+   "H-TOYOTA_TSUSHO-E-04"
+  ],
+  "common_errors": "E-04 を伊藤忠での類似を根拠に支持済みとする誤り。E-01 の「支持」を法則の確立と読む誤り。",
+  "conditions": "「支持」は予測と観測が整合したという判定で、法則の確立を意味しない（9.1 節の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q044",
+  "answer": "H-TRG-E-07：比ではなく目標境界と低炭素品KPIで経路を判定する。V-TOYOTA_TSUSHO-ER-005で未決（2027年度の期限前、Scope3目標のカテゴリ境界は未確認）。H-TRG-E-09：運転責任の所在＝性能指標の開示所在。V-XE-018で支持、本研究の V-TOYOTA_TSUSHO-ER-008 で混合（ラオスで技術保有者名義の性能記述）。H-TRG-E-11：建物設備排出は境界外（Cat11/13/14）に置かれる。V-XE-020で支持（豊田通商のCat13は21千t、Cat14は6千tと小さく、小売網を持たない型）。",
+  "reasoning": "9.1 節の表と 9.5 節（原本 E08-0122, E08-0123, E08-0125）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1",
+   "9.5"
+  ],
+  "original_location": "E08-0122（reports/equipment/08_TOYOTA_TSUSHO.md L249-249）；E08-0123（reports/equipment/08_TOYOTA_TSUSHO.md L250-250）；E08-0125（reports/equipment/08_TOYOTA_TSUSHO.md L252-252）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TRG-E-07",
+   "H-TRG-E-09",
+   "H-TRG-E-11"
+  ],
+  "common_errors": "H-TRG-E-09 の判定を「支持」だけと答え、本研究の混合判定を落とす誤り。",
+  "conditions": "いずれも法則ではなく、判定状態とともに扱う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q045",
+  "answer": "E-03 は宗谷については支持された（V-TRG-E-009）が、他社へ転用すると反証された。反例 K-TRG-E-004（石狩DC）と K-TRG-E-005（netXDC）が返却され、発見元再検証で、W1の時点で使っていなかった自社のラオスDC（2015〜2018年に熱・空調性能が主題になった）を確認し、時間仮説は自社史でも他社でも成り立たないとして反証された（V-TOYOTA_TSUSHO-ER-001・002）。そこで説明変数を「時期」から「価値源泉と技術法人」に替えた H-TOYOTA_TSUSHO-ER-01（v2）へ改訂した。新版は、宗谷DCで熱環境が出ないことを「価値源泉が電力直結で、空調は技術法人ユーラスの担当だから」と説明し、同時にラオスDC（価値源泉が省エネ技術で、技術法人IIJとの連名資料に性能が出た）も説明できる。",
+  "reasoning": "12.1 節の手順1〜6（原本 E08-0120, E08-0134, E08-0130）、8.2 節、7.2 節（E08-0099）、結論3（E08-0181）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.1",
+   "8.2",
+   "7.2"
+  ],
+  "original_location": "E08-0120（reports/equipment/08_TOYOTA_TSUSHO.md L247-247）；E08-0134（reports/equipment/08_TOYOTA_TSUSHO.md L269-269）；E08-0130（reports/equipment/08_TOYOTA_TSUSHO.md L259-261）；E08-0099（reports/equipment/08_TOYOTA_TSUSHO.md L208-208）；E08-0181（reports/equipment/08_TOYOTA_TSUSHO.md L365-365）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-005",
+   "C-TRG-E-020",
+   "C-TOYOTA_TSUSHO-ER-006"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-E-03",
+   "H-TOYOTA_TSUSHO-ER-01"
+  ],
+  "common_errors": "反証された時間仮説を「稼働後まで公表されないことが分かった」と逆に読む誤り。改訂版が確立したと読む誤り。",
+  "conditions": "改訂版 ER-01 は W6V 独立検証 V-VAL-E-006 で未決であり、確立していない。旧版 E-03 の主張は反証された主張として保存されている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q046",
+  "answer": "K-TRG-E-008 は、Scope3/Scope1+2比が同業と同じ桁にある（双日・丸紅・伊藤忠が約76〜92倍、豊田通商が約128倍）ことを示し、比の大きさは豊田通商の固有性も意思決定の機構も示さないとした。V-TRG-E-008 でクラスタ仮説 H-TRG-E-07（比ではなく目標境界と低炭素品KPIで経路を判定）へ改訂され、発見元再検証 V-TOYOTA_TSUSHO-ER-003 で旧版の比への依拠は棄却側となった（追加の改訂なし）。注意：「大きな比がある」という観測から「その比が意思決定の機構を示す」とは言えない。同業も同じ桁なら、比は総合商社の会計境界（取扱商品のカテゴリ1・11の計上など）の産物である。",
+  "reasoning": "12.2 節（原本 E08-0119, E08-0105, E08-0131, E08-0122）、15.1 節、17.2 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.2",
+   "15.1",
+   "17.2"
+  ],
+  "original_location": "E08-0105（reports/equipment/08_TOYOTA_TSUSHO.md L221-221）；E08-0131（reports/equipment/08_TOYOTA_TSUSHO.md L262-262）；E08-0119（reports/equipment/08_TOYOTA_TSUSHO.md L246-246）；E08-0122（reports/equipment/08_TOYOTA_TSUSHO.md L249-249）",
+  "evidence_ids": [
+   "C-TRG-E-021",
+   "C-TOYOTA_TSUSHO-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-E-02",
+   "H-TRG-E-07"
+  ],
+  "common_errors": "比が大きいこと自体を機構の証拠とする誤り。",
+  "conditions": "H-TRG-E-07 は V-TOYOTA_TSUSHO-ER-005 で未決である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q047",
+  "answer": "H-TRG-E-10 は当初の検証で混合（V-XE-019）。反例 K-XE-010 は、豊田通商でも属性項は無視できない（マーケット基準とロケーション基準の差135千t）こと、2030年計画が属性手段に依存していることを示した。発見元再検証 V-TOYOTA_TSUSHO-ER-004 で反証され、豊田通商適用版 H-TOYOTA_TSUSHO-ER-02（属性項が最大の削減項）へ改訂された。W6Vはこれを並行改訂4件とともに統合仮説 H-VAL-E-004（v3、未検証）へ整理した。構造モデルでは、段差分解に属性項Qが必須とされた。",
+  "reasoning": "12.3 節（原本 E08-0124, E08-0132, E08-0129）、13.6 節の修正2（E08-0169）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "13.6"
+  ],
+  "original_location": "E08-0124（reports/equipment/08_TOYOTA_TSUSHO.md L251-251）；E08-0132（reports/equipment/08_TOYOTA_TSUSHO.md L263-265）；E08-0169（reports/equipment/08_TOYOTA_TSUSHO.md L337-337）；E08-0129（reports/equipment/08_TOYOTA_TSUSHO.md L256-256）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TRG-E-10",
+   "H-TOYOTA_TSUSHO-ER-02",
+   "H-VAL-E-004"
+  ],
+  "common_errors": "改訂後の ER-02 や H-VAL-E-004 を検証済みと考える誤り。",
+  "conditions": "ER-02 は W6V 独立検証 V-VAL-E-007 で未決、H-VAL-E-004 は未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q048",
+  "answer": "ラオスDCで、運転責任者ではない技術保有者（IIJ）の名義の性能記述が、豊田通商の関与資料に現れた。このため H-TRG-E-09 の文言（本体開示に性能は数値として現れない）にも部分的な例外があり、判定は混合となった。例外は、クラスタ仮説の条件に「技術保有者」を加える必要があるという形で統括に差し戻され、構造モデルでも、技術・運転法人 O に提携先の「技術保有者」を含める必要があるとされた（総合商社の共通モデルと同じく性能 P は運転法人の名義に現れるという共通点〔V-XE-018〕は保ったうえでの修正である）。",
+  "reasoning": "12.4 節（原本 E08-0136, E08-0123）、13.6 節の検証（共通点、E08-0166）と修正1（E08-0167）、16.4 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.4",
+   "13.6",
+   "16.4"
+  ],
+  "original_location": "E08-0123（reports/equipment/08_TOYOTA_TSUSHO.md L250-250）；E08-0136（reports/equipment/08_TOYOTA_TSUSHO.md L271-271）；E08-0167（reports/equipment/08_TOYOTA_TSUSHO.md L335-335）；E08-0166（reports/equipment/08_TOYOTA_TSUSHO.md L334-334）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TRG-E-09"
+  ],
+  "common_errors": "運転責任だけで開示の所在を予測し、ラオスDCのような例を見落とす誤り。",
+  "conditions": "H-TRG-E-09 は V-XE-018 では支持されており、本研究の判定は混合である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q049",
+  "answer": "誤。V-TRG-E-026 は運転主体でない同じ条件の下での一致であり、独立証拠ではない。同じ条件の事例で一致しても、仮説の独立した支持にはならない。",
+  "reasoning": "12.4 節と 15.3 節（原本 E08-0135）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.4",
+   "15.3"
+  ],
+  "original_location": "E08-0135（reports/equipment/08_TOYOTA_TSUSHO.md L270-270）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "一致した事例の数を、独立した支持の数と同じに数える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q050",
+  "answer": "棄却条件：①本体単独名義で宗谷DCのPUEを自社KPIとして開示した場合、②省エネ技術を価値源泉とする連名案件で性能が記載されない場合。W6V の V-VAL-E-006 の判定は未決（inconclusive）。理由は、宗谷DCの稼働（2027年度予定）前で予測窓が来ておらず、ラオスDCのNEDO成果報告書での公表主体も未確認だから。判定期日は2028-09-30（宗谷DC稼働後の初年度有報・統合報告書）。",
+  "reasoning": "9.2 節（原本 E08-0128, E08-0130, E08-0137）と 11.2 節の表。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "11.2"
+  ],
+  "original_location": "E08-0130（reports/equipment/08_TOYOTA_TSUSHO.md L259-261）；E08-0137（reports/equipment/08_TOYOTA_TSUSHO.md L274-274）；E08-0128（reports/equipment/08_TOYOTA_TSUSHO.md L255-255）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-005"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-01"
+  ],
+  "common_errors": "未決を「支持」または「棄却」と取り違える誤り。",
+  "conditions": "知見2の記述は仮説の段階にとどまる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q051",
+  "answer": "予測：FY2028までにマーケット基準とロケーション基準の比が0.5未満になり、ロケーション基準の減少は10%未満にとどまる。反証：ロケーション基準が同程度以上の率で減る場合。W6V の V-VAL-E-007 は未決（FY2025の比0.65は作成者の起点と同じで、予測窓は未到来）。判定期日は2029-09-30。",
+  "reasoning": "9.3 節（原本 E08-0129, E08-0132, E08-0138）と 11.2 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3",
+   "11.2"
+  ],
+  "original_location": "E08-0132（reports/equipment/08_TOYOTA_TSUSHO.md L263-265）；E08-0138（reports/equipment/08_TOYOTA_TSUSHO.md L275-275）；E08-0129（reports/equipment/08_TOYOTA_TSUSHO.md L256-256）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-02"
+  ],
+  "common_errors": "予測の基準年（FY2028）と判定期日（2029-09-30）を取り違える誤り。",
+  "conditions": "これは予測を伴う仮説であり、確立した結論ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q052",
+  "answer": "①165÷375＝0.44。②(385−375)÷385 ≒ 2.6%減。③比が0.5未満で、ロケーション基準の減少が10%未満にとどまっているので、予測（調達属性で減る経路）と整合する。ただし、仮定値による練習であり、実際の判定は W6V の判定期日（2029-09-30）に実データで行われる。また予測と整合しても、仮説が法則として確立したことにはならない。",
+  "reasoning": "9.3 節の予測・反証条件（原本 E08-0132）、16.1 節の経路2（E08-0176：調達属性で減る場合、比が下がりロケーション基準が横ばい）、11.2 節の判定期日（E08-0138）。計算は 165÷375＝0.44。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3",
+   "16.1",
+   "11.2"
+  ],
+  "original_location": "E08-0132（reports/equipment/08_TOYOTA_TSUSHO.md L263-265）；E08-0138（reports/equipment/08_TOYOTA_TSUSHO.md L275-275）；E08-0176（reports/equipment/08_TOYOTA_TSUSHO.md L351-354）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-02"
+  ],
+  "common_errors": "ロケーション基準の減少率を比と混同する誤り。整合を「確立」と読む誤り。",
+  "conditions": "ロケーション基準が同程度以上の率で減っていれば反証条件に当たる。Scope2の両基準が同じ年度・同じ境界で算定されていることが前提。",
+  "check": {
+   "expr": "165/375",
+   "expected": "0.44",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": "FY2028のScope2（ロケーション基準375千t、マーケット基準165千t）は教材用の仮定値（実データではない）。FY2025の385千tは原本の値。"
+ },
+ {
+  "id": "E08-Q053",
+  "answer": "結論してはいけない。これは「反証・混合と判定されていない」ということにすぎず、ER-01（V-VAL-E-006）と ER-02（V-VAL-E-007）はいずれも未決（inconclusive）で、支持・反証のどちらも得られていない。統合版 H-VAL-E-004 も未検証である。",
+  "reasoning": "11.2 節（原本 E08-0140, E08-0137）、1.3 節と 11.3 節（E08-0141）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "1.3",
+   "11.3"
+  ],
+  "original_location": "E08-0140（reports/equipment/08_TOYOTA_TSUSHO.md L277-277）；E08-0141（reports/equipment/08_TOYOTA_TSUSHO.md L280-280）；E08-0137（reports/equipment/08_TOYOTA_TSUSHO.md L274-274）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-01",
+   "H-TOYOTA_TSUSHO-ER-02",
+   "H-VAL-E-004"
+  ],
+  "common_errors": "「反証されていない」を「支持された」と読み替える誤り。",
+  "conditions": "結論の強さは、未検証として残る現行仮説によって制約される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q054",
+  "answer": "s2 ＝ 250÷(499＋250) ≒ 0.33。s2 が0.25〜0.4の群に分類され、調達属性項が単独でScope1+2の±5%超の変化を生みうる側に置かれる（属性項が単独で±5%超を生む年度が現れると予測される）。H-VAL-E-004 は登録済み・未検証で、支持の根拠には使わない。",
+  "reasoning": "9.4 節（原本 E08-0139）、16.1 節の経路2。値は 5.6 節（E08-0029）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.4",
+   "16.1"
+  ],
+  "original_location": "E08-0139（reports/equipment/08_TOYOTA_TSUSHO.md L276-276）；E08-0029（reports/equipment/08_TOYOTA_TSUSHO.md L61-61）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-E-019",
+   "C-TOYOTA_TSUSHO-E-020",
+   "C-TOYOTA_TSUSHO-ER-009"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-004"
+  ],
+  "common_errors": "s2 の分母に Scope3 やロケーション基準の値を使う誤り。未検証の統合仮説の分類を検証済みの結論として扱う誤り。",
+  "conditions": "統合仮説では、分解式に保持資産の活動量項が加わり、調達属性項の上限は「Scope2比率s2×係数の相対変化」とされる。",
+  "check": {
+   "expr": "250/(499+250)",
+   "expected": "0.33",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q055",
+  "answer": "①支持（弱）。空調分野では本体・子会社とも記録がゼロで識別力がなく、運転子会社の担当技術（風力）に広げると整合する（J-STAGEで本体47件に空気調和・建築環境系はなく、ユーラスは29件中17件が『風力エネルギー』、エネ・ビジョンは0件）。②後継版は役割を「建物設備の領域での」技術判断に限定するので、「風力に広げると整合」は対象外となり支持の根拠に数えない。豊田通商本体は「建物設備で役割なし」（総合商社型）に当たり、空調0件は予測1と同方向だが識別力のない標本内の観察である。「支持（弱）」は「後継版の下では未検定（空調0件は予測と同方向）」と読む。",
+  "reasoning": "9.1 節・11.1 節（原本 E08-0126, E08-0133）、12.5 節（E08-0146）、5.13 節（E08-0092）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1",
+   "11.1",
+   "12.5",
+   "5.13"
+  ],
+  "original_location": "E08-0126（reports/equipment/08_TOYOTA_TSUSHO.md L253-253）；E08-0133（reports/equipment/08_TOYOTA_TSUSHO.md L266-266）；E08-0146（reports/equipment/08_TOYOTA_TSUSHO.md L292-292）；E08-0092（reports/equipment/08_TOYOTA_TSUSHO.md L188-188）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-013"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-ALL-E-01"
+  ],
+  "common_errors": "「支持」を限定なしで受け取る誤り。後継版の下でも風力の論文を支持の根拠に数える誤り。",
+  "conditions": "影響確認では仮説の再検証は行っておらず、本文そのものは変更していない（E08-0145）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q056",
+  "answer": "①本文・仮説のいずれの作成者でもない担当が、旧版と後継版の差分が本文の記述に与える影響を台帳と本文に基づいて確認した。仮説の再検証は行っておらず、本文そのものは変更していない。②H-XE-03（V-TOYOTA_TSUSHO-ER-007で未決、年度系列なし）の後継は H-ALL-E-03 → H-ALL-EF-03（v3）で、ΔEを「資産・境界イベント＋算定定義・基準の変更＋調達属性＋活動量×原単位」とする。v3の予測1（総合建設3社）・予測2（建物所有主体）は豊田通商に当たらず、適用しうるのは予測3と、命題として残るCat11の算定アルゴリズムの部分。年度系列が必要という未決の理由は変わらない。影響は「限定」で、結論への影響はない。",
+  "reasoning": "10.4 節・12.5 節（原本 E08-0145, E08-0147）、9.1 節（E08-0127）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.5",
+   "10.4"
+  ],
+  "original_location": "E08-0145（reports/equipment/08_TOYOTA_TSUSHO.md L288-288）；E08-0147（reports/equipment/08_TOYOTA_TSUSHO.md L293-293）；E08-0127（reports/equipment/08_TOYOTA_TSUSHO.md L254-254）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XE-03",
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "影響確認を仮説の再検証と取り違える誤り。",
+  "conditions": "要約は、影響なし0件・限定2件・結論に影響0件である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q057",
+  "answer": "a 資本配分、b 発電資産、c 価値源泉、d 物理性能、e 会計境界、f 人材形成",
+  "reasoning": "13.2 節の表5（原本 E08-0149〜E08-0159）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.2"
+  ],
+  "original_location": "E08-0149（reports/equipment/08_TOYOTA_TSUSHO.md L303-303）；E08-0150（reports/equipment/08_TOYOTA_TSUSHO.md L304-304）；E08-0151（reports/equipment/08_TOYOTA_TSUSHO.md L305-305）；E08-0152（reports/equipment/08_TOYOTA_TSUSHO.md L306-306）；E08-0153（reports/equipment/08_TOYOTA_TSUSHO.md L307-307）；E08-0154（reports/equipment/08_TOYOTA_TSUSHO.md L308-308）；E08-0155（reports/equipment/08_TOYOTA_TSUSHO.md L309-309）；E08-0156（reports/equipment/08_TOYOTA_TSUSHO.md L310-310）；E08-0157（reports/equipment/08_TOYOTA_TSUSHO.md L311-311）；E08-0158（reports/equipment/08_TOYOTA_TSUSHO.md L312-312）；E08-0159（reports/equipment/08_TOYOTA_TSUSHO.md L313-313）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-014",
+   "C-TRG-E-020",
+   "C-TOYOTA_TSUSHO-E-028",
+   "C-TOYOTA_TSUSHO-ER-005",
+   "C-TOYOTA_TSUSHO-ER-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "P（物理性能指標：冷却方式・PUE・省エネ率）と A（本体開示指標：MW・再エネ比率・投資額・Scope区分）を取り違える誤り。",
+  "conditions": "K の設備投資の定義は会計基準で非連続、O は公表資料の役割記載で判定、Pc の課金範囲は非開示。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q058",
+  "answer": "V（価値源泉）が電力直結なら本体の開示に現れるのは A（MW・再エネ100%など）で、V が省エネ技術なら P（冷却方式・省エネ率）が技術法人 O の名義で現れる。つまり P は O の名義に現れ、本体には A と B に変換されて現れる。これが 6.3 節の「電力量側は開示、熱・空気側はほとんど開示されない」非対称の説明になる。",
+  "reasoning": "13.3 節の関係1・2・5と 13.4 節の導出1（原本 E08-0160, E08-0079）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.3",
+   "13.4"
+  ],
+  "original_location": "E08-0160（reports/equipment/08_TOYOTA_TSUSHO.md L316-322）；E08-0079（reports/equipment/08_TOYOTA_TSUSHO.md L154-154）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-01"
+  ],
+  "common_errors": "P も本体の開示にそのまま現れると考える誤り。",
+  "conditions": "モデルの中核の ER-01 は独立検証で未決であり、事例数も少ない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q059",
+  "answer": "Q は契約・証書の購入で単年に動くが、運用効率は設備更新周期に従って遅く動く。2030年までに約47〜55%の削減が必要という近い期限・大きな量に対して、すでに Q の大きさはScope1+2の15.3%（135千t）あり、手段としてRE100の再エネメニュー・証書が明示されている。このため、計画上の削減の主項は Q になりやすく、運用効率（LED化等）は主項ではない可能性が高い。",
+  "reasoning": "13.5 節（原本 E08-0164）、7.3 節（E08-0100）、13.4 節の導出2（E08-0047）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.5",
+   "7.3",
+   "13.4"
+  ],
+  "original_location": "E08-0164（reports/equipment/08_TOYOTA_TSUSHO.md L328-328）；E08-0100（reports/equipment/08_TOYOTA_TSUSHO.md L211-211）；E08-0047（reports/equipment/08_TOYOTA_TSUSHO.md L100-100）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-ER-008",
+   "C-TOYOTA_TSUSHO-ER-009",
+   "C-TOYOTA_TSUSHO-ER-014"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-02"
+  ],
+  "common_errors": "運用効率の施策が挙げられていることから、それが主な削減項だと考える誤り。",
+  "conditions": "これは H-TOYOTA_TSUSHO-ER-02 の見込みで、独立検証で未決。工場の電化・自家発が大規模化すれば運用効率項が拡大しうる（16.1 節）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q060",
+  "answer": "理由：①本体の事業には熱回路に対応する資産・指標がない。②炭素は物理的な流れではなく、帰属ルール（Pc、B）で配分される。③Q は物理量ではなく契約上の属性で、証書の購入や社内ルールの変更だけで値が変わる（熱回路では流れは温度差と熱抵抗で決まる）。モデルが記述するのは技術と資本が法人境界を越えるときの「変換」で、建物の熱収支ではない。熱回路の語彙は、知見4の「境界条件の付け替え」のように、役割と順序を整理するときだけ使う。",
+  "reasoning": "13.7 節（原本 E08-0165, E08-0050）、7.4 節（E08-0101）、7.6 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.7",
+   "7.4",
+   "7.6"
+  ],
+  "original_location": "E08-0165（reports/equipment/08_TOYOTA_TSUSHO.md L331-331）；E08-0050（reports/equipment/08_TOYOTA_TSUSHO.md L105-105）；E08-0101（reports/equipment/08_TOYOTA_TSUSHO.md L214-214）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-010",
+   "C-TOYOTA_TSUSHO-E-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "社内炭素価格による配分を熱流の最適化と同じものと考える誤り。",
+  "conditions": "物理的な熱移動の最適化（空調・熱源）は、子会社・技術法人の業務として残る。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q061",
+  "answer": "①事例数が少ない（DC 2件、施工子会社1社）。②運転責任と技術保有は公表資料の役割記載で判定しており、契約は確認していない。③GHGの年度系列が欠けている。④空調・空気清浄度は観測ゼロに近く、モデルはその不在を説明するにとどまる。",
+  "reasoning": "13.8 節・14.2 節（原本 E08-0170〜E08-0173）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.8",
+   "14.2"
+  ],
+  "original_location": "E08-0170（reports/equipment/08_TOYOTA_TSUSHO.md L340-340）；E08-0171（reports/equipment/08_TOYOTA_TSUSHO.md L341-341）；E08-0172（reports/equipment/08_TOYOTA_TSUSHO.md L342-342）；E08-0173（reports/equipment/08_TOYOTA_TSUSHO.md L343-343）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "モデルを空調・空気清浄度の性能まで説明できるものと考える誤り。",
+  "conditions": "加えて、モデルの中核の ER-01・ER-02 は独立検証で未決である（13.6 節）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q062",
+  "answer": "共通：①本体が設備技術を持たず、技術を資本として保有する（研究開発欄は5社とも特記事項なし、V-XE-018）。②Scope3/Scope1+2比は同業と同じ桁（双日・丸紅・伊藤忠が約76〜92倍、豊田通商が約128倍）。相違：①技術能力の取り込み方—豊田通商は設立・出資で保有（エネ・ビジョンは2002年設立、ヤンマー・東邦瓦斯と共同出資）、他社はのれんを伴う買収の双日型、名鉄との50%合弁で長期保有する伊藤忠型。②DCの型—宗谷DCは電力直結を差別化要因とする、他社は運転主体の子会社が性能を先に語る型（石狩・netXDC）。③建物設備排出の置き場所—豊田通商は加盟店網を持たずScope3カテゴリ14が6千tと小さい、伊藤忠は加盟店網を持つ。なお構造モデルの上では、電力直結型のDC（Gが需要施設に物理的に接続する）はクラスタ内で固有の事例とされる。",
+  "reasoning": "15.1 節（原本 E08-0104, E08-0105, E08-0107, E08-0108, E08-0109）、13.6 節の固有性（E08-0168）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "15.1",
+   "13.6"
+  ],
+  "original_location": "E08-0104（reports/equipment/08_TOYOTA_TSUSHO.md L220-220）；E08-0105（reports/equipment/08_TOYOTA_TSUSHO.md L221-221）；E08-0107（reports/equipment/08_TOYOTA_TSUSHO.md L224-224）；E08-0108（reports/equipment/08_TOYOTA_TSUSHO.md L225-225）；E08-0109（reports/equipment/08_TOYOTA_TSUSHO.md L226-226）；E08-0168（reports/equipment/08_TOYOTA_TSUSHO.md L336-336）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-011",
+   "C-TRG-E-021",
+   "C-TRG-E-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "比が同じ桁であることを構造が同じことの証明と考える誤り（15.3 節）。",
+  "conditions": "他社の数値・判定は原本が引用する検証記録によるもので、原本に無い情報は補わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q063",
+  "answer": "(1) 経路A。H-TOYOTA_TSUSHO-ER-01 は支持される方向の観察である。(2) 経路B。棄却条件（本体単独名義で宗谷DCのPUEを自社KPIとして開示）に当たり、ER-01 は棄却される。これは本体が設備性能を事業価値として内部化し始めた兆候になる。",
+  "reasoning": "16.1 節の条件付き将来像1（原本 E08-0175）と 9.2 節の棄却条件（E08-0130）。16.1 節は、将来像が予測ではなく、誘因と観測で判定できる条件付きの経路であることを注記する（E08-0174）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "9.2",
+   "16.2"
+  ],
+  "original_location": "E08-0175（reports/equipment/08_TOYOTA_TSUSHO.md L348-350）；E08-0130（reports/equipment/08_TOYOTA_TSUSHO.md L259-261）；E08-0174（reports/equipment/08_TOYOTA_TSUSHO.md L346-346）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-005"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-01"
+  ],
+  "common_errors": "条件付きの経路を、原本が断定した予測と読む誤り。(1)で「支持」を法則の確立と読む誤り。",
+  "conditions": "判定期日は2028-09-30。どの経路になるかを原本は断定していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q064",
+  "answer": "V（価値源泉）が省エネ技術で、技術保有者 O と連名なので、関係2により物理性能指標 P（冷却方式・省エネ率など）が技術保有者 O の名義（または連名資料）に出ると予想される。本体の有報には P ではなく A・B として現れる。連名資料に性能が記載されなければ、ER-01 の棄却条件（省エネ技術を価値源泉とする連名案件で性能が記載されない場合）に当たり、ER-01 の反例となる。",
+  "reasoning": "16.2 節の手順4〜8、13.3 節の関係2（原本 E08-0160）、O に技術保有者を含める修正（E08-0167）、9.2 節の棄却条件（E08-0130）、V の分類（E08-0152）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "13.3",
+   "9.2"
+  ],
+  "original_location": "E08-0160（reports/equipment/08_TOYOTA_TSUSHO.md L316-322）；E08-0167（reports/equipment/08_TOYOTA_TSUSHO.md L335-335）；E08-0130（reports/equipment/08_TOYOTA_TSUSHO.md L259-261）；E08-0152（reports/equipment/08_TOYOTA_TSUSHO.md L306-306）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-005"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-01"
+  ],
+  "common_errors": "運転責任者だけを O と考え、技術保有者の名義の開示を見落とす誤り。",
+  "conditions": "これは仮説（ER-01、未決）に基づく予想であり、事例数が少なく、役割は公表資料の記載で判定する（16.2 節の手順10）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q065",
+  "answer": "①属性差は400−150＝250千t、Scope1+2（ロケーション）は900千t で、250÷900×100 ≒ 27.78%。②読んではいけない。Q は契約・証書の購入で単年に動く契約上の属性で、ロケーション基準が横ばいなら、マーケット基準の低下は物理的な省エネを意味しないことがある。",
+  "reasoning": "16.3 節の属性差の式と比率の計算方法（原本 E08-0047）、16.4 節・13.5 節（E08-0164, E08-0165）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.3",
+   "16.4",
+   "13.5"
+  ],
+  "original_location": "E08-0047（reports/equipment/08_TOYOTA_TSUSHO.md L100-100）；E08-0164（reports/equipment/08_TOYOTA_TSUSHO.md L328-328）；E08-0165（reports/equipment/08_TOYOTA_TSUSHO.md L331-331）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Scope1 を属性差に含める誤り。マーケット基準の減少をそのまま省エネと読む誤り。",
+  "conditions": "両基準の Scope2 が同じ年度・同じ境界で算定されていることが成立条件。",
+  "check": {
+   "expr": "(400-150)/(500+400)*100",
+   "expected": "27.78",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "Scope1 500千t、Scope2 ロケーション基準400千t・マーケット基準150千t は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "E08-Q066",
+  "answer": "ア",
+  "reasoning": "16.1 節の経路2（原本 E08-0176）によれば、調達属性で減る場合はマーケット基準とロケーション基準の比が下がり、ロケーション基準が横ばいになる（ER-02の予測）。イは誤り：燃焼資産の売却で減る場合はScope1が段差状に減る。ウは誤り：いずれの場合も建物設備の省エネは副次項にとどまる見込みとされる（工場の電化・自家発が大規模化すれば拡大しうる）。エは誤り：将来像は予測ではなく、誘因と観測で判定できる条件付きの経路である（E08-0174）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "E08-0176（reports/equipment/08_TOYOTA_TSUSHO.md L351-354）；E08-0174（reports/equipment/08_TOYOTA_TSUSHO.md L346-346）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-02",
+   "H-VAL-E-004"
+  ],
+  "common_errors": "条件付きの経路を予測と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q067",
+  "answer": "①資材の埋込炭素が開示要件になれば、Scope3カテゴリ1（鋼材等）で低炭素品KPIが現れる条件が整う（H-TRG-E-07）。制度化が進まず、Scope3が既に目標近傍にとどまる場合、KPIは現れない可能性がある。②施工能力の規模が上がれば、空調・熱源の性能指標が子会社名義で増える。本体への人材ローテーションが制度化されれば、H-TOYOTA_TSUSHO-E-04（設備系職務は子会社に集約）の反証条件が発動しうる。",
+  "reasoning": "16.1 節の将来像3（原本 E08-0177）と将来像4（E08-0178）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "E08-0177（reports/equipment/08_TOYOTA_TSUSHO.md L355-357）；E08-0178（reports/equipment/08_TOYOTA_TSUSHO.md L358-360）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TRG-E-07",
+   "H-TOYOTA_TSUSHO-E-04"
+  ],
+  "common_errors": "条件付きの「〜ならば」を、起こると断定された予測と読む誤り。",
+  "conditions": "H-TRG-E-07 は未決、E-04 は未決で本体側の予測は未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q068",
+  "answer": "結論1（事業の重心）：観測は3時点だけで中間年度は読んでおらず、会計基準は非連続。結論2（技術責任主体）：役割は公表資料の記載で判定し、契約は確認していない。結論3（W1仮説の改訂）：改訂版 ER-01 は独立検証で未決。結論4（WLC/LCC相当の機能）：事前評価の閾値とLCA手法の使用の有無は未確認、炭素価格の課金範囲・反映額は非開示。結論5（削減経路）：ER-02 は独立検証で未決、2019年比の変化量は基準により符号が定まらない。",
+  "reasoning": "14.1 節の表と 1.1 節の結論（原本 E08-0179〜E08-0183）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.1",
+   "1.1"
+  ],
+  "original_location": "E08-0179（reports/equipment/08_TOYOTA_TSUSHO.md L363-363）；E08-0180（reports/equipment/08_TOYOTA_TSUSHO.md L364-364）；E08-0181（reports/equipment/08_TOYOTA_TSUSHO.md L365-365）；E08-0182（reports/equipment/08_TOYOTA_TSUSHO.md L366-366）；E08-0183（reports/equipment/08_TOYOTA_TSUSHO.md L367-367）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-001",
+   "C-TOYOTA_TSUSHO-E-012",
+   "C-TOYOTA_TSUSHO-E-011",
+   "C-TOYOTA_TSUSHO-E-015",
+   "C-TOYOTA_TSUSHO-ER-010",
+   "C-TOYOTA_TSUSHO-EF-001",
+   "C-TRG-E-020",
+   "C-TOYOTA_TSUSHO-ER-005",
+   "C-TOYOTA_TSUSHO-E-028",
+   "C-TOYOTA_TSUSHO-E-017",
+   "C-TOYOTA_TSUSHO-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-ER-01",
+   "H-TOYOTA_TSUSHO-ER-02"
+  ],
+  "common_errors": "結論を条件なしの確定事項として覚える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q069",
+  "answer": "空調・熱の技術判断は本体の外にある。宗谷DCの空調工事はユーラス、ラオスDCの冷却技術はIIJ、省エネ・コージェネ施工はエネ・ビジョンが担い、性能の記述もこれらの法人の名義か連名資料に限られる。",
+  "reasoning": "1.1 節の結論2（原本 E08-0180）、13.1 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.1",
+   "13.1"
+  ],
+  "original_location": "E08-0180（reports/equipment/08_TOYOTA_TSUSHO.md L364-364）",
+  "evidence_ids": [
+   "C-TRG-E-020",
+   "C-TOYOTA_TSUSHO-ER-005",
+   "C-TOYOTA_TSUSHO-E-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ラオスDCの冷却技術を豊田通商本体のものとする誤り。",
+  "conditions": "役割は公表資料の記載で判定し、契約は確認していない（14.1 節）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q070",
+  "answer": "①会社の自己開示への依存度が高く、独立資料はNEDO・J-STAGEに限られる。②統合報告書と有報のScope1+2値が食い違い、2019基準値も丸め値で基準不明のため、2019年比の変化率は幅で示した。年度系列と、Scope3目標のカテゴリ境界が未取得。③単体貸借対照表の両端（FY2015末・FY2024末・FY2025末）だけを読み、売却物件の名称は未確認。",
+  "reasoning": "14.3 節の限界表（原本 E08-0190, E08-0192, E08-0193, E08-0194）、1.3 節。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.3",
+   "1.3"
+  ],
+  "original_location": "E08-0190（reports/equipment/08_TOYOTA_TSUSHO.md L397-397）；E08-0192（reports/equipment/08_TOYOTA_TSUSHO.md L399-399）；E08-0193（reports/equipment/08_TOYOTA_TSUSHO.md L400-400）；E08-0194（reports/equipment/08_TOYOTA_TSUSHO.md L401-401）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-EF-002",
+   "C-TOYOTA_TSUSHO-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "株価二次データなども独立資料として根拠に数える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q071",
+  "answer": "空気清浄度、建物運用エネルギー、本体の採用・配属。",
+  "reasoning": "1.1 節と 14.4 節（原本 E08-0184）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.1",
+   "14.4"
+  ],
+  "original_location": "E08-0184（reports/equipment/08_TOYOTA_TSUSHO.md L368-368）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "未確認を「存在しない」と読み替える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q072",
+  "answer": "①社長が議長で毎月開催、事務局はカーボンニュートラル推進部（2022年4月設置）。②副社長が議長（年1回）で、省エネ目標と法令対応を扱う。③CN/CE取組がライン部長の人事評価指標に入った。",
+  "reasoning": "4.4 節（原本 E08-0087, E08-0088）。ISO14001の下で3年に1度、連結子会社の環境内部監査も行う。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "E08-0087（reports/equipment/08_TOYOTA_TSUSHO.md L178-178）；E08-0088（reports/equipment/08_TOYOTA_TSUSHO.md L179-179）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-E-015",
+   "C-TOYOTA_TSUSHO-E-016",
+   "C-TOYOTA_TSUSHO-E-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "省エネ目標を CN 推進会議の所管と取り違える誤り。",
+  "conditions": "これらは2020年代の制度で、FY2015の時点には観測されない（6.1 節）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q073",
+  "answer": "技術知識は、その知識で判断する法人の名義に蓄積される。J-STAGEでは本体47件に空気調和・建築環境系はなく、運転子会社ユーラスは29件中17件が『風力エネルギー』である。本体の人材形成は営業・出向・事業経営の経路として公開されている。設備施工の人材は、小規模子会社のOJTと国家資格で形成される（エネ・ビジョン技術部は18人、OJTリーダーに同行して4〜5件経験後に専任、歓迎資格に管工事・電気工事施工管理技士）。子会社から本体への体系的なローテーションは確認されていない。",
+  "reasoning": "7.8 節（原本 E08-0094, E08-0095）、5.13 節（E08-0092, E08-0089）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.8",
+   "5.13"
+  ],
+  "original_location": "E08-0092（reports/equipment/08_TOYOTA_TSUSHO.md L188-188）；E08-0094（reports/equipment/08_TOYOTA_TSUSHO.md L195-195）；E08-0095（reports/equipment/08_TOYOTA_TSUSHO.md L196-196）；E08-0089（reports/equipment/08_TOYOTA_TSUSHO.md L180-185）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-ER-013",
+   "C-TOYOTA_TSUSHO-E-029",
+   "C-TOYOTA_TSUSHO-E-030",
+   "C-TOYOTA_TSUSHO-E-031"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-E-04"
+  ],
+  "common_errors": "子会社の平均的な処遇と本体の平均年間給与を単純比較する誤り（法人・職種・年齢構成が異なる）。",
+  "conditions": "求人票2件は特定時点・職種のもので代表性は低く、本体の人事データは未取得である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q074",
+  "answer": "①事業の「主題」ではなく、他の事業（DC、施設運営）の「構成要素」として、技術保有者や施工担当の法人名義で現れる。②建物内の空調制御ではなく、系統側（蓄電所・EMS）と電源属性の調達で行われている。③コージェネ・バイオマス（エネ・ビジョン）と、DCの冷却（技術法人の担当）。",
+  "reasoning": "7.5 節（原本 E08-0038）、7.6 節（E08-0048, E08-0049）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.5",
+   "7.6"
+  ],
+  "original_location": "E08-0038（reports/equipment/08_TOYOTA_TSUSHO.md L80-80）；E08-0048（reports/equipment/08_TOYOTA_TSUSHO.md L103-103）；E08-0049（reports/equipment/08_TOYOTA_TSUSHO.md L104-104）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "エネルギーマネジメントを建物内の空調制御と同じものと考える誤り。",
+  "conditions": "空気清浄度がクリーンルーム商流で接続する可能性は、証拠がなく未確認。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q075",
+  "answer": "電力直結（宗谷）、施設運営権（空港・病院・ホテル）、不動産売却益（一過性）。どの経路でも、設備性能が収益の変数として開示されることはない。",
+  "reasoning": "7.8 節（原本 E08-0084）。施設への接続は「所有・運営の権利」と「電力供給」で成り立ち、建築設備の「性能」による接続ではないとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.8"
+  ],
+  "original_location": "E08-0084（reports/equipment/08_TOYOTA_TSUSHO.md L169-169）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "不動産売却益を継続的な収益経路と読む誤り（一過性）。",
+  "conditions": "都市計画・街区レベルの接続（地域冷暖房・スマートシティ）は取得資料の範囲では見えない（未確認）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E08-Q076",
+  "answer": "①証拠：W1で凍結した独立初期考察（snapshot_v1）と正本台帳を出発点とし、W5で第95期有報（FY2015）、NEDO事業一覧、J-STAGE、最新の自社開示などを追加取得し査読記録を付けた。②仮説：返却された反例による発見元再検証（V-TOYOTA_TSUSHO-ER-001〜004）と、未検証登録仮説の検証（V-TOYOTA_TSUSHO-ER-005〜007）を、作成者が用いていないデータで行った。③表記：観測事実・考察・仮説・検証結果・限界・結論を区別し、研究者算定値はその旨を記し、自己開示と第三者資料を区別した。",
+  "reasoning": "2.3 節（原本 E08-0003, E08-0004, E08-0005）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.3"
+  ],
+  "original_location": "E08-0003（reports/equipment/08_TOYOTA_TSUSHO.md L10-10）；E08-0004（reports/equipment/08_TOYOTA_TSUSHO.md L11-11）；E08-0005（reports/equipment/08_TOYOTA_TSUSHO.md L12-12）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "作成者自身のデータで再検証したと考える誤り。",
+  "conditions": "総合層の資料・報告は参照していない。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

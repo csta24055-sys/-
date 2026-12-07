@@ -1,0 +1,1592 @@
+[
+ {
+  "id": "E12-Q001",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "東武不動産の株主と持株比率は何か。また、親会社の有価証券報告書で東武不動産はどう記載されているか。2018年2月1日の商号変更前の商号と、承継の法的形態の確認状況もあわせて答えよ。",
+  "textbook_sections": [
+   "4.1",
+   "3.1"
+  ],
+  "unit_ids": [
+   "E12-0002",
+   "E12-0003",
+   "E12-0004"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E12-Q002",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "次の文は正しいか、誤りか。理由とともに答えよ。「東武不動産は自社の株価を持たないので、親会社である東武鉄道の株価をその代用指標として用いる。」",
+  "textbook_sections": [
+   "4.1"
+  ],
+  "unit_ids": [
+   "E12-0005"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E12-Q003",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "東武鉄道グループで設備・エネルギー関連の機能を担う法人の組合せとして、教材 4.2 節の表に照らして正しいものを一つ選べ。",
+  "choices": [
+   "ア 大型ビル・マンションの設備管理 ― 東武ビルマネジメント",
+   "イ 地域エネルギー供給 ― 東武不動産",
+   "ウ 電気設備工事 ― 東武建設",
+   "エ 熱供給 ― 東武ビルマネジメント"
+  ],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "unit_ids": [
+   "E12-0007",
+   "E12-0008",
+   "E12-0009",
+   "E12-0010",
+   "E12-0011",
+   "E12-0012"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E12-Q004",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "原本は、東武鉄道グループの GHG・エネルギーのデータを「親会社連結値」と明記し、東武不動産の個社値として扱わない。その理由を企業境界の観点から説明せよ。また、この扱いの根拠がどのような性格のものかも答えよ。",
+  "textbook_sections": [
+   "4.2",
+   "5.6",
+   "1.3"
+  ],
+  "unit_ids": [
+   "E12-0007",
+   "E12-0013",
+   "E12-0046"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q005",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "次の文は正しいか、誤りか。理由とともに答えよ。「東武ビルマネジメントが東武不動産の物件の設備管理を実際に担っていることは、公開資料で確認されている。」",
+  "textbook_sections": [
+   "4.2",
+   "7.2",
+   "13.2"
+  ],
+  "unit_ids": [
+   "E12-0180",
+   "E12-0138"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E12-Q006",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "親会社有報の主要設備表によれば、東武不動産の自社保有土地は 9,193m²、連結会社以外からの賃借土地（外数）は 41,768m² である。賃借土地は自社保有土地の何倍か。小数第2位まで求めよ。また、この比が資産構造について何を示すか一文で述べよ。",
+  "textbook_sections": [
+   "4.4"
+  ],
+  "unit_ids": [
+   "E12-0042",
+   "E12-0041"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q007",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "東武不動産の自社保有の建物簿価は 1,073百万円から 2,634百万円に増えた。増加後は増加前の何倍か（小数第2位まで）。また増加額はいくらか。この増加について、原本が「わからない」としている点を述べよ。",
+  "textbook_sections": [
+   "4.4",
+   "7.1",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E12-0041",
+   "E12-0135",
+   "E12-0087"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q008",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "親会社は東武不動産について「短期投資回転型不動産事業の強化による早期の資金回収と再投資」を掲げている。それにもかかわらず、原本が「回転型の描像だけでは同社の資産構造を表せない」とする理由を、二つの要素と資本配分の形を挙げて説明せよ。",
+  "textbook_sections": [
+   "2.1",
+   "4.4",
+   "7.1"
+  ],
+  "unit_ids": [
+   "E12-0043",
+   "E12-0135",
+   "E12-0136",
+   "E12-0042",
+   "E12-0091"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q009",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "空欄を埋めよ。東武不動産の組織には、設備・環境・技術を冠する（ ① ）が無い。一方で自社は（ ② ）（特定・一般、東京都知事）と（ ③ ）を持つ。しかし新規開発の第二弾・第三弾とも、設計・施工は（ ④ ）が担い、PCF の施工とアフターサービスの窓口は（ ⑤ ）である。",
+  "textbook_sections": [
+   "4.5"
+  ],
+  "unit_ids": [
+   "E12-0106",
+   "E12-0107",
+   "E12-0108"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E12-Q010",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "東武不動産の保有資格一覧（延べ176名）で、一級建築士は何名か。また、設備系の資格のうち一覧に現れないものを二つ挙げよ。キャリア採用の応募資格も答えよ。",
+  "textbook_sections": [
+   "4.5"
+  ],
+  "unit_ids": [
+   "E12-0109",
+   "E12-0110"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q011",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "次の文は正しいか、誤りか。理由とともに答えよ。「建築物環境衛生管理技術者が東武不動産の保有資格一覧に現れないので、同社の同資格の保有者はゼロであり、特定建築物の空気環境測定は同社以外が担っていると確認できる。」",
+  "textbook_sections": [
+   "5.4",
+   "1.3"
+  ],
+  "unit_ids": [
+   "E12-0052",
+   "E12-0222"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E12-Q012",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "東武不動産の建設業許可の許可業種（管工事・電気工事が含まれるか）について、原本の扱いとして正しいものを一つ選べ。",
+  "choices": [
+   "ア 管工事が含まれることが確認された",
+   "イ 管工事・電気工事のどちらも含まれないことが確認された",
+   "ウ 国交省の検索が自動照会を拒否したため未確認である",
+   "エ 電気工事だけが含まれることが確認された"
+  ],
+  "textbook_sections": [
+   "4.5",
+   "11.1"
+  ],
+  "unit_ids": [
+   "E12-0107",
+   "E12-0161"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-06"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q013",
+  "type": "資料・グラフ読み取り",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "教材 5.1 節の年表を読み、次に答えよ。(1) 2016年に始めた事業と、その改装内容のうち設備・環境に関わる点。(2) 2024年10月に始めた商品と、その設備・環境上の特徴。(3) 2020〜2022年に参入した新規開発（第1号ミュプレ住吉）と2026年の第2号・第3号で、設備仕様・環境認証や省エネ・ZEH 等、空調・換気の語は現れるか。(4) これらの転換点の主題は何か。",
+  "textbook_sections": [
+   "5.1",
+   "5.4",
+   "5.5",
+   "6.1"
+  ],
+  "unit_ids": [
+   "E12-0024",
+   "E12-0026",
+   "E12-0027",
+   "E12-0030",
+   "E12-0031",
+   "E12-0036",
+   "E12-0049",
+   "E12-0059"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q014",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は東武グループの歴史を「二系列」として読む。二つの系列とは何か、両者の関係はどうか、そしてこの歴史の読みにどのような限界があるかを説明せよ。",
+  "textbook_sections": [
+   "6.1",
+   "5.2",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E12-0036",
+   "E12-0037",
+   "E12-0038",
+   "E12-0034"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q015",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "東京スカイツリー地区の地域熱供給施設について、サブプラントとメインプラントの竣工年月、事業者・所有者・運営者を答えよ。あわせて、未確認とされている事項を二つ挙げよ。",
+  "textbook_sections": [
+   "5.2"
+  ],
+  "unit_ids": [
+   "E12-0033",
+   "E12-0069"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q016",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "東京スカイツリー地区の地域熱供給と東武不動産の関係について、原本はどう結論しているか。「非関連」と書かない理由も含めて述べよ。また、この接続が公表された場合にモデルのどの変数が変わるとされるか。",
+  "textbook_sections": [
+   "5.8",
+   "5.2",
+   "16.1"
+  ],
+  "unit_ids": [
+   "E12-0094",
+   "E12-0069",
+   "E12-0203"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q017",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "2026年4月に東武線の使用電力が再エネに置き換わった。これは東武不動産の管理物件の変化として扱えるか。また、最新年度の東武不動産の環境発信（自社サイト・リリース）の状況を答えよ。",
+  "textbook_sections": [
+   "5.3"
+  ],
+  "unit_ids": [
+   "E12-0047",
+   "E12-0044",
+   "E12-0045"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q018",
+  "type": "資料・グラフ読み取り",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "PCF 平屋について、公開資料で確認できる設備・仕様を三つ挙げよ。また、表示されていない数値性能・情報を三つ挙げよ。",
+  "textbook_sections": [
+   "5.4",
+   "5.5"
+  ],
+  "unit_ids": [
+   "E12-0048",
+   "E12-0057",
+   "E12-0058"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q019",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "空調・換気・空気清浄度は、東武不動産の公開資料上でどのような二つの形でしか現れないか。また、空気質とエネルギーのトレードオフ（換気量増による熱負荷増）の判断の担い手について、原本は何と述べ、それはどの程度確かな記述か。",
+  "textbook_sections": [
+   "6.2",
+   "5.4"
+  ],
+  "unit_ids": [
+   "E12-0053",
+   "E12-0054",
+   "E12-0051"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q020",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "PCF 平屋の高天井（約4.7m）について、原本はどのような熱環境上の課題がありうるとし、なぜその大小を公開データで判定できないとしているか。この考察が仮説の改訂にどう反映されたかも述べよ。",
+  "textbook_sections": [
+   "6.3",
+   "12.4"
+  ],
+  "unit_ids": [
+   "E12-0070",
+   "E12-0142",
+   "E12-0151"
+  ],
+  "hypothesis_ids": [
+   "H-TOBU_REAL_ESTATE-E-04",
+   "H-RED-E-08"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q021",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "物件の熱物理（高天井・床暖房・Low-E）と親会社グループの排出系列は、公開データ上で結び付けられない。その理由を二つ述べよ。また、グループ内で設備制御の実証が観察できるのはどこか。",
+  "textbook_sections": [
+   "6.3"
+  ],
+  "unit_ids": [
+   "E12-0071",
+   "E12-0072",
+   "E12-0058"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q022",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材 5.6 節の保証付き系列を使う（親会社グループの連結値）。FY2024 と FY2025 の Scope1+Scope2（マーケット基準）をそれぞれ求め、FY2024→FY2025 の変化率（%）を小数第2位まで求めよ。",
+  "textbook_sections": [
+   "5.6"
+  ],
+  "unit_ids": [
+   "E12-0063",
+   "E12-0064",
+   "E12-0066"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q023",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "FY2024→FY2025 の Scope1+2（マーケット基準）の減少 39,089t のうち、Scope2（マーケット基準）の減少が占める割合（%）を、5.6 節の表から小数第1位まで求めよ。また、この割合が横断分解 C-XE-011 の値とどう違い、なぜ違ったかを述べよ。",
+  "textbook_sections": [
+   "5.6",
+   "12.6"
+  ],
+  "unit_ids": [
+   "E12-0063",
+   "E12-0064",
+   "E12-0066",
+   "E12-0168"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q024",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "FY2025 の親会社グループの電気使用量は 757,844MWh、うち CO2フリー等は 66,642MWh である。CO2フリー等の比率 r（%）を小数第2位まで求めよ。モデルでこの r はどの変数に当たり、RED 共通モデルA に照らすとどの段階と位置付けられるか。",
+  "textbook_sections": [
+   "5.6",
+   "13.2",
+   "15.2"
+  ],
+  "unit_ids": [
+   "E12-0046",
+   "E12-0064",
+   "E12-0184",
+   "E12-0196"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q025",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "5.6 節の表で FY2022→FY2023 を読む。電気使用量、Scope2（マーケット基準）、Scope2（ロケーション基準）はそれぞれ増えたか減ったか。この観察から原本はどのような読みを導いているか。その読みの証拠の強さも答えよ。",
+  "textbook_sections": [
+   "5.6",
+   "7.1"
+  ],
+  "unit_ids": [
+   "E12-0061",
+   "E12-0062",
+   "E12-0067",
+   "E12-0134"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q026",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "次の文は正しいか、誤りか。理由とともに答えよ。「FY2025 の親会社グループの Scope1 は、有価証券報告書と環境データ頁とで同じ値が開示されている。」",
+  "textbook_sections": [
+   "5.6",
+   "10.3"
+  ],
+  "unit_ids": [
+   "E12-0068"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q027",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "統合報告書2026の目標「CO2排出量の2030年度30%削減（2022年度比）」を Scope1+2（マーケット基準）に当てはめる。5.6 節の表の FY2022 値から2030年度の水準（t）を求めよ（小数第1位まで）。また、FY2025 の Scope1+2（467,199t）は基準年比で何%の削減か（小数第1位）。",
+  "textbook_sections": [
+   "5.7"
+  ],
+  "unit_ids": [
+   "E12-0077",
+   "E12-0061",
+   "E12-0064"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q028",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "親会社グループの Scope3 合計は FY2022 が 839,568t、FY2025 が 1,077,974t である。3年間の増加率（%）を小数第1位まで求めよ。また、Scope3 の開示の形と、それが東武不動産の分析で重要になる理由を述べよ。",
+  "textbook_sections": [
+   "5.7",
+   "2.2"
+  ],
+  "unit_ids": [
+   "E12-0076",
+   "E12-0075"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q029",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "統合報告書2026 の GHG の対象範囲は何と注記されているか。また、その全文に出現しない語を三つ挙げよ。",
+  "textbook_sections": [
+   "5.7"
+  ],
+  "unit_ids": [
+   "E12-0077",
+   "E12-0075"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q030",
+  "type": "資料・グラフ読み取り",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "教材 6.4 節の表に従い、WLC の段階ごとの主な担い手を答えよ。(1) 資材・建設（A1〜A5）、(2) 使用（B6 運用エネルギー）、(3) 更新（B4〜B5）。",
+  "textbook_sections": [
+   "6.4"
+  ],
+  "unit_ids": [
+   "E12-0079",
+   "E12-0080",
+   "E12-0081",
+   "E12-0082"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q031",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "回転経路の物件で、東武不動産の LCC 上の負担が主に初期費用と短期の保有コストに限られるのはなぜか。時間スケールの比較で説明し、この議論の前提にある数値の性格と、議論が当てはまりにくい経路を述べよ。",
+  "textbook_sections": [
+   "6.4",
+   "13.4"
+  ],
+  "unit_ids": [
+   "E12-0083",
+   "E12-0178",
+   "E12-0179",
+   "E12-0192"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q032",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例 K-RED-E-003（三菱地所レジデンス）は何を示したか。この反例によって、旧版 H-TOBU_REAL_ESTATE-E-02 の何が維持できなくなり、何は維持されたか。旧版が転用先で受けた判定も答えよ。",
+  "textbook_sections": [
+   "6.4",
+   "12.1",
+   "15.1"
+  ],
+  "unit_ids": [
+   "E12-0085",
+   "E12-0158",
+   "E12-0148"
+  ],
+  "hypothesis_ids": [
+   "H-TOBU_REAL_ESTATE-E-02",
+   "H-RED-E-07"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q033",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例 K-RED-E-007 とは何か。旧版 H-TOBU_REAL_ESTATE-E-01（設備実務は内製されず分散）に対してこの反例が突き付けた問題と、未使用データによる再検証（V-TOBU_REAL_ESTATE-ER-002）の結果、改訂版がどのような形で述べるようになったかを説明せよ。",
+  "textbook_sections": [
+   "12.2",
+   "4.5",
+   "9.1"
+  ],
+  "unit_ids": [
+   "E12-0159",
+   "E12-0107",
+   "E12-0146",
+   "E12-0147"
+  ],
+  "hypothesis_ids": [
+   "H-TOBU_REAL_ESTATE-E-01",
+   "H-RED-E-06"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q034",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "改訂版 H-RED-E-07 は、売主が環境性能に投資・開示するかの分岐変数を何に置いているか。旧版の分岐変数と対比し、東武グループでその分岐変数がどの状態にあるかを述べよ。",
+  "textbook_sections": [
+   "6.4",
+   "9.2",
+   "12.1"
+  ],
+  "unit_ids": [
+   "E12-0084",
+   "E12-0149",
+   "E12-0145"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-07",
+   "H-TOBU_REAL_ESTATE-E-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q035",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "設備に関わる技術判断の「四者配置」の四者を、それぞれの担う判断とともに挙げよ。",
+  "textbook_sections": [
+   "6.5"
+  ],
+  "unit_ids": [
+   "E12-0120",
+   "E12-0121",
+   "E12-0122",
+   "E12-0123",
+   "E12-0124"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E12-Q036",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "四者配置のうち (d) 東武不動産本体の技術判断は、公開資料上どの水準にとどまるとされるか。その下支えとなっているものは何か。また、人材形成の面で原本が「区別する必要がある」とした二つのことは何か。",
+  "textbook_sections": [
+   "6.5"
+  ],
+  "unit_ids": [
+   "E12-0125",
+   "E12-0127",
+   "E12-0128"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q037",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "空欄を埋めよ。東武不動産の事業価値は、取得—改装/開発—売却の（ ① ）と回転速度、PM・駐車場の手数料・賃料、街づくりによる（ ② ）の三つで生まれる。技術→性能指標→資産価値→資本配分の連鎖は「（ ③ ）」の段で途切れており、その要因として三つの抵抗、すなわち（ ④ ）（親会社連結）、（ ⑤ ）（外部設計施工、グループ別法人の設備管理）、（ ⑥ ）（回転周期と設備寿命の不一致）がある。",
+  "textbook_sections": [
+   "6.6"
+  ],
+  "unit_ids": [
+   "E12-0096",
+   "E12-0097",
+   "E12-0098",
+   "E12-0099",
+   "E12-0100",
+   "E12-0101",
+   "E12-0102",
+   "E12-0103"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E12-Q038",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "「三つの抵抗」による説明には、二つの重要な限定が付いている。一つは三つの抵抗のうちの一つが当てはまりにくい経路、もう一つは連鎖が途切れて見えることの意味についての限定である。それぞれ説明せよ。",
+  "textbook_sections": [
+   "6.6",
+   "14.3"
+  ],
+  "unit_ids": [
+   "E12-0103",
+   "E12-0104",
+   "E12-0213"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q039",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "主要知見のうち、(1)「知識所在の法人分離」、(2)「許認可と実務の乖離」、(3)「開示の空白の持続」はそれぞれ何を観測したものか。具体的な件数・案件数を含めて答えよ。",
+  "textbook_sections": [
+   "7.1",
+   "5.9"
+  ],
+  "unit_ids": [
+   "E12-0131",
+   "E12-0132",
+   "E12-0133"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q040",
+  "type": "選択",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "主要知見の証拠の強さと解釈について、教材 7.1 節の記述に合うものを一つ選べ。",
+  "choices": [
+   "ア 知見4（親会社の会計回路）は、証拠の強さが「弱（推論・推定・解釈）」に分類されている",
+   "イ 知見5（建物簿価の約2.5倍化）は推論のみで、一次資料による確認は無い",
+   "ウ 知見6（賃借土地41,768m²）の面積は推定値である",
+   "エ 知見5の簿価増加は、長期保有物件の増加を意味することが有報で確認された"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E12-0134",
+   "E12-0135",
+   "E12-0136",
+   "E12-0087"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q041",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "W1B（補充収集）は凍結スナップショットに対していくつかの矛盾を指摘した。(1)「設備管理・施工は親会社グループ別法人が担う」と自社の許認可の不整合、(2) 従業員数226名と144人の不一致、(3) 回転型の描像と建物簿価の約2.5倍化、の三つについて、原本はそれぞれどう対応したか。",
+  "textbook_sections": [
+   "7.2"
+  ],
+  "unit_ids": [
+   "E12-0138",
+   "E12-0139",
+   "E12-0140"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q042",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本は、東武不動産の設備・環境面の構造を「技術の非内製」そのものではないとする。では何と特徴づけているか。三つの境界を挙げて説明し、そのずれを埋めうる仕組みの例と、東武グループでの観察状況を述べよ。",
+  "textbook_sections": [
+   "7.3"
+  ],
+  "unit_ids": [
+   "E12-0144",
+   "E12-0145"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-07"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q043",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "W1 の独立初期考察で立てられた4仮説（H-TOBU_REAL_ESTATE-E-01〜E-04）について、それぞれの本タスク後の状態（旧版か、何に置き換えられたか、維持されているか）を答えよ。",
+  "textbook_sections": [
+   "8.1",
+   "9.1"
+  ],
+  "unit_ids": [
+   "E12-0146",
+   "E12-0148",
+   "E12-0150",
+   "E12-0151"
+  ],
+  "hypothesis_ids": [
+   "H-TOBU_REAL_ESTATE-E-01",
+   "H-TOBU_REAL_ESTATE-E-02",
+   "H-TOBU_REAL_ESTATE-E-03",
+   "H-TOBU_REAL_ESTATE-E-04"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q044",
+  "type": "選択",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "現行仮説とその判定の組合せとして正しいものを一つ選べ。",
+  "choices": [
+   "ア H-RED-E-07 ― inconclusive",
+   "イ H-RED-E-08 ― supports",
+   "ウ H-RED-E-10 ― contradicts",
+   "エ H-RED-E-06 ― mixed"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.2",
+   "17.2"
+  ],
+  "unit_ids": [
+   "E12-0147",
+   "E12-0149",
+   "E12-0152",
+   "E12-0155",
+   "E12-0154"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-06",
+   "H-RED-E-07",
+   "H-RED-E-08",
+   "H-RED-E-10",
+   "H-TOBU_REAL_ESTATE-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q045",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "次の文は正しいか、誤りか。理由とともに答えよ。「H-RED-E-06 は supports と判定されたので、東武不動産では設計・監理・施工を外部に委ねることが法則として確立した。」",
+  "textbook_sections": [
+   "9.2",
+   "11.1",
+   "9.3"
+  ],
+  "unit_ids": [
+   "E12-0147",
+   "E12-0161",
+   "E12-0200"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-06"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q046",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-RED-E-07 の検証で、条件（グループの GHG・目標は Scope1+2 のみ）も結果（第三弾・1年分のリリースに環境仕様なし）も予測どおりだった。それにもかかわらず、判定が supports（弱い）から inconclusive に改められたのはなぜか。「識別力」と「2×2 の表」を用いて説明せよ。",
+  "textbook_sections": [
+   "10.2",
+   "11.2"
+  ],
+  "unit_ids": [
+   "E12-0162"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-07"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q047",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "仮に東武グループが Scope3 カテゴリー内訳を開示し、カテゴリー11を目標対象に含めたとする。(1) H-RED-E-07 の予測2では何が起こりうるか。(2) 目標化から2年たっても東武不動産の新規開発物件で ZEH-M 等の採用・表示が無かった場合、H-RED-E-07 と分岐変数の解釈はどうなるか。(3) この整理は「予測」として扱ってよいか。",
+  "textbook_sections": [
+   "16.1",
+   "9.3",
+   "16.2"
+  ],
+  "unit_ids": [
+   "E12-0199",
+   "E12-0162",
+   "E12-0198"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-07"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q048",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-RED-E-10（再エネ置換で FY2026 の Scope2 が30%以上減少）を判定する場面を考える。以下は教材用の仮定値（実データではない）：FY2026 の Scope2（マーケット基準）236,000t、電気使用量 745,000MWh。FY2025 の実データは Scope2 344,841t、電気使用量 757,844MWh（5.6 節）。Scope2 の減少率（%）を小数第2位まで求め、電気使用量の変化率と合わせて、原本の判定条件に照らすと支持・反証のどちらに当たるか答えよ。結果が東武不動産について何を意味するかも述べよ。",
+  "textbook_sections": [
+   "9.3",
+   "16.1"
+  ],
+  "unit_ids": [
+   "E12-0202",
+   "E12-0155"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-10"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q049",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "H-RED-E-10 の判定条件「Scope2 が FY2025 の 344,841t から30%以上減る」を満たす FY2026 の Scope2 の上限値（t）を小数第1位まで求めよ。",
+  "textbook_sections": [
+   "9.3"
+  ],
+  "unit_ids": [
+   "E12-0202"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-10"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q050",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "W6V の独立検証（V-VAL-E-011）で、野村不動産は2023〜2025年に本体名義の空調成果が10件あり、3年5件の閾値を超えた。それでも H-TOBU_REAL_ESTATE-ER-01 の反証条件が成立しなかったのはなぜか。また、この例はどう位置付けられ、仮説の一般化の範囲にどう影響したか。",
+  "textbook_sections": [
+   "11.5",
+   "15.3"
+  ],
+  "unit_ids": [
+   "E12-0166"
+  ],
+  "hypothesis_ids": [
+   "H-TOBU_REAL_ESTATE-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q051",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-RED-E-09（技術成果は本体でなく専門子会社名義）から H-TOBU_REAL_ESTATE-ER-01 への改訂について、森ビルと東武グループの観察を比較して説明せよ。改訂版の分岐変数は何か。",
+  "textbook_sections": [
+   "12.3",
+   "15.3",
+   "11.3"
+  ],
+  "unit_ids": [
+   "E12-0153",
+   "E12-0160",
+   "E12-0163",
+   "E12-0154"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-09",
+   "H-TOBU_REAL_ESTATE-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q052",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-XE-01 の検定（V-TOBU_REAL_ESTATE-ER-006）で、建物管理受託会社（東武ビルマネジメント）の J-STAGE 件数が0件だったことは、共通モデル M1 の「運転者型」の読み方にどう影響したか。",
+  "textbook_sections": [
+   "11.3",
+   "5.9"
+  ],
+  "unit_ids": [
+   "E12-0163",
+   "E12-0118"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q053",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-XE-03（ΔScope1+2 は資産・定義・調達・効率の和で、効率項は小さい）の検証結果は mixed だった。(1) 支持された点、(2) 判定できなかった点、(3) 反証条件の成否、(4) 大林組の反例 K-OBAYASHI-ER-001 が何を指摘し、本報告の読みに影響したか、を答えよ。",
+  "textbook_sections": [
+   "11.4",
+   "12.5",
+   "9.3"
+  ],
+  "unit_ids": [
+   "E12-0164",
+   "E12-0171",
+   "E12-0157"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q054",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "本文執筆後に H-XE-01 と H-XE-03 の後継版が登録された。それぞれの後継版の名前と、本文の記述への影響確認の結果（要約）を答えよ。また、V-TOBU_REAL_ESTATE-ER-006・ER-007 は後継版の検定と言えるか。",
+  "textbook_sections": [
+   "12.5",
+   "9.1"
+  ],
+  "unit_ids": [
+   "E12-0169",
+   "E12-0170",
+   "E12-0171",
+   "E12-0172",
+   "E12-0156"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-ALL-E-01",
+   "H-XE-03",
+   "H-ALL-EF-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q055",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "次の文は正しいか、誤りか。理由とともに答えよ。「旧版 H-TOBU_REAL_ESTATE-E-04 は PCF の熱負荷リスクが確認されたため、H-RED-E-08 に強化され、H-RED-E-08 は supports と判定された。」",
+  "textbook_sections": [
+   "12.4",
+   "11.6",
+   "9.3"
+  ],
+  "unit_ids": [
+   "E12-0142",
+   "E12-0151",
+   "E12-0152",
+   "E12-0165"
+  ],
+  "hypothesis_ids": [
+   "H-TOBU_REAL_ESTATE-E-04",
+   "H-RED-E-08"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q056",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "本タスク（W5）が、仮説の作成者が使っていない資料として追加したものを三つ挙げよ。また W7 修正では何を再取得・再読し、何を反映したか。",
+  "textbook_sections": [
+   "10.1",
+   "10.2"
+  ],
+  "unit_ids": [
+   "E12-0017",
+   "E12-0018"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q057",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "構造モデルの変数 P・F・K・K_l を説明せよ。とくに K と K_l の違いと、両者の単位がそろわない点を述べよ。",
+  "textbook_sections": [
+   "13.2"
+  ],
+  "unit_ids": [
+   "E12-0174",
+   "E12-0175",
+   "E12-0176",
+   "E12-0177"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q058",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "構造モデルの変数 R_b・R_d・D・L・G を、それぞれ意味と比喩上の役割とともに説明せよ。現状の D の値と、R_b の根拠の性格も答えよ。",
+  "textbook_sections": [
+   "13.2",
+   "13.3"
+  ],
+  "unit_ids": [
+   "E12-0181",
+   "E12-0182",
+   "E12-0183",
+   "E12-0184",
+   "E12-0180"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q059",
+  "type": "選択",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "構造モデルの τ_e（設備の更新周期 15〜35年）の根拠の性格として正しいものを一つ選べ。",
+  "choices": [
+   "ア 証拠IDの無い仮定値で、DHC・熱源の更新周期の一般値を借用したもの",
+   "イ 東武不動産の物件の設備更新実績の平均値",
+   "ウ 親会社有報の主要設備表に記載された耐用年数",
+   "エ 指標台帳に登録された東武不動産の数値"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "13.4",
+   "6.4"
+  ],
+  "unit_ids": [
+   "E12-0179",
+   "E12-0192"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q060",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "以下は教材用の仮定値（実データではない）：ある回転経路の物件の回転周期 τ_t を3年とする。τ_e には原本の仮定値の下限15年を使う。τ_e/τ_t を求め、この比が意味することを述べよ。また、原本が示す時間遅れの構成（着工→竣工、竣工→売却、設備更新、親会社の調達変更）を答えよ。",
+  "textbook_sections": [
+   "13.4",
+   "13.2"
+  ],
+  "unit_ids": [
+   "E12-0178",
+   "E12-0179",
+   "E12-0192",
+   "E12-0188"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q061",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "構造モデルで、設備性能が開示・採用 D に至るまでの経路を、二つの抵抗を使って述べよ。また、D へのバイパス候補を三つ挙げ、G と L がモデル上どう位置付けられているかを答えよ。",
+  "textbook_sections": [
+   "13.3"
+  ],
+  "unit_ids": [
+   "E12-0185",
+   "E12-0186"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q062",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "構造モデルの主要な関係のうち、保有容量 K の拡大と賃借運営容量 K_l について、それぞれ D への誘因がどう変わるとされるかを因果の順に説明せよ。K_l の部分の記述の性格と、主要な関係全体の証拠の強さも答えよ。",
+  "textbook_sections": [
+   "13.3",
+   "16.2",
+   "14.4"
+  ],
+  "unit_ids": [
+   "E12-0187"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q063",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "構造モデルは熱回路の語彙（駆動差・流れ・容量・抵抗・遅れ）を使うが、類推には破綻する点がある。原本が挙げる破綻点を四つ以上挙げよ。そのうえで「抵抗が大きいと出力が小さい」という表現をどう読むべきかを述べよ。",
+  "textbook_sections": [
+   "13.6"
+  ],
+  "unit_ids": [
+   "E12-0189",
+   "E12-0190",
+   "E12-0191",
+   "E12-0192",
+   "E12-0193"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q064",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "構造モデルの適用範囲を述べよ。また、共通モデル M5 で東武不動産を「通過者」と特徴づけることには、どのような限定が付いているか。",
+  "textbook_sections": [
+   "13.6",
+   "14.4",
+   "15.2"
+  ],
+  "unit_ids": [
+   "E12-0197",
+   "E12-0195",
+   "E12-0103"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q065",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本が挙げる主な限界6点を、それぞれ簡潔に述べよ。",
+  "textbook_sections": [
+   "14.1"
+  ],
+  "unit_ids": [
+   "E12-0221",
+   "E12-0222",
+   "E12-0223",
+   "E12-0224",
+   "E12-0225",
+   "E12-0226"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q066",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "管理物件・自社保有物件のエネルギー使用量が得られなかった理由は何か。また、そのことを「東武不動産には個社のエネルギーデータが存在しない」と書いてはならない理由を述べよ。あわせて、本報告の物理面の記述全般の性格を答えよ。",
+  "textbook_sections": [
+   "14.1",
+   "1.3",
+   "14.4"
+  ],
+  "unit_ids": [
+   "E12-0020",
+   "E12-0021",
+   "E12-0073",
+   "E12-0074"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q067",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "次の文は正しいか、誤りか。理由とともに答えよ。「原本の結論は、東武不動産では設備性能が事業価値に結び付いていないことを証明した、というものである。」",
+  "textbook_sections": [
+   "14.3",
+   "6.6",
+   "17.3"
+  ],
+  "unit_ids": [
+   "E12-0213",
+   "E12-0104"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q068",
+  "type": "選択",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "原本が「未確認として残る事項」に含めていないものを一つ選べ。",
+  "choices": [
+   "ア 建設業許可の許可業種",
+   "イ 地域熱供給との契約関係",
+   "ウ 自社保有の建物簿価が増えた理由",
+   "エ 東武不動産が東武鉄道の持株比率100%の子会社であること"
+  ],
+  "textbook_sections": [
+   "14.3",
+   "4.1"
+  ],
+  "unit_ids": [
+   "E12-0212",
+   "E12-0004"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q069",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "領域ごとの限界のうち、(1) WLC・LCA、(2) 事業価値、(3) 空調・換気について、それぞれ何が欠けているために何が判断できないとされているか。",
+  "textbook_sections": [
+   "14.2"
+  ],
+  "unit_ids": [
+   "E12-0086",
+   "E12-0105",
+   "E12-0055"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q070",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "三菱地所グループとの比較について答えよ。(1) 設備設計監理の内製について三菱地所本体と東武不動産はどう違い、その差は何に対応すると考えられているか。(2) 環境指標と人的資本指標の開示について、東武不動産と同じ型とされるのはどの会社で、どのような非対称か。",
+  "textbook_sections": [
+   "15.1",
+   "15.3",
+   "6.5",
+   "11.6"
+  ],
+  "unit_ids": [
+   "E12-0126",
+   "E12-0125",
+   "E12-0112"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q071",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "共通モデル M1（知識所在）と M5（運用価値の帰属）に照らして、東武不動産とグループ内の熱供給子会社はそれぞれどこに位置付けられるか。M5 での東武不動産の固有性と、その限定を述べよ。",
+  "textbook_sections": [
+   "15.2"
+  ],
+  "unit_ids": [
+   "E12-0194",
+   "E12-0195"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q072",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "次の三つの条件がそれぞれ成立した場合、構造モデルのどの変数（または経路）が動くとされ、何が起こりうるか答えよ。(1) FY2026 以降の親会社有報で建物簿価がさらに増え、売却を前提としない長期保有の物件が明示される。(2) 投資家が取得要件として省エネ認証を求める、または性能表示が制度で強化される。(3) 押上・錦糸町地区で東武不動産の物件が熱供給の需要家となる契約が公表される。最後に、FY2026 に Scope2 が大きく減った場合（将来像4）に東武不動産について言えないことを述べよ。",
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "13.6"
+  ],
+  "unit_ids": [
+   "E12-0200",
+   "E12-0201",
+   "E12-0203",
+   "E12-0190",
+   "E12-0202"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-06",
+   "H-RED-E-08",
+   "H-RED-E-10"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q073",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材用の架空の設定（実在企業の情報ではない）：ある鉄道会社の不動産子会社 Y は、物件パンフレットに ZEH や断熱等級の記載が無く、環境データは親会社の連結値（Scope1+2 のみ）でしか開示されていない。物件の一部は売却し、一部は賃借して運営している。Y の設備・環境面を東武不動産の章の考え方で読むとき、確かめるべき点を順に挙げ、とくに避けるべき読み違いを二つ述べよ。",
+  "textbook_sections": [
+   "16.3",
+   "1.3",
+   "6.5"
+  ],
+  "unit_ids": [
+   "E12-0120",
+   "E12-0101",
+   "E12-0084",
+   "E12-0083",
+   "E12-0103",
+   "E12-0222",
+   "E12-0134"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q074",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本の結論を、(1) 企業の構造、(2) 設備の技術判断と実務の分かれ方、(3) 所有しない運営経路、(4) 許認可と実務、(5) 知識所在の一般化、(6) 回転型と環境開示、(7) 親会社グループの排出変化、の7点に分けて述べよ。",
+  "textbook_sections": [
+   "11.7",
+   "17.1"
+  ],
+  "unit_ids": [
+   "E12-0204",
+   "E12-0205",
+   "E12-0206",
+   "E12-0207",
+   "E12-0208",
+   "E12-0209",
+   "E12-0210",
+   "E12-0211"
+  ],
+  "hypothesis_ids": [
+   "H-RED-E-06",
+   "H-RED-E-07",
+   "H-TOBU_REAL_ESTATE-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q075",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "東武不動産の特許・意匠・商標・CiNii の件数を答えよ。また J-STAGE の著者所属検索で、東武エネルギーマネジメント、錦糸町熱供給、東武不動産、東武ビルマネジメント、西池袋熱供給の件数をそれぞれ答えよ。",
+  "textbook_sections": [
+   "5.9"
+  ],
+  "unit_ids": [
+   "E12-0113",
+   "E12-0114",
+   "E12-0115",
+   "E12-0116",
+   "E12-0117",
+   "E12-0118",
+   "E12-0119"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q076",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "東武不動産の売上と社員数について、教材に示された値と、社員数に関する資料間の不一致の扱いを答えよ。また、PM 事業が受け持つ物件の規模と形態を答えよ。",
+  "textbook_sections": [
+   "4.3",
+   "7.2"
+  ],
+  "unit_ids": [
+   "E12-0039",
+   "E12-0040",
+   "E12-0139"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E12-Q077",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "(1) 東武不動産個社の設備投資額と研究開発費について、親会社有報から何がわかり何がわからないか。(2) 新規開発物件の価値連鎖の担い手を段階ごとに挙げ、賃借・マスターリースで運営する資産の価値連鎖との違いを述べよ。",
+  "textbook_sections": [
+   "5.8"
+  ],
+  "unit_ids": [
+   "E12-0088",
+   "E12-0089",
+   "E12-0092"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ }
+]

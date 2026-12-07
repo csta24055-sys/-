@@ -1,0 +1,2338 @@
+[
+ {
+  "id": "G17-Q001",
+  "answer": "起源は1873年の大倉組商会。1946年に現商号へ改称した。",
+  "reasoning": "教材4.1は、起源を1873年の大倉組商会とし、1917年に株式会社大倉土木組が設立され、1946年に現商号へ改称したと示す（G17-0003）。章の結論（17.1、G17-0228）も1873年の大倉組商会を起源とする。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "4.2"
+  ],
+  "original_location": "G17-0003（reports/general/17_TAISEI.md L9-9）；G17-0228（reports/general/17_TAISEI.md L406-410）",
+  "evidence_ids": [
+   "C-TAISEI-G2-022",
+   "C-TAISEI-G-001",
+   "C-TAISEI-G-003",
+   "C-TAISEI-G-011",
+   "C-GCN-G-003",
+   "C-TAISEI-G-023",
+   "C-TAISEI-GR-002",
+   "C-TAISEI-GR-006",
+   "C-TAISEI-G2-001",
+   "C-TAISEI-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "1917年（株式会社大倉土木組の設立）を起源や改称の年と取り違えやすい。",
+  "conditions": "社名の由来などは同社自身の記述である（4.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q002",
+  "answer": "イ",
+  "reasoning": "教材4.1は、2026年3月末時点で親会社も支配株主もなく、大株主の上位は信託銀行の信託口（15.47%・6.02%）、取引先持株会（3.79%）、社員持株会（2.21%）で、単一の支配的株主はいないとする（G17-0004）。アは「親会社なし」に、ウは筆頭が信託口である点に、エは「単一の支配的株主はいない」に反する。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G17-0004（reports/general/17_TAISEI.md L10-10）",
+  "evidence_ids": [
+   "C-TAISEI-G-009",
+   "C-TAISEI-G-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "1949年の社員株主制度（4.2）から、社員持株会が筆頭株主だと誤解しやすい。",
+  "conditions": "株主構成は企業自身の開示のみによる（第三者資料による支持なし）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q003",
+  "answer": "連結は親会社と子会社をまとめた企業集団の値、単体は親会社（提出会社）だけの値。原本は売上高・営業利益・ROE などを連結値、受注高・完成工事利益率（単体建築粗利率・単体土木粗利率）・配当・提出会社従業員を単体値として区別する。FY2025は2025年4月〜2026年3月、FY2026上期は2026年4〜9月。",
+  "reasoning": "教材2.2は原本の区別（G17-0006）を示し、表2の読み方でも連結値と単体値（単体建築粗利率・単体土木粗利率、G17-0072・G17-0073）が混在すると注意する（5.2）。年度の定義も G17-0006。FY2026は上期実績と会社予想で通期確定値ではない（G17-0193）。",
+  "prerequisites": [
+   "教材2.2節の内容"
+  ],
+  "textbook_sections": [
+   "2.2",
+   "5.2"
+  ],
+  "original_location": "G17-0006（reports/general/17_TAISEI.md L12-12）；G17-0072（reports/general/17_TAISEI.md L119-119）；G17-0073（reports/general/17_TAISEI.md L120-120）；G17-0193（reports/general/17_TAISEI.md L322-322）",
+  "evidence_ids": [
+   "M-TAISEI-G-066",
+   "M-TAISEI-G-067",
+   "M-TAISEI-G-068",
+   "M-TAISEI-G-069",
+   "M-TAISEI-G-070",
+   "M-TAISEI-G-071",
+   "M-TAISEI-G-072",
+   "M-TAISEI-G-073",
+   "M-TAISEI-G-074",
+   "M-TAISEI-G-075"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "表2の粗利率を連結のセグメント利益率と読み違えやすい。FY2025を2025年1〜12月と読む誤りも多い。",
+  "conditions": "FY2026の値は通期確定値ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q004",
+  "answer": "①75 ②東洋建設 ③12",
+  "reasoning": "教材4.1：連結子会社は75社。前中計期間に佐藤秀とピーエス三菱が、2025年9月30日に東洋建設が公開買付けで連結子会社となり、同年12月に完全子会社化された（G17-0005）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G17-0005（reports/general/17_TAISEI.md L11-11）",
+  "evidence_ids": [
+   "M-TAISEI-G2-036",
+   "C-TAISEI-G-039",
+   "C-TAISEI-G2-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ピーエス三菱（前中計期間に連結化）と東洋建設を取り違えやすい。",
+  "conditions": "連結範囲はM&Aで不連続に変わるので、前年比較では範囲の差に注意する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q005",
+  "answer": "約55.86%。取得価格の半分以上が、取得した純資産を上回る部分（のれん）である。",
+  "reasoning": "73,558÷131,684×100＝55.86%（G17-0019）。教材3.1はのれんを「買収価格のうち、取得した純資産を上回る部分」と定義する。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "3.1"
+  ],
+  "original_location": "G17-0019（reports/general/17_TAISEI.md L33-33）；G17-0005（reports/general/17_TAISEI.md L11-11）",
+  "evidence_ids": [
+   "C-TAISEI-G2-001",
+   "C-TAISEI-G2-002",
+   "C-TAISEI-G2-003",
+   "M-TAISEI-G2-036",
+   "C-TAISEI-G-039"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母と分子を逆にする（約179%）。百万円と億円の単位を混同する。",
+  "conditions": "原本の数値による単純比率で、のれんの評価や減損の判断ではない。",
+  "check": {
+   "expr": "73558/131684*100",
+   "expected": "55.86",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q006",
+  "answer": "前年同期は東洋建設を含まないため、増収の一部は連結範囲の拡大による。これは構造モデルの「境界 B」（連結範囲の変更）の変化で、内部成長とは区別して扱う必要がある。",
+  "reasoning": "教材5.4は、前年同期は東洋建設を含まないため、増収の一部は連結範囲の拡大によるとする（G17-0054）。13.3の表5は連結範囲の変更（M&A）を境界 B とし（G17-0207）、16.4の手順5も境界の変化を除くよう求める。東洋建設の連結化は2025年9月30日（G17-0005）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "4.1",
+   "13.3",
+   "16.4"
+  ],
+  "original_location": "G17-0054（reports/general/17_TAISEI.md L91-91）；G17-0207（reports/general/17_TAISEI.md L352-352）；G17-0005（reports/general/17_TAISEI.md L11-11）",
+  "evidence_ids": [
+   "C-TAISEI-GR-002",
+   "C-TAISEI-G2-001",
+   "C-TAISEI-G-039",
+   "M-TAISEI-G2-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "受注増や採算改善だけで増収を説明してしまう。",
+  "conditions": "増収のうち連結範囲の拡大分がいくらかは、教材では分解されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q007",
+  "answer": "エ",
+  "reasoning": "教材2.4は、W5が還元された反例5件の起源再検証（V-TAISEI-GR-001〜005）、未検証だった共有仮説5件の検証（V-TAISEI-GR-006〜010）、FY2026上期資料の追加収集と国交省処分文書の再読を行ったとする（G17-0010）。一方、本タスクで新たに作った H-TAISEI-GR-01・GR-02 は本タスクでは検証していない（G17-0011）。よってエが当たらない。W1・W1B・W2/W4の役割は G17-0007〜0009。",
+  "prerequisites": [
+   "教材2.4節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "10.1",
+   "10.2"
+  ],
+  "original_location": "G17-0010（reports/general/17_TAISEI.md L18-21）；G17-0011（reports/general/17_TAISEI.md L22-22）；G17-0007（reports/general/17_TAISEI.md L15-15）；G17-0008（reports/general/17_TAISEI.md L16-16）；G17-0009（reports/general/17_TAISEI.md L17-17）",
+  "evidence_ids": [
+   "V-TAISEI-GR-001",
+   "V-TAISEI-GR-002",
+   "V-TAISEI-GR-003",
+   "V-TAISEI-GR-004",
+   "V-TAISEI-GR-005",
+   "V-TAISEI-GR-006",
+   "V-TAISEI-GR-007",
+   "V-TAISEI-GR-008",
+   "V-TAISEI-GR-009",
+   "V-TAISEI-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-GR-01",
+   "H-TAISEI-GR-02"
+  ],
+  "common_errors": "新しい仮説を作った段階で検証も済んだと思い込みやすい。",
+  "conditions": "2仮説は作成者以外の検証を待つ（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q008",
+  "answer": "誤",
+  "reasoning": "教材2.4・8.1：W1は共有仮説を見ずに独立初期考察を作って凍結した（スナップショットv1、G17-0007）。参照しておらず、凍結されているので随時更新もされない。",
+  "prerequisites": [
+   "教材2.4節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "8.1"
+  ],
+  "original_location": "G17-0007（reports/general/17_TAISEI.md L15-15）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "後の段階（W2・W4）の他社データ検証と混同しやすい。",
+  "conditions": "凍結スナップショットとW1B補充の矛盾は、5.8で原本が処理している。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q009",
+  "answer": "未確認の事項は「未確認」と書き、推定で埋めない。目的としないのは投資判断、個人の進路選択、企業の優劣比較。",
+  "reasoning": "教材1.3は、原本が「観測事実」「考察」「仮説」「検証結果」「限界」「結論」を分けて書き、未確認の事項は「未確認」と書いて推定で埋めない方針をとるとし、投資判断・個人の進路選択・企業の優劣比較を目的としないと記す（G17-0002）。",
+  "prerequisites": [
+   "教材1.3節の内容"
+  ],
+  "textbook_sections": [
+   "1.3"
+  ],
+  "original_location": "G17-0002（reports/general/17_TAISEI.md L4-4）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「推定で補って記述する」と答えてしまう。",
+  "conditions": "教材も同じ方針をとる（1.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q010",
+  "answer": "C-：主張、M-：数値、S-：資料、H-：仮説、V-：検証、X-：転用、K-：反例。",
+  "reasoning": "教材2.3が原本の記号を示す（G17-0002）。",
+  "prerequisites": [
+   "教材2.3節の内容"
+  ],
+  "textbook_sections": [
+   "2.3"
+  ],
+  "original_location": "G17-0002（reports/general/17_TAISEI.md L4-4）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "X-（転用）と K-（反例）を取り違えやすい。",
+  "conditions": "検証の判定語（supports・mixed・contradicts・inconclusive）とは別の体系である（2.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q011",
+  "answer": "FY2015のROEは15.3%で、FY2024の13.8%を上回っていたため訂正した。最新年度の高収益は、FY2015〜FY2020の高収益期と同じ水準帯に戻ったもの（周期的に現れたもの）で、異例ではないと位置づけた。",
+  "reasoning": "教材5.8の3点目：FY2015のROE15.3%がFY2024の13.8%を上回り、原本は高収益を過去にも周期的に現れたものとして扱う（G17-0021）。表1はFY2011〜FY2015にROEが0.4%から15.3%に回復したと示す（G17-0030）。6.1は最新年度の高収益をFY2015〜FY2020と同じ水準帯への戻りとする（G17-0062）。W1Bの補充記録が矛盾・欠落を6点挙げ、原本が処理した（G17-0018）。",
+  "prerequisites": [
+   "教材5.8節の内容"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "6.1",
+   "4.2",
+   "16.5"
+  ],
+  "original_location": "G17-0021（reports/general/17_TAISEI.md L35-35）；G17-0062（reports/general/17_TAISEI.md L101-101）；G17-0018（reports/general/17_TAISEI.md L32-32）；G17-0030（reports/general/17_TAISEI.md L54-54）",
+  "evidence_ids": [
+   "C-TAISEI-G2-024",
+   "C-TAISEI-G2-025",
+   "C-GCN-G-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025のROE18.7%だけを見て「やはり史上最高」とし、訂正の対象（FY2024の13.8%）を読み落とす。",
+  "conditions": "比較できる長期系列は有報の範囲に限られ、FY2010以前の財務系列は未取得である（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q012",
+  "answer": "連結有報のセグメント表では建築の内部売上高は27,439→25,882百万円と減っており、急増が見られなかったため。そこで区分変更の可能性を採らず、FY2025の建築利益の回復を実際の採算改善として扱った。",
+  "reasoning": "教材5.8の2点目（G17-0020）。ただし databook 側のどの数値が急増に見えたかは未特定である。",
+  "prerequisites": [
+   "教材5.8節の内容"
+  ],
+  "textbook_sections": [
+   "5.8"
+  ],
+  "original_location": "G17-0020（reports/general/17_TAISEI.md L34-34）",
+  "evidence_ids": [
+   "C-TAISEI-G2-004",
+   "C-TAISEI-G-020",
+   "C-TAISEI-G2-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「区分変更で見かけ上回復した」と逆に読んでしまう。",
+  "conditions": "databook側のどの数値が急増に見えたかは未特定のまま残る。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q013",
+  "answer": "東洋建設の取得が主因。無形固定資産は27,538→116,200百万円に増え、投資CFは▲195,895百万円（約▲1,959億円）だった。",
+  "reasoning": "教材5.8の1点目（G17-0019）と5.3の財務（投資CFは東洋建設の取得で▲1,959億円、G17-0052）。",
+  "prerequisites": [
+   "教材5.8節の内容"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "5.3"
+  ],
+  "original_location": "G17-0019（reports/general/17_TAISEI.md L33-33）；G17-0052（reports/general/17_TAISEI.md L87-87）",
+  "evidence_ids": [
+   "C-TAISEI-G2-001",
+   "C-TAISEI-G2-002",
+   "C-TAISEI-G2-003",
+   "C-TAISEI-G-054"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "投資CFの悪化を開発用地の取得だけで説明してしまう。",
+  "conditions": "百万円表記と億円表記の換算に注意する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q014",
+  "answer": "誤",
+  "reasoning": "教材5.8の4点目：FY2015の12項目を並べる形から、FY2025は「人的基盤の確保」「独占禁止法違反」「労働環境」を独立項目とする体系になったが、リニア事件が改訂の原因かどうかは証拠がなく断定しない（G17-0022）。",
+  "prerequisites": [
+   "教材5.8節の内容"
+  ],
+  "textbook_sections": [
+   "5.8"
+  ],
+  "original_location": "G17-0022（reports/general/17_TAISEI.md L36-36）",
+  "evidence_ids": [
+   "C-TAISEI-G2-013",
+   "C-TAISEI-G2-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時期が重なるため因果を断定してしまう。",
+  "conditions": "原本は時期の一致を記録するだけで、原因は未確認としている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q015",
+  "answer": "ウ",
+  "reasoning": "教材4.3：2026年4月に総務部長出身の笠原淳一氏が代表取締役に就き、代表取締役は会長・社長と合わせて3名になった（G17-0024）。原本は技術系一色だった代表権者の構成の変化を示すとしつつ、その意図は未確認とする（G17-0112）。アは出身、イは人数、エは意図の確認について誤り。",
+  "prerequisites": [
+   "教材4.3節の内容"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "5.8"
+  ],
+  "original_location": "G17-0024（reports/general/17_TAISEI.md L42-42）；G17-0112（reports/general/17_TAISEI.md L180-180）",
+  "evidence_ids": [
+   "C-TAISEI-G2-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "変化の「意図」まで原本が確認していると読みやすい。",
+  "conditions": "意図は未確認であり、推定で補わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q016",
+  "answer": "(1) 約▲74.8%、(2) ROEは0.4%→15.3%、自己資本比率は19.5%→31.2%、(3) 9.2〜11.7%、(4) ピーエス三菱・東洋建設。",
+  "reasoning": "表1の各行（G17-0029、G17-0030、G17-0031、G17-0034）。FY2021〜FY2023は建築採算の崩落期で中計目標は未達（G17-0033）。",
+  "prerequisites": [
+   "教材4.2節の内容"
+  ],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "G17-0029（reports/general/17_TAISEI.md L53-53）；G17-0030（reports/general/17_TAISEI.md L54-54）；G17-0031（reports/general/17_TAISEI.md L55-55）；G17-0034（reports/general/17_TAISEI.md L58-58）；G17-0033（reports/general/17_TAISEI.md L57-57）",
+  "evidence_ids": [
+   "M-CORE-055",
+   "C-TAISEI-G2-024",
+   "C-GCN-G-003",
+   "C-TAISEI-G-039",
+   "C-TAISEI-G2-001",
+   "C-TAISEI-G-023",
+   "C-TAISEI-G-016",
+   "C-TAISEI-G-017",
+   "C-TAISEI-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "(3) を5.1のFY2018〜FY2020（9.2〜9.9%）と混同する。",
+  "conditions": "株価は分割調整後・月末値の二次集約データ（5.5）。高収益期の範囲は表1と考察で表記がずれる（6.1の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q017",
+  "answer": "(1) 6.7%、3.8%、2.2%。(2) FY2024 6.2%、FY2025 9.4%。(3) 有報の5期表から算出した系列で、証拠の強さは「弱（推論・推定・解釈）」。",
+  "reasoning": "教材5.1（G17-0039、G17-0040、G17-0035）。前後の局面は FY2011〜13 2.3〜3.7%（G17-0036）、FY2014〜17 4.7%→11.7%（G17-0037）、FY2018〜20 9.2〜9.9%（G17-0038）。",
+  "prerequisites": [
+   "教材5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G17-0035（reports/general/17_TAISEI.md L61-61）；G17-0036（reports/general/17_TAISEI.md L62-62）；G17-0037（reports/general/17_TAISEI.md L63-63）；G17-0038（reports/general/17_TAISEI.md L64-64）；G17-0039（reports/general/17_TAISEI.md L65-65）；G17-0040（reports/general/17_TAISEI.md L66-66）",
+  "evidence_ids": [
+   "C-GCN-G-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "算出値であることを見落とし、一次資料の直接値と同じ強さで扱う。",
+  "conditions": "FY2016〜FY2020の建築・土木別系列の代用でもある（3.1、14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q018",
+  "answer": "FY2012の7,740億円からFY2015の1兆70億円に増え、その後はほぼ1兆円前後で推移した。FY2024には1兆3,774億円へ急増した。",
+  "reasoning": "教材5.1（G17-0041）。FY2024の急増は、のちに初期仮説 H-TAISEI-G-01 の反例として使われる（12.1）。",
+  "prerequisites": [
+   "教材5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G17-0041（reports/general/17_TAISEI.md L68-68）",
+  "evidence_ids": [
+   "M-GCN-G-196",
+   "M-GCN-G-208",
+   "M-GCN-G-232",
+   "M-GCN-G-244"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2024の急増を連結受注高と取り違える（これは単体値）。",
+  "conditions": "単体の受注高であり、連結値と混ぜない（2.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q019",
+  "answer": "615＋234＝849億円（約850億円）。建築セグメントの損失（▲561億円）を吸収した。",
+  "reasoning": "表2：FY2023の土木615億円（G17-0070）、開発234億円（G17-0071）、建築▲561億円（G17-0069）。教材5.2・7.3は、土木と開発の利益（合計約850億円）が建築の損失を吸収したとする（G17-0079、G17-0150）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.2",
+   "7.3"
+  ],
+  "original_location": "G17-0069（reports/general/17_TAISEI.md L116-116）；G17-0070（reports/general/17_TAISEI.md L117-117）；G17-0071（reports/general/17_TAISEI.md L118-118）；G17-0079（reports/general/17_TAISEI.md L127-127）；G17-0150（reports/general/17_TAISEI.md L252-252）",
+  "evidence_ids": [
+   "M-TAISEI-G-051",
+   "M-TAISEI-G-052",
+   "M-TAISEI-G-053",
+   "M-TAISEI-G-054",
+   "M-TAISEI-G-055",
+   "M-TAISEI-G-056",
+   "M-TAISEI-G-057",
+   "M-TAISEI-G-058",
+   "M-TAISEI-G-059",
+   "M-TAISEI-G-060"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "建築の損失を差し引いて「288億円」を答えにしてしまう（問いは合計）。",
+  "conditions": "連結営業利益（265億円）とセグメント利益の合計は調整額があるため一致しない。",
+  "check": {
+   "expr": "615+234",
+   "expected": "849",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q020",
+  "answer": "単体建築粗利率は8.5→3.6→▲1.0→4.4→11.9%と大きく振れ、単体土木粗利率は20.2→20.4→19.8→20.7→23.0%と19.8〜23.0%の狭い範囲で安定している。利益の振れを作るのは建築である。",
+  "reasoning": "表2（G17-0072、G17-0073）。教材6.2は、利益の振れを作るのは建築の採算で、土木と開発が下支えすると考察する（G17-0086）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.2"
+  ],
+  "original_location": "G17-0072（reports/general/17_TAISEI.md L119-119）；G17-0073（reports/general/17_TAISEI.md L120-120）；G17-0086（reports/general/17_TAISEI.md L137-137）",
+  "evidence_ids": [
+   "M-TAISEI-G-066",
+   "M-TAISEI-G-067",
+   "M-TAISEI-G-068",
+   "M-TAISEI-G-069",
+   "M-TAISEI-G-070",
+   "M-TAISEI-G-071",
+   "M-TAISEI-G-072",
+   "M-TAISEI-G-073",
+   "M-TAISEI-G-074",
+   "M-TAISEI-G-075"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "土木の粗利率が高いことと、振れの大きさを混同する。",
+  "conditions": "どちらも単体（提出会社）の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q021",
+  "answer": "12.9pt（▲1.0%→11.9%）。",
+  "reasoning": "11.9−(−1.0)＝12.9pt（G17-0072、17.3）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "17.3"
+  ],
+  "original_location": "G17-0072（reports/general/17_TAISEI.md L119-119）",
+  "evidence_ids": [
+   "M-TAISEI-G-066",
+   "M-TAISEI-G-067",
+   "M-TAISEI-G-068",
+   "M-TAISEI-G-069",
+   "M-TAISEI-G-070"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "▲1.0 の符号を落として 10.9pt とする。",
+  "conditions": "単体の粗利率であり、連結セグメント利益率ではない。",
+  "check": {
+   "expr": "11.9-(-1.0)",
+   "expected": "12.9",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q022",
+  "answer": "約3.23倍。130円→210円→310円→420円（予想）。",
+  "reasoning": "420÷130＝3.23（G17-0077、G17-0059）。7.4は配当が130円→210円→310円→420円（予想）と上がったとする（G17-0153）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.4",
+   "7.4"
+  ],
+  "original_location": "G17-0077（reports/general/17_TAISEI.md L124-124）；G17-0059（reports/general/17_TAISEI.md L96-96）；G17-0153（reports/general/17_TAISEI.md L256-259）",
+  "evidence_ids": [
+   "M-TAISEI-G-076",
+   "M-TAISEI-G-077",
+   "M-TAISEI-G-078",
+   "M-TAISEI-G-079",
+   "M-TAISEI-G-080",
+   "C-TAISEI-GR-007",
+   "C-TAISEI-GR-006",
+   "C-TAISEI-G-029",
+   "C-TAISEI-G-028",
+   "C-TAISEI-G2-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "420円を確定値として扱う。",
+  "conditions": "420円は会社予想であり確定値ではない（5.4、14.3）。",
+  "check": {
+   "expr": "420/130",
+   "expected": "3.23",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q023",
+  "answer": "9,392−8,647＝745億円。完成工事未収入金等（運転資本）が膨らんだため、利益が出ても現金収入が伴わなかった。",
+  "reasoning": "教材5.2：完成工事未収入金等が8,647億円から9,392億円へ膨らんだ（G17-0080）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "G17-0080（reports/general/17_TAISEI.md L128-128）",
+  "evidence_ids": [
+   "C-TAISEI-G-055"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業CFのマイナスを損失と読み違える。",
+  "conditions": "乖離の全額が未収入金の増加で説明されるかは教材では分解されていない。",
+  "check": {
+   "expr": "9392-8647",
+   "expected": "745",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q024",
+  "answer": "売上高1兆7,650億円（目標2兆円）、ROE4.6%（目標10%程度）で未達。要因は低採算の大型工事、価格低下、資材高騰と転嫁の遅れ。",
+  "reasoning": "教材5.2（G17-0081）。表1も FY2021〜FY2023 に中計目標未達とする（G17-0033）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "G17-0081（reports/general/17_TAISEI.md L129-129）；G17-0033（reports/general/17_TAISEI.md L57-57）",
+  "evidence_ids": [
+   "C-TAISEI-G-016",
+   "C-TAISEI-G-017",
+   "C-TAISEI-G-061",
+   "C-TAISEI-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "未達要因に「受注量の急増」を加えてしまう（同社が挙げた要因ではない）。",
+  "conditions": "要因は会社の自己認識である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q025",
+  "answer": "ROEは8.4→5.6→4.6→13.8→18.7%、自己資本比率は44.4→41.1→36.0→35.7→34.9%と低下、有利子負債は2,243→2,017→3,763→3,155→4,635億円と増加傾向。自己資本比率を下げたのは還元とM&Aの両方である。",
+  "reasoning": "表2（G17-0074、G17-0075、G17-0076、売上高 G17-0067、営業利益 G17-0068）。6.3は自己資本比率44.4%→34.9%を還元とM&Aの両方によるとする（G17-0087）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.3"
+  ],
+  "original_location": "G17-0074（reports/general/17_TAISEI.md L121-121）；G17-0075（reports/general/17_TAISEI.md L122-122）；G17-0076（reports/general/17_TAISEI.md L123-123）；G17-0087（reports/general/17_TAISEI.md L138-141）；G17-0068（reports/general/17_TAISEI.md L115-115）；G17-0067（reports/general/17_TAISEI.md L114-114）",
+  "evidence_ids": [
+   "M-TAISEI-G-021",
+   "M-TAISEI-G-022",
+   "M-TAISEI-G-023",
+   "M-TAISEI-G-024",
+   "M-TAISEI-G-025",
+   "M-TAISEI-G-046",
+   "M-TAISEI-G-047",
+   "M-TAISEI-G-048",
+   "M-TAISEI-G-049",
+   "M-TAISEI-G-050"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "自己資本比率の低下を損失（FY2023）だけで説明してしまう。",
+  "conditions": "有利子負債の増加をM&Aと開発用地に分解する作業は未実施（6.3、14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q026",
+  "answer": "売上高2兆891億円（前期比▲3.0%）、営業利益1,880億円（9.0%）、純利益1,700億円、ROE18.7%。2026年度目標（営業利益1,200億円・純利益800億円）を1年前倒しで上回った。単体完成工事利益率は建築11.9%、土木23.0%。",
+  "reasoning": "教材5.3（G17-0048、G17-0050）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G17-0048（reports/general/17_TAISEI.md L83-83）；G17-0050（reports/general/17_TAISEI.md L85-85）",
+  "evidence_ids": [
+   "C-TAISEI-G-023",
+   "C-TAISEI-G-034",
+   "M-TAISEI-G-070",
+   "M-TAISEI-G-075"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025を減収増益ではなく増収と答える。",
+  "conditions": "業績は連結値、完成工事利益率は単体値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q027",
+  "answer": "正",
+  "reasoning": "教材5.3：建築について同社は、不採算工事の減少と工事損失引当金の戻入（275.9億円）で説明する（G17-0049）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "3.1"
+  ],
+  "original_location": "G17-0049（reports/general/17_TAISEI.md L84-84）",
+  "evidence_ids": [
+   "M-TAISEI-G-055",
+   "M-TAISEI-G-060",
+   "M-TAISEI-G-065",
+   "C-TAISEI-G2-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "引当金の戻入を「繰入」と取り違える。",
+  "conditions": "会社の説明であり、原本が独立に確かめた要因分解ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q028",
+  "answer": "(1) 2兆4,362億円、(2) 民間製造業が4,382億円→2,654億円に減った（非製造業は増加）、(3) 約2.3%。",
+  "reasoning": "教材5.3・4.5（G17-0051）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "4.5"
+  ],
+  "original_location": "G17-0051（reports/general/17_TAISEI.md L86-86）",
+  "evidence_ids": [
+   "C-TAISEI-G-024",
+   "C-TAISEI-G-026",
+   "C-TAISEI-G-056"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減少したのを非製造業と取り違える。",
+  "conditions": "(2)(3) は単体値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q029",
+  "answer": "約10.9%減。",
+  "reasoning": "(18,317−16,319)÷18,317×100＝10.91%（G17-0053）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G17-0053（reports/general/17_TAISEI.md L88-88）",
+  "evidence_ids": [
+   "C-TAISEI-G-031",
+   "C-TAISEI-G-029",
+   "C-TAISEI-G-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減少後の株数を分母にして 12.2% とする。",
+  "conditions": "原本の数値による単純計算。",
+  "check": {
+   "expr": "(18317-16319)/18317*100",
+   "expected": "10.9",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q030",
+  "answer": "約182億円（原本は約180億円と記述）。応諾済の約502億円で賄える規模である。",
+  "reasoning": "連結純資産＝2,208÷0.218≒10,128億円。20%は約2,026億円なので、縮減額は2,208−2,208÷0.218×0.2≒182億円（G17-0058）。教材12.3は、20%未満までに必要な縮減を約180億円とし、応諾済の約502億円で賄える規模とする（原本自身の算術による推定、G17-0181）。FY2025末は2,775億円・28.0%（G17-0053）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "12.3"
+  ],
+  "original_location": "G17-0058（reports/general/17_TAISEI.md L95-95）；G17-0181（reports/general/17_TAISEI.md L304-304）；G17-0053（reports/general/17_TAISEI.md L88-88）",
+  "evidence_ids": [
+   "C-TAISEI-GR-006",
+   "K-GCN-G-012",
+   "V-TAISEI-GR-003",
+   "C-TAISEI-G-031",
+   "C-TAISEI-G-029",
+   "C-TAISEI-G-028"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-03"
+  ],
+  "common_errors": "21.8−20＝1.8pt を2,208億円に掛けて約40億円とする（分母は政策保有額ではなく純資産）。",
+  "conditions": "純資産と株価が一定という前提での推定であり、売却の実行は確認されていない。",
+  "check": {
+   "expr": "2208-2208/0.218*0.2",
+   "expected": "182.3",
+   "tolerance": 0.1
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q031",
+  "answer": "約2.06倍。のれん償却は各セグメントではなく調整額に含まれる。",
+  "reasoning": "593.9÷287.7＝2.064（G17-0055）。土木は387.1億円（同398.6億円）、開発は130.2億円（同125.9億円）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "3.1"
+  ],
+  "original_location": "G17-0055（reports/general/17_TAISEI.md L92-92）",
+  "evidence_ids": [
+   "C-TAISEI-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "のれん償却が建築セグメントから差し引かれていると考える。",
+  "conditions": "前年同期は東洋建設を含まない（5.4）。",
+  "check": {
+   "expr": "593.9/287.7",
+   "expected": "2.06",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q032",
+  "answer": "建築15.2%（+4.5pt）、土木21.5%（▲0.4pt）。同社は建築の改善を物価スライドの獲得と高収益工事の増加で説明する。建築の工事損失引当金は643億円から536億円に減った。",
+  "reasoning": "教材5.4（G17-0056）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "17.3"
+  ],
+  "original_location": "G17-0056（reports/general/17_TAISEI.md L93-93）",
+  "evidence_ids": [
+   "C-TAISEI-GR-004",
+   "M-TAISEI-GR-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "15.2% を通期の確定値と読む。",
+  "conditions": "上期実績であり、説明は会社の自己開示に依存する（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q033",
+  "answer": "①1,700 ②17.5 ③420 ④200 ⑤2027年5月",
+  "reasoning": "教材5.4（G17-0057、G17-0059）。16.5は将来の目標値は原本に無いので推測で補わないとする。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "16.5"
+  ],
+  "original_location": "G17-0057（reports/general/17_TAISEI.md L94-94）；G17-0059（reports/general/17_TAISEI.md L96-96）",
+  "evidence_ids": [
+   "C-TAISEI-GR-003",
+   "C-TAISEI-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "⑤を「2026年5月」とする。",
+  "conditions": "いずれも予想・予定であり確定値ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q034",
+  "answer": "約41.9%。受注残（容量 C_B）は利益を将来へ運ぶ容量であると同時に、未改定の部分は将来のコスト変動を受ける感受性でもあり、FY2029以降の残高が厚いため契約条項の実効性が次の局面の結果を左右する（H-TAISEI-GR-01 の予測）。",
+  "reasoning": "9,323÷22,227×100＝41.94%（G17-0060、G17-0200）。13.5の導出（G17-0210）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "13.3",
+   "13.5"
+  ],
+  "original_location": "G17-0060（reports/general/17_TAISEI.md L97-97）；G17-0200（reports/general/17_TAISEI.md L345-345）；G17-0210（reports/general/17_TAISEI.md L366-366）",
+  "evidence_ids": [
+   "C-TAISEI-GR-011"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-GR-01"
+  ],
+  "common_errors": "残高が厚いこと自体を採算悪化の兆候と読む（K-XG-001で「厚さだけでは崩落しない」とされた）。",
+  "conditions": "H-TAISEI-GR-01 は未検証であり、その予測は確かめられていない。",
+  "check": {
+   "expr": "9323/22227*100",
+   "expected": "41.9",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q035",
+  "answer": "原本の二箇所で性格の書き方が異なるので、どちらも会社側の見通しとして読み、確定値として扱わない。社長は、超大型の低採算案件の進捗で利益率が抑えられる可能性を認めた。",
+  "reasoning": "教材5.4（G17-0061）と12.1の注意（G17-0179）。超大型の低採算案件は受注量ではなく価格条件の問題として扱う（12.1）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "12.1"
+  ],
+  "original_location": "G17-0061（reports/general/17_TAISEI.md L98-98）；G17-0179（reports/general/17_TAISEI.md L302-302）",
+  "evidence_ids": [
+   "C-TAISEI-GR-001",
+   "C-TAISEI-GR-010",
+   "C-TAISEI-GR-009",
+   "K-GCN-G-003",
+   "V-TAISEI-GR-001",
+   "C-TAISEI-GR-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "14.2% を FY2026 の確定実績として扱う。",
+  "conditions": "FY2026は上期実績と会社予想に限られる（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q036",
+  "answer": "(1) FY2026の値は上期実績と会社予想であり、通期の確定値ではない。(2) 判定の多くは会社の自己開示（FY2026上期資料）に依存し、とくにスライド条項の普及は比率が開示されていない。",
+  "reasoning": "教材5.4の注意・14.3（G17-0193、G17-0192）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "10.4",
+   "14.3"
+  ],
+  "original_location": "G17-0193（reports/general/17_TAISEI.md L322-322）；G17-0192（reports/general/17_TAISEI.md L321-321）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "スライド条項の普及を定量的に確認された事実として扱う。",
+  "conditions": "FY2026通期・FY2027の有報で確かめる必要がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q037",
+  "answer": "約14.27倍。二次集約データで、取引所の公式値とは照合していない。",
+  "reasoning": "11,490÷805＝14.27（G17-0063、配当を除く年率は約10.4%）。最大の下落は2005年12月〜2009年10月の▲74.75%（G17-0064）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G17-0063（reports/general/17_TAISEI.md L106-106）；G17-0064（reports/general/17_TAISEI.md L107-107）",
+  "evidence_ids": [
+   "M-CORE-053",
+   "M-CORE-054",
+   "M-CORE-056",
+   "M-CORE-055"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "年率10.4%と総倍率を混同する。",
+  "conditions": "2005〜2009年の下落が業界共通要因か同社固有要因かは分解していない（5.5）。",
+  "check": {
+   "expr": "11490/805",
+   "expected": "14.27",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q038",
+  "answer": "株主資本コストは約7.0%。PBRが1.0倍程度にとどまる主因はROEの低迷で、ROE10%の条件として国内建築の売上総利益率10%以上を挙げた。",
+  "reasoning": "教材5.5（G17-0066）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G17-0066（reports/general/17_TAISEI.md L109-109）",
+  "evidence_ids": [
+   "C-TAISEI-G-035",
+   "M-TAISEI-G-090"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ROE10%の条件を「自己資本比率40%」などと取り違える。",
+  "conditions": "会社自身の認識である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q039",
+  "answer": "34日。刑の確定を要件とする建設業法28条1項2・3号に基づく。",
+  "reasoning": "9月19日から9月30日まで11日、10月1日から23日まで23日で計34日（G17-0023、G17-0183）。事件は2018年に逮捕・告発（G17-0032）。",
+  "prerequisites": [
+   "教材5.6節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "12.5"
+  ],
+  "original_location": "G17-0023（reports/general/17_TAISEI.md L37-41）；G17-0183（reports/general/17_TAISEI.md L306-306）；G17-0032（reports/general/17_TAISEI.md L56-56）",
+  "evidence_ids": [
+   "C-TAISEI-G-014",
+   "C-TAISEI-G2-019",
+   "C-TAISEI-G2-020",
+   "C-TAISEI-GR-001",
+   "C-GCN-G-018",
+   "K-XG-007",
+   "V-TAISEI-GR-005",
+   "C-TAISEI-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "両端を含めて35日と数える。",
+  "conditions": "上告審の判決内容そのものは未確認である（5.6）。",
+  "check": {
+   "expr": "(30-19)+23",
+   "expected": "34",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q040",
+  "answer": "120日（11月24日＋12月31日＋1月31日＋2月28日＋3月6日）。対象は民間土木工事。",
+  "reasoning": "教材5.6：国交省が民間土木工事の営業停止120日（2026年11月7日〜2027年3月6日）を命じた（G17-0023）。",
+  "prerequisites": [
+   "教材5.6節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "17.3"
+  ],
+  "original_location": "G17-0023（reports/general/17_TAISEI.md L37-41）",
+  "evidence_ids": [
+   "C-TAISEI-G-014",
+   "C-TAISEI-G2-019",
+   "C-TAISEI-G2-020",
+   "C-TAISEI-GR-001",
+   "C-GCN-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "2027年2月を29日として121日とする。",
+  "conditions": "業績への影響の判定はFY2026通期で行う（12.5）。",
+  "check": {
+   "expr": "24+31+31+28+6",
+   "expected": "120",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q041",
+  "answer": "「民間工事」に区分される。発注者の性格から「準公共」とも読めるため、「準公共」の定義を事前に固定しないと判定が恣意的になるから。もう一つは、予測期間（2027〜2030年）が未到来であること。",
+  "reasoning": "教材11.2・5.6（G17-0184）と9.2（G17-0172：未検証のまま、「準公共」の操作的定義が必要）。",
+  "prerequisites": [
+   "教材5.6節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "11.2",
+   "9.2"
+  ],
+  "original_location": "G17-0184（reports/general/17_TAISEI.md L309-309）；G17-0172（reports/general/17_TAISEI.md L293-293）",
+  "evidence_ids": [
+   "V-TAISEI-GR-006",
+   "C-TAISEI-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-012"
+  ],
+  "common_errors": "「民間工事だから仮説は反証された」と結論してしまう。",
+  "conditions": "H-GCN-G-012 は supports でも contradicts でもなく inconclusive（判定できない）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q042",
+  "answer": "社外監査役の審議会人選をめぐる質疑。公取委発表と東京地裁の行政事件判決は未取得で、その内容は事実として扱っていない。",
+  "reasoning": "教材5.6（G17-0140、G17-0232）。",
+  "prerequisites": [
+   "教材5.6節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "14.4"
+  ],
+  "original_location": "G17-0140（reports/general/17_TAISEI.md L230-230）；G17-0232（reports/general/17_TAISEI.md L427-433）",
+  "evidence_ids": [
+   "C-TAISEI-G-014",
+   "C-TAISEI-G2-019",
+   "C-TAISEI-GR-001",
+   "C-TAISEI-G-015",
+   "S-TAISEI-G2-001",
+   "S-TAISEI-G2-002",
+   "S-TAISEI-G2-003",
+   "S-GCN-G-009",
+   "S-GCN-G-010",
+   "S-GCN-G-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "未取得資料の内容を事実として補ってしまう。",
+  "conditions": "国会会議録は独立資料の一つである（10.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q043",
+  "answer": "同社が係争（無罪主張・取消訴訟）を選び、建設業法の営業停止は刑の確定を要件とする法的経路で出るため、処分は刑確定（2026年9月）後の2026年11月〜2027年3月まで遅れた。確認済みなのは、影響の範囲が民間土木の120日に限られること。会社の「業績影響はほぼない」という評価は未確認で、FY2026通期で検証が必要である。",
+  "reasoning": "教材7.5（G17-0155、G17-0156、G17-0157）。公取委の行政処分は2020年に出ている。15.2は係争を選んだため時間遅れが長かったことを大成固有の点とする（G17-0220、証拠の強さは弱）。",
+  "prerequisites": [
+   "教材7.5節の内容"
+  ],
+  "textbook_sections": [
+   "7.5",
+   "5.6"
+  ],
+  "original_location": "G17-0155（reports/general/17_TAISEI.md L262-262）；G17-0156（reports/general/17_TAISEI.md L263-266）；G17-0157（reports/general/17_TAISEI.md L267-267）；G17-0220（reports/general/17_TAISEI.md L380-380）",
+  "evidence_ids": [
+   "C-TAISEI-G2-020",
+   "C-TAISEI-GR-001",
+   "C-TAISEI-GR-010",
+   "C-GCN-G-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "公取委の行政処分も8年半遅れたと読む（行政処分は2020年）。",
+  "conditions": "「影響はほとんどない」は会社の認識であり確認された事実ではない（16.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q044",
+  "answer": "建設需要が堅調な一方、就業者数の減少による供給制約があるため。2026年11月時点ではスライド条項の普及と需要分野の広がりを述べた。",
+  "reasoning": "教材5.7（G17-0138）。",
+  "prerequisites": [
+   "教材5.7節の内容"
+  ],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "G17-0138（reports/general/17_TAISEI.md L228-228）",
+  "evidence_ids": [
+   "C-TAISEI-G-059",
+   "C-TAISEI-GR-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "上昇圧力の原因を資材の輸入価格だけに求める。",
+  "conditions": "会社の認識であり、原本が独立に検証したものではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q045",
+  "answer": "約1.04%。H-GCN-G-007 の判定は mixed（V-XG-019）だが、大成では成立（X-GCN-G-019）し、開発投資（552億円）が研究開発費を上回る。",
+  "reasoning": "218÷20,891×100＝1.04%（G17-0084、G17-0067）。9.2・15.1：大成FY2025で1.04%、開発投資が上回る（G17-0170）。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "5.2",
+   "5.7",
+   "15.1"
+  ],
+  "original_location": "G17-0170（reports/general/17_TAISEI.md L291-291）；G17-0084（reports/general/17_TAISEI.md L133-133）；G17-0067（reports/general/17_TAISEI.md L114-114）",
+  "evidence_ids": [
+   "V-XG-019",
+   "X-GCN-G-019",
+   "C-TAISEI-G2-014",
+   "M-TAISEI-G-006",
+   "M-TAISEI-G-007",
+   "M-TAISEI-G-008",
+   "M-TAISEI-G-009",
+   "M-TAISEI-G-010"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-007"
+  ],
+  "common_errors": "mixed を「支持」と読む。研究開発費（約218億円）と開発の設備投資（552億円）を混同する。",
+  "conditions": "mixed は一部が成り立ち一部が成り立たないという意味（9.2）。",
+  "check": {
+   "expr": "218/20891*100",
+   "expected": "1.04",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q046",
+  "answer": "(1) 振れは総合建設5社に共通する局面とほぼ同じ時期に起きており、年次共通成分が利益率の分散の79.2%を占める（受注量と利益率は切り離されている）。(2) 同社固有の部分は崩落の深さで、FY2016〜19のピークからの低下幅9.5ptは5社のうち清水（9.4pt）と並んで最も深かった。",
+  "reasoning": "教材6.1（G17-0042、G17-0043）、5.7（G17-0139、推論）、15.2（G17-0218、証拠の強さは弱）。",
+  "prerequisites": [
+   "教材6.1節の内容"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "5.7",
+   "15.2"
+  ],
+  "original_location": "G17-0042（reports/general/17_TAISEI.md L71-71）；G17-0043（reports/general/17_TAISEI.md L72-72）；G17-0139（reports/general/17_TAISEI.md L229-229）；G17-0218（reports/general/17_TAISEI.md L378-378）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-GCN-G-026",
+   "C-GCN-G-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "周期そのものを同社固有の特徴と読む。",
+  "conditions": "79.2%は同一層内の値で、層をまたぐと約半分になる（H-GCN-G-004、mixed）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q047",
+  "answer": "清水は開発利益を建設の悪化年に逆方向へ動かす（売却時期による）能動的な緩衝である。大成は土木の安定採算と開発の積み上がりが建築と並んで利益を出し続ける受動的な並列経路である。大成の緩衝は容量が大きいが、建築の崩落そのものは防げなかった（FY2023のROE4.6%）。",
+  "reasoning": "教材6.2（G17-0086）、7.3（G17-0149、G17-0151：X-GCN-G-010）、15.2（G17-0219）。",
+  "prerequisites": [
+   "教材6.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "7.3",
+   "15.2",
+   "15.3"
+  ],
+  "original_location": "G17-0086（reports/general/17_TAISEI.md L137-137）；G17-0149（reports/general/17_TAISEI.md L251-251）；G17-0151（reports/general/17_TAISEI.md L253-253）；G17-0219（reports/general/17_TAISEI.md L379-379）",
+  "evidence_ids": [
+   "C-TAISEI-G-020",
+   "C-TAISEI-G-021",
+   "C-GCN-G-015",
+   "C-GCN-G-016",
+   "X-GCN-G-010",
+   "M-TAISEI-G-023"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "大成の開発利益も悪化年に増やされたと読む（開発利益は単調増加で、逆方向に動かしてはいない）。",
+  "conditions": "15.2の「固有の点」は証拠の強さが弱（推論・解釈）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q048",
+  "answer": "政策保有株式（連結純資産比29.4%→28.0%→21.8%）の売却を原資に、配当（130円→420円予想）と自己株式取得の還元、および東洋建設の取得（1,317億円）などのM&Aへ資本が置き換えられた。その代わりに自己資本比率は約10pt（44.4%→34.9%）低下した。",
+  "reasoning": "教材6.3（G17-0087、G17-0088：縮減と下限付き配当性向は宣言どおり実行）、7.4（G17-0152、G17-0153、G17-0154）。",
+  "prerequisites": [
+   "教材6.3節の内容"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "7.4"
+  ],
+  "original_location": "G17-0087（reports/general/17_TAISEI.md L138-141）；G17-0088（reports/general/17_TAISEI.md L142-142）；G17-0152（reports/general/17_TAISEI.md L255-255）；G17-0153（reports/general/17_TAISEI.md L256-259）；G17-0154（reports/general/17_TAISEI.md L260-260）",
+  "evidence_ids": [
+   "C-TAISEI-G-031",
+   "C-TAISEI-G-028",
+   "C-TAISEI-G-040",
+   "C-TAISEI-G2-001",
+   "C-TAISEI-G-054",
+   "C-TAISEI-GR-006",
+   "C-TAISEI-G-030",
+   "C-TAISEI-GR-007",
+   "C-TAISEI-G-029"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-03"
+  ],
+  "common_errors": "自己資本比率の低下を還元だけ、またはM&Aだけのせいにする（原本は両方とする）。",
+  "conditions": "年度別の政策保有株式の売却額系列はない（6.3）。H-TAISEI-G-03 の支持は暫定（12.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q049",
+  "answer": "一致：利益重視の方針の後に建築採算が回復し、政策保有株式の縮減と株主還元も宣言どおり実行された。不一致(1)：「事業規模の適正なコントロール」を掲げた後に FY2024 は売上22.0%増・単体建築受注+34.5%となった。不一致(2)：刑事判決が法人に罰金を科した一方、FY2025有報の独禁法違反リスクの記述は一般的な想定の形をとる。留保：方針は選別受注を指し、受注量の抑制を意味しない可能性がある。",
+  "reasoning": "教材6.4（G17-0107、G17-0108、G17-0109）。いずれも証拠の強さは弱の単位で、解釈として読む。",
+  "prerequisites": [
+   "教材6.4節の内容"
+  ],
+  "textbook_sections": [
+   "6.4"
+  ],
+  "original_location": "G17-0107（reports/general/17_TAISEI.md L173-173）；G17-0108（reports/general/17_TAISEI.md L174-174）；G17-0109（reports/general/17_TAISEI.md L175-175）",
+  "evidence_ids": [
+   "C-TAISEI-G-025",
+   "C-TAISEI-G2-005",
+   "C-TAISEI-GR-006",
+   "C-TAISEI-GR-007",
+   "C-TAISEI-GR-012",
+   "C-TAISEI-G2-021",
+   "C-TAISEI-G2-020",
+   "C-TAISEI-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "不一致(1)を「方針違反」と断定する。",
+  "conditions": "解釈（弱）であり、確定した評価ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q050",
+  "answer": "約22.1%（教材6.4では22.0%増と記述）。",
+  "reasoning": "(21,542−17,650)÷17,650×100＝22.05%（G17-0067）。6.4は「売上22.0%増」と記す（G17-0108）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.4"
+  ],
+  "original_location": "G17-0067（reports/general/17_TAISEI.md L114-114）；G17-0108（reports/general/17_TAISEI.md L174-174）",
+  "evidence_ids": [
+   "M-TAISEI-G-006",
+   "M-TAISEI-G-007",
+   "M-TAISEI-G-008",
+   "M-TAISEI-G-009",
+   "M-TAISEI-G-010",
+   "C-TAISEI-G-025",
+   "C-TAISEI-GR-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025（20,891億円）と比べてしまう。",
+  "conditions": "FY2023はピーエス三菱の連結化を含む年度であり、連結範囲の変化をまたぐ比較である。",
+  "check": {
+   "expr": "(21542-17650)/17650*100",
+   "expected": "22.05",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q051",
+  "answer": "誤",
+  "reasoning": "教材6.5：経営陣は技術系の内部昇進者を中心に再生産される（G17-0110）が、この昇進経路は総合建設5社に共通し企業差の説明変数にならない（V-GCN-G-004）。危機対応の遅れとの因果は検証できない（H-GCN-G-010、V-GCN-G-010、G17-0111）。知見6も同業共通で固有の構造ではないとする（G17-0161、G17-0162）。",
+  "prerequisites": [
+   "教材6.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.5",
+   "7.7",
+   "15.1"
+  ],
+  "original_location": "G17-0110（reports/general/17_TAISEI.md L178-178）；G17-0111（reports/general/17_TAISEI.md L179-179）；G17-0161（reports/general/17_TAISEI.md L276-276）；G17-0162（reports/general/17_TAISEI.md L277-277）",
+  "evidence_ids": [
+   "V-GCN-G-004",
+   "V-GCN-G-010",
+   "C-TAISEI-G-011"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-02",
+   "H-GCN-G-010"
+  ],
+  "common_errors": "大成の歴史（社員株主化）と結び付けて固有性を強調しすぎる。",
+  "conditions": "H-TAISEI-G-02 は旧版で、後継 H-GCN-G-010 は検証不能（inconclusive）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q052",
+  "answer": "提出会社の人員は内部成長に応じて伸び（長期の弾性ε＝0.55）、M&Aによる連結増にはほとんど反応しない。10年で提出会社は約18%増だが連結は約35%増で、M&A年度は FY2023 に連結+12.6%・提出会社+1.2%、FY2025 に連結+12.9%・提出会社+5.8%だった。平均勤続は短くなった。",
+  "reasoning": "教材6.6（G17-0127）、4.6（G17-0118、G17-0115：人員は提出会社の値）、7.6（G17-0159）。",
+  "prerequisites": [
+   "教材6.6節の内容"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "4.6",
+   "7.6"
+  ],
+  "original_location": "G17-0127（reports/general/17_TAISEI.md L207-207）；G17-0118（reports/general/17_TAISEI.md L192-194）；G17-0115（reports/general/17_TAISEI.md L189-189）；G17-0159（reports/general/17_TAISEI.md L270-273）",
+  "evidence_ids": [
+   "V-TAISEI-GR-009",
+   "C-TAISEI-G2-008",
+   "C-TAISEI-GR-013",
+   "C-TAISEI-G2-006",
+   "C-TAISEI-G2-007",
+   "C-TAISEI-G2-011",
+   "C-TAISEI-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結人員の増加を本体の採用増と読む。",
+  "conditions": "H-XG-02（本体人員はM&Aに非弾性）の判定は mixed で、FY2025は±5%帯から僅かに外れる（11.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q053",
+  "answer": "約17.9%（教材では約18%増）。",
+  "reasoning": "(9,518−8,072)÷8,072×100＝17.91%（G17-0115、G17-0117、G17-0118）。",
+  "prerequisites": [
+   "教材4.6節の内容"
+  ],
+  "textbook_sections": [
+   "4.6"
+  ],
+  "original_location": "G17-0115（reports/general/17_TAISEI.md L189-189）；G17-0117（reports/general/17_TAISEI.md L191-191）；G17-0118（reports/general/17_TAISEI.md L192-194）",
+  "evidence_ids": [
+   "C-TAISEI-G2-006",
+   "C-TAISEI-G2-007",
+   "C-TAISEI-G2-008",
+   "C-TAISEI-GR-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "臨時従業員1,466人（外書き）を足してしまう。",
+  "conditions": "提出会社（単体）の値である。",
+  "check": {
+   "expr": "(9518-8072)/8072*100",
+   "expected": "17.9",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q054",
+  "answer": "8%×0.55＝4.4%程度。M&Aによる連結増には本体人員はほとんど反応しないので、12%の連結増は本体の伸びに加えない。",
+  "reasoning": "本体人員は内部成長に弾性0.55で追随し、M&Aにはほとんど反応しない（RUN-XG-01、V-TAISEI-GR-009、G17-0127、G17-0211）。8×0.55＝4.4。",
+  "prerequisites": [
+   "教材6.6節の内容"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "13.5"
+  ],
+  "original_location": "G17-0127（reports/general/17_TAISEI.md L207-207）；G17-0211（reports/general/17_TAISEI.md L367-367）；G17-0175（reports/general/17_TAISEI.md L296-296）",
+  "evidence_ids": [
+   "V-TAISEI-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "M&Aの12%にも弾性を掛けて足してしまう。",
+  "conditions": "H-XG-02 の判定は mixed（G17-0175）で、弾性は長期の値。単年への当てはめは目安にすぎない。",
+  "check": {
+   "expr": "8*0.55",
+   "expected": "4.4",
+   "tolerance": 0
+  },
+  "assumed_values_note": "内部成長8%・連結人員+12%は教材用の仮定値（実データではない）。弾性0.55は教材6.6の値。"
+ },
+ {
+  "id": "G17-Q055",
+  "answer": "根拠：(1) 4週8閉所の実施率が建築49.9%（FY2025）と半分にとどまる、(2) FY2025有報が「人的基盤の確保」を独立のリスク項目にした、(3) 同社自身が前中計期の課題に「適正な仕事量と要員配置の未実現」を挙げた。構造モデルでは抵抗 R_L に当たり、受注残（容量 C_B）を利益（流れ）に変える速度を制約する。",
+  "reasoning": "教材6.6（G17-0128）、4.6（G17-0125：建築49.9%・土木82.7%）、7.6（G17-0158、G17-0159、G17-0160）、13.3（G17-0203）。",
+  "prerequisites": [
+   "教材6.6節の内容"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "7.6",
+   "13.3",
+   "4.6"
+  ],
+  "original_location": "G17-0128（reports/general/17_TAISEI.md L208-208）；G17-0125（reports/general/17_TAISEI.md L203-203）；G17-0158（reports/general/17_TAISEI.md L269-269）；G17-0159（reports/general/17_TAISEI.md L270-273）；G17-0160（reports/general/17_TAISEI.md L274-274）；G17-0203（reports/general/17_TAISEI.md L348-348）",
+  "evidence_ids": [
+   "C-TAISEI-G2-011",
+   "C-TAISEI-G2-012",
+   "C-TAISEI-G-018",
+   "C-TAISEI-G-052",
+   "M-TAISEI-G2-009",
+   "C-TAISEI-G2-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "要員を「受注量を決める変数」と読む。",
+  "conditions": "熱回路の語彙は役割の整理のためだけに使われ、物理法則の適用ではない（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q056",
+  "answer": "ウ",
+  "reasoning": "知見1は、建築採算の崩落と回復は受注量ではなく契約の価格条件とコスト局面で起きたとする（G17-0146）。崩落前3期に受注急増はなく、FY2024の受注+34.5%の後にFY2026の採算は上がった（G17-0147）。W1仮説は二方向で反証され、採算を左右する変数は「未改定の固定価格残高」へ移ったが、それは H-TAISEI-GR-01 として未検証である（G17-0148）。アは反証された旧仮説、イは「検証済み」が誤り、エは崩落前に受注急増はなかった点に反する。",
+  "prerequisites": [
+   "教材7.2節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "17.4"
+  ],
+  "original_location": "G17-0146（reports/general/17_TAISEI.md L244-244）；G17-0147（reports/general/17_TAISEI.md L245-248）；G17-0148（reports/general/17_TAISEI.md L249-249）",
+  "evidence_ids": [
+   "C-GCN-G-012",
+   "C-TAISEI-GR-012",
+   "C-TAISEI-GR-004",
+   "C-TAISEI-GR-008",
+   "V-TAISEI-GR-001",
+   "V-TAISEI-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-01",
+   "H-TAISEI-GR-01"
+  ],
+  "common_errors": "「未改定の固定価格残高」が採算を決めることまで確定したと読みやすい。",
+  "conditions": "回復の理由（スライド条項）は会社自身の説明に依存する（7.2の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q057",
+  "answer": "判定は V-TAISEI-GR-001・contradicts。危機の側では、FY2021〜FY2023の崩落は受注急増を伴わなかった。回復の側では、FY2024の+34.5%の受注急増（1兆3,774億円）の2期後に採算は上がった（上期15.2%）。この「崩落時に急増なし／急増後に改善」の二方向で棄却が裏付けられた。限界は、3期後（FY2027）が未観測であること。",
+  "reasoning": "教材12.1（G17-0179）、7.2（G17-0147）、5.1（G17-0041）、表1（G17-0033）。",
+  "prerequisites": [
+   "教材12.1節の内容"
+  ],
+  "textbook_sections": [
+   "12.1",
+   "7.2",
+   "5.1"
+  ],
+  "original_location": "G17-0179（reports/general/17_TAISEI.md L302-302）；G17-0147（reports/general/17_TAISEI.md L245-248）；G17-0041（reports/general/17_TAISEI.md L68-68）；G17-0033（reports/general/17_TAISEI.md L57-57）",
+  "evidence_ids": [
+   "K-GCN-G-003",
+   "V-TAISEI-GR-001",
+   "C-TAISEI-GR-012",
+   "C-TAISEI-GR-009",
+   "C-GCN-G-012",
+   "C-TAISEI-GR-004",
+   "C-TAISEI-GR-008",
+   "M-GCN-G-196",
+   "M-GCN-G-208",
+   "M-GCN-G-232"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-01"
+  ],
+  "common_errors": "反証を「受注が増えると採算が良くなる」という新しい法則と読む（原本は受注量が採算を決めないとするだけ）。",
+  "conditions": "超大型の低採算案件は受注量ではなく価格条件の問題として扱う（12.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q058",
+  "answer": "元仮説は競争受注（特命比率が低い）条件での受注急増を危険とみる。FY2024の急増年は特命比率が27.9%と低く、その条件に近かったのに採算は改善した（V-TAISEI-GR-002、contradicts）。鹿島の4事例と同じ向きである。",
+  "reasoning": "教材12.2（G17-0180）。",
+  "prerequisites": [
+   "教材12.2節の内容"
+  ],
+  "textbook_sections": [
+   "12.2",
+   "15.3"
+  ],
+  "original_location": "G17-0180（reports/general/17_TAISEI.md L303-303）",
+  "evidence_ids": [
+   "K-GCN-G-004",
+   "V-TAISEI-GR-002",
+   "M-GCN-G-243"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-01"
+  ],
+  "common_errors": "特命比率27.9% をFY2026上期の48.4%と混同する。",
+  "conditions": "受注量と利益率の切り離し（H-GCN-G-011、supports）と整合する読みが残る（12.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q059",
+  "answer": "減益年度に配当の下限を守るかという反証条件がまだ試されていないため暫定。最終判定はFY2026有報で行う。清水は未達（K-GCN-G-012）だったが、大成は連結純資産比21.8%まで下がり、売却応諾済の約502億円が残るなど進捗が異なる。",
+  "reasoning": "教材12.3（G17-0181）、9.1（G17-0166：v1、inconclusive（V-GCN-G-011）→supports・暫定）。",
+  "prerequisites": [
+   "教材12.3節の内容"
+  ],
+  "textbook_sections": [
+   "12.3",
+   "9.1",
+   "14.3"
+  ],
+  "original_location": "G17-0181（reports/general/17_TAISEI.md L304-304）；G17-0166（reports/general/17_TAISEI.md L287-287）",
+  "evidence_ids": [
+   "K-GCN-G-012",
+   "V-TAISEI-GR-003",
+   "C-TAISEI-GR-006",
+   "V-GCN-G-011"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-03"
+  ],
+  "common_errors": "supports を「最終的に支持された法則」と読む。",
+  "conditions": "台帳の付録では「候補・現行」の状態である（9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q060",
+  "answer": "判定は V-TAISEI-GR-004・contradicts。2026年9月末の国内建築繰越高は2兆2,227億円と厚いのに建築採算は上がり、手持ち残高の厚さだけでは崩落は生じないことが示された。会社の説明（スライド条項）から、「未改定の固定価格残高の比率」と元請の位置を条件変数とする改訂版 H-TAISEI-GR-01（v2）を登録した。状態は登録済み・未検証。限界は、トラフ期の残高と契約条項の比率が未取得であること。",
+  "reasoning": "教材12.4（G17-0182）、9.3（G17-0177）、13.6（G17-0221：u を独立変数として明示したのが K-XG-001 から引き出した差分）。",
+  "prerequisites": [
+   "教材12.4節の内容"
+  ],
+  "textbook_sections": [
+   "12.4",
+   "9.3",
+   "13.6"
+  ],
+  "original_location": "G17-0182（reports/general/17_TAISEI.md L305-305）；G17-0177（reports/general/17_TAISEI.md L298-298）；G17-0221（reports/general/17_TAISEI.md L381-381）",
+  "evidence_ids": [
+   "K-XG-001",
+   "V-TAISEI-GR-004",
+   "C-TAISEI-GR-011",
+   "C-TAISEI-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-009",
+   "H-TAISEI-GR-01"
+  ],
+  "common_errors": "改訂版 H-TAISEI-GR-01 が支持されたと読む。",
+  "conditions": "u は定量観測できない（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q061",
+  "answer": "大成の営業停止は、刑の確定を要件とする建設業法28条1項2・3号に基づき確定から34日後に出たので、刑事確定経路では係争（事後対応）が遅れを生んだ。一方、公取委の命令は係争に先立って出され、係争は取消訴訟として進んだので、事後対応による時間遅れの分岐は刑事確定経路に限られる。そこで法的経路を条件にした改訂版 H-TAISEI-GR-02（v3）を登録した。状態は登録済み・未検証。",
+  "reasoning": "教材12.5（G17-0183：V-TAISEI-GR-005、mixed）、9.3（G17-0178）。",
+  "prerequisites": [
+   "教材12.5節の内容"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "9.3"
+  ],
+  "original_location": "G17-0183（reports/general/17_TAISEI.md L306-306）；G17-0178（reports/general/17_TAISEI.md L299-299）",
+  "evidence_ids": [
+   "K-XG-007",
+   "V-TAISEI-GR-005",
+   "C-TAISEI-GR-001",
+   "C-TAISEI-G2-020",
+   "C-TAISEI-GR-005"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-006",
+   "H-TAISEI-GR-02"
+  ],
+  "common_errors": "mixed を「支持」と読む。",
+  "conditions": "営業停止前の上期の土木利益は▲2.9%で、影響の判定はFY2026通期で行う（12.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q062",
+  "answer": "エ",
+  "reasoning": "17.2：H-TAISEI-G-01 は旧版で contradicts（後継 H-GCN-G-008 は棄却）、H-TAISEI-G-02 は旧版で inconclusive（後継 H-GCN-G-010 は検証不能）、H-TAISEI-G-03 は候補で supports・暫定（G17-0166）、H-TAISEI-GR-01 は v2・登録済み・未検証（G17-0177）、H-TAISEI-GR-02 は v3・登録済み・未検証（G17-0178）。アは判定、イは状態、ウは版と判定が誤り。",
+  "prerequisites": [
+   "教材17.2節の内容"
+  ],
+  "textbook_sections": [
+   "17.2",
+   "9.1",
+   "9.3"
+  ],
+  "original_location": "G17-0166（reports/general/17_TAISEI.md L287-287）；G17-0177（reports/general/17_TAISEI.md L298-298）；G17-0178（reports/general/17_TAISEI.md L299-299）",
+  "evidence_ids": [
+   "V-GCN-G-011",
+   "V-TAISEI-GR-003"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-01",
+   "H-TAISEI-G-02",
+   "H-TAISEI-G-03",
+   "H-TAISEI-GR-01",
+   "H-TAISEI-GR-02"
+  ],
+  "common_errors": "「登録済み」を「支持された」と読み替えてしまう。",
+  "conditions": "台帳の付録では GR-01・GR-02 は「登録済み・現行（inconclusive 1）」とされるが、いずれも支持された仮説ではない（9.3の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q063",
+  "answer": "H-GCN-G-004 は mixed（V-XG-006）：同一層内では共通局面が分散の79.2%を占めて強いが、層をまたぐと約半分になる。H-GCN-G-011 は supports（V-XG-008）で、知見1（受注量ではなく価格条件で採算が動く）と整合する。いずれも総合建設のクラスタモデルと共通する点である。",
+  "reasoning": "教材9.2・11.1（G17-0169、G17-0171）、15.1（G17-0217）。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "11.1",
+   "15.1"
+  ],
+  "original_location": "G17-0169（reports/general/17_TAISEI.md L290-290）；G17-0171（reports/general/17_TAISEI.md L292-292）；G17-0217（reports/general/17_TAISEI.md L377-377）",
+  "evidence_ids": [
+   "V-XG-006",
+   "V-XG-008",
+   "C-GCN-G-006",
+   "C-GCN-G-011",
+   "C-XG-002",
+   "X-GCN-G-019"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-004",
+   "H-GCN-G-011"
+  ],
+  "common_errors": "H-GCN-G-004 を supports と思い込む。",
+  "conditions": "mixed は支持ではない（9.2、17.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q064",
+  "answer": "誤",
+  "reasoning": "17.4：「スライド条項が採算を守った」は会社の説明であり、比率は開示されていない（G17-0192）。これを中心にした H-TAISEI-GR-01 は未検証である（G17-0177）。",
+  "prerequisites": [
+   "教材17.4節の内容"
+  ],
+  "textbook_sections": [
+   "17.4",
+   "10.4"
+  ],
+  "original_location": "G17-0192（reports/general/17_TAISEI.md L321-321）；G17-0177（reports/general/17_TAISEI.md L298-298）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAISEI-GR-01"
+  ],
+  "common_errors": "会社の説明を観測事実と同一視する。",
+  "conditions": "判定の多くは会社の自己開示に依存する（10.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q065",
+  "answer": "大成単独では、FY2024に特命比率が▲9.1ptなのに利益率は+4.3ptと逆向きだった（FY2026上期は特命比率27.9%→48.4%で同じ向き）。5社平均の判定には他社のFY2026データが要るため inconclusive（V-TAISEI-GR-007）。竹中発の特命比率先行仮説は大成で逆符号となり不成立（X-GCN-G-003、V-GCN-G-015）。",
+  "reasoning": "教材11.2（G17-0185）、9.2（G17-0173：未検証のまま、大成FY2024は逆向き）、11.3（G17-0189）、5.4（G17-0060）。",
+  "prerequisites": [
+   "教材11.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "9.2",
+   "11.3",
+   "5.4"
+  ],
+  "original_location": "G17-0173（reports/general/17_TAISEI.md L294-294）；G17-0185（reports/general/17_TAISEI.md L310-310）；G17-0189（reports/general/17_TAISEI.md L316-316）；G17-0060（reports/general/17_TAISEI.md L97-97）",
+  "evidence_ids": [
+   "V-TAISEI-GR-007",
+   "M-GCN-G-239",
+   "M-GCN-G-243",
+   "M-GCN-G-238",
+   "M-GCN-G-242",
+   "C-TAISEI-GR-011",
+   "X-GCN-G-003",
+   "X-GCN-G-011",
+   "X-GCN-G-019",
+   "X-GCN-G-014"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-016"
+  ],
+  "common_errors": "大成単独の逆向きの結果だけで H-GCN-G-016 を棄却する。",
+  "conditions": "判定は5社平均で行う仮説であり、単独企業の観測では決まらない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q066",
+  "answer": "M&A年の提出会社の人員は FY2023 に+1.2%で予測帯（±5%）の内、FY2025 に+5.8%で帯の外だった。中核（M&Aへの非弾性）は整合するが帯は僅かに外れたため mixed。反証条件（+10%以上が2件）には当たらない。新たな反例レコードは登録されず、反証条件の手前の外れ値として検証記録に残された。",
+  "reasoning": "教材11.2（G17-0187）、9.2（G17-0175）、12.7（G17-0191）。",
+  "prerequisites": [
+   "教材11.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "9.2",
+   "12.7"
+  ],
+  "original_location": "G17-0175（reports/general/17_TAISEI.md L296-296）；G17-0187（reports/general/17_TAISEI.md L312-312）；G17-0191（reports/general/17_TAISEI.md L318-318）",
+  "evidence_ids": [
+   "V-TAISEI-GR-009",
+   "C-TAISEI-GR-013"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "帯から外れたことを反証と読む。",
+  "conditions": "mixed は支持ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q067",
+  "answer": "係争企業の建設業法上の処分は刑の確定後にのみ出たという結果は、仮説形成に使われた事件と同じ事例で確かめたものなので、独立の検定ではないから。",
+  "reasoning": "教材11.2（G17-0188）、9.2（G17-0176：予測2は大成で成立、独立の検定ではない）。",
+  "prerequisites": [
+   "教材11.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "9.2"
+  ],
+  "original_location": "G17-0176（reports/general/17_TAISEI.md L297-297）；G17-0188（reports/general/17_TAISEI.md L313-313）",
+  "evidence_ids": [
+   "V-TAISEI-GR-010",
+   "C-TAISEI-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-05"
+  ],
+  "common_errors": "supports を一般に成り立つ法則と読む。",
+  "conditions": "別の事例での検証が必要である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q068",
+  "answer": "(1) コスト急騰局面がまだ来ていない。(2) 大成の契約条件の変化（スライド条項）が、層の位置という仮説の機構に対する競合条件になる。本タスクの2仮説は作成者以外の検証を待つ。",
+  "reasoning": "教材11.2（G17-0186）、9.3・14.3（G17-0194）。",
+  "prerequisites": [
+   "教材11.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "9.3",
+   "14.3"
+  ],
+  "original_location": "G17-0186（reports/general/17_TAISEI.md L311-311）；G17-0194（reports/general/17_TAISEI.md L323-323）",
+  "evidence_ids": [
+   "V-TAISEI-GR-008",
+   "C-TAISEI-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "common_errors": "コスト急騰が来ていないのに「層の位置が否定された」と読む。",
+  "conditions": "H-XG-01 は旧版で、後継版 H-ALL-G-05 がある（12.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q069",
+  "answer": "他社→大成：竹中発の特命比率先行仮説は逆符号で不成立、鹿島発の処分時期の仮説（X-GCN-G-011）と研究開発費の帯（X-GCN-G-019）は成立、清水の政策保有・還元の機構は類似の同時進行が見られたが検定は未実施。大成→他社：H-TAISEI-G-01 は清水で一部支持、鹿島・竹中で不成立。H-TAISEI-G-03 は清水で目標部分が不成立。H-TAISEI-G-02 は対照群がなく転用できなかった。",
+  "reasoning": "教材11.3（G17-0189、G17-0190）。",
+  "prerequisites": [
+   "教材11.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "15.3"
+  ],
+  "original_location": "G17-0189（reports/general/17_TAISEI.md L316-316）；G17-0190（reports/general/17_TAISEI.md L317-317）",
+  "evidence_ids": [
+   "X-GCN-G-003",
+   "X-GCN-G-011",
+   "X-GCN-G-019",
+   "X-GCN-G-014",
+   "V-GCN-G-015",
+   "X-GCN-G-005",
+   "X-GCN-G-006",
+   "X-GCN-G-007",
+   "X-GCN-G-015",
+   "X-GCN-G-022"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-01",
+   "H-TAISEI-G-02",
+   "H-TAISEI-G-03"
+  ],
+  "common_errors": "清水の機構について「成立」と言い切る（検定は未実施）。",
+  "conditions": "転用の結果は各社のデータ範囲に依存する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q070",
+  "answer": "変数の役割（何が溜まり、何が流れを絞り、何が流れを駆動するか）を揃えるためだけに使い、保存則や線形性は仮定しない。関係図は記述用で推定式ではない。容量は手持ち工事残高 C_B、抵抗は施工要員の制約 R_L、駆動差は建設資材・労務費の変化 ΔP。",
+  "reasoning": "教材13.2（G17-0198、G17-0208）、13.3の表5（G17-0199、G17-0200、G17-0203）。",
+  "prerequisites": [
+   "教材13.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "13.3",
+   "7.6"
+  ],
+  "original_location": "G17-0198（reports/general/17_TAISEI.md L339-339）；G17-0208（reports/general/17_TAISEI.md L355-364）；G17-0199（reports/general/17_TAISEI.md L344-344）；G17-0200（reports/general/17_TAISEI.md L345-345）；G17-0203（reports/general/17_TAISEI.md L348-348）",
+  "evidence_ids": [
+   "V-TAISEI-GR-001",
+   "C-TAISEI-G-059",
+   "C-TAISEI-G-017",
+   "C-TAISEI-GR-011",
+   "C-TAISEI-G2-011",
+   "C-TAISEI-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "熱の物理法則が企業に当てはまると読む。",
+  "conditions": "類推が破綻する点は14.1で扱う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q071",
+  "answer": "① u ② s ③ E ④ τ_L ⑤ B ⑥ 開発",
+  "reasoning": "教材13.3の表5（G17-0201、G17-0202、G17-0204、G17-0205、G17-0206、G17-0207）。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G17-0201（reports/general/17_TAISEI.md L346-346）；G17-0202（reports/general/17_TAISEI.md L347-347）；G17-0204（reports/general/17_TAISEI.md L349-349）；G17-0205（reports/general/17_TAISEI.md L350-350）；G17-0206（reports/general/17_TAISEI.md L351-351）；G17-0207（reports/general/17_TAISEI.md L352-352）",
+  "evidence_ids": [
+   "C-TAISEI-GR-008",
+   "C-XG-002",
+   "C-TAISEI-G-043",
+   "C-TAISEI-G-021",
+   "C-TAISEI-G-057",
+   "C-TAISEI-G-054",
+   "C-TAISEI-GR-006",
+   "C-TAISEI-GR-001",
+   "C-TAISEI-G2-001",
+   "C-TAISEI-G-039"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "τ_L（法的経路の遅れ）と τ_B（残高の消化期間の遅れ）を混同する。",
+  "conditions": "u は定量観測できず、s の推論は証拠の強さが弱である（13.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q072",
+  "answer": "(1) 49.9%、(2) 土木粗利率19.8〜23.0%、開発利益133→240億円、(3) 自己資本比率34.9%、政策保有比率21.8%、(4) 刑確定から34日、起訴から約8年半。",
+  "reasoning": "教材13.3の表5（G17-0203、G17-0204、G17-0205、G17-0206）。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G17-0203（reports/general/17_TAISEI.md L348-348）；G17-0204（reports/general/17_TAISEI.md L349-349）；G17-0205（reports/general/17_TAISEI.md L350-350）；G17-0206（reports/general/17_TAISEI.md L351-351）",
+  "evidence_ids": [
+   "C-TAISEI-G2-011",
+   "C-TAISEI-G-018",
+   "C-TAISEI-G-021",
+   "C-TAISEI-G-057",
+   "C-TAISEI-G-054",
+   "C-TAISEI-GR-006",
+   "C-TAISEI-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "(4) の「約8年半」を刑確定からの期間と取り違える。",
+  "conditions": "τ_L は日・年で観測される（13.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q073",
+  "answer": "同社は「ほとんどの受注工事にスライド条項」と説明するが、定量値（比率）は未開示であるため、u は定量観測できない。",
+  "reasoning": "教材3.2・13.3（G17-0201）、14.1（G17-0216）。",
+  "prerequisites": [
+   "教材3.2節の内容"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "13.3",
+   "14.1"
+  ],
+  "original_location": "G17-0201（reports/general/17_TAISEI.md L346-346）；G17-0216（reports/general/17_TAISEI.md L374-374）",
+  "evidence_ids": [
+   "C-TAISEI-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-GR-01"
+  ],
+  "common_errors": "「ほとんど」を u≒0 と確定値で読む。",
+  "conditions": "変数の多くはFY2021〜FY2026上期の短い系列と会社説明に依存する（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q074",
+  "answer": "u＝0.3 のとき −1.0−1×10×0.3＋1.0＝−3.0pt。u＝0.1 のとき −1.0−1.0＋1.0＝−1.0pt。u が下がると採算の低下は小さくなる。ただし原本の式は推定式ではなく係数も推定されておらず、u 自体は観測できないので、これは役割の確認にすぎない。",
+  "reasoning": "教材13.5の記述式（G17-0209）。FY2021〜FY2023はuが大きくΔPが急騰、FY2024以降はuが下がり回収が進んだ局面と読める。関係図は記述用で推定式ではない（G17-0208）、u は定量観測できない（G17-0216）。",
+  "prerequisites": [
+   "教材13.5節の内容"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "13.4",
+   "14.1"
+  ],
+  "original_location": "G17-0209（reports/general/17_TAISEI.md L365-365）；G17-0208（reports/general/17_TAISEI.md L355-364）；G17-0216（reports/general/17_TAISEI.md L374-374）",
+  "evidence_ids": [
+   "C-TAISEI-GR-004",
+   "C-TAISEI-GR-008",
+   "V-TAISEI-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-GR-01"
+  ],
+  "common_errors": "s・ΔP・u の項の符号（マイナス）を落とす。",
+  "conditions": "数値は教材用の仮定値で、大成の実データではない。",
+  "check": {
+   "expr": "-1.0-1*10*0.3+1.0",
+   "expected": "-3.0",
+   "tolerance": 0
+  },
+  "assumed_values_note": "c(t)＝−1.0pt、s＝1、ΔP＝10、u＝0.3（および0.1）、回収＋1.0pt はすべて教材用の仮定値（実データではない）。式の形は教材13.5による。"
+ },
+ {
+  "id": "G17-Q075",
+  "answer": "建設物価 ΔP が未改定比率 u と元請の位置 s を通じて建築採算の低下を生み、その現れには残高の消化期間（1〜3年）の時間遅れ τ_B がある。受注（量）は受注残 C_B に溜まり、要員の制約 R_L を通って売上・利益になるが、受注量そのものは採算を決めない。建築採算に土木 G_c と開発 G_d が並列に加わって連結利益となり、自己資本 E に積み上がる。政策保有株式の売却は還元と境界 B を変える M&A に流れる。違反（2018）は刑事確定要件という遅延 τ_L を経て営業停止に至る。全体に共通局面 c(t)（5社で分散の約8割）が重なる。",
+  "reasoning": "教材13.4（G17-0208）。受注量が採算を決めないのは V-TAISEI-GR-001/002 の反証に基づく。",
+  "prerequisites": [
+   "教材13.4節の内容"
+  ],
+  "textbook_sections": [
+   "13.4",
+   "1.1"
+  ],
+  "original_location": "G17-0208（reports/general/17_TAISEI.md L355-364）",
+  "evidence_ids": [
+   "V-TAISEI-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "受注量を採算の原因に置いてしまう。",
+  "conditions": "関係図は記述用で推定式ではない（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q076",
+  "answer": "(1) 価格設定・受注選別・スライド交渉は意思決定であり、受動的な伝導ではない。(2) 超大型低採算案件のような案件単位の離散的ショックは連続変数で表せない。(3) 刑事確定・建設業法などの法的経路は制度上の離散事象である。(4) M&A・のれん償却・政策保有株式の売却益で容量は不連続に変わり、保存則はない。期間の限界：変数の多くはFY2021〜FY2026上期の短い系列と会社説明に依存し、u は定量観測できない。",
+  "reasoning": "教材14.1（G17-0212〜G17-0216）。",
+  "prerequisites": [
+   "教材14.1節の内容"
+  ],
+  "textbook_sections": [
+   "14.1"
+  ],
+  "original_location": "G17-0212（reports/general/17_TAISEI.md L370-370）；G17-0213（reports/general/17_TAISEI.md L371-371）；G17-0214（reports/general/17_TAISEI.md L372-372）；G17-0215（reports/general/17_TAISEI.md L373-373）；G17-0216（reports/general/17_TAISEI.md L374-374）",
+  "evidence_ids": [
+   "C-TAISEI-GR-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "熱回路の保存則が企業でも成り立つと考える。",
+  "conditions": "モデルは役割の整理であり推定式ではない（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q077",
+  "answer": "誤",
+  "reasoning": "教材16.1：以下は予測ではなく、株価の見通しも含まない。観測可能な引き金ごとに、構造モデルが示す帰結を条件付きで述べたものである（G17-0222）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G17-0222（reports/general/17_TAISEI.md L385-385）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "シナリオを予測と読む。",
+  "conditions": "引き金が観測されたときにどう読むかの枠組みである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q078",
+  "answer": "引き金：建設物価の上昇が続く中で単体建築粗利率が10%以上を保ち、会社がスライド・追加変更の獲得を説明し続ける。帰結：H-TAISEI-GR-01 の予測が支持され、還元とM&Aの継続へ向かい、2027年5月の目標見直しで上方の水準が示される。観測点：FY2026・FY2027の有報と、決算説明会の工事損失引当金の推移。",
+  "reasoning": "教材16.2（G17-0223）。",
+  "prerequisites": [
+   "教材16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.2"
+  ],
+  "original_location": "G17-0223（reports/general/17_TAISEI.md L387-390）",
+  "evidence_ids": [
+   "C-TAISEI-GR-003",
+   "M-TAISEI-GR-024"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-GR-01"
+  ],
+  "common_errors": "シナリオAを既に起きた事実と読む。",
+  "conditions": "条件付きの帰結であり、H-TAISEI-GR-01 は現時点で未検証。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q079",
+  "answer": "シナリオB（超大型の低採算案件が顕在化）に当たる（前年比3pt以上の低下・引当金の新規繰入・特定大型案件の説明）。低下の原因は受注量ではなく案件の価格条件として記録し、案件単位の離散的ショックは連続変数のモデルでは表せないので別に記録する。建築採算の振れが再び連結利益を支配し、土木・開発の安定が改めて重要になる。",
+  "reasoning": "教材16.2のシナリオB（G17-0224、社長の言及 G17-0061）、16.4の手順2・4、14.1（G17-0213）。",
+  "prerequisites": [
+   "教材16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "16.4",
+   "14.1"
+  ],
+  "original_location": "G17-0224（reports/general/17_TAISEI.md L391-393）；G17-0213（reports/general/17_TAISEI.md L371-371）；G17-0061（reports/general/17_TAISEI.md L98-98）",
+  "evidence_ids": [
+   "C-TAISEI-GR-009",
+   "C-TAISEI-GR-001",
+   "C-TAISEI-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "受注の急増が原因だと読む。",
+  "conditions": "数値は教材用の仮定値。シナリオは予測ではない（16.1）。",
+  "check": null,
+  "assumed_values_note": "前年比3.5pt低下という値は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G17-Q080",
+  "answer": "(1) 9.5÷2＝4.75pt。6.0ptの低下は4.75pt以上なので H-TAISEI-GR-01 の予測は外れるが、9.5pt未満なので反証条件には当たらない。(2) 本文執筆後の影響確認により、「元請の位置sが支配的という H-XG-01 が優位になる」という対立の構図は、現行版 H-ALL-G-05（契約上の残余リスクを主変数に取り込んだ）では成り立たない。位置sは層の平均差としてのみ残る。なお9.5pt以上低下した場合は、H-TAISEI-GR-01 の反証であり、現行版の主変数の大成への当てはめも問われる。",
+  "reasoning": "教材16.2のシナリオC（G17-0225）、16.3・12.6（G17-0196）。",
+  "prerequisites": [
+   "教材16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "16.3",
+   "12.6"
+  ],
+  "original_location": "G17-0225（reports/general/17_TAISEI.md L394-396）；G17-0196（reports/general/17_TAISEI.md L332-332）",
+  "evidence_ids": [
+   "C-TAISEI-GR-008",
+   "V-TAISEI-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-GR-01",
+   "H-XG-01",
+   "H-ALL-G-05"
+  ],
+  "common_errors": "6.0ptの低下で直ちに反証と判定する。H-XG-01 が優位になるという本文の記述をそのまま採る。",
+  "conditions": "数値は教材用の仮定値。H-TAISEI-GR-01 は未検証であり、H-XG-01 も検証記録なし。",
+  "check": {
+   "expr": "9.5/2",
+   "expected": "4.75",
+   "tolerance": 0
+  },
+  "assumed_values_note": "2年累計6.0ptの低下は教材用の仮定値（実データではない）。4.75pt・9.5ptは教材16.2の基準値。"
+ },
+ {
+  "id": "G17-Q081",
+  "answer": "(740−956)÷956×100≒−22.6%。−20%以上の減少で、会社が営業停止を主因と説明しているので、シナリオDの引き金に当たる。帰結は H-TAISEI-GR-02 の反証条件に当たり、会社の認識（影響はほとんどない）と行動が一致しなくなる。",
+  "reasoning": "教材16.2のシナリオD（G17-0226）。FY2025の土木セグメント利益956億円は表2（G17-0070）。会社の評価はFY2026通期で検証が必要（G17-0157）。",
+  "prerequisites": [
+   "教材16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "7.5",
+   "5.2"
+  ],
+  "original_location": "G17-0226（reports/general/17_TAISEI.md L397-399）；G17-0157（reports/general/17_TAISEI.md L267-267）；G17-0070（reports/general/17_TAISEI.md L117-117）",
+  "evidence_ids": [
+   "C-TAISEI-GR-010",
+   "M-TAISEI-G-056",
+   "M-TAISEI-G-057",
+   "M-TAISEI-G-058",
+   "M-TAISEI-G-059",
+   "M-TAISEI-G-060"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-GR-02"
+  ],
+  "common_errors": "減少率を740を分母にして計算する（−29.2%）。",
+  "conditions": "740億円は教材用の仮定値。シナリオは予測ではない（16.1）。",
+  "check": {
+   "expr": "(740-956)/956*100",
+   "expected": "-22.59",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "FY2026の土木セグメント利益740億円と会社説明は教材用の仮定値（実データではない）。956億円は表2の実績。"
+ },
+ {
+  "id": "G17-Q082",
+  "answer": "政策保有株式の比率が20%未満になり売却原資が細ると、還元の原資は営業CFに移る。そこで運転資本の膨張が起きれば、下限付き配当性向と自己資本比率の目標（40%程度）の間で配分の制約が強まる。",
+  "reasoning": "教材16.2のシナリオE（G17-0227）。FY2024に運転資本の膨張で営業CFがマイナスになった例は5.2（G17-0080）。",
+  "prerequisites": [
+   "教材16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.2"
+  ],
+  "original_location": "G17-0227（reports/general/17_TAISEI.md L400-402）",
+  "evidence_ids": [
+   "C-TAISEI-GR-006",
+   "C-TAISEI-G-055",
+   "C-TAISEI-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "売却原資が細っても還元は自動的に維持されると考える。",
+  "conditions": "条件付きの帰結であり、予測ではない（16.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q083",
+  "answer": "後継版 H-ALL-G-05（v2、registered、検証記録なし）は、圧縮の深さは層の位置だけでなく、契約単位で固定価格の残余リスクを負う比率（スライド条項のない手持ち工事など）で決まるとし、層の差は平均としてのみ予測し「専門工事層は−1pt以内」は外した。影響は「限定」。本文が求めた「位置sに加えて未改定比率uを独立の変数として明示する」提案は現行版で主変数に取り込まれた。H-XG-01 は未検証のままである。",
+  "reasoning": "教材12.6（G17-0196）、15.4・13.6（G17-0221）。",
+  "prerequisites": [
+   "教材12.6節の内容"
+  ],
+  "textbook_sections": [
+   "12.6",
+   "15.4",
+   "13.6"
+  ],
+  "original_location": "G17-0196（reports/general/17_TAISEI.md L332-332）；G17-0221（reports/general/17_TAISEI.md L381-381）",
+  "evidence_ids": [
+   "V-TAISEI-GR-008",
+   "K-XG-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-ALL-G-05"
+  ],
+  "common_errors": "影響確認で仮説が再検証されたと読む（仮説の再検証は行っていない）。",
+  "conditions": "後継版も検証記録はなく、支持された仮説ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q084",
+  "answer": "共通：共通局面の支配、受注量と採算の切り離し、元請の位置、研究開発費の帯（内部昇進の経路も5社共通）。固有：崩落の深さ（9.5pt、5社で最も深い部類）、緩衝の形（受動的な並列経路）、係争経路（処分の時間遅れが長い）。固有の点はいずれも証拠の強さが「弱（推論・推定・解釈）」である。",
+  "reasoning": "教材15.1（G17-0217、G17-0111）、15.2（G17-0218、G17-0219、G17-0220）。",
+  "prerequisites": [
+   "教材15.1節の内容"
+  ],
+  "textbook_sections": [
+   "15.1",
+   "15.2"
+  ],
+  "original_location": "G17-0217（reports/general/17_TAISEI.md L377-377）；G17-0218（reports/general/17_TAISEI.md L378-378）；G17-0219（reports/general/17_TAISEI.md L379-379）；G17-0220（reports/general/17_TAISEI.md L380-380）；G17-0111（reports/general/17_TAISEI.md L179-179）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-GCN-G-011",
+   "C-XG-002",
+   "X-GCN-G-019",
+   "C-GCN-G-026",
+   "C-GCN-G-016",
+   "C-GCN-G-020",
+   "V-GCN-G-004",
+   "V-GCN-G-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "内部昇進を固有の点に入れる。",
+  "conditions": "固有の点は解釈であり、確定した差ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q085",
+  "answer": "契約の価格条件（未改定比率）と建設物価で動く建築採算、土木・開発の受動的な緩衝、要員の制約、政策保有株式から還元・M&Aへの資本の置き換え、法的経路による処分の遅れの重ね合わせに、業界共通の局面が重なる。H-TAISEI-G-01 は危機と回復の両方向で反証され、棄却を維持した。H-TAISEI-G-03 は途中経過で支持された（暫定）。",
+  "reasoning": "教材17.1・13.7（G17-0228、G17-0229、G17-0230）。",
+  "prerequisites": [
+   "教材17.1節の内容"
+  ],
+  "textbook_sections": [
+   "17.1",
+   "13.7",
+   "1.2"
+  ],
+  "original_location": "G17-0228（reports/general/17_TAISEI.md L406-410）；G17-0229（reports/general/17_TAISEI.md L411-415）；G17-0230（reports/general/17_TAISEI.md L416-422）",
+  "evidence_ids": [
+   "C-TAISEI-G-001",
+   "C-TAISEI-G-003",
+   "C-TAISEI-G-011",
+   "C-GCN-G-003",
+   "C-TAISEI-G-023",
+   "C-TAISEI-GR-002",
+   "C-TAISEI-GR-006",
+   "C-TAISEI-G2-001",
+   "C-TAISEI-GR-001",
+   "M-TAISEI-G-068"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-01",
+   "H-TAISEI-G-03"
+  ],
+  "common_errors": "構成要素から「業界共通の局面」を落とす。H-TAISEI-G-03 を最終的に支持されたと書く。",
+  "conditions": "「最も簡潔に記述できる」という記述の形であり法則ではない（1.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q086",
+  "answer": "(1) 「最も簡潔に記述できる」という記述の形で、法則ではない。(2) FY2021〜FY2026上期の短い系列と会社の自己開示。(3) 長期の採算系列、契約条項の比率、若手・中堅・ベテランの実務。(4) 一次資料の多くが同社の自己開示で独立性が低い（ほかに詳細系列の欠落、社史本文・公取委・裁判所原文などが未読、株価は二次データ）。",
+  "reasoning": "教材1.2の注意（G17-0230、G17-0231）、14.3（G17-0231、G17-0234）。",
+  "prerequisites": [
+   "教材1.2節の内容"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "14.3"
+  ],
+  "original_location": "G17-0230（reports/general/17_TAISEI.md L416-422）；G17-0231（reports/general/17_TAISEI.md L423-423）；G17-0234（reports/general/17_TAISEI.md L438-443）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "結論を一般法則として他社に当てはめる。",
+  "conditions": "反例や新資料で改訂されうる記述である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q087",
+  "answer": "同社は元請で、設計・施工を統合し、専門工事会社（空調設備・電気等）へ発注する。コスト急騰期には残余のコストリスクを最終的に負う位置にある。この位置づけは推論で、証拠の強さは「弱」である。",
+  "reasoning": "教材2.1（G17-0106）、13.3の位置 s（G17-0202）。",
+  "prerequisites": [
+   "教材2.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.1",
+   "13.3"
+  ],
+  "original_location": "G17-0106（reports/general/17_TAISEI.md L170-170）；G17-0202（reports/general/17_TAISEI.md L347-347）",
+  "evidence_ids": [
+   "C-XG-002",
+   "C-TAISEI-G-043"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "推論であることを落とし、確定した事実として扱う。",
+  "conditions": "後継版 H-ALL-G-05 では位置 s は層の平均差としてのみ残る（16.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q088",
+  "answer": "(1) 開発の売上は約7%、粗利率は53.9〜58.7%。(2) 特命比率48.4%、設計施工率（当社設計のみ）68.6%→39.0%、100億円以上の大型案件43.2%。",
+  "reasoning": "教材4.5（G17-0102、G17-0103）。",
+  "prerequisites": [
+   "教材4.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.5"
+  ],
+  "original_location": "G17-0102（reports/general/17_TAISEI.md L166-166）；G17-0103（reports/general/17_TAISEI.md L167-167）",
+  "evidence_ids": [
+   "C-TAISEI-G-057",
+   "C-TAISEI-GR-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "設計施工率の変化の向き（低下）を逆に読む。",
+  "conditions": "(2) は単体値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G17-Q089",
+  "answer": "G-01（受注急増→2〜3期後の建築採算悪化）：FY2021〜FY2023の建築採算の崩落と、同社が未達要因に挙げた「低採算の大型工事、価格低下、資材高騰と転嫁の遅れ」を受注の量と結び付けて説明しようとしたものと読める（教材の整理）。G-02（内部昇進による是正の時間遅れ）：経営陣が技術系の内部昇進で再生産されるという観測。G-03（政策保有売却を原資とする還元・投資への移行）：危機後の資本の流れの観測。その後、FY2024受注急増後の採算上昇とスライド条項の説明が、中心変数を受注量から契約の価格条件へ移した。",
+  "reasoning": "教材8.1（G17-0033、G17-0081、G17-0110、G17-0087、G17-0166）、8.2（G17-0148、G17-0182）。G-01 の動機の読みは教材の整理で、原本に明示はない。",
+  "prerequisites": [
+   "教材8.1節の内容"
+  ],
+  "textbook_sections": [
+   "8.1",
+   "8.2"
+  ],
+  "original_location": "G17-0166（reports/general/17_TAISEI.md L287-287）；G17-0087（reports/general/17_TAISEI.md L138-141）；G17-0110（reports/general/17_TAISEI.md L178-178）；G17-0033（reports/general/17_TAISEI.md L57-57）；G17-0081（reports/general/17_TAISEI.md L129-129）；G17-0148（reports/general/17_TAISEI.md L249-249）；G17-0182（reports/general/17_TAISEI.md L305-305）",
+  "evidence_ids": [
+   "V-GCN-G-011",
+   "V-TAISEI-GR-003",
+   "C-TAISEI-G-031",
+   "C-TAISEI-G-028",
+   "C-TAISEI-G-040",
+   "C-TAISEI-G2-001",
+   "C-TAISEI-G-054",
+   "C-TAISEI-G-016",
+   "C-TAISEI-G-017",
+   "C-TAISEI-G-018"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-01",
+   "H-TAISEI-G-02",
+   "H-TAISEI-G-03"
+  ],
+  "common_errors": "G-01 の動機を原本が明示していると答える。",
+  "conditions": "H-TAISEI-G-01 は棄却を維持した旧版の主張であり、法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

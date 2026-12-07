@@ -1,0 +1,1988 @@
+[
+ {
+  "id": "E09-Q001",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本は、設備層の「企業」をどの三つの層に分けて扱うか。また、そう分ける理由を答えよ。",
+  "textbook_sections": [
+   "4.1"
+  ],
+  "unit_ids": [
+   "E09-0005"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E09-Q002",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "2024年4月に住友商事が移行した組織形態と、そのなかで建築設備に最も近いとされるグループの名称を答えよ。",
+  "textbook_sections": [
+   "3.1",
+   "4.1"
+  ],
+  "unit_ids": [
+   "E09-0004"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q003",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "次の空欄を埋めよ。住友商事は1919年12月に（ア）として設立された。1944年に長谷部竹腰建築事務所の営業を譲り受けて設計・監理を営むようになったが、1950年7月に設計監理部門が（イ）（現・日建設計）として独立し、1952年に住友商事へ改称した。",
+  "textbook_sections": [
+   "5.1"
+  ],
+  "unit_ids": [
+   "E09-0012"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E09-Q004",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本が全期間（1919〜2024年）に共通する構造としてまとめた3点を挙げ、1950年の出来事がこの構造のなかでどういう意味をもつかを説明せよ。また、3点のうち1点目について、どこまで観測で確かめられているかを述べよ。",
+  "textbook_sections": [
+   "6.1",
+   "7.1",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E09-0021",
+   "E09-0033",
+   "E09-0034",
+   "E09-0035",
+   "E09-0036",
+   "E09-0015",
+   "E09-0104",
+   "E09-0186"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q005",
+  "type": "選択",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "原本が「最新年度に固有の変化」として挙げた3点（ZEB・BEI の開示、空調関連の政策保有銘柄の入れ替え、DC 利用者機器の電力の再分類）についての原本の判断として、正しいものを一つ選べ。",
+  "choices": [
+   "ア 本体が空調設備の研究開発を始めたことを示す変化である",
+   "イ いずれも開示・境界・取引先の変化であり、本体の技術的役割の変化を示す証拠はない",
+   "ウ いずれもグループの物理的な省エネが進んだことを示す変化である",
+   "エ 本体が設計部門を再び内部化したことを示す変化である"
+  ],
+  "textbook_sections": [
+   "6.2"
+  ],
+  "unit_ids": [
+   "E09-0037",
+   "E09-0038",
+   "E09-0039",
+   "E09-0040",
+   "E09-0041"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E09-Q006",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "FY2025 の住友商事グループの Scope1・2 の合計と、その Scope1・Scope2 の内訳、および発電事業とそれ以外の内訳を答えよ（単位：千t-CO2e）。",
+  "textbook_sections": [
+   "5.3"
+  ],
+  "unit_ids": [
+   "E09-0026"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q007",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "5.3 の FY2025 の値（Scope1・2 合計7,284千t、うち発電事業6,626千t）から、Scope1・2 に占める発電事業の比率を百分率で求めよ（小数第2位まで）。この結果から、建物設備の運用について何が言えるかを一文で述べよ。",
+  "textbook_sections": [
+   "5.3",
+   "6.4",
+   "7.4"
+  ],
+  "unit_ids": [
+   "E09-0026",
+   "E09-0054",
+   "E09-0107"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q008",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "FY2025 の Scope2（485千t）と Scope1・2 合計（7,284千t）から、Scope2 比率 s2 を百分率で求めよ（小数第2位まで）。また、原本がこの値をどの表記で用いているかを答えよ。",
+  "textbook_sections": [
+   "5.3",
+   "3.2",
+   "13.2"
+  ],
+  "unit_ids": [
+   "E09-0026",
+   "E09-0051",
+   "E09-0155"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q009",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "2025年度に住友商事が行った電力使用量の算定方法の見直しについて、(1) 集計外にした電力は何か、(2) その排出はどこに計上されたか、(3) 旧算定ならば電力使用量はいくらか、を答えよ。",
+  "textbook_sections": [
+   "5.3",
+   "3.2"
+  ],
+  "unit_ids": [
+   "E09-0027"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q010",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "5.3 の旧算定の電力使用量（1,391,418MWh）と新算定の値（1,297,936MWh）の差を求めよ（MWh）。この差は物理的な電力消費の減少を意味するか。",
+  "textbook_sections": [
+   "5.3",
+   "6.4"
+  ],
+  "unit_ids": [
+   "E09-0027",
+   "E09-0055"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q011",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "5.6 の表の電力使用量（2024年度1,444,035MWh、2025年度1,297,936MWh）から、2025年度の減少率を百分率で求めよ（小数第2位まで）。原本はこの減少の主因を何としているか。",
+  "textbook_sections": [
+   "5.6",
+   "6.4"
+  ],
+  "unit_ids": [
+   "E09-0049",
+   "E09-0055"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q012",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "2024年度の電力使用量1,444,035MWh と、2025年度の旧算定の値1,391,418MWh を比べ、旧算定どうしでの減少率を百分率で求めよ（小数第2位まで）。この残りの減少を「空調・制御の運用効率の改善」と読んでよいか、教材のモデルに沿って答えよ。",
+  "textbook_sections": [
+   "5.3",
+   "5.6",
+   "6.4",
+   "13.4"
+  ],
+  "unit_ids": [
+   "E09-0027",
+   "E09-0049",
+   "E09-0055",
+   "E09-0157"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q013",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "5.6 の表の Scope1・2（2021〜2025年度：2,293、2,081、5,102、7,157、7,284千t-CO2e）について、(1) 2023年度の前年度比を百分率で求めよ（小数第2位まで）。(2) 前年度比が±5%を超えた3つの年度を挙げ、原本がそれぞれをどの要因に帰属させたか（または分類できなかったか）を答えよ。",
+  "textbook_sections": [
+   "5.6",
+   "11.2"
+  ],
+  "unit_ids": [
+   "E09-0049",
+   "E09-0051",
+   "E09-0129",
+   "E09-0194"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q014",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "5.6 の表から2022年度の Scope1・2 の前年度比（2021年度2,293→2022年度2,081千t）を百分率で求めよ（小数第2位まで）。原本の検証でこの変化はどう扱われたか。",
+  "textbook_sections": [
+   "5.6",
+   "11.2"
+  ],
+  "unit_ids": [
+   "E09-0049",
+   "E09-0051",
+   "E09-0129"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q015",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "Scope1・2 は2019年度1.5百万t から2024年度7.2百万t に増えた。この増加幅を求め（百万t）、その主な原因を答えよ。また、同じ期間に「カーボンニュートラル化対象の CO2」が減っていることと矛盾しない理由を述べよ。",
+  "textbook_sections": [
+   "5.1",
+   "13.4"
+  ],
+  "unit_ids": [
+   "E09-0019",
+   "E09-0057"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q016",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "V-SUMITOMO_CORP-ER-002 は「Scope2 比率は6.7%で、調達属性だけで合計を5%動かすには係数が約75%変わる必要がある」とした。調達属性は Scope2 にしか効かないとして、合計を5%動かすのに必要な Scope2 側の変化率を百分率で求めよ（小数第2位まで）。また、この結果から K-XE-010 の機構について何が言えるか。",
+  "textbook_sections": [
+   "11.2",
+   "13.4"
+  ],
+  "unit_ids": [
+   "E09-0129",
+   "E09-0140"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10",
+   "H-SUMITOMO_CORP-ER-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q017",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材用の仮定値（実データではない）として、ある年度に電力の排出係数が10%下がり、Scope2 がちょうど10%減ったとする。Scope2 比率 s2 は FY2025 と同じ6.7%、他の項は変わらないとする。このとき Scope1+2 合計は何%変わるか（小数第2位まで）。分解式のどの項にあたるかも答えよ。",
+  "textbook_sections": [
+   "13.4",
+   "16.2"
+  ],
+  "unit_ids": [
+   "E09-0129",
+   "E09-0157",
+   "E09-0163"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-003"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q018",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "シナリオC（Van Phong の持分譲渡）を考える。教材用の仮定値（実データではない）として、譲渡後に Scope1 が6,000千t 減り、Scope2 は485千t のまま、他は FY2025 と同じとする。(1) 譲渡後の Scope1+2 合計と s2 を求めよ（s2 は百分率で小数第2位まで）。(2) この Scope1+2 の低下を、16.2 の手順に沿ってどう読むべきか。(3) s2 の変化は H-SUMITOMO_CORP-ER-003 にどう関わるか。",
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "13.8",
+   "9.5"
+  ],
+  "unit_ids": [
+   "E09-0169",
+   "E09-0163",
+   "E09-0129",
+   "E09-0143"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-003",
+   "H-VAL-E-004"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q019",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "5.6 の表から2021年度の Scope2 比率（Scope2 672千t ÷ Scope1・2 2,293千t）を百分率で求めよ（小数第2位まで）。この値と2025年度の6.7%を比べ、「s2 が小さいので調達属性では合計の段差を説明できない」という推論の適用について何が言えるかを述べよ。比較のときに注意すべき境界の変更も一つ挙げよ。",
+  "textbook_sections": [
+   "5.6",
+   "13.8",
+   "14.2",
+   "2.4"
+  ],
+  "unit_ids": [
+   "E09-0049",
+   "E09-0163",
+   "E09-0107",
+   "E09-0019"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q020",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "GHG の集計範囲が変わった年度と新しい基準の名称、および国内単体の排出係数の基準（2021〜2023年度と2024年度以降）を答えよ。",
+  "textbook_sections": [
+   "2.4",
+   "5.6"
+  ],
+  "unit_ids": [
+   "E09-0019",
+   "E09-0050"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q021",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "「カーボンニュートラル化対象の CO2」と「Scope1・2」の二つの排出系列について、2019年度からの動きの違いと、範囲の違いを比べて説明せよ。",
+  "textbook_sections": [
+   "5.1",
+   "5.7"
+  ],
+  "unit_ids": [
+   "E09-0019",
+   "E09-0057"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E09-Q022",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "住友商事の排出削減目標の範囲（含まれるものと除外されるカテゴリ）と、2035年度の目標値を答えよ。",
+  "textbook_sections": [
+   "5.7",
+   "3.2"
+  ],
+  "unit_ids": [
+   "E09-0057"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q023",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "2024年度のカテゴリ13（20,052千t）とカテゴリ15（17,778千t）の合計を求めよ。また、その値が何と一致するとされているか、台帳の M-SUMITOMO_CORP-E-013 の名称についての注意とあわせて答えよ。",
+  "textbook_sections": [
+   "5.7",
+   "11.1"
+  ],
+  "unit_ids": [
+   "E09-0057",
+   "E09-0128"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q024",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "2035年度の Scope3 対象の目標は30百万t（20%減）である。20%減で30百万t になる基準値を逆算せよ（百万t）。これを5.7 にある目標基準値と比べよ。",
+  "textbook_sections": [
+   "5.7"
+  ],
+  "unit_ids": [
+   "E09-0057"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q025",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "FY2025 の Scope3 の合計と、主なカテゴリ4つの値を答えよ。また、そのうち最大のカテゴリ11 は何をもとに算定されているか。",
+  "textbook_sections": [
+   "5.3",
+   "5.7",
+   "7.6"
+  ],
+  "unit_ids": [
+   "E09-0028",
+   "E09-0057",
+   "E09-0112"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q026",
+  "type": "用語説明",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "原本が各主張に付ける「接続の強さ」の5区分を挙げ、「直接」と「間接」の違いを説明せよ。あわせて、原本がこの区分とともに明記している証拠の読み方の原則を一つ答えよ。",
+  "textbook_sections": [
+   "3.2",
+   "1.3",
+   "10.5"
+  ],
+  "unit_ids": [
+   "E09-0011"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E09-Q027",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "6.6 の表1（接続の分類）について、(1) 「直接」の行はいくつあるか。(2) 地域熱供給、鉄鋼・セメント・建材、街区開発（HAKOZAKI BLOCK）、発電事業、銅地金取引事件のそれぞれの接続の強さを答えよ。(3) (1) の結果は何を意味するか。",
+  "textbook_sections": [
+   "6.6"
+  ],
+  "unit_ids": [
+   "E09-0071",
+   "E09-0072",
+   "E09-0073",
+   "E09-0074",
+   "E09-0075",
+   "E09-0076",
+   "E09-0077",
+   "E09-0078",
+   "E09-0079"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q028",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "4.3 の責任主体表で、次の役割を担う主体（確認できた範囲）を答えよ。(1) 資金投入・所有・開発、(2) PM・工事管理、(3) 設備運転・保守・空気環境測定、(4) 熱供給の運転、(5) DC 冷却の設計・運営。",
+  "textbook_sections": [
+   "4.3"
+  ],
+  "unit_ids": [
+   "E09-0084",
+   "E09-0088",
+   "E09-0089",
+   "E09-0090",
+   "E09-0091"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q029",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "原本は、設備の技術知識が組織上3か所に分かれて置かれていると考察する。その3か所とそれぞれの知識の中身を答えよ。また、本体に残る職務は何か。",
+  "textbook_sections": [
+   "6.7",
+   "4.4"
+  ],
+  "unit_ids": [
+   "E09-0099",
+   "E09-0100",
+   "E09-0101",
+   "E09-0102",
+   "E09-0103"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q030",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は「設備需要の存在」と「本体社員の技術担当」を区別するよう求めている。この区別がなぜ必要かを、本体の人材についての開示状況にもふれて説明せよ。",
+  "textbook_sections": [
+   "4.4"
+  ],
+  "unit_ids": [
+   "E09-0095",
+   "E09-0103"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q031",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "エス・シー・ビルサービスについて、(1) 業務内容、(2) 規模、(3) 親会社、(4) 設備管理要員に取得を働きかけている資格を答えよ。",
+  "textbook_sections": [
+   "3.1",
+   "4.4",
+   "5.4",
+   "5.5"
+  ],
+  "unit_ids": [
+   "E09-0031",
+   "E09-0089",
+   "E09-0096",
+   "E09-0042"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q032",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "北海道地域暖房について、(1) 設立年と熱供給地区、(2) 供給する熱の媒体と温度、(3) 二つの地区の熱源、(4) 住友商事との資本関係で未確認の事項を答えよ。",
+  "textbook_sections": [
+   "3.1",
+   "5.1",
+   "5.6"
+  ],
+  "unit_ids": [
+   "E09-0013",
+   "E09-0048"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q033",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "北海道地域暖房の売上高12億84百万円（1,284百万円）は、住友商事の連結収益6,910,302百万円（FY2023）の何%か（小数第4位まで）。この比較を使うときの注意を答えよ。",
+  "textbook_sections": [
+   "5.8"
+  ],
+  "unit_ids": [
+   "E09-0070"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q034",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "SCSK の netXDC 千葉第2センターの「PUE1.3」について、教材の記述として正しいものを一つ選べ。",
+  "choices": [
+   "ア SCSK の一次資料で確認された運用実績値である",
+   "イ 開設前に業界誌記事で紹介された目標値で、SCSK の一次資料は未取得である",
+   "ウ 住友商事本体のサイトが数値で開示している実績値である",
+   "エ 東京都の報告制度で公表された建物別の値である"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "5.5"
+  ],
+  "unit_ids": [
+   "E09-0018",
+   "E09-0045"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E09-Q035",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "住友商事の空調関連の政策保有株式について、(1) 2024年3月末までに確認できる銘柄と株数・保有目的、(2) 2026年3月末の銘柄と株数・計上額・保有目的を答えよ。入れ替えについて未確認の事項も答えよ。",
+  "textbook_sections": [
+   "5.1",
+   "5.2",
+   "7.6"
+  ],
+  "unit_ids": [
+   "E09-0020",
+   "E09-0025",
+   "E09-0044",
+   "E09-0111",
+   "E09-0188"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q036",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "FY2025 の有報について、次の各文の正誤を答えよ。(1) 研究開発活動は「特記事項はありません」で、FY2023 と同じである。(2) 研究開発欄の「特記事項なし」は、FY2001 から FY2025 までの全年度を読んで確認された。(3) 本社は自社保有のビルである。(4) 主要な設備は賃貸用オフィスビルが中心である。",
+  "textbook_sections": [
+   "5.2",
+   "5.1",
+   "7.1"
+  ],
+  "unit_ids": [
+   "E09-0022",
+   "E09-0015",
+   "E09-0024",
+   "E09-0104",
+   "E09-0186"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E09-Q037",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "FY2025 の有報で、主要な設備として帳簿価額が示されている建物を2つ以上、その建物・構築物の帳簿価額とともに挙げよ。また、設備投資等の概要には何が書かれ、何が書かれていないか。",
+  "textbook_sections": [
+   "5.2"
+  ],
+  "unit_ids": [
+   "E09-0023",
+   "E09-0024"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q038",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "八重洲通フィルテラスについて、(1) 竣工時期と事業形態、(2) 取得した ZEB の段階と BEI の値、(3) 同社の ZEB 認証の棟数とその内訳の確認状況を答えよ。",
+  "textbook_sections": [
+   "5.4"
+  ],
+  "unit_ids": [
+   "E09-0029"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q039",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "BEI は設計した建物の一次エネルギー消費量を基準値で割った値である（一般的な定義）。八重洲通フィルテラスの BEI0.48 は、設計上、基準値より何%少ないことを表すか。この値は運用段階の性能を示すか。",
+  "textbook_sections": [
+   "2.1",
+   "5.4",
+   "7.2"
+  ],
+  "unit_ids": [
+   "E09-0029",
+   "E09-0105"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q040",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "モデルの変数 Pd（設計性能）と Po（運用性能）を比べ、それぞれの観測手段と観測可能性を説明せよ。また、この区別が H-SUMITOMO_CORP-ER-001 の内容とどう関わるかを述べよ。",
+  "textbook_sections": [
+   "13.2",
+   "7.2",
+   "9.2"
+  ],
+  "unit_ids": [
+   "E09-0150",
+   "E09-0152",
+   "E09-0105",
+   "E09-0194"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q041",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "サステナブルファイナンスの適格基準の内容と、それについて未確認の事項を答えよ。また、この基準を通じて設備性能はどこに接続するとされるか。",
+  "textbook_sections": [
+   "3.2",
+   "5.7",
+   "5.8"
+  ],
+  "unit_ids": [
+   "E09-0068",
+   "E09-0060",
+   "E09-0030"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q042",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "5.8 によれば、不動産の所有を通じた設備の価値はどのような形で開示され、物理的リスクの管理手段として何が挙げられているか。また、住商リアルティ・マネジメントが投資家向けに一覧で示している認証は何か。",
+  "textbook_sections": [
+   "5.8"
+  ],
+  "unit_ids": [
+   "E09-0067",
+   "E09-0069"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q043",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "WLC の要素が住友商事の会計回路のどこに置かれているかを、資材の上流・自社運営施設の運用・賃貸の運用（と DC 利用者が管理する機器の電力）・投資先の4つについて答えよ。そのうえで、WLC・LCA・LCC の観点から「最も正確な記述」として原本が示す表現と、EC 削減の主張の扱いを述べよ。",
+  "textbook_sections": [
+   "6.5",
+   "7.5"
+  ],
+  "unit_ids": [
+   "E09-0061",
+   "E09-0062",
+   "E09-0063",
+   "E09-0064",
+   "E09-0065",
+   "E09-0066",
+   "E09-0108"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q044",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "5.7 の「建物の WLC 要素」について、(1) 2025年度から DC 利用者が管理権原を持つ機器の電力分が入る区分、(2) その移動分について未確認の点、(3) 埋込炭素について開示されている内容を答えよ。",
+  "textbook_sections": [
+   "5.7"
+  ],
+  "unit_ids": [
+   "E09-0058",
+   "E09-0059",
+   "E09-0030"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q045",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "住友商事グループが空調・換気の分野で実際に担う技術行為は何か。また、「省エネ空調と室内環境の両立」について原本が評価できないとした理由を答えよ。",
+  "textbook_sections": [
+   "6.3",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E09-0047"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q046",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "建築物衛生法施行令の空気環境基準のうち、浮遊粉じんの量の基準値を答えよ。また、エス・シー・ビルサービスの空気環境測定について未確認の事項と、本体に空気清浄度・電気集塵の事業がないとする判断の根拠の限界を答えよ。",
+  "textbook_sections": [
+   "5.5",
+   "10.5"
+  ],
+  "unit_ids": [
+   "E09-0046"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q047",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "住友商事グループに関連する「制御」の書誌記録2件と、本体の BEMS・制御方針の開示状況を答えよ。また、本体が建物別の CO2 の参照先として示す制度の内容が確認できなかった理由を答えよ。",
+  "textbook_sections": [
+   "5.6"
+  ],
+  "unit_ids": [
+   "E09-0052",
+   "E09-0053"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q048",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "住友商事グループの資料で、熱の物理（温度水準・熱源）が具体的に現れる唯一の領域はどこか。",
+  "textbook_sections": [
+   "6.4",
+   "5.6"
+  ],
+  "unit_ids": [
+   "E09-0056",
+   "E09-0048"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q049",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "V-SUMITOMO_CORP-ER-004（H-XE-01）の J-STAGE 書誌の件数（本体・運営会社・取引先）と、この結果に付いている限定を答えよ。",
+  "textbook_sections": [
+   "7.1",
+   "11.3"
+  ],
+  "unit_ids": [
+   "E09-0104",
+   "E09-0131"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q050",
+  "type": "用語説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本の「二つの経路」（資本・金融の経路と運用の経路）を説明し、二つの間の「断絶」とは何か、原本がそれをどう解釈したかを述べよ。",
+  "textbook_sections": [
+   "7.7",
+   "13.3"
+  ],
+  "unit_ids": [
+   "E09-0115",
+   "E09-0116",
+   "E09-0117",
+   "E09-0118"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q051",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "「運用の経路が本体の資産価値を支えている」ことを量的に言えない理由を答えよ。何が確認されれば量的に言えるようになるか。",
+  "textbook_sections": [
+   "7.7",
+   "14.1",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E09-0118",
+   "E09-0185"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q052",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本の結論は4つの部分（観測事実・検証結果・結論・限界）からなる。それぞれの要点を述べ、「物理性能を、資本・金融・算定境界の言語へ変換する法人構造」という結論がどのような性格の命題かを説明せよ。",
+  "textbook_sections": [
+   "7.8",
+   "1.1"
+  ],
+  "unit_ids": [
+   "E09-0171",
+   "E09-0172",
+   "E09-0173",
+   "E09-0174"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q053",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "FY2025 の有報が設備を示す形式（どの欄に、どのような形で現れるか）を説明し、それが原本の結論のどの部分の観測上の出発点になっているかを答えよ。",
+  "textbook_sections": [
+   "5.2",
+   "7.8"
+  ],
+  "unit_ids": [
+   "E09-0023",
+   "E09-0024",
+   "E09-0025",
+   "E09-0173"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q054",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "W1B の補充記録が W1 の凍結スナップショットとの矛盾として挙げた5点のうち、(a)（建築設備事業の記述なし）と (c)（建物の埋込炭素・運用原単位の数値なし）は、それぞれどう処理されたか。5点に共通する旧主張の問題点も答えよ。",
+  "textbook_sections": [
+   "7.6"
+  ],
+  "unit_ids": [
+   "E09-0109",
+   "E09-0110",
+   "E09-0112",
+   "E09-0114"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-E-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q055",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "W1 で作られた旧仮説3件（H-SUMITOMO_CORP-E-01〜03）の主張の要旨と、W5 の検証後の扱い（判定と後継版）を答えよ。",
+  "textbook_sections": [
+   "8.1",
+   "9.1",
+   "11.6"
+  ],
+  "unit_ids": [
+   "E09-0119",
+   "E09-0120",
+   "E09-0122",
+   "E09-0172"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-E-01",
+   "H-SUMITOMO_CORP-E-02",
+   "H-SUMITOMO_CORP-E-03",
+   "H-SUMITOMO_CORP-ER-001",
+   "H-SUMITOMO_CORP-ER-002",
+   "H-TRG-E-08"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q056",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "W5 が作成した改訂仮説 H-SUMITOMO_CORP-ER-001・002・003 の現在の状態として、正しいものを一つ選べ。",
+  "choices": [
+   "ア 3件とも W6V で supports と判定され、法則として確立した",
+   "イ 3件とも W6V で contradicts と判定され、棄却された",
+   "ウ 3件とも W6V で inconclusive で、予測窓が未到来のため判定期日まで判定できない",
+   "エ 3件とも W5 が自ら検証し、supports と判定した"
+  ],
+  "textbook_sections": [
+   "10.4",
+   "11.5"
+  ],
+  "unit_ids": [
+   "E09-0143",
+   "E09-0174"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-001",
+   "H-SUMITOMO_CORP-ER-002",
+   "H-SUMITOMO_CORP-ER-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E09-Q057",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "次の空欄を埋めよ。H-SUMITOMO_CORP-ER-001 の W6V の判定期日は（ア）、H-SUMITOMO_CORP-ER-002 の判定期日は（イ）である。改訂仮説3件の判定期日の範囲は2027-07-31〜（ウ）である。H-SUMITOMO_CORP-ER-003 は W6V で統合仮説（エ）（v3、未検証）に統合された。",
+  "textbook_sections": [
+   "9.2",
+   "9.4",
+   "11.5"
+  ],
+  "unit_ids": [
+   "E09-0119",
+   "E09-0122",
+   "E09-0143",
+   "E09-0124"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-001",
+   "H-SUMITOMO_CORP-ER-002",
+   "H-SUMITOMO_CORP-ER-003",
+   "H-VAL-E-004"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q058",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "旧版 H-SUMITOMO_CORP-E-01（v1）と改訂版 H-SUMITOMO_CORP-ER-001（v2）の主張の違いを、改訂の根拠となった検証の指摘とあわせて説明せよ。",
+  "textbook_sections": [
+   "9.2",
+   "12.2"
+  ],
+  "unit_ids": [
+   "E09-0133",
+   "E09-0194",
+   "E09-0119"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-E-01",
+   "H-SUMITOMO_CORP-ER-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q059",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "旧版 H-SUMITOMO_CORP-E-03 が改訂版 H-SUMITOMO_CORP-ER-002（三経路）に改訂された理由を、V-SUMITOMO_CORP-ER-007 の判断にもとづいて説明せよ。",
+  "textbook_sections": [
+   "9.4",
+   "12.2",
+   "7.6"
+  ],
+  "unit_ids": [
+   "E09-0134",
+   "E09-0122",
+   "E09-0110"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-E-03",
+   "H-SUMITOMO_CORP-ER-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q060",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "排出の段差に関する仮説は H-TRG-E-10（v1）→ H-SUMITOMO_CORP-ER-003（v2）→ H-VAL-E-004（v3）と改訂された。各段階で何が起きたかを、(1) 改訂のきっかけ、(2) 加えられた項と条件、(3) 削除された予測とその理由、(4) 現在の状態と検定力の問題、の順に説明せよ。",
+  "textbook_sections": [
+   "9.5",
+   "11.2",
+   "11.5",
+   "12.2"
+  ],
+  "unit_ids": [
+   "E09-0124",
+   "E09-0129",
+   "E09-0140",
+   "E09-0143"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10",
+   "H-SUMITOMO_CORP-ER-003",
+   "H-VAL-E-004"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q061",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "「supports」とされた仮説の限定について、次の各文の正誤を答えよ。(1) H-TRG-E-08 は supports だが、施設範囲に DC を補う必要がある。(2) H-XE-01 が supports とされたので、資本保有体の本体には必ず建物設備の知識が現れない。(3) H-XE-03 は予測1のみによる弱い支持で、主命題は未確認である。(4) H-TRG-E-09 は住友商事のデータで反証された。",
+  "textbook_sections": [
+   "9.1",
+   "11.3",
+   "11.6",
+   "17.2"
+  ],
+  "unit_ids": [
+   "E09-0121",
+   "E09-0131",
+   "E09-0136",
+   "E09-0123",
+   "E09-0135"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-08",
+   "H-XE-01",
+   "H-XE-03",
+   "H-TRG-E-09"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q062",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "クラスタ検証 XFER-equipment-TRG-W2 と層横断検証 XFER-equipment-CROSS-W4 で作られた、住友商事に関わる仮説をそれぞれ挙げ、要旨を一言で答えよ。",
+  "textbook_sections": [
+   "8.2"
+  ],
+  "unit_ids": [
+   "E09-0008",
+   "E09-0121",
+   "E09-0123",
+   "E09-0124",
+   "E09-0125",
+   "E09-0126",
+   "E09-0127"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-08",
+   "H-TRG-E-09",
+   "H-TRG-E-10",
+   "H-TRG-E-11",
+   "H-XE-01",
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q063",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-TRG-E-09 の主張を述べ、住友商事での検証結果と、この章の結論との関係を説明せよ。",
+  "textbook_sections": [
+   "9.6",
+   "11.3",
+   "13.6"
+  ],
+  "unit_ids": [
+   "E09-0123",
+   "E09-0135",
+   "E09-0048",
+   "E09-0173"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-09"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q064",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本の検証手続きについて、(1) 反例を「発見元で再検証する」とはどういうことか、(2) W5 が自分の作った改訂仮説を自分で検証しなかったのはなぜか、(3) W7FIX の再評価に付いている is_out_of_sample=false は何を意味するか、を説明せよ。",
+  "textbook_sections": [
+   "10.1",
+   "10.2",
+   "10.3",
+   "3.3"
+  ],
+  "unit_ids": [
+   "E09-0009",
+   "E09-0128",
+   "E09-0143",
+   "E09-0136"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q065",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本の冒頭に記された監査の経緯（監査 ID と判定、修正、再検証 ID と判定）を答えよ。本文末尾の「再検証待ち」という一文はどう扱うか。",
+  "textbook_sections": [
+   "1.3",
+   "16.3"
+  ],
+  "unit_ids": [
+   "E09-0001",
+   "E09-0192"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q066",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例 K-TRG-E-007 を発見元として再検証した V-SUMITOMO_CORP-ER-001 について、(1) 判定、(2) 旧 H-SUMITOMO_CORP-E-02 のどの部分が誤りだったか、(3) 維持できた部分、(4) 処置、を答えよ。この反例から学ぶべき区別も述べよ。",
+  "textbook_sections": [
+   "11.1",
+   "12.1",
+   "12.2"
+  ],
+  "unit_ids": [
+   "E09-0128",
+   "E09-0139",
+   "E09-0120",
+   "E09-0121"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-E-02",
+   "H-TRG-E-08"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q067",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "反例 K-XE-010 は、住友商事の合計値の段差については反例とならないとされながら、改訂の根拠として受理された。この二つが両立する理由を説明せよ。",
+  "textbook_sections": [
+   "11.2",
+   "12.1"
+  ],
+  "unit_ids": [
+   "E09-0129",
+   "E09-0140"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10",
+   "H-SUMITOMO_CORP-ER-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q068",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "住友商事の Scope1+2/Scope3 を、FY2025 の Scope1・2（7,284千t）と Scope3（110,169千t）から百分率で求めよ（小数第2位まで）。この値は、どの仮説へのどの反例になり、その後どのように後継版の適用範囲に反映されたか。",
+  "textbook_sections": [
+   "5.3",
+   "15.1",
+   "15.3",
+   "12.4"
+  ],
+  "unit_ids": [
+   "E09-0026",
+   "E09-0028",
+   "E09-0083",
+   "E09-0142",
+   "E09-0145"
+  ],
+  "hypothesis_ids": [
+   "H-TRS-E-008",
+   "H-KANEMATSU-ER-002",
+   "H-MISI-ER-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q069",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "大林組発の反例 K-OBAYASHI-ER-001 は、どの仮説への反例で、どんな内容か。住友商事の H-XE-03 の評価（予測1）とはどういう関係にあるとされているか。",
+  "textbook_sections": [
+   "11.4",
+   "12.1"
+  ],
+  "unit_ids": [
+   "E09-0138"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q070",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "豊田通商発の転用 X-TRG-E-008（熱環境の公表は稼働段階以降）は、住友商事でどう扱われたか。根拠となった事実とともに答えよ。",
+  "textbook_sections": [
+   "12.1",
+   "15.3",
+   "5.1"
+  ],
+  "unit_ids": [
+   "E09-0141",
+   "E09-0018"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q071",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "2025年度の DC 電力の再分類について、次の各文の正誤を答えよ。(1) 2025年度の電力使用量の減少の主因は、管理権原の規則による再分類である。(2) 原文には、移された電力が冷却・空調の電力であると書かれている。(3) W5 はこの再分類を建物設備の運用排出が境界で移る「直接の実例」と読んだが、その解釈は W7FIX で撤回された。(4) 撤回の結果、H-TRG-E-11 は反証（contradicts）と判定された。",
+  "textbook_sections": [
+   "6.4",
+   "7.3",
+   "12.3",
+   "11.4"
+  ],
+  "unit_ids": [
+   "E09-0055",
+   "E09-0106",
+   "E09-0132",
+   "E09-0135",
+   "E09-0137"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-11",
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q072",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "W7FIX が DC 電力の再分類に関する解釈を撤回した理由を述べ、撤回によって V-SUMITOMO_CORP-ER-005 と V-SUMITOMO_CORP-ER-009 の判定がそれぞれどう改められたかを答えよ。",
+  "textbook_sections": [
+   "12.3",
+   "11.4",
+   "7.3"
+  ],
+  "unit_ids": [
+   "E09-0132",
+   "E09-0135",
+   "E09-0136",
+   "E09-0137",
+   "E09-0106"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03",
+   "H-TRG-E-11"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q073",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "V-SUMITOMO_CORP-EF-001 で H-XE-03 の主命題が「未確認」とされた理由と、V-SUMITOMO_CORP-EF-002 で H-TRG-E-11 の予測1が「検定不能」とされた理由をそれぞれ答えよ。H-TRG-E-11 を検定するには、どのような情報が必要になるか。",
+  "textbook_sections": [
+   "11.4",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E09-0136",
+   "E09-0137",
+   "E09-0190"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03",
+   "H-TRG-E-11"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q074",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "結論の「H-XE-01 は支持」が成り立つのは、どのような条件のもとか。後継版 H-ALL-E-01 の変更点と V-ALL-EF-003 の符号化にふれて説明せよ。",
+  "textbook_sections": [
+   "12.4",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E09-0146"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-ALL-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q075",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "本文執筆後の後継版の影響確認の要約（件数の内訳）を答え、「影響なし」とされたものと「限定」とされたものを挙げよ。",
+  "textbook_sections": [
+   "12.4"
+  ],
+  "unit_ids": [
+   "E09-0144",
+   "E09-0145",
+   "E09-0146",
+   "E09-0147",
+   "E09-0148"
+  ],
+  "hypothesis_ids": [
+   "H-TRS-E-008",
+   "H-XE-01",
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q076",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "原本の Scope1+2 の年度変化の分解式を完成させよ。ΔE12 ≒（ア）＋ 定義変更（B）＋（イ）（s2×係数変化）＋（ウ）（識別不能）",
+  "textbook_sections": [
+   "13.4"
+  ],
+  "unit_ids": [
+   "E09-0157"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q077",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "分解式のなかで「運用効率」が「識別不能」とされている理由を述べよ。また、この式が「＝」ではなく「≒」で書かれていることは、式の使い方について何を意味するか。",
+  "textbook_sections": [
+   "13.4",
+   "6.4"
+  ],
+  "unit_ids": [
+   "E09-0157",
+   "E09-0055"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q078",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "モデルの変数 K、G、O、B、T がそれぞれ何を表し、何で観測されるかを答えよ。",
+  "textbook_sections": [
+   "13.2"
+  ],
+  "unit_ids": [
+   "E09-0149",
+   "E09-0151",
+   "E09-0153",
+   "E09-0154",
+   "E09-0156"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q079",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "モデルの「時間遅れ」として原本が挙げる3点を答えよ。",
+  "textbook_sections": [
+   "13.5"
+  ],
+  "unit_ids": [
+   "E09-0158",
+   "E09-0159",
+   "E09-0160"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q080",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本が明示する「類推が破綻する箇所」と適用範囲の限界を3点挙げよ。とくに、熱回路の比喩が排出の計上に当てはまらない理由を説明せよ。",
+  "textbook_sections": [
+   "13.8"
+  ],
+  "unit_ids": [
+   "E09-0161",
+   "E09-0162",
+   "E09-0163"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q081",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "13.6 の表（各関係の検証状態）から、「境界規則で建物設備の運用排出の所在が決まる」という関係と、「技術知識は本体の外に現れる」という関係の検証状態をそれぞれ答えよ。",
+  "textbook_sections": [
+   "13.6"
+  ],
+  "unit_ids": [
+   "E09-0136",
+   "E09-0137",
+   "E09-0131"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-11",
+   "H-XE-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q082",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本が挙げるデータと資料の主な限界を5つ以上挙げよ。",
+  "textbook_sections": [
+   "14.1"
+  ],
+  "unit_ids": [
+   "E09-0184",
+   "E09-0185",
+   "E09-0186",
+   "E09-0187",
+   "E09-0188",
+   "E09-0189",
+   "E09-0190",
+   "E09-0191"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q083",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "次の二つの結論は、それぞれどのような条件・範囲で成り立つか。(1) 「本体は技術を担わない」。(2) 「建物設備は排出の主因ではない」。",
+  "textbook_sections": [
+   "14.2"
+  ],
+  "unit_ids": [
+   "E09-0104",
+   "E09-0186",
+   "E09-0187",
+   "E09-0107",
+   "E09-0169"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q084",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "総合商社クラスタの他社の型を住友商事に当てはめた結果を、伊藤忠型・双日型・丸紅型・豊田通商型（熱環境の公表時期、取扱商品経路）について答えよ。双日型との部分一致・不一致の内容も述べよ。",
+  "textbook_sections": [
+   "15.1"
+  ],
+  "unit_ids": [
+   "E09-0083",
+   "E09-0141",
+   "E09-0168",
+   "E09-0194"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q085",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "総合商社クラスタの共通構造と住友商事を比べ、一致する点と、違う点3つを答えよ。",
+  "textbook_sections": [
+   "15.2"
+  ],
+  "unit_ids": [
+   "E09-0164",
+   "E09-0165"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q086",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本の将来像はどのような性格のものか。そのうえで、シナリオA（運用値の開示化）が起き、住友商事本体の開示に建物別の運用原単位や EC 量が現れた場合、(1) どの仮説の反証条件が発動するか、(2) その開示は13節のモデルのどの変数にあたるか、を答えよ。",
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "9.2"
+  ],
+  "unit_ids": [
+   "E09-0166",
+   "E09-0167",
+   "E09-0150",
+   "E09-0152"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-08",
+   "H-SUMITOMO_CORP-ER-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q087",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "シナリオB（運用機能の再編）として、(1) グループの BM 会社・熱供給会社が売却され運用経路が外部化された場合、(2) 逆に外部の設備会社をグループに取り込んだ場合、それぞれ住友商事の構造と仮説・比較の型はどう変わると原本は考えるか。",
+  "textbook_sections": [
+   "16.1",
+   "15.1"
+  ],
+  "unit_ids": [
+   "E09-0168",
+   "E09-0083"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q088",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "シナリオD として、HAKOZAKI BLOCK で地区熱供給・エネルギーセンターを伴う計画が公表されたとする。このとき、6.6 の表1の接続の分類はどう変わり得るか。現時点での位置づけとあわせて答えよ。",
+  "textbook_sections": [
+   "16.1",
+   "6.6",
+   "5.4"
+  ],
+  "unit_ids": [
+   "E09-0170",
+   "E09-0077",
+   "E09-0032"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q089",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材用の仮定値（実データではない）として、ある将来年度に Scope1+2 が前年度比で5%減ったとする。その年度に集計範囲・係数基準・管理権原の規則の変更はなく、連結燃焼資産の出入りや稼働停止もなく、s2 は6.7%のままとする。16.2 の手順に沿うと、この減少をどう読むべきか。「調達属性で説明できるか」「運用効率の成果と言えるか」の二点について答えよ。",
+  "textbook_sections": [
+   "16.2",
+   "13.4",
+   "11.2"
+  ],
+  "unit_ids": [
+   "E09-0129",
+   "E09-0157",
+   "E09-0055",
+   "E09-0159"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-003"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q090",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "5.3 の FY2025 の電力使用量1,297,936MWh のうち、再エネ由来は160,221MWh である。再エネ由来の比率を百分率で求めよ（小数第2位まで）。原本の分解式では、再エネ電力の調達はどの項に入り、合計 Scope1+2 への効き方は何で決まるか。",
+  "textbook_sections": [
+   "5.3",
+   "11.2",
+   "13.4"
+  ],
+  "unit_ids": [
+   "E09-0026",
+   "E09-0129",
+   "E09-0157"
+  ],
+  "hypothesis_ids": [
+   "H-SUMITOMO_CORP-ER-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q091",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "原本の5段階の研究手続き（W1、W1B、クラスタ検証・層横断検証、W5、W7FIX）のうち、W1 が使った資料と範囲の制約、および W7FIX で新たに加えた法令を答えよ。",
+  "textbook_sections": [
+   "2.3"
+  ],
+  "unit_ids": [
+   "E09-0006",
+   "E09-0007",
+   "E09-0010"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q092",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "1950年に分離した日建設計との現在の関係、および個別ビルの設計者・施工者について、原本はどう記述しているか。機器・設備の取引先とその技術の書誌記録の所在もあわせて答えよ。",
+  "textbook_sections": [
+   "5.9",
+   "4.3"
+  ],
+  "unit_ids": [
+   "E09-0080",
+   "E09-0081",
+   "E09-0086"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q093",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "提出会社（単体）の従業員4,938人のうち、都市総合開発は593人である。単体に占める都市総合開発の比率を百分率で求めよ（小数第2位まで）。この人数から、本体に設備の技術者が多くいると言えるか。",
+  "textbook_sections": [
+   "4.1",
+   "4.4"
+  ],
+  "unit_ids": [
+   "E09-0003",
+   "E09-0095",
+   "E09-0103"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q094",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "対象法人について、本店所在地、資本金、FY2025 の有報の期と提出日を答えよ。",
+  "textbook_sections": [
+   "4.1",
+   "2.4"
+  ],
+  "unit_ids": [
+   "E09-0002"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q095",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "本体の開示に現れる空調の「設計仕様」の記述を2件挙げよ。それぞれ、何が示されていないか。",
+  "textbook_sections": [
+   "5.1",
+   "5.5",
+   "14.3"
+  ],
+  "unit_ids": [
+   "E09-0016",
+   "E09-0043"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q096",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "W1B 補充と凍結スナップショットの矛盾 (b)（ダイキン工業を政策保有）、(d)（設備系専門職の配置を示す開示なし）、(e)（本体は資金・調達・所有側）は、それぞれどう判断されたか。",
+  "textbook_sections": [
+   "7.6"
+  ],
+  "unit_ids": [
+   "E09-0111",
+   "E09-0113",
+   "E09-0114"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E09-Q097",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "V-SUMITOMO_CORP-ER-003（H-TRG-E-08）は supports とされたが、反証条件の判定は「暫定」とされている。予測の成否の内訳と、暫定とされた理由を答えよ。",
+  "textbook_sections": [
+   "11.3",
+   "13.6"
+  ],
+  "unit_ids": [
+   "E09-0130",
+   "E09-0121"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-08"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ }
+]

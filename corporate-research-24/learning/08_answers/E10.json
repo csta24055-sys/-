@@ -1,0 +1,1554 @@
+[
+ {
+  "id": "E10-Q001",
+  "answer": "経営支配力基準で定められ（国内拠点・国内グループ会社・海外現地法人・海外グループ会社に区分）、資本連結の境界とは一致しない。加盟店舗の排出は「フランチャイズ」として Scope3 カテゴリ14に置かれる。",
+  "reasoning": "4.1 は GHG の算定境界を経営支配力基準とし、資本連結の境界と一致しないこと、加盟店舗はフランチャイズとして Scope3 カテゴリ14に置かれることを示す（原本 E10-0003）。3.2 の用語「経営支配力基準」も同じ（E10-0003）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "3.2"
+  ],
+  "original_location": "E10-0003（reports/equipment/10_ITOCHU.md L8-8）；E10-0002（reports/equipment/10_ITOCHU.md L7-7）",
+  "evidence_ids": [
+   "C-ITOCHU-E-008",
+   "C-ITOCHU-ER-001",
+   "C-ITOCHU-ER-005",
+   "M-ITOCHU-E-013",
+   "M-ITOCHU-E-015",
+   "C-ITOCHU-E-031"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結子会社の範囲と GHG の算定範囲が同じだと考える誤り。加盟店舗を Scope2 に入れてしまう誤り。",
+  "conditions": "この不一致が章全体（三層構造・カテゴリ14の外部化）の前提になる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q002",
+  "answer": "ウ",
+  "reasoning": "4.2 の表（原本 E10-0004）では、中設エンジは持分会社（50.0%）、西松建設は持分会社（22.0%）、伊藤忠アーバンコミュニティは連結子会社（100%）、伊藤忠丸紅鉄鋼は持分会社（50.0%）である。したがってウだけが正しい。アは中設エンジを連結子会社とする点、イは西松建設の比率を50.0%とする点、エは伊藤忠丸紅鉄鋼を連結子会社とする点が誤り。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2",
+   "3.1"
+  ],
+  "original_location": "E10-0004（reports/equipment/10_ITOCHU.md L9-12）",
+  "evidence_ids": [
+   "C-ITOCHU-E-019",
+   "C-ITOCHU-E-014",
+   "C-ITOCHU-E-023",
+   "C-ITOCHU-E-028",
+   "C-TRG-E-001",
+   "C-ITOCHU-E-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "中設エンジの50.0%を見て連結子会社と取り違える誤り。",
+  "conditions": "設備に接する法人が本体の外に分散していることが、章の結論の前提である（E10-0004）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q003",
+  "answer": "歴史的全期間は1968年の中設エンジ設立・1980年の東京本社竣工から2026年まで、有報の比較時点は FY2013、FY2016、FY2019〜FY2025、最新年度は FY2025（2026年3月期）である。",
+  "reasoning": "4.4 の表（原本 E10-0007）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "E10-0007（reports/equipment/10_ITOCHU.md L17-20）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "最新年度を2026年度と取り違える誤り（FY2025 は2025年4月〜2026年3月）。",
+  "conditions": "数値を読むときはどの時期区分の値かを区別する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q004",
+  "answer": "(1) W1 の独立初期考察（snapshot_v1、凍結済み）：伊藤忠固有の候補仮説 H-ITOCHU-E-01〜04。(2) XFER-equipment-TRG-W2 の検証（V-TRG-E-014〜031）：総合商社クラスタの仮説 H-TRG-E-…（伊藤忠の初期仮説への反例も見つかった）。(3) XFER-equipment-CROSS-W4 の層横断検証（V-XE-018〜020）：層横断の仮説 H-XE-…。",
+  "reasoning": "8.1 は先行記録を三つ挙げ、W1 で H-ITOCHU-E-01〜04 が立てられ、TRG-W2 で H-TRG-E-… が作られて反例が見つかり、CROSS-W4 で H-XE-… が検証されたと説明する（原本 E10-0008）。4.4 にも同じ列挙がある。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.1",
+   "4.4"
+  ],
+  "original_location": "E10-0008（reports/equipment/10_ITOCHU.md L21-24）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ITOCHU-E-01",
+   "H-TRG-E-03",
+   "H-XE-01"
+  ],
+  "common_errors": "W1 を「共有仮説を見てから立てた考察」と誤解する誤り（凍結済みの独立初期考察）。",
+  "conditions": "仮説は法則ではなく、先行記録から受け継いだ検証途中の陳述である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q005",
+  "answer": "イ",
+  "reasoning": "8.2 によれば、本タスクは反例3件（K-TRG-E-001、K-TRG-E-006、K-XE-010）について発見元の仮説を再検証し、未検証だった登録仮説5件（H-TRG-E-03、H-TRG-E-12、H-XE-01、H-XE-03、H-XE-05）を検定した（原本 E10-0009）。アは反例と仮説の件数が逆、ウは新しい法則の確立としている点、エは改訂版を自己検証したとする点が誤り（11.3：改訂版は自己検証していない、E10-0107）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.2",
+   "10.1"
+  ],
+  "original_location": "E10-0009（reports/equipment/10_ITOCHU.md L25-27）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TRG-E-03",
+   "H-TRG-E-12",
+   "H-XE-01",
+   "H-XE-03",
+   "H-XE-05"
+  ],
+  "common_errors": "反例と仮説の件数を取り違える誤り。改訂版を本タスク自身で検証したと考える誤り。",
+  "conditions": "反例の差し戻しとは、反例を発見元の仮説に戻して再検証すること（3.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q006",
+  "answer": "（1）ITOCHU-EF（2）C-ITOCHU-EF-001（3）C-ITOCHU-EF-002",
+  "reasoning": "4.4 は、W7 修正で新規記録を名前空間 ITOCHU-EF に置き、C-ITOCHU-EF-001 を地域熱供給の取組・成果指標、C-ITOCHU-EF-002 をカテゴリ14比の表示桁の幅としたと述べる（原本 E10-0012）。10.3 も幅の区間演算を C-ITOCHU-EF-002 によるとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4",
+   "10.3"
+  ],
+  "original_location": "E10-0012（reports/equipment/10_ITOCHU.md L35-38）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001",
+   "C-ITOCHU-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "W5 の名前空間 ITOCHU-ER と取り違える誤り。",
+  "conditions": "W6V から回付された反例はない（E10-0012）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q007",
+  "answer": "(a) 2018年度、(b) 2020年1月、(c) 2023年（同年度から）、(d) 2024年度。",
+  "reasoning": "5.1 の年表による（原本 E10-0022：2018年度 HFC 算定対象化、E10-0023：2020年1月 証書電力、E10-0025：2023年の係数切替、E10-0026：2024年度 全カテゴリ開示）。6.1 は変化した事項の一つ目として「炭素会計の境界と係数の規則（2018年、2023年、2024年）」をまとめる（E10-0031）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "6.1"
+  ],
+  "original_location": "E10-0022（reports/equipment/10_ITOCHU.md L56-56）；E10-0023（reports/equipment/10_ITOCHU.md L57-57）；E10-0025（reports/equipment/10_ITOCHU.md L61-63）；E10-0026（reports/equipment/10_ITOCHU.md L64-64）；E10-0031（reports/equipment/10_ITOCHU.md L76-79）",
+  "evidence_ids": [
+   "C-ITOCHU-E-009",
+   "C-ITOCHU-E-005",
+   "C-ITOCHU-E-023",
+   "C-ITOCHU-ER-004",
+   "C-ITOCHU-E-010",
+   "C-ITOCHU-ER-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "カテゴリ14の開示開始（2021年度から限定開示）と全カテゴリ開示（2024年度）を混同する誤り。",
+  "conditions": "これらはいずれも算定規則・調達属性側の変化で、設備の物理性能の変化ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q008",
+  "answer": "(1) (2201−1766)÷2201×100 ≒ 19.8% 減。(2) 子会社の集計対象外化と事業所売却の注記がある。段差が資産イベント・境界の変更と同じ年度に起きているため、運用効率の変化とは区別できない（知見2：段差は会計回路で決まる）。",
+  "reasoning": "5.1 は FY2022 に Scope1+2 が2,201千tから1,766千tへ19.8%減り、同年度に子会社の集計対象外化と事業所売却の注記があるとする（原本 E10-0024）。7.1 の知見2は、大きな段差が資産イベントか境界・係数の変更と同時に起き、設備運用の効率は年次排出データから識別できないとする（E10-0092）。435÷2201=0.1976。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "7.1"
+  ],
+  "original_location": "E10-0024（reports/equipment/10_ITOCHU.md L58-60）；E10-0092（reports/equipment/10_ITOCHU.md L252-256）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-003",
+   "C-ITOCHU-ER-008",
+   "C-ITOCHU-ER-002",
+   "C-ITOCHU-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10"
+  ],
+  "common_errors": "減少分を前年度ではなく今年度の値（1,766）で割る誤り。減少を省エネ効果と読む誤り。",
+  "conditions": "知見2は伊藤忠5年度の記述的照合による所見で、法則ではない。",
+  "check": {
+   "expr": "(2201-1766)/2201*100",
+   "expected": "19.76",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q009",
+  "answer": "誤り。確認したのは6期（第90期、第97・98期、第100・101期、第102期）で、その6期すべてが「特記すべき事項はありません」だった。第91〜96期と第99期は確認しておらず、12年間の連続性は未確認である。「12年にわたり不変」は確認6期から未確認期への外挿として読む。",
+  "reasoning": "5.1 と 1.3 による（原本 E10-0028）。11.2 も、V-ITOCHU-ER-010 の「12年にわたり不変」は確認6期からの外挿だとする（E10-0104）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "1.3"
+  ],
+  "original_location": "E10-0028（reports/equipment/10_ITOCHU.md L69-70）",
+  "evidence_ids": [
+   "C-ITOCHU-E-001",
+   "C-TRG-E-024"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-E-01"
+  ],
+  "common_errors": "確認範囲と結論の範囲を混同し、未確認期まで観測済みとみなす誤り。",
+  "conditions": "この点は独立監査の指摘 AUD-EQU-ITOCHU-02（研究開発欄の期数）にも対応する（14.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q010",
+  "answer": "8月に東京本社事務所が賃貸オフィスへ移転予定、新本社ビルの建替は9月着工予定、神宮外苑地区の熱供給は仮設プラントで2027年1月以降も継続する計画である。",
+  "reasoning": "5.1 の年表（原本 E10-0027）と 13.6 の時間遅れの表（E10-0132：本社移転→仮設プラント→2027年1月以降の供給）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "13.6"
+  ],
+  "original_location": "E10-0027（reports/equipment/10_ITOCHU.md L65-68）；E10-0132（reports/equipment/10_ITOCHU.md L361-361）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-009",
+   "C-ITOCHU-E-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "移転が実施済みだと読む誤り。5.2 は、移転が実際に行われたかは確認しておらず予定の記載のみだとする（E10-0038）。",
+  "conditions": "いずれも予定・計画の記載である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q011",
+  "answer": "699,000÷1,846,129 ≒ 0.379 t/MWh。Scope2 には証書の採用や係数の年次更新など調達属性・係数の要素が含まれるため、見かけの係数は物理的な発電の排出強度ではなく、会計上の係数・属性を反映した値である。",
+  "reasoning": "5.2 は見かけの係数を0.379t/MWh と示す（原本 E10-0034）。Scope2＝699千t、電力使用量1,846,129MWh（E10-0033、E10-0034）。10.2 は係数・属性の項に証書や係数の年次更新を含めるとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "3.2",
+   "10.2"
+  ],
+  "original_location": "E10-0034（reports/equipment/10_ITOCHU.md L86-86）；E10-0033（reports/equipment/10_ITOCHU.md L85-85）",
+  "evidence_ids": [
+   "M-ITOCHU-E-005",
+   "M-TRG-E-025",
+   "M-ITOCHU-ER-011",
+   "M-ITOCHU-E-006",
+   "M-TRG-E-003",
+   "M-TRG-E-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "千t を t に直さずに割り、0.000379 とする単位の誤り。",
+  "conditions": "見かけの係数は Scope2÷電力使用量という定義上の値である（3.2）。",
+  "check": {
+   "expr": "699000/1846129",
+   "expected": "0.379",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q012",
+  "answer": "(1) 699÷1,861 ≒ 0.38。(2) s2 が0.25〜0.4の社。伊藤忠の s2 は約0.38で、この区分に入る。ただし H-VAL-E-004（v3）は登録済みだが未検証の仮説である。",
+  "reasoning": "5.2 の数値（原本 E10-0033）から 699/1861=0.3756。11.3 と 15.1 は、H-VAL-E-004 が s2 0.25〜0.4 の社（伊藤忠を含む）で調達属性の項が単独で±5%超を生みうるとし、伊藤忠の s2 は約0.38 とする（E10-0098）。15.1 は伊藤忠で係数・属性の項が量の項と同じ大きさだとする（E10-0140）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "11.3",
+   "15.1"
+  ],
+  "original_location": "E10-0033（reports/equipment/10_ITOCHU.md L85-85）；E10-0098（reports/equipment/10_ITOCHU.md L273-278）；E10-0140（reports/equipment/10_ITOCHU.md L376-376）",
+  "evidence_ids": [
+   "M-ITOCHU-E-006",
+   "M-TRG-E-003",
+   "M-TRG-E-004",
+   "M-ITOCHU-E-010",
+   "M-ITOCHU-E-009",
+   "M-TRG-E-006"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-004",
+   "H-ITOCHU-ER-001"
+  ],
+  "common_errors": "Scope1 の比率（約0.62）を s2 と取り違える誤り。H-VAL-E-004 を検証済みの法則と扱う誤り。",
+  "conditions": "H-VAL-E-004 は W6V で作られた分岐統合版で、未検証である（9.1）。",
+  "check": {
+   "expr": "699/1861",
+   "expected": "0.38",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q013",
+  "answer": "(1) (242−174)÷242×100 ≒ 28.1% 減。(2) 242×(1−0.40)＝145.2百万t。",
+  "reasoning": "5.2 は総合目標を2018年度242百万t、2025年度174百万t、2030年度に40%減とする（原本 E10-0036）。68/242=0.2810。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "E10-0036（reports/equipment/10_ITOCHU.md L91-93）",
+  "evidence_ids": [
+   "M-ITOCHU-E-021",
+   "C-ITOCHU-E-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減少率を174で割って求める誤り。",
+  "conditions": "総合目標は Scope1〜3 と化石燃料権益を含む目標で、本社建物の目標（GX-ETS）とは別である。",
+  "check": {
+   "expr": "(242-174)/242*100",
+   "expected": "28.10",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q014",
+  "answer": "(6,022−5,501)÷6,022×100 ≒ 8.7% 減。対象は千t 未満の小さな量で、グループ Scope1+2（1,861千t）の1%にも満たない規模である。",
+  "reasoning": "5.2 は GX-ETS 第1フェーズの目標を2021年度6,022t→2030年度5,501t とする（原本 E10-0036）。521/6022=0.0865。6,022t は1,861千t の約0.3%。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "6.2"
+  ],
+  "original_location": "E10-0036（reports/equipment/10_ITOCHU.md L91-93）；E10-0033（reports/equipment/10_ITOCHU.md L85-85）",
+  "evidence_ids": [
+   "M-ITOCHU-E-021",
+   "C-ITOCHU-E-011",
+   "M-ITOCHU-E-006",
+   "M-TRG-E-003",
+   "M-TRG-E-004",
+   "M-ITOCHU-E-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "t と千t を取り違えて規模を誤る誤り。",
+  "conditions": "GX-ETS の対象範囲は教材には書かれておらず、ここでは数値の大小だけを比べる。",
+  "check": {
+   "expr": "(6022-5501)/6022*100",
+   "expected": "8.65",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q015",
+  "answer": "純利益は約9,003億円、再エネ比率は19.9%。データセンターの冷却仕様（空調方式や PUE）が記載されていない。",
+  "reasoning": "5.2 は純利益約9,003億円、再エネ比率19.9%、DC を成長分野としつつ冷却仕様は記載されていないとする（原本 E10-0037）。6.7 は冷却仕様が本体開示に一切現れないことを H-TRG-E-09 の予測どおりとする（E10-0075）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "6.7"
+  ],
+  "original_location": "E10-0037（reports/equipment/10_ITOCHU.md L94-97）；E10-0075（reports/equipment/10_ITOCHU.md L216-216）",
+  "evidence_ids": [
+   "M-ITOCHU-E-018",
+   "M-ITOCHU-E-012",
+   "C-ITOCHU-E-021"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-09"
+  ],
+  "common_errors": "DC の冷却仕様が開示されていると思い込む誤り。",
+  "conditions": "冷却仕様の不在は H-TRG-E-09（運転責任の所在＝性能指標の開示所在）と整合するが、これは仮説との整合であって証明ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q016",
+  "answer": "(1) 2÷1,861×100 ≒ 0.107%。(2) 点推定 1,000÷1,861 ≒ 0.54倍。幅では 500÷1,861 ≒ 0.27倍 〜 1,500÷1,861 ≒ 0.81倍。",
+  "reasoning": "6.2 は本社建物を0.107%、カテゴリ14の Scope1+2 比を点推定0.54倍、幅で約0.27〜0.81倍とする（原本 E10-0039）。3.2 は「1」が0.5〜1.5百万tの幅をもつとする（E10-0110）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "3.2",
+   "17.2"
+  ],
+  "original_location": "E10-0039（reports/equipment/10_ITOCHU.md L101-107）；E10-0033（reports/equipment/10_ITOCHU.md L85-85）；E10-0110（reports/equipment/10_ITOCHU.md L309-309）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-005",
+   "C-ITOCHU-EF-002",
+   "M-ITOCHU-E-006",
+   "M-TRG-E-003",
+   "M-TRG-E-004",
+   "M-ITOCHU-E-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "百万t と千t の換算を誤る（1百万t＝1,000千t）。有効数字1桁の幅を無視する誤り。",
+  "conditions": "比の値は表示桁に依存するが、本社＜カテゴリ14＜カテゴリ11の順序は幅をとっても変わらない（E10-0040）。",
+  "check": {
+   "expr": "1000/1861",
+   "expected": "0.537",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q017",
+  "answer": "(1) 1,000÷2＝500倍。(2) 約200〜1,000倍。(3) カテゴリ14は加盟店舗の排出として Scope3 に置かれ、経営支配力基準の算定境界により本体の Scope1+2 の KPI の外にあるから（関係3：境界による外部化）。",
+  "reasoning": "17.1 は、カテゴリ14が本社建物の点推定約500倍、表示桁の幅で約200〜1,000倍で、本体の Scope1+2 の KPI の外にあるとする（原本 E10-0150）。13.3 の関係3は建物設備の運用排出が B によって振り分けられるとする（E10-0129）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "17.1",
+   "17.2",
+   "13.4"
+  ],
+  "original_location": "E10-0150（reports/equipment/10_ITOCHU.md L413-417）；E10-0129（reports/equipment/10_ITOCHU.md L354-356）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-002",
+   "C-ITOCHU-ER-005"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-03",
+   "H-TRG-E-11"
+  ],
+  "common_errors": "倍率の大きさを「本体の設備の排出」と読む誤り。カテゴリ14は加盟店の排出であり、空調だけでもない。",
+  "conditions": "倍率は表示桁に依存する。原本の判定は「数十倍以上」という頑健な大小関係に置かれている。",
+  "check": {
+   "expr": "1000/2",
+   "expected": "500",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q018",
+  "answer": "カテゴリ14は「加盟店の Scope1・2 と当該子会社単体の Scope1・2 との差」と定義される。加盟店の Scope1・2 は店舗で使う電力・燃料の全体なので、空調のほか冷凍冷蔵ショーケース・照明・調理等の機器に由来する分を含みうる。用途別の内訳は開示されておらず、空調の比率は確認できない。さらに有効数字1桁で開示されているため、変化を空調の省エネと読むこともできない。",
+  "reasoning": "6.2 はカテゴリ14の定義と、用途内訳未開示・空調以外の機器を含みうること・空調だけの排出ではないことを示す（原本 E10-0039）。17.1 も「カテゴリ14は空調だけの排出ではない」とする（E10-0150）。14.2 は用途内訳未開示で空調の比率は未確認とする（E10-0161）。16.2 の注意も同旨。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "3.2",
+   "16.2"
+  ],
+  "original_location": "E10-0039（reports/equipment/10_ITOCHU.md L101-107）；E10-0150（reports/equipment/10_ITOCHU.md L413-417）；E10-0161（reports/equipment/10_ITOCHU.md L450-450）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-005",
+   "C-ITOCHU-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "店舗の排出＝空調と短絡する誤り。",
+  "conditions": "空調以外を「含みうる」は定義からの考察であり、内訳の実数は不明である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q019",
+  "answer": "誤り。比の値そのものは表示桁に左右されるが、表示桁の幅を考慮しても、本社＜カテゴリ14＜カテゴリ11という大小の順序は5年度を通じて変わらない。",
+  "reasoning": "6.2 は、点推定の比率は RUN-ITOCHU-ER-01、表示桁の幅は C-ITOCHU-EF-002 で算出し、幅を考慮しても大小の順序は5年度を通じて変わらないとする（原本 E10-0040）。10.3 は比の判定を点推定と幅の両方で示したとする（E10-0110）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "10.3"
+  ],
+  "original_location": "E10-0040（reports/equipment/10_ITOCHU.md L108-108）；E10-0110（reports/equipment/10_ITOCHU.md L309-309）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-001",
+   "C-ITOCHU-ER-005",
+   "C-ITOCHU-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「比の値が不確か」と「順序が不確か」を混同する誤り。",
+  "conditions": "順序の頑健性は5年度の範囲での確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q020",
+  "answer": "73,000÷1,861 ≒ 39.2倍。カテゴリ11は資源権益・トレード由来の取扱商品の使用に伴う排出で、建物設備とは別の回路だからである。",
+  "reasoning": "5.2・6.2 の数値（原本 E10-0033）から 73000/1861=39.23。14.1 は資源権益・トレード由来の炭素（カテゴリ11）は設備とは別の回路だとする（E10-0138）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "14.1"
+  ],
+  "original_location": "E10-0033（reports/equipment/10_ITOCHU.md L85-85）；E10-0138（reports/equipment/10_ITOCHU.md L369-369）",
+  "evidence_ids": [
+   "M-ITOCHU-E-006",
+   "M-TRG-E-003",
+   "M-TRG-E-004",
+   "M-ITOCHU-E-010",
+   "M-ITOCHU-E-009",
+   "M-TRG-E-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "排出が最大だからといって設備の論点の中心と考える誤り。",
+  "conditions": "倍率は原本の数値から計算した教材上の比較で、原本に記載された値ではない。",
+  "check": {
+   "expr": "73000/1861",
+   "expected": "39.2",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q021",
+  "answer": "(1) CO2 濃度に連動する換気扇の自動制御（導入店舗で電気使用量約2%減）。(2) 代替フロンを使う冷蔵・冷凍・空調設備の簡易点検を四半期に1回以上、定期点検を年1回以上。(3) 主要な冷凍・冷蔵機器に占める自然冷媒機器の比率を2030年20%、2040年50%、2050年80%とする目標。ほかに空調室外機の遮熱塗装。開示主体は子会社（ファミリーマート）で、本体の有報には現れない。",
+  "reasoning": "5.3 による（原本 E10-0041）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "E10-0041（reports/equipment/10_ITOCHU.md L113-118）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "これらを本体の取組として扱う誤り。",
+  "conditions": "約2%は節電効果の説明であり、室内 CO2 濃度の管理値は開示されていない（E10-0046）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q022",
+  "answer": "CO2 濃度で換気を制御すると、外気負荷の削減（省エネ）と空気質の確保が同じセンサー値で結びつく。開示されているのは省エネ効果（約2%）だけで、室内 CO2 濃度の管理値や換気量・粒子などの空気質の実測値は開示単位で確認できない。そのため空気質側の制約が満たされているかを外部から評価できず、省エネ効果だけを取り出して評価できないからである。",
+  "reasoning": "6.3 は換気制御が外気負荷の削減と空気質の確保を同じセンサー値で結びつけ、省エネ効果だけが開示されているため空気質側を評価できないとする（原本 E10-0047）。5.3 は室内空気質が開示単位で確認できなかったとする（E10-0045）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "5.3"
+  ],
+  "original_location": "E10-0047（reports/equipment/10_ITOCHU.md L134-134）；E10-0045（reports/equipment/10_ITOCHU.md L130-130）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "換気量を減らせば常に望ましいと考え、空気質の制約を落とす誤り。",
+  "conditions": "空気質の実測値が無いことは原本の限界でもある（E10-0016）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q023",
+  "answer": "(1) 漏えい：Scope1 の HFC として計上される。(2) 機器の電力：店舗の場合は Scope2 またはカテゴリ14に計上される。自然冷媒への転換目標は前者（漏えい）に効く。",
+  "reasoning": "6.3 による（原本 E10-0048）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "2.2"
+  ],
+  "original_location": "E10-0048（reports/equipment/10_ITOCHU.md L135-138）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "自然冷媒化で電力由来の排出も必ず減ると考える誤り。",
+  "conditions": "店舗の電力が Scope2 とカテゴリ14のどちらに入るかは算定境界による。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q024",
+  "answer": "(1) 23−14＝9千t-CO2e の増加。(2) どの会社のどの要因によるかは不明（空調と冷凍冷蔵の内訳も開示されていない）。(3) 国内はフロン排出抑制法の算定方法（HCFC は対象外）、海外は冷媒の充填量に基づいて算定する。",
+  "reasoning": "5.3 は HFC の推移と算定方法、空調と冷凍冷蔵の内訳未開示を示す（原本 E10-0042）。6.3 は2025年度の増加（+9千t）の要因が不明とする（E10-0049）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "6.3"
+  ],
+  "original_location": "E10-0042（reports/equipment/10_ITOCHU.md L119-121）；E10-0049（reports/equipment/10_ITOCHU.md L139-139）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加を漏えい事故などと断定する誤り。",
+  "conditions": "算定方法が国内外で異なるため、合計値の変化を一つの原因で読むことはできない。",
+  "check": {
+   "expr": "23-14",
+   "expected": "9",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q025",
+  "answer": "(1) (8,540−6,869)÷6,869×100 ≒ 24.3% 増。(2) (27,107−22,314)÷27,107×100 ≒ 17.7% 減。(3) 本社の冷暖房の熱源が地域熱供給の側に寄っている可能性を示す。ただし供給元と用途の記載がないため、未確認の仮説にとどまる。",
+  "reasoning": "5.4 の表（原本 E10-0050）から 1671/6869=0.2433、4793/27107=0.1768。6.4 は購入熱の増加と購入電力の減少が熱源の地域熱供給側への寄りの可能性を示すが、供給元と用途の記載がないため未確認とする（E10-0058）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "6.4"
+  ],
+  "original_location": "E10-0050（reports/equipment/10_ITOCHU.md L144-148）；E10-0058（reports/equipment/10_ITOCHU.md L169-169）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "可能性を事実として断定する誤り。同頁の電力使用量表（9,360MWh）との換算関係が未確認である点も落としやすい（E10-0050）。",
+  "conditions": "エネルギー消費コストは573百万円から614百万円に増えている（E10-0050）。",
+  "check": {
+   "expr": "(8540-6869)/6869*100",
+   "expected": "24.33",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q026",
+  "answer": "(1) 90.5+(−107.5)＝−17.0千t。(2) 電力使用量の増加による量の項（+90.5千t）よりも、見かけの係数・調達属性の変化による項（−107.5千t）の減少が大きかったため、差し引きで Scope2 が減った。係数・属性の項が量の項を上回っている。",
+  "reasoning": "5.4・10.2 の分解（原本 E10-0055、RUN-ITOCHU-ER-01）と 13.4 の実測パラメータ（E10-0128）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "10.2",
+   "13.4"
+  ],
+  "original_location": "E10-0055（reports/equipment/10_ITOCHU.md L164-164）；E10-0128（reports/equipment/10_ITOCHU.md L349-353）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-002"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-ER-001"
+  ],
+  "common_errors": "Scope2 の減少を電力の節約によると読む誤り（電力使用量はむしろ増えている）。",
+  "conditions": "分解は2時点の比較であり、年ごとの寄与を示すものではない。",
+  "check": {
+   "expr": "90.5+(-107.5)",
+   "expected": "-17.0",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q027",
+  "answer": "(1) (106,584−118,419)÷118,419×100 ≒ −10.0%。(2) (0.588−0.564)÷0.564×100 ≒ +4.3%。(3) 総量の減少は主に床面積の縮小によるもので、原単位で見た本社の物理的な効率は改善していない。それでも排出が減ったのは証書の採用と算定規則の切替によるもので、物理的な省エネと炭素削減は別の回路で動いている（知見5：効率と炭素の乖離）。",
+  "reasoning": "5.2 の数値（原本 E10-0035）。6.4 は原単位の微増と総量減少が床面積縮小によること（E10-0051）、排出減は証書と規則によること（E10-0056）を示す。7.1 の知見5（E10-0095）。11835/118419=0.0999、0.024/0.564=0.0426。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "6.4",
+   "7.1"
+  ],
+  "original_location": "E10-0035（reports/equipment/10_ITOCHU.md L87-90）；E10-0051（reports/equipment/10_ITOCHU.md L149-149）；E10-0056（reports/equipment/10_ITOCHU.md L167-167）；E10-0095（reports/equipment/10_ITOCHU.md L260-260）",
+  "evidence_ids": [
+   "M-ITOCHU-E-001",
+   "M-ITOCHU-E-011",
+   "C-ITOCHU-E-004",
+   "C-ITOCHU-E-005",
+   "C-ITOCHU-ER-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "エネルギー総量の減少を効率の改善と読む誤り。",
+  "conditions": "知見5の証拠の強さは「弱（推論・推定・解釈）」である（7.2）。エネルギー使用量（東京本社）と原単位（国内拠点）は対象範囲の表記が異なる点にも注意する。",
+  "check": {
+   "expr": "(106584-118419)/118419*100",
+   "expected": "-9.99",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q028",
+  "answer": "(1) (9,386−9,269)÷9,269×100 ≒ +1.26%（ほぼ一定）。(2) 0.12÷0.34 ≒ 0.35、約3分の1。(3) 電力使用量がほぼ一定のまま起きたので、物理的な削減ではなく会計上の現象である。同年度に東京本社の算定が改正温対法の係数に切り替わった（算定規則 R の切替）。",
+  "reasoning": "6.4 は本社比率の段差が電力使用量ほぼ一定のまま起きた会計上の現象だとする（原本 E10-0057）。5.1 は2023年の係数切替（E10-0025）、13.4 は R の切替による0.34%→0.12%を示す（E10-0128）。知見2は「本社比率も算定規則の切替で3分の1になった」とする（E10-0092）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "5.1",
+   "13.4"
+  ],
+  "original_location": "E10-0057（reports/equipment/10_ITOCHU.md L168-168）；E10-0025（reports/equipment/10_ITOCHU.md L61-63）；E10-0128（reports/equipment/10_ITOCHU.md L349-353）",
+  "evidence_ids": [
+   "C-ITOCHU-E-023",
+   "C-ITOCHU-ER-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "比率の低下を本社の省エネの成果と読む誤り。",
+  "conditions": "会計上の現象という解釈は、物理量（電力使用量）がほぼ不変であることに依拠している。",
+  "check": {
+   "expr": "(9386-9269)/9269*100",
+   "expected": "1.26",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q029",
+  "answer": "(1) 資金・所有は「未確認」。設計・施工は「未確認」だが、本体のエネルギー・化学品カンパニーが「高効率な熱供給プラントの設計・建設・運転」を取組に掲げ、仮設プラントの施工者は未記載。運転・保守は「未確認」で、青山エナジーサービスは北青山二丁目地区の事業者、本体カンパニーは「安定的な操業維持」を成果指標に掲げる。(2) 「未確認」という欄と、本体の社内カンパニー自身が設計・建設・運転や操業維持を掲げる記載とが並んでいる。本体が運転主体である可能性と、名義が別の事業者にある可能性の両方が残り、この緊張が「運転については判定しない」という結論の理由になる。",
+  "reasoning": "5.7 の表1（原本 E10-0076〜E10-0079）と、表の直後の説明（地域熱供給の列で「未確認」と本体カンパニーの取組・指標が並ぶ）による。6.5 は反対方向の可能性がある証拠として扱う（E10-0059）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "6.5"
+  ],
+  "original_location": "E10-0076（reports/equipment/10_ITOCHU.md L224-224）；E10-0077（reports/equipment/10_ITOCHU.md L225-225）；E10-0078（reports/equipment/10_ITOCHU.md L226-226）；E10-0079（reports/equipment/10_ITOCHU.md L227-227）",
+  "evidence_ids": [
+   "C-ITOCHU-E-002",
+   "C-ITOCHU-E-020",
+   "C-ITOCHU-E-022",
+   "C-ITOCHU-ER-009",
+   "C-ITOCHU-EF-001",
+   "C-TRG-E-005"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-E-04"
+  ],
+  "common_errors": "表の「未確認」を「本体は関与していない」と読み替える誤り。",
+  "conditions": "青山エナジーサービスと伊藤忠の資本関係、北青山二丁目と神宮外苑地区の同一性はいずれも未確認（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q030",
+  "answer": "反対方向の証拠：本体の社内カンパニー（エネルギー・化学品カンパニー、別法人ではない）が「高効率な熱供給プラントの設計・建設・運転」を取組に、「神宮外苑地区における地域熱供給の安定的な操業維持」を成果指標に掲げている。一方、業界団体の一覧に伊藤忠名義の熱供給事業者はない。両立しうる説明は、(1) 本体が発注者・事業責任者として委託先に運転させる、(2) 名義の異なる関係会社が事業者である、(3) 本体が事業者だが一覧の地区名・事業者名と対応がとれていない、の三つ。原本はどれが当たるかを判定していない（未確認）。",
+  "reasoning": "6.5 による（原本 E10-0059）。5.4 は社内カンパニーの取組・成果指標と、協会一覧で北青山二丁目地区の事業者が青山エナジーサービスであることを示す（E10-0053）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.5",
+   "5.4"
+  ],
+  "original_location": "E10-0059（reports/equipment/10_ITOCHU.md L170-176）；E10-0053（reports/equipment/10_ITOCHU.md L151-159）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001",
+   "C-ITOCHU-ER-010",
+   "C-ITOCHU-E-013",
+   "C-ITOCHU-E-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "協会一覧に名義がないことを、本体が運転していないことの証明と読む誤り。",
+  "conditions": "運転主体の確認は総括の不成立条件である（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q031",
+  "answer": "誤り。エネルギー・化学品カンパニーは別法人（連結子会社）ではなく、本体の社内カンパニーである。また日本熱供給事業協会の一覧では、「北青山二丁目」地区の事業者は青山エナジーサービス株式会社で、伊藤忠名義の熱供給事業者は掲載されていない。",
+  "reasoning": "3.1 と 5.4 による（原本 E10-0053）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.1",
+   "5.4"
+  ],
+  "original_location": "E10-0053（reports/equipment/10_ITOCHU.md L151-159）",
+  "evidence_ids": [
+   "C-ITOCHU-E-013",
+   "C-ITOCHU-EF-001",
+   "C-ITOCHU-E-002",
+   "C-ITOCHU-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「カンパニー」という名称から別法人と考える誤り。",
+  "conditions": "同地区と「神宮外苑地区」が同一か、青山エナジーサービスと伊藤忠の資本関係があるかは未確認（E10-0053）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q032",
+  "answer": "(a) 運用炭素の主要部分はカテゴリ14・11として本体の境界外にあり大きい。本社建物の炭素量はグループ全体の中で小さい。(b) 一方、建替の仕様は本体が直接決める。本社建替は自社名義で WLC を算定しうる唯一の大型の直接案件である。つまり、炭素が大きいところほど本体の直接の意思決定から遠く、直接決められるところは炭素が小さい、という逆向きの関係がある。本社建替については、規模・設備方式・環境性能・解体と新築の算定がいずれも開示されていない。",
+  "reasoning": "6.6 による（原本 E10-0066、E10-0067）。5.5 は本社建替の未開示事項を示す（E10-0064）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.6",
+   "5.5"
+  ],
+  "original_location": "E10-0066（reports/equipment/10_ITOCHU.md L192-192）；E10-0067（reports/equipment/10_ITOCHU.md L193-195）；E10-0064（reports/equipment/10_ITOCHU.md L185-185）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-009",
+   "C-ITOCHU-E-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本社建替の炭素量がグループの中で大きいと考える誤り。",
+  "conditions": "建替の仕様が開示されれば、シナリオ1（16.1）の観測対象になる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q033",
+  "answer": "いずれも事例値または認証比率であり、機能単位・寿命・原単位・データ品質の記載がないため、WLC（内包炭素と運用炭素の総量）として同じ基準で比較できる形に直せない。",
+  "reasoning": "6.6 による（原本 E10-0068）。5.5 は木造化の458t の算定境界が不明、認証の等級や実際のエネルギー実績が未確認とし、5.3 は床吹出し空調の10%の条件と実測の有無が未確認とする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.6",
+   "5.5",
+   "5.3"
+  ],
+  "original_location": "E10-0068（reports/equipment/10_ITOCHU.md L198-198）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "数値の大小をそのまま比べてしまう誤り。",
+  "conditions": "WLC の比較には機能単位と寿命の設定が前提になる（2.2 の一般的な定義）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q034",
+  "answer": "(1) (57+17)÷9,003×100 ≒ 0.82%（1%未満）。(2) 不動産開発・管理の取込損益は純利益の1%未満の規模である。原本は設備技術と事業価値の結びつきをほぼ間接的とし、運用段階の便益は設備を運転する主体に帰属し、本体はそれを取込損益・配当・資産売却益として受け取るとする。",
+  "reasoning": "5.6 は取込損益と、不動産開発・管理の取込損益が純利益の1%未満であることを示す（原本 E10-0069）。6.7 は結びつきがほぼ間接的とする（E10-0073）。74/9003=0.00822。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6",
+   "6.7"
+  ],
+  "original_location": "E10-0069（reports/equipment/10_ITOCHU.md L203-203）；E10-0073（reports/equipment/10_ITOCHU.md L212-214）",
+  "evidence_ids": [
+   "C-ITOCHU-E-020",
+   "M-ITOCHU-E-016",
+   "M-ITOCHU-E-018"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05"
+  ],
+  "common_errors": "伊藤忠丸紅鉄鋼の202億円を不動産開発・管理に含める誤り（教材は1%未満の対象を不動産開発・管理としている）。",
+  "conditions": "6.7 の便益帰属の考察は、後継仮説 H-ALL-EF-05 の下で読み替えが必要（12.4）。",
+  "check": {
+   "expr": "(57+17)/9003*100",
+   "expected": "0.82",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q035",
+  "answer": "ア",
+  "reasoning": "5.6 の表（原本 E10-0072）では、直接＝本社ビルと地域熱供給・本社建替、子会社経由＝店舗網・ビル管理・分譲住宅・PPP の公共施設・発電所 O&M、資本経由＝西松建設・中設エンジ（取引欄「－」）である。イの店舗網は子会社経由、ウの中設エンジは資本経由、エの本社建替は直接なので、正しいのはアだけ。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6"
+  ],
+  "original_location": "E10-0072（reports/equipment/10_ITOCHU.md L206-209）",
+  "evidence_ids": [
+   "C-ITOCHU-E-013",
+   "C-ITOCHU-ER-010",
+   "C-ITOCHU-ER-009",
+   "C-ITOCHU-ER-012",
+   "C-ITOCHU-E-019",
+   "C-ITOCHU-E-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "中設エンジの設計・施工機能から「直接」に入れてしまう誤り。",
+  "conditions": "区分は接続の性質によるもので、炭素の大きさによる区分ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q036",
+  "answer": "本体名義0件、東京都市サービス11件、大建工業9件、中設エンジ2件。「本体は技術を保持しない」は直接の観測ではなく、不在からの推認である。",
+  "reasoning": "5.7 の研究の所在（原本 E10-0084）。7.1 の知見3は観測＋不在からの推認とする（E10-0093）。1.3 は「見つからない」は観測だが「保持しない」は推認だとする（E10-0149）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "7.1",
+   "1.3"
+  ],
+  "original_location": "E10-0084（reports/equipment/10_ITOCHU.md L233-233）；E10-0093（reports/equipment/10_ITOCHU.md L257-258）；E10-0149（reports/equipment/10_ITOCHU.md L410-412）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-011",
+   "C-ITOCHU-EF-001"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "common_errors": "0件を「存在しないことの証明」と読む誤り。",
+  "conditions": "地域熱供給では反対方向の可能性が残る（知見3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q037",
+  "answer": "誤り。技術需要があることと、本体社員がそれを担当できることは区別する。公開記録で確認できる設備の技術判断・施工・運転は、それを担う法人（熱供給、建材製造、設計施工、店舗運営、O&M）の名義と人員に置かれ、本体の職務として開示から読めるのは資本配分・案件の組成・ステークホルダー調整・開示の統合である。ただし本社周辺の地域熱供給はこの整理の例外となる可能性があり、実務の担い手は未確認である。",
+  "reasoning": "6.7 による（原本 E10-0086、E10-0087、E10-0088）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.7"
+  ],
+  "original_location": "E10-0086（reports/equipment/10_ITOCHU.md L239-239）；E10-0087（reports/equipment/10_ITOCHU.md L240-240）；E10-0088（reports/equipment/10_ITOCHU.md L241-241）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "需要と担当能力を同一視する誤り。逆に、地域熱供給の例外の可能性を落とす誤り。",
+  "conditions": "設備系の公開実例や配属の記述は採用サイト未取得のため確認できていない（E10-0089）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q038",
+  "answer": "中設エンジは従業員320人で施工管理を担う。NAES は約1,000か所の再エネ発電所の運転・保守を担う。",
+  "reasoning": "5.7 による（原本 E10-0085）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "E10-0085（reports/equipment/10_ITOCHU.md L234-236）",
+  "evidence_ids": [
+   "C-TRG-E-005",
+   "C-ITOCHU-E-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "NAES の約1,000を従業員数と読む誤り（発電所の数）。",
+  "conditions": "いずれも本体外の法人である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q039",
+  "answer": "知見1：観測＋計算、弱。知見2：計算、弱。知見3：観測＋不在からの推認、中。知見4：観測、強。知見5：観測、弱。最も強いのは知見4で、有報の取引欄の変化（「業務受託」→「－」）という直接観測に基づくからである。",
+  "reasoning": "7.1 の各知見の見出し（原本 E10-0091〜E10-0095）と、7.2 の証拠の強さの表による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "7.2"
+  ],
+  "original_location": "E10-0091（reports/equipment/10_ITOCHU.md L247-251）；E10-0092（reports/equipment/10_ITOCHU.md L252-256）；E10-0093（reports/equipment/10_ITOCHU.md L257-258）；E10-0094（reports/equipment/10_ITOCHU.md L259-259）；E10-0095（reports/equipment/10_ITOCHU.md L260-260）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-002",
+   "C-ITOCHU-ER-001",
+   "C-ITOCHU-ER-005",
+   "C-ITOCHU-ER-002",
+   "C-ITOCHU-ER-003",
+   "C-ITOCHU-ER-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "学習上の重要度と証拠の強さを混同する誤り（7.2 はこの二つを別のものとして読むよう注意する）。",
+  "conditions": "知見1の比の値は表示桁に依存し、大小の順序は頑健である（7.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q040",
+  "answer": "（1）本体（2）連結子会社（3）加盟店舗",
+  "reasoning": "7.1 の知見1の表による（原本 E10-0091）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "1.1"
+  ],
+  "original_location": "E10-0091（reports/equipment/10_ITOCHU.md L247-251）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-002",
+   "C-ITOCHU-ER-001",
+   "C-ITOCHU-ER-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結子会社の層とカテゴリ14の層を混同する誤り。",
+  "conditions": "加盟店舗の層は空調以外の店舗機器を含みうる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q041",
+  "answer": "FY2013〜FY2021 の有報では中設エンジの事業内容は「電気・空調等の設備工事」、本体との取引は「業務受託」だった。第99期（FY2022）の有報で、事業内容が「工場・物流施設等の設計・施工」に、取引欄が「－」に同時に変わった。これにより資本と兼任のみが残った。",
+  "reasoning": "5.1 の年表（原本 E10-0021、E10-0024）と 7.1 の知見4（E10-0094）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "5.1"
+  ],
+  "original_location": "E10-0094（reports/equipment/10_ITOCHU.md L259-259）；E10-0021（reports/equipment/10_ITOCHU.md L55-55）；E10-0024（reports/equipment/10_ITOCHU.md L58-60）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-008",
+   "C-ITOCHU-E-015",
+   "C-TRG-E-004",
+   "C-ITOCHU-ER-003"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-12",
+   "H-ITOCHU-ER-002"
+  ],
+  "common_errors": "事業内容の変化だけを見て、取引欄の変化を落とす誤り。",
+  "conditions": "取引欄「－」の意味（取引の消滅か、記載方針の変更か）は未確認（E10-0167）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q042",
+  "answer": "ウ",
+  "reasoning": "9.1 によれば、H-TRG-E-03（v2）は登録済み・現行で V-ITOCHU-ER-004 で supports（E10-0099）、H-ITOCHU-E-03 は棄却済み（E10-0105）、H-VAL-E-004（v3）は登録済み・現行だが未検証（E10-0098）、H-ITOCHU-ER-002（v2）は登録済みで V-VAL-E-023 で inconclusive（E10-0100）。したがってウだけが正しい。アは「旧版」とする点、イは「現行」とする点、エは「supports で確定」とする点が誤り。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1",
+   "11.3"
+  ],
+  "original_location": "E10-0098（reports/equipment/10_ITOCHU.md L273-278）；E10-0099（reports/equipment/10_ITOCHU.md L284-284）；E10-0100（reports/equipment/10_ITOCHU.md L285-285）；E10-0105（reports/equipment/10_ITOCHU.md L300-300）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-002"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-03",
+   "H-ITOCHU-E-03",
+   "H-VAL-E-004",
+   "H-ITOCHU-ER-002"
+  ],
+  "common_errors": "改訂版が作られたことを「検証済み」と混同する誤り。",
+  "conditions": "いずれの仮説も法則ではなく、検証途中の陳述である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q043",
+  "answer": "(1) 伊藤忠の気候・エネルギー指標の重心は自社建物の運用ではなく Scope3 と事業ポートフォリオにあり、建物空調の省エネは全体への寄与が極めて小さい。(2) 加盟店舗の排出（カテゴリ14）が大きいことから、「建物設備一般」については寄与が小さいとは言えない。(3) 形成時に使われなかった2021〜2024年度で再検定し、5年度すべてでカテゴリ14は Scope1+2 の0.45〜0.58倍、本社の167〜500倍（点推定）。表示桁の幅を考慮しても本社の数十倍以上で、判定は contradicts（反例の結論は変わらない）。旧版は置換済みのまま、改訂版 H-TRG-E-03（v2）を維持する。(4) 旧版は「本社建物」と「建物設備一般」を区別していなかった。本社建物に限れば寄与は小さいが、加盟店舗の設備はカテゴリ14という別の境界で大きく現れる。",
+  "reasoning": "12.1 による（原本 E10-0096）。旧版が置換済みで後継が H-TRG-E-03 であることは 9.1（E10-0106）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.1",
+   "9.1"
+  ],
+  "original_location": "E10-0096（reports/equipment/10_ITOCHU.md L265-268）；E10-0106（reports/equipment/10_ITOCHU.md L301-301）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-E-02",
+   "H-TRG-E-03"
+  ],
+  "common_errors": "contradicts を「反例が否定された」と読む誤り（ここでは旧版に対して contradicts で、反例の結論が維持された）。",
+  "conditions": "倍率は表示桁の幅で変わるが、結論は幅の下限でも変わらない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q044",
+  "answer": "(1) 中設エンジの事業記述の変化は、建築設備工事の個別事業から産業不動産開発の施工機能へ位置づけが移ったことを示す。(2) 反例の前提のうち「関係内容は不変」は事実と異なり、第99期で取引欄が「業務受託」から「－」に変わっていた。(3) この変化は本体との取引関係が薄れたことを示し、旧版の主張を支持するものではない（棄却は維持）。(4) 前提の事実誤りを新しい反例 ID K-ITOCHU-ER-001 として記録した。",
+  "reasoning": "12.2 による（原本 E10-0097）。H-ITOCHU-E-03 は棄却済み（H-TRG-E-04、V-TRG-E-016）で本タスクでも棄却を維持（E10-0105）。4.4 は凍結後の検証記録の前提に事実誤りが1件見つかったとする（E10-0013）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.2",
+   "4.4"
+  ],
+  "original_location": "E10-0097（reports/equipment/10_ITOCHU.md L269-272）；E10-0105（reports/equipment/10_ITOCHU.md L300-300）；E10-0013（reports/equipment/10_ITOCHU.md L39-39）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-008"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-E-03"
+  ],
+  "common_errors": "前提の誤りが見つかったので旧版が復活すると考える誤り。",
+  "conditions": "反例の結論が正しくても、反例が依拠した前提に事実誤りがありうる（12.2 の学習上の要点）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q045",
+  "answer": "(1) mixed。±5%超の段差2回がいずれも資産または境界・係数の事象と同年度だった点は旧版と整合したが、Scope2 では係数・属性の項が支配的で本社比率は算定規則に依存するのに、旧版の式はこの項を明示していなかった。(2) 調達属性・係数の項を加えた H-ITOCHU-ER-001（v2、registered）。(3) 本タスクは自己検証せず、W6V の V-VAL-E-022 は判定窓未到来で inconclusive（判定期日2029-09-30）。総合商社5社の並行改訂版は両立する精緻化として H-VAL-E-004（v3、registered、活動量の項を追加、未検証）に統合された。",
+  "reasoning": "12.3 と 11.3 による（原本 E10-0098、E10-0107）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "11.3",
+   "9.1"
+  ],
+  "original_location": "E10-0098（reports/equipment/10_ITOCHU.md L273-278）；E10-0107（reports/equipment/10_ITOCHU.md L302-302）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-002"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10",
+   "H-ITOCHU-ER-001",
+   "H-VAL-E-004"
+  ],
+  "common_errors": "mixed を contradicts と混同して旧版が棄却されたと考える誤り（旧版は改訂された）。",
+  "conditions": "改訂版はいずれも未検証または inconclusive であり、「段差は会計回路で決まる」を法則として扱わない（9.2 の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q046",
+  "answer": "supports は「反証条件が発動しなかった」ことによる。具体的には、カテゴリ14が5年度とも0.9百万t以上で、グループ Scope2 がファミリーマート単体の Scope2 を常に下回った。一方、予測1（年次の連動）と予測3（加盟店の冷媒）は未判定のままで、仮説全体が確認されたわけではない。",
+  "reasoning": "11.1 の表2と読み方の要点による（原本 E10-0099）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "9.2"
+  ],
+  "original_location": "E10-0099（reports/equipment/10_ITOCHU.md L284-284）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TRG-E-03"
+  ],
+  "common_errors": "supports を仮説全体の確認と読む誤り。",
+  "conditions": "予測1・3の判定にはカテゴリ14の有効数字の増加や内訳・冷媒管理者区分の開示が必要（シナリオ3、16.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q047",
+  "answer": "エ",
+  "reasoning": "11.1 の表2によれば、H-TRG-E-12 は V-ITOCHU-ER-005 で mixed（E10-0100）、H-XE-01 は V-ITOCHU-ER-006 で supports（E10-0101）、H-XE-03 は V-ITOCHU-ER-007 で supports（E10-0102）、H-XE-05 は V-ITOCHU-ER-008 で inconclusive（E10-0103）。エだけが正しい。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1"
+  ],
+  "original_location": "E10-0100（reports/equipment/10_ITOCHU.md L285-285）；E10-0101（reports/equipment/10_ITOCHU.md L286-286）；E10-0102（reports/equipment/10_ITOCHU.md L287-287）；E10-0103（reports/equipment/10_ITOCHU.md L288-288）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-03",
+   "H-XE-05",
+   "H-TRG-E-12"
+  ],
+  "common_errors": "H-XE-05 の DAIKEN 床材の転載を反証と読んで contradicts とする誤り。",
+  "conditions": "H-XE-01・03・05 はその後、後継版に改訂されている（12.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q048",
+  "answer": "整合する観測：熱供給の性能値は本体開示に現れない。逆向きの観測：「性能値は運転法人にしか出ない」という予想に対し、DAIKEN 床材の性能値（約10%）が本体のレポートに転載されている。さらに収益形態は未取得である。両方向の観測があり、収益形態も確認できないため判定できなかった。",
+  "reasoning": "11.1 の表2と読み方の要点（原本 E10-0103）、13.5 の反例の項による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "13.5"
+  ],
+  "original_location": "E10-0103（reports/equipment/10_ITOCHU.md L288-288）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XE-05"
+  ],
+  "common_errors": "転載された10%を本体の実測値と読む誤り。",
+  "conditions": "H-XE-05 は後継版 H-ALL-EF-05（v3、未検証）で便益帰属の読み替えが必要（12.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q049",
+  "answer": "(1) 熱供給事業者の一覧に伊藤忠名義がないこと。(2) 反証条件「熱供給事業が本体直営と確認される場合」を退ける根拠が名義の不在だけであり、同じ資料の同じ頁（p.30・p.66）に本体の社内カンパニーが「高効率な熱供給プラントの設計・建設・運転」と「地域熱供給の安定的な操業維持」を取組・成果指標に掲げる記載があるのに、V-ITOCHU-ER-009 はこれを扱っていないから。(3) 判定の見直しを独立監査（AUD-EQU-ITOCHU-01(d)）に従い統括へ申し送ったが、V-ITOCHU-ER-009 自体は書き換えていない。",
+  "reasoning": "11.2 による（原本 E10-0104）。14.2 は V-ITOCHU-ER-009 の判定を見直し申し送り中とする（E10-0162）。8.2 は独立監査が反対方向の証拠の未反映を指摘したとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "14.2",
+   "8.2"
+  ],
+  "original_location": "E10-0104（reports/equipment/10_ITOCHU.md L290-297）；E10-0162（reports/equipment/10_ITOCHU.md L451-451）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001",
+   "C-ITOCHU-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-E-04"
+  ],
+  "common_errors": "台帳の判定が既に inconclusive に書き換えられたと考える誤り。",
+  "conditions": "運転主体が確認されれば判定が動く。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q050",
+  "answer": "(1) 500÷6.5 ≒ 76.9倍で、100倍を下回る（不成立）。(2) 950÷6.5 ≒ 146.2倍で、100倍以上（成立）。(3) 幅の下限では成立せず、表示慣行の読みでは成立する。教材は、FY2023 の「0.9」表示から1未満を小数1桁で示す慣行がうかがえるとしつつ、この慣行は推測で未確認とする。原本でも FY2021・FY2022 は幅の下限で約77倍、慣行の読みで約146倍となり、予測2の成立は表示桁の解釈に依存する（FY2023〜FY2025 は幅をとっても頑健）。",
+  "reasoning": "11.2 の H-TRG-E-11 の項（原本 E10-0104）と 10.3（E10-0110）による。本社建物の値6.5千t は教材用の仮定値で、原本の FY2021 の下限約77倍・約146倍と同じ構造を再現するために置いた。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "10.3"
+  ],
+  "original_location": "E10-0104（reports/equipment/10_ITOCHU.md L290-297）；E10-0110（reports/equipment/10_ITOCHU.md L309-309）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001",
+   "C-ITOCHU-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-11"
+  ],
+  "common_errors": "点推定だけで「100倍以上」と判定し、下限で結論が変わる場合を見落とす誤り。",
+  "conditions": "未確認の表示慣行に依存する判定は、確定した結論として扱わない。",
+  "check": {
+   "expr": "500/6.5",
+   "expected": "76.92",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "本社建物の排出6.5千t は教材用の仮定値（実データではない）。カテゴリ14の「1」百万tと幅（0.5〜1.5百万t）、0.95以上の読みは教材 11.2・10.3 による。"
+ },
+ {
+  "id": "E10-Q051",
+  "answer": "誤り。改訂版は本タスクが作成したため自己検証はしていない。その後の W6V 独立検証は両改訂版とも inconclusive（判定窓未到来）である。H-ITOCHU-ER-001 は V-VAL-E-022（判定期日2029-09-30）、H-ITOCHU-ER-002 は V-VAL-E-023（第103期有報待ち、判定期日2027-07-31）。",
+  "reasoning": "11.3 による（原本 E10-0107、E10-0098、E10-0100）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.3",
+   "9.2"
+  ],
+  "original_location": "E10-0107（reports/equipment/10_ITOCHU.md L302-302）；E10-0100（reports/equipment/10_ITOCHU.md L285-285）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ITOCHU-ER-001",
+   "H-ITOCHU-ER-002"
+  ],
+  "common_errors": "改訂版の登録（registered）を検証済みと混同する誤り。",
+  "conditions": "判定窓が到来するまでは判定できない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q052",
+  "answer": "伊藤忠本体を「建物設備で役割なし」と事前分類した場合にだけ、後継版の支持として読める（後継版は役割を建物設備の領域での技術判断に限定し、総合商社型の本体を「役割なし」の典型として0件のままとしている）。本体の社内カンパニーが熱供給の運転を担うと確認された場合は、本体名義0件は後継版と緊張する。",
+  "reasoning": "12.4 の H-XE-01 → H-ALL-E-01 の項による（原本 E10-0114）。差分確認は仮説の再検証ではなく、本文も変更していない（E10-0113）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.4"
+  ],
+  "original_location": "E10-0114（reports/equipment/10_ITOCHU.md L320-320）；E10-0113（reports/equipment/10_ITOCHU.md L316-316）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-ALL-E-01"
+  ],
+  "common_errors": "後継版の下でも無条件に supports が引き継がれると考える誤り。",
+  "conditions": "差分確認の要約は「影響なし1件・限定2件・結論に影響0件」（12.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q053",
+  "answer": "3類型は (a) 顧客がエネルギーを調達するユーティリティ・ES 型（省エネ便益は顧客に帰属）、(b) 燃料を自ら調達して熱を売る地域冷暖房（便益が事業者に帰属しうる）、(c) 設計・施工・保守の請負主体（工事・保守売上として戻る）。ビルの管理会社は (c) 型の請負主体であり、省エネ便益ではなく管理・保守の対価を受け取る。便益が帰属するのはエネルギーを支払う所有者またはテナントである。「熱供給なら熱供給事業者」は (b) 型として成り立つ。",
+  "reasoning": "12.4 の H-XE-05 → H-ALL-EF-05 の項による（原本 E10-0116）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.4",
+   "6.7",
+   "16.1"
+  ],
+  "original_location": "E10-0116（reports/equipment/10_ITOCHU.md L322-322）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "管理会社が省エネ便益を受け取ると考える誤り。",
+  "conditions": "H-ALL-EF-05 は未検証であり、読み替えは本文の考察の扱い方を示すものである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q054",
+  "answer": "K：本体の資本配分（出資・持分・建替投資）。B：算定・連結境界（経営支配力基準、持分法、加盟店、賃貸）。O：設備の運転責任を持つ法人。P：物理性能（原単位、COP、換気量、冷媒漏えい）。E：開示される排出量（Scope1+2、カテゴリ14、カテゴリ11）。F：係数と調達属性（調整後係数、証書、IEA 係数）。R：算定規則（GWP、集計範囲、条例か温対法か）。L：時間遅れ（竣工から更新まで約46年、建替、仮設プラント）。",
+  "reasoning": "13.2 の変数表による（原本 E10-0118〜E10-0125）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.2"
+  ],
+  "original_location": "E10-0118（reports/equipment/10_ITOCHU.md L330-330）；E10-0119（reports/equipment/10_ITOCHU.md L331-331）；E10-0120（reports/equipment/10_ITOCHU.md L332-332）；E10-0121（reports/equipment/10_ITOCHU.md L333-333）；E10-0122（reports/equipment/10_ITOCHU.md L334-334）；E10-0123（reports/equipment/10_ITOCHU.md L335-335）；E10-0124（reports/equipment/10_ITOCHU.md L336-336）；E10-0125（reports/equipment/10_ITOCHU.md L337-337）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001",
+   "C-ITOCHU-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "F（係数・属性）と R（算定規則）を混同する誤り。",
+  "conditions": "原本は多くの変数に単位を定めていない（13.2）。地域熱供給では O が本体か別法人か未確認（E10-0120）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q055",
+  "answer": "（1）O（運転法人）（2）K（3）B（4）係数・属性（F）（5）B（境界）（6）本体",
+  "reasoning": "13.3 の関係1〜4による（原本 E10-0127〜E10-0130）。図の経路は E10-0126。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "E10-0126（reports/equipment/10_ITOCHU.md L340-347）；E10-0127（reports/equipment/10_ITOCHU.md L348-348）；E10-0128（reports/equipment/10_ITOCHU.md L349-353）；E10-0129（reports/equipment/10_ITOCHU.md L354-356）；E10-0130（reports/equipment/10_ITOCHU.md L357-357）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-005",
+   "C-ITOCHU-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-09",
+   "H-ITOCHU-ER-001",
+   "H-XE-01"
+  ],
+  "common_errors": "関係1の f を計算できる関数と考える誤り（f は対応を表す記号にすぎない）。",
+  "conditions": "関係は仮説の段階にあり、確立した法則ではない（13節冒頭）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q056",
+  "answer": "ΔE は複数の項の和なので、資産イベント・境界・係数・規則の項が大きく動く年には、運用効率の項の寄与がそれらに埋もれる。伊藤忠では、2021→2025年度の Scope2 で F の項（−107.5千t）が量の項（+90.5千t）を上回り、±5%超の段差2件はいずれも事象を伴い、本社比率は R の切替で0.34%から0.12%に下がった。他の項がこれだけ大きく動いているため、運用効率の変化を年次データから分離できない。",
+  "reasoning": "13.4 の導出と実測パラメータ（原本 E10-0128）、7.1 の知見2（E10-0092）、17.1 の計算・検証結果（E10-0150）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.4",
+   "13.3",
+   "7.1"
+  ],
+  "original_location": "E10-0128（reports/equipment/10_ITOCHU.md L349-353）；E10-0092（reports/equipment/10_ITOCHU.md L252-256）；E10-0150（reports/equipment/10_ITOCHU.md L413-417）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-002",
+   "C-ITOCHU-ER-003",
+   "C-ITOCHU-ER-004",
+   "C-ITOCHU-EF-002",
+   "C-ITOCHU-ER-005"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-ER-001",
+   "H-VAL-E-004"
+  ],
+  "common_errors": "排出の減少をそのまま効率改善と結びつける誤り。",
+  "conditions": "1社5年度の記述的照合による帰結で、統計的推定ではない（E10-0109）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q057",
+  "answer": "本社ビル：1980年竣工から2026年建替まで約46年。熱供給：本社移転（2026年8月）→仮設プラント→2027年1月以降の供給という順に移行。持分会社との取引関係：2022年に変化し、物理資産より短い周期で変わる。物理資産は数十年、資本・取引関係はより短い周期で変わるので、ある年度の開示で物理資産と資本関係が同じ時点の状態を表しているとは限らない。",
+  "reasoning": "13.6 による（原本 E10-0131〜E10-0133）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.6",
+   "13.2"
+  ],
+  "original_location": "E10-0131（reports/equipment/10_ITOCHU.md L360-360）；E10-0132（reports/equipment/10_ITOCHU.md L361-361）；E10-0133（reports/equipment/10_ITOCHU.md L362-362）；E10-0125（reports/equipment/10_ITOCHU.md L337-337）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "建物の更新と資本関係の変化を同じ周期で考える誤り。",
+  "conditions": "L は年で測る（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q058",
+  "answer": "(1) 排出は物理的な熱流ではなく、F と R の変更はエネルギー収支と無関係に E を動かす。(2) 本社建物は本体が直接所有しているため、関係1・3の差が現れない。(3) 地域熱供給では本体の社内カンパニーが設計・建設・運転と操業維持を掲げており、運転主体が本体であれば関係1・4の例外になりうる（運転主体は未確認）。(4) P の実測値（温度分布、換気量、清浄度）はどの法人の開示単位でも得られておらず、建物物理と企業変数を直接結ぶ回路は作れない。（このほか、カテゴリ11は設備とは別の回路である。）",
+  "reasoning": "14.1 による（原本 E10-0134〜E10-0137、E10-0138）。13.7 も本社建物と地域熱供給ではモデルがそのまま当てはまらないとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.1",
+   "13.7"
+  ],
+  "original_location": "E10-0134（reports/equipment/10_ITOCHU.md L365-365）；E10-0135（reports/equipment/10_ITOCHU.md L366-366）；E10-0136（reports/equipment/10_ITOCHU.md L367-367）；E10-0137（reports/equipment/10_ITOCHU.md L368-368）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "熱回路の語彙を物理法則として当てはめる誤り。",
+  "conditions": "比喩は役割の整理のためにだけ使う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q059",
+  "answer": "前半（資本が技術を外部法人に置く）は、研究開発欄・本体名義の論文・熱供給事業者一覧での名義の「不在」を根拠とする不在からの推認であり、直接の観測ではない。運転については判定していない。地域熱供給の運転主体が本体の社内カンパニーと確認されれば、この要約は成り立たなくなる。また「段差は会計回路で決まる」は伊藤忠5年度の記述的照合に基づき、改訂版の仮説は判定窓未到来で inconclusive である。",
+  "reasoning": "14.3 による（原本 E10-0153、E10-0149）。14.2 は地域熱供給の運転主体が未確認とする（E10-0112）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.3",
+   "17.1",
+   "1.1"
+  ],
+  "original_location": "E10-0153（reports/equipment/10_ITOCHU.md L426-426）；E10-0149（reports/equipment/10_ITOCHU.md L410-412）；E10-0112（reports/equipment/10_ITOCHU.md L311-311）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "不在からの推認を観測として扱い、結論を強めてしまう誤り。",
+  "conditions": "設備との直接の接点は本社建替と本社周辺の地域熱供給の二つ（17.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q060",
+  "answer": "(1) 本体と子会社の自己開示への依存が大きく、独立系統の資料は業界団体（日本熱供給事業協会）の一覧と学術索引（J-STAGE）だけである。(2) 検定の多くは1社5年度の記述的な照合で、統計的な推定ではない。(3) 室内の温度分布・換気量・粒子濃度の実測値は、企業の開示単位では得られていない。",
+  "reasoning": "14.2 の表（原本 E10-0014、E10-0160、E10-0109）と 5.3（E10-0016）による。10.1 も1社5年度の記述的照合であることを明記する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.2",
+   "10.1",
+   "5.3"
+  ],
+  "original_location": "E10-0014（reports/equipment/10_ITOCHU.md L42-42）；E10-0160（reports/equipment/10_ITOCHU.md L449-449）；E10-0109（reports/equipment/10_ITOCHU.md L308-308）；E10-0016（reports/equipment/10_ITOCHU.md L44-44）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "独立系統の資料が十分にあると考える誤り。",
+  "conditions": "これらの限界は結論の強さ（7.2）と結論の限界（14.3）に反映されている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q061",
+  "answer": "誤り。取引欄「－」の意味（取引の消滅か、記載方針の変更か）は未確認である。原本はこの変化を「本体との取引関係が薄れたことを示す」と解釈するにとどめ、改訂版 H-ITOCHU-ER-002 は第103期有報を待って判定される（inconclusive）。",
+  "reasoning": "14.2 の取引欄の意味の行（原本 E10-0167）と 12.2（E10-0097）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.2",
+   "12.2"
+  ],
+  "original_location": "E10-0167（reports/equipment/10_ITOCHU.md L456-456）；E10-0097（reports/equipment/10_ITOCHU.md L269-272）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-008"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-ER-002"
+  ],
+  "common_errors": "「－」を「取引ゼロ」と読み替える誤り。",
+  "conditions": "シナリオ5（16.1）は第103期以降の取引欄・持分・事業内容の変化を観測する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q062",
+  "answer": "共通構造（本体は資本保有、本社の比率は0.1%台）は伊藤忠でも成り立つ。固有の点は、(1) 加盟店によるカテゴリ14の外部化（H-TRG-E-11）、(2) 長期の国内合弁（中設エンジ）、(3) 本社敷地での地域熱供給と建替の交差。双日は本社比率の構造が同じ（V-TRG-E-028）。住友商事は店舗の電力が Scope2 の内側にあり、伊藤忠のカテゴリ14型とは異なる（V-TRG-E-029）。",
+  "reasoning": "15.1（原本 E10-0139）と 15.2（E10-0108）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "15.1",
+   "15.2",
+   "13.7"
+  ],
+  "original_location": "E10-0139（reports/equipment/10_ITOCHU.md L372-375）；E10-0108（reports/equipment/10_ITOCHU.md L303-305）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TRG-E-11"
+  ],
+  "common_errors": "住友商事も店舗電力がカテゴリ14にあると考える誤り。",
+  "conditions": "差が算定境界の扱いで分かれることは教材としての整理で、原因の特定は原本の範囲を超える（15.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q063",
+  "answer": "将来像は、引き金となる条件（トリガー）と、そのときに観測される指標を対で示したものである。(a) シナリオ1（本社建替の仕様開示）：本体名義で WLC・運用原単位の目標が初めて現れるか。現れれば H-ITOCHU-E-01 の反証条件（建物性能の体系開示）に近づき、現れなければ関係1が本社にも及ぶことを示す。(b) シナリオ4（会計規則の変更）：H-ITOCHU-ER-001 の予測1・3のとおり、段差が規則変更の年度に限られるか。(c) シナリオ6（データセンター投資）：PUE や冷却方式が本体の開示に出るか、運転法人の開示に限られるか（H-TRG-E-09）。",
+  "reasoning": "16.1 による（原本 E10-0141、E10-0142、E10-0145、E10-0147）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "E10-0141（reports/equipment/10_ITOCHU.md L380-380）；E10-0142（reports/equipment/10_ITOCHU.md L382-386）；E10-0145（reports/equipment/10_ITOCHU.md L394-396）；E10-0147（reports/equipment/10_ITOCHU.md L400-402）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ITOCHU-E-01",
+   "H-ITOCHU-ER-001",
+   "H-TRG-E-09"
+  ],
+  "common_errors": "将来像を「〜になる」という予測として読む誤り。",
+  "conditions": "観測結果は仮説の判定材料であり、それ自体で結論を確定させるものではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q064",
+  "answer": "(1) Scope2＝1,000×0.38＝380千t。変化量は380×(−0.15)＝−57千t、Scope1+2 に対して −57÷1,000×100＝−5.7%。(2) s2 が0.25〜0.4の社では調達属性の項が単独で±5%超を生みうるという H-VAL-E-004 の主張と同じ形の結果である。関係2の係数・属性（F）の項だけで±5%超の段差が生じている。(3) 電力使用量は変わっておらず、変化は F の項（証書）だけで生じている。F の変更はエネルギー収支と無関係に E を動かすので、運用効率の項とは区別される。",
+  "reasoning": "11.3 は H-VAL-E-004 が s2 0.25〜0.4 の社で調達属性の項が単独で±5%超を生みうるとする（原本 E10-0098）。13.3 の関係2（E10-0128）と 14.1 の「F と R の変更はエネルギー収支と無関係に E を動かす」（E10-0134）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "11.3",
+   "13.3"
+  ],
+  "original_location": "E10-0098（reports/equipment/10_ITOCHU.md L273-278）；E10-0128（reports/equipment/10_ITOCHU.md L349-353）；E10-0134（reports/equipment/10_ITOCHU.md L365-365）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-002"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-004",
+   "H-ITOCHU-ER-001"
+  ],
+  "common_errors": "変化率を Scope2 に対して計算し −15% と答える誤り（問いは Scope1+2 に対する比率）。",
+  "conditions": "H-VAL-E-004 は未検証であり、仮定値による例示はその主張の形を確かめるだけで、仮説の検証ではない。",
+  "check": {
+   "expr": "1000*0.38*(-0.15)/1000*100",
+   "expected": "-5.7",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "X 社の Scope1+2 1,000千t、s2 0.38、係数の15%低下はすべて教材用の仮定値（実データではない）。s2 の区分0.25〜0.4は教材 11.3 による。"
+ },
+ {
+  "id": "E10-Q065",
+  "answer": "事象を伴わない±5%超の段差なので、H-ITOCHU-ER-001 の予測（段差が規則変更の年度に限られる、シナリオ4の予測1・3）に反する観測になる。まず同年度の資産イベント・境界 B・係数・属性 F・規則 R の変化が本当に無いかを確かめ、無ければ反例の候補として記録し、発見元の仮説に戻して検証する。直ちに運用効率の改善と結論づけたり、仮説を棄却したりはしない。",
+  "reasoning": "16.2 の手順5は、事象を伴わない±5%超の段差は H-ITOCHU-ER-001 の予測に反する観測になるとする（原本 E10-0145）。手順3は同年度の資産・B・F・R の変化を確かめるとする（E10-0128）。反例の差し戻しは 3.3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "16.1",
+   "13.3"
+  ],
+  "original_location": "E10-0145（reports/equipment/10_ITOCHU.md L394-396）；E10-0092（reports/equipment/10_ITOCHU.md L252-256）；E10-0128（reports/equipment/10_ITOCHU.md L349-353）",
+  "evidence_ids": [
+   "C-ITOCHU-ER-002",
+   "C-ITOCHU-ER-003",
+   "C-ITOCHU-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-ITOCHU-ER-001",
+   "H-VAL-E-004"
+  ],
+  "common_errors": "事象が無いことから即座に効率改善と断定する誤り。",
+  "conditions": "H-ITOCHU-ER-001 は H-VAL-E-004 に統合されており、判定は今後の年度変化を要する（11.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q066",
+  "answer": "(1) 本体が設備技術を研究・施工の主体としてではなく、資本と取引関係として保持する構造（不在からの推認を含む）。運転については、本体のエネルギー・化学品カンパニーが地域熱供給プラントの「設計・建設・運転」と「安定的な操業維持」を掲げており、例外の候補がある。(2) 炭素会計の境界と係数の規則（2018年、2023年、2024年）、持分会社との取引関係（2022年）、本社不動産の更新（2026年）。(3) 設備の物理性能の時系列。変化の記録は「会計」「資本関係」「不動産」の側にあり、「物理性能」の側には無い。",
+  "reasoning": "6.1 による（原本 E10-0030、E10-0031、E10-0032）。13.1 はこの非対称をモデルの現象とする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1",
+   "13.1"
+  ],
+  "original_location": "E10-0030（reports/equipment/10_ITOCHU.md L74-75）；E10-0031（reports/equipment/10_ITOCHU.md L76-79）；E10-0032（reports/equipment/10_ITOCHU.md L80-80）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "不変の構造を直接の観測と扱う誤り（不在からの推認を含む）。",
+  "conditions": "この非対称が以後の考察とモデルの土台になる（6.1、13.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q067",
+  "answer": "(1) ΔE＝…＋活動量×原単位 とし、建物所有主体では調達属性と在館需要が主項になるとした。(2) 本文の「係数・属性の項は量の項と同じ大きさ」は、後継版が活動量×原単位の項を加えたことで、むしろ後継版の式に合う。±5%超の段差2件がいずれも事象と同時という観察も、後継版の予測3と整合する。(3) V-ITOCHU-ER-007 は旧版の予測1への判定であり、後継版の役割別の主項の検定ではないから。",
+  "reasoning": "12.4 の H-XE-03 → H-ALL-EF-03 の項による（原本 E10-0115）。旧版の検定結果は 11.1（E10-0102）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.4",
+   "11.1"
+  ],
+  "original_location": "E10-0115（reports/equipment/10_ITOCHU.md L321-321）；E10-0102（reports/equipment/10_ITOCHU.md L287-287）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XE-03",
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "「影響なし」を「後継版も supports」と読む誤り。",
+  "conditions": "差分確認は仮説の再検証ではない（E10-0113）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q068",
+  "answer": "(a) シナリオ2（熱供給の継続）：供給熱量や効率の値を、本体と熱供給事業者のどちらが開示するか（H-ITOCHU-E-04 の予測2、H-XE-05 の予測3。後継版 H-ALL-EF-05 では陳述「熱源側の性能指標は運転主体に現れる」の検定として有効）。(b) シナリオ3（フランチャイズ境界）：店舗の省エネ（換気制御や自然冷媒の導入率）がカテゴリ14の年次変化と同じ方向に動くか（H-TRG-E-03 の予測1）。冷媒の管理者区分が開示されれば予測3も判定できる。(c) シナリオ5（中設エンジの関係）：H-ITOCHU-ER-002 の反証条件に該当するか。",
+  "reasoning": "16.1 の表（原本 E10-0143、E10-0144、E10-0146）と、シナリオ2の注記（E10-0116）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "E10-0143（reports/equipment/10_ITOCHU.md L387-389）；E10-0144（reports/equipment/10_ITOCHU.md L390-393）；E10-0146（reports/equipment/10_ITOCHU.md L397-399）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ITOCHU-E-04",
+   "H-XE-05",
+   "H-TRG-E-03",
+   "H-ITOCHU-ER-002"
+  ],
+  "common_errors": "H-XE-05 の予測3が後継版でもそのまま番号付き予測として残っていると考える誤り。",
+  "conditions": "いずれもトリガーと観測指標の対であり、結果の予測ではない（E10-0141）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E10-Q069",
+  "answer": "(1) 研究開発欄は確認6期すべてで「特記すべき事項はありません」、本体名義の空調研究（J-STAGE、2015〜2025年）は0件。技術記録と技術系人員は運転・製造・施工の法人（熱供給事業者、DAIKEN、中設エンジ、ファミリーマート、NAES）の名義にある。本体のエネルギー・化学品カンパニーが「高効率な熱供給プラントの設計・建設・運転」と「地域熱供給の安定的な操業維持」を掲げている。(2) 本体は設備・環境工学の技術を研究・施工の主体としては保持せず、保持しているのは資本と開示の統合であると推認する（不在からの推認）。運転については判定しない。(3) H-TRG-E-10 と H-TRG-E-12 を改訂した（H-ITOCHU-ER-001・002、いずれも W6V で inconclusive）。K-TRG-E-006 の前提にあった事実誤り（取引欄は不変ではなかった）を訂正した。H-TRG-E-10 の系統は H-VAL-E-004（v3）に統合された。(4) 室内環境（温度分布・換気・清浄度・電気集塵）と熱供給の性能、中設エンジ・熱供給事業者の一次資料、採用・配属の情報、地域熱供給の運転主体。",
+  "reasoning": "17.1 による（原本 E10-0148、E10-0149、E10-0151）。限界は 14.3（E10-0152）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "17.1",
+   "14.3"
+  ],
+  "original_location": "E10-0148（reports/equipment/10_ITOCHU.md L406-409）；E10-0149（reports/equipment/10_ITOCHU.md L410-412）；E10-0151（reports/equipment/10_ITOCHU.md L418-421）；E10-0152（reports/equipment/10_ITOCHU.md L422-425）",
+  "evidence_ids": [
+   "C-ITOCHU-E-001",
+   "C-TRG-E-024",
+   "C-ITOCHU-ER-011",
+   "C-TRG-E-005",
+   "C-ITOCHU-E-028",
+   "C-ITOCHU-EF-001"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-E-10",
+   "H-TRG-E-12",
+   "H-VAL-E-004"
+  ],
+  "common_errors": "社内カンパニーの記載を推論の側に入れてしまう、あるいは観測を推認と混同する誤り。",
+  "conditions": "観測と推認の区別は 1.3 の約束に従う。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

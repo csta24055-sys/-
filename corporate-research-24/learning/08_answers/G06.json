@@ -1,0 +1,2592 @@
+[
+ {
+  "id": "G06-Q001",
+  "answer": "提出会社4,225人、連結52,658人。提出会社は連結の約8%。",
+  "reasoning": "教材4.1・4.5（G06-0005）：FY2025末の連結従業員は52,658人、提出会社は4,225人で連結の約8%にすぎない。",
+  "prerequisites": [
+   "提出会社（単体）と連結の区別（教材3.2）"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "4.5"
+  ],
+  "original_location": "G06-0005（reports/general/06_MARUBENI.md L10-10）",
+  "evidence_ids": [
+   "C-MARUBENI-G-017",
+   "C-MARUBENI-G-019",
+   "C-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "就業ベースの3,279人や、出向者1,349人と取り違える。",
+  "conditions": "4,225人は出向者を含み、現地社員・受入出向者を含まない在籍ベースの値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q002",
+  "answer": "在籍ベースは、他社への出向者を含み、海外事業所の現地社員と受入出向者を含まない数え方（FY2025で4,225人）。就業ベースは、出向者を除き、現地社員・受入出向者を加えた人員（FY2025で3,279人）。",
+  "reasoning": "教材3.2・4.1（G06-0005）は在籍ベースを「他社への出向者を含み、現地社員と受入出向者を含まない」と定義する。教材3.2・4.5（G06-0110）は就業ベースを「出向者を除き、現地社員・受入出向者を加えた人員」とし、FY2025で3,279人とする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.2",
+   "4.1",
+   "4.5"
+  ],
+  "original_location": "G06-0005（reports/general/06_MARUBENI.md L10-10）；G06-0110（reports/general/06_MARUBENI.md L221-222）",
+  "evidence_ids": [
+   "C-MARUBENI-G-017",
+   "C-MARUBENI-G-019",
+   "C-MARUBENI-GF-001",
+   "R-MARUBENI-GF-005",
+   "R-MARUBENI-GF-009",
+   "M-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "在籍ベースを「本体で実際に働いている人数」と誤解する。実際に本体で働く人数に近いのは就業ベースである。",
+  "conditions": "出向比率の分母は在籍ベースである（教材5.7）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q003",
+  "answer": "約31.93%（教材の表記では31.9%）",
+  "reasoning": "教材5.7（G06-0109, G06-0110）：出向者1,349人、提出会社の従業員数（在籍ベース）4,225人。1349÷4225×100＝31.93%。分母は出向者を含む在籍ベースである。",
+  "prerequisites": [
+   "比率の計算"
+  ],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "G06-0109（reports/general/06_MARUBENI.md L219-219）；G06-0110（reports/general/06_MARUBENI.md L221-222）；G06-0103（reports/general/06_MARUBENI.md L209-209）",
+  "evidence_ids": [
+   "C-MARUBENI-GF-001",
+   "R-MARUBENI-GF-005",
+   "R-MARUBENI-GF-009",
+   "M-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に就業ベース3,279人や、4,225+1,349を使ってしまう。",
+  "conditions": "分母が在籍ベースであることは、W7修正の算術照合で確かめられている（教材10.3）。",
+  "check": {
+   "expr": "1349/4225*100",
+   "expected": "31.93",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q004",
+  "answer": "イ",
+  "reasoning": "教材4.1・2.1（G06-0004）：同社はFY2015・FY2025とも議決権50.00%で「関連会社等」の項に掲載され、連結子会社ではなく持分法適用の関連会社等として扱われる。教材5.5（G06-0044）：その取込額は数値で示されていない。アは連結子会社とする点、ウは取込額が開示されているとする点、エは鉄鋼製品営業が丸紅本体に残ったとする点（教材4.2：2001年10月に新設分割で移り、FY2005の連結セグメント別従業員で「鉄鋼製品」は2人、G06-0022）が誤り。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.1",
+   "4.1",
+   "4.2"
+  ],
+  "original_location": "G06-0004（reports/general/06_MARUBENI.md L9-9）；G06-0044（reports/general/06_MARUBENI.md L83-83）；G06-0022（reports/general/06_MARUBENI.md L43-43）",
+  "evidence_ids": [
+   "C-MARUBENI-G-003",
+   "C-MARUBENI-G2-002",
+   "C-MARUBENI-GR-011",
+   "C-MARUBENI-G2-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "50.00%という数値から連結子会社と思い込む。",
+  "conditions": "取込額が非開示のため、鉄鋼の切り出しの効果を問う H-MARUBENI-G-04 は判定不能のままである（教材9.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q005",
+  "answer": "誤",
+  "reasoning": "前半（約66%が劣後ローン）は教材5.4（G06-0071）の事実だが、後半は誤り。教材6.2（G06-0033）の会計恒等式による反実仮想では、劣後ローンを除いても2017年3月期の持分比率は20.9〜21.6%でショック前を上回り、比率の回復自体は資本性調達なしでも達成されていた。「構成」の事実と「必要性」の主張は別物である。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "6.2"
+  ],
+  "original_location": "G06-0071（reports/general/06_MARUBENI.md L131-133）；G06-0033（reports/general/06_MARUBENI.md L63-63）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加分に占める割合が大きいことを、それが無ければ回復しなかったことと同一視する。",
+  "conditions": "反実仮想は自社の会計恒等式による計算で、証拠の強さは「弱（推論・推定・解釈）」に分類される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q006",
+  "answer": "①拡大 ②減損・損失 ③再建 ④3",
+  "reasoning": "教材6.1（G06-0031）：拡大→市況の下落局面で減損・損失→資本性調達または利益蓄積で資本を再建、という型が少なくとも3回現れる。これは原本の考察で、証拠の強さは「弱」である。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1"
+  ],
+  "original_location": "G06-0031（reports/general/06_MARUBENI.md L60-60）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "回数を2回（FY2014〜15とFY2019のみ）と数え、FY2001前後を落とす。",
+  "conditions": "型は観察の整理であり、法則として予測に使えるとは原本は述べていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q007",
+  "answer": "FY2005は米国会計基準、FY2012以降はIFRS。基準をまたぐ比較は水準の目安にとどめる。",
+  "reasoning": "教材2.3（G06-0017）：会計基準はFY2005が米国会計基準、FY2012以降がIFRSであり、基準をまたぐ比較は水準の目安にとどめる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.3",
+   "5.3"
+  ],
+  "original_location": "G06-0017（reports/general/06_MARUBENI.md L32-32）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2001〜FY2005の持分比率（自己資本比率）とIFRS期の持分比率を同じ尺度として厳密に比べてしまう。",
+  "conditions": "IFRS移行日は2011年4月（教材2.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q008",
+  "answer": "連結子会社324社・関連会社等153社の計477社、10の営業セグメント。会社数は単点の477社ではなく、FY2005の555社→FY2015の448社→FY2025の477社という変動として記述し、「関連会社等」の範囲が時期で異なるため単純比較には限界がある。",
+  "reasoning": "教材4.1（G06-0003, G06-0016）と2.3（G06-0003）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.3",
+   "4.1"
+  ],
+  "original_location": "G06-0003（reports/general/06_MARUBENI.md L8-8）；G06-0016（reports/general/06_MARUBENI.md L30-30）",
+  "evidence_ids": [
+   "C-MARUBENI-G-005",
+   "C-MARUBENI-G2-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "477社を連結子会社の数と誤解する。",
+  "conditions": "関連会社等の範囲が時期により異なる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q009",
+  "answer": "(1) 法人としての丸紅株式会社、(2) 連結集団（子会社324社と関連会社等153社）、(3) 提出会社の人員（在籍ベース）。「約3割が出向」は (3) の内側の割合で、連結従業員に対する割合ではない。",
+  "reasoning": "教材4.1の囲み（G06-0002, G06-0003, G06-0005）が三つの境界を示し、「約3割が出向」は (3) の内側の割合だとする（G06-0110）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "4.5"
+  ],
+  "original_location": "G06-0002（reports/general/06_MARUBENI.md L7-7）；G06-0003（reports/general/06_MARUBENI.md L8-8）；G06-0005（reports/general/06_MARUBENI.md L10-10）；G06-0110（reports/general/06_MARUBENI.md L221-222）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-001",
+   "S-MARUBENI-G2-003",
+   "R-MARUBENI-GR-004",
+   "C-MARUBENI-G-005",
+   "C-MARUBENI-G2-013",
+   "C-MARUBENI-G-017",
+   "C-MARUBENI-G-019",
+   "C-MARUBENI-GF-001",
+   "R-MARUBENI-GF-005",
+   "R-MARUBENI-GF-009",
+   "M-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "約3割を連結従業員5万人に対する割合と読む。",
+  "conditions": "出向比率の分母は在籍ベースの提出会社従業員数（4,225人）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q010",
+  "answer": "法人番号9010001008776は国税庁の公表サイト原本で確認され、gBizINFOも同じ番号を表示する。証券コード8002は統括の法人同定記録に記載があるが、有報テキスト抽出では原本上の記載を確認できておらず、未確認事項として残る。",
+  "reasoning": "教材4.1（G06-0002）と14.3（G06-0002）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "14.3"
+  ],
+  "original_location": "G06-0002（reports/general/06_MARUBENI.md L7-7）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-001",
+   "S-MARUBENI-G2-003",
+   "R-MARUBENI-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "証券コードも有報で確認済みと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q011",
+  "answer": "FY2005は12の商品別セグメント、FY2015は5区分（生活産業・素材・エネルギー・金属・電力・プラント・輸送機）、FY2025は10セグメント。",
+  "reasoning": "教材4.3（G06-0090）：事業区分は再編を繰り返している。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3"
+  ],
+  "original_location": "G06-0090（reports/general/06_MARUBENI.md L175-178）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2015の区分名の数（中黒で並ぶ語）を区分数と数える。",
+  "conditions": "区分の再編により、セグメント別の長期比較は難しい。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q012",
+  "answer": "朝田照男氏（2008年4月）、國分文也氏（2013年4月）、柿木真澄氏（2019年4月）、大本晶之氏（2025年4月）。",
+  "reasoning": "教材4.4の表（G06-0078）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "G06-0078（reports/general/06_MARUBENI.md L148-152）",
+  "evidence_ids": [
+   "C-MARUBENI-G-027"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2005有報の取締役社長（勝俣宣夫氏）を2008年以降に含める。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q013",
+  "answer": "社長経歴の分散はその記述と「整合する」にとどまり、標本は4名で、2008年以前の社長経歴は未調査である。社長経歴と経営行動の対応（柿木氏期のFY2019損失後の中計修正、大本氏就任時の部門再編など）は少数事例で、偶然や個人属性と区別できない。また原本は個人の内心や意図を推定しない。",
+  "reasoning": "教材6.3（G06-0097）：整合するが標本は4名・2008年以前は未調査。教材7.7・14.2（G06-0150）：少数事例で偶然や個人属性と区別できない。教材4.4（G06-0085, G06-0086）：公開資料で確認できる範囲の対応で、内心は推定しない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4",
+   "6.3",
+   "7.7",
+   "14.2"
+  ],
+  "original_location": "G06-0097（reports/general/06_MARUBENI.md L195-195）；G06-0150（reports/general/06_MARUBENI.md L296-296）；G06-0085（reports/general/06_MARUBENI.md L163-165）；G06-0086（reports/general/06_MARUBENI.md L167-167）",
+  "evidence_ids": [
+   "C-MARUBENI-G-030",
+   "C-TRG-G-007",
+   "C-MARUBENI-G-051",
+   "C-MARUBENI-GR-013",
+   "C-MARUBENI-G-007"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-11"
+  ],
+  "common_errors": "社長経歴から経営方針の因果を断定する。",
+  "conditions": "H-TRG-G-11 は V-XG-022 で supports だが、前向きの判定は次の社長交代である（教材9.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q014",
+  "answer": "職務権限規程・稟議規程に基づき投融資委員会で審議され、経営会議・取締役会へ上程される。短期インセンティブの評価指標は連結純利益と基礎営業CF。構造モデルでは、この審議路（と2025年以降の部門別成長投資マネジメント室・社長直轄組織）が資本の流れの「弁」に当たる。",
+  "reasoning": "教材4.4（G06-0087）と13.2の変数表（G06-0193）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4",
+   "13.2"
+  ],
+  "original_location": "G06-0087（reports/general/06_MARUBENI.md L170-170）；G06-0193（reports/general/06_MARUBENI.md L380-380）",
+  "evidence_ids": [
+   "C-MARUBENI-G-030",
+   "C-MARUBENI-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "審議路を取締役会単独の決定と考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q015",
+  "answer": "2025年4月に営業本部16を10の営業部門へ再編し、各部門に成長投資マネジメント室を置いた。2026年4月には社長直轄のバリュークリエーションオフィスを設けた。",
+  "reasoning": "教材4.4（G06-0054）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "G06-0054（reports/general/06_MARUBENI.md L101-101）",
+  "evidence_ids": [
+   "C-MARUBENI-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業部門数（10）と再編前の営業本部数（16）を取り違える。",
+  "conditions": "各室の人員規模・権限・実績は開示されていない（教材6.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q016",
+  "answer": "FY2001は当期純損失△1,164億円、自己資本比率5.49%（米国会計基準）。その後FY2002 6.02%、FY2003 9.24%、FY2004 10.53%、FY2005 14.47%と回復した。",
+  "reasoning": "教材5.1（G06-0023）と5.3の表（G06-0058, G06-0059）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "5.3"
+  ],
+  "original_location": "G06-0023（reports/general/06_MARUBENI.md L44-48）；G06-0058（reports/general/06_MARUBENI.md L113-113）；G06-0059（reports/general/06_MARUBENI.md L114-114）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-007",
+   "C-MARUBENI-GF-002",
+   "C-MARUBENI-GR-008",
+   "M-MARUBENI-G2-028",
+   "M-MARUBENI-GR-014",
+   "M-MARUBENI-GF-003",
+   "M-MARUBENI-GF-004",
+   "M-MARUBENI-GR-017",
+   "M-MARUBENI-G2-024",
+   "M-MARUBENI-G2-022",
+   "M-MARUBENI-G2-023",
+   "M-MARUBENI-G2-025"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "米国基準期の自己資本比率をIFRS期の持分比率と同じ尺度で比べる。",
+  "conditions": "FY2001の2値などは日本貿易会の決算一覧とも一致する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q017",
+  "answer": "約33.98%（教材の表記では約34%）",
+  "reasoning": "教材5.1（G06-0023）：分母は663,787−260,051＝403,736百万円、分子は75,500＋61,678＝137,178百万円。137,178÷403,736×100＝33.98%。",
+  "prerequisites": [
+   "比率の計算"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G06-0023（reports/general/06_MARUBENI.md L44-48）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-007",
+   "C-MARUBENI-GF-002",
+   "C-MARUBENI-GR-008",
+   "M-MARUBENI-G2-028",
+   "M-MARUBENI-GR-014",
+   "M-MARUBENI-GF-003",
+   "M-MARUBENI-GF-004",
+   "M-MARUBENI-GR-017",
+   "M-MARUBENI-G2-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に663,787百万円（FY2005末の水準）を使う。",
+  "conditions": "分母は独立の一覧で再現できるが、分子の優先株と転換額はミラー配信の有報だけに依拠する。",
+  "check": {
+   "expr": "(75500+61678)/(663787-260051)*100",
+   "expected": "33.98",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q018",
+  "answer": "分母の純資産増加は日本貿易会の一覧で再現できるが、分子の優先株（発行額・割当先）と転換社債の転換額はミラー配信のFY2005有報だけに依拠し、独立に照合されていない。さらに日本貿易会の一覧自体も会社の発表値の転記で、独立性は中程度である。",
+  "reasoning": "教材5.1の囲み（G06-0023）と14.1（G06-0225）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "14.1"
+  ],
+  "original_location": "G06-0023（reports/general/06_MARUBENI.md L44-48）；G06-0225（reports/general/06_MARUBENI.md L451-451）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-007",
+   "C-MARUBENI-GF-002",
+   "C-MARUBENI-GR-008",
+   "M-MARUBENI-G2-028",
+   "M-MARUBENI-GR-014",
+   "M-MARUBENI-GF-003",
+   "M-MARUBENI-GF-004",
+   "M-MARUBENI-GR-017",
+   "M-MARUBENI-G2-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母が照合済みであることから、比率全体が独立に確かめられたと考える。",
+  "conditions": "FY2005はミラー配信版の有報である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q019",
+  "answer": "75,500百万円（755億円）で、2003年12月の第一回第一種優先株式755億円と整合する。ただしこれは推論にとどまる。",
+  "reasoning": "教材5.1（G06-0023）：37,750×2＝75,500百万円＝755億円。原本はこれを「半額組入れの場合と整合するが推論にとどまる」とする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G06-0023（reports/general/06_MARUBENI.md L44-48）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-007",
+   "C-MARUBENI-GF-002",
+   "C-MARUBENI-GR-008",
+   "M-MARUBENI-G2-028",
+   "M-MARUBENI-GR-014",
+   "M-MARUBENI-GF-003",
+   "M-MARUBENI-GF-004",
+   "M-MARUBENI-GR-017",
+   "M-MARUBENI-G2-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "整合することを、組入れ方法が確認された事実と読む。",
+  "conditions": "発行額・発行日はミラー配信の有報だけに依拠する。",
+  "check": {
+   "expr": "37750*2",
+   "expected": "75500",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q020",
+  "answer": "収益3兆1,398億円、当期純利益738億円、ROE13.33%。",
+  "reasoning": "教材5.1（G06-0024）と5.3の表（G06-0059）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "5.3"
+  ],
+  "original_location": "G06-0024（reports/general/06_MARUBENI.md L49-49）；G06-0059（reports/general/06_MARUBENI.md L114-114）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-006",
+   "M-MARUBENI-G2-022",
+   "M-MARUBENI-G2-023",
+   "M-MARUBENI-G2-024",
+   "M-MARUBENI-G2-025"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025の値（ROE13.61%）と混同する。",
+  "conditions": "FY2005は米国会計基準。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q021",
+  "answer": "約−49.93%（教材の表記では前年比49.9%の減益）",
+  "reasoning": "教材5.2（G06-0026, G06-0012）：(1,056−2,109)÷2,109×100＝−49.93%。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "5.3"
+  ],
+  "original_location": "G06-0026（reports/general/06_MARUBENI.md L53-53）；G06-0012（reports/general/06_MARUBENI.md L26-26）；G06-0060（reports/general/06_MARUBENI.md L115-115）；G06-0061（reports/general/06_MARUBENI.md L116-116）",
+  "evidence_ids": [
+   "C-MARUBENI-G-014",
+   "C-MARUBENI-G-015",
+   "C-MARUBENI-G-016",
+   "C-MARUBENI-G2-014",
+   "M-MARUBENI-G2-018",
+   "M-MARUBENI-G2-019",
+   "C-MARUBENI-G2-004",
+   "C-MARUBENI-G2-005",
+   "C-MARUBENI-GR-002",
+   "M-MARUBENI-G-008",
+   "M-MARUBENI-G-007",
+   "M-MARUBENI-G-010",
+   "M-MARUBENI-G-014",
+   "M-MARUBENI-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母を1,056にしてしまう。",
+  "conditions": "FY2015も623億円（−41.0%）へ減っており、原本はFY2014単独ではなく2年連続減益局面として扱う（教材7.1）。",
+  "check": {
+   "expr": "(1056-2109)/2109*100",
+   "expected": "-49.93",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q022",
+  "answer": "利益がFY2013 2,109億円→FY2014 1,056億円→FY2015 623億円と2年続けて減少しているため、「FY2013〜FY2015の2年連続減益局面」として扱った。そして2年目のFY2015は、前年差で見ると実態損益の悪化が主導していたことを確認した。",
+  "reasoning": "教材7.1の1（G06-0012）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "7.1"
+  ],
+  "original_location": "G06-0012（reports/general/06_MARUBENI.md L26-26）",
+  "evidence_ids": [
+   "C-MARUBENI-G-014",
+   "C-MARUBENI-G2-004",
+   "C-MARUBENI-G2-005",
+   "C-MARUBENI-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2015の減益も減損主導と考える。",
+  "conditions": "一過性・実態の分類は税前の近似（教材14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q023",
+  "answer": "持分の増減には当期利益だけでなくその他の包括利益（OCI。為替換算差額などを含む）が効く。FY2015は包括損益が△1,446億円とマイナスだったため、利益が黒字でも持分は減った。原本はFY2015のショック（−1.29pt）の原因を包括損益マイナスとしている。",
+  "reasoning": "教材2.2・5.2（G06-0027）と5.4（G06-0071）。",
+  "prerequisites": [
+   "包括利益・OCIの一般的な定義（教材2.2）"
+  ],
+  "textbook_sections": [
+   "2.2",
+   "5.2",
+   "5.4"
+  ],
+  "original_location": "G06-0027（reports/general/06_MARUBENI.md L54-54）；G06-0071（reports/general/06_MARUBENI.md L131-133）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-004",
+   "M-MARUBENI-G2-009",
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "持分の変化を当期利益だけで説明しようとする。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q024",
+  "answer": "永久劣後特約付ローン2,500億円。IFRS上は資本性金融商品（243,589百万円）として持分に計上された。",
+  "reasoning": "教材5.2・2.2（G06-0029）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.2",
+   "3.1",
+   "5.2"
+  ],
+  "original_location": "G06-0029（reports/general/06_MARUBENI.md L56-56）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-004",
+   "M-MARUBENI-GR-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "負債として計上されたと考える。",
+  "conditions": "持分には劣後ローンなどの資本性金融商品が含まれる（教材13.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q025",
+  "answer": "エ",
+  "reasoning": "教材5.2（G06-0028）：ア・イ・ウは国会の政府答弁による事実として記述されている。罰金額は米国司法省の本文が未取得で検索要約のみに依拠するため未確認とされる（G06-0028）。教材14.3（G06-0213）も未確認事項にFCPAの罰金額を挙げる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "14.3"
+  ],
+  "original_location": "G06-0028（reports/general/06_MARUBENI.md L55-55）；G06-0213（reports/general/06_MARUBENI.md L433-433）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-018",
+   "C-MARUBENI-G-040"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "罰金額も確定値として扱ってしまう。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q026",
+  "answer": "5.07ポイント",
+  "reasoning": "教材5.2（G06-0030）：29.05−23.98＝5.07pt。教材5.4（G06-0071）もFY2019のショックを−5.07ptとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "5.4"
+  ],
+  "original_location": "G06-0030（reports/general/06_MARUBENI.md L57-57）；G06-0071（reports/general/06_MARUBENI.md L131-133）",
+  "evidence_ids": [
+   "C-TRG-G-013",
+   "C-MARUBENI-GR-013",
+   "M-TRG-G-015",
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2016の24.41%を起点にしてしまう（表5.3の掲載時点の間には年の飛びがある）。",
+  "conditions": "FY2019は当期損失△1,975億円によるショック。",
+  "check": {
+   "expr": "29.05-23.98",
+   "expected": "5.07",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q027",
+  "answer": "FY2015（19.79%→18.5%）とFY2019（24.41%→23.98%）。FY2019は表の直前時点がFY2016なので、前年度からの低下は5.2節の29.05%→23.98%で見る。",
+  "reasoning": "教材5.3の表（G06-0061〜G06-0064）でIFRS期はFY2014 19.79%、FY2015 18.5%、FY2016 24.41%、FY2019 23.98%、FY2022 36.18%、FY2025 41.43%。下回るのはFY2015とFY2019。教材5.2（G06-0030）で、FY2019は29.05%から23.98%へ低下。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "5.3"
+  ],
+  "original_location": "G06-0061（reports/general/06_MARUBENI.md L116-116）；G06-0062（reports/general/06_MARUBENI.md L117-117）；G06-0063（reports/general/06_MARUBENI.md L118-118）；G06-0064（reports/general/06_MARUBENI.md L119-119）；G06-0065（reports/general/06_MARUBENI.md L120-120）；G06-0066（reports/general/06_MARUBENI.md L121-121）；G06-0030（reports/general/06_MARUBENI.md L57-57）",
+  "evidence_ids": [
+   "M-MARUBENI-G-007",
+   "M-MARUBENI-G-010",
+   "M-MARUBENI-G-014",
+   "M-MARUBENI-G-016",
+   "M-MARUBENI-G2-002",
+   "M-MARUBENI-G2-003",
+   "M-MARUBENI-G2-005",
+   "M-MARUBENI-G2-006",
+   "C-MARUBENI-GR-003",
+   "M-MARUBENI-GR-011",
+   "M-TRG-G-015",
+   "C-TRG-G-013",
+   "C-MARUBENI-GR-012",
+   "M-MARUBENI-GR-008",
+   "M-MARUBENI-G-005",
+   "M-MARUBENI-G-009",
+   "M-MARUBENI-G-013",
+   "M-MARUBENI-G-015",
+   "C-MARUBENI-GR-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "表の隣り合う掲載時点の差を、そのまま前年度からの変化と読む。",
+  "conditions": "表は主要時点の抜粋で、年が連続していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q028",
+  "answer": "約2.87倍",
+  "reasoning": "教材5.3（G06-0067）：4.36÷1.52＝2.868…≈2.87倍。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.1",
+   "5.3",
+   "13.2"
+  ],
+  "original_location": "G06-0067（reports/general/06_MARUBENI.md L123-123）；G06-0189（reports/general/06_MARUBENI.md L372-372）",
+  "evidence_ids": [
+   "C-MARUBENI-G-034",
+   "M-MARUBENI-G-011",
+   "M-MARUBENI-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "持分比率（19.79%→41.43%）の倍率と混同する。",
+  "conditions": "持分には劣後ローンなどの資本性金融商品が含まれる（教材13.6）。",
+  "check": {
+   "expr": "4.36/1.52",
+   "expected": "2.87",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q029",
+  "answer": "IFRS移行日16.29%、FY2025 41.43%。",
+  "reasoning": "教材2.3・5.3（G06-0067）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.3",
+   "5.3"
+  ],
+  "original_location": "G06-0067（reports/general/06_MARUBENI.md L123-123）",
+  "evidence_ids": [
+   "C-MARUBENI-G-034",
+   "M-MARUBENI-G-011",
+   "M-MARUBENI-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2001の5.49%（米国基準）を起点にする。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q030",
+  "answer": "FY2015のショック（−1.29pt）は包括損益マイナスが原因で、1年で回復した。持分増加の約66%は永久劣後ローンの資本計上、包括利益は約42%。FY2019のショック（−5.07pt）は当期損失が原因で、FY2022に36.18%でショック前を上回り、回復に3年を要した。この間の持分増加1兆3,623億円は包括利益累計1兆8,173億円の範囲内で生じた（外部の資本性調達なし）。",
+  "reasoning": "教材5.4（G06-0071）と6.1の表。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "6.1"
+  ],
+  "original_location": "G06-0071（reports/general/06_MARUBENI.md L131-133）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2015の回復の主因を利益蓄積とする。",
+  "conditions": "66%と42%を足しても全体と一致しないが、原本は残りの増減項目の内訳を示していない。RUN-MARUBENI-GR-01の計算で、証拠の強さは「弱」。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q031",
+  "answer": "約74.96%。持分増加は包括利益累計を下回っており（100%未満）、包括利益の範囲内で生じたという記述と整合する。",
+  "reasoning": "教材5.4（G06-0071）：13,623÷18,173×100＝74.96%。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "G06-0071（reports/general/06_MARUBENI.md L131-133）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "包括利益累計の全額が持分に積み上がったと考える（還元などの流出がある。教材13.3の関係1）。",
+  "conditions": "回復期は2021〜2022年度の資源高・為替と交絡している（教材6.2・7.7）。",
+  "check": {
+   "expr": "13623/18173*100",
+   "expected": "74.96",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q032",
+  "answer": "誤",
+  "reasoning": "教材6.2（G06-0032, G06-0036）と1.2（G06-0209）：原本が言えるとするのは「再建期の持分増加の構成が、資本性調達を含む形から含まない形へ変わった」ことまでで、会社の資本政策の構造的な転換とは断定しない（W7修正で限定）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "1.2"
+  ],
+  "original_location": "G06-0032（reports/general/06_MARUBENI.md L62-62）；G06-0036（reports/general/06_MARUBENI.md L67-67）；G06-0209（reports/general/06_MARUBENI.md L422-425）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006",
+   "C-MARUBENI-GR-008",
+   "C-MARUBENI-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "構成の変化を経路の構造的転換と言い換える。",
+  "conditions": "限定の理由は3点（次問）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q033",
+  "answer": "エ",
+  "reasoning": "教材6.2（G06-0033, G06-0034, G06-0035）と1.2（G06-0209）の3点はア・イ・ウである。エは事実に反する：FY2019後の回復には外部の資本性調達はなく、利益と包括利益の範囲内で生じた（教材5.4・6.1）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "1.2"
+  ],
+  "original_location": "G06-0033（reports/general/06_MARUBENI.md L63-63）；G06-0034（reports/general/06_MARUBENI.md L64-64）；G06-0035（reports/general/06_MARUBENI.md L65-65）；G06-0209（reports/general/06_MARUBENI.md L422-425）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-008",
+   "C-MARUBENI-GF-002",
+   "C-MARUBENI-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "3回目の再建にも資本性調達があったと誤記憶する。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q034",
+  "answer": "反実仮想は「ある出来事が無かったら」を会計恒等式などで計算する比較である。原本は劣後ローンが無かった場合の持分比率を計算し、それでも2017年3月期の比率が20.9〜21.6%でショック前を上回ることを示した。つまり比率の回復自体は資本性調達なしでも達成されていた。",
+  "reasoning": "教材3.2・6.2・10.2（G06-0033）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.2",
+   "6.2",
+   "10.2"
+  ],
+  "original_location": "G06-0033（reports/general/06_MARUBENI.md L63-63）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "反実仮想を実際に観測された値と混同する。",
+  "conditions": "自社の会計恒等式による試算である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q035",
+  "answer": "当期利益5,439億円（前年5,030億円）、総資産10.53兆円、持分比率41.43%、ROE13.61%、当期包括利益9,677億円。",
+  "reasoning": "教材5.5（G06-0037）と5.3の表（G06-0066）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.1",
+   "5.3",
+   "5.5"
+  ],
+  "original_location": "G06-0037（reports/general/06_MARUBENI.md L72-72）；G06-0066（reports/general/06_MARUBENI.md L121-121）",
+  "evidence_ids": [
+   "M-MARUBENI-G-001",
+   "M-MARUBENI-G-005",
+   "M-MARUBENI-G-006",
+   "M-MARUBENI-G-009",
+   "M-MARUBENI-G-013",
+   "M-MARUBENI-G-015",
+   "M-MARUBENI-GR-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "当期包括利益9,677億円を当期利益と取り違える。",
+  "conditions": "両方向の一過性を含む（教材6.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q036",
+  "answer": "約41.41%。教材の41.43%とのわずかな差は、持分・総資産を兆円単位に丸めた値で計算したためである。",
+  "reasoning": "教材2.2：持分比率＝持分÷総資産。教材5.3（G06-0066, G06-0067）：4.36÷10.53×100＝41.41%。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.2",
+   "5.3"
+  ],
+  "original_location": "G06-0067（reports/general/06_MARUBENI.md L123-123）；G06-0066（reports/general/06_MARUBENI.md L121-121）",
+  "evidence_ids": [
+   "C-MARUBENI-G-034",
+   "M-MARUBENI-G-011",
+   "M-MARUBENI-G-012",
+   "M-MARUBENI-G-005",
+   "M-MARUBENI-G-009",
+   "M-MARUBENI-G-013",
+   "M-MARUBENI-G-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "差を定義の違いと考える。",
+  "conditions": "丸めた値による検算である。",
+  "check": {
+   "expr": "4.36/10.53*100",
+   "expected": "41.41",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q037",
+  "answer": "金融・リース・不動産は591億円→1,620億円で+1,029億円（国内不動産事業統合に伴う評価益、北米貨車リース事業の売却益を含む）。エネルギー・化学品は862億円→232億円で−630億円（石油・ガス開発事業の減損等）。",
+  "reasoning": "教材5.5の表1（G06-0039, G06-0043）：1,620−591＝1,029、232−862＝−630。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G06-0039（reports/general/06_MARUBENI.md L77-77）；G06-0043（reports/general/06_MARUBENI.md L81-81）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "前年値が「—」のセグメント（金属など）についても増減を答えようとする。",
+  "conditions": "評価益・売却益と減損はいずれも一過性で、両方向の一過性がFY2025の利益に含まれる（教材6.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q038",
+  "answer": "FY2025の利益は、金融・リース・不動産の評価益・売却益（増益方向）と、エネルギー・化学品の減損（減益方向）という両方向の一過性を含んでいる。会社定義の「実態」系列が取得されていないため、一過性を除いた定常的な水準は分離できない。",
+  "reasoning": "教材6.6（G06-0057）、1.2（G06-0210）、5.5（G06-0039, G06-0043）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5",
+   "6.6",
+   "1.2"
+  ],
+  "original_location": "G06-0057（reports/general/06_MARUBENI.md L106-106）；G06-0210（reports/general/06_MARUBENI.md L426-426）；G06-0039（reports/general/06_MARUBENI.md L77-77）；G06-0043（reports/general/06_MARUBENI.md L81-81）",
+  "evidence_ids": [
+   "C-MARUBENI-G-049",
+   "C-MARUBENI-G-050",
+   "C-MARUBENI-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "一過性が両方向なので相殺されて実態に近いと考える。",
+  "conditions": "本タスクの一過性分類は税前の近似で会社定義とは一致しない可能性がある（教材14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q039",
+  "answer": "8,662−4,092−2,353＝2,217億円。表の株主還元後FCF＋2,218億円とほぼ一致し、1億円の差は億円単位への丸めによるものと考えられる。",
+  "reasoning": "教材5.5の表2（G06-0047〜G06-0050）と3.1の株主還元後FCFの定義（収入合計から投資と株主還元を差し引いた後のキャッシュ・フローとして会社が示す値）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.1",
+   "5.5"
+  ],
+  "original_location": "G06-0045（reports/general/06_MARUBENI.md L84-84）；G06-0046（reports/general/06_MARUBENI.md L88-88）；G06-0047（reports/general/06_MARUBENI.md L89-89）；G06-0048（reports/general/06_MARUBENI.md L90-90）；G06-0049（reports/general/06_MARUBENI.md L91-91）；G06-0050（reports/general/06_MARUBENI.md L92-92）",
+  "evidence_ids": [
+   "C-MARUBENI-G-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "基礎営業CF5,751億円を起点に計算する。",
+  "conditions": "会社が示す値であり、表の値は億円単位の表示。",
+  "check": {
+   "expr": "8662-4092-2353",
+   "expected": "2218",
+   "tolerance": 1
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q040",
+  "answer": "連結純利益6,200億円以上、基礎営業CF 3か年累計2兆円、総還元性向40%程度（累進配当）、ROE15%。",
+  "reasoning": "教材5.5（G06-0053）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G06-0053（reports/general/06_MARUBENI.md L96-100）",
+  "evidence_ids": [
+   "C-MARUBENI-G-008",
+   "C-MARUBENI-G-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時価総額10兆円（2026年2月に達成と記載）を定量目標の一つと混同する。",
+  "conditions": "目標は3か年累計であり、単年度の整合は結論ではない（教材6.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q041",
+  "answer": "2026年3月4日に期限前償還され、2026年1月19日契約の1,000億円のハイブリッドローンで借り換えられた。",
+  "reasoning": "教材5.5・3.1（G06-0055）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.1",
+   "5.5"
+  ],
+  "original_location": "G06-0055（reports/general/06_MARUBENI.md L102-102）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "借り換え額を750億円のままと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q042",
+  "answer": "3,726人。注記の人員数（就業ベース）と一致することが、従業員数4,437人が他社への出向者を含む在籍ベースの値であることの根拠になる（5時点すべてで成立）。",
+  "reasoning": "教材5.7・10.3（G06-0110）：4,437＋433＋116−1,260＝3,726人で、注記の人員数と一致する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "10.3"
+  ],
+  "original_location": "G06-0110（reports/general/06_MARUBENI.md L221-222）",
+  "evidence_ids": [
+   "C-MARUBENI-GF-001",
+   "R-MARUBENI-GF-005",
+   "R-MARUBENI-GF-009",
+   "M-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "恒等式の符号（出向者を引く）を逆にする。",
+  "conditions": "監査の「外数」の読みではこの算術が成立しない。",
+  "check": {
+   "expr": "4437+433+116-1260",
+   "expected": "3726",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q043",
+  "answer": "(1) 約24.20%。(2) 外数の読みでは「従業員数＋現地社員＋受入出向者−他社への出向者＝注記の人員数」という算術が成立しない。原本5点の注記を算術で照合すると、従業員数は出向者を含む在籍ベースであり、「約3割が出向」は在籍に対する割合として正しいことが確認された（AUD-GEN-MARUBENI-01への対応）。",
+  "reasoning": "教材5.7・10.3（G06-0110, G06-0229）：1,349÷(4,225＋1,349)×100＝24.20%は監査の約24〜26%の範囲に入るが、恒等式4,225＋306＋97−1,349＝3,279人が注記の人員数と一致するのは在籍ベースの読みである。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "10.3",
+   "17.3"
+  ],
+  "original_location": "G06-0110（reports/general/06_MARUBENI.md L221-222）；G06-0229（reports/general/06_MARUBENI.md L457-461）",
+  "evidence_ids": [
+   "C-MARUBENI-GF-001",
+   "R-MARUBENI-GF-005",
+   "R-MARUBENI-GF-009",
+   "M-MARUBENI-GF-001",
+   "C-MARUBENI-GF-003",
+   "C-MARUBENI-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "監査の指摘だから正しいと考え、算術照合の結果を確かめない。",
+  "conditions": "W7修正で定義を本文・モデル・結論に明記し、他社比較の分母もそろえた。",
+  "check": {
+   "expr": "1349/(4225+1349)*100",
+   "expected": "24.20",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q044",
+  "answer": "FY2005 37.1%、FY2014 28.2%、FY2015 28.4%、FY2020 31.0%、FY2025 31.9%。37.1%から28%台へ下がった後、31.9%へ再上昇しており、単調ではない。",
+  "reasoning": "教材5.7の表7（G06-0105〜G06-0109）と7.5（G06-0143）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "7.5"
+  ],
+  "original_location": "G06-0104（reports/general/06_MARUBENI.md L211-211）；G06-0105（reports/general/06_MARUBENI.md L215-215）；G06-0106（reports/general/06_MARUBENI.md L216-216）；G06-0107（reports/general/06_MARUBENI.md L217-217）；G06-0108（reports/general/06_MARUBENI.md L218-218）；G06-0109（reports/general/06_MARUBENI.md L219-219）；G06-0143（reports/general/06_MARUBENI.md L284-284）",
+  "evidence_ids": [
+   "C-TRG-G-007",
+   "C-MARUBENI-G2-011",
+   "C-MARUBENI-GR-010",
+   "C-MARUBENI-GF-001",
+   "C-MARUBENI-GF-003",
+   "K-TRG-G-07"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "一貫して上昇している、または一貫して低下していると読む。",
+  "conditions": "いずれも在籍ベースの分母による同じ算式。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q045",
+  "answer": "比較できた4社（丸紅・住友商事・伊藤忠・双日）の範囲で、分母を在籍ベースにそろえた場合に限る。双日は分母が就業人員のため在籍ベースに換算した。豊田通商の出向比率は未確認。伊藤忠報告の「外部配置率」は分子に海外現地法人勤務者等を含み定義が異なるため比較に使わない。さらに他社値は他社の既存主張に依拠しており、W7修正では他社の原本を再取得していない。",
+  "reasoning": "教材7.5・15.1（G06-0143）と14.1・14.2（G06-0183）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.5",
+   "14.1",
+   "14.2",
+   "15.1"
+  ],
+  "original_location": "G06-0143（reports/general/06_MARUBENI.md L284-284）；G06-0183（reports/general/06_MARUBENI.md L353-353）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-010",
+   "C-MARUBENI-GF-001",
+   "C-MARUBENI-GF-003",
+   "K-TRG-G-07"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "総合商社5社すべてと比べた結果だと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q046",
+  "answer": "約24.56%（教材の表記では+24.6%）",
+  "reasoning": "教材5.7（G06-0100, G06-0102）：(4,437−3,562)÷3,562×100＝24.56%。教材12.2（G06-0172）はこの拡大を、旧版「本体人員の固定」への丸紅内の反例として扱う。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "12.2",
+   "16.3"
+  ],
+  "original_location": "G06-0100（reports/general/06_MARUBENI.md L206-206）；G06-0102（reports/general/06_MARUBENI.md L208-208）；G06-0172（reports/general/06_MARUBENI.md L328-328）",
+  "evidence_ids": [
+   "K-TRG-G-07",
+   "V-MARUBENI-GR-002",
+   "C-MARUBENI-G2-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母を4,437にする。",
+  "conditions": "途中年（FY2006〜FY2009）の人員の一部は前段の入力パネルに依存する（教材10.2）。",
+  "check": {
+   "expr": "(4437-3562)/3562*100",
+   "expected": "24.56",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q047",
+  "answer": "変化率は基準点（窓）の選び方に依存し、同じデータから「本体は縮小」とも「本体は拡大」とも言えてしまう。20年で見ると拡大局面（FY2005 3,562人→FY2015 4,437人）の後に緩やかな縮小局面（→FY2025 4,225人）が続いている。原本は、長い窓の差分が人事方針の局面を含んでしまうため、反証の判定には年次回帰を使うよう推定法を固定した（H-MARUBENI-GR-04）。",
+  "reasoning": "教材7.1の2（G06-0013）、16.3の例（G06-0013, G06-0172）、12.3（G06-0173）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "12.3",
+   "16.3",
+   "17.3"
+  ],
+  "original_location": "G06-0013（reports/general/06_MARUBENI.md L27-27）；G06-0101（reports/general/06_MARUBENI.md L207-207）；G06-0103（reports/general/06_MARUBENI.md L209-209）；G06-0172（reports/general/06_MARUBENI.md L328-328）；G06-0173（reports/general/06_MARUBENI.md L329-329）",
+  "evidence_ids": [
+   "C-MARUBENI-G-047",
+   "C-MARUBENI-G2-009",
+   "C-MARUBENI-GR-009",
+   "K-TRG-G-07",
+   "V-MARUBENI-GR-002",
+   "K-XG-003",
+   "V-MARUBENI-GR-003"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-04",
+   "H-TRG-G-10"
+  ],
+  "common_errors": "一つの窓の変化率で「縮小」「拡大」を断定する。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q048",
+  "answer": "(1) 0.012（本体はほぼ動かない、約1.2%）。(2) 0.108（連結とほぼ同率で動く）。係数は局面つきであり、同じ連結の変化でも局面によって本体の応答が約9倍異なりうる。「本体は連結に反応しない」は期間を選ばずに言える性質ではない。",
+  "reasoning": "教材13.3（G06-0192）の関係4に代入：0.12×0.10＝0.012、1.08×0.10＝0.108。教材7.4（G06-0142）：FY2010以降の年次弾性0.12、FY2005→FY2010は1.08。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.3",
+   "7.4"
+  ],
+  "original_location": "G06-0192（reports/general/06_MARUBENI.md L379-379）；G06-0142（reports/general/06_MARUBENI.md L283-283）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-009",
+   "C-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "係数0.12を全期間に当てはめる。",
+  "conditions": "「≈」は近似で、方針ドリフトを含む。原本は保存則・線形性を仮定しない。",
+  "check": {
+   "expr": "0.12*0.10",
+   "expected": "0.012",
+   "tolerance": 0
+  },
+  "assumed_values_note": "ΔlnN＝0.10と方針ドリフト＝0は教材用の仮定値（実データではない）。係数0.12・1.08は原本の値。"
+ },
+ {
+  "id": "G06-Q049",
+  "answer": "誤",
+  "reasoning": "教材7.4（G06-0142）：FY2010以降の年次弾性は0.12だが、FY2005→FY2010は1.08で、本体も連結と同率で拡大した。教材11.1・12.2（G06-0152）：V-MARUBENI-GR-002はFY2010以降の非弾性は成立、20年の「固定」は不成立とした。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.4",
+   "11.1",
+   "12.2"
+  ],
+  "original_location": "G06-0142（reports/general/06_MARUBENI.md L283-283）；G06-0152（reports/general/06_MARUBENI.md L304-304）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-009",
+   "V-TRG-G-006",
+   "V-TRG-G-019",
+   "V-MARUBENI-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-G-02",
+   "H-MARUBENI-GR-01"
+  ],
+  "common_errors": "FY2010以降の性質を全期間に広げる。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q050",
+  "answer": "景気拡大期の採用増、人員定義の変更、連結範囲の変化の三つ。途中年の有報が未取得のため、どれが主かは判定していない。",
+  "reasoning": "教材7.4・7.7（G06-0149）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.4",
+   "7.7"
+  ],
+  "original_location": "G06-0149（reports/general/06_MARUBENI.md L295-295）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "景気拡大期の採用増と断定する。",
+  "conditions": "H-XG-02の丸紅での検証（V-MARUBENI-GR-006）でも、この同率拡大は成長経路で説明できず判定保留とされた（教材9.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q051",
+  "answer": "本体人員は約4,200〜4,460人の帯に管理され、連結の拡大（FY2010→FY2025で+71.9%）にほとんど追随していない。人材は本体から出向によって子会社層へ「貸し出される」形で供給されていると解される（考察）。",
+  "reasoning": "教材6.4（G06-0126）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "13.1"
+  ],
+  "original_location": "G06-0126（reports/general/06_MARUBENI.md L253-253）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-009",
+   "C-MARUBENI-G2-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「貸し出される」を観測事実として読む。",
+  "conditions": "これは原本の考察（解釈）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q052",
+  "answer": "約45.51%（教材の表記では約45%）。この上昇が構成変化（職位・出向者）によるのか処遇の変更によるのかは未判別のまま残されており、平均年齢の横ばいとの組合せについても処遇制度の変更と人員構成の変化を分離できていない。",
+  "reasoning": "教材5.7（G06-0102, G06-0103）：(1,784−1,226)÷1,226×100＝45.51%。教材7.1（G06-0014）と6.4（G06-0126）：要因は未判別。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "6.4",
+   "7.1"
+  ],
+  "original_location": "G06-0099（reports/general/06_MARUBENI.md L202-202）；G06-0102（reports/general/06_MARUBENI.md L208-208）；G06-0103（reports/general/06_MARUBENI.md L209-209）；G06-0014（reports/general/06_MARUBENI.md L28-28）；G06-0126（reports/general/06_MARUBENI.md L253-253）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-010",
+   "C-MARUBENI-G-018",
+   "C-MARUBENI-G-019",
+   "M-MARUBENI-G-023",
+   "M-MARUBENI-G-030",
+   "M-MARUBENI-G2-012",
+   "M-MARUBENI-G2-015",
+   "M-MARUBENI-G2-030",
+   "M-MARUBENI-G2-033",
+   "C-MARUBENI-GR-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ミッションレーティング導入の効果と断定する。",
+  "conditions": "",
+  "check": {
+   "expr": "(1784-1226)/1226*100",
+   "expected": "45.51",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q053",
+  "answer": "①10 ②3 ③投融資審議",
+  "reasoning": "教材6.4（G06-0123, G06-0124, G06-0125）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4"
+  ],
+  "original_location": "G06-0123（reports/general/06_MARUBENI.md L249-249）；G06-0124（reports/general/06_MARUBENI.md L250-250）；G06-0125（reports/general/06_MARUBENI.md L251-251）",
+  "evidence_ids": [
+   "C-MARUBENI-G-023",
+   "C-TRG-G-007",
+   "C-MARUBENI-GF-001",
+   "C-MARUBENI-G-028",
+   "C-MARUBENI-G-030"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "②を連結に対する割合と考える。",
+  "conditions": "出向者の年代別内訳は開示されておらず、出向者が投資先の経営・管理を担う層であるというのは推測である（G06-0124）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q054",
+  "answer": "誤",
+  "reasoning": "教材6.4（G06-0124）：出向者の年代別内訳は開示されていない。出向者が投資先の経営・管理を担う層であるというのは推測である。教材14.3も出向者の年代別内訳を未確認事項に挙げる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "14.3"
+  ],
+  "original_location": "G06-0124（reports/general/06_MARUBENI.md L250-250）",
+  "evidence_ids": [
+   "C-TRG-G-007",
+   "C-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "推測を開示事実と混同する。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q055",
+  "answer": "総合職と一般職の職掌区分を廃止し、期待役割と目標の大きさに応じた時価的処遇を全社員に広げた。",
+  "reasoning": "教材5.7（G06-0119）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "G06-0119（reports/general/06_MARUBENI.md L243-243）",
+  "evidence_ids": [
+   "C-MARUBENI-G-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "制度の運用実態は会社の自己記述に依拠する（教材14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q056",
+  "answer": "2026年4月時点で前年比+24%と記載されている（絶対数は非開示）。構造モデルの遅れ「入社→出向経験：10年以内」の根拠になっている。",
+  "reasoning": "教材5.7（G06-0117）と13.4の表（G06-0194）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "13.4"
+  ],
+  "original_location": "G06-0117（reports/general/06_MARUBENI.md L239-239）；G06-0194（reports/general/06_MARUBENI.md L381-384）",
+  "evidence_ids": [
+   "C-MARUBENI-G-023"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "+24%を出向者全体の増加率と読む。",
+  "conditions": "絶対数は非開示。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q057",
+  "answer": "FY2025の連結従業員の約61%がライフスタイルと食料・アグリに所在するのに、両セグメントの利益は約20%。一方、金融・リース・不動産は連結404人で利益1,620億円。このずれから、連結を2種類の事業単位の集合とみる（考察）：(1) 製造・小売・加工の事業会社（労働集約的で、人員が多く利益が小さい）、(2) 資源権益・リース・インフラ・金融の出資資産（資本集約的で、人員が少なく利益と評価損益が大きい）。",
+  "reasoning": "教材6.3（G06-0093〜G06-0096）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3"
+  ],
+  "original_location": "G06-0093（reports/general/06_MARUBENI.md L188-188）；G06-0094（reports/general/06_MARUBENI.md L191-191）；G06-0095（reports/general/06_MARUBENI.md L192-192）；G06-0096（reports/general/06_MARUBENI.md L193-193）",
+  "evidence_ids": [
+   "C-MARUBENI-G-048",
+   "C-MARUBENI-G-017",
+   "C-MARUBENI-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "人員の多いセグメントほど利益も大きいと前提する。",
+  "conditions": "2種類の区分は原本の考察である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q058",
+  "answer": "本体約4,200人（在籍ベース。うち約1,350人、約3割は他社へ出向中）が、投融資の審議と出向を通じて約5万人の連結集団と出資資産を管理する構造。本体は両種類の事業単位への投融資の審議・管理と人材供給の結節点に当たる。この結論は原本の考察で、証拠の強さは「弱（推論・推定・解釈）」に分類される。",
+  "reasoning": "教材1.2・17.1（G06-0208）と6.3（G06-0097）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.2",
+   "6.3",
+   "17.1"
+  ],
+  "original_location": "G06-0208（reports/general/06_MARUBENI.md L421-421）；G06-0097（reports/general/06_MARUBENI.md L195-195）",
+  "evidence_ids": [
+   "C-MARUBENI-G-019",
+   "C-MARUBENI-GF-001",
+   "C-MARUBENI-G-017",
+   "C-MARUBENI-G-030",
+   "C-TRG-G-007",
+   "C-MARUBENI-G-051"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "証拠の強い観測事実として読む。",
+  "conditions": "中心的な結論は自社の法定開示に依存する（教材14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q059",
+  "answer": "一致：「若手の事業現場配置」と出向者数の増加、「規律ある資本配分」とFY2025実績。未分離：「定常収益の成長」は一過性を含む利益で表示されている。単年度の整合は結論ではない（目標は3か年累計）。部門再編・成長投資マネジメント室はGC2027の発信と時期・内容が一致するが、各室の人員規模・権限・実績は非開示で、発信が投資判断をどの程度変えたかは今後の投資実行と回収の記録で確かめる必要がある。",
+  "reasoning": "教材7.6（G06-0144, G06-0145）、6.3（G06-0098）、6.6（G06-0057）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "6.6",
+   "7.6",
+   "14.2"
+  ],
+  "original_location": "G06-0144（reports/general/06_MARUBENI.md L285-287）；G06-0145（reports/general/06_MARUBENI.md L289-289）；G06-0098（reports/general/06_MARUBENI.md L197-197）；G06-0057（reports/general/06_MARUBENI.md L106-106）",
+  "evidence_ids": [
+   "C-MARUBENI-G-050",
+   "C-MARUBENI-G-023",
+   "C-MARUBENI-G-049",
+   "C-MARUBENI-G-008",
+   "C-MARUBENI-G-007"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-05"
+  ],
+  "common_errors": "時期の一致を、発信が行動を変えた因果の証拠と読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q060",
+  "answer": "誤",
+  "reasoning": "教材6.5（G06-0136）：本体は研究開発主体ではなく、技術は出資先・子会社の設備と事業運営の中にある。有報の「記載なし」は研究開発が無いことを意味しない。教材6.5（G06-0139）：技術が価値を生む経路は間接的で、投融資審議の判断材料となり出向者を通じて運営の現場に入るため、本体の研究開発費として現れない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.8",
+   "6.5"
+  ],
+  "original_location": "G06-0127（reports/general/06_MARUBENI.md L258-258）；G06-0136（reports/general/06_MARUBENI.md L273-273）；G06-0139（reports/general/06_MARUBENI.md L277-277）",
+  "evidence_ids": [
+   "C-MARUBENI-G-037",
+   "C-MARUBENI-G2-015",
+   "C-MARUBENI-G2-014",
+   "C-MARUBENI-G-030",
+   "C-MARUBENI-G2-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本体単体の開示を連結集団全体の実態と同一視する。",
+  "conditions": "配属先明示型採用の配属実績は未確認。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q061",
+  "answer": "誤",
+  "reasoning": "教材6.5（G06-0137）：持株会加入率の急上昇と株価・PERの上昇は時期が重なり、報酬と市場評価の連動を強める制度設計と解されるが、因果は検証していない。教材5.6（G06-0075）は加入率の推移を示す。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6",
+   "6.5"
+  ],
+  "original_location": "G06-0075（reports/general/06_MARUBENI.md L139-139）；G06-0137（reports/general/06_MARUBENI.md L274-274）",
+  "evidence_ids": [
+   "C-MARUBENI-G-024",
+   "C-MARUBENI-G-033",
+   "C-MARUBENI-G-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時期の重なりを因果と読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q062",
+  "answer": "約2.90倍。PERの上昇は利益の増加を上回る市場評価の変化を示すが、株価は市場評価であって企業の実力の指標ではなく、原本は株価の予測を行わない。",
+  "reasoning": "教材5.6（G06-0073）：17.00÷5.87＝2.896…≈2.90倍。教材6.5・17.3（G06-0076）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6",
+   "6.5",
+   "17.3"
+  ],
+  "original_location": "G06-0073（reports/general/06_MARUBENI.md L137-137）；G06-0076（reports/general/06_MARUBENI.md L142-142）",
+  "evidence_ids": [
+   "C-MARUBENI-G-033",
+   "M-MARUBENI-G-042",
+   "C-MARUBENI-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "PERの上昇を稼ぐ力の上昇と同一視する。",
+  "conditions": "",
+  "check": {
+   "expr": "17.00/5.87",
+   "expected": "2.90",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q063",
+  "answer": "①観測事実 ②考察 ③仮説 ④検証結果 ⑤限界",
+  "reasoning": "教材1.3・10.1（G06-0008）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.3",
+   "10.1"
+  ],
+  "original_location": "G06-0008（reports/general/06_MARUBENI.md L15-15）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "考察と観測事実を混同する。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q064",
+  "answer": "FY2025、FY2020、FY2015、FY2014、FY2005の5時点。FY2005が第三者ミラー配信。",
+  "reasoning": "教材2.4（G06-0006）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.4"
+  ],
+  "original_location": "G06-0006（reports/general/06_MARUBENI.md L13-13）",
+  "evidence_ids": [
+   "S-MARUBENI-G-001",
+   "S-TRG-G-001",
+   "S-MARUBENI-G2-001",
+   "S-MARUBENI-G-002",
+   "S-MARUBENI-G2-002",
+   "S-MARUBENI-GF-001",
+   "S-MARUBENI-GF-004",
+   "S-MARUBENI-G-004",
+   "S-MARUBENI-G-005",
+   "S-MARUBENI-G2-005",
+   "S-MARUBENI-G2-003",
+   "S-MARUBENI-G2-004",
+   "S-MARUBENI-G2-006",
+   "S-MARUBENI-G2-010",
+   "S-CORE-006",
+   "C-MARUBENI-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2001の有報を含める（FY2001〜FY2005の主要値は日本貿易会の一覧で照合）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q065",
+  "answer": "米国司法省のプレスリリース本文、社史本文、ロッキード事件の事実認定、健康経営銘柄の一次発表。",
+  "reasoning": "教材2.4（G06-0009, G06-0010）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.4"
+  ],
+  "original_location": "G06-0009（reports/general/06_MARUBENI.md L16-20）；G06-0010（reports/general/06_MARUBENI.md L22-22）",
+  "evidence_ids": [
+   "S-MARUBENI-G-006",
+   "S-MARUBENI-G2-011",
+   "S-MARUBENI-G-003",
+   "C-MARUBENI-G-039",
+   "C-MARUBENI-G2-025"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FCPAの有罪判決そのものも未確認と考える（国会の政府答弁で記述されている）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q066",
+  "answer": "W1：独立初期考察（凍結済み）。W1B：補充収集し、凍結スナップショットv1との矛盾・補足を5点挙げた。W2・W4：総合商社クラスタ検証と異業種横断検証。W5（本タスク）：反例の還元と未検証仮説の検証（既存資料4点の未読箇所を追加で読み、新計算はRUN-MARUBENI-GR-01に保存）。W7：独立監査の指摘を受けた修正（EDINET原本4点とミラー1点の注記を再取得、業界団体の公表物4点を新たに読んだ）。",
+  "reasoning": "教材2.4（G06-0007）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.4"
+  ],
+  "original_location": "G06-0007（reports/general/06_MARUBENI.md L14-14）",
+  "evidence_ids": [
+   "R-MARUBENI-GR-001",
+   "R-MARUBENI-GR-004",
+   "R-MARUBENI-GF-005",
+   "R-MARUBENI-GF-009",
+   "R-MARUBENI-GF-001",
+   "R-MARUBENI-GF-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q067",
+  "answer": "重要な訴訟の開示：FY2025はSugar Group訴訟の経過を具体的に記載しており、既存の要約は2026年1月19日受領の決定書など最新の経過が欠けていたため、より詳細な記録を正とした（矛盾はない）。連結対象会社数：単点の477社ではなく555→448→477社の変動として記述する。",
+  "reasoning": "教材7.1（G06-0011, G06-0015, G06-0016）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.5",
+   "7.1"
+  ],
+  "original_location": "G06-0011（reports/general/06_MARUBENI.md L25-25）；G06-0015（reports/general/06_MARUBENI.md L29-29）；G06-0016（reports/general/06_MARUBENI.md L30-30）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-017",
+   "C-MARUBENI-G-041",
+   "C-MARUBENI-G2-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q068",
+  "answer": "独立資料（自社開示以外）は国会会議録・国税庁・二次集約データに限られ、中心的な結論は自社の法定開示に依存する。有報は全頁を精読しておらず、財務諸表注記（偶発負債、関連会社投資）は未読。FY2006〜FY2013の有報本体と社史本文は未取得。FY2005はミラー配信版で、照合に使った日本貿易会の一覧も会社発表値の転記で独立性は中程度である。",
+  "reasoning": "教材1.3・14.1（G06-0222, G06-0223, G06-0224, G06-0225）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.3",
+   "14.1"
+  ],
+  "original_location": "G06-0222（reports/general/06_MARUBENI.md L448-448）；G06-0223（reports/general/06_MARUBENI.md L449-449）；G06-0224（reports/general/06_MARUBENI.md L450-450）；G06-0225（reports/general/06_MARUBENI.md L451-451）",
+  "evidence_ids": [
+   "C-MARUBENI-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "日本貿易会の一覧との照合で、完全に独立した確認が得られたと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q069",
+  "answer": "supportsが3件（H-MARUBENI-GR-02・03・04）、inconclusiveが2件（H-MARUBENI-GR-01・05）で、contradicts・mixedはない。判定期日はH-MARUBENI-GR-01が2029-06、H-MARUBENI-GR-05が2028-06。",
+  "reasoning": "教材11.2（G06-0167）と9.1・17.2（G06-0162, G06-0166）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1",
+   "11.2",
+   "17.2"
+  ],
+  "original_location": "G06-0167（reports/general/06_MARUBENI.md L321-321）；G06-0162（reports/general/06_MARUBENI.md L314-314）；G06-0166（reports/general/06_MARUBENI.md L318-318）",
+  "evidence_ids": [
+   "V-VAL-G-028",
+   "V-VAL-G-029"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-01",
+   "H-MARUBENI-GR-02",
+   "H-MARUBENI-GR-03",
+   "H-MARUBENI-GR-04",
+   "H-MARUBENI-GR-05"
+  ],
+  "common_errors": "inconclusive を「反証された」と読む。inconclusive は作成者外のデータで判定できる予測がないことによる。",
+  "conditions": "5仮説はいずれも登録済み（現行）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q070",
+  "answer": "ア",
+  "reasoning": "教材9.2・11.2（G06-0163）：登録済み。V-VAL-G-009は豊田通商2016年3月期で損失初年の減損主導と翌年の反動主導が予測と整合しsupports。ただし2年目の予測は未検定。イは旧版扱いとする点、ウは2年目も作成者外データで確認されたとする点、エは判定がcontradictsとする点が誤り。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "11.2",
+   "17.2"
+  ],
+  "original_location": "G06-0163（reports/general/06_MARUBENI.md L315-315）",
+  "evidence_ids": [
+   "V-VAL-G-009"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-02"
+  ],
+  "common_errors": "supports を、仮説のすべての予測が確かめられたと読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q071",
+  "answer": "mixed は「一部支持・一部不成立」であり、支持と読み替えない。W5の検証はいずれも丸紅1社内での点検で標本は少なく、作成者外のデータによる判定はW6Vの5件（V-VAL-G-003・006・009・028・029）だけである。",
+  "reasoning": "教材11.1の表と注記（G06-0151, G06-0152, G06-0155, G06-0156）、10.1（G06-0182）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "10.1",
+   "11.1",
+   "17.3"
+  ],
+  "original_location": "G06-0182（reports/general/06_MARUBENI.md L352-352）；G06-0151（reports/general/06_MARUBENI.md L303-303）；G06-0152（reports/general/06_MARUBENI.md L304-304）；G06-0155（reports/general/06_MARUBENI.md L307-307）；G06-0156（reports/general/06_MARUBENI.md L308-308）",
+  "evidence_ids": [
+   "V-VAL-G-003",
+   "V-VAL-G-006",
+   "V-VAL-G-009",
+   "V-VAL-G-028",
+   "V-VAL-G-029",
+   "V-TRG-G-005",
+   "V-MARUBENI-GR-001",
+   "K-TRG-G-09",
+   "V-TRG-G-006",
+   "V-TRG-G-019",
+   "V-MARUBENI-GR-002",
+   "V-XG-012",
+   "V-MARUBENI-GR-005",
+   "V-XG-011",
+   "V-MARUBENI-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "mixed を支持の一種と数える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q072",
+  "answer": "丸紅FY2016（FY2015のショックからの回復）で、持分増加の約66%が永久劣後ローンの資本計上であり、「主に利益蓄積」は成り立たなかった（K-XG-004の再検証、V-MARUBENI-GR-004 mixed：回復年数は支持）。改訂後の H-MARUBENI-GR-03 は、回復の条件を利益の符号とし、構成を三経路（包括利益・資本性調達・資産圧縮）に分解した。新たな反例 K-MARUBENI-GR-02 は他の総合商社4社へ返却された。",
+  "reasoning": "教材12.4（G06-0156, G06-0071, G06-0174）と11.1・9.3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.4",
+   "11.1",
+   "9.3"
+  ],
+  "original_location": "G06-0156（reports/general/06_MARUBENI.md L308-308）；G06-0071（reports/general/06_MARUBENI.md L131-133）；G06-0174（reports/general/06_MARUBENI.md L330-330）；G06-0164（reports/general/06_MARUBENI.md L316-316）",
+  "evidence_ids": [
+   "V-XG-011",
+   "V-MARUBENI-GR-004",
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006",
+   "K-XG-004",
+   "K-MARUBENI-GR-02",
+   "V-VAL-G-006"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-04",
+   "H-MARUBENI-GR-03"
+  ],
+  "common_errors": "回復年数も否定されたと考える（年数は支持された）。",
+  "conditions": "K-MARUBENI-GR-02 の独立再検証には V-ALL-G-007 contradicts などがあり、反例そのものも確定していない（教材12.7）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q073",
+  "answer": "K-XG-005：電力では成り立たない（V-XG-012 は電力で contradicts）ため、電力は適用範囲外とした。K-MARUBENI-GR-01：丸紅FY2015が予測に反した（2年連続減益の2年目は前年差で実態主導）。H-MARUBENI-GR-02 は、初年と2年目、水準と前年差を区別する形に改訂された（V-MARUBENI-GR-005 は mixed）。",
+  "reasoning": "教材12.5（G06-0155, G06-0175）と9.2。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.5",
+   "9.2",
+   "11.1"
+  ],
+  "original_location": "G06-0155（reports/general/06_MARUBENI.md L307-307）；G06-0175（reports/general/06_MARUBENI.md L331-331）",
+  "evidence_ids": [
+   "V-XG-012",
+   "V-MARUBENI-GR-005",
+   "K-XG-005",
+   "K-MARUBENI-GR-01"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-03",
+   "H-MARUBENI-GR-02"
+  ],
+  "common_errors": "電力の反例を丸紅の反例と混同する。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q074",
+  "answer": "双日の反例（K-TRG-G-07）に加え、丸紅内でもFY2005→FY2015に本体が+24.6%拡大していたことで「固定」は成り立たなかった。H-MARUBENI-GR-01 は「固定」をFY2010以降に限定し、出向比率の上昇を局面現象とする改訂である。V-MARUBENI-GR-002 は FY2010以降の非弾性は成立、20年の「固定」は不成立（mixed）。",
+  "reasoning": "教材12.2（G06-0172, G06-0152）と9.4。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.2",
+   "9.4",
+   "8.2"
+  ],
+  "original_location": "G06-0172（reports/general/06_MARUBENI.md L328-328）；G06-0152（reports/general/06_MARUBENI.md L304-304）",
+  "evidence_ids": [
+   "K-TRG-G-07",
+   "V-MARUBENI-GR-002",
+   "C-MARUBENI-G2-009",
+   "V-TRG-G-006",
+   "V-TRG-G-019"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-G-02",
+   "H-MARUBENI-GR-01"
+  ],
+  "common_errors": "旧版にV-TRG-G-006 supports があることから、旧版が支持されたと読む（同じ仮説に mixed の判定が並ぶ）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q075",
+  "answer": "長期差分0.26は、窓が2005〜2010年の拡大局面を含むために生じた。そこで推定法を年次回帰に固定した。長い窓は人事方針の局面を含んでしまうため、反証の判定には年次の変化を使う、という手続きの改訂である。",
+  "reasoning": "教材12.3・10.2（G06-0173, G06-0142）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "10.2",
+   "11.1",
+   "12.3"
+  ],
+  "original_location": "G06-0173（reports/general/06_MARUBENI.md L329-329）；G06-0158（reports/general/06_MARUBENI.md L310-310）；G06-0142（reports/general/06_MARUBENI.md L283-283）；G06-0165（reports/general/06_MARUBENI.md L317-317）",
+  "evidence_ids": [
+   "K-XG-003",
+   "V-MARUBENI-GR-003",
+   "C-MARUBENI-GR-009",
+   "V-XG-001",
+   "V-XG-002",
+   "V-VAL-G-003"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-10",
+   "H-MARUBENI-GR-04"
+  ],
+  "common_errors": "0.26を年次弾性と混同する（年次弾性はFY2010以降0.12）。",
+  "conditions": "H-MARUBENI-GR-04 は V-VAL-G-003（住友商事、年次傾き−0.01〜−0.06）で supports（教材9.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q076",
+  "answer": "伊藤忠の事例（K-TRG-G-09）で一般形が不成立で、丸紅自身でもFY2015が一過性主導でなかったため、一般形は棄却相当と判断された（V-MARUBENI-GR-001 mixed）。損失初年に限った非対称形（H-TRG-G-03）と、資本配分の規律（H-MARUBENI-GR-05）に分割された。",
+  "reasoning": "教材12.1（G06-0151, G06-0171）と9.5。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.1",
+   "8.2",
+   "9.5"
+  ],
+  "original_location": "G06-0151（reports/general/06_MARUBENI.md L303-303）；G06-0171（reports/general/06_MARUBENI.md L327-327）",
+  "evidence_ids": [
+   "V-TRG-G-005",
+   "V-MARUBENI-GR-001",
+   "K-TRG-G-09"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-G-01",
+   "H-TRG-G-03",
+   "H-MARUBENI-GR-05"
+  ],
+  "common_errors": "H-MARUBENI-G-01 が現行の仮説だと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q077",
+  "answer": "水準はある年の損益の大きさ、前年差は前年からの変化。損失初年（FY2014、FY2019）は減損主導だった。2年目（FY2015）は、減損が高い水準で続いていても前年差で見ると実態損益の悪化が主導していた。会社の「減損が主因」は水準の説明で、前年差の説明とは区別が要る。なお市況の下落は減損（一過性）と売上総利益の減少（実態）を同時に引き起こすため、両者は同じ外乱が二つの経路に分かれて現れたものとも解釈できる。",
+  "reasoning": "教材3.2・7.2（G06-0140）と7.7（G06-0147）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.2",
+   "7.2",
+   "13.3"
+  ],
+  "original_location": "G06-0140（reports/general/06_MARUBENI.md L281-281）；G06-0147（reports/general/06_MARUBENI.md L293-293）",
+  "evidence_ids": [
+   "C-MARUBENI-G-014",
+   "C-TRG-G-013",
+   "C-MARUBENI-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「減損が大きい」ことから、前年差の主因も減損だと結論する。",
+  "conditions": "分類は機械的・税前の近似で、会社定義の系列は未取得（教材14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q078",
+  "answer": "(1) 1年目：100−1,000＝−900。2年目：−300−100＝−400。(2) 1年目は一過性の前年差−800が実態の−100より大きく一過性主導。2年目は一過性の前年差0、実態の前年差−400で実態主導。(3) 水準では一過性−800が依然大きく「減損が主因」と言えるが、前年差の説明としては言えない。",
+  "reasoning": "教材7.2（G06-0140）の水準と前年差の区別、9.2（G06-0163）の H-MARUBENI-GR-02 の要旨（2年目は一過性が高水準のまま横ばいとなり、実態の悪化が前年差を主導しうる）を仮定値に当てはめた。2年目の合計：−800＋500＝−300、1年目：−800＋900＝100、差は−400。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.2",
+   "9.2",
+   "16.2"
+  ],
+  "original_location": "G06-0140（reports/general/06_MARUBENI.md L281-281）；G06-0163（reports/general/06_MARUBENI.md L315-315）",
+  "evidence_ids": [
+   "C-MARUBENI-G-014",
+   "C-TRG-G-013",
+   "C-MARUBENI-GR-002",
+   "V-VAL-G-009"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-02"
+  ],
+  "common_errors": "2年目の前年差を水準（−800）で説明してしまう。",
+  "conditions": "H-MARUBENI-GR-02 の「2年目は実態主導」は作成者外のデータで未検定である。",
+  "check": {
+   "expr": "(-800+500)-(-800+900)",
+   "expected": "-400",
+   "tolerance": 0
+  },
+  "assumed_values_note": "損益の値はすべて教材用の仮定値（実データではない）。丸紅の実際の内訳ではない。"
+ },
+ {
+  "id": "G06-Q079",
+  "answer": "損失の初年に限る（V-MARUBENI-GR-005）。2年目は前年差で実態主導になりうる。分類は、有報の損益項目（固定資産損益・有価証券損益・その他の損益）を機械的に一過性とみなした税前の近似で、会社定義の区分とは一致しない可能性がある。会社定義の系列は未取得で、どの項目を一過性と呼ぶかの会社の裁量に判定が左右されうるため、決算説明資料での確認が必要である。",
+  "reasoning": "教材11.3（G06-0211）、7.2（G06-0140）、14.1（G06-0180）、7.7（G06-0146）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.7",
+   "11.3",
+   "14.1",
+   "14.2"
+  ],
+  "original_location": "G06-0211（reports/general/06_MARUBENI.md L427-430）；G06-0140（reports/general/06_MARUBENI.md L281-281）；G06-0180（reports/general/06_MARUBENI.md L350-350）；G06-0146（reports/general/06_MARUBENI.md L292-292）",
+  "evidence_ids": [
+   "V-MARUBENI-GR-005",
+   "V-MARUBENI-GR-002",
+   "V-MARUBENI-GR-004",
+   "C-MARUBENI-G-014",
+   "C-TRG-G-013",
+   "C-MARUBENI-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "会社の「減損が主因」をそのまま全期間の一般則とする。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q080",
+  "answer": "ショック後の利益（包括利益）が正であることが条件。回復の構成は時期で異なり（資本性調達の有無）、回復速度は回復期の市況（2021〜2022年度の資源高）・為替と交絡していて、会社の規律によるか市況の追い風によるかは分離できない。さらに旧版H-XG-04に依拠しており、後継版では「1〜3年」は一般則としては成り立たず、丸紅の3事例でたまたま1〜3年に当たったという読み方になる。",
+  "reasoning": "教材7.3（G06-0141）、7.7（G06-0148）、14.2・12.6（G06-0185）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.3",
+   "7.7",
+   "14.2"
+  ],
+  "original_location": "G06-0141（reports/general/06_MARUBENI.md L282-282）；G06-0148（reports/general/06_MARUBENI.md L294-294）；G06-0185（reports/general/06_MARUBENI.md L362-362）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006",
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "「1〜3年」を総合商社の一般則とする。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q081",
+  "answer": "誤",
+  "reasoning": "教材12.6の注意（G06-0161, G06-0185）：V-MARUBENI-GR-007 の supports は旧版 H-XG-04（v1）の命題に対する丸紅3事例の判定である。H-XG-04 は本文執筆後に H-KEPCO-GR-02→H-ALL-G-01 へ改訂された旧版で、後継版では「1〜3年」は一般則として成り立たない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3",
+   "12.6",
+   "17.3"
+  ],
+  "original_location": "G06-0161（reports/general/06_MARUBENI.md L313-313）；G06-0185（reports/general/06_MARUBENI.md L362-362）",
+  "evidence_ids": [
+   "V-MARUBENI-GR-007",
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04"
+  ],
+  "common_errors": "1社3事例の supports を一般則の確立と読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q082",
+  "answer": "H-KEPCO-GR-02：黒字でも低下幅が大きければ4年以上かかる（関電は黒字7期でも9年、K-KEPCO-GR-001）。回復時間は「低下幅÷年間上昇速度」で決まる。H-ALL-G-01：ΔlnER＝ΔlnE−ΔlnA に分解し、増資・資本性調達のない非自発的ショックに限って0.5〜2倍の規則を置いた（自発的低下は対象外）。読み替え：「丸紅3事例で反証条件に該当なし」は事実として残るが、モデルの「1〜3年で戻る」は一般則ではない。h がなく非自発的な低下で当期黒字なら回復年数は「低下幅÷底から3年の平均上昇速度」の0.5〜2倍で、丸紅の3事例ではそれが1〜3年に当たった。比率の回復には総資産側（ΔlnA）の経路もある。h を伴う回復（2003年の優先株、2016年の劣後ローン）は予測の対象外、還元 d による自発的低下は回復の対象外。",
+  "reasoning": "教材12.6（G06-0185）と13.3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.6",
+   "13.3"
+  ],
+  "original_location": "G06-0185（reports/general/06_MARUBENI.md L362-362）",
+  "evidence_ids": [
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04",
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "後継版の規則を2016年の劣後ローンを伴う回復にも当てはめる。",
+  "conditions": "影響は「限定」（影響なし0件・限定1件・結論に影響0件）。独立確認者は本文を変更しておらず、仮説の再検証も行っていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q083",
+  "answer": "(1) 3年。(2) 1.5〜6年。(3) h（資本性調達）を伴う回復なので、予測の対象外となる。",
+  "reasoning": "教材12.6（G06-0185）：回復年数は「低下幅÷底から3年の平均上昇速度」の0.5〜2倍。6÷2＝3年、3×0.5＝1.5年、3×2＝6年。h を伴う回復（2003年の優先株、2016年の劣後ローン）は予測の対象外。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.6",
+   "13.3"
+  ],
+  "original_location": "G06-0185（reports/general/06_MARUBENI.md L362-362）",
+  "evidence_ids": [
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "「1〜3年」を当てはめる。",
+  "conditions": "自発的低下（還元 d による低下）は回復の対象外。H-ALL-G-01 には原本の時点で検証記録がない。",
+  "check": {
+   "expr": "6/2",
+   "expected": "3",
+   "tolerance": 0
+  },
+  "assumed_values_note": "低下幅6pt・平均上昇速度年2ptは教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G06-Q084",
+  "answer": "統合仮説（registered）は、原本本文の時点ではまだ独立検証されていないため（限界の節でも未検証と明記）。W6Vは丸紅版と他社版を「矛盾せず、会社別の経路の分岐として両立する」と判定した。H-TRG-G-03系（H-VAL-G-03）では、双日版の「保有形態」を主変数から修飾変数へ格下げし、丸紅版の「局面の段階」を主変数に残した。",
+  "reasoning": "教材9.7（G06-0168, G06-0169, G06-0227）と15.1。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.7",
+   "15.1"
+  ],
+  "original_location": "G06-0168（reports/general/06_MARUBENI.md L322-322）；G06-0169（reports/general/06_MARUBENI.md L323-323）；G06-0227（reports/general/06_MARUBENI.md L453-453）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-VAL-G-01",
+   "H-VAL-G-02",
+   "H-VAL-G-03"
+  ],
+  "common_errors": "統合版を丸紅版より強く支持された現行仮説と考える。",
+  "conditions": "分解済み原本の付録（台帳の現時点）では H-VAL-G-01 と H-VAL-G-03 に検証記録が付くが、本文の記述より後の状態である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q085",
+  "answer": "誤",
+  "reasoning": "教材12.7（G06-0231）：K-MARUBENI-GR-01 の独立再検証は V-ALL-GF-008 inconclusive、V-ALL-GF-009 mixed など、K-MARUBENI-GR-02 は V-ALL-G-007 contradicts、V-ALL-GF-007 inconclusive など。原本は発見者の判定に基づく反例の扱いを独立判定とあわせて読むよう求めている。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.7"
+  ],
+  "original_location": "G06-0231（reports/general/06_MARUBENI.md L464-476）",
+  "evidence_ids": [
+   "K-TRG-G-07",
+   "K-TRG-G-09",
+   "K-XG-003",
+   "K-XG-004",
+   "K-XG-005",
+   "K-TOYOTA_TSUSHO-GR-01",
+   "K-KEPCO-GR-001",
+   "K-MARUBENI-GR-01",
+   "K-MARUBENI-GR-02",
+   "K-SUMITOMO_CORP-GR-001",
+   "K-SOJITZ-GR-01",
+   "K-SOJITZ-GR-02",
+   "V-ALL-G-003",
+   "V-ALL-GF-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "V-ALL-G-002",
+   "V-ALL-GF-003",
+   "V-ALL-G-005",
+   "V-ALL-GF-009",
+   "V-ALL-G-015",
+   "V-ALL-GF-008",
+   "V-ALL-G-007",
+   "V-ALL-G-014",
+   "V-ALL-GF-007",
+   "V-ALL-G-009",
+   "V-ALL-G-006",
+   "V-ALL-GF-004",
+   "V-ALL-G-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "反例は発見された時点で確定すると考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q086",
+  "answer": "誤",
+  "reasoning": "教材12.6（G06-0184）：本文を書いていない独立確認者が、旧版と後継版の差分に照らして本文の依存箇所を確認した記録であり、本文そのものは変更しておらず、仮説の再検証も行っていない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.6"
+  ],
+  "original_location": "G06-0184（reports/general/06_MARUBENI.md L358-358）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q087",
+  "answer": "① o（一過性：減損・評価益・売却益） ② OCI（包括損益） ③ h（資本性調達） ④ d（還元）",
+  "reasoning": "教材13.3（G06-0191）の関係式と13.2の変数表（G06-0190）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.2",
+   "13.3"
+  ],
+  "original_location": "G06-0191（reports/general/06_MARUBENI.md L378-378）；G06-0190（reports/general/06_MARUBENI.md L373-377）",
+  "evidence_ids": [
+   "V-MARUBENI-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "d（還元）を足してしまう。",
+  "conditions": "「≈」は近似で、原本は保存則を仮定していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q088",
+  "answer": "(1) −800億円。(2) 当期利益は700億円の黒字だが、包括損益 OCI（−900）と還元 d（600）の流出がそれを上回るため。丸紅FY2015で、利益が黒字でも包括損益がマイナスで持分が減ったのと同じ構図である。",
+  "reasoning": "教材13.3（G06-0191）に代入：(2,500−1,800)＋(−900)＋0−600＝−800。教材5.2・2.2（G06-0027）のFY2015の事例と構図が対応する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.3",
+   "2.2"
+  ],
+  "original_location": "G06-0191（reports/general/06_MARUBENI.md L378-378）；G06-0027（reports/general/06_MARUBENI.md L54-54）",
+  "evidence_ids": [
+   "V-MARUBENI-GR-007",
+   "C-MARUBENI-G2-004",
+   "M-MARUBENI-G2-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "OCI を当期利益に含めて二重に数える、または d の符号を誤る。",
+  "conditions": "関係1は近似で、評価損益・資本性調達・M&Aにより容量は不連続に変わる。",
+  "check": {
+   "expr": "(2500-1800)+(-900)-600",
+   "expected": "-800",
+   "tolerance": 0
+  },
+  "assumed_values_note": "u・o・OCI・h・d の値はすべて教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G06-Q089",
+  "answer": "ΔlnER＝0−(−0.05)＝0.05（比率は約5%上昇）。持分（分子）が増えなくても、総資産（分母）の縮小によって比率は回復しうる。比率の回復には総資産側（ΔlnA）の経路もある。",
+  "reasoning": "教材13.3・12.6（G06-0185）：比率の回復には分子の増加だけでなく分母の縮小という経路もある。0−(−0.05)＝0.05。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.2",
+   "12.6",
+   "13.3"
+  ],
+  "original_location": "G06-0185（reports/general/06_MARUBENI.md L362-362）",
+  "evidence_ids": [
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "ΔlnA の符号を取り違えて比率が下がると答える。",
+  "conditions": "",
+  "check": {
+   "expr": "0-(-0.05)",
+   "expected": "0.05",
+   "tolerance": 0
+  },
+  "assumed_values_note": "ΔlnE＝0、ΔlnA＝−0.05 は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G06-Q090",
+  "answer": "ウ",
+  "reasoning": "教材13.2（G06-0187, G06-0195）：熱回路の語彙は変数の役割をそろえるためだけに使い、保存則・線形性は仮定しない。価格決定・投資・人事は意思決定で、受動的な伝導ではない。教材13.2の変数表（G06-0188）：市況 m は原本では量として測っていない。ア・イ・エはこれらに反する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.2",
+   "13.6"
+  ],
+  "original_location": "G06-0187（reports/general/06_MARUBENI.md L370-370）；G06-0195（reports/general/06_MARUBENI.md L387-387）；G06-0188（reports/general/06_MARUBENI.md L371-371）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「等価」という名前から物理的な等価性を仮定していると考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q091",
+  "answer": "P：本体人員（在籍ベース）約4,200人。N：連結人員 約52,700人。s：出向（P の内数）約1,350人で s/P ≈ 32%（FY2025 31.9%）。本体で就業する人員は P − s に現地社員・受入出向者を加えた約3,280人。s は投資先への人材と知見の供給路に当たる。",
+  "reasoning": "教材13.2の変数表と13.3の関係4（G06-0192）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.2",
+   "13.3"
+  ],
+  "original_location": "G06-0192（reports/general/06_MARUBENI.md L379-379）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-009",
+   "C-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "s を P の外数として P＋s を在籍とする。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q092",
+  "answer": "取得→減損：数年〜10年（市況と交絡する）。ショック→回復：1〜3年（旧版H-XG-04に依拠し、後継版では一般則でない）。入社→出向経験：10年以内（入社10年以内の出向者は2026年4月時点で前年比+24%）。",
+  "reasoning": "教材13.4の表（G06-0194, G06-0185, G06-0117）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.4"
+  ],
+  "original_location": "G06-0194（reports/general/06_MARUBENI.md L381-384）；G06-0185（reports/general/06_MARUBENI.md L362-362）；G06-0117（reports/general/06_MARUBENI.md L239-239）",
+  "evidence_ids": [
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "K-KEPCO-GR-001",
+   "C-MARUBENI-G-023"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ショック→回復の1〜3年を確立した遅れとして扱う。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q093",
+  "answer": "(1) 熱回路の容量は受動的に充放電するが、丸紅の持分は経営判断で増減する。2016年の劣後ローンは資本不足時に外から「容量を足す」行為で、物理的な類推に対応物がない。(2) 評価益・売却益（FY2025の金融・リース・不動産）は資産の入替えで利益と資本を同時に生み、保存則が成り立たない典型例である。(3) 出向による人材の流れは本体人員の数を変えずに子会社層の能力を変えるため、人数という変数だけでは知見の移転量を表せない。",
+  "reasoning": "教材13.6（G06-0199, G06-0200, G06-0201）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.6",
+   "16.2"
+  ],
+  "original_location": "G06-0199（reports/general/06_MARUBENI.md L398-398）；G06-0200（reports/general/06_MARUBENI.md L399-399）；G06-0201（reports/general/06_MARUBENI.md L400-400）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-004",
+   "C-MARUBENI-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "類推の破綻を、モデルが使えない理由と短絡する（原本は役割の整理に限定して使う）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q094",
+  "answer": "価格決定・投資・人事は意思決定であり受動的な伝導ではない。評価損益・資本性調達・M&Aによって容量が不連続に変わる。持分には劣後ローンなどの資本性金融商品を含む。FY2005以前は米国基準である。人員の定義は5時点で同じ構成であることを算術で確認したが、途中年と出向先の構成（海外現地法人と事業会社の別）は未確認である。",
+  "reasoning": "教材13.6（G06-0195, G06-0196, G06-0197）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.6"
+  ],
+  "original_location": "G06-0195（reports/general/06_MARUBENI.md L387-387）；G06-0196（reports/general/06_MARUBENI.md L388-388）；G06-0197（reports/general/06_MARUBENI.md L389-392）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-004",
+   "C-MARUBENI-GF-001",
+   "C-MARUBENI-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "5時点の定義の一致を、全期間の定義の一致と読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q095",
+  "answer": "(1) 資本性調達 h を独立の流れとして明示する必要がある。根拠はFY2015後の回復で持分増加の約66%が劣後ローンだったこと（および2003年の優先株）。(2) 人員弾性に局面依存（2005〜2010年の同率拡大）がある。根拠はFY2005→FY2010の弾性1.08とFY2010以降の0.12の違い。",
+  "reasoning": "教材15.2・13.5（G06-0198）、5.4（G06-0071）、7.4（G06-0142）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.5",
+   "15.2"
+  ],
+  "original_location": "G06-0198（reports/general/06_MARUBENI.md L393-395）；G06-0071（reports/general/06_MARUBENI.md L131-133）；G06-0142（reports/general/06_MARUBENI.md L283-283）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005",
+   "C-MARUBENI-GR-006",
+   "C-MARUBENI-GR-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q096",
+  "answer": "誤",
+  "reasoning": "教材16.1（G06-0202）：原本の将来像は予測ではなく、引き金となる条件と、そのときにモデルが示す反応である。株価は扱わない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G06-0202（reports/general/06_MARUBENI.md L403-403）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q097",
+  "answer": "初年は一過性主導の大幅減益。低迷が2年続けば2年目は実態主導の減益（H-MARUBENI-GR-02）。持分比率は1〜5pt程度低下し、利益が正なら1〜3年で戻る（H-MARUBENI-GR-03）。損失が2期以上続けば、資本性調達の再利用が現実的な経路となる。注意：2年目の予測は作成者外のデータで未検定であること、「1〜3年」は後継版の下では一般則でないこと。",
+  "reasoning": "教材16.1のA（G06-0203）と注意（G06-0163, G06-0185）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "13.3"
+  ],
+  "original_location": "G06-0203（reports/general/06_MARUBENI.md L404-408）；G06-0163（reports/general/06_MARUBENI.md L315-315）；G06-0185（reports/general/06_MARUBENI.md L362-362）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-007",
+   "C-MARUBENI-GR-004",
+   "V-VAL-G-009",
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-02",
+   "H-MARUBENI-GR-03"
+  ],
+  "common_errors": "条件付きの反応を、起きることが確実な予測として述べる。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q098",
+  "answer": "連結人員は段差で増えるが、本体人員は±3%以内にとどまる（H-MARUBENI-GR-01、H-MARUBENI-GR-04）。資産膨張により持分比率は一時的に低下する。根拠は関係4（ΔlnP ≈ 0.12·ΔlnN＋方針ドリフト）の係数が小さいこと。",
+  "reasoning": "教材16.1のC（G06-0205）と13.3の関係4・導出4（G06-0192）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "13.3"
+  ],
+  "original_location": "G06-0205（reports/general/06_MARUBENI.md L412-414）；G06-0192（reports/general/06_MARUBENI.md L379-379）",
+  "evidence_ids": [
+   "C-MARUBENI-G-008",
+   "C-MARUBENI-GR-009",
+   "C-MARUBENI-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-01",
+   "H-MARUBENI-GR-04"
+  ],
+  "common_errors": "大型取得で本体人員も比例して増えると考える。",
+  "conditions": "係数0.12はFY2010以降の局面の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q099",
+  "answer": "出向比率が28%を下回るので、将来像Eの引き金に当たり、H-MARUBENI-GR-01 が反証され、本体の役割の変化を示すことになる。本体人員については、4,460人を超えて増え続けることが同様の条件である。",
+  "reasoning": "教材16.1のE・9.4（G06-0207）：在籍ベースの出向比率が28%を下回る、または本体人員が4,460人を超えて増え続ける場合、H-MARUBENI-GR-01 が反証される。教材9.4（G06-0162）：同仮説は登録済みで V-VAL-G-028 inconclusive、判定期日2029-06。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "9.4"
+  ],
+  "original_location": "G06-0207（reports/general/06_MARUBENI.md L417-418）；G06-0162（reports/general/06_MARUBENI.md L314-314）",
+  "evidence_ids": [
+   "V-VAL-G-028"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-01"
+  ],
+  "common_errors": "就業ベースの分母で計算した比率を28%と比べる（条件は在籍ベース）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": "出向比率27%は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G06-Q100",
+  "answer": "GC2027の還元後FCFの3か年累計黒字と持分比率の非低下が維持されるかが判定点。売却益・評価益への依存度は定常収益と分けて監視する必要がある。FY2025単年度の整合は結論ではない（目標は3か年累計）。同仮説は登録済みで V-VAL-G-029 inconclusive、判定期日は2028-06。",
+  "reasoning": "教材16.1のB（G06-0204）、9.5（G06-0166）、6.6（G06-0057）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.5",
+   "16.1",
+   "6.6"
+  ],
+  "original_location": "G06-0204（reports/general/06_MARUBENI.md L409-411）；G06-0166（reports/general/06_MARUBENI.md L318-318）；G06-0057（reports/general/06_MARUBENI.md L106-106）",
+  "evidence_ids": [
+   "C-MARUBENI-G-012",
+   "V-VAL-G-029",
+   "C-MARUBENI-G-049",
+   "C-MARUBENI-G-050"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-GR-05"
+  ],
+  "common_errors": "FY2025の単年度実績で仮説が支持されたと読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q101",
+  "answer": "2026年1月19日に、2022年の最高裁判決を取り消す決定書を受領した。将来像Dでは、訴訟の経過が一過性損失となる可能性があるとされるが、規模（損失見込額）は注記を読んでいないため未確認である。",
+  "reasoning": "教材5.8（G06-0134）と16.1のD（G06-0206）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.8",
+   "16.1",
+   "14.3"
+  ],
+  "original_location": "G06-0134（reports/general/06_MARUBENI.md L269-269）；G06-0206（reports/general/06_MARUBENI.md L415-416）",
+  "evidence_ids": [
+   "C-MARUBENI-G2-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "損失見込額が開示・確認済みと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q102",
+  "answer": "(1) 利益の前年差を水準と区別する。(2) 資本の回復を利益・包括利益・資本性調達・資産圧縮に分解する。(3) 本体人員を年次の弾性と長期の方針局面に分ける。丸紅の事例は、いずれかを省くと同じデータから逆の結論が導かれうることを示す。例：本体人員をFY2014→FY2025で見ると約4%減、FY2005→FY2015で見ると+24.6%で、窓の選び方で「縮小」とも「拡大」とも言えてしまう。",
+  "reasoning": "教材16.3（G06-0214）と例（G06-0013, G06-0172）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "16.3"
+  ],
+  "original_location": "G06-0214（reports/general/06_MARUBENI.md L434-434）；G06-0013（reports/general/06_MARUBENI.md L27-27）；G06-0172（reports/general/06_MARUBENI.md L328-328）",
+  "evidence_ids": [
+   "C-MARUBENI-G-047",
+   "C-MARUBENI-G2-009",
+   "C-MARUBENI-GR-009",
+   "K-TRG-G-07",
+   "V-MARUBENI-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "三つの区別を丸紅固有の事情とし、比較の方法論としての意味を落とす。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q103",
+  "answer": "回復を経路（利益・包括利益・資本性調達・資産圧縮）に分解したうえで、劣後ローン（h）が無かった場合の持分比率を会計恒等式で計算する反実仮想を行い、h を除いても比率がショック前を上回るかを確かめる。上回れば、構成の大半が劣後ローンでも、回復に劣後ローンが必要だったとは言えない。あわせて為替・市況の追い風（OCI・資源高）との交絡も確かめる。",
+  "reasoning": "教材16.2の手順3（G06-0214）、6.2・10.2の反実仮想（G06-0033）、7.7の交絡（G06-0148）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "6.2",
+   "10.2"
+  ],
+  "original_location": "G06-0214（reports/general/06_MARUBENI.md L434-434）；G06-0033（reports/general/06_MARUBENI.md L63-63）；G06-0148（reports/general/06_MARUBENI.md L294-294）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "構成の割合だけから必要性を判断する。",
+  "conditions": "後継版 H-ALL-G-01 の規則では、h を伴う回復は予測の対象外である（教材12.6）。",
+  "check": null,
+  "assumed_values_note": "劣後ローン60%・包括利益40%は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G06-Q104",
+  "answer": "エ",
+  "reasoning": "教材10.3（G06-0229）：ア（AUD-GEN-MARUBENI-01）、イ（-02）、ウ（-03）は記述されている。-04はFY2015の表記を623億円に統一したもので、エの「出向比率の定義を監査の外数の読みに改めた」は逆で、原本は外数の読みを採らなかった。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "10.3",
+   "14.4"
+  ],
+  "original_location": "G06-0229（reports/general/06_MARUBENI.md L457-461）",
+  "evidence_ids": [
+   "C-MARUBENI-GF-001",
+   "C-MARUBENI-GF-003",
+   "C-MARUBENI-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "監査の指摘をすべて受け入れて数値を改めたと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q105",
+  "answer": "①損失の初年 ②FY2010以降 ③利益蓄積",
+  "reasoning": "教材11.3・1.2（G06-0211）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.2",
+   "11.3"
+  ],
+  "original_location": "G06-0211（reports/general/06_MARUBENI.md L427-430）",
+  "evidence_ids": [
+   "V-MARUBENI-GR-005",
+   "V-MARUBENI-GR-002",
+   "V-MARUBENI-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "②を「年次の変化」とだけ答え、期間の限定を落とす。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q106",
+  "answer": "FCPAの罰金額、ロッキード事件の事実関係、伊藤忠丸紅鉄鋼の利益寄与、会社定義の一過性系列、訴訟の損失見込額。",
+  "reasoning": "教材14.3（G06-0213）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.3"
+  ],
+  "original_location": "G06-0213（reports/general/06_MARUBENI.md L433-433）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q107",
+  "answer": "ウ",
+  "reasoning": "教材8.2（G06-0153）：社長経路の「課題に応じ移る」は反証不能のため除去された。教材9.1：H-MARUBENI-G-03 は候補・旧版で、後継は H-TRG-G-11（社長は就任前に全社横断機能を経る）。判定は V-TRG-G-007 inconclusive。アは contradicts とする点、イは支持されて現行とする点、エは社長が1名とする点（標本は4名、教材6.3）が誤り。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.1",
+   "8.2",
+   "9.1"
+  ],
+  "original_location": "G06-0153（reports/general/06_MARUBENI.md L305-305）；G06-0159（reports/general/06_MARUBENI.md L311-311）",
+  "evidence_ids": [
+   "V-TRG-G-007",
+   "V-XG-022",
+   "C-MARUBENI-G-029"
+  ],
+  "hypothesis_ids": [
+   "H-MARUBENI-G-03",
+   "H-TRG-G-11"
+  ],
+  "common_errors": "除去された理由を反例による反証と考える（反証できない形だったことが理由）。",
+  "conditions": "H-TRG-G-11 は V-XG-022 で supports だが、前向きの判定は次の社長交代である（教材9.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q108",
+  "answer": "H-TRG-G-05：V-XG-013 mixed（丸紅FY2014〜FY2015・FY2019は市況下落期と一致）。H-XG-02：V-MARUBENI-GR-006 mixed。M&A年の本体安定は整合したが、FY2005→FY2010の同率拡大は成長経路で説明できず判定保留とされた。",
+  "reasoning": "教材9.6（G06-0157）と9.4・11.1（G06-0160）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.4",
+   "9.6",
+   "11.1"
+  ],
+  "original_location": "G06-0157（reports/general/06_MARUBENI.md L309-309）；G06-0160（reports/general/06_MARUBENI.md L312-312）",
+  "evidence_ids": [
+   "V-XG-013",
+   "C-TRG-G-021",
+   "V-MARUBENI-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-05",
+   "H-XG-02"
+  ],
+  "common_errors": "mixed を支持と読み替える。",
+  "conditions": "H-TRG-G-05 は構造モデルの関係2（o は m の下落局面で負に大きくなり、遅れを持つ）の根拠に使われている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G06-Q109",
+  "answer": "資本の時定数を利益の符号と外部資本で説明する横断仮説（H-XG-04）は丸紅で支持された（V-MARUBENI-GR-007：supports）。W5で改訂した仮説のうち3件は作成者外のデータで支持され（V-VAL-G-003、V-VAL-G-006、V-VAL-G-009）、2件は判定期日が未到来である（V-VAL-G-028、V-VAL-G-029）。",
+  "reasoning": "教材1.2・11.3（G06-0212）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.2",
+   "11.3"
+  ],
+  "original_location": "G06-0212（reports/general/06_MARUBENI.md L432-432）",
+  "evidence_ids": [
+   "V-MARUBENI-GR-007",
+   "V-VAL-G-003",
+   "V-VAL-G-006",
+   "V-VAL-G-009",
+   "V-VAL-G-028",
+   "V-VAL-G-029"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04"
+  ],
+  "common_errors": "判定期日未到来の2件を不支持と読む。",
+  "conditions": "H-XG-04 は本文執筆後に後継版へ改訂された旧版であり、「1〜3年で戻る」は後継版の下では一般則でない（教材12.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

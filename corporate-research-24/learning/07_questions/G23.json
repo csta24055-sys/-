@@ -1,0 +1,1512 @@
+[
+ {
+  "id": "G23-Q001",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "関電工の連結範囲は、提出会社と連結子会社何社か。また、持分法投資損益は有価証券報告書上どう記載されているか。",
+  "choices": [],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "unit_ids": [
+   "G23-0003"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "G23-Q002",
+  "type": "資料・グラフ読み取り",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "教材4.2の表を読み、(1) 2025年3月末の東電PGの保有比率、(2) 2026年2月の売出し後の東電PGの保有株数と保有比率、(3) 2026年9月30日の保有の状況を答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "unit_ids": [
+   "G23-0004",
+   "G23-0005"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "G23-Q003",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本が「比較可能性を損なう制度・会計の変更」として挙げる3つに含まれないものを、次から一つ選べ。",
+  "choices": [
+   "ア 2016年4月の東京電力の持株会社化",
+   "イ FY2021の収益認識会計基準の適用",
+   "ウ FY2008の連結範囲の変更",
+   "エ 2014年10月の地域本部制の導入"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "4.3"
+  ],
+  "unit_ids": [
+   "G23-0008",
+   "G23-0013"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "G23-Q004",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "空欄を埋めよ。「FY2021の収益認識会計基準の適用で、（①）取引が純額化され、売上高が（②）百万円減少した。純額化を総額に戻して近似すると、東電向け比率はFY2024で（③）%、FY2025で（④）%になる。」",
+  "choices": [],
+  "textbook_sections": [
+   "2.3",
+   "3.1"
+  ],
+  "unit_ids": [
+   "G23-0008",
+   "G23-0040"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q005",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材5.1の値を使う。東電向け比率はFY2015で37.0%、FY2025で報告値24.4%、総額近似で29.2%である。(1) 報告値でみたFY2015→FY2025の低下幅（pt）、(2) そのうち会計要因（純額化）による部分（pt）、(3) 会計要因を除いた低下幅（pt）を求めよ。",
+  "choices": [],
+  "textbook_sections": [
+   "5.1",
+   "2.3",
+   "6.1"
+  ],
+  "unit_ids": [
+   "G23-0040",
+   "G23-0035",
+   "G23-0039"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q006",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "教材5.1の表を読む。(1) FY2004の営業利益率（%）を売上高430,906百万円・営業利益10,109百万円から小数第2位まで求めよ。(2) FY2004とFY2024の東電向け比率と営業利益率をそれぞれ答えよ。(3) FY2024の東電向け比率を総額近似に直すと何%か。",
+  "choices": [],
+  "textbook_sections": [
+   "5.1",
+   "2.3"
+  ],
+  "unit_ids": [
+   "G23-0031",
+   "G23-0038",
+   "G23-0040"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q007",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "次の文の正誤を答えよ。「FY2015からFY2025にかけて東電向け比率が下がり営業利益率が上がったことから、原本は、東電向け比率の低下が利益率上昇の原因であると結論している。」",
+  "choices": [],
+  "textbook_sections": [
+   "7.1",
+   "11.1",
+   "17.3"
+  ],
+  "unit_ids": [
+   "G23-0073",
+   "G23-0151",
+   "G23-0086"
+  ],
+  "hypothesis_ids": [
+   "H-KANDENKO-G-01",
+   "H-EIC-G-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "G23-Q008",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "空欄を埋めよ。「長期の業績は3局面に分けられる。FY2004–14は東電の危機に連動した停滞で、営業利益率は（①）%程度にとどまった。収益性の段差は（②）とFY2023–25の2回で、FY2025の営業利益率は（③）%であった。」",
+  "choices": [],
+  "textbook_sections": [
+   "1.2",
+   "5.4"
+  ],
+  "unit_ids": [
+   "G23-0151",
+   "G23-0022",
+   "G23-0149"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "G23-Q009",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "教材5.5の値（FY2025：売上高742,022百万円、営業利益83,140百万円）から、営業利益率（%）を小数第2位まで求めよ。",
+  "choices": [],
+  "textbook_sections": [
+   "5.5",
+   "5.1"
+  ],
+  "unit_ids": [
+   "G23-0025",
+   "G23-0039"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q010",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例K-EIC-G-001（FY2015）とK-EIC-G-002（2026年4–9月）は、仮説H-EIC-G-001にとってなぜ反例になるのか。再検証の結果とあわせて説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "11.1",
+   "12.1",
+   "9.7"
+  ],
+  "unit_ids": [
+   "G23-0095",
+   "G23-0096",
+   "G23-0073",
+   "G23-0086"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-001",
+   "H-KANDENKO-G-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q011",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例K-EIC-G-010（エクシオでは比率と利益率が同方向）の再検証V-KANDENKO-GR-007で、関電工のFY2004–14とFY2015–25を比べると何が分かったか。比率と利益率の関係について比較して述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "11.1",
+   "12.1",
+   "15.1"
+  ],
+  "unit_ids": [
+   "G23-0101",
+   "G23-0151"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q012",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本でいう「分子主導」と「分母主導」の比率変化とは何か。東電向け比率を例に説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "3.3",
+   "6.1",
+   "2.2"
+  ],
+  "unit_ids": [
+   "G23-0074",
+   "G23-0090",
+   "G23-0019"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-009"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q013",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材用の仮定値（実データではない）を使う。構造モデルでは比率 r＝N/(N＋P)（N：東電グループ向け工事、P：民間・官公庁向け工事、いずれも売上・百万円）である。1年目 N＝150,000、P＝350,000、2年目 N＝165,000、P＝435,000 とする。(1) 1年目と2年目の r（%）を求めよ。(2) この r の変化は分子主導か分母主導か。(3) この結果から、r が下がったので東電向けの需要が弱まったと言えるか。",
+  "choices": [],
+  "textbook_sections": [
+   "13.3",
+   "13.4",
+   "9.5",
+   "6.1",
+   "13.2"
+  ],
+  "unit_ids": [
+   "G23-0124",
+   "G23-0090",
+   "G23-0074",
+   "G23-0122",
+   "G23-0123"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-009"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q014",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本のシナリオ2（東電PGの配電設備の更新投資が拡大する）が起き、東電向け比率が上がったとする。(1) H-EIC-G-009 の下で、この比率上昇から利益率について何が言えるか。(2) このシナリオでH-EIC-G-009を反証する観測は何か。",
+  "choices": [],
+  "textbook_sections": [
+   "16.1",
+   "9.5"
+  ],
+  "unit_ids": [
+   "G23-0145",
+   "G23-0143"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-009"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q015",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "2014年4月の営業停止処分について、(1) 停止の範囲、(2) 関電工の停止期間を答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "5.3",
+   "3.2"
+  ],
+  "unit_ids": [
+   "G23-0015"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "G23-Q016",
+  "type": "記述",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "2013〜2014年の独占禁止法違反・営業停止について、自社有報で確認できたことと、未確認のまま残っていることをそれぞれ挙げよ。",
+  "choices": [],
+  "textbook_sections": [
+   "5.3",
+   "14.1",
+   "14.2",
+   "1.2"
+  ],
+  "unit_ids": [
+   "G23-0015",
+   "G23-0017",
+   "G23-0166",
+   "G23-0155"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q017",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "東電向け連結売上はFY2010 205,083百万円、FY2013 165,452百万円、FY2014 155,986百万円である。FY2010→FY2014の減少額のうち、営業停止より前のFY2010→FY2013に生じた部分の割合（%）を小数第2位まで求めよ。",
+  "choices": [],
+  "textbook_sections": [
+   "6.2"
+  ],
+  "unit_ids": [
+   "G23-0020",
+   "G23-0012"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q018",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "W7修正で、FY2010→FY2014の東電向け比率の低下（分子主導、顧客危機の伝達）という読みを、2014年の営業停止という競合説明に照らして点検した。点検の結果、どの部分の読みが維持され、どの部分が分離できないとされたか。理由とともに述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "6.2",
+   "12.6"
+  ],
+  "unit_ids": [
+   "G23-0020",
+   "G23-0108",
+   "G23-0019"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-009"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q019",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材5.3の受注工事高の表で、官公庁の受注はFY2013 19,593百万円、FY2014 12,812百万円である。(1) 減少率（%）を小数第2位まで求めよ。(2) この値が、FY2014の減少を営業停止の寄与だけで説明できない理由になるのはなぜか。",
+  "choices": [],
+  "textbook_sections": [
+   "5.3",
+   "6.2"
+  ],
+  "unit_ids": [
+   "G23-0016",
+   "G23-0020"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q020",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "独占禁止法違反が東京電力発注工事で起きたことについて、原本はどのような考察をしているか。また、その考察で判断できないとされていることを挙げよ。",
+  "choices": [],
+  "textbook_sections": [
+   "6.3",
+   "7.2"
+  ],
+  "unit_ids": [
+   "G23-0021",
+   "G23-0069",
+   "G23-0074"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q021",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は、東電との関係を売上比率だけで見ると誤るとする。東電との結合を構成する層を、教材の数値とともに挙げよ。",
+  "choices": [],
+  "textbook_sections": [
+   "7.2",
+   "4.4",
+   "4.6",
+   "17.1"
+  ],
+  "unit_ids": [
+   "G23-0074",
+   "G23-0052",
+   "G23-0046",
+   "G23-0152"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q022",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "教材4.4の表（FY2024の単体受注647,307百万円）を読む。(1) 発注者別で東電グループ向けの受注が占める割合（%）を小数第2位まで求めよ。(2) 工種別の配電線の受注は何百万円で、配電線工事のうち東電グループ向けは何%か。",
+  "choices": [],
+  "textbook_sections": [
+   "4.4",
+   "7.2"
+  ],
+  "unit_ids": [
+   "G23-0052",
+   "G23-0074"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q023",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "関電工の価値連鎖は、原本の考察でどのような2つの経路が並列しているとされるか。また、施工を担う協力会社について未確認とされている点を答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "4.4",
+   "2.1",
+   "1.2"
+  ],
+  "unit_ids": [
+   "G23-0053",
+   "G23-0054",
+   "G23-0055",
+   "G23-0056",
+   "G23-0150"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q024",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "原本は、社会インフラ統轄本部が「事実上、顧客別の組織でもある」と考察する。その理由を説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "4.5",
+   "4.4"
+  ],
+  "unit_ids": [
+   "G23-0051",
+   "G23-0052"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q025",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材5.5・6.6の値を使う。FY2025の財務CFには自己株式取得30,001百万円と配当20,644百万円が含まれ、有形固定資産の取得は15,781百万円である。(1) 還元の合計（百万円）、(2) 東電PG分（自己株式取得）を除いた還元が設備投資の何倍か（小数第2位まで）を求めよ。",
+  "choices": [],
+  "textbook_sections": [
+   "5.5",
+   "6.6"
+  ],
+  "unit_ids": [
+   "G23-0026",
+   "G23-0042"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q026",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "FY2025に約300億円の大型の自己株式取得があったにもかかわらず、原本が資本配分を「長期には投資と内部留保型」（H-EIC-G-002）と位置づけ続けるのはなぜか。",
+  "choices": [],
+  "textbook_sections": [
+   "9.2",
+   "6.6",
+   "11.2",
+   "4.2"
+  ],
+  "unit_ids": [
+   "G23-0082",
+   "G23-0023",
+   "G23-0042",
+   "G23-0098",
+   "G23-0103",
+   "G23-0153",
+   "G23-0075"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q027",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "次の文の正誤を答えよ。「H-EIC-G-002（資本配分）は検証V-KANDENKO-GR-008でsupportsとされたので、予測期間全体について支持が確定している。」",
+  "choices": [],
+  "textbook_sections": [
+   "11.2",
+   "10.3",
+   "17.2"
+  ],
+  "unit_ids": [
+   "G23-0103",
+   "G23-0087"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q028",
+  "type": "選択",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "W1の候補仮説H-KANDENKO-G-02の中心命題「利益は還元へ偏る」は、後続の検証でどう扱われたか。次から一つ選べ。",
+  "choices": [
+   "ア FY2025の自己株式取得で裏づけられ、そのまま登録済み仮説になった",
+   "イ 判定できない（inconclusive）として保留された",
+   "ウ FY2015–24は設備投資が配当を上回ったため不成立とされた",
+   "エ エクシオへの転用で成立が確認された"
+  ],
+  "textbook_sections": [
+   "7.6",
+   "11.2",
+   "12.4"
+  ],
+  "unit_ids": [
+   "G23-0081",
+   "G23-0112",
+   "G23-0087"
+  ],
+  "hypothesis_ids": [
+   "H-KANDENKO-G-02",
+   "H-EIC-G-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q029",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材5.7の表を読み、FY2004–FY2014とFY2015–FY2024のそれぞれで、有形固定資産の取得が配当の何倍か（小数第2位まで）を求めよ。そのうえで、この表がW1の「利益は還元へ偏る」という読みとどう関係するか述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "5.7",
+   "7.6",
+   "11.2"
+  ],
+  "unit_ids": [
+   "G23-0041",
+   "G23-0081"
+  ],
+  "hypothesis_ids": [
+   "H-KANDENKO-G-02",
+   "H-EIC-G-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q030",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "中期経営計画の当初の2026年度目標は、売上7,160億円・営業利益670億円であった。FY2025実績（売上742,022百万円、営業利益83,140百万円）は営業利益目標を何%上回ったか（小数第2位まで）。",
+  "choices": [],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "unit_ids": [
+   "G23-0027",
+   "G23-0025"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q031",
+  "type": "理由説明",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "2026年4–9月（第113期中間）の受注・業績の値について、原本が通期を推定しないのはなぜか。また、同期間に自己株式の取得はあったか。",
+  "choices": [],
+  "textbook_sections": [
+   "5.6",
+   "17.3"
+  ],
+  "unit_ids": [
+   "G23-0029",
+   "G23-0028"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q032",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は人員が需要に対して「粘着的」だとする。需要停滞期と拡大期で人員と需要の関係はどうなり、需要の変化はどこで吸収されるか。因果の流れとして説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "6.5",
+   "7.4",
+   "9.3",
+   "13.4"
+  ],
+  "unit_ids": [
+   "G23-0063",
+   "G23-0076",
+   "G23-0154",
+   "G23-0125",
+   "G23-0088"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q033",
+  "type": "比較",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "教材5.9の値で、FY2004→FY2014とFY2014→FY2024の「提出会社人員の伸び」と「連結売上の伸び」を比べよ。また、売上が減った年にも人員を減らしていない例を一つ挙げよ。",
+  "choices": [],
+  "textbook_sections": [
+   "5.9",
+   "6.5"
+  ],
+  "unit_ids": [
+   "G23-0062",
+   "G23-0061"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q034",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材5.9の提出会社の平均年間給与は、FY2010 7,431千円、FY2014 5,728千円、FY2025 10,123千円である。(1) FY2010→FY2014の変化率（%）を小数第2位まで求めよ。(2) FY2014→FY2025の変化率は約何%か。(3) この2つは構造モデルの何を示すとされるか。",
+  "choices": [],
+  "textbook_sections": [
+   "5.9",
+   "6.5",
+   "13.4"
+  ],
+  "unit_ids": [
+   "G23-0061",
+   "G23-0063"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q035",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例K-EIC-G-005（FY2004–14の人員余剰）の再検証V-KANDENKO-GR-005の判定がmixedになったのはなぜか。補った欠測値と、期間を分けた結果をもとに説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "11.3",
+   "12.1",
+   "10.2"
+  ],
+  "unit_ids": [
+   "G23-0099",
+   "G23-0007"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q036",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "W1の候補仮説H-KANDENKO-G-03の後半「外注で容量制約を吸収する」が棄却された根拠を述べよ。改訂版では需要の変化は何で吸収されるとされるか。",
+  "choices": [],
+  "textbook_sections": [
+   "9.3",
+   "11.3",
+   "12.4"
+  ],
+  "unit_ids": [
+   "G23-0112",
+   "G23-0099",
+   "G23-0076"
+  ],
+  "hypothesis_ids": [
+   "H-KANDENKO-G-03",
+   "H-EIC-G-003"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q037",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "H-XG-02（本体人員の弾性は成長経路で決まる）の検証V-KANDENKO-GR-011の判定と、その根拠となった数値を答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "11.3",
+   "9.6",
+   "5.2"
+  ],
+  "unit_ids": [
+   "G23-0106",
+   "G23-0013"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q038",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "他業種から関電工への転用のうち、総合商社の「本体人員の非弾性」（H-TRG-G-10）と不動産・設計クラスタの「資本は親・労働は子」（H-RED-G-010）の結果を比べ、それぞれの後継版との関係を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "11.6",
+   "15.3",
+   "12.7",
+   "10.5"
+  ],
+  "unit_ids": [
+   "G23-0110",
+   "G23-0117",
+   "G23-0118",
+   "G23-0109"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q039",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "東電出身の会長と社内昇進の社長という経営人材の分業は、いつ以降の局面のものか。それ以前の社長はどうだったか。",
+  "choices": [],
+  "textbook_sections": [
+   "7.5",
+   "6.7",
+   "4.6"
+  ],
+  "unit_ids": [
+   "G23-0077",
+   "G23-0014",
+   "G23-0049",
+   "G23-0046"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-004"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "G23-Q040",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例K-EIC-G-006（エクシオでは親会社の持分なしで顧客出身の社長がいる）の再検証V-KANDENKO-GR-006はmixedとされた。関電工のデータで何が確かめられ、何が識別できないのか。H-EIC-G-010の判定とあわせて説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "11.4",
+   "12.1",
+   "14.3",
+   "9.4"
+  ],
+  "unit_ids": [
+   "G23-0100",
+   "G23-0107",
+   "G23-0091"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-004",
+   "H-EIC-G-010"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q041",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "次の文の正誤を答えよ。「H-EIC-G-004（東電出身会長＋社内社長は2012年以降の局面）は、2026年9月末までに役員の異動がなかったことから、V-KANDENKO-GR-009でsupportsと判定された。」",
+  "choices": [],
+  "textbook_sections": [
+   "9.4",
+   "11.4",
+   "17.2"
+  ],
+  "unit_ids": [
+   "G23-0104",
+   "G23-0089"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-004"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q042",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本のシナリオ1（東電PGがさらに持分を売却し、34%から20%未満になる）が起きたとする。(1) H-EIC-G-002の下で、自己株式取得についてどんな方向が示されるか。(2) H-EIC-G-004・H-EIC-G-010の下で、東電出身の取締役について何が示され、何が観測されれば反証となるか。(3) 観察すべき変数を挙げよ。",
+  "choices": [],
+  "textbook_sections": [
+   "16.1",
+   "9.2",
+   "9.4",
+   "16.2"
+  ],
+  "unit_ids": [
+   "G23-0144",
+   "G23-0143"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-002",
+   "H-EIC-G-004",
+   "H-EIC-G-010"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q043",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-XG-01（コスト急騰の負担の層構造）の検証V-KANDENKO-GR-010では、2年遅れ相関がr=−0.65で予測と逆符号だった。それでも判定がcontradictsではなくinconclusiveなのはなぜか。検証に使ったデータの性格とあわせて説明せよ。",
+  "choices": [],
+  "textbook_sections": [
+   "11.5",
+   "10.4",
+   "10.3"
+  ],
+  "unit_ids": [
+   "G23-0105",
+   "G23-0168"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q044",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-XG-01は後継版H-ALL-G-05に引き継がれ旧版となった。原本のシナリオ3（専門工事層としての価格改定の余地）は、後継版の下でどう読み替えるべきか。FY2006の当社の採算低下の扱いも含めて述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "12.7",
+   "16.1",
+   "9.6"
+  ],
+  "unit_ids": [
+   "G23-0119",
+   "G23-0146",
+   "G23-0092"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q045",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "建築工事費デフレーターがFY2020→FY2023に+14.1%上がった局面で、総合建設5社と関電工の採算はどう異なったか。この観測と仮説H-XG-01の関係を、仮説の現状を踏まえて述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "15.2",
+   "5.10",
+   "8.3",
+   "11.5"
+  ],
+  "unit_ids": [
+   "G23-0070",
+   "G23-0092",
+   "G23-0072",
+   "G23-0105",
+   "G23-0119"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q046",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材用の仮定値（実データではない）を使う。ある2年間に建築工事費デフレーターが1年目+6%、2年目+5.5%上がったとする。(1) この状況は原本のシナリオ3の契機に当たるか。(2) この状況で、関電工の営業利益率が最初の年に1pt超下がった場合、後継版H-ALL-G-05の下でそれは直ちに仮説の反証になるか。理由とともに答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "16.1",
+   "12.7"
+  ],
+  "unit_ids": [
+   "G23-0146",
+   "G23-0119"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q047",
+  "type": "選択",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "構造モデルで、比率 r＝N/(N＋P) はどう位置づけられているか。次から一つ選べ。",
+  "choices": [
+   "ア 利益率を下げる抵抗",
+   "イ 経路の分配比",
+   "ウ 需要をためる容量",
+   "エ 価格改定の時間遅れ"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "13.6",
+   "9.5"
+  ],
+  "unit_ids": [
+   "G23-0124",
+   "G23-0086"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-009",
+   "H-KANDENKO-G-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q048",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "構造モデルの変数について空欄を埋めよ。「C は（①）で、育成に約10年を要する貯蔵量である。u は（②）（操業度）で、u＝S/C と表す。s は完成工事原価に対する（③）である。O は（④）、E は東電からの（⑤）の供給を表す。w は（⑥）で賞与・基準外賃金を含み、m は（⑦）、K は（⑧）である。」",
+  "choices": [],
+  "textbook_sections": [
+   "13.3",
+   "13.4"
+  ],
+  "unit_ids": [
+   "G23-0125",
+   "G23-0126",
+   "G23-0128",
+   "G23-0132",
+   "G23-0133",
+   "G23-0127",
+   "G23-0129",
+   "G23-0131"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q049",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材用の仮定値（実データではない）を使う。ある設備工事会社で、1年目の売上 S＝600,000百万円、提出会社人員 C＝7,500人、2年目は S＝540,000百万円、C＝7,650人とする。(1) 各年の操業度 u＝S/C（百万円/人）と、u の変化率（%、小数第2位まで）を求めよ。(2) 原本の構造モデルは、この後の平均給与 w について何を示すか。",
+  "choices": [],
+  "textbook_sections": [
+   "13.4",
+   "16.2",
+   "6.5"
+  ],
+  "unit_ids": [
+   "G23-0135",
+   "G23-0126",
+   "G23-0063"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-003"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q050",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材用の仮定値（実データではない）を使う。民間建設需要が減少して売上が8%減った年に、提出会社人員が7,800人から7,500人になったとする。(1) 人員の変化率（%、小数第2位まで）を求めよ。(2) この観測は、原本のシナリオ4（H-EIC-G-003）の読みにとってどういう意味を持つか。",
+  "choices": [],
+  "textbook_sections": [
+   "16.1",
+   "9.3",
+   "16.2"
+  ],
+  "unit_ids": [
+   "G23-0147"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-003"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q051",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "構造モデルの主な遅れについて空欄を埋めよ。「育成：基礎研修（①）か月＋現場代理人まで約（②）年。給与の追随：（③）年。価格の改定：約2年（当社では（④））。受注から完成まで：（⑤）。」",
+  "choices": [],
+  "textbook_sections": [
+   "13.5",
+   "4.7",
+   "13.3"
+  ],
+  "unit_ids": [
+   "G23-0136",
+   "G23-0058",
+   "G23-0130"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q052",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "構造モデルの関係（13.4）で、利益 m×S はどのように配分されるか。また、持分 O と経営人材 E はそれぞれ何とつながると描かれているか。",
+  "choices": [],
+  "textbook_sections": [
+   "13.4"
+  ],
+  "unit_ids": [
+   "G23-0135",
+   "G23-0134"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-002",
+   "H-EIC-G-010"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q053",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本の構造モデル（熱回路の類推）が破綻する点・適用の限界を3つ以上挙げよ。",
+  "choices": [],
+  "textbook_sections": [
+   "13.7",
+   "13.2"
+  ],
+  "unit_ids": [
+   "G23-0137",
+   "G23-0138",
+   "G23-0139",
+   "G23-0140",
+   "G23-0141",
+   "G23-0121"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q054",
+  "type": "選択",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "次の仮説のうち、原本で「棄却（rejected）」とされているものを一つ選べ。",
+  "choices": [
+   "ア H-EIC-G-001（v2）",
+   "イ H-EIC-G-002（v2）",
+   "ウ H-EIC-G-009（v1）",
+   "エ H-XG-02（v1）"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "17.2"
+  ],
+  "unit_ids": [
+   "G23-0086",
+   "G23-0087",
+   "G23-0090",
+   "G23-0093"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-001",
+   "H-EIC-G-002",
+   "H-EIC-G-009",
+   "H-XG-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q055",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "次の文の正誤を答えよ。「H-EIC-G-009（顧客比率は分子・分母の合成量）は、独立検証V-XG-018でsupportsと判定されたことが原本本文に記されている。」",
+  "choices": [],
+  "textbook_sections": [
+   "9.5",
+   "17.2"
+  ],
+  "unit_ids": [
+   "G23-0090"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-009"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q056",
+  "type": "選択",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "W1の凍結初期考察（snapshot_v1）の記述のうち、後続の証拠でも「維持」されたものを次から一つ選べ。",
+  "choices": [
+   "ア 「東電向けの金額は横ばいで、比率低下は非東電売上の増加による」",
+   "イ 「リスク欄の約3割は実測より高めの表現」",
+   "ウ 「利益は還元へ偏る」",
+   "エ 「2012年以降の社長は社内昇進」"
+  ],
+  "textbook_sections": [
+   "7.6",
+   "12.5"
+  ],
+  "unit_ids": [
+   "G23-0078",
+   "G23-0079",
+   "G23-0080",
+   "G23-0081",
+   "G23-0083"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q057",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "W5の再検証（返却された反例7件）の結論として、(1) 新たな仮説の改訂版は登録されたか、(2) 修正が必要だったのは何か、を答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "12.2",
+   "12.5",
+   "10.2"
+  ],
+  "unit_ids": [
+   "G23-0102",
+   "G23-0094",
+   "G23-0097",
+   "G23-0079"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q058",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本の研究段階で、(1) 返却された反例による発見元の再検証（V-KANDENKO-GR-001〜007）を行った段階、(2) W1が「未取得」とした第112期有報と約20年分の長期系列を取得した段階はそれぞれどれか。",
+  "choices": [],
+  "textbook_sections": [
+   "2.5",
+   "8.2"
+  ],
+  "unit_ids": [
+   "G23-0007",
+   "G23-0084",
+   "G23-0006"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q059",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本の時期区分で、(1) 定量系列が揃う期間は何期か、(2) 1944–2003年の詳細が未確認とされる理由は何か。",
+  "choices": [],
+  "textbook_sections": [
+   "2.4"
+  ],
+  "unit_ids": [
+   "G23-0009",
+   "G23-0002"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q060",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "次の文の正誤を答えよ。「本文執筆後に登録された後継版との差分を確認した結果、原本の要約は『影響なし4件・限定2件・結論に影響1件』であり、原本の本文が書き換えられた。」",
+  "choices": [],
+  "textbook_sections": [
+   "12.7"
+  ],
+  "unit_ids": [
+   "G23-0120",
+   "G23-0119"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q061",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は長期の構造転換点として(A)〜(C)の3つを挙げる。(B)（2012〜2015年の社内昇進の社長・地域本部制・コンプライアンス事案）と(C)（FY2015以降の民間需要による拡大と収益性の段差）の間に因果関係があると言えるか。理由とともに答えよ。",
+  "choices": [],
+  "textbook_sections": [
+   "6.4",
+   "14.2",
+   "13.7"
+  ],
+  "unit_ids": [
+   "G23-0024",
+   "G23-0141"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q062",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材5.8の月次終値（二次集約データ）は2023年末1,522円、2025年末5,563円である。(1) 2023年末→2025年末の倍率を小数第2位まで求めよ。(2) 原本はこれと営業利益の増加（FY2023→FY2025で約2.0倍）との差について何と述べ、どんな限界を付けているか。",
+  "choices": [],
+  "textbook_sections": [
+   "6.4",
+   "5.8",
+   "14.1"
+  ],
+  "unit_ids": [
+   "G23-0044",
+   "G23-0045",
+   "G23-0169"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q063",
+  "type": "記述",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "原本が挙げる資料と方法の主な限界のうち、(1) 証拠の独立性、(2) 相関の扱い、(3) 未収集のデータ、に関わるものをそれぞれ述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "14.1",
+   "14.2"
+  ],
+  "unit_ids": [
+   "G23-0165",
+   "G23-0167",
+   "G23-0168",
+   "G23-0060",
+   "G23-0170"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q064",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "次の文の正誤を答えよ。「国会で言及された、工期基準を『よく知っている』とした回答14.5%は、関電工単体の社員を対象にした調査の値である。」",
+  "choices": [],
+  "textbook_sections": [
+   "4.7"
+  ],
+  "unit_ids": [
+   "G23-0065",
+   "G23-0064"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q065",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本が「公開資料で確認できる主な経営判断」として挙げる5つに含まれないものを、次から一つ選べ。",
+  "choices": [
+   "ア 2008年の公開買付けによる川崎設備工業の子会社化",
+   "イ 2012年の発電事業への参入",
+   "ウ 2026年1月の東電PGからの自己株式取得の決議",
+   "エ 1970年の空調管工事の営業開始"
+  ],
+  "textbook_sections": [
+   "4.6",
+   "4.3"
+  ],
+  "unit_ids": [
+   "G23-0048"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q066",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "原本の考察で、関電工の外部の駆動要因として挙げられている3つは何か。",
+  "choices": [],
+  "textbook_sections": [
+   "6.8"
+  ],
+  "unit_ids": [
+   "G23-0072"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q067",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "異業種共通モデルとエクシオとの比較で、関電工の固有点として挙げられている2点を述べよ。",
+  "choices": [],
+  "textbook_sections": [
+   "15.4",
+   "15.1",
+   "11.6"
+  ],
+  "unit_ids": [
+   "G23-0142",
+   "G23-0111"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q068",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "次の文の正誤を答えよ。「関電工の研究開発強度は総合建設より高く、事業化の収益実績も開示で確認されている。」",
+  "choices": [],
+  "textbook_sections": [
+   "14.2",
+   "15.1",
+   "5.10"
+  ],
+  "unit_ids": [
+   "G23-0067"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "G23-Q069",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本のシナリオ5（工期基準・時間外労働の規制などで施工労働の制約が強まる）で、プレハブ化・DX・要員シフトの実効がuとmを左右するとされる。この方向を観察で確かめるうえでの制約は何か。",
+  "choices": [],
+  "textbook_sections": [
+   "16.1",
+   "4.5"
+  ],
+  "unit_ids": [
+   "G23-0148"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ }
+]
