@@ -1,0 +1,16 @@
+{
+ "label": "qa:E11",
+ "run": "wf_0f20e461-393",
+ "agent_id": "a00686620d6396218",
+ "result": {
+  "report_id": "E11",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E11.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E11.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E11.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "I wrote the question, answer and flashcard files for E11. Running `python3 -B learning/code/validate.py E11 --stage=qa` gives ok=true with an empty problems list, and all 9 calculation checks pass. I made no git operations and changed no other files under learning/.\n\n**Questions: 79** (IDs E11-Q001 to E11-Q079; 32 暗記 and 47 構造理解).\n- Format breakdown: 一問一答 14, 理由説明 13, 新条件への応用 7, 記述 6, 正誤 5, 選択 5, 反例解釈 5, 用語説明 4, 資料・グラフ読み取り 3, 比較 3, 成立条件 3, 因果 2, 穴埋め 1, 数理モデル計算 8. All 14 formats are used.\n- Levels: 初級 33, 中級 31, 上級 15.\n- 8 questions are set to go into section 18 (in_textbook: Q001, 002, 004, 014, 016, 029, 042, 054). All are 初級.\n\n**Coverage**\n- Every S and A unit in the importance table is listed in at least one question's unit_ids.\n- The main counterexamples (K-TRS-E-007/008/009, K-XE-008/009) and their revisions are covered by Q036–Q039 and Q057.\n- The main conditions and limits are covered by Q024, Q043, Q050, Q058 and Q070. These include: no direct HVAC business is only \"not confirmed in public sources\"; the category-1 \"resistance\" term holds only conditionally; the r=0.964 correlation rests on n=7 and two periods; and the model switch conditions.\n- Hypotheses are asked with their current status, not as laws. For example, H-MISI-ER-01 is registered and W6V inconclusive; H-MISI-ER-02 is mixed, with H-VAL-E-005 registered and unvalidated; rejected claims appear only as records of what was refuted.\n\n**Calculations (8)**\n- 5 use the source's own numbers: multiples of the equity income, Scope2 share, the Scope1+2 / category-1 ratio, the yen rate change, and the 50% equity check.\n- 3 use teaching values: Q010 (background-load model), Q011 (category-1 emission factors) and Q044 (full-year profit against the 40,433-million-yen prediction). Each states 「教材用の仮定値（実データではない）」 in the prompt and has uses_assumed_values set to true.\n\n**Answers.** Each reasoning names the textbook section and source unit IDs. I generated original_location (reports/equipment/11_MISI.md line ranges) and evidence_ids (C-… IDs) from the packet. evidence_ids is empty for questions that cite only hypothesis or verification units, which carry no C-… IDs.\n\n**Things to know for review**\n- Q008's answer says the 0.105% uses all of Scope3 as the denominator. The textbook only says \"Scope1+2/Scope3\", so this is a natural reading rather than a stated fact. The check value itself is computed against category 1 only (0.124%).\n- Q007 uses tolerance 0.05 because the expected value is rounded to one decimal.\n- The scratchpad is shared with parallel workers, and my first build.py was overwritten by another worker. My scripts are now named e11_build.py, e11_cards.py and gen_e11_a.py to gen_e11_e.py.\n\n**Flashcards: 42**, made from S and A points (31 S, 11 A)."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "label": "qa:G16",
+ "run": "wf_5336a1b1-b56",
+ "agent_id": "a624db56c3f8ab87e",
+ "result": {
+  "report_id": "G16",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G16.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G16.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G16.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "G16 用に、問題 89 問、それと一対一の解答 89 件、暗記カード 52 枚を書いた。`python3 -B learning/code/validate.py G16 --stage=qa` の結果は ok:true で、problems は空。数理計算の検算はすべて一致した。\n\n**問題数と内訳**\n- 区分：暗記 42 問、構造理解 47 問。\n- 形式（14 形式すべて使用）：一問一答 21、数理モデル計算 20、選択 6、正誤 6、記述 6、理由説明 5、成立条件 5、穴埋め 4、反例解釈 4、資料・グラフ読み取り 3、比較 3、新条件への応用 3、用語説明 2、因果 1。\n- 教材 18 節に差し込む問題（in_textbook:true）は 8 問で、うち 7 問が初級。\n\n**網羅**\n- 重要度表の S と A の単位は、すべて少なくとも 1 問の unit_ids に入っている。漏れは 0 件。\n- 主な反例：K-XG-001、K-XG-007、K-KAJIMA-GR-001、H-TAISEI-G-01 の棄却、H-SHIMIZU-G-03 が当てはまらない理由。\n- 主な成立条件・限界：グループ内の利益移転、熱回路の類推が破綻する点、代理指標と小標本・多重比較、FY2026 の数値の限界、資料の自己開示への偏り。\n- 後継版 H-ALL-G-05 によるシナリオA の読み替え。\n\n**仮説の扱い**\n- H-KAJIMA-GR-01 と H-KAJIMA-GR-02 は「登録済み・原本本文の時点で未検証」として問うた。台帳上の後日の inconclusive は条件として注記した。\n- 「後ろ向き」の supports を法則と取り違える誤りを、正誤問題の形で扱った。\n- 旧版・棄却の仮説は、主張そのものではなく、改訂や棄却の理由を問うた。\n\n**仮定値を使う問題（4 問）**\n- 問題文に「教材用の仮定値（実データではない）」と明記し、uses_assumed_values を true にした。\n- 対象は Q056（多重比較の期待値）、Q058（弾性）、Q063（最小式の残差）、Q069（シナリオC の土木利益）。\n\n**その他の計算問題**\n- 比率・差・倍率などで、教材にある原本の数値だけを使った。\n- 一部は原本自体が示していない派生値で、解答の conditions にその旨を書いた。例：前回の営業利益予想 2,000 億円、還元合計が売却額の約 3.52 倍。\n\n**解答の書き方**\n- reasoning の末尾に、教材の節と原本の単位 ID を付けた。\n- original_location は units.jsonl から「単位 ID（reports/general/16_KAJIMA.md の行範囲）」の形で自動で入れた。\n- evidence_ids は単位の本文から抽出した。証拠 ID を含まない単位だけを根拠にした 9 問では空配列になっている。\n\n**選択・正誤**\n- 教材の記述だけで他の選択肢が誤りと言えるように作った。誤りの選択肢がなぜ誤りかは reasoning に書いた。\n\n**暗記カード**\n- S と A の論点から作り、列は card_id、front、back、unit_ids、importance。\n\n生成スクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_g16.py にある。指定の 3 ファイル以外は変えておらず、git 操作もしていない。"
+ }
+}

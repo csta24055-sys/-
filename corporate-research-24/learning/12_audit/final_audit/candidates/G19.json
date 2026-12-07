@@ -1,0 +1,67 @@
+{
+ "report_id": "G19",
+ "file": "03_general/G19_TAKENAKA.md",
+ "candidates": [
+  {
+   "line": 604,
+   "section": "9.2 現行仮説 H-TAKENAKA-GR-01（v3・登録済み・未検証）：配当の決まり方【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 分解済み原本の付録（台帳の要旨）によれば、具体的には「連結経常利益率が約2.8%以上の局面では減益年でも下限60円を維持し、上乗せのみを同年度に削る。約2.2%未満の低収益局面が続くと、下限そのものが引き下げられる」という主張である。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 667,
+   "section": "11.1 反例の還元と原仮説の再検証【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "- 棄却を維持し、代替仮説H-GCN-G-016（共通の局面指標）を検定対象として残す〔G19-0114〕。",
+   "cited_units": [
+    {
+     "unit_id": "G19-0114",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/19_TAKENAKA.md:242-245",
+     "hypothesis_states": {
+      "H-TAKENAKA-G-01": "旧版（後継: H-GCN-G-013；contradicts 2）",
+      "H-GCN-G-016": "登録済み・現行（inconclusive 2・mixed 2）"
+     },
+     "content": "- **K-GCN-G-001・K-GCN-G-002 → H-TAKENAKA-G-01（V-TAKENAKA-GR-001、contradicts）**\n  - 清水FY2019と大林FY2020では、特命比率が50%を超えた後に採算が急に悪化した。これを受けて、竹中自身の系列を高特命年と低特命年で対照した。\n  - 結果、竹中単独でも識別力はなかった。特命比率が50%を超えた3年（2011・2013・2024）の後にも、35%を下回った4年（2015・2020・2021・2022）の後にも、改善と悪化の両方が起きている（RUN-TAKENAKA-GR-01 [E]）。\n  - 棄却を維持し、代替仮説H-GCN-G-016（共通の局面指標）を検定対象として残す。2025年の68.4%という過去最高の特命比率は、この代替仮説の次の検定材料になる。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-GCN-G-016",
+     "current_state": "登録済み・現行（inconclusive 2・mixed 2）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 961,
+   "section": "16.2 六つのシナリオ【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 6 外部事案の帰結 | 都労委命令の再審査、または取消訴訟の結果が出る | JVの代表として下請の労働管理にどこまで責任を負うかの範囲が確定する | 〔G19-0157〕 |",
+   "cited_units": [
+    {
+     "unit_id": "G19-0157",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/general/19_TAKENAKA.md:374-376",
+     "hypothesis_states": {},
+     "content": "6. **外部事案の帰結**\n   - トリガー：都労委命令の再審査、または取消訴訟の結果が出る。\n   - 観察点：JVの代表として、下請の労働管理にどこまで責任を負うかの範囲が確定する。結果は未確認である。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

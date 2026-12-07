@@ -1,0 +1,195 @@
+{
+ "report_id": "G09",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "G09-Q070",
+  "G09-Q082",
+  "G09-Q001",
+  "G09-Q080"
+ ],
+ "audit_candidates": [
+  {
+   "line": 25,
+   "section": "1.2 章の結論の見取り図【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "後者は、外乱の局面で数年〜10年以上の遅れを伴って確定した。",
+   "cited_units": [
+    {
+     "unit_id": "G09-0143",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:283-283",
+     "hypothesis_states": {},
+     "content": "- 歴史的全期間の大型損失は、統制系（1996年）と出資評価系（2014年以降）に分かれる。後者は、外乱の局面で数年〜10年以上の遅れを伴って確定した。一過性の支配度は、外乱の型で異なる（V-SUMITOMO_CORP-GR-005）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 63,
+   "section": "2.2 資本と比率の基礎【初級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "この式は定義から必ず成り立つ恒等式で、仮説ではない〔一般的な定義〕。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 229,
+   "section": "5.2 アンバトビー（マダガスカルニッケル）の長期損失【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 原本はこの例から、損失の確定に10年以上かかったと整理する〔G09-0082〕。",
+   "cited_units": [
+    {
+     "unit_id": "G09-0082",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:162-162",
+     "hypothesis_states": {},
+     "content": "3. **損失の二系統と外乱の型**：1996年の不正事案は統制系の損失である（C-SUMITOMO_CORP-G-008）。2014年以降の大型損失は、出資の評価損として顕在化した。後者の時期は資源価格下落期・コロナ期と重なる（V-TRG-G-014）。一過性の支配度も、外乱の型で異なる（V-SUMITOMO_CORP-GR-005）。アンバトビーの例では、損失の確定に10年以上かかった（C-SUMITOMO_CORP-G2-030）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 229,
+   "section": "5.2 アンバトビー（マダガスカルニッケル）の長期損失【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "構造モデルでは「遅れ τ（出資の評価確定までの時間）」の観測例として使われる〔G09-0118〕。",
+   "cited_units": [
+    {
+     "unit_id": "G09-0118",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:239-239",
+     "hypothesis_states": {},
+     "content": "役割: 抵抗・遅れ τ / 変数: 出資の評価確定までの時間 / 住友商事での観測: アンバトビーで10年以上・4回の計上 / 証拠: C-SUMITOMO_CORP-G2-003、C-SUMITOMO_CORP-GR-007"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 422,
+   "section": "7.3 知見3：損失の二系統と外乱の型【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- アンバトビーの例では、損失の確定に10年以上かかった〔G09-0082〕。",
+   "cited_units": [
+    {
+     "unit_id": "G09-0082",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:162-162",
+     "hypothesis_states": {},
+     "content": "3. **損失の二系統と外乱の型**：1996年の不正事案は統制系の損失である（C-SUMITOMO_CORP-G-008）。2014年以降の大型損失は、出資の評価損として顕在化した。後者の時期は資源価格下落期・コロナ期と重なる（V-TRG-G-014）。一過性の支配度も、外乱の型で異なる（V-SUMITOMO_CORP-GR-005）。アンバトビーの例では、損失の確定に10年以上かかった（C-SUMITOMO_CORP-G2-030）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 707,
+   "section": "13.1 現象と問題【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 本体と子会社網の関係、資本の「比率」と「額」の関係、外乱から損失確定までの遅れを、一つの図にまとめられるか〔G09-0123〕。",
+   "cited_units": [
+    {
+     "unit_id": "G09-0123",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:245-245",
+     "hypothesis_states": {},
+     "content": "関係を文章で図示すると、次のようになる。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 724,
+   "section": "13.2 仮定と変数【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 抵抗・遅れ | τ：出資の評価確定までの時間 | 年 | アンバトビーで10年以上・4回の計上 | 〔G09-0118〕 |",
+   "cited_units": [
+    {
+     "unit_id": "G09-0118",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:239-239",
+     "hypothesis_states": {},
+     "content": "役割: 抵抗・遅れ τ / 変数: 出資の評価確定までの時間 / 住友商事での観測: アンバトビーで10年以上・4回の計上 / 証拠: C-SUMITOMO_CORP-G2-003、C-SUMITOMO_CORP-GR-007"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 738,
+   "section": "13.3 関係と導出【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "1. 外乱 m は、遅れ τ（評価の確定）を経て一過性 o になり、当期利益 g に入る〔G09-0124〕。",
+   "cited_units": [
+    {
+     "unit_id": "G09-0124",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:247-254",
+     "hypothesis_states": {},
+     "content": "外乱m ──(遅れτ: 評価の確定)──▶ 一過性o ──▶ 当期利益g ──┐\n                                                  ├─▶ 持分額E ─┐\n為替・市場 ─────────────▶ OCI ──────────────────────┘          ├─▶ 持分比率ER=E/TA\n取得・資産評価・円安・資産入替 ─▶ 総資産TA ───────────────────────┘\n採用(約100+60〜90/年) ─▶ 単体P(≈5,000, 弾性≈0) ─(出向σ≈1/3)─▶ 子会社網N(8万人)\nSBU・権限(未観測) ─ ─ ─▶ 資本配分の単位（人員指標には現れない）"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 767,
+   "section": "13.4 時間遅れ【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 大型出資の評価損は、取得から数年〜10年以上を経て、外乱の局面で確定する〔G09-0125〕。",
+   "cited_units": [
+    {
+     "unit_id": "G09-0125",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:256-256",
+     "hypothesis_states": {},
+     "content": "- **遅れ**：大型出資の評価損は、取得から数年〜10年以上を経て、外乱の局面で確定する（C-SUMITOMO_CORP-G2-030）。持分額の回復は、ショック後1〜3年で、g>0になった後に進む（V-SUMITOMO_CORP-GR-004、V-SUMITOMO_CORP-GR-008）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 922,
+   "section": "17.1 結論の要点【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "4. 大型損失は統制系（1996年）と出資評価系（2014年以降）に分かれ、後者は数年〜10年以上の遅れを伴って確定した〔G09-0143〕。",
+   "cited_units": [
+    {
+     "unit_id": "G09-0143",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/09_SUMITOMO_CORP.md:283-283",
+     "hypothesis_states": {},
+     "content": "- 歴史的全期間の大型損失は、統制系（1996年）と出資評価系（2014年以降）に分かれる。後者は、外乱の局面で数年〜10年以上の遅れを伴って確定した。一過性の支配度は、外乱の型で異なる（V-SUMITOMO_CORP-GR-005）。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

@@ -1,0 +1,25 @@
+{
+ "label": "solve1:E11",
+ "run": "wf_0f20e461-393",
+ "agent_id": "a26981a50fda42055",
+ "result": {
+  "report_id": "E11",
+  "round": 1,
+  "file": "/home/user/-/corporate-research-24/learning/12_audit/rounds/E11_solve1.json",
+  "solved": 72,
+  "not_solvable": [
+   "E11-Q008 (partial: Scope3 total / denominator of 0.105% not stated)",
+   "E11-Q012 (partial: FX change-rate definition ambiguous, +9.13% vs -8.36%)",
+   "E11-Q044 (partial: basis of 40,433 and 'other predictions' not in textbook)",
+   "E11-Q047 (partial: disclosure vs change distinction must be inferred)",
+   "E11-Q048 (partial: effect on H-TRS-E-005 prediction 2 not stated)",
+   "E11-Q074 (partial: forklift F/E_bg and certificate RE/EF mapping ambiguous)",
+   "E11-Q078 (partial: observation status of P$, FX, pi not given in 13.2)"
+  ],
+  "textbook_issues": 12,
+  "files_read": [
+   "/home/user/-/corporate-research-24/learning/04_equipment/E11_MISI.md",
+   "/home/user/-/corporate-research-24/learning/07_questions/E11.json"
+  ]
+ }
+}

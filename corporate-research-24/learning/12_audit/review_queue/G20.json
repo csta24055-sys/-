@@ -1,0 +1,56 @@
+{
+ "report_id": "G20",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "G20-Q036",
+  "G20-Q055",
+  "G20-Q078",
+  "G20-Q032"
+ ],
+ "audit_candidates": [
+  {
+   "line": 30,
+   "section": "1.2 章の結論の見取り図【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "> 原本の結論は「時期が一致する」「識別できない」「規則で動いている」という形であり、「常にそうなる」という法則ではない。",
+   "cited_units": [
+    {
+     "unit_id": "G20-0135",
+     "kind": "仮説",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/20_TAKASAGO.md:266-266",
+     "hypothesis_states": {
+      "H-TAKASAGO-GR-002": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "仮説: H-TAKASAGO-GR-002（本タスク、v2） / 内容（要旨）: 上昇の大半は専門工事層の共通局面で、固有成分は同業中央値との差±3pt以内 / 現在の状態: 登録（未検証） / 主な検証: —"
+    },
+    {
+     "unit_id": "G20-0138",
+     "kind": "仮説",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/20_TAKASAGO.md:269-269",
+     "hypothesis_states": {
+      "H-TAKASAGO-GR-001": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "仮説: H-TAKASAGO-GR-001（本タスク、v3） / 内容（要旨）: 還元は規則、成長投資は費用性中心で実行率は定義に依存 / 現在の状態: 登録（未検証） / 主な検証: —"
+    },
+    {
+     "unit_id": "G20-0152",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/20_TAKASAGO.md:287-287",
+     "hypothesis_states": {
+      "H-TAKASAGO-GR-001": "登録済み・現行（inconclusive 1）",
+      "H-TAKASAGO-GR-002": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- 改訂版の2件（H-TAKASAGO-GR-001・002）は、本タスクが作成したため、本タスクでは検証していない。FY2026通期の実績と、中計の最終報告で、別担当が判定する。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

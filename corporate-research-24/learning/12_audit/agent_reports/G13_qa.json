@@ -1,0 +1,16 @@
+{
+ "label": "qa:G13",
+ "run": "wf_c820cd83-def",
+ "agent_id": "aa9eb0850c9ce2cbd",
+ "result": {
+  "report_id": "G13",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G13.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G13.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G13.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "G13（三菱地所）の問題・解答・暗記カードを書いた。`python3 -B learning/code/validate.py G13 --stage=qa` の結果は ok=true、problems は空。計算問題 14 問の検算はすべて一致した。\n\n**問題数**：103 問（ID は G13-Q001〜Q103）\n- 区分：暗記 62 問、構造理解 41 問。\n- 教材の 18 節に差し込む問題（in_textbook=true）：8 問（Q001, Q005, Q018, Q031, Q033, Q035, Q049, Q057）。\n\n**形式の内訳**（14 形式すべてを使った）\n\n| 形式 | 問題数 |\n|---|---|\n| 一問一答 | 39 |\n| 数理モデル計算 | 14 |\n| 正誤 | 9 |\n| 理由説明 | 8 |\n| 記述 | 5 |\n| 反例解釈 | 5 |\n| 選択 | 4 |\n| 成立条件 | 4 |\n| 資料・グラフ読み取り | 3 |\n| 因果 | 3 |\n| 比較 | 3 |\n| 新条件への応用 | 3 |\n| 穴埋め | 2 |\n| 用語説明 | 1 |\n\n**網羅**：重要度表の S と A の単位 131 件は、すべてどれかの問題の unit_ids に入っている。\n- 主要な反例は 6 件とも扱った：K-RED-G-001、K-RED-G-002、K-RED-G-004、K-XG-008、K-XG-009、K-TOBU_REAL_ESTATE-GR-001。\n- 成立条件・限界として次を扱った：COVID 年度の住宅の例外、海外調整の遅れ 0〜3 年、支払利息の交絡、緩衝の測定範囲、ショック標本 3 回、類推の破綻点。\n\n**仮説の扱い**：各仮説は現状と判定のとおりに問うた。法則として問う問題はない。\n- H-RED-G-001 は mixed、H-RED-G-002 は supports。\n- H-MEC-GR-001 と H-MEC-GR-002 は inconclusive。\n- H-VAL-G-08 は登録済み・未検証。\n- H-MEC-G-02 と H-MJD-G-02 は棄却。H-MEC-G-01 は旧版で、「丸の内優先配分」の部分を棄却。\n- 「1〜3年遅れ」は確立した事実ではなく、未検証の仮説の文言として扱った。\n\n**計算問題**：原本の数値による比率・差・倍率の計算が 10 問ある。教材用の仮定値を使う問題は 4 問（弾性、シナリオA の利息負担の比率、シナリオD の回収未達、変動係数）。この 4 問は問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にし、解答の assumed_values_note にも書いた。\n\n**解答**：reasoning には教材の節と単位 ID を書いた。original_location には報告書の行番号を、evidence_ids には分解済み原本（packets/G13.md）の各単位から取り出した C-・M-・V-・K-・X- の ID を入れた。\n\n**暗記カード**：50 枚（G13-F001〜F050）。S と A の論点から作った。\n\n指定の 3 ファイル以外は変えていない。git 操作もしていない。作業用の生成スクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_g13.py にある。"
+ }
+}

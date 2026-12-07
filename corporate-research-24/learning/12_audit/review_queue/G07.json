@@ -1,0 +1,184 @@
+{
+ "report_id": "G07",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "G07-Q074",
+  "G07-Q023",
+  "G07-Q037",
+  "G07-Q024"
+ ],
+ "audit_candidates": [
+  {
+   "line": 27,
+   "section": "1.2 章の結論の見取り図【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "いずれの判定も、FY2026通期の開示（2027年5〜6月）で確定させる必要がある〔G07-0145〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0145",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/07_KANEMATSU.md:262-262",
+     "hypothesis_states": {
+      "H-TRS-G-02": "旧版（後継: H-KANEMATSU-GR-01；contradicts 1）",
+      "H-XG-03": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+      "H-KANEMATSU-GR-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "兼松は、1999年に銀行主導の債務免除を伴って総合商社から専門商社へ転じた（C-KANEMATSU-GR-001、C-KANEMATSU-GR-003）。それ以降の利益構造は、少なくともFY2009から、電子・ICT系の事業子会社群に重心を置いてきた（C-TRS-G-003、C-TRS-G-005）。親会社は食料などの商流とグループ管理を担い、利益と人数の重心はずれている（C-TRS-G-015）。社長は利益の重心と同じ電子・IT系から選ばれてきた（C-TRS-G-009）。資本は計画に按分されず、離散的な取得と売却で動く。大型案件は親会社の取締役会が決議し、親会社社長に一任したうえで、子会社が実行する（C-KANEMATSU-GF-001、C-KANEMATSU-GR-009、C-KANEMATSU-GR-010）。このため、2年時点で「計画の未実行」とした判定（H-TRS-G-02、H-XG-03の兼松予測）は、FY2026の事象によって暫定的に不成立となった。改訂版H-KANEMATSU-GR-01は、W6Vの独立検証で予測窓が未到来のため判定保留（inconclusive）とさ"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 63,
+   "section": "2.2 連結・子会社・完全子会社化【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "この章では、「親会社（兼松株式会社・提出会社）」と「事業子会社（兼松エレクトロニクスなど）」を区別することが決定的に重要になる〔G07-0048〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0048",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/07_KANEMATSU.md:93-93",
+     "hypothesis_states": {},
+     "content": "価値連鎖は「親会社＝商流（食料・鉄鋼・航空の取引）とグループ管理」「事業子会社＝ICT・電子の高付加価値サービスと店舗」の二層になっている（C-KANEMATSU-G-023）。利益の重心は子会社にある一方、人数の重心は親会社では食料にある。社長の出身は、人数ではなく利益の重心と一致する（V-TRS-G-004）。2026年のIDAJ取得とGSX売却は、どちらも子会社の兼松エレクトロニクスが法的な実行主体である。ただし、判断は親会社の取締役会が決議し、親会社の社長に一任する形で行われた（C-KANEMATSU-GF-001）。資本の入替えは利益の重心と同じ系統の中で実行され、大型案件の判断権限は親会社に置かれている、と読める。観測できたのは2件の事例であり、グループ全体の権限規程や子会社側の機関決定は確認していない。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 122,
+   "section": "3.2 研究上の用語【初級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- **中間検定**：通期の確定前に、中間値で仮説の予測の方向を確かめること〔G07-0115〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0115",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/07_KANEMATSU.md:209-209",
+     "hypothesis_states": {
+      "H-TRS-G-01": "登録済み・現行（mixed 1）"
+     },
+     "content": "5. **V-KANEMATSU-GR-005（H-TRS-G-01、mixed・中間）**：予測1（構成比≥50%）と予測3は成立方向である。予測2（食料の当期利益率<2.0%）は、上期2.54%で不成立の方向にある。反証条件はいずれも未発動で、通期で再判定する。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 736,
+   "section": "10.3 実行率の分子・分母を揃える【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "「何を何で割ったか」を常に確かめる。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0117",
+     "kind": "検証",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/07_KANEMATSU.md:211-211",
+     "hypothesis_states": {
+      "H-XG-03": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）"
+     },
+     "content": "7. **V-KANEMATSU-GR-007（H-XG-03の兼松予測、contradicts・暫定）**：兼松は資産軽量だが、M&Aの案件パイプラインが投資の受け皿として機能した。実行率は配分計画約930億円の約82%に達する見込みで、「60%未満」の予測は不成立となる。この82%は、作成者（V-XG-010）と同じく、基盤事業を含む配分計画930億円を分母とし、全投資的支出を分子とする定義による。（W7修正：原記録の結果文にある「DX＋強み分野約600億円の約128%」は、分子に基盤事業・貸付を含み、分母と範囲が一致しない比であるため、本報告では実行率として用いない。参考として、DX関連の配分約400億円に対し、IDAJ取得の現金対価（総額）単独で約86%に当たる。この比は、IDAJ取得をDX関連投資に分類する本研究の推定に基づく。C-KANEMATSU-GF-003）反例K-KANEMATSU-GR-001として作成元へ返却する。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 780,
+   "section": "11.2 棄却・削除された部分【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "とくに「検定不能」は、仮説が誤りだと示されたのではなく、データが無いため判定できないという意味である〔G07-0111, G07-0120〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0111",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/07_KANEMATSU.md:205-205",
+     "hypothesis_states": {
+      "H-KANEMATSU-G-01": "旧版（後継: H-TRS-G-01；inconclusive 2・mixed 2）",
+      "H-TRS-G-01": "登録済み・現行（mixed 1）"
+     },
+     "content": "1. **V-KANEMATSU-GR-001（H-KANEMATSU-G-01、判定 mixed）**：反例K-TRS-G-001（FY2022の構成比47.5%）は成立したままである。予測3「拡大局面でも構成比は不変」は棄却した。FY2026上期には、鉄鋼が+61.6%増益しても構成比は55.6%を保っており、鉄鋼の急増は構成比の低下に十分ではない。1999年改革の内容は国会会議録で独立に裏付けられた。しかし、改革が利益集中を生んだという因果部分は、改革前の部門別利益が無いため検定不能のままである。改訂版H-TRS-G-01を維持する。"
+    },
+    {
+     "unit_id": "G07-0120",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/07_KANEMATSU.md:218-218",
+     "hypothesis_states": {},
+     "content": "- 1999年改革の因果主張は検定不能とした（V-TRS-G-002）。資本配分の「子会社経由」予測は自明として扱った（V-TRS-G-003）。社長・会長の財務部門出身説は棄却した（V-TRS-G-004）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 790,
+   "section": "11.3 W6Vの独立検証と結論に採られた判定【中級】",
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "sentence": "資本配分とH-XG-03の兼松予測の不成立は「暫定」であり、FY2026通期の開示で確定させる必要がある〔G07-0145〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0145",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/07_KANEMATSU.md:262-262",
+     "hypothesis_states": {
+      "H-TRS-G-02": "旧版（後継: H-KANEMATSU-GR-01；contradicts 1）",
+      "H-XG-03": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+      "H-KANEMATSU-GR-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "兼松は、1999年に銀行主導の債務免除を伴って総合商社から専門商社へ転じた（C-KANEMATSU-GR-001、C-KANEMATSU-GR-003）。それ以降の利益構造は、少なくともFY2009から、電子・ICT系の事業子会社群に重心を置いてきた（C-TRS-G-003、C-TRS-G-005）。親会社は食料などの商流とグループ管理を担い、利益と人数の重心はずれている（C-TRS-G-015）。社長は利益の重心と同じ電子・IT系から選ばれてきた（C-TRS-G-009）。資本は計画に按分されず、離散的な取得と売却で動く。大型案件は親会社の取締役会が決議し、親会社社長に一任したうえで、子会社が実行する（C-KANEMATSU-GF-001、C-KANEMATSU-GR-009、C-KANEMATSU-GR-010）。このため、2年時点で「計画の未実行」とした判定（H-TRS-G-02、H-XG-03の兼松予測）は、FY2026の事象によって暫定的に不成立となった。改訂版H-KANEMATSU-GR-01は、W6Vの独立検証で予測窓が未到来のため判定保留（inconclusive）とさ"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-XG-03",
+     "current_state": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-ALL-G-02",
+     "superseded_by": "H-ALL-G-02"
+    }
+   ]
+  },
+  {
+   "line": 1110,
+   "section": "17.1 結論の要点【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "6. 食料の採算の上昇は、長期構造の「低マージンの基盤」を変えうる新しい変化で、通期で確定させる必要がある〔G07-0145〕。",
+   "cited_units": [
+    {
+     "unit_id": "G07-0145",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/07_KANEMATSU.md:262-262",
+     "hypothesis_states": {
+      "H-TRS-G-02": "旧版（後継: H-KANEMATSU-GR-01；contradicts 1）",
+      "H-XG-03": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+      "H-KANEMATSU-GR-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "兼松は、1999年に銀行主導の債務免除を伴って総合商社から専門商社へ転じた（C-KANEMATSU-GR-001、C-KANEMATSU-GR-003）。それ以降の利益構造は、少なくともFY2009から、電子・ICT系の事業子会社群に重心を置いてきた（C-TRS-G-003、C-TRS-G-005）。親会社は食料などの商流とグループ管理を担い、利益と人数の重心はずれている（C-TRS-G-015）。社長は利益の重心と同じ電子・IT系から選ばれてきた（C-TRS-G-009）。資本は計画に按分されず、離散的な取得と売却で動く。大型案件は親会社の取締役会が決議し、親会社社長に一任したうえで、子会社が実行する（C-KANEMATSU-GF-001、C-KANEMATSU-GR-009、C-KANEMATSU-GR-010）。このため、2年時点で「計画の未実行」とした判定（H-TRS-G-02、H-XG-03の兼松予測）は、FY2026の事象によって暫定的に不成立となった。改訂版H-KANEMATSU-GR-01は、W6Vの独立検証で予測窓が未到来のため判定保留（inconclusive）とさ"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

@@ -1,0 +1,436 @@
+{
+ "report_id": "E07",
+ "flagged": [
+  {
+   "id": "E07-Q011",
+   "reasons": [
+    "solver_issue"
+   ],
+   "solver_answer": "案件1：2016年採択、タイ、産業用冷蔵倉庫への NH3/CO2 間接冷却システム、代表事業者は兼松株式会社、想定削減量293tCO2/年（フロン比約20%省エネ）。案件2：2018年採択、タイ、食品工場への0.8MW太陽光と高効率冷凍機、代表事業者は兼松KGK、冷凍機部分の想定は132tCO2/年（TH022 として登録）。方法論は両案件とも兼松提案の TH_AM011（自然冷媒を用いた冷蔵倉庫用高効率冷凍機）。いずれも想定値で実績モニタリング報告は未取得。",
+   "solvable": "yes",
+   "missing_knowledge": "兼松KGK がどの法人（グループ内の位置づけ）かは教材に説明がない。",
+   "issues": [
+    {
+     "type": "根拠が曖昧",
+     "detail": "2018年案件は太陽光と冷凍機の複合案件だが、教材は冷凍機部分の想定132t/年しか示さない。問題文の「それぞれの想定削減量」が案件全体を求めるなら教材から答えられない。冷凍機部分と限定すべき。"
+    }
+   ]
+  },
+  {
+   "id": "E07-Q014",
+   "reasons": [
+    "solver_issue"
+   ],
+   "solver_answer": "研究開発費は1,145百万円で、すべて ICT 系（セキュリティ、マネージドサービス、生成AI、データ活用）。重要な設備投資はない。東京本社は賃借（建物及び構築物406百万円、使用権資産7,696百万円、土地は所有せず）で、空調熱源の所有・運転は貸主側と推定（記載なし）。研究開発が ICT 中心であることは歴史全期間で一貫（FY2014 は614百万円で電子・デバイスのシステム開発が中心）。",
+   "solvable": "yes",
+   "missing_knowledge": null,
+   "issues": [
+    {
+     "type": "教材の説明が強すぎる",
+     "detail": "「歴史全期間を通じて一貫」の根拠は FY2014 と FY2025 の2時点だけ。しかも FY2014 は「電子・デバイスのシステム開発」が中心で、それを ICT に含める理由が教材にない。6.2 では歴史全期間の結論は2003年以降の資料に依存すると書いている。"
+    }
+   ]
+  },
+  {
+   "id": "E07-Q024",
+   "reasons": [
+    "solver_issue"
+   ],
+   "solver_answer": "Scope1+2 = 100×420×0.42×(1−0.15)＋8,000 = 14,994＋8,000 = 22,994t。i(t) を0.40 にすると 100×420×0.40×0.85＋8,000 = 22,280t（−714t）。しかし「電力事業者の排出係数が下がったから排出が減った」と結論してはならない。i(t) は係数の版、国内／海外構成、購入先、対象会社の構成、再エネ調達が混ざった項で、年度ごとの係数の版と国内／海外の電力内訳が開示されない限り係数要因と構成要因に分けられない。原本は W5 の同種の推定を撤回し、原因は未確認とした。",
+   "solvable": "yes",
+   "missing_knowledge": null,
+   "issues": [
+    {
+     "type": "問題文の不備",
+     "detail": "教材の i(t) は「Scope2/電力」と定義され、再エネの効果を既に含む。そこにさらに (1−r) を掛ける式は二重計上になる。実データ（43,397×0.418×0.85≒15,419t）でも Scope2 の18,151t を再現しない。仮定値の計算はできるが、式の整合性に疑問が残る。"
+    }
+   ]
+  },
+  {
+   "id": "E07-Q026",
+   "reasons": [
+    "solver_issue"
+   ],
+   "solver_answer": "1,303,096/1,000,000 = 1.30倍。この事実は反例 K-TRS-E-004（削減貢献量の実績が2030年目標を超えた後も目標は据え置かれた）として記録された。旧版仮説 H-KANEMATSU-E-03（v1、削減貢献量中心の環境価値）の「目標引上げ」の予測が外れ、2026年公表の統合報告書でも外れたまま（後継 H-TRS-E-003）。",
+   "solvable": "yes",
+   "missing_knowledge": null,
+   "issues": [
+    {
+     "type": "根拠が曖昧",
+     "detail": "5.2 の表は削減貢献量の「目標800,000t」と書くが、5.3 の目標は2030年度100万t・2050年度150万t。800,000t がどの年度の目標かを教材は説明しておらず、どちらの目標と比べるかで混乱しうる（問題文は2030年度と明示しているので解答は可能）。"
+    }
+   ]
+  },
+  {
+   "id": "E07-Q027",
+   "reasons": [
+    "solver_issue"
+   ],
+   "solver_answer": "根拠の数値：FY2021→FY2025 で収益+39.0% に対し電力は+5.8%（41,031→43,397MWh）、エネルギーはほぼ横ばい（518,079→520,286GJ）。収益弾性は電力0.17、総エネルギー0.01。Scope1+2 は29,497→26,917t でほぼ横ばい〜減少、Scope2比率は5年とも66.4〜68.8%。H-TRS-E-002（v2、登録済み）：物理エネルギー需要は事業規模にほぼ非弾性な背景負荷で、経営は設備効率改善ではなく、30,000t の上限キャップ、再エネ切替、投資時の高排出事業回避（ポートフォリオ選択）で管理する。判定：V-KANEMATSU-ER-010 で inconclusive。目標型の予測は整合するが、数量予測（FY2026〜27）は未検証。",
+   "solvable": "yes",
+   "missing_knowledge": null,
+   "issues": [
+    {
+     "type": "根拠が曖昧",
+     "detail": "教材は弾性を「収益が1%変わったときにエネルギーが何%変わるか」とだけ定義する。単純比では 5.8/39.0≒0.15 となり、0.17 にならない（対数比 ln1.058/ln1.39≒0.17 なら一致）。算出方法の説明がない。"
+    }
+   ]
+  },
+  {
+   "id": "E07-Q036",
+   "reasons": [
+    "solver_issue"
+   ],
+   "solver_answer": "H-KANEMATSU-E-04（v1）は旧版となり、後継 H-TRS-E-004（v2）は棄却（rejected）された。反例は K-TRS-E-005（FY2025 にカテゴリー1 がグループ全体へ拡大し、鉄鋼・素材・プラントは鋼材・木材加工を継続）と K-TRS-E-006（MISI は鋼材のカテゴリー1・10 を取扱数量ベースで算定・保証）。検証 V-TRS-E-007・008、V-KANEMATSU-ER-005・006 はいずれも contradicts で、棄却を維持した。崩した観測は、カテゴリー1 の算定範囲が兼松単体の牛肉のみ→食料セグメント→グループ全体へ拡大したこと。",
+   "solvable": "yes",
+   "missing_knowledge": null,
+   "issues": [
+    {
+     "type": "根拠が曖昧",
+     "detail": "5.7 は「カテゴリー1 の品目別内訳（鋼材の寄与）は開示されていない」と書く。それでも「資材の埋込炭素は不可視」が崩れたとされる理由（算定範囲に入れば可視とみなすのか）を教材は説明していない。"
+    }
+   ]
+  },
+  {
+   "id": "E07-Q042",
+   "reasons": [
+    "solver_issue"
+   ],
+   "solver_answer": "前提1：連結に大型燃焼資産を持たない（適用範囲）。この範囲内で Scope1+2/Scope3 が5%以上になる観測が反証条件に当たる（大型燃焼資産を連結すれば、反証というより適用範囲の外に出る）。前提2：本社が賃借で、空調熱源の所有・運転は貸主（ビル所有者）側（東京本社は使用権資産7,696百万円、土地は所有せず）。兼松が本社を保有し、熱源を自ら運転する観測が反証条件に当たる。",
+   "solvable": "yes",
+   "missing_knowledge": null,
+   "issues": [
+    {
+     "type": "問題文の不備",
+     "detail": "「大型燃焼資産を持たない」は仮説の適用範囲の条件で、それが崩れても反証ではなく適用外になる。「それぞれどのような観測があれば反証条件に当たるか」という問い方は、前提1 について答えの形を曖昧にする。"
+    }
+   ]
+  },
+  {
+   "id": "E07-Q049",
+   "reasons": [
+    "solver_issue",
+    "mech_mismatch"
+   ],
+   "solver_answer": "撤回された差分主張：「回路A には外生の排出係数の項が明示的に必要」（根拠の原因推定を撤回したため、V-KANEMATSU-EF-001）。残る差：(1) 兼松の開示単位では、調達属性項（係数・購入先・国内／海外構成）と構成変化が混ざった原単位項としてしか観測できない。運用効率の項も観測できない。(2) M3 は運用炭素の回路だが、兼松では自社資本財の内包炭素（回路E）が運用炭素より大きい。",
+   "solvable": "yes",
+   "missing_knowledge": null,
+   "issues": [
+    {
+     "type": "複数の正解がある",
+     "detail": "13.6 は「残る差は2点」と書いた直後の1項目に「混ざった原単位項」と「運用効率の項も観測できない」の2つを並べ、さらに別項目で「内包炭素が運用炭素より大きい」を挙げる。どれを2点と数えるかで正答が分かれる。"
+    }
+   ]
+  },
+  {
+   "id": "E07-Q076",
+   "reasons": [
+    "solver_issue"
+   ],
+   "solver_answer": "最新年度に固有：Scope3 の算定範囲の拡大、削減貢献量の算定開始（2025年3月期）、環境パイル工法の数値開示、インドネシアでの太陽光関連の出資と設備導入。歴史全期間を通じて一貫：空調・換気の施工・保守事業がないこと、研究開発が ICT 中心であること。",
+   "solvable": "yes",
+   "missing_knowledge": null,
+   "issues": [
+    {
+     "type": "教材の説明が強すぎる",
+     "detail": "「歴史全期間を通じて一貫」は、6.2 で1990年代以前が未確認で2003年以降の資料に依存すると書いていることと緊張関係にある。問いは原本の挙げる項目を問うので解答は可能。"
+    }
+   ]
+  }
+ ],
+ "compare_samples": [
+  {
+   "id": "E07-Q059",
+   "solver_answer": "H-TRS-E-001 の反証条件を検討する（管工事業許可を持つグループ会社の空調・冷凍工事の元請が2件以上、または JCM 文書で兼松が EPC/施工者と示されること）。買収はシナリオ4（設備工事能力の取得）の引き金で、反証条件が成立しうる。成立すれば空調・換気・熱源への直接接続が初めて生じ、「元請施工はしない」部分が崩れうる（買収だけでなく元請実績の確認が必要）。現時点の観測：グループに管工事業の許可はなく（兼松サステックの許可にも管工事業なし。他子会社の許可業種は未照合）、兆候は確認できない。"
+  },
+  {
+   "id": "E07-Q068",
+   "solver_answer": "H-XE-03（V-KANEMATSU-EF-001）：V-KANEMATSU-ER-013 の根拠のうち「排出係数の年次更新が主因」を撤回した。年5%超の1事例（FY2022→FY2023）の原単位項は係数の版、国内／海外構成、購入先、対象会社の構成、再エネ調達の混合で、開示から分離できない。そのため予測1 の成否は判定できない。H-PWR-E-07（V-KANEMATSU-EF-003、業種外の参考事例）：兼松のカテゴリー2 も金額按分で、資材・設計の選択が開示値に現れないという機構部分は整合する。しかし固定資産購入額が非開示のため、比（排出/購入額）の一定性は検定できない。"
+  }
+ ],
+ "solve_samples": [],
+ "audit_candidates": [
+  {
+   "line": 12,
+   "section": "1.1 章の問いと到達目標【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "接続は、(a) 冷凍設備 JCM と省エネ診断という非施工型の測定・証明業務、(b) 自社が保有・運転する設備、(c) 建物基礎の木材・地盤、(d) 出資を通じた設備所有型サービスの萌芽、の4経路で直接に現れる〔E07-0238〕。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0238",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/07_KANEMATSU.md:642-647",
+     "hypothesis_states": {},
+     "content": "2. **「潜在に留まる」という初期仮説は棄却された**\n   - 設備・環境工学との接続は、次の4経路で直接に現れる（V-KANEMATSU-ER-001、V-KANEMATSU-ER-002、V-KANEMATSU-ER-009）。\n     - (a) 冷凍設備JCMと省エネ診断という、非施工型の測定・証明業務\n     - (b) 自社が保有・運転する設備\n     - (c) 建物基礎の木材・地盤\n     - (d) 出資を通じた設備所有型サービスの萌芽"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 100,
+   "section": "2.4 研究の手順と資料【初級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "4. W5 で、反例を発見元へ還元して再検証し、未検証の仮説を独立に検証し、決定的な欠落（統合報告書2026、子会社名義の学術論文）を補い、報告書と構造モデルを作成した〔E07-0011〕。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0011",
+     "kind": "方法",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/07_KANEMATSU.md:18-22",
+     "hypothesis_states": {},
+     "content": "4. 本稿（W5）では次の作業を行った。\n   - 反例を発見元へ還元し、再検証した。\n   - 未検証の仮説を独立に検証した。\n   - 決定的な欠落を補った。統合報告書2026（S-KANEMATSU-ER-001）と、子会社名義の学術論文（S-KANEMATSU-ER-002、S-KANEMATSU-ER-003）である。\n   - 報告書と構造モデルを作成した。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 478,
+   "section": "6.2 歴史を通じた設備接続の変化【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "2016年以降は JCM を通じて、冷凍設備の性能を「証明する」業務が加わった〔E07-0053〕。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0053",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/07_KANEMATSU.md:108-110",
+     "hypothesis_states": {},
+     "content": "- **2014年以降に変わった点**\n  - 子会社の取り込みにより、施工許可を持つ兼松サステックがグループに入った。\n  - 2016年以降はJCMを通じて、冷凍設備の性能を「証明する」業務が加わった。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 589,
+   "section": "7.3 結論【中級】",
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "sentence": "2. **「潜在に留まる」という初期仮説は棄却された**：接続は (a) 冷凍設備 JCM と省エネ診断という非施工型の測定・証明業務、(b) 自社が保有・運転する設備、(c) 建物基礎の木材・地盤、(d) 出資を通じた設備所有型サービスの萌芽、の4経路で直接に現れる〔E07-0238〕。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0238",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/07_KANEMATSU.md:642-647",
+     "hypothesis_states": {},
+     "content": "2. **「潜在に留まる」という初期仮説は棄却された**\n   - 設備・環境工学との接続は、次の4経路で直接に現れる（V-KANEMATSU-ER-001、V-KANEMATSU-ER-002、V-KANEMATSU-ER-009）。\n     - (a) 冷凍設備JCMと省エネ診断という、非施工型の測定・証明業務\n     - (b) 自社が保有・運転する設備\n     - (c) 建物基礎の木材・地盤\n     - (d) 出資を通じた設備所有型サービスの萌芽"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 794,
+   "section": "11.3 仮説ごとの判定の要旨【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "| H-TRS-E-003 | 開示された1.02%に設備効率由来はない。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0167",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/07_KANEMATSU.md:492-492",
+     "hypothesis_states": {
+      "H-TRS-E-003": "登録済み・現行（inconclusive 1・supports 1）"
+     },
+     "content": "仮説: H-TRS-E-003（設備効率由来は1%未満） / 版・状態: v2、registered / 主な検証: V-KANEMATSU-ER-011（supports）、W7再評価V-KANEMATSU-EF-002（inconclusive） / 判定の要旨: 開示された1.02%（材料系）に設備効率由来はない。ただし約99%が非開示で、予測1と反証条件は開示範囲では検定不能。W5の「反証条件は不成立」は開示分についての言明に限る"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TRS-E-003",
+     "current_state": "登録済み・現行（inconclusive 1・supports 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1127,
+   "section": "16.1 条件付き将来像【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "| 2. 目標再設定 | 「指標と目標の再設定」の結果公表 | 燃焼資産を持たないまま基準年比の削減率目標を採用すれば H-KANEMATSU-ER-001 は棄却。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0232",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/07_KANEMATSU.md:617-620",
+     "hypothesis_states": {
+      "H-KANEMATSU-ER-001": "登録済み・現行（mixed 1）",
+      "H-VAL-E-005": "登録済み・現行（検証記録なし）"
+     },
+     "content": "2. **目標再設定シナリオ（引き金：統合報告書2026で議題化された「指標と目標の再設定」の結果公表）**\n   - 判定の分岐\n     - 燃焼資産を持たないまま基準年比の削減率目標を採用した場合、H-KANEMATSU-ER-001は棄却される。統合版H-VAL-E-005の予測3（燃焼資産を連結しない限り削減貢献量の指標を維持）も同じ観測で試される。\n     - 削減貢献量の目標が実績水準へ引き上げられた場合、K-TRS-E-004の状態が変わる。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-KANEMATSU-ER-001",
+     "current_state": "登録済み・現行（mixed 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1128,
+   "section": "16.1 条件付き将来像【上級】",
+   "rules": [
+    "R1",
+    "R2",
+    "R4"
+   ],
+   "sentence": "| 3. 物理サービス化 | インドネシアの出資先の連結化、または性能保証付き契約の開示 | K-KANEMATSU-ER-001 が確定し、H-TRS-E-010 は兼松について棄却、「資本で導体を保有する」総合商社型へ近づく。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0233",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/07_KANEMATSU.md:621-625",
+     "hypothesis_states": {
+      "H-TRS-E-010": "登録済み・現行（inconclusive 1・mixed 2・supports 1）",
+      "H-TRS-E-002": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "3. **物理サービス化シナリオ（引き金：インドネシアの屋根置き太陽光レンタル出資先の連結化、または性能保証付き契約の開示）**\n   - 判定の分岐\n     - 条件を満たせば、K-KANEMATSU-ER-001が確定する。\n     - その場合、H-TRS-E-010（仲介モデル）は兼松について棄却され、「資本で導体を保有する」総合商社型（V-XE-017）へ近づく。\n   - 波及：回路AのNとeが段階的に増え、H-TRS-E-002の弾性予測が崩れる可能性がある。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TRS-E-010",
+     "current_state": "登録済み・現行（inconclusive 1・mixed 2・supports 1）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1141,
+   "section": "16.2 新しい観測をどう読むか【上級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- **削減貢献量の事業別内訳が開示された場合**：H-TRS-E-003 の予測1（設備効率由来は1%未満）が初めて検定できるようになる〔E07-0189〕。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0189",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/07_KANEMATSU.md:532-532",
+     "hypothesis_states": {
+      "H-TRS-E-003": "登録済み・現行（inconclusive 1・supports 1）"
+     },
+     "content": "- H-TRS-E-003の予測1は、削減貢献量の内訳が開示されるまで検定できない（V-KANEMATSU-EF-002）。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TRS-E-003",
+     "current_state": "登録済み・現行（inconclusive 1・supports 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1142,
+   "section": "16.2 新しい観測をどう読むか【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "- **目標の再設定が公表された場合**：基準年比の削減率型へ移れば H-KANEMATSU-ER-001 は棄却される。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0232",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/07_KANEMATSU.md:617-620",
+     "hypothesis_states": {
+      "H-KANEMATSU-ER-001": "登録済み・現行（mixed 1）",
+      "H-VAL-E-005": "登録済み・現行（検証記録なし）"
+     },
+     "content": "2. **目標再設定シナリオ（引き金：統合報告書2026で議題化された「指標と目標の再設定」の結果公表）**\n   - 判定の分岐\n     - 燃焼資産を持たないまま基準年比の削減率目標を採用した場合、H-KANEMATSU-ER-001は棄却される。統合版H-VAL-E-005の予測3（燃焼資産を連結しない限り削減貢献量の指標を維持）も同じ観測で試される。\n     - 削減貢献量の目標が実績水準へ引き上げられた場合、K-TRS-E-004の状態が変わる。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-KANEMATSU-ER-001",
+     "current_state": "登録済み・現行（mixed 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1143,
+   "section": "16.2 新しい観測をどう読むか【上級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- **管工事業の許可の取得や設備会社の買収が開示された場合**：H-TRS-E-001 の反証条件の成立を検討する〔E07-0234〕。",
+   "cited_units": [
+    {
+     "unit_id": "E07-0234",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/07_KANEMATSU.md:626-628",
+     "hypothesis_states": {
+      "H-TRS-E-001": "登録済み・現行（supports 1）"
+     },
+     "content": "4. **設備工事能力の取得シナリオ（引き金：管工事業の許可を持つ設備会社の買収、または兼松サステックの管工事業許可の取得）**\n   - 帰結：H-TRS-E-001の反証条件が成立しうる。空調・換気・熱源への直接接続が初めて生じる。\n   - 現時点での観測：その兆候は確認できない（C-KANEMATSU-E2-012、C-KANEMATSU-ER-006）。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TRS-E-001",
+     "current_state": "登録済み・現行（supports 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1163,
+   "section": "17.1 要点の一覧【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 接続の4経路 | 非施工型の測定・証明、自社保有設備、建物基礎の木材・地盤、出資経由の萌芽 | 〔E07-0238〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E07-0238",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/07_KANEMATSU.md:642-647",
+     "hypothesis_states": {},
+     "content": "2. **「潜在に留まる」という初期仮説は棄却された**\n   - 設備・環境工学との接続は、次の4経路で直接に現れる（V-KANEMATSU-ER-001、V-KANEMATSU-ER-002、V-KANEMATSU-ER-009）。\n     - (a) 冷凍設備JCMと省エネ診断という、非施工型の測定・証明業務\n     - (b) 自社が保有・運転する設備\n     - (c) 建物基礎の木材・地盤\n     - (d) 出資を通じた設備所有型サービスの萌芽"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

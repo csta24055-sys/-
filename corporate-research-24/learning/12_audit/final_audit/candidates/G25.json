@@ -1,0 +1,126 @@
+{
+ "report_id": "G25",
+ "file": "05_integrated_general/G25_ALL.md",
+ "candidates": [
+  {
+   "line": 168,
+   "section": "4.1 クラスタごとの開示の違い【初級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "統合報告書の「企業の基礎構造」は、24社の構造を同じ物差しで並べた表（マトリクス）である。ただし、同じ物差しを当てる前に、クラスタごとに測れるものが違うことを押さえる。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 664,
+   "section": "9.2 改訂した仮説 H-ALL-G-01〜H-ALL-G-06（表5）【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "H-ALL-G-06は「支持された」のでも「棄却された」のでもなく、未検証である。",
+   "cited_units": [
+    {
+     "unit_id": "G25-0255",
+     "kind": "検証",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/25_ALL.md:401-401",
+     "hypothesis_states": {
+      "H-ALL-G-06": "登録済み・現行（検証記録なし）"
+     },
+     "content": "- **H-ALL-G-06**：形成時に三機FY2023・FY2024を使っていない。受注残の厚いFY2023・FY2024の2年に、売上/人（量）と利益率（価格）がともに上がった（C-ALL-GF2-001。旧修正版のC-ALL-GF-005はFY2024の受注残比を欠き、1年としていた）。「量ではなく価格」は、この標本内の観察と合わない。ただしH-ALL-G-06の反証条件（2社とも売上/人が2年連続で+5%超、同時に利益率が横ばい以下）は、三機の利益率が上がっているため発動しない。H-ALL-G-06は未検証のままである。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-ALL-G-06",
+     "current_state": "登録済み・現行（検証記録なし）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 679,
+   "section": "9.3 既存の横断仮説 H-XG-01〜H-XG-05 の状況【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- H-XG-03について、原本は反対方向への傾きは弱く、確定は各社の中計最終年度（2027年以降）であるとする〔G25-0258〕。",
+   "cited_units": [
+    {
+     "unit_id": "G25-0258",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/25_ALL.md:406-406",
+     "hypothesis_states": {
+      "H-XG-03": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+      "H-ALL-G-02": "登録済み・現行（検証記録なし）"
+     },
+     "content": "- **H-XG-03（受け皿）**：W4〜W6の判定はcontradicts 2、mixed 2、支持1。旧版のV-ALL-G-013（contradicts）はV-ALL-GF-006でmixedに訂正した。反対方向への傾きは弱く、確定は各社の中計最終年度（2027年以降）である。後継のH-ALL-G-02を登録した。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-XG-03",
+     "current_state": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-ALL-G-02",
+     "superseded_by": "H-ALL-G-02"
+    }
+   ]
+  },
+  {
+   "line": 858,
+   "section": "12.3 投資の実行率：H-XG-03・H-HVC-G-009・H-TRS-G-07【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "V-ALL-G-001はFY2026通期の確定前の暫定判定である〔G25-0403〕。",
+   "cited_units": [
+    {
+     "unit_id": "G25-0403",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/25_ALL.md:637-637",
+     "hypothesis_states": {},
+     "content": "3. **未確定の判定**：還元反例への判定のうち、V-ALL-G-001（兼松）は、FY2026通期の確定前の暫定判定である。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 1039,
+   "section": "14.3 統合全体の限界【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "3. **未確定の判定**：還元反例への判定のうち、V-ALL-G-001（兼松）は、FY2026通期の確定前の暫定判定である〔G25-0403〕。",
+   "cited_units": [
+    {
+     "unit_id": "G25-0403",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/25_ALL.md:637-637",
+     "hypothesis_states": {},
+     "content": "3. **未確定の判定**：還元反例への判定のうち、V-ALL-G-001（兼松）は、FY2026通期の確定前の暫定判定である。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 1079,
+   "section": "15. 他企業との比較",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "統合報告書そのものが24社の比較である。この節では、原本の比較を「クラスタ間」「クラスタ内」「比較の作法」に分けて整理し直す。数値はすべて統合報告書の単位に基づく。個別の教材にある、統合報告書に無い内容は書き足していない。",
+   "cited_units": [],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

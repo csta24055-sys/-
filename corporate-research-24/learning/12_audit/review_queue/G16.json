@@ -1,0 +1,82 @@
+{
+ "report_id": "G16",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "G16-Q025",
+  "G16-Q042",
+  "G16-Q019",
+  "G16-Q020"
+ ],
+ "audit_candidates": [
+  {
+   "line": 37,
+   "section": "1.2 章の結論の見取り図【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "どの結論も「常にそうなる」という法則ではない。",
+   "cited_units": [
+    {
+     "unit_id": "G16-0134",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/16_KAJIMA.md:275-275",
+     "hypothesis_states": {},
+     "content": "2. 利益率の長期推移の大半は業界共通の局面で説明され、FY2014→FY2016の急増は鹿島固有の改革の成果とは識別できない（C-GCN-G-006、V-KAJIMA-GR-001）。"
+    },
+    {
+     "unit_id": "G16-0135",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/16_KAJIMA.md:276-276",
+     "hypothesis_states": {},
+     "content": "3. 2021〜2024年のコスト急騰期に鹿島の採算低下は同業より浅く、同じ時期にグループ内の専門工事側の採算は上がった（C-GCN-G-026、C-KAJIMA-GR-010）。"
+    },
+    {
+     "unit_id": "G16-0087",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/16_KAJIMA.md:175-175",
+     "hypothesis_states": {
+      "H-GCN-G-009": "旧版（後継: H-OBAYASHI-GR-02・H-TAISEI-GR-01・H-KAJIMA-GR-01・H-VAL-G-04；contradicts 2・inconclusive 1・mixed 3）",
+      "H-KAJIMA-GR-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- K-XG-001 → H-GCN-G-009（固定価格の手持ち工事が厚いほどトラフが深い）：V-KAJIMA-GR-004でmixed。5社で競争受注比率とトラフの深さの順位相関は連結でρ=+0.6、単体でρ=+0.3と正（n=5で弱い）。しかし鹿島は手持ち工事が厚い（約1.61年分）のにトラフが最も浅く、同一グループ内で国内関係会社の採算は上がった。残高の厚さを主変数から外し、契約上の位置と価格改定を条件に加えた改訂版H-KAJIMA-GR-01（v2、registered、未検証）を登録した。"
+    },
+    {
+     "unit_id": "G16-0139",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/16_KAJIMA.md:282-282",
+     "hypothesis_states": {
+      "H-KAJIMA-GR-01": "登録済み・現行（inconclusive 1）",
+      "H-KAJIMA-GR-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- 本タスクで反例5件の原点再検証と、未検証だった登録仮説6件の検証を行い、2件の改訂版（H-KAJIMA-GR-01、H-KAJIMA-GR-02）と反例候補1件（K-KAJIMA-GR-001）を登録した。改訂版は未検証で、FY2026〜FY2028の実績と次のコスト局面で検証される。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 477,
+   "section": "6.5 技術・文化と外部環境の関係【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 理念上のコンプライアンス重視と、事件での一貫した無罪主張・その後の有罪確定は、公式発信と実際の結果が一致しなかった領域である〔G16-0073〕。",
+   "cited_units": [
+    {
+     "unit_id": "G16-0073",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/16_KAJIMA.md:145-145",
+     "hypothesis_states": {},
+     "content": "- 理念上のコンプライアンス重視と、事件での一貫した無罪主張・その後の有罪確定は、公式発信と実際の結果が一致しなかった領域である（C-KAJIMA-G-044）。本稿は法的主張の当否や倫理的評価を行わない。確定後、会社は判断を「厳粛に受け止め」コンプライアンスの徹底を図るとした（C-KAJIMA-GR-007）。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

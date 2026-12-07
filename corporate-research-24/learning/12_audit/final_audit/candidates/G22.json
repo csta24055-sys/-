@@ -1,0 +1,68 @@
+{
+ "report_id": "G22",
+ "file": "03_general/G22_SANKI.md",
+ "candidates": [
+  {
+   "line": 386,
+   "section": "6.7 技術投資とコストへの対応【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 技術投資は自社施設の実証と施工の省人化に向かっている。",
+   "cited_units": [
+    {
+     "unit_id": "G22-0084",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/22_SANKI.md:145-145",
+     "hypothesis_states": {},
+     "content": "- 技術投資は自社施設の実証と施工の省人化に向かっている。研究開発費は売上の1%弱にとどまる（C-SANKI-G-052、M-SANKI-G-017）。技術は単独の収益源ではなく、施工の生産性と受注の競争力を通じて間接的に価値を生む構造とみられる。この点は設備層の研究に委ねる。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 682,
+   "section": "11.8 未検証として残るもの【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- H-HVC-G-009とH-XG-03の三機への確定判定：FY2027有報で判定する〔G22-0116〕。",
+   "cited_units": [
+    {
+     "unit_id": "G22-0116",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/22_SANKI.md:197-197",
+     "hypothesis_states": {
+      "H-SANKI-GR-01": "登録済み・現行（inconclusive 1）",
+      "H-HVC-G-007": "登録済み・現行（inconclusive 1）",
+      "H-HVC-G-009": "旧版（後継: H-ALL-G-03；contradicts 1・mixed 3）",
+      "H-XG-03": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+      "H-XG-01": "旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）"
+     },
+     "content": "次の仮説・予測はまだ検証されていない。H-SANKI-GR-01（作成者は本タスク。別担当のV-VAL-G-040はinconclusiveで、予測1・4と反証条件の判定はFY2026・FY2027の有報〈2027年6月・2028年6月〉を待つ。V-KRV3-G-001は改訂版の1年遅れの閾値には余裕があるが、文言の「1〜2年」のうち2年遅れは他社データの支持を欠くと指摘した）、H-HVC-G-007（期限は2028年3月）、H-HVC-G-009とH-XG-03の三機への確定判定（FY2027有報で判定）、H-XG-01の次の局面での予測。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-HVC-G-009",
+     "current_state": "旧版（後継: H-ALL-G-03；contradicts 1・mixed 3）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-ALL-G-03",
+     "superseded_by": "H-ALL-G-03"
+    },
+    {
+     "hypothesis_id": "H-XG-03",
+     "current_state": "旧版（後継: H-ALL-G-02；contradicts 3・mixed 3・supports 1）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-ALL-G-02",
+     "superseded_by": "H-ALL-G-02"
+    }
+   ]
+  }
+ ],
+ "assumed_value_issues": []
+}

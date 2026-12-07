@@ -1,0 +1,16 @@
+{
+ "label": "qa:E07",
+ "run": "wf_5336a1b1-b56",
+ "agent_id": "a6834300f511b796d",
+ "result": {
+  "report_id": "E07",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E07.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E07.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E07.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "I wrote 76 questions with matching answers, plus 41 flashcards (E07-F001 to F041, each tagged S or A). `python3 -B learning/code/validate.py E07 --stage=qa` returns ok: true with an empty problems list, and all 14 calculation checks pass.\n\n**Breakdown**\n- By type: 一問一答 26, 数理モデル計算 13, 理由説明 8, 新条件への応用 6, 選択 4, 反例解釈 4, 正誤 3, 穴埋め 2, 用語説明 2, 資料・グラフ読み取り 2, 比較 2, 成立条件 2, 因果 1, 記述 1. All 14 types are used.\n- By category: 暗記 32, 構造理解 44.\n- By level: 初級 18, 中級 43, 上級 15.\n- 7 questions are marked `in_textbook: true`, all 初級 (Q001, Q002, Q005, Q007, Q013, Q026, Q076).\n\n**Coverage**\n- The questions and flashcards together cite all 196 units rated S or A in the importance table.\n- Counterexamples covered: K-TRS-E-001 to 006, K-XE-008, K-XE-009 and K-KANEMATSU-ER-001.\n- Revisions covered: the withdrawal of \"the emission factor was the main cause\", the move from H-KANEMATSU-ER-001 to H-VAL-E-005, and narrowing the scope of H-TRS-E-008.\n- Conditions and limits covered: evidence of absence, items not disclosed, where the heat-circuit analogy breaks down, and the scenario triggers.\n\n**Calculations**\n- Most use the original's own numbers: Scope1+2 / Scope3 = 0.44%, 48.4x, 2.35x, −6.19%, −2.4% per company, 0.576 t/m3, 1.02%, 0.033%, 0.418 t/MWh, about 1.30x, 15.0%, and the ±10% band.\n- Three questions use made-up teaching values: circuit A gives 22,994 t, circuit D gives 5,760 t, and an FY2026 electricity figure of 48,500 MWh. Each says 「教材用の仮定値（実データではない）」 in the question text, has `uses_assumed_values` set to true, and has `assumed_values_note` filled in.\n\n**How answers are built**\n- Each answer's reasoning names the textbook section and the unit IDs it relies on.\n- `original_location` (source line ranges in reports/equipment/07_KANEMATSU.md) and `evidence_ids` (C-… IDs) were extracted by script from packets/E07.md. 14 answers have an empty `evidence_ids` list because their units contain no C-… IDs (hypothesis, method and model units).\n- Every hypothesis appears with its ID, version, status and verdict, and none is posed as a law. Each 選択 and 正誤 question has exactly one answer that the textbook text alone supports.\n\nI wrote only these three files and did no git operations. The other changes showing in git status (E03, G16, E25 and others) were not made by me. The generator script is at /tmp/claude-0/s/525046745842/scratchpad/gen_e07.py; re-running it overwrites the three files."
+ }
+}

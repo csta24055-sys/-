@@ -1,0 +1,16 @@
+{
+ "label": "qa:E14",
+ "run": "wf_09f0fd3d-64a",
+ "agent_id": "a3cef243f2f502ca4",
+ "result": {
+  "report_id": "E14",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E14.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E14.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E14.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "問題は56問で、内訳は暗記21問・構造理解35問。教材の18節に入れる in_textbook:true の問題は8問で、すべて初級。\n\n形式の内訳（14形式すべてを使用）：\n- 一問一答 11\n- 数理モデル計算 11\n- 記述 4\n- 理由説明 4\n- 選択 3\n- 用語説明 3\n- 正誤 3\n- 資料・グラフ読み取り 3\n- 反例解釈 3\n- 成立条件 3\n- 比較 3\n- 因果 2\n- 新条件への応用 2\n- 穴埋め 1\n\n網羅：重要度表のS・Aの単位は、すべていずれかの問題の unit_ids に入っている（照合済みで、漏れは0）。主な反例と成立条件・限界も問題にした。\n- 反例：K-RED-E-001、K-RED-E-005→K-MJD-ER-001、K-RED-E-002（「低下」の撤回）、K-XE-004。\n- 成立条件・限界：N×P の成立条件、BEI の丸め幅、比喩が破綻する点、特許名義の未照合、代理指標、WLC の算定前提の非公開、空気清浄度は未確認（不在の証明ではない）。\n\n仮説の扱い：仮説はすべて現状と判定のとおりに扱い、法則としては問うていない。\n- H-RED-E-05 は rejected のままで、棄却理由のうち「低下」が支持を失った。\n- H-MJD-ER-01 は registered だが、独立検証は inconclusive。\n- H-MJD-E-03 は candidate で未決。\n- H-XE-05 は後継版 H-ALL-EF-05 で読み替える。\n\n計算問題：11問すべてに check と expected を付け、検算はすべて一致した。\n- 9問は原本の数値で解く比率・差・倍率の計算。\n- 2問（Q038 の N×P の変化、Q054 のシナリオ5の35%判定）は教材用の仮定値を使う。問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にした。\n\n解答の作り方：解答の original_location と evidence_ids は、units.jsonl から単位ごとの行番号と主張・指標・検証・反例の ID を取り出して自動で入れた。reasoning には教材の節と原本の単位 ID を書いた。選択・正誤は、教材の記述だけでほかの選択肢がはっきり誤りになるように作った。\n\n暗記カード：S・A の論点から47枚を作った（列は card_id・front・back・unit_ids・importance）。\n\n検査：python3 -B learning/code/validate.py E14 --stage=qa の結果は ok:true で、problems は空。\n\n生成に使ったスクリプトは /tmp/claude-0/s/525046745842/scratchpad/build_e14.py に置いた（リポジトリの外）。git 操作はしていない。"
+ }
+}

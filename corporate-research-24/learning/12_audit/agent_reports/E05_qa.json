@@ -1,0 +1,16 @@
+{
+ "label": "qa:E05",
+ "run": "wf_de9941cb-d58",
+ "agent_id": "a01d7b6a0daf0ec3c",
+ "result": {
+  "report_id": "E05",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E05.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E05.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E05.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E05 の問題・解答・暗記カードを書き、`python3 -B learning/code/validate.py E05 --stage=qa` の結果は ok=true、problems は空です。\n\n**問題数**：72 問（暗記 26、構造理解 46）。\n- 水準は初級・中級・上級を混ぜています。\n- 教材 18 節に差し込む問題（in_textbook=true）は 8 問です。\n- 重要度表の S と A の単位は、すべていずれかの問題の unit_ids に入っています（未カバー 0）。\n\n**形式の内訳（14 形式すべて使用）**\n- 一問一答 16\n- 理由説明 12\n- 記述 10\n- 数理モデル計算 8\n- 正誤 4\n- 成立条件 4\n- 反例解釈 4\n- 選択 3\n- 新条件への応用 3\n- 穴埋め 2\n- 因果 2\n- 比較 2\n- 資料・グラフ読み取り 1\n- 用語説明 1\n\n**計算問題（check 付き 11 問、検算はすべて一致）**\n- 原本の数値による計算：Scope1 の比率 550/820、単体の比率 1.13/820、ロケーション基準とマーケット基準の差 (820-807)/820、電力の増加率、2024年度 Scope1（550+31）、2024年度の改訂幅（79.9-71）、Cat11 の比率、Scope2 比率 269/820、のれんの増加率。\n- 仮定値の問題は 2 問です。一つは回路B の残差の分解で、検算式は単項マイナスが使えないため `190+15-230` に書き換えました。もう一つは PUE の計算です。どちらも問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にし、assumed_values_note を付けました。\n\n**扱いの方針**\n- 主要な反例：K-TRG-E-003、K-TRG-E-004、K-XE-010、K-SOJITZ-ER-001（McClure を成果保証型の請負に補正したこと）。\n- 主要な成立条件・限界：結論2・3・5 の留保、交絡と逆因果、標本が 2 回しかないこと、不在の観察、類推の破綻点、R の分類のあいまいさ。\n- 仮説：H-SOJITZ-ER-01 と H-SOJITZ-ER-02 は inconclusive で未確立として扱いました。H-XE-01・03・05 は旧版で、判定は v1 に対するものと明記しました。棄却された主張そのもの（C の単位）は、反証の理由とともに問うだけにし、法則としては問っていません。\n- 選択・正誤：教材の記述だけで、正解以外がはっきり誤りと言えるようにしました。\n- original_location と evidence_ids：units.jsonl から自動で付けました（原本の行範囲と、主張・指標・検証などの ID）。\n\n**暗記カード**：S と A の論点から 52 枚作りました。\n\n**自分で判断した点（照合の際に確認してほしい点）**：Scope2 比率の問題では、H-SOJITZ-ER-01 の予測を「必要条件の形」と読み、連結の属性項が小さくても予測に反しないと答えにしました。原本の予測文の論理形式から導いた読みで、仮説の当否は判定していないと解答に明記しています。\n\n問題・解答は、スクラッチパッドの生成スクリプト（/tmp/claude-0/s/525046745842/scratchpad/gen_e05.py と qs_e05.py）で作りました。指示された 3 ファイル以外は変更しておらず、git 操作もしていません。"
+ }
+}

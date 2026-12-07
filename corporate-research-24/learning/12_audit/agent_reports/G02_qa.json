@@ -1,0 +1,16 @@
+{
+ "label": "qa:G02",
+ "run": "wf_b80fd49c-432",
+ "agent_id": "a60a94f1f885b6dca",
+ "result": {
+  "report_id": "G02",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G02.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G02.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G02.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "G02（関西電力｜総合企業構造研究）の問題 107 問、別ファイルの解答 107 件、暗記カード 70 枚を作りました。`python3 -B learning/code/validate.py G02 --stage=qa` を実行し、ok=true、problems は空です。計算の検算 23 件もすべて一致しました。\n\n**問題の内訳**\n- 区分：暗記 36 問、構造理解 71 問\n- 水準：初級・中級・上級を使い分けています\n- 教材 18 節に差し込む問題（in_textbook=true）：8 問\n- 形式：14 形式をすべて使っています\n  - 一問一答 20、数理モデル計算 17、理由説明 12、正誤 8\n  - 比較 7、資料・グラフ読み取り 7、選択 6、穴埋め 6\n  - 新条件への応用 6、成立条件 5、記述 5、反例解釈 4、用語説明 3、因果 1\n\n**網羅の状況**\n- 重要度表の S 61 単位と A 144 単位は、全部がどれかの問題の unit_ids に入っています。スクリプトで照合し、漏れは 0 でした。\n- 主要な反例を扱っています：FY2015 の黒字転換、FY2012→FY2013、FY2023→FY2024、V-KEPCO-GR-004 の多社同時性、K-KEPCO-GR-001。\n- 主要な成立条件と限界を扱っています：V-KEPCO-GR-005 の下限が予測範囲の境界上にあること、送配電比率の ±10pt、外部資本の寄与 2.8〜4.0pt が幅で示される理由、熱回路の類比が成り立たない点、適用範囲 13.6、限界 14.1〜14.3。\n- 仮説は法則として問わず、原本時点の状態と判定のまま扱っています。\n  - 旧版：H-KEPCO-G-01、G-02、H-XG-04 は棄却・改訂として扱いました。\n  - 登録済み・混合：H-KEPCO-GR-02 は「混合」とし、後継版の最新検証が inconclusive であることも示しました。\n  - 判定不能：H-KEPCO-GR-01。\n  - 未検証：H-KEPCO-G-03、H-PWR-G-05、H-XG-05。\n  - 関電 FY2024 の比約 1.6 は「判定ではない参考の算術」として問い、後継版 H-ALL-G-01 では予測3の対象外になることも扱いました。\n\n**計算問題と仮定値**\n- 計算は原本の数値で行っています。例：損失合計、水準差 797,918、外部資本の割合 47.80%、配当性向 21.99%、送配電比率 30.48%、比 1.63。\n- 仮定値を使う問題は 3 問です（利用率 10pt 低下、燃料が急騰し利用率は不変、低下幅 6pt・r＝1.5）。\n  - 問題文に「教材用の仮定値（実データではない）」と書きました。\n  - uses_assumed_values は true にし、assumed_values_note も付けています。\n  - 燃料急騰の問題は数値計算をしない状況設定なので、check は付けていません。\n\n**解答と暗記カード**\n- 解答の reasoning には、教材の節と単位 ID を書いています。\n- original_location（原本の行）と evidence_ids は、units.jsonl から機械的に付けました。\n- 暗記カードは S と A の論点から 70 枚作り、各カードに unit_ids と重要度を付けています。\n\n**生成スクリプト**\n- 問題・解答：/tmp/claude-0/s/525046745842/scratchpad/gen_g02.py\n- 暗記カード：/tmp/claude-0/s/525046745842/scratchpad/cards_g02.py\n- どちらも作業用で、再生成するときに使えます。\n\n書いたのは上の 3 ファイルだけです。教材・重要度表などほかのファイルは変えておらず、git 操作もしていません。"
+ }
+}

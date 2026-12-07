@@ -1,0 +1,136 @@
+{
+ "report_id": "E03",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "E03-Q071",
+  "E03-Q053",
+  "E03-Q004",
+  "E03-Q059"
+ ],
+ "audit_candidates": [
+  {
+   "line": 390,
+   "section": "6.5 制御の価値を決める二つの条件【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "電力会社が担ったのは評価、実ビルでの実証、制御の仮説づくりで、可変幅を製品に組み込むのはメーカーである〔E03-0056〕。",
+   "cited_units": [
+    {
+     "unit_id": "E03-0056",
+     "kind": "考察",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/equipment/03_CHUBU.md:140-140",
+     "hypothesis_states": {},
+     "content": "- 制御の価値は、機器側の条件（送風機・圧縮機の可変幅）と情報側の条件（負荷予測）の両方がそろって決まる。電力会社が担ったのは評価、実ビルでの実証、制御の仮説づくりで、可変幅を製品に組み込むのはメーカーである（C-CHUBU-E-026、C-CHUBU-ER-011）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 417,
+   "section": "6.9 専門性の分かれ方【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "空調・換気の専門性は、提出会社の研究所（評価・実証）、ミライズ（製品化・販売）、トーエネック（施工）に分かれて形成される〔E03-0081〕。",
+   "cited_units": [
+    {
+     "unit_id": "E03-0081",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/03_CHUBU.md:191-191",
+     "hypothesis_states": {},
+     "content": "- 空調・換気の専門性は、提出会社の研究所（評価・実証）、ミライズ（製品化・販売）、トーエネック（施工）に分かれて形成される。若手・中堅・ベテランの公開実例は取得しておらず、配属・育成の実態は未確認である。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 675,
+   "section": "13.2 仮定【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "1. 本体研究所の空調知識は、論文・実証で代理できる〔E03-0126〕。",
+   "cited_units": [
+    {
+     "unit_id": "E03-0126",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/03_CHUBU.md:268-268",
+     "hypothesis_states": {},
+     "content": "- K_body：本体研究所の空調知識（論文・実証で代理）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 687,
+   "section": "13.3 変数【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| K_body | 本体研究所の空調知識（論文・実証で代理）〔E03-0126〕 | 文献・実証の存在 | 研究所の組織的連続性は未確認〔E03-0075〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E03-0126",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/03_CHUBU.md:268-268",
+     "hypothesis_states": {},
+     "content": "- K_body：本体研究所の空調知識（論文・実証で代理）。"
+    },
+    {
+     "unit_id": "E03-0075",
+     "kind": "事実",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/03_CHUBU.md:183-183",
+     "hypothesis_states": {},
+     "content": "- 研究組織：2014年には、提出会社の技術開発本部エネルギー応用研究所に「お客さま技術グループ 空調・業務環境チーム」があった（C-CHUBU-ER-009）。現在の所属表記「先端技術応用研究所」は書誌情報（C-PWR-E-004）に依拠しており、両者の組織的な連続性は一次資料で未確認。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 703,
+   "section": "13.4 関係（原本の文字図を言葉で表す）【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 本体研究所 K_body | 実証・評価 | メーカー製品〔E03-0132〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E03-0132",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/03_CHUBU.md:276-285",
+     "hypothesis_states": {},
+     "content": "[火力承継 2015-2019] --(G縮小)--> s↑(34.7%→48.8%)\n[送配電投資N↑ 2021-2025] --------> s↑(56.0%→69.0%)\n\n[本体研究所 K_body] --(実証・評価)--> [メーカー製品] --(機器更新 十数年)--> [需要家の運転]\n        |\n        +--(R_legal: 法人境界)--> [ミライズ I_sub: 代替機器] --(経路i)--> 販売kWh↑\n        +--(論文・実証)--------------------------------------(経路ii)--> 需要家kWh↓\n[トーエネック 施工] b≈0.1 ←一般民間市場  /  d≈0.93 ←PG配電"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 706,
+   "section": "13.4 関係（原本の文字図を言葉で表す）【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 本体研究所 K_body | 論文・実証 | 経路(ii) → 需要家kWh↓〔E03-0132〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E03-0132",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/03_CHUBU.md:276-285",
+     "hypothesis_states": {},
+     "content": "[火力承継 2015-2019] --(G縮小)--> s↑(34.7%→48.8%)\n[送配電投資N↑ 2021-2025] --------> s↑(56.0%→69.0%)\n\n[本体研究所 K_body] --(実証・評価)--> [メーカー製品] --(機器更新 十数年)--> [需要家の運転]\n        |\n        +--(R_legal: 法人境界)--> [ミライズ I_sub: 代替機器] --(経路i)--> 販売kWh↑\n        +--(論文・実証)--------------------------------------(経路ii)--> 需要家kWh↓\n[トーエネック 施工] b≈0.1 ←一般民間市場  /  d≈0.93 ←PG配電"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

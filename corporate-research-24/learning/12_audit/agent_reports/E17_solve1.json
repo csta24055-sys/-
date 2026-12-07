@@ -1,0 +1,21 @@
+{
+ "label": "solve1:E17",
+ "run": "wf_c820cd83-def",
+ "agent_id": "ab36daef01b71666d",
+ "result": {
+  "report_id": "E17",
+  "round": 1,
+  "file": "/home/user/-/corporate-research-24/learning/12_audit/rounds/E17_solve1.json",
+  "solved": 62,
+  "not_solvable": [
+   "E17-Q008 (partial: question ② needs the backlog identity, opening backlog + orders - sales = closing backlog, which the textbook never states)",
+   "E17-Q011 (partial: the textbook does not explain why the subsidiary-sales / outsourcing-cost ratio is an upper bound)",
+   "E17-Q062 (partial: section 6.3 does not say which air-side requirement belongs to which facility type)"
+  ],
+  "textbook_issues": 15,
+  "files_read": [
+   "/home/user/-/corporate-research-24/learning/04_equipment/E17_TAISEI.md",
+   "/home/user/-/corporate-research-24/learning/07_questions/E17.json"
+  ]
+ }
+}

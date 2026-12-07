@@ -1,0 +1,16 @@
+{"report_id":"E01",
+"flagged":[],
+"compare_samples":[],
+"solve_samples":[
+{"id":"E01-Q061","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"14.2 の表から①書誌情報の範囲、②書誌データの範囲（予測2）、③関電工の受注構成の範囲・調達先未確認を導け、公式解答と一致。"},
+{"id":"E01-Q032","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"6.2・7.3 から資本面の後退と知識面の継続、資産売却計画によるかは未検定を導け、公式解答と一致。"},
+{"id":"E01-Q004","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"5.3 の訂正からウ。公式解答と一致。"},
+{"id":"E01-Q023","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"①13.85%（原本表記13.8%）、②H-PWR-E-08 への反例 K-XE-001。公式解答と一致（判定 ID V-TEPCO-ER-005 は教材 9.4 では記載が無いが設問は求めていない）。"}
+],
+"audit_candidates":[
+{"line":357,"rules":["R2"],"verdict":"no_issue","detail":"系列名・報数・年・副題（換気性能と CO2 濃度、MERV14、帯電・非帯電フィルタ、長期使用時の捕集率）は E01-0031 の記載どおりで、書誌情報であること（本文未読）は 5.6 冒頭に明示。強めた説明は無い。","before":"","after":""},
+{"line":363,"rules":["R2"],"verdict":"no_issue","detail":"E01-0019 の文とほぼ同文。件数・期間・報数・「題名に負荷平準化を含むものは確認できない」の留保も保たれている。","before":"","after":""},
+{"line":526,"rules":["R2"],"verdict":"no_issue","detail":"E01-0078 の「断定には法人別の収益・人員が必要で、未確認である」と同じ。前文も「原本は…読むのが資料と整合する、とする」と原本の読みとして提示しており強めていない。","before":"","after":""}
+],
+"fixes":[],
+"validator_ok":true}

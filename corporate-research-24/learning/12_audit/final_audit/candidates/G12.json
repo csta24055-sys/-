@@ -1,0 +1,47 @@
+{
+ "report_id": "G12",
+ "file": "03_general/G12_TOBU_REAL_ESTATE.md",
+ "candidates": [
+  {
+   "line": 426,
+   "section": "9.1 仮説の一覧と現状【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "| H-RED-G-009 累積追加型 | v1・registered（現行） | G-04棄却後の代替 | V-TOBU_REAL_ESTATE-GR-008（判定保留） | 〔G12-0089〕 |",
+   "cited_units": [
+    {
+     "unit_id": "G12-0089",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/12_TOBU_REAL_ESTATE.md:165-165",
+     "hypothesis_states": {
+      "H-RED-G-009": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "仮説: H-RED-G-009 累積追加型 / 版・状態: v1・registered / 系譜: G-04棄却後の代替 / 検証（判定）: V-TOBU_REAL_ESTATE-GR-008（判定保留）"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-RED-G-009",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 438,
+   "section": "9.2 現行仮説 H-RED-G-006（v2・登録済み・mixed）：地理の二層【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "1. 2026〜2028年の開発の過半は沿線外の23区になる。",
+   "cited_units": [],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

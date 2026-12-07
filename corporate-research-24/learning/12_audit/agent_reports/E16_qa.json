@@ -1,0 +1,16 @@
+{
+ "label": "qa:E16",
+ "run": "wf_b80fd49c-432",
+ "agent_id": "a440ea029362082b6",
+ "result": {
+  "report_id": "E16",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E16.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E16.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E16.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E16 の問題・解答・暗記カードを作成した。最後に `python3 -B learning/code/validate.py E16 --stage=qa` を実行し、ok=true、problems は空。\n\n**問題数と分類**\n- 問題は 79 問。暗記 39 問、構造理解 40 問。\n- 14 形式をすべて使った。一問一答 28、数理モデル計算 10、理由説明 10、新条件への応用 6、選択 4、成立条件 4、記述 3、資料・グラフ読み取り 3、反例解釈 3、用語説明 2、穴埋め 2、比較 2、正誤 1、因果 1。\n- 18 節「確認問題」に差し込む in_textbook は 8 問で、規約の 5〜8 問の範囲に収まる。\n\n**網羅性**\n- 重要度表の S・A の単位は、すべていずれかの問題の unit_ids に入っている。\n- 主要な反例として K-GCN-E-003、K-KAJIMA-ER-001（台帳記述との食い違いを含む）、ES の K-GCN-E-011・012 を扱った。\n- 成立条件と限界として、n=4、算定規則への依存、比喩の破綻点 4 点、未確認のまま残る事項を扱った。\n\n**仮説の扱い**\n- 仮説は版・状態・判定のとおりに問うた。現行の H-KAJIMA-ER-01（v3）と H-KAJIMA-ER-02（v1）は「登録済み・inconclusive」として扱った。旧版（H-KAJIMA-E-02、H-GCN-E-03、H-KAJIMA-E-03）は改訂の理由として問うた。\n- H-XE-01 の supports は「当該社 W5 による自社への当てはめ」という注意とあわせて問い、どの仮説も法則として問うていない。\n\n**計算問題**\n- 計算問題は 10 問で、すべて check（式と期待値）を付け、検算が一致した。\n- 8 問は原本の数値で計算する。Scope3 の +17.1%、カテゴリ11 の −62.9% と −48.3%、燃料原単位の −20.6%、100万円当たり 0.41MWh、年換算削減比 0.456、研究開発費の売上高比 0.79%、振幅比の倍率 2.23 である。\n- 2 問は教材用の仮定値で、問題文に「教材用の仮定値（実データではない）」と明記し、uses_assumed_values を true にした。\n\n**解答側**\n- original_location（単位 ID と原本の行）と evidence_ids は units.jsonl から自動で入れた。\n- reasoning には、教材の節と単位 ID を書いた。\n\n**暗記カード**\n- 49 枚で、すべて S・A の論点から作った。\n\n**作成時に注意した点**\n- 年換算削減比の問題（Q029）は単体カテゴリ11の値で計算した。原本がどちらの層で比を出したかは教材に書かれていないので、その旨を解答の conditions に記した。\n- 原本の数値から再計算すると表記とずれる 2 か所は、計算問題に使わなかった。Scope1,2 の +5.4% は表の値からは +5.6% になる。グループ Scope1+2 の FY2025 の −8.8% は表の値からは −8.6% になる。\n- 書いたのは上の 3 ファイルだけで、git 操作はしていない。生成に使ったスクリプトはスクラッチパッドに置いた：/tmp/claude-0/s/525046745842/scratchpad/gen_e16.py と /tmp/claude-0/s/525046745842/scratchpad/fc.py。"
+ }
+}

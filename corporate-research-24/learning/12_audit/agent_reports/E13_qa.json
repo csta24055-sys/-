@@ -1,0 +1,16 @@
+{
+ "label": "qa:E13",
+ "run": "wf_b80fd49c-432",
+ "agent_id": "a630f6ed34889142c",
+ "result": {
+  "report_id": "E13",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E13.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E13.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E13.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E13 の問題・解答・暗記カードを書いた。検査 `python3 -B learning/code/validate.py E13 --stage=qa` は ok=true で、problems は空。計算問題 10 問の検算も全部一致した。\n\n問題数は 66 問。暗記 22 問、構造理解 44 問。教材 18 節に差し込む問題（in_textbook=true）は 7 問で、初級中心（Q001〜Q004、Q007、Q008、Q026）。\n\n形式の内訳（14 形式をすべて使用）：\n- 一問一答 12\n- 数理モデル計算 10\n- 理由説明 7\n- 資料・グラフ読み取り 5\n- 選択 4\n- 成立条件 4\n- 比較 4\n- 記述 4\n- 反例解釈 4\n- 穴埋め 3\n- 正誤 3\n- 新条件への応用 3\n- 用語説明 2\n- 因果 1\n\n論点の網羅：\n- 重要度表の S と A の単位は、すべていずれかの問題の unit_ids に入っている（照合済み）。\n- 主要な反例を扱った：K-MEC-ER-001〜003（K-MEC-ER-003 は独立再検証で真の反例と認められていない点を含む）、K-RED-E-003・004・006、K-XE-004。\n- 主要な成立条件・限界を扱った：約 81.3% と 88.4% の区別、境界の不連続、参考比の約 73%、推定の根拠、等価回路の比喩の破綻点、未確認の項目。\n- 仮説は現状（登録済み・旧版・候補・未検証・inconclusive）のとおりに扱い、法則としては問うていない。「supports は仮説の成立を意味しない」も問題にした。\n\n計算問題：\n- 原本の数値でする計算は 7 問：Scope1 の割合 80.71%、2019 年度比の削減率 73.84%、ガス熱量の変化 −7.37%、熱供給 CO2 とグループ Scope1 の比 72.92%、熱供給 CO2 の前年比 −38.28%、排出係数の変化 −10.0%、連動を確認できる範囲 81.3%。\n- 教材用の仮定値を使う問題は 3 問：カテゴリー11 の算定式、Scope1≈G×ε、Scope2≈E×(1−ρ)×f。\n- 仮定の状況を使う新条件への応用は 3 問（Q062〜Q064）。\n- この 6 問は、問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にした。\n\n解答：\n- reasoning には教材の節と原本の単位 ID を書いた。\n- original_location は分解済み原本（packets/E13.md）の行番号から作った。\n- evidence_ids も同じ原本の単位本文の C-／M-／S- ID から取り出した。方法・仮説だけの単位では空になる。\n- 選択・正誤の誤りの選択肢は、どれも教材の記述で誤りと言える。\n\n暗記カードは 56 枚で、S と A の論点だけから作った。\n\n作業ディレクトリには、ほかに E14 の変更や他報告書の未追跡ファイルがあるが、どれも触っていない。git 操作はしていない。生成スクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_e13.py と /tmp/claude-0/s/525046745842/scratchpad/fc.py にある。"
+ }
+}

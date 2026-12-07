@@ -1,0 +1,16 @@
+{
+ "label": "qa:G09",
+ "run": "wf_c820cd83-def",
+ "agent_id": "a7fd52e990b6984dc",
+ "result": {
+  "report_id": "G09",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G09.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G09.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G09.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "G09（住友商事）の問題、解答、暗記カードを作りました。`python3 -B learning/code/validate.py G09 --stage=qa` は ok: true で、problems は空です。計算問題 15 問の検算 check もすべて一致しました。\n\n**問題数と内訳**\n- 問題は 87 問です。暗記が 30 問、構造理解が 57 問です。\n- 教材 18 節に差し込む in_textbook: true の問題は 8 問で、すべて初級です（Q001・Q002・Q004・Q017・Q026・Q033・Q037・Q040）。\n- 14 形式すべてを使いました。\n\n| 形式 | 問題数 |\n|---|---|\n| 一問一答 | 15 |\n| 数理モデル計算 | 12 |\n| 正誤 | 9 |\n| 記述 | 8 |\n| 選択 | 6 |\n| 理由説明 | 6 |\n| 資料・グラフ読み取り | 6 |\n| 反例解釈 | 5 |\n| 成立条件 | 5 |\n| 比較 | 4 |\n| 用語説明 | 3 |\n| 因果 | 3 |\n| 新条件への応用 | 3 |\n| 穴埋め | 2 |\n\n**網羅**\n- 重要度表の S と A の単位は、すべてどれかの問題の unit_ids に入っています。最初は G09-0034 が抜けていたので、FY2008 の問題（Q009）に足しました。\n- 主要な反例として K-TRG-G-04、K-TRG-G-06、K-XG-003〜005、K-SUMITOMO_CORP-GR-001 を扱いました。棄却・不成立と明記された 3 件も扱っています。\n- 成立条件と限界として、類推が破綻する 5 点、一過性の割合が下限であること、権限集約が未確認であること、欠測をゼロ扱いしないこと、会計基準の不連続を扱いました。\n\n**計算**\n- 計算 15 問のうち 4 問は教材用の仮定値を使いました（Q021・Q036・Q063・Q065）。問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にしています。\n- 残りの 11 問は原本の数値から比率・差・倍率を出す計算です。\n\n**仮説の扱い**\n- 旧版、登録済み・現行、本文時点で未検証という状態を、教材 9.1 と 17.3 のとおりに問いました。\n- H-SUMITOMO_CORP-GR-001・002 を当てはめる問題では、未検証であり仮定の上での当てはめにすぎないと conditions に書きました。\n\n**解答の作り方**\n- 解答の original_location と evidence_ids は、packets/G09.md から機械的に入れています。\n- 単位の本文に C- や M- の ID がない問題は、evidence_ids が空です。87 問中 27 問です。\n- reasoning の末尾には、教材の節と原本の単位 ID を付けています。\n\n**暗記カード**\n- 暗記カードは S と A の論点から 53 枚作りました。\n\n作業ディレクトリには他の企業の未コミットの変更もありますが、触っていません。私が変えたのは上の 3 ファイルだけで、git 操作はしていません。生成に使ったスクリプトは scratchpad に置いています（/tmp/claude-0/s/525046745842/scratchpad/gen_g09.py と cards.py）。"
+ }
+}

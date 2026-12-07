@@ -1,0 +1,59 @@
+{
+ "report_id": "E10",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "E10-Q061",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "14.2・12.2 から『－』の意味は未確認と解け、一致。公式解答は ER-002 の判定待ちにも触れる。"
+  },
+  {
+   "id": "E10-Q046",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "11.1 の表と読み方の要点から解け、一致。"
+  },
+  {
+   "id": "E10-Q015",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "5.2 の表（約9,003億円、19.9%）と冷却仕様の不記載。一致。"
+  },
+  {
+   "id": "E10-Q020",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "73,000÷1,861≒39.2倍、別回路。一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 504,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "法則として読まないよう注意する文で、E10-0098（段差2回は事象と同年度、改訂版は inconclusive）・E10-0107（W6V inconclusive、判定窓未到来）と整合。強めた表現はない。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 819,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "モデルの適用は断定のためではなく判定に要る観測を考える手順だと述べる文で、仮説を法則として教えていない。引用単位なし、数値なし。",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

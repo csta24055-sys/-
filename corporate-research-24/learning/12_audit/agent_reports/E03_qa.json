@@ -1,0 +1,16 @@
+{
+ "label": "qa:E03",
+ "run": "wf_b80fd49c-432",
+ "agent_id": "af43324d48007c265",
+ "result": {
+  "report_id": "E03",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E03.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E03.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E03.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E03 の問題・解答・暗記カードを書き、検査は通った。\n\n数と内訳\n- 問題 71 問。暗記 25 問、構造理解 46 問。\n- 形式は 14 種類すべてを使った。一問一答 13、数理モデル計算 8、選択 6、理由説明 6、穴埋め 5、正誤 5、新条件への応用 5、用語説明 4、成立条件 4、反例解釈 4、資料・グラフ読み取り 3、比較 3、記述 3、因果 2。\n- 教材の 18 節に差し込む問題（in_textbook）は 8 問で、全部初級。\n- 暗記カードは 38 枚で、S・A の論点から作った。\n\n検査結果\n- `python3 -B learning/code/validate.py E03 --stage=qa` は ok=true、problems は空。\n- 計算問題 11 問の検算はすべて一致した。\n\n網羅\n- 重要度表の S・A の単位は、すべてどれかの問題の unit_ids に入っている。最初は E03-0002・0086・0091・0106 が漏れていたので、既存の問題に足すか、新しく 2 問作って埋めた。\n- 主要な反例も問うている。K-PWR-E-006、K-PWR-E-007、K-CHUBU-ER-001・002（open から revalidated への状態の変化を含む）、後継版との照合（H-VAL-E-001 の循環、H-ALL-E-01 の反例候補、H-ALL-EF-04 の 20% 上限と下限値の読み）。\n- 主な成立条件と限界も問うている（14.1・14.3、R_legal の類推が破綻する点、書誌だけに依る検定の限界）。\n\n計算問題\n- 原本の数値でやる計算：送配電比率の二段目の割合、送配電投資の倍率、ミライズと PG の比率、トーエネックの空調管工事のグループ向け比率、COP の単純な向上率、Scope3 の割合。\n- 教材用の仮定値を使う問題は 5 問（換気の削減率、価値経路の差し引き、s のモデル、広義のアンカー比率 23%、ミライズ研究費比率の引き金）。問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true、assumed_values_note を入れた。\n\n仮説の扱い\n- 仮説は現状どおりに扱い、法則としては問わない。旧版（H-CHUBU-E-01〜03、H-PWR-E-05・08 など）、現行だが mixed のもの（H-PWR-E-09）、原本では未検証のもの（H-CHUBU-ER-01〜03）を区別した。\n- 選択問題では、他の選択肢がなぜ誤りかを reasoning に教材の記述で示した。\n\nその他\n- original_location と evidence_ids は、units.jsonl から原本の行範囲と証拠 ID を機械的に入れた。\n- 生成に使ったスクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_e03.py。成果物ではない。\n- git 操作はしていない。"
+ }
+}

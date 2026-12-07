@@ -72,7 +72,15 @@ def main() -> int:
                     defects[j["defect"]] += 1
             rounds[n] = {"judged": len(js), **dict(st)}
         fx = AUD / "fixes" / f"{rid}.json"
-        solver[rid] = {"rounds": rounds, "fixes": len(json.loads(fx.read_text(encoding="utf-8"))) if fx.is_file() else 0}
+        rv = AUD / "review" / f"{rid}.json"
+        rvd = json.loads(rv.read_text(encoding="utf-8")) if rv.is_file() else {}
+        for x in rvd.get("flagged", []):
+            if x.get("defect") and x.get("defect") not in ("なし", "", None):
+                defects[cell(x["defect"], 40)] += 1
+        solver[rid] = {"rounds": rounds,
+                       "solve1": (AUD / "rounds" / f"{rid}_solve1.json").is_file(),
+                       "review": {k: dict(Counter(v.get("verdict") for v in rvd.get(k, []))) for k in ("flagged", "compare_samples", "solve_samples", "audit_candidates")},
+                       "fixes": (len(json.loads(fx.read_text(encoding="utf-8"))) if fx.is_file() else 0) + len(rvd.get("fixes", []))}
     (AUD / "solver_summary.json").write_text(json.dumps({"by_report": solver, "defects": dict(defects)}, ensure_ascii=False, indent=1) + "\n",
                                              encoding="utf-8")
     a, g, e = cs["all"], cs["general"], cs["equipment"]
@@ -81,24 +89,30 @@ def main() -> int:
          "全行は 11_coverage/correspondence.csv（単位ごと）にある。網羅は「読んだ記録」ではなく、教材本文の〔単位ID〕による実際の引用と、問題・解答・独立解答の経路で測る。", "",
          "## 1. 三つの指標", "", "> **指標の定義**"]
     L += [f"> {ln}" for ln in cs["definitions"].splitlines() if ln.strip()]
-    L += ["", "| 範囲 | 単位 | 網羅率（全単位） | 網羅率（S・A） | 対応率（S・A：節→問題→解答） | 問題 | 独立解答で判定 | 確認済み | 問題確認率 |",
-          "|---|---|---|---|---|---|---|---|---|"]
+    nval = sum(1 for v in val if v.get("ok"))
+    L += ["", f"機械検査（validate.py：18 節の順序・水準・引用単位の実在・数値の一致・重要度表・問題と解答の 1 対 1・節の実在・解答の漏れ・計算の検算）：{nval}/{len(val)} 章が合格。", "",
+          "| 範囲 | 単位 | 網羅率（全単位） | 網羅率（S・A） | 対応率（S・A：節→問題→解答） | 問題 | 独立解答あり | 独立解答率 | 確認済み | 問題確認率 |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
     for nm, x in (("全体", a), ("一般層", g), ("設備層", e)):
         L.append(f"| {nm} | {x['units']} | {pct(x['coverage_rate_all'])} | {pct(x['coverage_rate_SA'])} | {pct(x['correspondence_rate_SA'])} | "
-                 f"{x['questions']} | {x['questions_judged']} | {x['questions_verified']} | {pct(x['question_confirmation_rate'])} |")
+                 f"{x['questions']} | {x['questions_independent']} | {pct(x['independent_solve_rate'])} | {x['questions_verified']} | {pct(x['question_confirmation_rate'])} |")
+    for k, x in cs.get("cross_questions", {}).items():
+        L.append(f"| 24 社横断問題 {k} | — | — | — | — | {x['questions']} | {x['questions_independent']} | "
+                 f"{pct(x['questions_independent'] / x['questions'] if x['questions'] else None)} | {x['questions_verified']} | "
+                 f"{pct(x['questions_verified'] / x['questions'] if x['questions'] else None)} |")
     L += ["", "### 1.1 重要度別の網羅（全体）", "", "| 重要度 | 単位 | 教材本文で引用 | 網羅率 |", "|---|---|---|---|"]
     for k, v in a["by_importance"].items():
         if v["units"]:
             L.append(f"| {k} | {v['units']} | {v['covered']} | {pct(v['coverage_rate'])} |")
     L += ["", "small: C は「未確認・旧仕様・否定された仮説の主張・対象外」で、消去せず理由とともに correspondence.csv に残している（自動生成の出典表・監査状況の 100 単位を含む）。", ""]
     L += ["## 2. 報告書別の対応", "",
-          "| 報告書 | 企業 | 単位 | S | A | B | C | 網羅率 S・A | 対応率 S・A | 問題 | 確認済み | 問題確認率 | 修正件数 | 機械検査 |",
-          "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+          "| 報告書 | 企業 | 単位 | S | A | B | C | 網羅率 S・A | 対応率 S・A | 問題 | 独立解答あり | 確認済み | 問題確認率 | 修正件数 | 機械検査 |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     vok = {v["report_id"]: v for v in val}
     for rid, x in cs["by_report"].items():
         bi = x["by_importance"]
         L.append(f"| {rid} | {REPS[rid]['company_name']} | {x['units']} | {bi['S']['units']} | {bi['A']['units']} | {bi['B']['units']} | {bi['C']['units']} | "
-                 f"{pct(x['coverage_rate_SA'])} | {pct(x['correspondence_rate_SA'])} | {x['questions']} | {x['questions_verified']} | "
+                 f"{pct(x['coverage_rate_SA'])} | {pct(x['correspondence_rate_SA'])} | {x['questions']} | {x['questions_independent']} | {x['questions_verified']} | "
                  f"{pct(x['question_confirmation_rate'])} | {solver[rid]['fixes']} | {'合格' if vok.get(rid, {}).get('ok') else '不合格: ' + cell('; '.join(vok.get(rid, {}).get('problems', ['未実行'])), 60)} |")
     # S/A で教材本文に無いもの
     gaps = [r for r in diff if r["importance"] in ("S", "A")]
@@ -123,28 +137,58 @@ def main() -> int:
             top = Counter(re.sub(r"[0-9０-９.、，]+", "", r["treatment"])[:30] for r in by_imp[k]).most_common(4)
             L.append(f"| {k or '未判定'} | {len(by_imp[k])} | " + "、".join(f"{cell(t, 30)}（{n}）" for t, n in top) + " |")
     # 独立解答
-    L += ["", "## 5. 独立の解き手による検証", "",
-          "各報告書の手順は次のとおり。",
-          "1. 第 1 回：別のエージェントが、教材と問題だけで全問を解いた。解答・原本は渡していない。",
-          "2. 照合担当が、その答えを公式解答・原本と照らして判定し、欠陥を直した。",
-          "3. 第 2 回：直した問題と通らなかった問題を、新しい解き手がもう一度解いた。",
-          "4. 照合担当が最終判定をした。", "",
-          "最終判定で fixed のまま残った問題は、再確認されていない。そのため確認済みには数えていない。", "",
-          "| 欠陥の種類（全報告書・全回） | 件数 |", "|---|---|"]
+    qv = list(csv.DictReader((COV / "question_verification.csv").open(encoding="utf-8"))) if (COV / "question_verification.csv").is_file() else []
+    qst = Counter(r["status"] for r in qv)
+    L += ["", "## 5. 問題の確認（機械検査を優先し、AI の確認は指摘箇所・抜き取りに限定）", "",
+          "確認は次の順で行った。全問を機械検査し、AI による確認は、機械で判断できない箇所・解き手が指摘した箇所・代表的な問題の抜き取りに限った。",
+          "1. 機械検査：全 50 章と横断問題で validate.py を実行した（問題と解答の 1 対 1、節の実在、解答の漏れ、計算問題の検算、引用単位と数値の一致）。",
+          "2. パイロット 2 章（G15・E20）：独立の解き手が教材と問題だけで全問を解き、照合担当が判定・修正し、再解答と最終判定まで行った（2 回）。",
+          "3. 26 章：独立の解き手が教材と問題だけで全問を解いた（第 1 回）。その答えを公式解答と機械照合し（review_queue.py：選択・正誤・計算・短答）、"
+          "解き手が「教材だけでは一部しか解けない」とした問題、欠陥を指摘した問題、機械照合で不一致の問題を、確認担当が原本と照らして判定・修正した。"
+          "指摘の無い記述式からは各章 2 問を抜き取り、解き手の答えと公式解答を照合した。",
+          "4. 残る 22 章と横断問題：機械検査に加え、各章 4 問（横断問題は各層 6 問）を抜き取り、確認担当が教材だけで解いた後に公式解答と照合した。",
+          "5. 当初計画の第 1 回照合・第 2 回再解答・最終照合（26 章分）は、重複する反復検査として省略した（2026-12-07、利用者の指示による）。", "",
+          "確認状態の定義は 11_coverage/coverage_summary.json の definitions、問題ごとの状態は 11_coverage/question_verification.csv にある。"
+          "確認者が直した問題（review_fixed・sample_fixed・judged_fixed）は、直した後の再解答をしていないため確認済みには数えない。", "",
+          "| 確認状態 | 問題数 |", "|---|---|"]
+    L += [f"| {k} | {v} |" for k, v in sorted(qst.items())]
+    L += ["", "| 欠陥の種類（照合・確認担当の判定、全章） | 件数 |", "|---|---|"]
     L += [f"| {k} | {v} |" for k, v in defects.most_common()]
-    L += ["", "| 報告書 | 第 1 回（判定数・pass・fixed・solver_error） | 第 2 回 | 修正件数 |", "|---|---|---|---|"]
-    for rid, s in solver.items():
+    L += ["", "| 報告書 | 独立解答（第 1 回） | パイロットの照合（第 1 回・第 2 回：判定数・pass・fixed・solver_error） | 指摘の確認（pass・fixed・solver_error） | 抜き取り | 最終監査候補（no_issue・fixed・left） | 修正件数 |",
+          "|---|---|---|---|---|---|---|"]
+    for rid, s_ in solver.items():
         def r_(n):
-            x = s["rounds"].get(n)
+            x = s_["rounds"].get(n)
             return "—" if not x else f"{x['judged']}・{x.get('pass', 0)}・{x.get('fixed', 0)}・{x.get('solver_error', 0)}"
-        L.append(f"| {rid} | {r_(1)} | {r_(2)} | {s['fixes']} |")
+        rv_ = s_["review"]
+        fl = rv_["flagged"]
+        smp = Counter()
+        for k in ("compare_samples", "solve_samples"):
+            smp.update(rv_[k])
+        ac = rv_["audit_candidates"]
+        L.append(f"| {rid} | {'全問' if s_['solve1'] else '—'} | {r_(1)}／{r_(2)} | "
+                 f"{fl.get('pass', 0)}・{fl.get('fixed', 0)}・{fl.get('solver_error', 0)} | "
+                 f"{sum(smp.values())} 問（一致 {smp.get('pass', 0)}） | {ac.get('no_issue', 0)}・{ac.get('fixed', 0)}・{ac.get('left_with_reason', 0)} | {s_['fixes']} |")
     # 修正の反映表
-    L += ["", "## 6. 監査で見つかった不足と反映（全件）", "", "| 報告書 | 回 | 指摘 | 反映 |", "|---|---|---|---|"]
-    for rid in sorted(REPS):
+    L += ["", "## 6. 監査で見つかった不足と反映（全件）", "", "| 報告書 | 段階 | 指摘 | 反映 |", "|---|---|---|---|"]
+    for rid in list(sorted(REPS)) + ["G-X", "E-X"]:
         fx = AUD / "fixes" / f"{rid}.json"
         if fx.is_file():
             for f in json.loads(fx.read_text(encoding="utf-8")):
-                L.append(f"| {rid} | {f.get('round')} | {cell(f.get('finding'), 120)} | {cell(f.get('fix'), 120)} |")
+                L.append(f"| {rid} | 照合 第{f.get('round')}回 | {cell(f.get('finding'), 120)} | {cell(f.get('fix'), 120)} |")
+        rv = AUD / "review" / f"{rid}.json"
+        if rv.is_file():
+            for f in json.loads(rv.read_text(encoding="utf-8")).get("fixes", []):
+                L.append(f"| {rid} | 確認 | {cell(f.get('reason'), 120)} | {cell(str(f.get('file', '')) + '：' + str(f.get('change', '')), 120)} |")
+    # 最終監査候補
+    cand = json.loads((AUD / "final_audit" / "candidates_summary.json").read_text(encoding="utf-8")) if (AUD / "final_audit" / "candidates_summary.json").is_file() else {}
+    rq = json.loads((AUD / "review_queue" / "summary.json").read_text(encoding="utf-8")) if (AUD / "review_queue" / "summary.json").is_file() else {}
+    L += ["", "## 6.1 論理監査の候補（機械抽出）と判定", "",
+          "audit_candidates.py が、仮説を法則扱いしている疑い（R1）、原本より強い説明の疑い（R2）、棄却・旧版仮説の扱い（R3）、仮説の状態語の食い違い（R4）、"
+          "根拠未引用の数値（R5）、層の混同（R6）、仮定値の明示（R7）を全章から機械抽出した。R3・R7 は機械判定、R5 は数値が同じ章の原本単位に現れるかを機械で確かめ、"
+          "現れない数値だけを確認に回した。R1・R2・R4・R6 は確認担当が引用単位の原文と照合して判定した。", "",
+          f"- 機械抽出（最新）：{json.dumps(cand.get('total', {}), ensure_ascii=False)}",
+          f"- 確認に回した件数（review_queue）：{rq.get('total', {}).get('audit_candidates', '—')}", ""]
     # 仮説
     st = Counter((r["current_state"].split("（")[0], r["reflected_in_materials"]) for r in hyp)
     L += ["", "## 7. 全 473 仮説の扱い", "",
@@ -166,7 +210,7 @@ def main() -> int:
     L += ["## 9. 公開してよいかの機械的な点検", "", ("問題なし（秘密らしい文字列なし）。" if not pv else "；".join(pv)), "",
           "原本の不変：`python3 -B learning/code/manifest.py --check` で、報告書・台帳 1,025 ファイルが固定時点と同一であることを確かめる。", ""]
     (AUD / "網羅・問題対応監査表.md").write_text("\n".join(L) + "\n", encoding="utf-8")
-    print(f"監査表を書いた（S・A の欠落 {len(gaps)}、反例・制約の欠落 {len(kx)}、欠陥 {sum(defects.values())}）")
+    print(f"監査表を書いた（S・A の欠落 {len(gaps)}、反例・制約の欠落 {len(kx)}、欠陥 {sum(defects.values())}、確認状態 {dict(qst)}）")
     return 0
 
 

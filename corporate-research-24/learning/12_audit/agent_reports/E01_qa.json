@@ -1,0 +1,16 @@
+{
+ "label": "qa:E01",
+ "run": "wf_09f0fd3d-64a",
+ "agent_id": "a3ba516dbd7190452",
+ "result": {
+  "report_id": "E01",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E01.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E01.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E01.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E01 の問題・解答・暗記カードを書き、`python3 -B learning/code/validate.py E01 --stage=qa` を実行した。結果は ok=true、problems は空。計算問題 12 問の検算もすべて一致した。\n\n問題数は 72 問（暗記 26、構造理解 46）。水準は初級・中級・上級の 3 段階に分けた。教材の 18 節に入る問題（in_textbook=true）は 7 問で、すべて初級（Q001〜Q007）。\n\n形式の内訳は次のとおりで、14 形式すべてを使った：\n- 一問一答 17\n- 数理モデル計算 12\n- 選択 6\n- 新条件への応用 6\n- 理由説明 5\n- 記述 5\n- 成立条件 5\n- 正誤 4\n- 比較 3\n- 反例解釈 3\n- 資料・グラフ読み取り 2\n- 因果 2\n- 穴埋め 1\n- 用語説明 1\n\n範囲：\n- 重要度表の S・A の単位は、すべて少なくとも 1 問の unit_ids に入っている。最初に E01-0005 と E01-0112 が漏れていたので、関係会社の議決権の問題と Scope2 の問題に足した。\n- 反例は K-PWR-E-001〜004、K-XE-001〜003、K-TEPCO-ER-001・002 をすべて扱った。\n- 成立条件・限界は、比喩が破綻する点、関係 4 の 47.2% という期間の限定、原子力建屋の安全制約、WLC、14.1 の限界 6 項目、14.2 の結論の条件を扱った。\n\n仮説の扱い：\n- 状態は、旧版・登録済み・統合版（未検証）・後継版（検証記録なし）を教材 9.1・11.9・12.4 のとおりに書いた。\n- H-PWR-E-04 は supports から inconclusive に変わった経緯で問う。H-TEPCO-ER-01 は「否定側のみ支持」として扱った。\n- 仮説を法則として問う問題はない。\n\n数理モデル計算：\n- 原本の数値でできる比率・差・倍率の計算が 11 問。\n- 教材用の仮定値を使う問題は 1 問（Q019、仮想の会社 X の送配電比率の分解）。問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values=true、assumed_values_note を付けた。\n\nその他：\n- 新条件への応用で使う会社 Y や仮の観測は、原本の観測ではないと解答に書いた。\n- 解答の reasoning には教材の節と単位 ID を書いた。original_location は units.jsonl の原本の行範囲から作った。evidence_ids は引用した単位の本文から C・M・V・K・X・S の ID を自動で抜き出した。\n- 暗記カードは 48 枚（S 33、A 15）。\n- 書いたのはこの 3 ファイルだけで、git 操作はしていない。\n- 作成に使ったスクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_e01.py と /tmp/claude-0/s/525046745842/scratchpad/fc.py にある。"
+ }
+}

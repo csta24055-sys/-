@@ -1,0 +1,189 @@
+{
+ "report_id": "G21",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "G21-Q071",
+  "G21-Q020",
+  "G21-Q003",
+  "G21-Q066"
+ ],
+ "audit_candidates": [
+  {
+   "line": 386,
+   "section": "5.5 FY2026期間（2025-10〜2026-09）と2026年の事象【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 新分野の発表は、陸上養殖の実証、Smartsilk商標による3社連携、NEDO共同研究の採択、核融合実証装置向け冷却水設備工事の受注で、計4件程度である〔G21-0033〕。",
+   "cited_units": [
+    {
+     "unit_id": "G21-0033",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/21_SHINRYO.md:76-76",
+     "hypothesis_states": {},
+     "content": "- 新分野の発表は、陸上養殖の実証、Smartsilk商標による3社連携、NEDO共同研究の採択、核融合実証装置向け冷却水設備工事の受注で、計4件程度である（C-SHINRYO-GR-007、C-SHINRYO-G-036）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 628,
+   "section": "9.3 分配と資本の系譜：H-SHINRYO-G-02 → H-HVC-G-003 → H-SHINRYO-GR-02【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "- 反証条件：単体の有形固定資産が20,000百万円超へ戻るなら、移転仮説（H-SHINRYO-GR-02）は棄却される〔G21-0165〕。",
+   "cited_units": [
+    {
+     "unit_id": "G21-0165",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/21_SHINRYO.md:359-359",
+     "hypothesis_states": {
+      "H-SHINRYO-GR-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **条件D（再編の完了）**：持株会社への集約計画は2027年9月までとされるが、これは未確認情報である。単体の有形固定資産が5,000百万円未満のまま、新本社の賃借関係が公表されるなら、「事業会社＝資産軽量、不動産＝持株会社」の構造が固定される。有形固定資産が20,000百万円超へ戻るなら、移転仮説（H-SHINRYO-GR-02）は棄却される。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-SHINRYO-GR-02",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 640,
+   "section": "9.4 粗利率の局面の系譜：H-HVC-G-008 → H-SHINRYO-GR-01、および H-XG-01【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "- 反証条件：FY2026の連結粗利率が18%未満に戻り、同業が22%以上を維持すれば、H-SHINRYO-GR-01は棄却される〔G21-0163〕。",
+   "cited_units": [
+    {
+     "unit_id": "G21-0163",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/21_SHINRYO.md:357-357",
+     "hypothesis_states": {
+      "H-SHINRYO-G-01": "候補・現行（inconclusive 1・supports 1）",
+      "H-SHINRYO-GR-01": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **条件B（固有の一時要因）**：引き金は、FY2026の連結粗利率が18%未満に戻り、同業が22%以上を維持することである。この場合、FY2025の跳ね上がりは特定案件の完成や見積変更による一時効果だったことになり、H-SHINRYO-G-01の持続仮説とH-SHINRYO-GR-01は棄却される。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-SHINRYO-GR-01",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 794,
+   "section": "12.1 反例とその扱い【中級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "原仮説の「大半を分配」は棄却し、改訂版（H-SHINRYO-GR-02）では累計で予測する（V-SHINRYO-GR-002）〔G21-0125〕。",
+   "cited_units": [
+    {
+     "unit_id": "G21-0125",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/21_SHINRYO.md:283-283",
+     "hypothesis_states": {
+      "H-SHINRYO-GR-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **K-HVC-G-005**（新菱FY2021〜FY2024の分配率は約47%）。単体データで年次に分解すると、0〜135%の不規則な分配だった。原仮説の「大半を分配」は棄却し、改訂版（H-SHINRYO-GR-02）では累計で予測する（V-SHINRYO-GR-002）。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-SHINRYO-GR-02",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1056,
+   "section": "16.2 条件A〜G【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "有形固定資産が20,000百万円超へ戻ればH-SHINRYO-GR-02は棄却 | 〔G21-0165〕 |",
+   "cited_units": [
+    {
+     "unit_id": "G21-0165",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/21_SHINRYO.md:359-359",
+     "hypothesis_states": {
+      "H-SHINRYO-GR-02": "登録済み・現行（inconclusive 1）"
+     },
+     "content": "- **条件D（再編の完了）**：持株会社への集約計画は2027年9月までとされるが、これは未確認情報である。単体の有形固定資産が5,000百万円未満のまま、新本社の賃借関係が公表されるなら、「事業会社＝資産軽量、不動産＝持株会社」の構造が固定される。有形固定資産が20,000百万円超へ戻るなら、移転仮説（H-SHINRYO-GR-02）は棄却される。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-SHINRYO-GR-02",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1117,
+   "section": "17.3 よくある誤解【上級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 誤解：「デフレーターとの2年遅れの相関で価格改定の遅れが証明された」。",
+   "cited_units": [
+    {
+     "unit_id": "G21-0100",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/21_SHINRYO.md:245-245",
+     "hypothesis_states": {},
+     "content": "- 9月決算の新菱をデフレーター年度へ整列すると、粗利率の変化との相関は同年で負、2年遅れで正だった（C-SHINRYO-GR-006。n=5の記述統計）。"
+    },
+    {
+     "unit_id": "G21-0149",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/21_SHINRYO.md:326-326",
+     "hypothesis_states": {},
+     "content": "熱回路の類推: 時間遅れ / 新菱での変数: 価格改定の約2年遅れ（k=2）、育成の遅れ、研究→事業化 / 観測可否・証拠: k=2は弱く整合（C-SHINRYO-GR-006）"
+    },
+    {
+     "unit_id": "G21-0153",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/21_SHINRYO.md:343-343",
+     "hypothesis_states": {},
+     "content": "- コスト局面への反応は、同年で負、2年遅れで正（連結r=−0.39/+0.27、n=5）。V-SHINRYO-GR-008で部分成立。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

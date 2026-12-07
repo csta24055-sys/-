@@ -1,0 +1,16 @@
+{
+ "label": "qa:G23",
+ "run": "wf_5336a1b1-b56",
+ "agent_id": "a0a0076000bd8601d",
+ "result": {
+  "report_id": "G23",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G23.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G23.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G23.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "I wrote 69 questions (G23-Q001 to Q069), their answers in a separate file, and 43 flashcards (G23-F001 to F043, made from S and A points). `python3 -B learning/code/validate.py G23 --stage=qa` returns ok: true with an empty problems list. All 13 calculation checks match.\n\n**Coverage:** every S and A unit in the importance table appears in at least one question's unit_ids. This includes the main counterexamples (K-EIC-G-001/002/003/004/005/006/010), the W7 check against the business-suspension explanation, the limits of the structure model in 13.7, and the main limits in 14.1.\n\n**Categories:** 31 memorization (暗記) and 38 structural understanding (構造理解).\n\n**Format breakdown:** 一問一答 8, 数理モデル計算 8, 正誤 7, 資料・グラフ読み取り 6, 選択 6, 記述 6, 理由説明 6, 比較 5, 穴埋め 4, 新条件への応用 4, 反例解釈 3, 成立条件 3, 因果 2, 用語説明 1. All 14 formats are used.\n\n**Questions inserted into section 18 of the textbook (in_textbook: true):** 7 — Q001, Q002, Q003, Q007, Q013, Q016 (all 初級) and Q040 (中級).\n\n**Calculations:**\n- Ten use figures from the source: ratio-point differences, the share of the decline before the suspension (80.72%), operating margins, payout vs. capex (1.31x), wage change rates, the receipts share, the stock-price multiple, and the overshoot of the mid-term target.\n- Four use assumed values: r=N/(N+P), u=S/C, the scenario 4 headcount-cut threshold, and the scenario 3 deflator case. Each says 「教材用の仮定値（実データではない）」 in the question text, sets uses_assumed_values to true, and fills in assumed_values_note.\n\n**Hypotheses:** each answer states the current status and verdict as the source gives it, and none is framed as a law. H-EIC-G-001 is rejected; H-EIC-G-002 is supports (interim); H-EIC-G-003 is mixed; H-EIC-G-004 and H-EIC-G-010 are inconclusive; H-XG-01 is an old version whose successor is unverified; and for H-EIC-G-009 the source gives no verdict value.\n\n**Single correct answer:** each 選択 and 正誤 question can be settled from the textbook text alone.\n\n**Answer fields:** every reasoning field cites the textbook section and unit IDs. original_location (source line numbers) and evidence_ids were pulled automatically from the packet.\n\n**Things to note:**\n- 22 answers have empty evidence_ids. Their units are hypothesis or verification records that cite no claim IDs (C-/M-), so there was nothing to pull.\n- I did not run git. The generator scripts are in the scratchpad: /tmp/claude-0/s/525046745842/scratchpad/gen_g23.py and /tmp/claude-0/s/525046745842/scratchpad/fc_g23.py."
+ }
+}

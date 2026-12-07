@@ -1,0 +1,128 @@
+{
+ "report_id": "E08",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "E08-Q063",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "16.1・9.2 から経路A=支持、経路B=棄却条件と解け、公式解答と一致。"
+  },
+  {
+   "id": "E08-Q058",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "13.4 導出1 から解け、公式解答と一致。"
+  },
+  {
+   "id": "E08-Q009",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "5.2・14.3 から誤り（IIJ技術、PUE未確認、40%は見込み）と解け、一致。"
+  },
+  {
+   "id": "E08-Q023",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "484/884≒54.75%。公式解答と一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 53,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "fixed",
+   "detail": "E08-0198 は判定 needs_fix、E08-0199 は『再検証待ち』を記す。教材は判定と再検証待ちを落としており、監査で一致確認＋修正完了と読める点が原本より強い。原本の記載を補った。",
+   "before": "独立監査（AUDIT-equipment-B1-W7、2026-12-06）では、…一致を確認された。…GHG表を読み直した〔E08-0199〕。",
+   "after": "独立監査（AUDIT-equipment-B1-W7、2026-12-06、判定 needs_fix）では、…一致を確認された。…GHG表を読み直した。修正は再検証待ちである〔E08-0199〕。"
+  },
+  {
+   "line": 217,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E08-0012 の文とほぼ同文。強めた表現なし。弱い証拠である旨も同節末で注記済み。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 389,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E08-0024（考察）と同文。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 459,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E08-0099 と同内容で、直前に『原本の考察であり仮説の段階』と明記。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 574,
+   "rules": [
+    "R1"
+   ],
+   "verdict": "no_issue",
+   "detail": "『支持』が法則の確立を意味しないと注意する文で、R1 の逆。限定（弱、識別力なし）も E08-0126 のとおり。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 807,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "E08-0163 と同値（約2年、2015年7月→2017年7月）。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 929,
+   "rules": [
+    "R4"
+   ],
+   "verdict": "fixed",
+   "detail": "条件付き経路（〜ならば棄却）として書かれており状態の誤りではないが、16.1 では版と現状の検証状態が添えられていなかった。在庫表（v2、registered、inconclusive 1）に合わせ、経路Aの初出に版と状態を添えた。",
+   "before": "この場合、H-TOYOTA_TSUSHO-ER-01は支持される。",
+   "after": "この場合、H-TOYOTA_TSUSHO-ER-01（v2。現時点の検証 V-VAL-E-006 は未決（inconclusive）、9.2 節）は支持される。"
+  }
+ ],
+ "fixes": [
+  {
+   "file": "04_equipment/E08_TOYOTA_TSUSHO.md",
+   "change": "1.3 節：独立監査の判定 needs_fix と、修正が再検証待ちであることを追記",
+   "reason": "R2：原本より強い説明（監査・修正の状態の省略）",
+   "unit_ids": [
+    "E08-0198",
+    "E08-0199"
+   ]
+  },
+  {
+   "file": "04_equipment/E08_TOYOTA_TSUSHO.md",
+   "change": "16.1 節 経路A：H-TOYOTA_TSUSHO-ER-01 に版（v2）と検証状態（V-VAL-E-006 inconclusive）を添えた",
+   "reason": "仮説に版と検証状態を添える",
+   "unit_ids": [
+    "E08-0175",
+    "E08-0137"
+   ]
+  }
+ ],
+ "validator_ok": true
+}

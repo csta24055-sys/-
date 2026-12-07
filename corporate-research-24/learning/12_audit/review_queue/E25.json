@@ -1,0 +1,175 @@
+{
+ "report_id": "E25",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "E25-Q086",
+  "E25-Q050",
+  "E25-Q012",
+  "E25-Q048"
+ ],
+ "audit_candidates": [
+  {
+   "line": 598,
+   "section": "9.2 知識の所在：H-ALL-E-01（M1′）【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "中部電力では研究所が評価・実証を担い、設計・施工・運転はグループ会社が担う（V-CHUBU-ER-008、混合）〔E25-0140〕。",
+   "cited_units": [
+    {
+     "unit_id": "E25-0140",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/25_ALL.md:201-201",
+     "hypothesis_states": {
+      "H-ALL-E-01": "登録済み・現行（検証記録なし）",
+      "H-VAL-E-001": "登録済み・現行（検証記録なし）"
+     },
+     "content": "1. 知識の所在（M1′、H-ALL-E-01）：建物設備の領域で技術判断を担う本体に知識が現れる。電源開発の本体は技術者・運転者だが発電・土木の領域であり（C-JPOWER-ER-001）、東電設計は設計会社でも建物設備ではない（C-TEPCO-ER-010）。三菱地所本体は資本保有体だが、所有者として窓改修の実測やBEMS運用を論文化している（C-MEC-ER-005、C-MEC-ER-003）。ただしRUN-ALL-EF-02の役割符号で当てはめると（標本内）、設計・施工・運転（または所有者計測）に限る符号では東京電力215・関西電力126・中部電力111件（役割なしと予測されるが多い）とエクシオ0件・住友商事1件（役割ありと予測されるが少ない）の5社、評価の役割を含める符号でもエクシオ・住友商事・丸紅・伊藤忠の4社が合わない。電力会社の件数は名義の部分一致でグループ会社を含み（C-TEPCO-ER-010では東京電力HD単独149件）、本体の研究所・評価の役割をどう符号化するかで判定が変わる。後継版確認（shared/models/equipment_successor_che"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 895,
+   "section": "12.5 一般層の正本反例との照合【中級】",
+   "rules": [
+    "R6"
+   ],
+   "sentence": "正本の反例台帳には、一般層の反例 K-EXEO-GR-001 がある（同型の命題 H-XG-01 への反例。",
+   "cited_units": [
+    {
+     "unit_id": "E25-0206",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/25_ALL.md:303-303",
+     "hypothesis_states": {
+      "H-XG-01": "旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）",
+      "H-ALL-G-05": "登録済み・現行（検証記録なし）",
+      "H-ALL-E-02": "登録済み・現行（検証記録なし）"
+     },
+     "content": "正本の反例台帳には一般層の反例K-EXEO-GR-001（同型の命題H-XG-01への反例。H-XG-01は一般層の統合でH-ALL-G-05に改訂。本稿は層の独立のため内容を参照しない。台帳上のstatusはrevalidated）がある。統合監査の要約によれば、エクシオの連結営業利益率はFY2022に7.12%→5.19%（−1.94pt）と低下し、会社は資材価格の高騰と不採算案件を要因に挙げており、「専門工事層は逼迫期に採算を落とさない」は通信キャリアが単価・発注量を決める専門工事会社には当てはまらない可能性を示す。本稿は層の独立性のため一般層の記録の本文を読んでいない（IDの存在のみ確認）ので、照合はこの要約の範囲にとどめる。考察：この内容は、設備層の反例K-EXEO-ER-002（エクシオは電気・通信でも繰越代理と同方向）と同じ方向で、H-ALL-E-02の「専門工事会社」の適用範囲を、受注時に価格を決め直せる工種に限ることを支持する。顧客が単価・発注量を決める工種（通信キャリア向け）は適用範囲の外に置く。"
+    },
+    {
+     "unit_id": "E25-0206",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/25_ALL.md:303-303",
+     "hypothesis_states": {
+      "H-XG-01": "旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）",
+      "H-ALL-G-05": "登録済み・現行（検証記録なし）",
+      "H-ALL-E-02": "登録済み・現行（検証記録なし）"
+     },
+     "content": "正本の反例台帳には一般層の反例K-EXEO-GR-001（同型の命題H-XG-01への反例。H-XG-01は一般層の統合でH-ALL-G-05に改訂。本稿は層の独立のため内容を参照しない。台帳上のstatusはrevalidated）がある。統合監査の要約によれば、エクシオの連結営業利益率はFY2022に7.12%→5.19%（−1.94pt）と低下し、会社は資材価格の高騰と不採算案件を要因に挙げており、「専門工事層は逼迫期に採算を落とさない」は通信キャリアが単価・発注量を決める専門工事会社には当てはまらない可能性を示す。本稿は層の独立性のため一般層の記録の本文を読んでいない（IDの存在のみ確認）ので、照合はこの要約の範囲にとどめる。考察：この内容は、設備層の反例K-EXEO-ER-002（エクシオは電気・通信でも繰越代理と同方向）と同じ方向で、H-ALL-E-02の「専門工事会社」の適用範囲を、受注時に価格を決め直せる工種に限ることを支持する。顧客が単価・発注量を決める工種（通信キャリア向け）は適用範囲の外に置く。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-XG-01",
+     "current_state": "旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-ALL-G-05",
+     "superseded_by": "H-ALL-G-05"
+    }
+   ]
+  },
+  {
+   "line": 895,
+   "section": "12.5 一般層の正本反例との照合【中級】",
+   "rules": [
+    "R6"
+   ],
+   "sentence": "H-XG-01 は一般層の統合で H-ALL-G-05 に改訂）〔E25-0206〕。",
+   "cited_units": [
+    {
+     "unit_id": "E25-0206",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/25_ALL.md:303-303",
+     "hypothesis_states": {
+      "H-XG-01": "旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）",
+      "H-ALL-G-05": "登録済み・現行（検証記録なし）",
+      "H-ALL-E-02": "登録済み・現行（検証記録なし）"
+     },
+     "content": "正本の反例台帳には一般層の反例K-EXEO-GR-001（同型の命題H-XG-01への反例。H-XG-01は一般層の統合でH-ALL-G-05に改訂。本稿は層の独立のため内容を参照しない。台帳上のstatusはrevalidated）がある。統合監査の要約によれば、エクシオの連結営業利益率はFY2022に7.12%→5.19%（−1.94pt）と低下し、会社は資材価格の高騰と不採算案件を要因に挙げており、「専門工事層は逼迫期に採算を落とさない」は通信キャリアが単価・発注量を決める専門工事会社には当てはまらない可能性を示す。本稿は層の独立性のため一般層の記録の本文を読んでいない（IDの存在のみ確認）ので、照合はこの要約の範囲にとどめる。考察：この内容は、設備層の反例K-EXEO-ER-002（エクシオは電気・通信でも繰越代理と同方向）と同じ方向で、H-ALL-E-02の「専門工事会社」の適用範囲を、受注時に価格を決め直せる工種に限ることを支持する。顧客が単価・発注量を決める工種（通信キャリア向け）は適用範囲の外に置く。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-ALL-G-05",
+     "current_state": "登録済み・現行（検証記録なし）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    },
+    {
+     "hypothesis_id": "H-XG-01",
+     "current_state": "旧版（後継: H-ALL-G-05；contradicts 1・inconclusive 3・mixed 4・supports 1）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-ALL-G-05",
+     "superseded_by": "H-ALL-G-05"
+    }
+   ]
+  },
+  {
+   "line": 939,
+   "section": "12.7 本文執筆後の後継版と影響確認【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- H-VAL-E-005 は、両社の排出構造がほぼ同一（s2 0.63対0.67、燃焼資産なし、Scope1+2/Scope3<1%）と示されたため、排出構造も説明変数から外し、型の違いを企業固有の位置づけと、MISI については親会社方針の影響（排除されていない）に帰した〔E25-0246〕。",
+   "cited_units": [
+    {
+     "unit_id": "E25-0246",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/25_ALL.md:359-359",
+     "hypothesis_states": {
+      "H-TRS-E-009": "旧版（後継: H-MISI-ER-02・H-KANEMATSU-ER-001・H-VAL-E-005；contradicts 3）",
+      "H-KANEMATSU-ER-001": "登録済み・現行（mixed 1）",
+      "H-MISI-ER-02": "登録済み・現行（mixed 1）",
+      "H-VAL-E-005": "登録済み・現行（検証記録なし）"
+     },
+     "content": "本文が引用する版: H-TRS-E-009（XFER-equipment-TRS-W2、registered：商社の気候目標の型は所有・統治構造に従う。最新の検証V-XE-016・V-MISI-ER-004・V-KANEMATSU-ER-007はいずれもcontradicts） / 後継版（作成タスク・状態・最新の検証判定）: 分岐2件（registered）：H-KANEMATSU-ER-001（KANEMATSU-equipment-W5、V-VAL-E-014 mixed）、H-MISI-ER-02（MISI-equipment-W5、V-VAL-E-002 mixed）→ 分岐統合 H-VAL-E-005（XFER-equipment-W6V、registered、後継版への直接の検証記録なし） / 変更点: 両分岐はK-XE-008を受けて所有・統治構造の機構を外し、排出構造などで説明したが、同じ排出構造から逆の型を導いて矛盾した。V-VAL-E-002・V-VAL-E-014が両社の排出構造をほぼ同一（s2 0.63対0.67、燃焼資産なし、Scope1+2/Scope3<"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-VAL-E-005",
+     "current_state": "登録済み・現行（検証記録なし）",
+     "ledger_status": "registered",
+     "version": "3",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  },
+  {
+   "line": 1251,
+   "section": "16.4 研究結果を強めないで説明する練習【上級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "- 「元請が投入物価上昇を吸収したことが示された」→ 機構は識別できておらず、競合仮説がある〔E25-0141〕。",
+   "cited_units": [
+    {
+     "unit_id": "E25-0141",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/25_ALL.md:202-202",
+     "hypothesis_states": {
+      "H-ALL-E-02": "登録済み・現行（検証記録なし）",
+      "H-ALL-EF-08": "登録済み・現行（検証記録なし）"
+     },
+     "content": "2. 採算の分担（M2′、H-ALL-E-02）：FY2019→2023に元請と専門工事会社の利益率の方向が分かれた（C-ALL-E-005）。これを固定価格請負の元請による投入物価上昇の吸収とする仮説（H-ALL-E-02）と、受注時の低採算受注・受注選別とする競合仮説（H-ALL-EF-08）は、まだ識別できない（V-ALL-EF-001）。専門工事会社の先行指標が繰越の構成と局面で決まるという部分も、部分期間の差が標本誤差と区別できず未検証である（C-ALL-EF-003）。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

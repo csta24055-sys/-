@@ -1,0 +1,16 @@
+{
+ "label": "qa:E02",
+ "run": "wf_55e5f599-b06",
+ "agent_id": "ab9acf262ce74306f",
+ "result": {
+  "report_id": "E02",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E02.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E02.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E02.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E02 の問題・解答・暗記カードを書いた。`python3 -B learning/code/validate.py E02 --stage=qa` は ok:true、problems は空。\n\n**問題数と内訳**\n- 問題は全75問。暗記27問、構造理解48問。\n- 水準：初級28問、中級39問、上級8問。\n- 形式の内訳（14形式すべてを使用）：\n  - 一問一答14、数理モデル計算12、理由説明8、選択6\n  - 比較5、新条件への応用5、正誤4、反例解釈4\n  - 記述4、成立条件4、因果3、資料・グラフ読み取り3\n  - 用語説明2、穴埋め1\n- in_textbook: true は7問（Q001, Q002, Q005, Q019, Q022, Q026, Q038）。\n- 暗記カードは52枚で、すべて S・A の論点から作った。\n\n**網羅**\n- 重要度表の S・A 単位は、どれかの問題の unit_ids にすべて入っている（スクリプトで照合し、漏れは0）。\n- 反例6件の還元を扱った（K-XE-002 だけが mixed）。H-PWR-E-02 の mixed による改訂も扱った。\n- H-XE-05 → H-ALL-E-05 → H-ALL-EF-05 の改訂を扱った。中身は、運用便益が顧客に帰属するという読み替え、V-KEPCO-ER-013 の supports を後継版に引き継がない理由、標本内の扱い、モデル図から外された経路である。\n- 後継版確認の結果（影響なし1・限定2・結論に影響1）と、14.3 の成立条件、比喩が破綻する4箇所、最大の欠測も扱った。\n- 仮説はすべて現状（旧版・登録済み・現行・未検証・検証不能など）と判定を付けて問い、法則としては問わない。\n\n**計算問題**\n- 計算問題12問すべてに check を付け、検算は全件一致した。\n- 9問は原本の数値で計算する（比率・差・倍率）。\n- 仮定値を使う3問は uses_assumed_values を true にした。\n  - Q034：FY2025 の火力原単位を0.487に固定して Scope1 を推計する。\n  - Q037：設備投資600,000百万円の場合の資本財（カテゴリ2）。\n  - Q073：往還温度差7℃の系との比較。\n- この3問は、問題文に「教材用の仮定値（実データではない）」と明記し、assumed_values_note にも書いた。Q034 では、FY2025 の排出は欠測であり推計値を実績として扱えない点も問う。\n\n**解答と暗記カード**\n- 解答の reasoning には、教材の節と単位 ID を示した。\n- original_location は分解済み原本の行番号から入れ、evidence_ids は単位の本文から機械的に取り出した。\n- 選択・正誤は、教材の記述だけで他の選択肢が誤りだと言えるように作った。\n\n指定の3ファイル以外は変えていない。git 操作もしていない。生成に使ったスクリプトは /tmp/claude-0/s/525046745842/scratchpad/ に置いた（e02_lib.py, e02_q1.py, e02_q2.py, e02_q3.py, e02_cards.py, e02_make.py）。"
+ }
+}

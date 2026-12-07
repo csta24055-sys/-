@@ -1,0 +1,49 @@
+{
+ "report_id": "G04",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G04-Q073",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "13.5・15.3でM1は符号逆、M2は成立＋在籍合計の保存。一致。"
+  },
+  {
+   "id": "G04-Q070",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "13.4で正（持分譲渡→経常）・負（GENEX減損→特別損失）。一致。"
+  },
+  {
+   "id": "G04-Q005",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "3,154人で一致。"
+  },
+  {
+   "id": "G04-Q021",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "49,414百万円、109,118百万円（約1,091億円）、単純計算の注意も一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 899,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G04-0136の契機の文と同文。16.1で条件付き筋書きであり予測でないと明示され、同節の「現状」で契機は2026年12月時点で観測されていないと書かれている。強めていない。",
+   "before": "",
+   "after": ""
+  }
+ ],
+ "fixes": [],
+ "validator_ok": true
+}

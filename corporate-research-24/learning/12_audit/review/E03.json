@@ -1,0 +1,21 @@
+{"report_id":"E03",
+"flagged":[],
+"compare_samples":[],
+"solve_samples":[
+{"id":"E03-Q071","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"16.1 場合5・16.2 から『誤り、顧客構造は資本関係に従わない（V-CHUBU-ER-009）』と解け、公式解答と一致。"},
+{"id":"E03-Q053","solvable_from_textbook":"partial","matches_official":true,"verdict":"fixed","note":"手続きの説明と未使用期間での確認の目的は公式解答と一致。ただし問題文が『それぞれ…何のために行うか』と両方の目的を問うのに、教材・公式解答・原本単位（E03-0101/0102）は発見元再検証の目的を述べていない。原本に無い目的を足さず、問題文を『それぞれの手続きを説明し、後者の目的を述べよ』に限定した。"},
+{"id":"E03-Q004","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"4.2・4.3 から4項目とも公式解答と一致。"},
+{"id":"E03-Q059","solvable_from_textbook":"yes","matches_official":true,"verdict":"pass","note":"12.3(2)・13.7 から『役割なし→結論1は予測1の反例候補』『V-ALL-E-006 が V-CHUBU-ER-008 を吸収せず、H-VAL-E-001 と役割範囲が不一致』と解け、公式解答と一致。"}
+],
+"audit_candidates":[
+{"line":390,"rules":["R2"],"verdict":"no_issue","detail":"E03-0056 の第2文とほぼ同文。強化なし。","before":"","after":""},
+{"line":417,"rules":["R2"],"verdict":"no_issue","detail":"E03-0081 の第1文と同文で、直後の文で『若手・中堅・ベテランの公開実例は未取得、配属・育成の実態は未確認』という注意も保っている。","before":"","after":""},
+{"line":675,"rules":["R2"],"verdict":"no_issue","detail":"原本 E03-0126 は K_body を『論文・実証で代理』と定義する。13.2『仮定』節で代理指標の採用を仮定として列挙し、直後に J-STAGE の所属照合の限界（E03-0116）も添えており、原本より強い主張にはなっていない。","before":"","after":""},
+{"line":687,"rules":["R2"],"verdict":"no_issue","detail":"変数表の K_body 行は E03-0126 の文言どおり、注意欄の『組織的連続性は未確認』も E03-0075 どおり。","before":"","after":""},
+{"line":703,"rules":["R2"],"verdict":"no_issue","detail":"原本文字図 E03-0132 の矢印『[本体研究所 K_body] --(実証・評価)--> [メーカー製品]』をそのまま表にしたもの。","before":"","after":""},
+{"line":706,"rules":["R2"],"verdict":"no_issue","detail":"原本文字図 E03-0132 の『+--(論文・実証)--…(経路ii)--> 需要家kWh↓』をそのまま表にしたもの。経路(ii)が未検証の仮説である点は 13.3 の表で注記済み。","before":"","after":""}
+],
+"fixes":[
+{"file":"learning/07_questions/E03.json","change":"E03-Q053 の問題文末尾を『それぞれ、どのような手続きで、何のために行うのかを説明せよ。』から『それぞれどのような手続きかを説明し、後者（作成に使わなかった期間での確認）は何のために行うのかを述べよ。』に変更","reason":"発見元再検証の目的は教材・原本単位に記載がなく、公式解答も述べていないため、問いを教材で答えられる範囲に合わせた","unit_ids":["E03-0101","E03-0102"]}
+],
+"validator_ok":true}

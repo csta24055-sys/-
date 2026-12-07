@@ -1,0 +1,16 @@
+{
+ "label": "qa:E10",
+ "run": "wf_5336a1b1-b56",
+ "agent_id": "a09663cbff4b73d75",
+ "result": {
+  "report_id": "E10",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E10.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E10.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E10.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E10 の問題は 69 問（E10-Q001〜Q069）。問題ファイルと解答ファイルは別にした。暗記カードは 41 枚（E10-F001〜F041）で、S と A の論点から作った。\n\n`python3 -B learning/code/validate.py E10 --stage=qa` の結果は ok=true、problems=[]。計算問題 14 問の検算はすべて一致した。\n\n**区分と水準**\n- 区分：暗記 26 問、構造理解 43 問。\n- 教材 18 節に差し込む問題（in_textbook=true）：8 問。すべて初級。\n\n**形式の内訳**\n| 形式 | 問題数 |\n|---|---|\n| 数理モデル計算 | 14 |\n| 一問一答 | 10 |\n| 正誤 | 6 |\n| 反例解釈 | 6 |\n| 選択 | 5 |\n| 新条件への応用 | 5 |\n| 資料・グラフ読み取り | 4 |\n| 理由説明 | 4 |\n| 穴埋め | 3 |\n| 記述 | 3 |\n| 比較 | 3 |\n| 成立条件 | 3 |\n| 因果 | 2 |\n| 用語説明 | 1 |\n\n14 形式はすべて使った。\n\n**網羅**\n- 重要度表の S・A の単位は、すべていずれかの問題の unit_ids に入っている。\n- 主要な反例を扱った：K-TRG-E-001、K-TRG-E-006 と K-ITOCHU-ER-001、K-XE-010、DAIKEN 床材の逆向きの観測。\n- 成立条件・限界を扱った：比喩が破綻する点、総括の不成立条件（地域熱供給の運転主体）、1社5年度の記述的照合であること、表示桁の幅、取引欄「－」の意味が未確認であること。\n- 後継版との差分（H-XE-01・03・05 の3件）と、条件付き将来像の全6シナリオも問題にした。\n\n**計算問題**\n- 12 問は原本の数値から計算する（比率・差・倍率）。例：19.8% 減、0.379t/MWh、s2≒0.38、0.54倍、500倍、−17.0千t、0.34%→0.12%。\n- 2 問は教材用の仮定値を使う。uses_assumed_values=true とし、問題文に「教材用の仮定値（実データではない）」と書いた。\n  - E10-Q045：H-TRG-E-11 の 100 倍判定が表示桁に依存することを確かめる。本社 6.5千t を仮定した。\n  - E10-Q067：s2=0.38 の社で、係数・属性の項だけで ±5% 超の段差が出ることを確かめる。\n\n**仮説の扱い**\n- 仮説は現状と判定を付けて問い、法則としては問わない。\n- 選択・正誤は、教材の記述だけで正解が一つに決まるようにした。\n\n**解答側**\n- 各解答の reasoning に、教材の節と原本の単位 ID を書いた。\n- original_location は、分解済み原本の行（reports/equipment/10_ITOCHU.md の L 範囲）を自動で付けた。\n- evidence_ids には、その単位の本文に出てくる C-／M- の ID を自動で入れた。\n\n**作業用スクリプト**\n- 問題を生成したスクリプトは作業用の領域に置いた。リポジトリには入れていない：/tmp/claude-0/s/525046745842/scratchpad/gen_e10.py、/tmp/claude-0/s/525046745842/scratchpad/e10_content.py\n- git 操作はしていない。"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "label": "qa:G05",
+ "run": "wf_de9941cb-d58",
+ "agent_id": "a458f54c2af119447",
+ "result": {
+  "report_id": "G05",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G05.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G05.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G05.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "G05 の問題・解答・暗記カードを書いた。python3 -B learning/code/validate.py G05 --stage=qa の結果は ok:true、problems は空。検算 17 件はすべて一致した。\n\n問題は 93 問ある。区分は暗記 39 問、構造理解 54 問。教材 18 節に差し込む in_textbook は 7 問で、すべて初級。\n\n形式の内訳：\n- 数理モデル計算 17\n- 一問一答 10\n- 正誤 9\n- 資料・グラフ読み取り 8\n- 理由説明 7\n- 記述 7\n- 成立条件 6\n- 新条件への応用 6\n- 穴埋め 5\n- 選択 5\n- 反例解釈 5\n- 比較 4\n- 因果 2\n- 用語説明 2\n\n14 形式すべてを使っている。\n\n網羅：重要度表の S と A の単位は、すべていずれかの問題の unit_ids に入っている。漏れは機械的に確認して 0 件。主要な反例は K-SOJITZ-GR-01・GR-02、K-XG-003〜005、K-TRG-G-03・07・08 を扱った。主要な成立条件・限界は次を扱った。\n- n=1 の分類\n- FY2020 の逆転の境界（92 億円、別定義で 97 億円）\n- 投資者段階と投資先段階の減損の区別\n- H-XG-04 の supports は v1 の命題に対する判定で、後継版の回復規則は支持しないこと\n- 類推が破綻する点と資料の空白\n- 資料の独立性\n- 本文の記述と自動生成の監査状況欄の時点差\n\n仮説は、版・状態（登録済み・旧版・統合）と判定（supports・mixed・inconclusive・contradicts）を教材どおりに問うた。法則としては問わず、旧版の主張は改訂理由とあわせて扱っている。\n\n計算は二種類ある。\n- 原本の数値でできる計算（比率・差・倍率・逆転の境界など）は、解答に check を付けた。\n- 教材用の仮定値を使う問題は 5 問（新条件への応用）。問題文に「教材用の仮定値（実データではない）」と明記し、uses_assumed_values を true、assumed_values_note を記入した。うち 3 問に check を付けた。残る 2 問（GR-04・GR-05 の反証判定）は計算を伴わない仮定の状況。\n\n解答の reasoning には教材の節と単位 ID を書いた。original_location（原本のパスと行範囲）と evidence_ids は units.jsonl から機械的に付けた。選択・正誤は、教材の記述だけで正解が一つに決まるように作った。\n\n暗記カードは 50 枚（S 35、A 15）で、すべて S・A の論点から作った。\n\n作成用のスクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_g05.py に置いた。指定の 3 ファイル以外は変更しておらず、git 操作もしていない。"
+ }
+}

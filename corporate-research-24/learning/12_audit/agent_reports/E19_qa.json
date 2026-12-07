@@ -1,0 +1,16 @@
+{
+ "label": "qa:E19",
+ "run": "wf_09f0fd3d-64a",
+ "agent_id": "a4fab05a0616cdedc",
+ "result": {
+  "report_id": "E19",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E19.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E19.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E19.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E19（竹中工務店・設備層）の問題・解答・暗記カードを作成した。\n\n検査結果：python3 -B learning/code/validate.py E19 --stage=qa は ok=true で、problems は空。検算 17 件はすべて一致した。\n\n【問題数と内訳】\n- 問題数：92 問（暗記 48、構造理解 44）。\n- 形式の内訳（14 形式すべてを使用）：一問一答 33、数理モデル計算 16、理由説明 8、選択 6、正誤 6、新条件への応用 5、反例解釈 4、成立条件 3、記述 3、因果 2、用語説明 2、資料・グラフ読み取り 2、穴埋め 1、比較 1。\n- 18 節に差し込む問題（in_textbook）：8 問。すべて初級（Q001・Q003・Q007・Q019・Q025・Q029・Q045・Q080）。\n- 暗記カード：55 枚（S・A の論点から作成）。\n\n【網羅の状況】\n- 重要度表の S・A の単位は、すべていずれかの問題の unit_ids に入っている。\n- 主要な反例：K-GCN-E-002・004・012 と K-TAKENAKA-ER-001。K-TAKENAKA-ER-001 は独立再検証の判定（contradicts・inconclusive を含む）とあわせて出題した。\n- 仮説の状態：現行仮説 ER-01・ER-02・H-GCN-E-04 は、いずれも registered・inconclusive として扱った。正誤問題で「registered は支持の意味ではない」ことを確かめる。旧版・棄却の仮説（H-TAKENAKA-E-01〜03、H-XE-03 → H-ALL-E-03 → H-ALL-EF-03）は、改訂の理由と経路として出題し、法則としては問わない。\n- 成立条件・限界：熱回路の比喩の破綻点、モデルの適用範囲、結論の 4 制約、14.1 の限界を出題した。\n\n【計算問題】\n- 原本の数値でできる計算（比率・差・倍率）が中心。\n- 仮定値を使う問題は 3 問。Q031（Cat11 近似式）、Q052（S2 の反証条件）、Q089（16.2 の読み方の練習）。いずれも問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にした。\n- Q033・Q034（電源係数の感度境界）：教材に出ている補正原単位 2.69 と 1.06 から再計算した確認問題。結果は原本の 34.3% と「約45%」に一致する。ただし、原本自身が同じ式で求めたかどうかは原本に書かれておらず、確認できない。\n- Q032：表示値から計算すると −60.6% になる。原本の −60.7% との差は表示値の丸めによると説明した。\n\n【解答の記載】\n- reasoning には、教材の節と原本の単位 ID を示した。\n- original_location は分解済み原本の行番号から、evidence_ids は各単位の本文に出てくる C-・M-・RUN- などの ID から、スクリプトで自動生成した。\n\n【作業の範囲】\n- git 操作はしていない。\n- 生成スクリプトは scratchpad（/tmp/claude-0/s/525046745842/scratchpad/gen19.py、fc.py、lib19.py）に置いた。"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "label": "qa:G08",
+ "run": "wf_dd17e043-1b2",
+ "agent_id": "a57de695d3aefc0b5",
+ "result": {
+  "report_id": "G08",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G08.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G08.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G08.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "I wrote the three G08 files. The last run of `python3 -B learning/code/validate.py G08 --stage=qa` returned ok: true, and the problems list is empty. All 13 calculation checks matched their expected values within tolerance.\n\n**Question count and categories:** there are 87 questions, 38 memorization (暗記) and 49 structural-understanding (構造理解). Eight are marked in_textbook: true for insertion into section 18 (Q001, Q002, Q003, Q011, Q016, Q019, Q033, Q070), mostly at the beginner (初級) level.\n\n**Formats used (all 14):**\n- 一問一答: 29\n- 数理モデル計算: 13\n- 選択: 6\n- 正誤: 6\n- 比較: 5\n- 反例解釈: 5\n- 成立条件: 5\n- 記述: 4\n- 理由説明: 4\n- 資料・グラフ読み取り: 4\n- 新条件への応用: 3\n- 用語説明: 2\n- 穴埋め: 1\n- 因果: 1\n\n**Coverage:**\n- Every S and A unit in the importance table appears in at least one question's unit_ids. A few units were missing after the first draft (0012, 0035–0037), so I added two questions for them.\n- The main counterexamples are covered: K-TRG-G-02, the rejection of K-TRG-G-10 / H-TRG-G-09, K-XG-003/004/005, K-TOYOTA_TSUSHO-GR-01, and the OCI correction from about 334.3 billion yen to about 267.2 billion yen. So are the main conditions and limits: where the analogy breaks down (four points), the small sample, OCI-led recovery not being generalised, and the \"unconfirmed\" items.\n- Old, rejected and current hypotheses are asked about by their status and verdict, never as laws.\n- Choice and true/false questions are written so the textbook alone leaves exactly one correct answer.\n\n**Calculations:**\n- 11 calculations use only original figures (ratios, differences, multiples), e.g. the 73.13% OCI share, reproducing the 3,343.37 (100-million-yen units) draft figure, the 20.63% equity ratio if assets had not shrunk, and 20.6÷2.2 = 9.36.\n- Q032 (equity ratio under yen weakness) and Q071 (applying scenario 1) use made-up numbers. Their prompts say 「教材用の仮定値（実データではない）」, they have uses_assumed_values: true, and each has an assumed_values_note.\n\n**Answer metadata:** each answer's reasoning names the textbook section and unit IDs. original_location (`reports/general/08_TOYOTA_TSUSHO.md` with line ranges) and evidence_ids (C-/M-/S-/V-/K- IDs) were generated automatically from the unit headers and text in the decomposed source.\n\n**Flashcards:** 44 cards, built from S and A points; one card covers the B-level audit item.\n\nI did not change any other files and ran no git commands. The generator scripts are in the scratchpad at `/tmp/claude-0/s/525046745842/scratchpad/gen_g08.py` and `/tmp/claude-0/s/525046745842/scratchpad/cards_g08.py`."
+ }
+}

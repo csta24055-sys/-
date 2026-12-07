@@ -1,0 +1,170 @@
+{
+ "report_id": "E08",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "E08-Q063",
+  "E08-Q058",
+  "E08-Q009",
+  "E08-Q023"
+ ],
+ "audit_candidates": [
+  {
+   "line": 53,
+   "section": "1.3 結論の強さと研究の状態【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "独立監査（AUDIT-equipment-B1-W7、2026-12-06）では、主要な数値・決定的主張12件が原典で一致を確認された。",
+   "cited_units": [
+    {
+     "unit_id": "E08-0198",
+     "kind": "出典",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/08_TOYOTA_TSUSHO.md:407-407",
+     "hypothesis_states": {},
+     "content": "- 独立監査：AUDIT-equipment-B1-W7（2026-12-06、判定 needs_fix）。主要な数値・決定的主張12件は原典で一致を確認された。指摘は major 1件（必須見出しの改名）、minor 4件（GHGの丸め値の無条件使用、単体／連結の混同、研究者算定の区分、3時点観測の一般化）である。"
+    },
+    {
+     "unit_id": "E08-0199",
+     "kind": "出典",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/08_TOYOTA_TSUSHO.md:408-408",
+     "hypothesis_states": {
+      "H-VAL-E-004": "登録済み・現行（検証記録なし）"
+     },
+     "content": "- 修正：TOYOTA_TSUSHO-equipment-W7FIX（2026-12-06）。5件すべてに対応した。対応では、第95期・第105期有報の原本PDFを再取得し、単体貸借対照表・注記8・GHG表を読み直した（R-TOYOTA_TSUSHO-EF-001、R-TOYOTA_TSUSHO-EF-002）。新規記録はC-TOYOTA_TSUSHO-EF-001〜002、M-TOYOTA_TSUSHO-EF-001〜006である。修正記録は audit/findings/equipment_TOYOTA_TSUSHO_fixlog.md にある。W6Vの独立検証（V-VAL-E-006、V-VAL-E-007）と統合仮説H-VAL-E-004も反映した。再検証待ち。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 217,
+   "section": "5.2 ラオス省エネデータセンター（2015〜2018）【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- NEDO委託のJCM実証として、豊田通商・IIJ・三菱UFJモルガン・スタンレー証券が、IIJのモジュール型DC（20フィートコンテナにIT機器と間接外気冷却の空調設備を一体搭載）でビエンチャンに国営DCを構築した〔E08-0012〕。",
+   "cited_units": [
+    {
+     "unit_id": "E08-0012",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/08_TOYOTA_TSUSHO.md:29-29",
+     "hypothesis_states": {},
+     "content": "NEDO委託のJCM実証として、豊田通商・IIJ・三菱UFJモルガン・スタンレー証券が、IIJのモジュール型DC（20フィートコンテナにIT機器と間接外気冷却の空調設備を一体搭載）でビエンチャンに国営DCを構築した。一般的DC比約40%の省エネ性を見込み、2017〜2020年のCO2削減量2,269tを想定し、2017年7月にラオス第1号のJCMプロジェクトとして登録された（C-TOYOTA_TSUSHO-ER-005、M-TOYOTA_TSUSHO-ER-006、M-TOYOTA_TSUSHO-ER-007）。NEDOのアジア事業一覧も実施者・期間（2015〜2018）・相手機関（ラオス科学技術省）を独立に記載する（S-TOYOTA_TSUSHO-ER-005）。豊田通商の関与したDC案件で空調方式と省エネ性能が公表の主題になった確認例だが、性能はIIJの技術として記述され、PUE値は取得資料に現れない（C-TOYOTA_TSUSHO-ER-006）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 389,
+   "section": "6.1 3時点で共通していたものと変化したもの【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- ②DCの価値源泉が「省エネ技術の実証」（ラオス）から「電力直結」（宗谷）へ移ったこと〔E08-0024〕。",
+   "cited_units": [
+    {
+     "unit_id": "E08-0024",
+     "kind": "考察",
+     "evidence_strength": "引用IDなし（報告書の整理・方法・考察）",
+     "location": "reports/equipment/08_TOYOTA_TSUSHO.md:50-50",
+     "hypothesis_states": {},
+     "content": "- ②DCの価値源泉が「省エネ技術の実証」（ラオス）から「電力直結」（宗谷）へ移ったこと。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 459,
+   "section": "7.2 知見2：DCの公表変数は時期ではなく価値源泉と技術法人で決まる【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- ラオスDC（省エネ技術の実証、IIJ技術）では、冷却方式と省エネ率が前面に出た〔E08-0099〕。",
+   "cited_units": [
+    {
+     "unit_id": "E08-0099",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/equipment/08_TOYOTA_TSUSHO.md:208-208",
+     "hypothesis_states": {},
+     "content": "ラオスDC（省エネ技術の実証、IIJ技術）では冷却方式と省エネ率が前面に出た（C-TOYOTA_TSUSHO-ER-005）。宗谷DC（電力直結、ユーラス担当の建屋・空調）では電力だけが出た（C-TRG-E-020）。W1の時間仮説（熱環境の公表は稼働後）は、他社の反例（K-TRG-E-004、K-TRG-E-005）と自社史の両方で支持されなかった。ラオスでも、性能は技術保有者IIJに帰属させて記述されている（C-TOYOTA_TSUSHO-ER-006）。「性能を語る主体」は、運転責任者だけでなく技術保有者にも広がる。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 574,
+   "section": "9.1 仮説の一覧と現状【中級】",
+   "rules": [
+    "R1"
+   ],
+   "sentence": "> 「支持（supports）」は、その検証で予測と観測が整合したという判定であり、仮説が法則として確立したことを意味しない。",
+   "cited_units": [
+    {
+     "unit_id": "E08-0126",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/08_TOYOTA_TSUSHO.md:253-253",
+     "hypothesis_states": {
+      "H-XE-01": "旧版（後継: H-ALL-E-01；inconclusive 1・mixed 7・supports 16）"
+     },
+     "content": "仮説: H-XE-01 / 内容（要旨）: 設備知識は技術判断を担う法人の名義に現れる / 状態・検証: V-TOYOTA_TSUSHO-ER-006：支持（弱、空調分野は0件で識別力なし）"
+    },
+    {
+     "unit_id": "E08-0146",
+     "kind": "検証",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/equipment/08_TOYOTA_TSUSHO.md:292-292",
+     "hypothesis_states": {
+      "H-XE-01": "旧版（後継: H-ALL-E-01；inconclusive 1・mixed 7・supports 16）",
+      "H-ALL-E-01": "登録済み・現行（検証記録なし）"
+     },
+     "content": "本文が引用する版: H-XE-01（v1 registered、XFER-equipment-CROSS-W4：知識所在は本体の役割で決まる） / 後継版（作成タスク・状態・最新の検証判定）: H-ALL-E-01（v2、ALL-equipment-W7、registered。後継版への直接の検証記録なし）。改訂根拠V-ALL-E-006（mixed）。旧版への最新の検証V-ALL-EF-003（ALL-equipment-W7FIX、mixed）は、旧版の検証の大半が各社W5による自社への当てはめで、単一コードブックで役割を固定すると反例候補が残ると記録 / 変更点: 役割を「建物設備の領域での」技術判断（設計・施工・運転、または所有者としての計測・運用改善）に限定。発電・土木など他領域の技術者・運転者である本体や、運転を委託・分社した本体には建物設備の知識は現れないとし、所有者計測を職務とする資本保有体は本体名義に現れるとした。予測は2027〜2029年の空調文献件数で、事前分類を結果を見て変えた場合は検定無効 / 本文の依存箇所（節）: 仮説・検証・反例 > 仮説一覧と状態（V-"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 807,
+   "section": "13.5 遅れと非線形【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "| 実証から登録まで | 約2年（ラオス：2015年7月→2017年7月）〔E08-0163〕 |",
+   "cited_units": [
+    {
+     "unit_id": "E08-0163",
+     "kind": "考察",
+     "evidence_strength": "中（事実だが資料の信頼性か直接性が中位・算出を含む）",
+     "location": "reports/equipment/08_TOYOTA_TSUSHO.md:327-327",
+     "hypothesis_states": {},
+     "content": "- 実証から登録まで約2年（ラオス：2015年7月→2017年7月、C-TOYOTA_TSUSHO-ER-005）。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 929,
+   "section": "16.1 条件付き将来像【上級】",
+   "rules": [
+    "R4"
+   ],
+   "sentence": "この場合、H-TOYOTA_TSUSHO-ER-01は棄却され、本体が設備性能を事業価値として内部化し始めた兆候になる。",
+   "cited_units": [],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-TOYOTA_TSUSHO-ER-01",
+     "current_state": "登録済み・現行（inconclusive 1）",
+     "ledger_status": "registered",
+     "version": "2",
+     "latest_successors": "",
+     "superseded_by": ""
+    }
+   ]
+  }
+ ],
+ "assumed_value_issues": []
+}

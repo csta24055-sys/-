@@ -1,0 +1,59 @@
+{
+ "report_id": "G08",
+ "file": "03_general/G08_TOYOTA_TSUSHO.md",
+ "candidates": [
+  {
+   "line": 546,
+   "section": "7.3 知見3：資本の回復は三つの経路で起きる（観測→考察、証拠：弱）【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "知見3は「経路が三つに分かれる」ことを示すもので、「円安なら必ずOCIが主役になる」ことを示すものではない〔G08-0071〕。",
+   "cited_units": [
+    {
+     "unit_id": "G08-0071",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/08_TOYOTA_TSUSHO.md:162-162",
+     "hypothesis_states": {},
+     "content": "3. **資本の回復は三つの経路で起きる（観測→考察）**：持分比率は1〜3年で戻った。ただしその経路は、利益蓄積、OCI（為替換算・有価証券評価）、資産の縮小の三つに分かれた（C-TOYOTA_TSUSHO-GR-003、C-TOYOTA_TSUSHO-GR-006）。「主に利益の積み上げで戻る」という共通仮説の機構は、当社では成立しなかった（V-TOYOTA_TSUSHO-GR-004）。日本基準期の回復では、親会社帰属OCI（約2,672億円）が自己資本増加（約3,653億円）の約73%を占めた（C-TOYOTA_TSUSHO-GF-001）。ただし、円安局面でOCIが利益蓄積を上回るという一般化は、作成者外の住友商事のデータでは成立しなかった（V-VAL-G-005、mixed）。OCI主導の回復は、当社の日本基準期に観測された経路として扱う。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 736,
+   "section": "11.3 W6V による改訂仮説の独立検証【中級】",
+   "rules": [
+    "R5"
+   ],
+   "sentence": "- 予測1は支持、予測2は不成立、ただし反証条件（30%未満）には当たらない。このため判定は mixed である。",
+   "cited_units": [],
+   "hypotheses": []
+  },
+  {
+   "line": 1134,
+   "section": "17.3 間違えやすい点【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 「円安局面ではOCIが利益蓄積を必ず上回る」と書くのは誤り。",
+   "cited_units": [
+    {
+     "unit_id": "G08-0084",
+     "kind": "検証",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/08_TOYOTA_TSUSHO.md:184-189",
+     "hypothesis_states": {
+      "H-TOYOTA_TSUSHO-GR-01": "登録済み・現行（mixed 1）",
+      "H-TRG-G-04": "旧版（後継: H-TOYOTA_TSUSHO-GR-01・H-MARUBENI-GR-03・H-SUMITOMO_CORP-GR-001・H-SOJITZ-GR-02・H-VAL-G-01；contradicts 4・mixed 4・supports 1）",
+      "H-VAL-G-01": "登録済み・現行（inconclusive 1・supports 1）"
+     },
+     "content": "- **H-TOYOTA_TSUSHO-GR-01（v3、H-TRG-G-04を置換）**\n  - 主張：持分比率は、回復期の当期利益が正（g>0）である限り1〜3年で回復する。回復の経路は、利益蓄積・OCI・資産縮小の三つに分解され、円安・株高局面ではOCIが利益蓄積を上回りうる。\n  - 反証条件：g>0の回復期に4年以上戻らない例が出る場合、または円安局面の回復の過半でOCIの寄与が30%未満の場合。\n  - 登録時の論拠のうち日本基準期のOCI額（約3,343億円、C-TOYOTA_TSUSHO-GR-006）は範囲が誤っていた。親会社帰属で約2,672億円（自己資本増加の約73%）に訂正した（C-TOYOTA_TSUSHO-GF-001）。訂正後の値でも「大半がOCI」の方向は維持され、反証条件（30%未満）にも当たらない。\n  - **W6Vの独立検証（V-VAL-G-005、mixed）**：予測1（g>0なら3年以内に回復）は、作成者外の伊藤忠の3件のショック（いずれも黒字下で1〜2年で回復）で支持された。予測2（円安局面ではOCIが配当控除後の利益蓄積を上回る）は、住"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

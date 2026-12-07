@@ -1,0 +1,16 @@
+{
+ "label": "qa:G22",
+ "run": "wf_dd17e043-1b2",
+ "agent_id": "a98c580fd0e84cc6d",
+ "result": {
+  "report_id": "G22",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G22.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G22.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G22.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "The three G22 files are written, and the checker (python3 -B learning/code/validate.py G22 --stage=qa) passes: ok=true, problems is empty, and all 16 calculation checks pass. I changed no other files and did no git operations.\n\nProblem count: 65 questions with matching answers. 23 are memorisation (暗記) and 42 are structural understanding (構造理解). By level: 20 beginner, 30 intermediate, 15 advanced. All 14 question formats are used:\n- 一問一答 12, 数理モデル計算 11\n- 正誤 5, 記述 5, 新条件への応用 5\n- 選択 4, 反例解釈 4, 比較 4, 理由説明 4\n- 資料・グラフ読み取り 3, 用語説明 3\n- 穴埋め 2, 成立条件 2, 因果 1\n\nCoverage: every S and A unit in the importance table appears in at least one question's unit_ids (checked by script). This includes the main counterexamples (K-HVC-G-006, K-SANKI-GR-002, K-SANKI-GR-001, K-HVC-G-003, K-KANEMATSU-GR-001), the main conditions and limits (sections 10, 13.5 and 14), the successor-version reading in 12.5, and the six future scenarios.\n\nHypotheses are asked by their status, not as laws. H-SANKI-GR-01 is registered but inconclusive. H-SANKI-G-02 is a candidate. H-SANKI-G-03 was contradicted and revised into H-HVC-G-007, which is inconclusive because its deadline has not passed. The unconditional form of H-TAKASAGO-G-03 was rejected. In the multiple-choice and true/false questions, each wrong option or statement is contradicted by a specific line in the textbook, so there is only one correct answer.\n\nCalculations:\n- Most use only original figures: order/sales ratio, back-calculating FY2024 order backlog from the backlog identity, reproducing the forecast backlog of 310,794, building-equipment share of segment profit (96.34%), ordinary profit margin gaps (9.38pt and −1.04pt), Bonferroni threshold 0.05/6, the 1.80x order multiple, the 0.396 pro-rated execution rate, first-half progress of 43.3%, and the forecast order/sales ratio of 1.22.\n- One question (G22-Q038) backs out an implied SG&A of 29,610 from π ≈ m×S − SG&A. The answer's conditions say this is derived from the formula, not stated in the original, and carries rounding error.\n- Three questions use assumed values: G22-Q033, G22-Q039 and G22-Q050. Each says 「教材用の仮定値（実データではない）」 in the question text, has uses_assumed_values set to true, and states the assumed values in assumed_values_note.\n\nSeven questions are marked for insertion into section 18 (in_textbook): G22-Q001, Q002, Q003, Q004, Q007, Q014, Q034. They are mostly beginner level.\n\nEach answer's reasoning names the textbook sections and the original unit IDs. original_location (report_path with line numbers) and evidence_ids (claim, metric, validation and counterexample IDs) were filled in automatically from units.jsonl.\n\nThere are 58 flashcards, all made from S and A units. The generator script is /tmp/claude-0/s/525046745842/scratchpad/gen_g22.py and can be re-run if the files need to be rebuilt."
+ }
+}

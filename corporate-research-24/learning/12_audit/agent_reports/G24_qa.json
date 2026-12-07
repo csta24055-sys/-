@@ -1,0 +1,18 @@
+{
+ "label": "qa:G24",
+ "run": "wf_b80fd49c-432",
+ "agent_id": "a1cb630c9eaa01afc",
+ "result": {
+  "report_id": "G24",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G24.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G24.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G24.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [
+   "Q006・Q017・Q023・Q034・Q045・Q062・Q063 の evidence_ids は空。対応する単位が原本で C-/V-/K- の ID を引用していないため（検査上は問題なし）"
+  ],
+  "notes": "問題 75 問、解答 75 件（ID は一対一）、暗記カード 51 枚（すべて S・A）。python3 -B learning/code/validate.py G24 --stage=qa は ok:true で、problems は空。形式の内訳：一問一答12、数理モデル計算12、選択11、理由説明8、正誤6、資料・グラフ読み取り6、記述3、成立条件3、新条件への応用3、反例解釈3、用語説明3、穴埋め2、比較2、因果1（14形式すべて）。区分：暗記27、構造理解48。水準：初級40、中級29、上級6。in_textbook は8問。重要度表の S と A の単位は、すべて少なくとも1問の unit_ids に入る。反例 K-EIC-G-007〜010、K-EXEO-GR-001、K-EXEO-GR-002 を問う。成立条件・限界（中間期の季節性、補足資料と有報 NTT3社の範囲の違い、区分の不連続、13.6 の適用限界、FY2024 取得分の交絡）を問う。仮説の状態（現行・旧版・棄却・inconclusive・未検証）も問う。計算問題14問は check が全件一致。うち12問は原本の数値で計算し、仮定値を使う2問（Δln r と 8.5% 目標の点検）は問題文に「教材用の仮定値（実データではない）」と明記し、uses_assumed_values を true にした。original_location と evidence_ids は分解済み原本から機械的に付けた（C- の ID が無い単位は V-/K- の ID で代えた）。12.2 で使う G24-0206 は重要度表に無い自動ブロックなので、unit_ids には入れていない。git 操作はしていない。"
+ }
+}

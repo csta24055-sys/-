@@ -1,0 +1,16 @@
+{
+ "label": "qa:E21",
+ "run": "wf_c820cd83-def",
+ "agent_id": "ae219e875ebe45609",
+ "result": {
+  "report_id": "E21",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E21.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E21.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E21.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "I wrote 68 questions: 26 暗記 and 42 構造理解. By type: 一問一答 17, 数理モデル計算 10, 理由説明 7, 選択 5, 正誤 4, 資料・グラフ読み取り 4, 新条件への応用 4, 記述 4, 反例解釈 3, 用語説明 3, 比較 2, 因果 2, 穴埋め 2, 成立条件 1. Eight are marked in_textbook (mostly 初級) for the 18節 確認問題.\n\nThe flashcard file has 40 cards made from S and A points. Each card's importance matches the importance table.\n\nCheck result: `python3 -B learning/code/validate.py E21 --stage=qa` gives ok=true with problems empty. All 11 calculation checks pass. Every S and A unit in the importance table (E21-0198 included) is covered by at least one question.\n\nCalculations:\n- 9 use the original figures: 受注/売上比 1.47, 単体有形固定資産 −90.91%, 粗利率の上昇幅 6.1pt, Scope3 is about 4,008.75 times Scope1+2, 前年度従業員 5,195, Scope3/受注比 three-point mean 17.15, WLCのエンボディド比 84.14%, 参照値比の削減率 68.36%, 施工管理資格者の比率 50.48%.\n- 1 is the ratio 13/20 = 0.65 (the share of the 20% saving that comes from optimal control).\n- 2 questions use assumed values: next year's Scope3 and 受注 (将来像B) and the FY2026 粗利率 (将来像A). Both state 「教材用の仮定値（実データではない）」 in the question and set uses_assumed_values to true. The FY2026 one is a 新条件への応用 with no calculation check.\n\nHypotheses are handled by their current status, never as laws:\n- H-SHINRYO-ER-01, 02 and 03 are registered and judged inconclusive by W6V, each with its 判定期日.\n- H-HVC-E-03 is an old version that was contradicted.\n- H-HVC-E-06 is rejected.\n- H-HVC-E-07 and 08 cannot be tested.\n- H-SHINRYO-E-04 is supports (部分的).\n\nEvery 選択 question says in its reasoning why each wrong option is wrong, based on the textbook. Answer reasoning gives the textbook section and the original unit ID; original_location and evidence_ids were generated from units.jsonl.\n\nOne point to know: the textbook writes the 233MJ case as a 87.6% reduction, but the calculation gives 87.65%, which rounds to 87.7%. The answer states both figures. The check for that question is on the 597MJ case (68.36%), so it is not affected.\n\nI changed no other files and did no git operations. The generator script is outside the repository at /tmp/claude-0/s/525046745842/scratchpad/gen_e21.py."
+ }
+}

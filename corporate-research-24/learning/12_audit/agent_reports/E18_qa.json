@@ -1,0 +1,16 @@
+{
+ "label": "qa:E18",
+ "run": "wf_de9941cb-d58",
+ "agent_id": "aa0950500ee907e04",
+ "result": {
+  "report_id": "E18",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E18.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E18.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E18.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E18 の問題・解答・暗記カードを書きました。`python3 -B learning/code/validate.py E18 --stage=qa` は ok=true で、problems は空です。計算の検算 11 件もすべて一致しました。\n\n**問題 71 問**\n- 区分：暗記 26、構造理解 45\n- 水準：初級・中級・上級を含みます\n- 18 節「確認問題」に差し込む問題（in_textbook）：8 問。初級が中心です。\n\n**形式の内訳（14 形式すべて使用）**\n| 形式 | 問数 |\n|---|---|\n| 一問一答 | 14 |\n| 数理モデル計算 | 11 |\n| 理由説明 | 9 |\n| 新条件への応用 | 6 |\n| 記述 | 5 |\n| 選択 | 4 |\n| 正誤 | 4 |\n| 比較 | 4 |\n| 用語説明 | 3 |\n| 資料・グラフ読み取り | 3 |\n| 反例解釈 | 3 |\n| 因果 | 2 |\n| 成立条件 | 2 |\n| 穴埋め | 1 |\n\n**網羅**\n- 重要度表の S と A の単位は、すべてどれかの問題の unit_ids に入っています。S の単位はすべて暗記カードにも入っています。\n- 主要な反例を扱いました：K-GCN-E-001・006・010、K-OBAYASHI-ER-001・002、K-TAISEI-ER-001。\n- 撤回 2 件・限定 2 件、後継版 H-ALL-EF-03 による限定 1 件、結論 2〜4 の成立条件、モデルの類推が破綻する点も扱いました。\n\n**仮説の扱い**\n- 仮説は版・現状・判定を表のとおりに問いました。\n- H-OBAYASHI-ER-01〜04 は inconclusive、H-ALL-E-06 と H-XE-01 は弱い支持として扱い、法則としては問うていません。\n\n**計算問題**\n- 9 問は原本の数値を使います（比率・差・倍率・逆算）。\n- 2 問は教材用の仮定値を使い、問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にしました。\n  - Cat11≈A_s×e×L×σ で性能が改善しても総量が増える例\n  - Scope2 に排出係数 0.45 を掛けた例\n\n**選択・正誤**\n- 他の選択肢が誤りである理由を、教材の節と単位 ID で解答の reasoning に書きました。\n\n**解答の出典欄**\n- original_location（原本の行番号）と evidence_ids は units.jsonl から機械的に付けました。\n\n**確認しておいてほしい点（1 件）**\n施工高の逆算問題（E18-Q015）は、「施工高＝建設現場CO2（191→143千t）÷単位施工高当たり排出量（14→11）」として計算させます。この式で原本の −4.7%、範囲 −12.1〜+3.4% が再現できます。ただし原本は逆算の分子を明記していないので、その旨を解答の conditions に書きました。\n\n**暗記カード 35 枚**\n- 列は card_id・front・back・unit_ids・importance です。S を含むカードは S、それ以外は A としました。\n\n指定の 3 ファイル以外は変更しておらず、git 操作もしていません。生成用のスクリプトは scratchpad（/tmp/claude-0/s/525046745842/scratchpad/gen_e18.py と e18_data.py）に置いています。"
+ }
+}

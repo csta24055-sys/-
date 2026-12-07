@@ -1,0 +1,119 @@
+{
+ "report_id": "G01",
+ "file": "03_general/G01_TEPCO.md",
+ "candidates": [
+  {
+   "line": 24,
+   "section": "1.2 章の結論の見取り図【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "3. **反証された構造**：外部化を自己資本比率や総特の年度で説明すること（V-PWR-G-001、V-TEPCO-GR-007）と、JERA持分と小売が常に同符号で動くこと（V-TEPCO-GR-008）は成立しなかった〔G01-0137〕。",
+   "cited_units": [
+    {
+     "unit_id": "G01-0137",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/01_TEPCO.md:259-259",
+     "hypothesis_states": {},
+     "content": "- **反証された構造**：外部化を自己資本比率や総特の年度で説明すること（V-PWR-G-001、V-TEPCO-GR-007）、JERA持分と小売が常に同符号で動くこと（V-TEPCO-GR-008）は成立しなかった。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 388,
+   "section": "6.3 公式発信と実際の行動【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 不一致を「行動の逸脱」と断定するには、送配電投資の内訳（更新・需要対応・制度）が必要で、これは未確認である〔G01-0048〕。",
+   "cited_units": [
+    {
+     "unit_id": "G01-0048",
+     "kind": "考察",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/01_TEPCO.md:86-86",
+     "hypothesis_states": {},
+     "content": "- 有報は設備投資について「必要最低限な水準まで絞り込む」と記述する一方で、名目設備投資は59%増えている（C-TEPCO-G-020〜022）。ただし増加の大半は送配電投資で（C-PWR-G-003）、FY2026上期の半期報告書は「近年は減価償却費を上回る設備投資額」と記述し（C-TEPCO-GR-003）、投資・費用計画の一からの再検証を掲げている（C-TEPCO-GR-004）。字面の不一致は、2026年の開示で事実上認められている。不一致を「行動の逸脱」と断定するには、送配電投資の内訳（更新・需要対応・制度）が必要で、これは未確認である。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 682,
+   "section": "11.3 検証結果のまとめ【中級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "- 反証された構造：外部化を自己資本比率や総特の年度で説明すること（V-PWR-G-001、V-TEPCO-GR-007）、JERA持分と小売が常に同符号で動くこと（V-TEPCO-GR-008）〔G01-0137〕。",
+   "cited_units": [
+    {
+     "unit_id": "G01-0137",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/01_TEPCO.md:259-259",
+     "hypothesis_states": {},
+     "content": "- **反証された構造**：外部化を自己資本比率や総特の年度で説明すること（V-PWR-G-001、V-TEPCO-GR-007）、JERA持分と小売が常に同符号で動くこと（V-TEPCO-GR-008）は成立しなかった。"
+    }
+   ],
+   "hypotheses": []
+  },
+  {
+   "line": 694,
+   "section": "12.1 棄却・反証の記録（正直な一覧）【中級】",
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "sentence": "- JERA系と小売が常に同符号とする版（H-PWR-G-06の予測1）〔G01-0113〕。",
+   "cited_units": [
+    {
+     "unit_id": "G01-0113",
+     "kind": "仮説",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/01_TEPCO.md:209-209",
+     "hypothesis_states": {
+      "H-TEPCO-G-01": "旧版（後継: H-PWR-G-01；contradicts 3）",
+      "H-TEPCO-G-02": "旧版（後継: H-PWR-G-02；contradicts 1・mixed 2）",
+      "H-PWR-G-01": "旧版（後継: H-TEPCO-GR-01；contradicts 2）",
+      "H-PWR-G-06": "旧版（後継: H-CHUBU-GR-01・H-TEPCO-GR-02・H-VAL-G-06；mixed 3）",
+      "H-CHUBU-G-02": "旧版（後継: H-PWR-G-11；contradicts 2・mixed 2）"
+     },
+     "content": "自己資本比率を説明変数とする版（H-TEPCO-G-01）、販売量を主変数とする版（H-TEPCO-G-02の予測1）、総特の年度に集中するとする版（H-PWR-G-01）、JERA系と小売が常に同符号とする版（H-PWR-G-06の予測1）、JERAと送配電が変動を吸収するとする版（H-CHUBU-G-02）は、東電のデータではいずれも成立しなかった。東電について最初に立てた仮説（W1）のうち、そのまま残ったものはない。"
+    }
+   ],
+   "hypotheses": [
+    {
+     "hypothesis_id": "H-PWR-G-06",
+     "current_state": "旧版（後継: H-CHUBU-GR-01・H-TEPCO-GR-02・H-VAL-G-06；mixed 3）",
+     "ledger_status": "registered",
+     "version": "1",
+     "latest_successors": "H-CHUBU-GR-01;H-TEPCO-GR-02;H-VAL-G-06",
+     "superseded_by": "H-CHUBU-GR-01;H-TEPCO-GR-02;H-VAL-G-06"
+    }
+   ]
+  },
+  {
+   "line": 1009,
+   "section": "17.1 結論の要点【中級】",
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "sentence": "6. 外部化を自己資本比率や総特の年度で説明する仮説と、JERA持分と小売が常に同符号とする仮説は成立しなかった〔G01-0137〕。",
+   "cited_units": [
+    {
+     "unit_id": "G01-0137",
+     "kind": "考察",
+     "evidence_strength": "仮説・検証（主張の引用なし）",
+     "location": "reports/general/01_TEPCO.md:259-259",
+     "hypothesis_states": {},
+     "content": "- **反証された構造**：外部化を自己資本比率や総特の年度で説明すること（V-PWR-G-001、V-TEPCO-GR-007）、JERA持分と小売が常に同符号で動くこと（V-TEPCO-GR-008）は成立しなかった。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

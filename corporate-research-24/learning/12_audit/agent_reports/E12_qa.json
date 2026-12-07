@@ -1,0 +1,16 @@
+{
+ "label": "qa:E12",
+ "run": "wf_5336a1b1-b56",
+ "agent_id": "a44dd5449f78ec77a",
+ "result": {
+  "report_id": "E12",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E12.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E12.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E12.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E12 の問題・解答・暗記カードを書き、検査に通った。`python3 -B learning/code/validate.py E12 --stage=qa` の結果は ok=true、problems は空。計算問題 10 問の検算もすべて一致した。\n\n問題は 77 問（E12-Q001〜Q077）。区分は暗記 32 問・構造理解 45 問、水準は初級 21・中級 37・上級 19。in_textbook は 8 問（初級中心で、18 節に差し込まれる）。\n\n形式の内訳（14 形式すべてを使った）：\n- 一問一答 13\n- 数理モデル計算 10\n- 理由説明 9\n- 正誤 7\n- 選択 6\n- 記述 6\n- 反例解釈 5\n- 資料・グラフ読み取り 4\n- 成立条件 4\n- 因果 3\n- 新条件への応用 3\n- 比較 3\n- 穴埋め 2\n- 用語説明 2\n\n網羅性：重要度表の S と A の単位は、すべていずれかの問題の unit_ids に入っている。主要な反例と成立条件・限界も問題にした。\n- 反例：K-RED-E-003（三菱地所レジデンス）、K-RED-E-007（自社の許認可）、K-XE-004（森ビル）と H-RED-E-09→H-TOBU_REAL_ESTATE-ER-01 の改訂、野村不動産の反例候補、K-OBAYASHI-ER-001。\n- 成立条件・限界：τ_t ≪ τ_e は回転経路に限ること、「通過者」の限定、熱回路の類推の破綻点、モデルの適用範囲、主な限界 6 点、不記載は不採用の証明ではないこと、結論は証明ではないこと。\n- 仮説：状態（旧版・登録済み・未検証）と判定（supports・mixed・inconclusive）を区別して問い、法則としては扱っていない。\n\n計算問題：\n- 原本の数値による計算：賃借土地の倍率、建物簿価の倍率、Scope1+2 の変化率、Scope2 の寄与 98.8%、CO2 フリー比率 r、2030 年度の目標水準、Scope3 の増加率、H-RED-E-10 の判定しきい値。\n- 教材用の仮定値を使う 2 問（uses_assumed_values=true）：\n  - E12-Q048：FY2026 の Scope2 と電気使用量を仮定し、H-RED-E-10 を判定する。\n  - E12-Q060：τ_t＝3 年を仮定し、τ_e の下限 15 年との比を求める。\n- どちらも問題文に「教材用の仮定値（実データではない）」と書き、解答の assumed_values_note にも記録した。\n\n解答の書き方：reasoning には教材の節と単位 ID を示した。original_location は units.jsonl から「単位ID（reports/equipment/12_TOBU_REAL_ESTATE.md L行）」の形で機械的に作り、evidence_ids も各単位の C・M・V・K・S・X などの ID から取った。\n\n暗記カードは 61 枚（E12-F001〜F061）で、S と A の論点から作った。\n\n生成スクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_e12.py にある（作業用で、成果物ではない）。指定の 3 ファイル以外は変更しておらず、git 操作もしていない。"
+ }
+}

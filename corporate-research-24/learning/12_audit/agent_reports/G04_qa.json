@@ -1,0 +1,16 @@
+{
+ "label": "qa:G04",
+ "run": "wf_0f20e461-393",
+ "agent_id": "a25280b161905073f",
+ "result": {
+  "report_id": "G04",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G04.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G04.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G04.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "G04 の問題 85 問、解答 85 件、暗記カード 59 枚を書いた。他のファイルは変えておらず、git 操作もしていない。\n\n検査結果：`python3 -B learning/code/validate.py G04 --stage=qa` は ok=true で、problems は空。計算問題の検算 15 件はすべて一致した。\n\n形式の内訳（14 形式すべてを使用）：\n- 一問一答 12、数理モデル計算 11、記述 10、成立条件 8、正誤 7\n- 資料・グラフ読み取り 6、反例解釈 6、理由説明 5、比較 5、新条件への応用 5\n- 選択 3、因果 3、穴埋め 2、用語説明 2\n\n区分と水準：\n- 区分は暗記 30 問、構造理解 55 問。\n- 水準は初級 32 問、中級 38 問、上級 15 問。\n- in_textbook（18 節「確認問題」に差し込む問題）は 8 問。\n\n網羅：重要度表の S・A の単位は、すべて少なくとも 1 問の unit_ids に入っている。\n- 主要な反例：K-PWR-G-006、K-PWR-G-009、K-PWR-G-007 と、他社由来の仮説が当社で不適用・反証になった件。\n- 主要な成立条件・限界：測定の不連続、変動拡大の識別の限界、相関の符号逆行、一過性の持分譲渡、「継続」の意味の限定、14.1 の 6 つの限界、熱回路の比喩が破綻する点。\n\n仮説の状態の扱い：\n- H-JPOWER-GR-01 は「登録済み・判定保留（inconclusive）」として問う。\n- H-JPOWER-G-01 は棄却、H-PWR-G-08・H-JPOWER-G-02・H-JPOWER-G-03 は旧版として問う。\n- 「整合は支持ではない」という点も問題にした。\n- 仮説を法則として問う問題はない。\n\n計算問題：\n- 原本の数値による計算は 9 問：減少率、比率、差、倍率など。\n- 仮定値を使う問題は 4 問：変動係数、構成比の分子と分母、筋書き5 の連結人員の範囲、16.5 の読み方の練習。このうち計算問題は 3 問で、16.5 の練習は計算なし。\n- 4 問とも問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にした。\n\n解答の reasoning には、末尾に教材の節と原本の単位 ID を付けた。original_location は units.jsonl の行番号、evidence_ids は各単位の C-/M-/V-/K- の ID から作った。\n\n照合者向けの留意点：\n- FY2025 の海外比率 59.5% は、表示された 4 セグメント値の単純合計で割ると約 59.7% になる（原本の算定の基礎は不明）。このため、比率そのものを計算させる問題は作らなかった。\n- 1 問（G04-Q064、等価構造モデルの比喩の位置付け）は、textbook_sections に小見出しの無い「13」（13 節の冒頭）を使っている。検査は通っている。\n- 生成スクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_g04.py と /tmp/claude-0/s/525046745842/scratchpad/gen_fc.py にある。"
+ }
+}

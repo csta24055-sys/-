@@ -1,0 +1,16 @@
+{
+ "label": "qa:E17",
+ "run": "wf_c820cd83-def",
+ "agent_id": "a84b3e999078cc1f3",
+ "result": {
+  "report_id": "E17",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E17.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E17.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E17.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E17 の問題・解答・暗記カードを書き、`python3 -B learning/code/validate.py E17 --stage=qa` で検査した。結果は ok=true、problems は空。計算問題10問の検算もすべて一致した。\n\n問題数は65問。区分は暗記20問・構造理解45問、水準は初級25・中級30・上級10。in_textbook=true（18節に差し込む問題）は8問で、すべて初級。\n\n形式の内訳（14形式すべて使用）：\n- 一問一答 14\n- 数理モデル計算 8\n- 理由説明 8\n- 新条件への応用 6\n- 資料・グラフ読み取り 5\n- 選択 4\n- 成立条件 4\n- 記述 4\n- 正誤 3\n- 反例解釈 2\n- 穴埋め 2\n- 比較 2\n- 用語説明 2\n- 因果 1\n\n網羅：重要度表の S 60単位と A 104単位は、すべてどれかの問題の unit_ids に入っている（集計で確認）。主に次の論点を扱う。\n- 主要な反例：K-GCN-E-005 の mixed 判定と、反例を維持した理由。K-TAISEI-ER-001 と V-TAISEI-EF-001（公共研究施設は単年度で単独では不十分、生産施設の複数年比較で棄却を保った点）。\n- 主要な成立条件：設備施工のグループ外比率が φo 次第であること（φo が約0.13を超える場合だけ言える）と、W7修正での supports から inconclusive への変更。\n- 留保の付く結論：2期遅れの回復（元請側のみ、競合仮説 H-ALL-EF-08 と判別未了）、用途別乖離（観測3件・選択公表）、101%・−115% が計画値であること、比喩の破綻点、利益率低下の比較範囲（清水を除く4社）。\n- 仮説の状態は教材9.1のとおりに書いた（H-TAISEI-ER-01・02 は registered・inconclusive、判定期日2029-06-30。H-TAISEI-E-02 は棄却。H-TAISEI-E-01 は旧版で mixed。H-TAISEI-E-03 は候補・未検証）。選択問題には、旧版と棄却の違いを問う問題を入れた。\n\n数理モデル計算：原本の数値による計算は8問（繰越／売上、カテゴリ1+11はScope1+2の約17.68倍、0.064÷0.5=0.128、486÷7564≒6.43%、清水の低下9.11pt、BEIの低下率44.29%、0.53×0.95=50.35%、253÷3≒84.33）。ほかに、新条件への応用2問で教材用の仮定値を使った（φo=0.25・0.08、LCA の内訳60/41）。この2問は問題文に「教材用の仮定値（実データではない）」と明記し、uses_assumed_values=true、assumed_values_note を記入した。\n\n解答の作り：各解答の reasoning には教材の節と単位ID を書いた。original_location（原本のファイルと行範囲）と evidence_ids（C-/M-/V-/K-）は、units.jsonl から機械的に生成した。\n\n暗記カード：50枚で、すべて S・A の論点から作った（S 35枚・A 15枚）。\n\n作業用の生成スクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_e17.py にある（成果物ではない）。指定の3ファイル以外は変更しておらず、git 操作もしていない。"
+ }
+}

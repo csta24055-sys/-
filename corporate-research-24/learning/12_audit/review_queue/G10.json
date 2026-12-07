@@ -1,0 +1,65 @@
+{
+ "report_id": "G10",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  "G10-Q025",
+  "G10-Q076",
+  "G10-Q027",
+  "G10-Q055"
+ ],
+ "audit_candidates": [
+  {
+   "line": 509,
+   "section": "6.6 W1B補充収集が挙げた六つの矛盾の処理【初級】",
+   "rules": [
+    "R2"
+   ],
+   "sentence": "> 原本は、資料間の不一致を「どちらかに決める」のではなく、確定できたもの（3・5）と、定義によって読みが変わるもの（2・4）と、原因不明のまま併記するもの（1）を区別している〔G10-0043, G10-0044, G10-0045, G10-0046, G10-0047〕。",
+   "cited_units": [
+    {
+     "unit_id": "G10-0043",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/10_ITOCHU.md:80-80",
+     "hypothesis_states": {},
+     "content": "1. **2005年3月期の当期純利益（778億円 vs 771億円）**：2005年アニュアルレポートは778億円（C-ITOCHU-G-008）、2009年3月期有報の5期表は771億円（C-ITOCHU-G2-031）。差約7億円の原因は未確認のまま両論併記とし、倍率計算では有報値771億円を用いた（C-ITOCHU-GR-003）。"
+    },
+    {
+     "unit_id": "G10-0044",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/10_ITOCHU.md:81-81",
+     "hypothesis_states": {},
+     "content": "2. **単体人員の「減少」**：統合レポートの「2010年度比で人員数は減少」（C-ITOCHU-G-041）について、本タスクは2011年度有報から2010年度末の在籍4,301人を確認し（C-ITOCHU-GR-007、M-ITOCHU-GR-045）、2025年度4,125人まで約4.1%減っていることを確かめた。2010年度を基準とすれば会社の記述は在籍ベースで成り立つが、FY2008（4,175人）からはほぼ横ばいで（C-ITOCHU-G2-008）、連結は約2倍に増えた（C-ITOCHU-G2-009）。本社就業人員はFY2008 3,613名からFY2025 3,078名へ約15%減っており、「人員減少」は就業ベースではより明確である（C-ITOCHU-GR-006）。"
+    },
+    {
+     "unit_id": "G10-0045",
+     "kind": "事実",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/10_ITOCHU.md:82-82",
+     "hypothesis_states": {},
+     "content": "3. **黒字会社比率の会社数（263社 vs 265社）**：有報により2025年度は265社・93.2%、263社は2024年度の値と確定した（C-ITOCHU-G2-014）。統合レポート由来のC-ITOCHU-G-034の年度対応はこれで置き換える。"
+    },
+    {
+     "unit_id": "G10-0046",
+     "kind": "事実",
+     "evidence_strength": "弱（推論・推定・解釈）",
+     "location": "reports/general/10_ITOCHU.md:83-83",
+     "hypothesis_states": {},
+     "content": "4. **ROE「15%以上堅持」**：2023・2024年度は15.64%・15.74%で15%以上、2025年度14.59%のみ15%未満であり、W1の解釈（C-ITOCHU-G-020）は程度の修正を要する（C-ITOCHU-G2-028）。2015年度10.4%、2020年度12.7%も15%未満であり、「長年堅持」の期間定義は会社記述から確定できない。不一致とは断定しない。"
+    },
+    {
+     "unit_id": "G10-0047",
+     "kind": "事実",
+     "evidence_strength": "強（一次資料で直接確認された事実）",
+     "location": "reports/general/10_ITOCHU.md:84-84",
+     "hypothesis_states": {},
+     "content": "5. **伊藤忠丸紅鉄鋼の連結区分**：持分法適用関連会社と確定し（C-ITOCHU-G2-012）、C-ITOCHU-G-007の区分未確認を解消した。identity.jsonの境界記載との差異は「企業境界と研究方法」に記した。"
+    }
+   ],
+   "hypotheses": []
+  }
+ ],
+ "assumed_value_issues": []
+}

@@ -1,0 +1,102 @@
+{
+ "report_id": "G01",
+ "flagged": [],
+ "compare_samples": [],
+ "solve_samples": [
+  {
+   "id": "G01-Q083",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "13.5・15.1から3点を特定でき、公式解答と一致。"
+  },
+  {
+   "id": "G01-Q063",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "11.2表と8.3で予測1・予測3の判定、混合、K-TEPCO-GR-001を答えられ一致。"
+  },
+  {
+   "id": "G01-Q002",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "2.4・4.1で50.08%（イ）。"
+  },
+  {
+   "id": "G01-Q010",
+   "solvable_from_textbook": "yes",
+   "matches_official": true,
+   "verdict": "pass",
+   "note": "−3,944億円で一致。実績との差は教材の項目では説明されず、式は再現式ではないという注意点も一致。"
+  }
+ ],
+ "audit_candidates": [
+  {
+   "line": 24,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G01-0137の文とほぼ同文。強めていない。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 388,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G01-0048の末尾と同文（未確認の明示を保持）。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 682,
+   "rules": [
+    "R2"
+   ],
+   "verdict": "no_issue",
+   "detail": "G01-0137と同文。",
+   "before": "",
+   "after": ""
+  },
+  {
+   "line": 694,
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "verdict": "fixed",
+   "detail": "R3寄り：H-PWR-G-06は旧版で全体判定は混合（予測3は成立）だが、棄却一覧に予測1だけを挙げ版と状態の添え書きがなかった。G01-0103に基づき版と状態を添えた。",
+   "before": "- JERA系と小売が常に同符号とする版（H-PWR-G-06の予測1）〔G01-0113〕。",
+   "after": "- JERA系と小売が常に同符号とする版（H-PWR-G-06（第1版、旧版）の予測1。同じ仮説の予測3は成立し、仮説全体の判定は混合）〔G01-0113, G01-0103〕。"
+  },
+  {
+   "line": 1009,
+   "rules": [
+    "R1",
+    "R2"
+   ],
+   "verdict": "fixed",
+   "detail": "原本G01-0137は「同符号で動くこと」は成立しなかったと書くが、教材は「同符号とする仮説は成立しなかった」として仮説全体の反証と読める形だった（H-PWR-G-06は混合）。原文の言い方に戻し版と状態を添えた。",
+   "before": "6. 外部化を自己資本比率や総特の年度で説明する仮説と、JERA持分と小売が常に同符号とする仮説は成立しなかった〔G01-0137〕。",
+   "after": "6. 外部化を自己資本比率や総特の年度で説明する仮説と、JERA持分と小売が常に同符号で動くこと（H-PWR-G-06（第1版、旧版）の予測1。仮説全体の判定は混合）は成立しなかった〔G01-0137, G01-0103〕。"
+  }
+ ],
+ "fixes": [
+  {
+   "file": "learning/03_general/G01_TEPCO.md",
+   "change": "12.1と17.1のH-PWR-G-06に関する記述に版・旧版・全体判定（混合）を添え、17.1は原文の「同符号で動くこと」に戻した",
+   "reason": "仮説の状態（R3）と仮説全体の反証と誤読される表現の是正",
+   "unit_ids": [
+    "G01-0113",
+    "G01-0137",
+    "G01-0103"
+   ]
+  }
+ ],
+ "validator_ok": true
+}

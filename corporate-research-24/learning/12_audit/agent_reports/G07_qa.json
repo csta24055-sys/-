@@ -1,0 +1,20 @@
+{
+ "label": "qa:G07",
+ "run": "wf_de9941cb-d58",
+ "agent_id": "ac2e9e3030fb42a21",
+ "result": {
+  "report_id": "G07",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G07.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G07.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G07.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [
+   "The textbook gives no formula for the elapsed-proportion execution rate (経過按分, G07-Q028). The question supplies the formula (cumulative spend ÷ 93 bn yen plan) ÷ (years elapsed ÷ 3). It reproduces the original's 0.52 and 0.55, and the answer says this formula is a check written for the question, not the original's stated definition.",
+   "Five sections (2.4, 5.5, 5.6, 7.6 and 4.3) each feed one in_textbook item. The in_textbook items are 8 in total, all 初級: Q001, Q003, Q007, Q011, Q014, Q017, Q047 and Q088. The previous version of this field listed Q015, Q046 and Q091 instead of Q014, Q047 and Q088; the corrected list should be checked against the files.",
+   "G07-0163, the auto-generated block, is quoted in textbook section 12.6 but is not in the importance table. The question set does not cover it directly."
+  ],
+  "notes": "I wrote the G07 (Kanematsu) questions, answers and flashcards. The validator run (python3 -B learning/code/validate.py G07 --stage=qa) returned ok=true with an empty problems list, and all 20 calculation checks matched.\n\nCounts: 97 questions in two separate files, 45 memorisation (暗記) and 52 structural understanding (構造理解), plus 51 flashcards.\n\nFormat breakdown:\n| Format | Count |\n|---|---|\n| 数理モデル計算 | 20 |\n| 一問一答 | 16 |\n| 正誤 | 9 |\n| 理由説明 | 7 |\n| 選択 | 6 |\n| 記述 | 6 |\n| 新条件への応用 | 6 |\n| 比較 | 5 |\n| 反例解釈 | 5 |\n| 成立条件 | 5 |\n| 穴埋め | 3 |\n| 資料・グラフ読み取り | 3 |\n| 因果 | 3 |\n| 用語説明 | 3 |\n\nCoverage: every S and A unit in the importance table appears in at least one question. The questions cover:\n- the main counterexamples: K-TRS-G-001, -003, -006 and -007, and K-KANEMATSU-GR-001 and -002;\n- the main conditions and limits: 1999 figures unconfirmed, FY2026 rulings provisional, n=4, only one documented crisis case, limits of the thermal-circuit analogy, and the parent-decides / subsidiary-executes split seen in only two cases.\n\nHypotheses: each is asked about with its version, status and ruling (candidate, old version, registered and current, inconclusive, provisional contradicts, untested), never as a law. Several questions check that inconclusive and \"no impact\" are not read as support.\n\nCalculations: 14 use the original's own figures (ratios, differences, multiples). 6 use teaching-only assumed values, each marked 教材用の仮定値（実データではない） in the question text, with uses_assumed_values set to true and the values explained in assumed_values_note.\n\nAnswers: every answer gives the textbook section and the source unit ID with its line in reports/general/07_KANEMATSU.md. evidence_ids are filled automatically from the claim, validation and counterexample IDs in units.jsonl. Each multiple-choice and true/false item has exactly one correct answer, and the reasoning says why each other option is wrong.\n\nFlashcards: 51 cards, all built from S and A points.\n\nThe generator scripts are /tmp/claude-0/s/525046745842/scratchpad/g07_gen.py and /tmp/claude-0/s/525046745842/scratchpad/g07_fc.py."
+ }
+}

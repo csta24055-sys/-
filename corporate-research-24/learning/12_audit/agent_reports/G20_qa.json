@@ -1,0 +1,16 @@
+{
+ "label": "qa:G20",
+ "run": "wf_b80fd49c-432",
+ "agent_id": "a0b665c299dfa0a6f",
+ "result": {
+  "report_id": "G20",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G20.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G20.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G20.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "Wrote 82 questions with 82 matching answers in a separate file, plus 58 flashcards. All flashcards are built from S/A points.\n\n`python3 -B learning/code/validate.py G20 --stage=qa` returns ok: true and an empty problems list. All 15 calculation checks pass.\n\nBreakdown by category: 22 recall (暗記) and 60 structural understanding (構造理解). Eight questions are marked in_textbook true (Q001-Q008, all beginner level) and go into section 18.\n\nBreakdown by format, all 14 formats used:\n- 一問一答 13\n- 数理モデル計算 13\n- 因果 7\n- 記述 6\n- 成立条件 6\n- 反例解釈 6\n- 正誤 5\n- 資料・グラフ読み取り 5\n- 理由説明 5\n- 選択 4\n- 比較 4\n- 穴埋め 3\n- 新条件への応用 3\n- 用語説明 2\n\nCoverage: every S and A unit in the importance table appears in the unit_ids of at least one question. This includes:\n- the company-boundary and data-break units (0002-0005, 0074)\n- the five findings (0111-0133)\n- the hypothesis lineage and statuses (0134-0145)\n- the counterexamples and their re-check verdicts (0146-0151)\n- the structural model and where the analogy breaks down (0164-0177)\n- the conditions and limits (0131, 0132, 0155, 0192, 0195)\n- the later-version reinterpretations (0157-0163)\n- the future scenarios (0180-0185)\n- the conclusions (0186-0192)\n\nCalculations:\n- 13 calculations use only figures from the original: ratios, multiples and differences, for example 50642/5910 = 8.57, (252009+104802)/294497 = 1.21, 580/900 = 64.44%, and 0.043/0.218 = 0.20.\n- 2 use assumed values (Q057, the H-TAKASAGO-GR-002 test under a downturn; Q058, the progressive dividend pushing up the payout ratio). Both say 「教材用の仮定値（実データではない）」 in the question, set uses_assumed_values to true, and fill in assumed_values_note.\n\nHypotheses:\n- GR-001 and GR-002 are treated as registered and untested (登録・未検証). The textbook's note that the ledger records one inconclusive verdict for each is mentioned in the condition text.\n- The old versions are treated as revised, not established, refuted or kept, each as recorded. Verdicts are stated as mixed or contradicts. Nothing is asked as a law, and consistency is not treated as proof.\n- In the multiple-choice and true/false questions, the textbook alone shows the wrong options are wrong.\n\nEach answer's reasoning names the textbook section and unit IDs. original_location gives the unit ID and its line range in reports/general/20_TAKASAGO.md, and evidence_ids are taken from the IDs in units.jsonl. For Q038, which cites the auto-generated audit-status block (G20-0196), the evidence IDs from that block are left out.\n\nThe generator scripts are in the scratchpad: /tmp/claude-0/s/525046745842/scratchpad/gen_g20.py and /tmp/claude-0/s/525046745842/scratchpad/g20_q.py. I changed no other files and did no git operations. Other G and E files show as modified or untracked under learning/, but those changes are not mine."
+ }
+}

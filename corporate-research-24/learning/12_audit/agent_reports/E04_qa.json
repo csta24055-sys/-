@@ -1,0 +1,16 @@
+{
+ "label": "qa:E04",
+ "run": "wf_09f0fd3d-64a",
+ "agent_id": "a2f7effe12db2d4db",
+ "result": {
+  "report_id": "E04",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/E04.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/E04.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/E04.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "E04 の問題 94 問（E04-Q001〜Q094）、解答 94 件、暗記カード 42 枚を書きました。最後の実行で `python3 -B learning/code/validate.py E04 --stage=qa` は ok=true、problems は空です。14 件の検算はすべて一致しました。\n\n**区分**：暗記 40 問、構造理解 54 問。\n\n**形式の内訳（14 形式すべて使用）**：一問一答 23、数理モデル計算 14、理由説明 7、記述 7、選択 6、比較 6、正誤 5、用語説明 5、反例解釈 5、成立条件 5、新条件への応用 5、資料・グラフ読み取り 3、因果 2、穴埋め 1。\n\n**網羅**：重要度表の S と A の単位は、すべていずれかの問題の unit_ids に入っています（スクリプトで確認し、未カバーは 0 件）。主要な反例（K-PWR-E-008、K-XE-002、K-JPOWER-ER-001、K-JPOWER-ER-002、FY2017 の−18.1%）と、成立条件・限界（14.1・14.2 節、類比が破綻する箇所、通読範囲・索引観測・同期の水準）を扱っています。\n\n**仮説**：仮説は現状と判定のとおりに扱い、法則としては問うていません。たとえば H-JPOWER-E-01 は反証済みの旧版、H-JPOWER-ER-001 と H-JPOWER-ER-002 は mixed、H-JPOWER-EF-001 と H-VAL-E-001 は registered・未検証、予測1は in-sample として扱いました。\n\n**数理モデル計算**：原本の数値による計算（比率・前年比・3年平均・割合・比）と、仮定値を使う問題に分けました。仮定値を使う 5 問（E04-Q014、Q028、Q029、Q058、Q090）は、問題文に「教材用の仮定値（実データではない）」と書き、uses_assumed_values を true にしています。このうち 4 問は計算問題で、Q090 は新条件への応用です。\n\n**選択・正誤**：教材の記述だけで、正解が一つに決まるように作りました。\n\n**解答の各欄**：reasoning には教材の節と原本の単位 ID を書きました。original_location と evidence_ids は、units.jsonl の行番号と主張 ID から自動で入れています。\n\n**教材 18 節に入る問題**：in_textbook=true は初級中心の 8 問です（Q001、Q002、Q004、Q006、Q012、Q019、Q030、Q041）。\n\n**暗記カード**：S と A の論点から作り、列は card_id・front・back・unit_ids・importance です。\n\n指定の 3 ファイル以外は変更しておらず、git 操作もしていません。生成に使ったスクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_e04.py です。"
+ }
+}

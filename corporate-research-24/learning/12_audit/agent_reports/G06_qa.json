@@ -1,0 +1,16 @@
+{
+ "label": "qa:G06",
+ "run": "wf_dd17e043-1b2",
+ "agent_id": "a1930e10635135c45",
+ "result": {
+  "report_id": "G06",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G06.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G06.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G06.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "I wrote 109 questions (45 recall / 64 structural understanding) and 65 flashcards. `python3 -B learning/code/validate.py G06 --stage=qa` reports ok=true with an empty problems list, and all 17 calculation checks match.\n\nCoverage: the questions cover every S and A unit in the importance table, each referenced at least once.\n\nTypes used (all 14):\n- 一問一答 29\n- 数理モデル計算 17\n- 正誤 10\n- 選択 7\n- 資料・グラフ読み取り 7\n- 記述 6\n- 成立条件 6\n- 反例解釈 6\n- 穴埋め 5\n- 理由説明 5\n- 新条件への応用 5\n- 用語説明 2\n- 因果 2\n- 比較 2\n\nTextbook placement: 7 questions have in_textbook=true (Q001–Q007, mostly 初級), for insertion into section 18.\n\nAssumed values: 7 questions use them. Each says 「教材用の仮定値（実データではない）」 in the prompt and has uses_assumed_values=true. Covered topics:\n- applying elasticity 0.12 vs 1.08\n- splitting a loss into one-off vs underlying by level and by year-on-year change\n- ΔE ≈ (u+o)+OCI+h−d\n- ΔlnER = ΔlnE − ΔlnA\n- the successor rule H-ALL-G-01 (0.5〜2倍)\n- an exchange ratio of 27% (falsification condition E)\n- a recovery split of 60/40 subordinated loan / comprehensive income\n\nThe other calculations use only numbers from the original: ratios, differences and multiples such as 31.93%, 33.98%, −49.93%, 24.56% and 45.51%.\n\nHypotheses are asked about by version and status only, not as laws. For example:\n- H-XG-04 is the old version, and its supports applies to the v1 claim only.\n- Under the successor version, 「1〜3年」 is not a general rule.\n- For H-MARUBENI-GR-02, the second-year prediction has not been tested.\n- The two inconclusive hypotheses have decision dates of 2029-06 and 2028-06.\n- The integrated hypotheses had not been independently verified as of the original text.\n- The counterexamples found at Marubeni are not confirmed by independent re-checks.\n\nWording of the 選択 and 正誤 questions is set so that one answer follows from the textbook alone.\n\nEvery answer's reasoning names the textbook section and unit ID. original_location (report path and line range) and evidence_ids were filled in automatically from units.jsonl.\n\nValidator issue: `safe_eval` in validate.py computes all four operations at once, so an expression containing a literal 0 as the right-hand operand raises a division-by-zero error. I removed the `+0` from Q088's expression instead of changing the tool.\n\nThe generator script is at /tmp/claude-0/s/525046745842/scratchpad/g06_gen.py. No other files were changed and no git operations were run."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "label": "solve1:G03",
+ "run": "wf_5336a1b1-b56",
+ "agent_id": "ac041a3dd8f20943d",
+ "result": {
+  "report_id": "G03",
+  "round": 1,
+  "file": "/home/user/-/corporate-research-24/learning/12_audit/rounds/G03_solve1.json",
+  "solved": 95,
+  "not_solvable": [
+   "G03-Q015 (partial: 「部分的に相殺」の基準が教材にない。JERAとミライズの合計は+30,970で損失を上回る)",
+   "G03-Q022 (partial: 反証条件が成立したとき、自動で棄却になるのか、再検証を経るのかが教材にない)",
+   "G03-Q076 (partial: 2024年4月は過大請求が始まった時期で、発覚時期ではない)",
+   "G03-Q079 (partial: H-CHUBU-G-04が9.5では「登録を維持」、9.1では「候補」)",
+   "G03-Q094 (partial: 問題文の3つの領域とunit_idsのG03-0232（燃料価格）が合わず、四つの答えが一つに決まらない)",
+   "G03-Q096 (partial: 当期の価格下落が第一項・第三項のどちらにも当てはまる)",
+   "G03-Q098 (partial: 「予測2」が教材で定義されていない。「1年以内」がいつから数えるのか曖昧)"
+  ],
+  "textbook_issues": 12,
+  "files_read": [
+   "/home/user/-/corporate-research-24/learning/03_general/G03_CHUBU.md",
+   "/home/user/-/corporate-research-24/learning/07_questions/G03.json"
+  ]
+ }
+}

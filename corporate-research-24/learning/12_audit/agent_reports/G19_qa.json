@@ -1,0 +1,16 @@
+{
+ "label": "qa:G19",
+ "run": "wf_09f0fd3d-64a",
+ "agent_id": "aa953096f85ca473e",
+ "result": {
+  "report_id": "G19",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/07_questions/G19.json",
+   "/home/user/-/corporate-research-24/learning/08_answers/G19.json",
+   "/home/user/-/corporate-research-24/learning/09_flashcards/G19.tsv"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "G19の問題93問、解答93件、暗記カード69枚を作りました。`python3 -B learning/code/validate.py G19 --stage=qa` は ok=true で、problems は空です。計算問題16問の検算もすべて一致しました。\n\n**問題の分け方**\n- 暗記39問、構造理解54問です。\n- in_textbook（18節に差し込む問題）は8問です。\n\n**形式の内訳（14形式すべてを使用）**\n- 一問一答20、数理モデル計算16、選択8、正誤7\n- 理由説明6、新条件への応用6\n- 資料・グラフ読み取り5、比較5、成立条件5\n- 記述4、反例解釈4、因果3、用語説明2、穴埋め2\n\n**網羅の状況**\n- 重要度表の S・A の単位は、すべていずれかの問題の unit_ids に入っています。\n- 主要な反例は次の5つを反例解釈・正誤・計算の問題で扱いました。\n  - 特命比率仮説の棄却\n  - 1年遅れ仮説のラグ部分の棄却\n  - H-TAKENAKA-G-03 の mixed\n  - H-GCN-G-009 の順位相関（ρ=+0.60、n=5）\n  - K-TAKENAKA-GR-001（FY2009の減配は、経常利益で測っても純利益で測っても仮説と合わない）\n- 成立条件と限界として、次の点を問いました：閾値の過剰適合、時代との交絡、上場同業との対照がないこと、類推が破れる5点、名目値・会計基準・株価欠測、未確認事項。\n- 後継版（H-VAL-G-04、H-ALL-G-05）での読み替えと、条件付き将来像（シナリオ1〜5）も扱いました。シナリオ6の内容は都労委命令の問題（unit G19-0157）の解答と根拠に含めています。\n\n**仮説の扱い**\n- 仮説は、その時点の状態と判定で問いました（旧版・棄却・mixed・contradicts・登録済み未検証・inconclusive）。\n- 二体制の閾値と所有構造の因果寄与は、「法則ではない」「識別されていない」として問うています。\n\n**計算問題**\n- 原本の数値でする計算（比率・変化率・倍率）が13問です。\n- 仮定値を使う問題は3問で、すべて uses_assumed_values=true、問題文に「教材用の仮定値（実データではない）」と明記しています。弾性、デフレーターの2年間の累積、2.5%の局面判定です。局面判定の問題は計算を含まない新条件への応用です。\n\n**解答の書き方**\n- reasoning には、教材の節と単位IDを書きました。\n- original_location は units.jsonl の原本の行（reports/general/19_TAKENAKA.md Lx-y）から、evidence_ids は単位本文の C-/M-/V-/K- のIDから、機械的に作りました。\n\n**作り方で決めたこと**\n- 研究開発費の「FY2018〜2020 +22.0%」（11.1）と「8,463→9,398百万円」（5.8、約+11%）は、教材の中で合いません。そのため、この値を使う計算問題は作らず、増えたという向きだけを問いました。\n- 生成スクリプトは /tmp/claude-0/s/525046745842/scratchpad/gen_g19.py にあります。git の操作はしていません。"
+ }
+}

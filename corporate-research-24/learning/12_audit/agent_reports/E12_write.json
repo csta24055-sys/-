@@ -1,0 +1,16 @@
+{
+ "label": "write:E12",
+ "run": "wf_5336a1b1-b56",
+ "agent_id": "a60e182bcbdd4ee83",
+ "result": {
+  "report_id": "E12",
+  "files": [
+   "/home/user/-/corporate-research-24/learning/04_equipment/E12_TOBU_REAL_ESTATE.md",
+   "/home/user/-/corporate-research-24/learning/02_learning_design/importance/E12.tsv",
+   "/home/user/-/corporate-research-24/learning/02_learning_design/terms/E12.json"
+  ],
+  "validator_ok": true,
+  "remaining_problems": [],
+  "notes": "Validator: ran python3 -B learning/code/validate.py E12 --stage=writer. Result: ok=true, problems=[]. T4 found no number mismatches. The textbook cites all 228 non-auto units. The textbook is about 41,000 characters, with 18 sections in the required order and a level tag on every ### heading. Section 18 holds only <!-- QUESTIONS -->.\n\nImportance table: S 93, A 86, B 39, C 10. The C units are 0001 (status display), 0006 (excluded record with the same name), and 0214-0219 and 0227-0228 (source and audit work records). Each S/A unit is listed with the textbook section where it is covered.\n\nTerms file: 27 terms. prerequisite_chapters lists E13 (MEC, Mitsubishi Estate), E14 (MJD, Mitsubishi Jisho Design) and E25 (equipment-layer integration). I picked these from the report's mentions of shared hypotheses and successor versions; please check that they fit.\n\nPoints noticed in the original (each is noted inside the textbook as well):\n1. Parking lot count does not match. E12-0040 gives about 590 parking lots, but E12-0050 gives about 810. The original does not explain the difference (note in section 4.3).\n2. Recheck status does not match. E12-0228 says the recheck after the fix has not been done, but E12-0001 and the auto block E12-0229 record the AUDIT-equipment-R2-W7 recheck as pass. This is probably a timing difference in when the text was written; noted in 14.5.\n3. Status of H-TOBU_REAL_ESTATE-E-03 differs. Table 7 of the original says registered (kept as supported), but the appendix (ledger status) in the packet says candidate. Both are recorded in 9.1. The appendix has no unit ID, so it is mentioned without a citation.\n4. H-XE-01 and H-XE-03 appear as registered in table 7, but the successor-check block (0170, 0171) shows they were later revised and are now old versions. Section 9.1 marks them as \"registered at the time of the text, later old versions\".\n5. The first new development (ミュプレ住吉) has no known designer or builder. E12-0132 says only \"2 of the 3 projects whose designer and builder are known are external\".\n6. The 15-35 year replacement cycle τ_e is an assumed value, and equipment management by separate group companies within R_b is an inference. The textbook states this clearly.\n\nAdditions of my own:\n- General definitions in sections 2 and 3 (Scope, WLC stage labels including the EN 15978 classification, DHC, ZEH and others) are marked 〔一般的な定義〕.\n- The Scope2 breakdown formula in 10.3 and the 2x2 table explanation in 11.2 are teaching aids that restate the original's logic. The text says so and adds no new numbers.\n- Section 16.3, a procedure for applying the model to new conditions, is also marked as the textbook's own organisation, not a conclusion of the original."
+ }
+}
