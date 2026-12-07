@@ -1,0 +1,1903 @@
+[
+ {
+  "id": "E15-Q001",
+  "answer": "報告セグメントは当社建設事業・当社投資開発事業・道路舗装事業の3つ。エンジニアリング、グリーンエネルギー開発、建物ライフサイクル事業は「その他」に含まれ、個別の損益は開示されない。",
+  "reasoning": "教材 4.1 と 3.1 が、FY2024 の当社グループ（当社・子会社136社・関連会社22社）の報告セグメントを3つと示し、上記3事業は「その他」に含まれ個別損益が開示されないとする（原本 E15-0003）。対象法人は法人番号1010401013565 で識別される（E15-0002）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "3.1"
+  ],
+  "original_location": "E15-0002（reports/equipment/15_SHIMIZU.md L7-7）；E15-0003（reports/equipment/15_SHIMIZU.md L8-8）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-001",
+   "C-SHIMIZU-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "道路舗装事業を「その他」に入れる誤り。日本道路の連結化以後、道路舗装事業は報告セグメントである。",
+  "conditions": "FY2024 時点の構成。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q002",
+  "answer": "誤り。切り出せないのは欠測であり、ゼロを意味しない。",
+  "reasoning": "教材 4.1 の囲み「欠測はゼロではない」と 3.1 の用語「欠測」は、運用・保守に近い事業の規模が有報から切り出せないことを欠測と呼び、ゼロを意味しないと明記する（原本 E15-0003）。これらの事業は「その他」に含まれ、個別損益が開示されないだけである。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "3.1"
+  ],
+  "original_location": "E15-0003（reports/equipment/15_SHIMIZU.md L8-8）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "開示がないことを事業が存在しないことと取り違える。",
+  "conditions": "欠測は「未確認」として扱い、0 を代入して計算しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q003",
+  "answer": "イ",
+  "reasoning": "教材 4.1 の表は、テクネットを建築系技術商品を扱う100%子会社で手術室空調の流通経路とし（原本 E15-0004）、6.5 も子会社の役割を施工の一部（第一設備工業）と技術商品の流通（テクネット）の2種類とする（E15-0105）。手術室空調はテクネットを通じて医療機関に提供される（5.5、E15-0048）。アは第一設備工業が「一部を受注する」にすぎない（比率は上限1.4〜1.7%）ので誤り。ウの清水総合開発は当社に建物を賃貸し施設管理を受託する会社で、熱源保有の記述はない。エの日本道路は道路舗装事業のセグメントで、研究は本体に集中する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "4.3",
+   "6.5"
+  ],
+  "original_location": "E15-0004（reports/equipment/15_SHIMIZU.md L9-13）；E15-0105（reports/equipment/15_SHIMIZU.md L302-304）；E15-0048（reports/equipment/15_SHIMIZU.md L138-140）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-003",
+   "C-SHIMIZU-E-039",
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-EF-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "第一設備工業を「設備施工の主体」と考えるのは、棄却された旧版仮説 H-SHIMIZU-E-04 の見方である。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q004",
+  "answer": "(1) 1947年、総合設備会社・第一設備工業の設立に始まる。(2) 言えない。事業目的の追加は実施を意味せず、エネルギー供給事業の実績規模は未確認で、熱供給・エネルギーサービスの運転収益の独立開示もない。",
+  "reasoning": "教材 4.2 は、設備施工を別法人で持つ構造が1947年の第一設備工業設立に始まるとする（原本 E15-0013）。同節は事業目的の追加は実施を意味せず、エネルギー供給事業の実績規模は未確認とする（E15-0014）。5.8 は運転収益の独立開示がないとする（E15-0087）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "E15-0013（reports/equipment/15_SHIMIZU.md L34-34）；E15-0014（reports/equipment/15_SHIMIZU.md L35-35）；E15-0087（reports/equipment/15_SHIMIZU.md L254-254）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-003",
+   "C-SHIMIZU-E-002",
+   "C-SHIMIZU-E-004",
+   "C-SHIMIZU-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "定款の事業目的を、実際の事業内容の証拠として読んでしまう。",
+  "conditions": "「実績規模は未確認」であり「実施していない」とも断定できない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q005",
+  "answer": "①68.7 ②ZEB Ready ③ZEB Visualizer ④クリーンEYE ⑤111 ⑥162",
+  "reasoning": "教材 4.2 の商品化期の系列（原本 E15-0016）による。続く脱炭素・街区エネルギー・DX期（FY2022〜）には AI クリーン空調、ネツノワ、SCAT、NOVARE 開業などが並ぶ（E15-0017）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2",
+   "3.2"
+  ],
+  "original_location": "E15-0016（reports/equipment/15_SHIMIZU.md L37-43）；E15-0017（reports/equipment/15_SHIMIZU.md L44-50）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-003",
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-ER-005",
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-E-021",
+   "C-SHIMIZU-E-019",
+   "C-SHIMIZU-E-031",
+   "C-SHIMIZU-E-029",
+   "C-SHIMIZU-E-026",
+   "C-SHIMIZU-E-028",
+   "C-SHIMIZU-E-032"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "四国支店ビルの68.7%を『ZEB』（収支ゼロ）達成と取り違える。原本は「ZEB Ready」相当とする。",
+  "conditions": "68.7%は有報に数値がある唯一の運用実績（5.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q006",
+  "answer": "変わらない3点：①設備の技術判断と研究は本体に置かれる、②設備施工の実体の大半はグループ外の専門工事業者が担う、③設備の運転・保有で得る収益は開示上独立していない。変わった2点：①環境性能の指標が自社ビルの一次エネルギー削減率（FY2017）から顧客建物の運用排出＝Scope3カテゴリ11（FY2022〜）へ移った、②設計ツールが可視化（Visualizer系）から AI による設計自動化（ZEB SEEKER、FY2023）へ移った。これらは原本の考察（解釈）である。",
+  "reasoning": "教材 4.4 が変わらない3点（原本 E15-0022）と変わった2点（E15-0023）を示し、囲みで「考察（解釈）」と注意する。施工が外部という点は第一設備工業比率（上限1.4〜1.7%）と受注側の開示に支えられる（E15-0099）。設計ツールの発展は 5.6（E15-0060）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4",
+   "13.1"
+  ],
+  "original_location": "E15-0022（reports/equipment/15_SHIMIZU.md L72-75）；E15-0023（reports/equipment/15_SHIMIZU.md L76-78）；E15-0060（reports/equipment/15_SHIMIZU.md L174-174）；E15-0099（reports/equipment/15_SHIMIZU.md L286-292）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-005",
+   "C-GCN-E-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "考察を観測事実として扱う。また変わった点の指標の移行方向（自社ビル→顧客建物）を逆にする。",
+  "conditions": "考察は開示の範囲で読んだ整理である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q007",
+  "answer": "(1) −0.99−8.12＝−9.11 で、約−9.1pt。(2) FY2021 は収益認識基準の変更年であること、FY2022 以降は日本道路の連結で売上範囲が広がっていること。",
+  "reasoning": "表の FY2019 は8.12%、FY2023 は−0.99%（教材 5.1、原本 E15-0018）。差は−9.11pt で、原本の V-SHIMIZU-ER-008 の「−9.1pt」と一致する（11.6、E15-0139）。比較性の制約は 5.1 の注意（E15-0019）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "11.6",
+   "15.3"
+  ],
+  "original_location": "E15-0018（reports/equipment/15_SHIMIZU.md L53-62）；E15-0019（reports/equipment/15_SHIMIZU.md L63-63）；E15-0139（reports/equipment/15_SHIMIZU.md L373-375）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-006",
+   "C-SHIMIZU-EF-001",
+   "C-SHIMIZU-EF-007"
+  ],
+  "hypothesis_ids": [
+   "H-XE-02"
+  ],
+  "common_errors": "符号を誤って+9.1pt とする。FY2023 の値がマイナスであることを見落とす。",
+  "conditions": "比較性の制約があるので、差は目安として読む。",
+  "check": {
+   "expr": "-0.99-8.12",
+   "expected": "-9.11",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q008",
+  "answer": "約5.94%",
+  "reasoning": "教材 5.2 の表（原本 E15-0025）の値で、1,223÷20,578×100≒5.943 となり、原本の5.94%と一致する。FY2024 の3.69%から上昇した。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "E15-0025（reports/equipment/15_SHIMIZU.md L84-88）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業利益1,186億円を使ってしまう（その場合は約5.76%）。",
+  "conditions": "FY2025 の値は原本（本タスク）による計算である（5.1）。",
+  "check": {
+   "expr": "1223/20578*100",
+   "expected": "5.94",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q009",
+  "answer": "約3.69%で、表の FY2024 の値3.69%と一致する。",
+  "reasoning": "教材 5.3 の表（原本 E15-0033）の値で、717÷19,444×100≒3.687 となる。5.1 の表の FY2024 は3.69%（E15-0018）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "5.1"
+  ],
+  "original_location": "E15-0033（reports/equipment/15_SHIMIZU.md L98-101）；E15-0018（reports/equipment/15_SHIMIZU.md L53-62）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-006",
+   "C-SHIMIZU-ER-006",
+   "C-SHIMIZU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業利益710億円を使う。",
+  "conditions": "",
+  "check": {
+   "expr": "717/19444*100",
+   "expected": "3.69",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q010",
+  "answer": "減少率は約38.0%。FY2025 の KAM に「設備工事価格」の語はない。",
+  "reasoning": "教材 5.3（原本 E15-0038）と 5.2（E15-0029）の値で、(1,040−645)÷1,040×100≒37.98%。5.2 は FY2025 の KAM（工事原価総額の見積り）に「設備工事価格」の語はないとする（E15-0029）。13.5 の時間遅れの記述も、損失処理後に引当金が645億円まで減ったとする（E15-0170）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "5.3",
+   "13.5"
+  ],
+  "original_location": "E15-0029（reports/equipment/15_SHIMIZU.md L92-92）；E15-0038（reports/equipment/15_SHIMIZU.md L111-111）；E15-0170（reports/equipment/15_SHIMIZU.md L446-446）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-003",
+   "C-SHIMIZU-ER-007",
+   "C-GCN-E-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ピーク（1,258億円）からの減少率と取り違える。",
+  "conditions": "FY2024 時点の記述では損失処理は完了していないとされていた。",
+  "check": {
+   "expr": "(1040-645)/1040*100",
+   "expected": "37.98",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q011",
+  "answer": "147億円では約1.41%（約1.4%）、175億円では約1.68%（約1.7%）。",
+  "reasoning": "教材 4.3（原本 E15-0099）の値で、147÷10,436×100≒1.409、175÷10,436×100≒1.677。原本はこれを1.4〜1.7%の幅で示し、13.5 では子会社施工比率の上限 S/B として扱う（E15-0169）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3",
+   "13.5"
+  ],
+  "original_location": "E15-0099（reports/equipment/15_SHIMIZU.md L286-292）；E15-0169（reports/equipment/15_SHIMIZU.md L441-445）",
+  "evidence_ids": [
+   "C-GCN-E-011",
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-EF-002",
+   "C-SHIMIZU-ER-006",
+   "C-SHIMIZU-EF-001"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-E-10"
+  ],
+  "common_errors": "分母を連結売上高にしてしまう。分母は当社の国内建築外部売上である。",
+  "conditions": "子会社は FY2025、親会社は FY2024 で年度が1年ずれる。分子は子会社の売上全体（清水向け以外を含む）なので上限値。",
+  "check": {
+   "expr": "147/10436*100",
+   "expected": "1.41",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q012",
+  "answer": "条件：①年度が1年ずれている（子会社は FY2025、分母の親会社は FY2024）、②同じ就職情報サイトの別年度版に約175億円という掲載値があり、それを使うと約1.7%になる（だから幅で示す）。上限とされる理由：分子が子会社の売上全体（清水建設以外のゼネコン・官公庁・民間向けを含む）で、清水向けの比率は未確認だから。",
+  "reasoning": "教材 4.3 と 14.3 の条件（原本 E15-0099）。W7 修正で年度ずれと幅が付されたことは 16.3 の監査対応03（E15-0209）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3",
+   "14.3",
+   "16.3"
+  ],
+  "original_location": "E15-0099（reports/equipment/15_SHIMIZU.md L286-292）；E15-0209（reports/equipment/15_SHIMIZU.md L520-524）",
+  "evidence_ids": [
+   "C-GCN-E-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "1.4%を清水向け施工の実際の比率と読む。",
+  "conditions": "清水向けの比率が判明すれば、値はさらに小さくなりうる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q013",
+  "answer": "第一設備工業の売上が国内建築外部売上の約1.4%にすぎないことから、「設備施工はグループ会社（第一設備工業）が担う」という部分が量的に過大として棄却された（V-SHIMIZU-ER-005 は mixed）。一方、技術判断は本体・施工の大半はグループ外の専門設備工事業者とする H-GCN-E-10 は維持された（V-XE-025 supports）。子会社は施工の「補完」と位置づけられた。",
+  "reasoning": "教材 8.3・11.4（原本 E15-0144、E15-0125）、12.2 の流れ4、13.6 の表「施工は外部、子会社は補完」による。比率の数値は 4.3（E15-0099）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.3",
+   "11.4",
+   "12.2",
+   "13.6"
+  ],
+  "original_location": "E15-0144（reports/equipment/15_SHIMIZU.md L389-389）；E15-0125（reports/equipment/15_SHIMIZU.md L344-344）；E15-0099（reports/equipment/15_SHIMIZU.md L286-292）",
+  "evidence_ids": [
+   "C-GCN-E-011"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-E-04",
+   "H-GCN-E-10"
+  ],
+  "common_errors": "H-SHIMIZU-E-04 全体が否定されたと考える。分業構造の部分は他社にも当てはまり（12.1）、H-GCN-E-10 として維持された。",
+  "conditions": "H-SHIMIZU-E-04 は旧版であり、現行の結論として使わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q014",
+  "answer": "FY2017〜FY2024 で94.9〜98.6%。FY2025 は95.7%（連結231億円、当社221億円）。技術研究所の従業員は252人。",
+  "reasoning": "教材 4.3 の表（原本 E15-0098）、5.2（E15-0027）、11.6（E15-0141）による。この集中が「知識は本体」という結論の根拠になる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3",
+   "5.2",
+   "11.6"
+  ],
+  "original_location": "E15-0098（reports/equipment/15_SHIMIZU.md L285-285）；E15-0027（reports/equipment/15_SHIMIZU.md L90-90）；E15-0141（reports/equipment/15_SHIMIZU.md L379-380）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-009",
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-E-015",
+   "C-SHIMIZU-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "common_errors": "結論の「95〜99%」と期間別の「94.9〜98.6%」を混同する。前者は丸めた幅である。",
+  "conditions": "単体計上の比率であり、研究の内容の配分ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q015",
+  "answer": "約95.7%",
+  "reasoning": "教材 5.2 の値（原本 E15-0027）で、221÷231×100≒95.67。13.5 のパラメータ「研究の本体比率 ≈95〜99%（FY2025 は95.7%）」と一致する（E15-0169）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "13.5"
+  ],
+  "original_location": "E15-0027（reports/equipment/15_SHIMIZU.md L90-90）；E15-0169（reports/equipment/15_SHIMIZU.md L441-445）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-002",
+   "C-GCN-E-011",
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-ER-006",
+   "C-SHIMIZU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "231÷221 と逆に割る。",
+  "conditions": "",
+  "check": {
+   "expr": "221/231*100",
+   "expected": "95.67",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q016",
+  "answer": "平均は約0.177。研究開発の総額（8年連続増加）と空調主題の比率は独立に動く（傾き−0.0009/年、水準の相関0.004）。",
+  "reasoning": "教材 7.1 の知見1（原本 E15-0110）の系列で、合計1.414÷8＝0.17675≒0.177 となり、原本の平均0.177と一致する。比率は同一の語彙・節切出し規則による計数（10.2、E15-0009）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "10.2"
+  ],
+  "original_location": "E15-0110（reports/equipment/15_SHIMIZU.md L315-319）；E15-0009（reports/equipment/15_SHIMIZU.md L22-22）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-ER-002",
+   "C-GCN-E-018"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-01"
+  ],
+  "common_errors": "FY2025 の0.132 を加えて9年平均にしてしまう。原本の平均は FY2017〜24 の8年分である。",
+  "conditions": "比率は語の計数による代理指標で、研究費の配分そのものではない（14.1、14.3）。",
+  "check": {
+   "expr": "(0.204+0.198+0.225+0.069+0.165+0.136+0.204+0.213)/8",
+   "expected": "0.177",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q017",
+  "answer": "(1) 約+9.0%。(2) −0.081。(3) 研究開発費は増え、比率は下がって符号が不一致なので、予測2（非連動）と矛盾しない。",
+  "reasoning": "教材 11.2 の V-SHIMIZU-EF-001 の詳細（原本 E15-0142）は、研究開発費+9.0%、比率−0.081で符号不一致とする。(231−212)÷212×100≒8.96。値は 5.2（E15-0027）、5.3（E15-0035）、7.1 の表（E15-0110、E15-0136）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "7.1"
+  ],
+  "original_location": "E15-0142（reports/equipment/15_SHIMIZU.md L381-385）；E15-0027（reports/equipment/15_SHIMIZU.md L90-90）；E15-0035（reports/equipment/15_SHIMIZU.md L105-105）；E15-0110（reports/equipment/15_SHIMIZU.md L315-319）；E15-0136（reports/equipment/15_SHIMIZU.md L360-365）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-002",
+   "C-SHIMIZU-E-009",
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-ER-002",
+   "C-GCN-E-018",
+   "C-SHIMIZU-EF-005"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-01"
+  ],
+  "common_errors": "「矛盾しない」を「支持された」と読み替える。判定は窓の1年目だけで inconclusive。",
+  "conditions": "1年分の符号比較だけでは非連動は確定しない。",
+  "check": {
+   "expr": "(231-212)/212*100",
+   "expected": "8.96",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q018",
+  "answer": "FY2020（経常−23.6%）に+12.1%、FY2021（−52.2%）に+9.5%、FY2023（経常損失）に+11.8%。登録済みの H-GCN-E-07（研究開発費の増勢は利益急減年にも削減されにくい）を、V-SHIMIZU-ER-011 で supports とした。",
+  "reasoning": "教材 7.1 の知見2（原本 E15-0111）、9.4・11.6 の V-SHIMIZU-ER-011（E15-0128）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "9.4",
+   "11.6"
+  ],
+  "original_location": "E15-0111（reports/equipment/15_SHIMIZU.md L320-320）；E15-0128（reports/equipment/15_SHIMIZU.md L347-347）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-ER-006"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-E-07"
+  ],
+  "common_errors": "H-GCN-E-07 を「法則として確立した」と読む。清水データでの支持であり、仮説の状態は登録済みのままである。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q019",
+  "answer": "エ",
+  "reasoning": "教材 6.1 の表で、50%と30%（ランニングコスト）は FY2019 有報の実証実験、搬送動力30%は2022年の AI 化発表の見込み（原本 E15-0045）、77%は2025年の学会報告で本稼働後の運用実績を常時全台定格運転の試算と比べた値である（5.5、E15-0046）。6.4 も性能指標に実証値・試算値・運用実績が混在すると整理する（E15-0090）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1",
+   "5.5"
+  ],
+  "original_location": "E15-0045（reports/equipment/15_SHIMIZU.md L128-131）；E15-0046（reports/equipment/15_SHIMIZU.md L132-136）；E15-0090（reports/equipment/15_SHIMIZU.md L263-263）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-E-031",
+   "C-SHIMIZU-EF-010",
+   "C-SHIMIZU-EF-008",
+   "C-SHIMIZU-EF-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "77%をクリーンEYE そのものの値と断定する。論文に「クリーンEYE」の名称はなく、同一製品かは未確認（同型の FFU 制御）。",
+  "conditions": "77%の比較基準は試算値であり、実測同士の比較ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q020",
+  "answer": "約76.9%（原本の表記では77%）。",
+  "reasoning": "教材 5.5 の表（原本 E15-0046）の値で、(13,000−3,000)÷13,000×100≒76.92。原本は「77%削減」と書く。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "E15-0046（reports/equipment/15_SHIMIZU.md L132-136）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "3,000÷13,000（約23%）を削減率と取り違える。",
+  "conditions": "比較基準が試算値であること、施設所有者・案件名の記載がないこと、クリーンEYE と同一製品かが未確認であることに注意。",
+  "check": {
+   "expr": "(13000-3000)/13000*100",
+   "expected": "76.92",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q021",
+  "answer": "誤り。50%は循環風量の削減率で、同じ FY2019 有報はランニングコストを30%と書き分けている。原本は風量削減率とエネルギー削減率が混同されうる例として、単純な省エネ主張として扱わない。",
+  "reasoning": "教材 6.1（原本 E15-0052）と 17.2 の誤解4。FY2019 有報の実証実験値は循環風量50%削減・ランニングコスト30%削減で、2022年の発表がこれと別の比較（最大発塵量に合わせる方式との比）で「約50%の省エネ性能」と表現した（5.5、E15-0045）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1",
+   "17.2"
+  ],
+  "original_location": "E15-0052（reports/equipment/15_SHIMIZU.md L150-154）；E15-0045（reports/equipment/15_SHIMIZU.md L128-131）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-E-031"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "風量と送風電力の関係（概ね3乗）から、50%を省エネ率と同一視する。",
+  "conditions": "清浄度維持（安全側設定）との兼ね合いを伴う値として読む。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q022",
+  "answer": "誤り。FY2019 有報で確認されたのは「複数の電子デバイス装置メーカーの生産ラインで採用」という採用の有無であり、件数は依然不明である。",
+  "reasoning": "教材 5.5 の「採用状況（W1 主張の補正）」（原本 E15-0047）と、14.2 の限界（実証条件と採用件数は不明、E15-0055）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5",
+   "14.2"
+  ],
+  "original_location": "E15-0047（reports/equipment/15_SHIMIZU.md L137-137）；E15-0055（reports/equipment/15_SHIMIZU.md L159-159）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-EF-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「採用の有無」と「採用件数」を区別しない。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q023",
+  "answer": "設計提案の差別化要素として使われている。FY2019 有報は、クリーンEYE を「設計提案に織り込み…案件受注に結び付ける」、手術室空調を「技術提案に織り込み、医療施設の新築・大規模改修工事の受注に結び付ける」と書き、会社自身が回収経路を受注と明記しているから。",
+  "reasoning": "教材 6.1 の考察（原本 E15-0053）、5.8 の技術の回収経路（E15-0084）、5.5 の手術室空調とテクネット経由の提供（E15-0048）による。これが H-SHIMIZU-ER-02 の中核証拠である。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5",
+   "5.8",
+   "6.1"
+  ],
+  "original_location": "E15-0048（reports/equipment/15_SHIMIZU.md L138-140）；E15-0084（reports/equipment/15_SHIMIZU.md L245-245）；E15-0053（reports/equipment/15_SHIMIZU.md L155-155）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-02"
+  ],
+  "common_errors": "テクネット経由の技術商品販売を「運転収益」と取り違える。販売は運転・保有の収益ではない。",
+  "conditions": "運転収益の独立開示がないことは開示上の観測であり、開示されない契約の可能性は排除されない（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q024",
+  "answer": "街区内の各棟に分散配置した熱源機器を熱融通配管で連携させ、AI 機能付き CEMS が熱負荷を予測して運転台数と熱源を最適化する街区熱融通（2024年3月発表）。会社は、DHC は製造効率が高い一方で熱搬送動力が大きいという課題があるとし、ネツノワをその中間解と位置づける。効果の約20%（熱源と熱搬送の消費エネルギー）は、熱源の3割に再エネ・未利用エネルギーを導入したモデルケースの試算値である。",
+  "reasoning": "教材 3.2 と 5.6 のネツノワの記述（原本 E15-0057）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.2",
+   "5.6"
+  ],
+  "original_location": "E15-0057（reports/equipment/15_SHIMIZU.md L165-168）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-029",
+   "C-SHIMIZU-E-030"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "20%を NOVARE での実測値と取り違える。",
+  "conditions": "設備容量の低減によるイニシャルコスト・スペース削減は「期待できる」とされた段階。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q025",
+  "answer": "①分散熱源は個別建物の負荷変動を平準化できない（容量の不足）。②集中 DHC は配管長と搬送動力の抵抗が大きい。③その中間で、隣接棟の負荷の時間差（用途差）を融通配管で相殺し、熱源の部分負荷運転を減らす。④AI-CEMS の負荷予測は、熱源の起動遅れと蓄熱の時定数を補償する制御として働く。",
+  "reasoning": "教材 6.2 の4段の読み（原本 E15-0063）による。これは会社の説明に沿った読みであり、6.2 の後半で初年度実績という反対証拠が加わる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2"
+  ],
+  "original_location": "E15-0063（reports/equipment/15_SHIMIZU.md L187-191）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "この読みを実測で確かめられた効果と考える。",
+  "conditions": "熱回路の比喩は対応の整理であり、保存則は成り立たない（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q026",
+  "answer": "会社はネツノワを DHC の搬送動力の課題に対する中間解と位置づけるが、当事者の論文は熱融通システム自体が一般的なセントラル空調より水搬送動力が大きくなりやすいと書き、初年度は A棟の中温冷水が設計温度差（5℃）を下回る運用が多く、水搬送動力負荷が増大したと報告した。どちらも「搬送動力」という同じ変数で向き合っている。原本はどちらにも結論を寄せず、熱融通効果の実測定量は未確認として残した。",
+  "reasoning": "教材 6.2（原本 E15-0065、E15-0066）と 5.6 の学会経路の報告（E15-0062）による。構造モデルの表3でも物理側の「抵抗」に、熱融通は水搬送動力が大きくなりやすいことが記される（13.3、E15-0165）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "5.6",
+   "13.3"
+  ],
+  "original_location": "E15-0065（reports/equipment/15_SHIMIZU.md L193-193）；E15-0062（reports/equipment/15_SHIMIZU.md L176-184）；E15-0066（reports/equipment/15_SHIMIZU.md L194-194）；E15-0165（reports/equipment/15_SHIMIZU.md L431-431）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-029",
+   "C-SHIMIZU-EF-012",
+   "C-SHIMIZU-EF-008",
+   "C-SHIMIZU-EF-009",
+   "C-SHIMIZU-EF-011",
+   "C-SHIMIZU-E-036",
+   "C-GCN-E-011",
+   "C-SHIMIZU-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "初年度の搬送動力増加を、ネツノワの効果が否定された証拠と断定する。",
+  "conditions": "施設の同定は推定。初年度は地中熱・排熱投入型吸収式冷凍機の調整期間が長引くなど、調整不足の段階である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q027",
+  "answer": "誤り。20%は熱源の3割に再エネ・未利用エネルギーを導入したモデルケースの試算値であり、熱融通の効果を示す実測の削減率は初年度の論文で示されていない。",
+  "reasoning": "教材 6.2（原本 E15-0064、E15-0066）と 17.2 の誤解8 による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "17.2"
+  ],
+  "original_location": "E15-0064（reports/equipment/15_SHIMIZU.md L192-192）；E15-0066（reports/equipment/15_SHIMIZU.md L194-194）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "試算値と実測値を区別しない。",
+  "conditions": "NOVARE とみられる施設で実測削減率が公表されれば、試算20%との比較が初めて可能になる（16.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q028",
+  "answer": "307−326＝−19MJ/㎡・年で、創エネルギーが消費を上回る。運用時の『ZEB』を達成したとされる。",
+  "reasoning": "教材 5.6 の学会経路の運用実績2（原本 E15-0062）による。正味の値は教材の数値から計算したもの。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6"
+  ],
+  "original_location": "E15-0062（reports/equipment/15_SHIMIZU.md L176-184）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-012",
+   "C-SHIMIZU-EF-008",
+   "C-SHIMIZU-EF-009",
+   "C-SHIMIZU-EF-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "▲326を消費に加えてしまう。▲は創エネ（差し引く量）を表す。",
+  "conditions": "約1年のチューニング後の実績で、学会経路の報告（当社所属者による、成功例に偏る可能性：14.2）。",
+  "check": {
+   "expr": "307-326",
+   "expected": "-19",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q029",
+  "answer": "(1) 5棟を街区に見立てた熱融通、新築全棟の ZEB 達成、敷地面積26%の緑地・水面の創出。(2) 所在（江東区潮見二丁目）、5棟、2023年11月全棟竣工、用途構成が一致すること。同定は推定である。(3) ZEB 区分（Ready／Nearly／『ZEB』）の実測判定と、年間一次エネルギーの実測原単位。",
+  "reasoning": "教材 5.6（原本 E15-0058、E15-0062）と 14.2 の熱・エネルギーの限界（E15-0067）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6",
+   "3.2"
+  ],
+  "original_location": "E15-0058（reports/equipment/15_SHIMIZU.md L169-169）；E15-0062（reports/equipment/15_SHIMIZU.md L176-184）；E15-0067（reports/equipment/15_SHIMIZU.md L197-197）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-028",
+   "C-SHIMIZU-E-012",
+   "C-SHIMIZU-EF-012",
+   "C-SHIMIZU-EF-008",
+   "C-SHIMIZU-EF-009",
+   "C-SHIMIZU-EF-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "選定理由の「新築全棟の ZEB 達成」を、実測で『ZEB』区分が判定された意味に読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q030",
+  "answer": "イ",
+  "reasoning": "教材 5.6 は有報に数値がある運用実績は四国支店ビルだけとしつつ（原本 E15-0061）、学会経路の報告を示す（E15-0062）。7.2 と 12.3 は、W5 の「運用実績は自社ビル1件」が探索範囲の限定による誤りで W7 で訂正されたとする（E15-0115、E15-0187）。アは学会経路の報告と矛盾、ウは68.7%が1年の運用実績とされている点と矛盾、エは教材に記述がない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6",
+   "7.2",
+   "12.3"
+  ],
+  "original_location": "E15-0061（reports/equipment/15_SHIMIZU.md L175-175）；E15-0062（reports/equipment/15_SHIMIZU.md L176-184）；E15-0115（reports/equipment/15_SHIMIZU.md L324-324）；E15-0187（reports/equipment/15_SHIMIZU.md L485-485）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-003",
+   "C-SHIMIZU-EF-012",
+   "C-SHIMIZU-EF-008",
+   "C-SHIMIZU-EF-009",
+   "C-SHIMIZU-EF-011",
+   "C-SHIMIZU-ER-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「有報に数値がある運用実績は1件」という事実と「運用実績は1件しかない」という主張を区別しない。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q031",
+  "answer": "(1) カテゴリ1は建設資材の製造、カテゴリ11は施工したビルの運用時排出（顧客建物の運用排出が会社目標に含まれる）。(2) 基準年は2017年度から2023年度へ、Scope3 の対象はカテゴリ11だけからカテゴリ1+11 へ変わった（新体系は SBT△90%の体系）。",
+  "reasoning": "教材 5.7 の囲みと 2.3・3.3（原本 E15-0074）、5.7 の表（FY2022 有報：E15-0070、FY2024 有報：E15-0071）、4.2 の脱炭素期の記述（E15-0017）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "2.3",
+   "3.3"
+  ],
+  "original_location": "E15-0074（reports/equipment/15_SHIMIZU.md L219-219）；E15-0070（reports/equipment/15_SHIMIZU.md L204-206）；E15-0071（reports/equipment/15_SHIMIZU.md L207-211）；E15-0017（reports/equipment/15_SHIMIZU.md L44-50）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-020",
+   "C-SHIMIZU-E-021",
+   "C-SHIMIZU-E-019",
+   "C-SHIMIZU-E-031",
+   "C-SHIMIZU-E-029",
+   "C-SHIMIZU-E-026",
+   "C-SHIMIZU-E-028",
+   "C-SHIMIZU-E-032"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "カテゴリ11を自社の施工現場の排出と取り違える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q032",
+  "answer": "約+19.4%（原本の表示は+19%）。",
+  "reasoning": "教材 5.7 の表（原本 E15-0070）の値で、(4,122,779−3,451,656)÷3,451,656×100≒19.44。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "E15-0070（reports/equipment/15_SHIMIZU.md L204-206）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Scope1+2 の△22%と取り違える。",
+  "conditions": "カテゴリ11は推計値で、年次系列は定義変更で不連続である（6.3）。",
+  "check": {
+   "expr": "(4122779-3451656)/3451656*100",
+   "expected": "19.44",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q033",
+  "answer": "約29.4%の減少（原本の表現は約29%の遡及修正）。カテゴリ11を自社設計に限る範囲修正による。",
+  "reasoning": "教材 6.3 の基準値の問題（原本 E15-0079）と 5.7 の表（E15-0073）の値で、(9,451,379−6,669,794)÷9,451,379×100≒29.43。7.1 の知見5（E15-0114）は、これを清水固有に残る論点の一つとする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "5.7",
+   "7.1"
+  ],
+  "original_location": "E15-0079（reports/equipment/15_SHIMIZU.md L232-234）；E15-0073（reports/equipment/15_SHIMIZU.md L215-218）；E15-0114（reports/equipment/15_SHIMIZU.md L323-323）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-013",
+   "C-SHIMIZU-E-022",
+   "C-SHIMIZU-E-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "6,669,794 を分母にしてしまう（約41.7%になる）。",
+  "conditions": "開示チャネル間の不一致自体は FY2025 有報で解消している。",
+  "check": {
+   "expr": "(9451379-6669794)/9451379*100",
+   "expected": "29.43",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q034",
+  "answer": "約12.8%で、表示の△38%と一致しない。修正前の基準値で計算した比が残っている可能性があるが、理由は未確認とされている。",
+  "reasoning": "教材 5.7（原本 E15-0073）の値で、(6,669,794−5,818,505)÷6,669,794×100≒12.76。14.1 の限界2も不整合の理由は未確認とする（E15-0203）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "14.1"
+  ],
+  "original_location": "E15-0073（reports/equipment/15_SHIMIZU.md L215-218）；E15-0203（reports/equipment/15_SHIMIZU.md L507-507）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "可能性として書かれた説明（修正前の基準値の比）を確定した原因として述べる。",
+  "conditions": "",
+  "check": {
+   "expr": "(6669794-5818505)/6669794*100",
+   "expected": "12.76",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q035",
+  "answer": "(1) 約46.2%。(2) 読めない。①範囲の修正（カテゴリ11を自社設計に限定）による部分を分離できないため。②この2025年度実績値は FY2025 有報では「算定中」で、有報側の確定値がないため。",
+  "reasoning": "教材 5.4 の公式サイトの値（原本 E15-0039）で、3,084,715÷6,669,794×100≒46.25。6.3 と 17.2 の誤解6 は、範囲修正の部分を分離できないので「削減」と読めないとする（E15-0080）。5.4 は有報では算定中とする（E15-0044）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "6.3",
+   "17.2"
+  ],
+  "original_location": "E15-0039（reports/equipment/15_SHIMIZU.md L114-116）；E15-0044（reports/equipment/15_SHIMIZU.md L123-123）；E15-0080（reports/equipment/15_SHIMIZU.md L235-235）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-023",
+   "C-SHIMIZU-E-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "基準比の約54%減をそのまま削減努力の成果と読む。",
+  "conditions": "公式サイトのページには更新日の記載がない。",
+  "check": {
+   "expr": "3084715/6669794*100",
+   "expected": "46.25",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q036",
+  "answer": "(1) 約+51.5%。(2) この跳ねは定義変更と同時に開示されており、その後の△5.6%（2年）は年5%未満の変化で、調達属性の変更（現場電力の再エネ化）と同時期である。これにより旧版 H-XE-03（運用炭素の会計回路）を清水データで支持した（v1 に対する判定）。",
+  "reasoning": "教材 5.7 の表（原本 E15-0070、E15-0071）の値で、(325,340−214,709)÷214,709×100≒51.53。11.6 の V-SHIMIZU-ER-009（E15-0140、E15-0132）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.6",
+   "5.7"
+  ],
+  "original_location": "E15-0140（reports/equipment/15_SHIMIZU.md L376-378）；E15-0070（reports/equipment/15_SHIMIZU.md L204-206）；E15-0071（reports/equipment/15_SHIMIZU.md L207-211）；E15-0132（reports/equipment/15_SHIMIZU.md L351-351）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-021",
+   "C-SHIMIZU-E-019"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "common_errors": "+51.5%を実際の排出増と読む。定義変更と同時の跳ねである。",
+  "conditions": "支持は旧版 v1 への判定で、後継版 H-ALL-EF-03 では「定義変更・調達属性の項について整合、施工主体の主項は未検定」と読み替える（12.4）。",
+  "check": {
+   "expr": "(325340-214709)/214709*100",
+   "expected": "51.53",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q037",
+  "answer": "(1) 421,950t で、原本の422,000t（丸め）とほぼ一致する。(2) 約88.62億円（原本の表記は88.6億円）。",
+  "reasoning": "教材 5.7 の削減貢献量（原本 E15-0075）の値で、422,000×140×150＝8,862,000,000円＝88.62億円。6.4 は、この財務的価値が炭素価格の仮定に依存するとする（E15-0094）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "6.4"
+  ],
+  "original_location": "E15-0075（reports/equipment/15_SHIMIZU.md L220-220）；E15-0094（reports/equipment/15_SHIMIZU.md L270-273）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "円換算を忘れてドルのまま億と書く。",
+  "conditions": "運用年数（50年）と炭素価格は仮定で、第三者検証は確認できず、Scope1〜3 には含まれない補足指標である。",
+  "check": {
+   "expr": "422000*140*150/100000000",
+   "expected": "88.62",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q038",
+  "answer": "422,000×100×150＝6,330,000,000円で、63.30億円。炭素価格の仮定を変えるだけで価値が大きく変わるので、財務的価値は仮定に依存する推計値であり、実現した収益ではない。",
+  "reasoning": "仮定値を教材 5.7 の算定式（原本 E15-0075）に当てはめた。6.4 は逆効果・価値不成立の可能性として、削減貢献量の財務的価値（88.6億円）は炭素価格の仮定に依存すると書く（E15-0094）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "6.4"
+  ],
+  "original_location": "E15-0075（reports/equipment/15_SHIMIZU.md L220-220）；E15-0094（reports/equipment/15_SHIMIZU.md L270-273）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "仮定値で得た63.30億円を実データとして扱う。",
+  "conditions": "100ドル/t は教材用の仮定値で、原本の値は140ドル/t（88.6億円）。",
+  "check": {
+   "expr": "422000*100*150/100000000",
+   "expected": "63.30",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "炭素価格100ドル/t は教材用の仮定値（実データではない）。原本の算定は140ドル/t・150円/ドル。"
+ },
+ {
+  "id": "E15-Q039",
+  "answer": "資材・施工段階（A1〜A5 相当）は SCAT、J-CAT、再エネ電力で可視化が進む。運用段階（B6 相当）はカテゴリ11の「設計値×想定年数」の一括推計と削減貢献量の推計にとどまる。更新・解体段階（B4〜C）は開示上の算定が見つからない。WLC 全体を設計手法として体系化した公表資料は本タスクの範囲では確認できず、原本は「未発見であって、不存在ではない」と注意している。",
+  "reasoning": "教材 6.3 の表（原本 E15-0077）と体系化資料の記述（E15-0078）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "2.3"
+  ],
+  "original_location": "E15-0077（reports/equipment/15_SHIMIZU.md L227-230）；E15-0078（reports/equipment/15_SHIMIZU.md L231-231）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-040"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「見つからない」を「存在しない」と書く。",
+  "conditions": "算定境界・機能単位・供用年数・原単位の出典は確認できない（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q040",
+  "answer": "検定には定義が固定された4年以上のカテゴリ11の年次系列が必要だが、清水のカテゴリ11の年次系列は定義変更（基準年・範囲の変更、自社設計への限定）で不連続になっており、その条件を満たさないから。そのため H-GCN-E-01 は清水単独では未検証である。",
+  "reasoning": "教材 6.3・14.2（原本 E15-0083）と 9.4 の表（E15-0129）による。H-GCN-E-01 は登録済みで、V-XE-012（mixed）で適用範囲が限定済みとされる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "14.2",
+   "9.4"
+  ],
+  "original_location": "E15-0083（reports/equipment/15_SHIMIZU.md L240-240）；E15-0129（reports/equipment/15_SHIMIZU.md L348-348）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-GCN-E-01"
+  ],
+  "common_errors": "検定できないことを「反証された」と読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q041",
+  "answer": "成立した部分：監査人が「設備工事価格」に言及したのは損失ピーク年の FY2023 だけで、設備は損失の構成要因として現れるが数値で分離されることはない（予測1は成立）。弱い反例：清水は FY2021 から価格変動条項を「原則として」契約に入れていたのに損失を計上したので、条項の有無で損失社と非損失社を分ける説明（予測3）に対して弱い反例となる。両者があるので mixed（V-SHIMIZU-ER-007）。",
+  "reasoning": "教材 5.8 の FY2023 の損失・KAM（原本 E15-0088）と価格変動条項（E15-0089）、11.5 の検証（E15-0138、E15-0127）、7.1 の知見4（E15-0113）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.8",
+   "11.5",
+   "7.1"
+  ],
+  "original_location": "E15-0088（reports/equipment/15_SHIMIZU.md L255-257）；E15-0089（reports/equipment/15_SHIMIZU.md L258-260）；E15-0138（reports/equipment/15_SHIMIZU.md L369-372）；E15-0113（reports/equipment/15_SHIMIZU.md L322-322）；E15-0127（reports/equipment/15_SHIMIZU.md L346-346）",
+  "evidence_ids": [
+   "C-GCN-E-014",
+   "C-SHIMIZU-ER-007",
+   "C-SHIMIZU-ER-008"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-E-09"
+  ],
+  "common_errors": "KAM に設備工事価格が現れたことから、設備が損失の主因だと結論する。寄与額は一度も数値化されていない。",
+  "conditions": "H-GCN-E-09 は登録済みの仮説であり、法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q042",
+  "answer": "清水 FY2023 の KAM（国内建築の大型工事で「資材・設備工事価格の高騰」の影響を記載）が、大成の仮説 H-TAISEI-E-04（損失は設備固有の問題ではなく構造・資材価格・工程で説明される）の反例となったもの。本タスクは発見元で再検証して維持した（V-SHIMIZU-ER-006、contradicts）。H-TAISEI-E-04 は旧版で、改訂版 H-GCN-E-09 と整合し、大成発の仮説は清水で不成立だった（X-GCN-E-001）。",
+  "reasoning": "教材 10.3 と 12.1（原本 E15-0143）、11.5（E15-0126）、12.1 の転用結果（E15-0148）、15.2 による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "10.3",
+   "11.5",
+   "12.1",
+   "15.2"
+  ],
+  "original_location": "E15-0143（reports/equipment/15_SHIMIZU.md L388-388）；E15-0126（reports/equipment/15_SHIMIZU.md L345-345）；E15-0148（reports/equipment/15_SHIMIZU.md L393-396）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAISEI-E-04",
+   "H-GCN-E-09"
+  ],
+  "common_errors": "H-TAISEI-E-04 を現行の仮説として扱う。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q043",
+  "answer": "技術→性能：削減率は実証値・試算値・運用実績の3種類が混在し、有報に数値がある運用実績は自社ビル1件（68.7%）だけ。学会経路では自社建物と顧客施設とみられる CR の運用実績がある。性能→価値：価値はまず受注の差別化として請負代金に含まれ、運用段階の便益は建物の所有者・運転者（顧客）に帰属する。価値→資本配分：研究開発費は8年連続で増え（111→212億円）、設備投資は賃貸不動産が中心で、熱源を自社保有する資本配分（鹿島ES型）は開示上観測されない。資本配分→責任主体：実証リスクは自社保有の NOVARE、顧客案件の運用リスクは顧客と施設管理受託者、施工の価格リスクは元請の当社（工事損失引当金）が負う。",
+  "reasoning": "教材 6.4 の連鎖（原本 E15-0090、E15-0091、E15-0092、E15-0093）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4"
+  ],
+  "original_location": "E15-0090（reports/equipment/15_SHIMIZU.md L263-263）；E15-0091（reports/equipment/15_SHIMIZU.md L264-264）；E15-0092（reports/equipment/15_SHIMIZU.md L265-265）；E15-0093（reports/equipment/15_SHIMIZU.md L266-269）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-008",
+   "C-SHIMIZU-EF-012",
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-E-014",
+   "C-KAJIMA-E-025",
+   "C-SHIMIZU-E-015",
+   "C-SHIMIZU-E-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "運用便益が清水に帰属すると書く。",
+  "conditions": "「顧客帰属」と共通モデル M5（H-XE-05）との一致は参照にとどまり、後継版で注記が付いた（12.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q044",
+  "answer": "①固定価格請負のもとでは、設備工事価格の上昇は元請の損失になる（FY2023）。②試算の省エネ効果が実運用で得られない場合、ZEB 提案は受注単価と工事リスクを上げるだけになりうる。③削減貢献量の財務的価値（88.6億円）は炭素価格の仮定に依存する。",
+  "reasoning": "教材 6.4（原本 E15-0094）による。連鎖の外側の観測点として、FY2025 に始まった脱炭素コンサルティング事業が請負代金とは別料金の経路かは未確認（E15-0095）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4"
+  ],
+  "original_location": "E15-0094（reports/equipment/15_SHIMIZU.md L270-273）；E15-0095（reports/equipment/15_SHIMIZU.md L274-274）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連鎖を一方向（技術が必ず価値になる）にしか読まない。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q045",
+  "answer": "機会：省エネルギービルのニーズ拡大（短期〜中期）。対応は ZEB 設計施工とサステナブル・リノベーション。移行リスク：新築ビル規制によるコスト上昇・需要減。対応は施設運用サービスを担当する BSP 事業の組織化、リニューアル営業の強化、ビルマネジメント人材の育成。BSP 事業の規模・組織上の位置は未確認。",
+  "reasoning": "教材 5.8 の運用側への接続（原本 E15-0085）と 3.1 の用語 BSP事業（未確認は 14.2）による。エネルギー供給事業の運転収益の独立開示はない（E15-0087）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.8",
+   "3.1"
+  ],
+  "original_location": "E15-0085（reports/equipment/15_SHIMIZU.md L246-249）；E15-0087（reports/equipment/15_SHIMIZU.md L254-254）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-017",
+   "C-SHIMIZU-E-018",
+   "C-SHIMIZU-E-013",
+   "C-SHIMIZU-E-004",
+   "C-SHIMIZU-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "BSP 事業の組織化を、運転収益の独立開示と取り違える。",
+  "conditions": "BSP 事業の収益が独立開示されれば、シナリオB のトリガーになる（16.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q046",
+  "answer": "設計段階の資格者である設備設計職（空調・衛生、電気、情報の提案〜監理。応募資格に建築設備士・一級建築士等）と、見積段階の採用検討を行う設備見積職（専門工事業者からの見積徴収と、どの業者を採用するかの判断）。設備部門は建築総本部の下の「設備本部」として置かれている。",
+  "reasoning": "教材 5.9 の求人票の表（原本 E15-0097）、6.5 の考察（E15-0103）、4.3 と 5.2 の組織上の位置（E15-0031、E15-0102）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.9",
+   "6.5",
+   "4.3"
+  ],
+  "original_location": "E15-0097（reports/equipment/15_SHIMIZU.md L280-284）；E15-0103（reports/equipment/15_SHIMIZU.md L298-300）；E15-0031（reports/equipment/15_SHIMIZU.md L94-94）；E15-0102（reports/equipment/15_SHIMIZU.md L297-297）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-035",
+   "C-SHIMIZU-E-036",
+   "C-SHIMIZU-E-037",
+   "C-SHIMIZU-EF-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "施工の権限が本体にあると読む。施工の実体は契約境界の外（専門設備工事業者）にある（6.5）。",
+  "conditions": "求人票は募集側の記述である（5.9）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q047",
+  "answer": "求人票は募集側の記述であり、実際の配置・育成とは一致しない可能性がある。若手・中堅・ベテランの公開実例（配属・担当・昇格の経路）は取得できていない。原本は、技術需要（設備技術が重要であること）と、個々の社員がそれを担当する可能性とを区別して扱う。",
+  "reasoning": "教材 5.9 の囲み（原本 E15-0107）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.9"
+  ],
+  "original_location": "E15-0107（reports/equipment/15_SHIMIZU.md L306-306）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "求人票の職務記述を、個々の社員の実際の担当として読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q048",
+  "answer": "(1) 清水固有ではなく、業界・業種を横断する現象（鹿島・竹中・大林組、エクシオ・双日にも同種の再定義）。(2) 同一基準年の値が有報と公式サイトで異なる不整合は、FY2025 有報が基準値を公式サイトの値に揃えて解消した。(3) 基準年値の約29%の遡及修正と、同じ表のなかでの目標値と削減率表示の不整合。",
+  "reasoning": "教材 7.1 の知見5（原本 E15-0114）、7.3 の結論5（E15-0188）、11.3（E15-0137）、12.2 の流れ3（E15-0124）による。業界共通版 H-GCN-E-05 が維持されている。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "7.3",
+   "12.2"
+  ],
+  "original_location": "E15-0114（reports/equipment/15_SHIMIZU.md L323-323）；E15-0188（reports/equipment/15_SHIMIZU.md L486-486）；E15-0137（reports/equipment/15_SHIMIZU.md L366-368）；E15-0124（reports/equipment/15_SHIMIZU.md L343-343）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-019",
+   "C-SHIMIZU-E-022",
+   "C-SHIMIZU-EF-013"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-E-03",
+   "H-GCN-E-05"
+  ],
+  "common_errors": "「再定義が多い＝清水の WLC 管理が未成熟」と読む（棄却された旧版 H-SHIMIZU-E-03 の解釈）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q049",
+  "answer": "清水の設備技術は評価ツール（Visualizer→SEEKER）と制御アルゴリズム（クリーンEYE→AI 化、CEMS）という「設計段階の知識資産」として本体に蓄積される。法定開示の研究開発節は新技術の開発・商品化を年次で示す場で、運用実績はその時点ではまだ数年先の情報になる。学会発表は技術者の専門的評価と次の設計提案の根拠づくりの場で、主な読み手は設計者と発注者側の技術者である。自社建物は所有者と技術開発主体が一致し運用実績を継続的に出しやすいが、顧客施設とみられる事例は所有者と当社の役割が大半未確認である。これは原本が「考察」と明記したもので、検証された仮説ではない。",
+  "reasoning": "教材 7.2（原本 E15-0115、E15-0116、E15-0118、E15-0119）と、その囲み「考察であることに注意」による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.2"
+  ],
+  "original_location": "E15-0115（reports/equipment/15_SHIMIZU.md L324-324）；E15-0116（reports/equipment/15_SHIMIZU.md L327-327）；E15-0118（reports/equipment/15_SHIMIZU.md L329-331）；E15-0119（reports/equipment/15_SHIMIZU.md L332-332）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-003",
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-EF-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "考察を検証済みの結論として扱う。",
+  "conditions": "学会論文は当社所属者の報告で、成功例に偏る可能性がある（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q050",
+  "answer": "W5 草稿は運用段階の実測データは開示されないと考え、理由を「データの顧客帰属」と「開示の事業上の誘因（運転収益）の不在」に求めた。独立監査 AUD-EQU-SHIMIZU-02 は、これが「公表経路の違いを実測の有無と取り違える」誤りと同型だと指摘した。W7 の学会経路の探索で、運用データは研究者・設計者の学会発表として公表されていることが分かった。訂正の結果、「非開示」を構造的特徴とする解釈は撤回され、運用実績が企業の財務・事業開示の単位に集計されないという、より弱い主張だけが残った。H-SHIMIZU-ER-02 はこの訂正の影響を受けない（V-SHIMIZU-EF-003）。",
+  "reasoning": "教材 12.3 の5段（原本 E15-0117、E15-0120、E15-0142）、11.7、1.3 による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "11.7",
+   "1.3"
+  ],
+  "original_location": "E15-0117（reports/equipment/15_SHIMIZU.md L328-328）；E15-0120（reports/equipment/15_SHIMIZU.md L333-333）；E15-0142（reports/equipment/15_SHIMIZU.md L381-385）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-012"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-02"
+  ],
+  "common_errors": "前提の撤回で H-SHIMIZU-ER-02 も棄却されたと考える。",
+  "conditions": "仮説本文の誤りではなく考察の前提の誤りだったため、新たな反例（K）は登録されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q051",
+  "answer": "本報告書での誤りは仮説本文ではなく、報告書の考察の前提の誤りだったため。そこで反例を登録するのではなく、考察を訂正した。",
+  "reasoning": "教材 11.7 と 16.3 の「学ぶべき点」（原本 E15-0142）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.7",
+   "16.3"
+  ],
+  "original_location": "E15-0142（reports/equipment/15_SHIMIZU.md L381-385）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "誤りがあれば必ず反例を登録すると考える。反例は仮説の予測に反する観測に対して立てる。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q052",
+  "answer": "ウ",
+  "reasoning": "教材 9.1・9.2 は H-SHIMIZU-ER-01 を登録済み・現行で、W7 の判定は inconclusive（V-SHIMIZU-EF-001）とする（原本 E15-0133）。11.2 と 17.2 の誤解2 は、比率0.132は帯（0.12〜0.25）内だが窓の1年目のみで inconclusive とする（E15-0142）。イの contradicts は旧版 H-GCN-E-11 の予測1（0.15以上）に対する判定（V-SHIMIZU-EF-002）で、現行版の判定ではない。エは教材に記述がない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1",
+   "9.2",
+   "17.2"
+  ],
+  "original_location": "E15-0133（reports/equipment/15_SHIMIZU.md L352-352）；E15-0142（reports/equipment/15_SHIMIZU.md L381-385）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-01"
+  ],
+  "common_errors": "旧版 H-GCN-E-11 への判定（contradicts）と現行版への判定を混同する。",
+  "conditions": "残り2年分（FY2026・FY2027 有報）の判定期日は2028-07-31。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q053",
+  "answer": "旧版 H-GCN-E-11 の予測1は「FY2025〜27 に0.15以上」なので、0.132 は窓の1年目で予測に反し contradicts（V-SHIMIZU-EF-002）。現行 H-SHIMIZU-ER-01 は「上昇」を撤回して予測を0.12〜0.25 の帯に置き換えていたので、0.132 は帯内（下端近く）で予測に反しないが、窓の1年目のみのため inconclusive（V-SHIMIZU-EF-001）。予測の形（閾値か帯か）が違うため判定が分かれた。",
+  "reasoning": "教材 11.2 とその囲み（原本 E15-0136、E15-0142）、12.2 の流れ2（E15-0123）、9.2 の旧版との違いによる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "12.2",
+   "9.2"
+  ],
+  "original_location": "E15-0136（reports/equipment/15_SHIMIZU.md L360-365）；E15-0142（reports/equipment/15_SHIMIZU.md L381-385）；E15-0123（reports/equipment/15_SHIMIZU.md L342-342）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-005"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-E-11",
+   "H-SHIMIZU-ER-01"
+  ],
+  "common_errors": "現行版が「支持された」と書く。教材は支持とは書いていない。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q054",
+  "answer": "竹中ではカテゴリ11目標があるのに研究開発費が横ばいという反例 K-GCN-E-008 があり、その発見元再検証 V-SHIMIZU-ER-002 で、総額との連結は棄却（contradicts）された。作成者が使っていない FY2017〜FY2021 の5年を加えると、清水の研究開発費は目標体系の変更前後で段差なく増え続けており（年+5.6〜+12.6%）、清水自身のデータでも連結は支持されなかった。",
+  "reasoning": "教材 11.2（原本 E15-0136、E15-0122）、8.3・15.2 の竹中の反例（E15-0145）、7.3 の結論6 と 12.2 の囲み（E15-0189）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "12.2",
+   "8.3",
+   "15.2"
+  ],
+  "original_location": "E15-0122（reports/equipment/15_SHIMIZU.md L341-341）；E15-0136（reports/equipment/15_SHIMIZU.md L360-365）；E15-0145（reports/equipment/15_SHIMIZU.md L390-390）；E15-0189（reports/equipment/15_SHIMIZU.md L487-487）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-005"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-E-02",
+   "H-GCN-E-11"
+  ],
+  "common_errors": "棄却された見立てを現在の結論として使う。",
+  "conditions": "H-SHIMIZU-E-02 は旧版。目標を含めることは総合建設5社で共通の定数とされた（H-GCN-E-11）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q055",
+  "answer": "ゼネコンが熱源を所有して15年定額で運転する鹿島ES は、「所有・運転と技術開発の分離」を業界の構造と読むことへの反例で、業界一般の主張は崩したが、清水自身についての主張は崩していない（清水の FY2019 有報は空調技術を受注に結び付けると明記し、運転収益の独立開示もない。V-SHIMIZU-ER-001 は supports）。そこで H-SHIMIZU-ER-02（v2）へ改訂し、範囲を清水に限定して「所有運転型を取らないのは同社の選択」と位置づけ、所有運転への移行を反証条件に加えた。改訂の型は「主張を捨てるのではなく、範囲を限る」。",
+  "reasoning": "教材 11.1 とその囲み（原本 E15-0135）、9.1（E15-0121）、12.1・15.1（E15-0147）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "12.2",
+   "15.1",
+   "8.3"
+  ],
+  "original_location": "E15-0135（reports/equipment/15_SHIMIZU.md L356-359）；E15-0121（reports/equipment/15_SHIMIZU.md L340-340）；E15-0147（reports/equipment/15_SHIMIZU.md L392-392）",
+  "evidence_ids": [
+   "C-KAJIMA-E-025",
+   "C-SHIMIZU-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-E-01",
+   "H-SHIMIZU-ER-02"
+  ],
+  "common_errors": "「総合建設は熱源を所有運転しない」という法則が確かめられたと読む（17.2 の誤解1）。",
+  "conditions": "H-SHIMIZU-ER-02 は登録済み・現行で inconclusive。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q056",
+  "answer": "主張：清水建設では熱・搬送・空気清浄の設備技術の価値は主として設計提案・受注差別化（およびテクネット経由の技術商品販売）として回収され、熱源を自ら保有・運転して定額料金を得る所有型エネルギーサービス（鹿島ES型）は、少なくとも開示上は事業として独立していない。反証条件：清水またはグループ会社が、ネツノワ型の熱融通や ZEB 設備で熱源を保有する長期運転契約を公表するか、BSP 事業の収益を独立に開示すること（シナリオB）。",
+  "reasoning": "教材 9.3（原本 E15-0134、E15-0135）と 16.1 のシナリオB（E15-0181）による。13.4 は「運用便益は顧客に帰属する」の成立条件を、清水が熱源を所有・運転する契約を持たないこととする。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3",
+   "16.1",
+   "13.4"
+  ],
+  "original_location": "E15-0134（reports/equipment/15_SHIMIZU.md L353-353）；E15-0181（reports/equipment/15_SHIMIZU.md L468-470）；E15-0135（reports/equipment/15_SHIMIZU.md L356-359）",
+  "evidence_ids": [
+   "C-KAJIMA-E-025",
+   "C-SHIMIZU-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-02"
+  ],
+  "common_errors": "脱炭素コンサルティング事業の開始を反証条件の成立と取り違える（それは所有運転型の契約ではない）。",
+  "conditions": "最新の判定は inconclusive（V-SHIMIZU-EF-003、窓の1年目のみ）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q057",
+  "answer": "清水では約3年のうちに、基準年（2017→2023）、Scope3 の範囲（カテゴリ11→1+11）、カテゴリ11の範囲（自社設計のみ）、Scope1+2 基準値の微修正が生じた。しかし鹿島・竹中・大林組、さらに建設業外のエクシオ・双日にも同種の再定義があった（K-GCN-E-009、V-XE-014）。再定義が業界・業種横断の現象であるため、清水固有の未成熟指標という解釈は棄却され（V-SHIMIZU-ER-004）、業界共通版 H-GCN-E-05 が維持された。",
+  "reasoning": "教材 11.3（原本 E15-0137）、12.2 の流れ3（E15-0124）、12.1（E15-0146）、15.2・15.3 による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.3",
+   "12.2",
+   "15.2",
+   "15.3"
+  ],
+  "original_location": "E15-0137（reports/equipment/15_SHIMIZU.md L366-368）；E15-0124（reports/equipment/15_SHIMIZU.md L343-343）；E15-0146（reports/equipment/15_SHIMIZU.md L391-391）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHIMIZU-E-03",
+   "H-GCN-E-05"
+  ],
+  "common_errors": "清水固有に残る論点（約29%の遡及修正と目標値・削減率表示の不整合）まで消えたと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q058",
+  "answer": "清水の経常利益率は FY2019→FY2023 に−9.1pt で、専門工事会社（−0.1〜+4.0pt）と対照的で、方向は仮説と合う。しかし清水の低下は FY2020〜21、すなわち投入物価の高騰が本格化する前に始まっており、受注時の価格競争という競合変数を加えなければ説明できないので、時期が合わず mixed。後継版の影響確認では「方向の分岐は成立、機構の帰属は未確定（H-ALL-E-02 と競合仮説 H-ALL-EF-08〔低採算受注・受注選別〕が競合）」と読み替える。",
+  "reasoning": "教材 11.6（原本 E15-0131、E15-0139）、15.3・15.4、12.4 の表と補足（E15-0158）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.6",
+   "15.3",
+   "15.4",
+   "12.4"
+  ],
+  "original_location": "E15-0131（reports/equipment/15_SHIMIZU.md L350-350）；E15-0139（reports/equipment/15_SHIMIZU.md L373-375）；E15-0158（reports/equipment/15_SHIMIZU.md L415-415）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XE-02",
+   "H-ALL-E-02",
+   "H-ALL-EF-08"
+  ],
+  "common_errors": "利益率の差を業種の違いだけで説明する。",
+  "conditions": "H-XE-02 は旧版で、判定は v1 に対するもの。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q059",
+  "answer": "イ",
+  "reasoning": "教材 12.4 の表は H-XE-03 について「M3 は清水で概ね成立」を「定義変更・調達属性の項について整合、施工主体の主項は未検定」と読むとする（原本 E15-0159）。アは、V-SHIMIZU-ER-010 は v1 への判定で後継版には直接の検証がない（E15-0157）ので誤り。ウは、要約が「影響なし1件・限定3件・結論に影響0件」なので誤り。エは、清水は後継版の対象企業にも含まれず参照にとどめる（E15-0160）ので誤り。H-XE-02 の読み替えは E15-0158。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.4",
+   "9.1"
+  ],
+  "original_location": "E15-0157（reports/equipment/15_SHIMIZU.md L414-414）；E15-0158（reports/equipment/15_SHIMIZU.md L415-415）；E15-0159（reports/equipment/15_SHIMIZU.md L416-416）；E15-0160（reports/equipment/15_SHIMIZU.md L417-417）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-ALL-E-01",
+   "H-XE-03",
+   "H-ALL-EF-03",
+   "H-XE-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "旧版への判定を後継版にそのまま引き継ぐ。",
+  "conditions": "影響確認では仮説の再検証は行っていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q060",
+  "answer": "予測窓は FY2025〜27 の有報。残り2年分は FY2026・FY2027 の有報で、判定期日は2028-07-31（V-VAL-E-034）。H-SHIMIZU-ER-02 は各予測の残り2年分（V-VAL-E-035）が未検証として残る。",
+  "reasoning": "教材 9.2・14.4・3.4（原本 E15-0150、E15-0151）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "14.4",
+   "3.4"
+  ],
+  "original_location": "E15-0150（reports/equipment/15_SHIMIZU.md L400-400）；E15-0151（reports/equipment/15_SHIMIZU.md L401-401）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-01",
+   "H-SHIMIZU-ER-02"
+  ],
+  "common_errors": "FY2025 の1年分で判定が済んだと考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q061",
+  "answer": "熱回路の比喩は変数間の対応を整理するためだけに使い、保存則は成り立たない。",
+  "reasoning": "教材 13.2 の囲み「比喩の制約」（原本 E15-0162）と 17.1 のモデルの限界による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.2",
+   "17.1"
+  ],
+  "original_location": "E15-0162（reports/equipment/15_SHIMIZU.md L425-425）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「流れ」「抵抗」を物理量のように計算できると考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q062",
+  "answer": "①性能要求（医療・医薬・電子・ZEB） ②設計提案 ③請負代金 ④下方硬直 ⑤遅延計上",
+  "reasoning": "教材 13.3 の表3（原本 E15-0163〜E15-0167）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "E15-0163（reports/equipment/15_SHIMIZU.md L429-429）；E15-0164（reports/equipment/15_SHIMIZU.md L430-430）；E15-0165（reports/equipment/15_SHIMIZU.md L431-431）；E15-0166（reports/equipment/15_SHIMIZU.md L432-432）；E15-0167（reports/equipment/15_SHIMIZU.md L433-433）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-E-017",
+   "C-SHIMIZU-ER-005",
+   "C-SHIMIZU-E-036",
+   "C-GCN-E-011",
+   "C-SHIMIZU-E-005",
+   "C-SHIMIZU-EF-008",
+   "C-SHIMIZU-EF-012",
+   "C-SHIMIZU-E-015",
+   "C-SHIMIZU-ER-001",
+   "C-GCN-E-014",
+   "C-SHIMIZU-ER-007",
+   "C-SHIMIZU-E-029"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "企業側の「抵抗」を物理の圧損のような量と考える。教材は価値が企業の外へ出ていく境界の名付けだとする。",
+  "conditions": "「抵抗」の行は台帳上「弱（推論・推定・解釈）」である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q063",
+  "answer": "①受注差別化価値 ≈ f（設計知識の蓄積、顧客の性能要求の強さ）：価値の回収経路が受注（請負代金）であること。②当社損益 ≈ 請負代金 −（固定価格の期間 × 投入物価の上昇）：固定価格請負で価格変動条項が十分に働かないこと。ただしこの式だけでは FY2020〜21 からの利益率低下を説明できず、「受注時の価格競争」の追加変数が必要。③研究開発費 ≈ 前年 ×（1+g）、g は利益にほぼ非感応：上場会社として水準目標を維持する経路が働くこと。④主題比率 ≈ 定常帯（0.14〜0.23）＋ 記述構成のノイズ：同一の語彙・同一の節切出し規則で数えること（比率は代理指標）。",
+  "reasoning": "教材 13.4（原本 E15-0168、E15-0084、E15-0138、E15-0172、E15-0009）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.4"
+  ],
+  "original_location": "E15-0168（reports/equipment/15_SHIMIZU.md L435-440）；E15-0084（reports/equipment/15_SHIMIZU.md L245-245）；E15-0138（reports/equipment/15_SHIMIZU.md L369-372）；E15-0172（reports/equipment/15_SHIMIZU.md L450-450）；E15-0009（reports/equipment/15_SHIMIZU.md L22-22）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-ER-002",
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-ER-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "関係式を法則として扱う。教材は「法則ではなく、観測に合わせた整理」とする。",
+  "conditions": "関係式の単位は台帳上「弱（推論・推定・解釈）」。f の形は特定されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q064",
+  "answer": "231×1.05＝242.55億円。研究開発費の総額と主題比率は独立に動く（非連動）とされるので、総額の計算から比率が帯内にとどまるかどうかは何も言えない。予測1は有報の比率そのものを同じ規則で数えて判定する必要がある。",
+  "reasoning": "仮定値を教材 13.4 の関係式（原本 E15-0168）に当てはめた。9.2 の H-SHIMIZU-ER-01 は総額と比率が独立に動くと主張する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.4",
+   "9.2"
+  ],
+  "original_location": "E15-0168（reports/equipment/15_SHIMIZU.md L435-440）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-ER-002"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-01"
+  ],
+  "common_errors": "総額が増えれば空調主題の比率も上がると考える（棄却された初期の見立て）。",
+  "conditions": "g＝0.05 は教材用の仮定値。原本は g を「利益にほぼ非感応（FY2017〜24 で全年正）」とするだけで値を予測していない。",
+  "check": {
+   "expr": "231*(1+0.05)",
+   "expected": "242.55",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "g＝0.05 は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "E15-Q065",
+  "answer": "大型工事は契約から資材調達までが長期にわたり、固定価格請負のため、その間の資材・設備工事価格の上昇が元請の当社に吸収され、物価上昇は1〜2年遅れて損失として顕在化した（FY2023 に工事損失引当金1,258億円、経常損失）。損失処理の後、FY2024 に利益率は回復局面へ入り、FY2025 に5.94%まで戻り、工事損失引当金は645億円まで減少した。",
+  "reasoning": "教材 13.5 の時間遅れ（原本 E15-0170）、5.8 の投入物価と損益（E15-0088）、13.5 のパラメータ（E15-0169）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.5",
+   "5.8"
+  ],
+  "original_location": "E15-0170（reports/equipment/15_SHIMIZU.md L446-446）；E15-0088（reports/equipment/15_SHIMIZU.md L255-257）；E15-0169（reports/equipment/15_SHIMIZU.md L441-445）",
+  "evidence_ids": [
+   "C-GCN-E-014",
+   "C-SHIMIZU-EF-003",
+   "C-SHIMIZU-ER-007",
+   "C-GCN-E-011",
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-EF-002",
+   "C-SHIMIZU-ER-006",
+   "C-SHIMIZU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "損益の遅れの式だけで FY2020〜21 からの利益率低下も説明できると考える。",
+  "conditions": "利益率低下の開始時期の説明には「受注時の価格競争」の追加変数が必要とされた（13.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q066",
+  "answer": "(1) モデルB（技術判断は本体／施工は外部／子会社は補完）は清水でそのまま成立する。清水の特徴は子会社の役割に技術商品の流通（テクネット）が加わる点。(2) 共通モデルの M2 では、物価上昇の前から利益率が低下しているので「受注時の価格競争」という追加変数が必要。(3) 鹿島ES型の「所有運転」の枝は開示上観測されない。(4) 自社保有の街区実証資産 NOVARE で熱融通・直流配電・水素を統合して実証していること、排出指標の基準年値が1年で約29%遡及修正されたこと。",
+  "reasoning": "教材 13.7（原本 E15-0171、E15-0172、E15-0173、E15-0174）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.7"
+  ],
+  "original_location": "E15-0171（reports/equipment/15_SHIMIZU.md L449-449）；E15-0172（reports/equipment/15_SHIMIZU.md L450-450）；E15-0173（reports/equipment/15_SHIMIZU.md L451-451）；E15-0174（reports/equipment/15_SHIMIZU.md L452-454）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-013"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-E-10"
+  ],
+  "common_errors": "M1〜M3 の「概ね成立」を後継版でもそのまま使う。M2・M3 は 12.4 の読み替えが必要。",
+  "conditions": "(3) は開示上の観測である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q067",
+  "answer": "①カテゴリ11は推計値で物理的な熱流ではない。②研究開発の主題比率は語の計数による代理指標である。③室内環境（温度分布・換気量・清浄度）の実測値は企業の開示単位では得られない。学会経路では個別建物の実測が得られるが、建物数・所有者・当社の役割が揃わず、企業変数へ集計できない。そのため建物物理と企業変数を直接結ぶ回路は作れない。④運用便益の金額は不明である。",
+  "reasoning": "教材 13.8（原本 E15-0175、E15-0176、E15-0177、E15-0178）と 17.1 による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.8",
+   "17.1"
+  ],
+  "original_location": "E15-0175（reports/equipment/15_SHIMIZU.md L457-457）；E15-0176（reports/equipment/15_SHIMIZU.md L458-458）；E15-0177（reports/equipment/15_SHIMIZU.md L459-459）；E15-0178（reports/equipment/15_SHIMIZU.md L460-460）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "学会経路で実測が見つかったので、建物物理から企業損益を計算できると考える。",
+  "conditions": "モデルは開示単位で観測できる対応の整理であり、建物ごとの物理量から損益を計算する道具ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q068",
+  "answer": "①開示の範囲で読んだ結論であること（所有運転の枝が観測されないのは開示上の話）。②第一設備工業の比率は上限であること。③研究の主題比率は代理指標であること。④現行仮説の判定は窓の1年目だけであること（いずれも inconclusive）。⑤性能の数値の種類（実証値・試算値・見込み・推計・運用実績）を区別すること。⑥年度の比較性に制約があること（FY2021 の基準変更、FY2022 以降の日本道路連結）。",
+  "reasoning": "教材 14.3（原本 E15-0173、E15-0099、E15-0206、E15-0142、E15-0180、E15-0090、E15-0115、E15-0019）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.3"
+  ],
+  "original_location": "E15-0173（reports/equipment/15_SHIMIZU.md L451-451）；E15-0099（reports/equipment/15_SHIMIZU.md L286-292）；E15-0206（reports/equipment/15_SHIMIZU.md L515-515）；E15-0142（reports/equipment/15_SHIMIZU.md L381-385）；E15-0180（reports/equipment/15_SHIMIZU.md L465-467）；E15-0090（reports/equipment/15_SHIMIZU.md L263-263）；E15-0115（reports/equipment/15_SHIMIZU.md L324-324）；E15-0019（reports/equipment/15_SHIMIZU.md L63-63）",
+  "evidence_ids": [
+   "C-GCN-E-011",
+   "C-SHIMIZU-EF-008",
+   "C-SHIMIZU-EF-012",
+   "C-SHIMIZU-ER-003",
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-EF-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「開示上観測されない」を「存在しない」と読む。",
+  "conditions": "条件が崩れれば結論も読み直しが必要になる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q069",
+  "answer": "資料の独立性：中心資料は自社開示で独立性が低く、性能値の多くは試算・見込み・推計。最新年度の排出実績：FY2025 有報の2025年度排出実績は「算定中」で公式サイトの値しかなく、Scope3 の目標と削減率表示の不整合の理由は未確認。NOVARE：運用実績は初年度の学会報告（匿名、推定同定）だけで、年間一次エネルギーの実測原単位、ZEB 区分の実測判定、熱融通の実測削減率は確認できない。規模不明：設備関連収益（その他区分）、第一設備工業の清水向け比率、テクネット・BSP 事業の規模、設備系の人員構成、配置・育成の公開実例。研究主題の比率：語の計数による代理で、研究費の配分そのものではない。独立性のある資料：環境大臣賞の選定資料、国交省の行政措置、監査人の記載（KAM）。",
+  "reasoning": "教材 14.1（原本 E15-0202〜E15-0206）と 2.4 の証拠の自己評価（E15-0010）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.1",
+   "2.4"
+  ],
+  "original_location": "E15-0202（reports/equipment/15_SHIMIZU.md L506-506）；E15-0203（reports/equipment/15_SHIMIZU.md L507-507）；E15-0204（reports/equipment/15_SHIMIZU.md L508-508）；E15-0205（reports/equipment/15_SHIMIZU.md L509-514）；E15-0206（reports/equipment/15_SHIMIZU.md L515-515）；E15-0010（reports/equipment/15_SHIMIZU.md L23-27）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "学会論文を独立性の高い資料とみなす。主に当社所属者の報告で独立性は低く、査読の有無も未確認。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q070",
+  "answer": "①学会論文は当社所属者による報告で、成功例に偏って公表される可能性がある。②顧客建物について、データの所有・公開の許諾関係は未確認である。",
+  "reasoning": "教材 14.2 の熱・エネルギーの限界（原本 E15-0069）による。空調の運用実績が学会の1事例だけで有報・ニュースリリースにはないこと（E15-0055）、NOVARE の実測判定がないこと（E15-0067）も同表にある。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.2"
+  ],
+  "original_location": "E15-0069（reports/equipment/15_SHIMIZU.md L199-199）；E15-0055（reports/equipment/15_SHIMIZU.md L159-159）；E15-0067（reports/equipment/15_SHIMIZU.md L197-197）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "学会で公表された運用実績を、代表的・網羅的な実績とみなす。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q071",
+  "answer": "0.11 は予測1の帯（0.12〜0.25）の外なので、H-SHIMIZU-ER-01 の予測1に反する観測になり、シナリオA（FY2025〜27 の比率が0.12〜0.25 にとどまる）のトリガー条件も満たさなくなる。ただし判定は予測窓（FY2025〜27）全体と判定期日（2028-07-31）に基づいて行われ、教材は1年の観測で棄却するとは書いていないので、「予測1に反する観測が加わった」と記録するのが教材に沿った読み方である。",
+  "reasoning": "教材 16.2 は「FY2026 の比率が帯（0.12〜0.25）の外に出たら予測1に反する観測になる」とする（原本 E15-0142、E15-0150）。16.1 のシナリオA のトリガー（E15-0180）。9.2 の予測窓と判定期日。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "9.2"
+  ],
+  "original_location": "E15-0180（reports/equipment/15_SHIMIZU.md L465-467）；E15-0142（reports/equipment/15_SHIMIZU.md L381-385）；E15-0150（reports/equipment/15_SHIMIZU.md L400-400）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-01"
+  ],
+  "common_errors": "0.11 を「帯の下端に近いので帯内」と読む。また、FY2025 の0.132と混同する。",
+  "conditions": "0.11 は教材用の仮定値。比率は代理指標で、同一規則で数えることが前提。",
+  "check": null,
+  "assumed_values_note": "FY2026 の比率0.11 は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "E15-Q072",
+  "answer": "シナリオD（投入物価の再上昇）のトリガーと、設備要因の顕在化を測る指標にあたる。ただしシナリオD は旧版 H-XE-02 に依拠して書かれており、後継版の影響確認では機構の帰属が未確定で、競合仮説 H-ALL-EF-08（低採算受注・受注選別）がある。したがって利益率の低下が投入物価の吸収によるのか、受注時の価格設定によるのかは別に確かめる必要がある。",
+  "reasoning": "教材 16.1 のシナリオD（原本 E15-0183）とその注意、16.2、12.4 の H-XE-02 の読み替え（E15-0158）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "12.4"
+  ],
+  "original_location": "E15-0183（reports/equipment/15_SHIMIZU.md L474-476）；E15-0158（reports/equipment/15_SHIMIZU.md L415-415）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XE-02",
+   "H-GCN-E-09",
+   "H-ALL-EF-08"
+  ],
+  "common_errors": "シナリオD の帰結を確定した予測として扱う。",
+  "conditions": "スライド条項の「徹底」が効けば低下幅は過去より小さくなるはず、とされる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q073",
+  "answer": "(1) あたらない。反証条件は所有運転への移行（熱源を保有する長期運転契約の公表、または BSP 事業の収益の独立開示）であり、コンサルティングの料金は所有運転型の契約ではない。(2) 価値が「請負代金に埋め込まれる」という結論の範囲が狭まりうる（設計知識→有償の助言という別の流れが加わる）。(3) 修正の仕方は原本に書かれておらず、原本は料金形態を「今後の観測点」とするにとどめている。",
+  "reasoning": "教材 16.2 の10段の手順（原本 E15-0095、E15-0028、E15-0181、E15-0184）と 6.4 の観測点、9.3 の反証条件による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "6.4",
+   "9.3"
+  ],
+  "original_location": "E15-0095（reports/equipment/15_SHIMIZU.md L274-274）；E15-0028（reports/equipment/15_SHIMIZU.md L91-91）；E15-0181（reports/equipment/15_SHIMIZU.md L468-470）；E15-0184（reports/equipment/15_SHIMIZU.md L479-482）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-006",
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-ER-004",
+   "C-GCN-E-011"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-ER-02"
+  ],
+  "common_errors": "別料金の開示を H-SHIMIZU-ER-02 の棄却と考える。",
+  "conditions": "開示の単位で観測できる範囲に限られる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q074",
+  "answer": "イ",
+  "reasoning": "教材 16.1 のシナリオC の帰結（原本 E15-0182）による。アは、FY2025 は窓の1年目にすぎず支持を意味しない（E15-0180）ので誤り。ウは、シナリオB のトリガーは熱源を保有する長期運転契約の公表または BSP 事業収益の独立開示（E15-0181）なので誤り。エは、シナリオは予測や株価見通しではない（E15-0179）ので誤り。シナリオD は E15-0183。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "E15-0179（reports/equipment/15_SHIMIZU.md L463-463）；E15-0180（reports/equipment/15_SHIMIZU.md L465-467）；E15-0181（reports/equipment/15_SHIMIZU.md L468-470）；E15-0182（reports/equipment/15_SHIMIZU.md L471-473）；E15-0183（reports/equipment/15_SHIMIZU.md L474-476）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "シナリオA の「条件を満たした」を仮説の支持と読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q075",
+  "answer": "仮説の作成者が使っていない FY2017〜FY2021 の有報5冊（FY2022〜24 の3冊も再取得）。作成者未使用の期間のデータで初期の見立てを試すために使った。主題比率は総合建設クラスタの計算と同一の語彙・同一の節切出し規則で数え、FY2022〜24 の値がクラスタの計算と完全に一致することを確認したうえで、FY2017〜21 と FY2025 に同じ規則を当てた。",
+  "reasoning": "教材 10.1・3.4・1.3・8.1（原本 E15-0007）と 10.2（E15-0009）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "10.1",
+   "3.4",
+   "1.3",
+   "8.1"
+  ],
+  "original_location": "E15-0007（reports/equipment/15_SHIMIZU.md L18-18）；E15-0009（reports/equipment/15_SHIMIZU.md L22-22）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "規則を変えて数えても比率の変化を主題の変化と読めると考える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q076",
+  "answer": "①FY2025（2026年3月期、第124期）有報（2026-06-22提出）を取得し、主要な経営指標、沿革、指標と目標、事業等のリスク、経営成績、研究開発活動の全節、主要な設備、役員の状況、工事損失引当金、KAM を読み、FY2025 を最新年度とした。②学会経路：J-STAGE WebAPI（所属＝清水建設、2015年以降）で運用実績・実測の報告を探索し、3本は本文 PDF を全文、5本は抄録・所属のみ読んだ。",
+  "reasoning": "教材 10.4（原本 E15-0008）と 5.4 の最新年度の経緯（E15-0043）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "10.4",
+   "5.4"
+  ],
+  "original_location": "E15-0008（reports/equipment/15_SHIMIZU.md L19-21）；E15-0043（reports/equipment/15_SHIMIZU.md L122-122）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "抄録だけ読んだ5本の数値を、本文で確認した値として扱う。",
+  "conditions": "FY2026 の確定値は監査日時点で未到来。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q077",
+  "answer": "大学等との共著を含むが、主に当社所属者の報告で独立性は低い。査読の有無は未確認である。",
+  "reasoning": "教材 2.4（原本 E15-0010）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.4"
+  ],
+  "original_location": "E15-0010（reports/equipment/15_SHIMIZU.md L23-27）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "学会論文であれば第三者の独立した資料だとみなす。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q078",
+  "answer": "知識（研究・設計ツール・制御）は本体に集中し、研究開発費の95〜99%が単体に計上される。価値は設計提案による受注差別化として請負代金に埋め込まれる。施工はグループ外の専門工事業者が担い、運用便益は顧客の側に置かれる。",
+  "reasoning": "教材 1.1・7.3 の結論1・17.1（原本 E15-0184）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.1",
+   "7.3",
+   "17.1"
+  ],
+  "original_location": "E15-0184（reports/equipment/15_SHIMIZU.md L479-482）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-001",
+   "C-SHIMIZU-ER-004",
+   "C-GCN-E-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "施工を子会社の第一設備工業が担うと書く（棄却された見方）。",
+  "conditions": "開示の範囲で読んだ結論であり、多くは企業自身の開示のみに基づく。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q079",
+  "answer": "結論2：第一設備工業の分離（1947）以来、施工が別法人にある構造が続き、FY2017 以降は ZEB・清浄度空調・熱融通の技術を設計ツールと制御として毎年更新してきた。結論3：FY2025 の経常利益率は5.94%で FY2023 の損失から回復が続き、工事損失引当金は1,040億円（FY2024末）から645億円（FY2025末）へ減り、研究開発費は231億円で FY2017 以降毎年増加（8期連続）、当社比率95.7%。結論4：性能の定量値は有報・自社発表では多くが試算・見込み・推計で運用実績は自社ビル1件だが、学会経路では北陸支店の運用時『ZEB』、NOVARE とみられる街区の初年度実績、顧客施設とみられる CR の FFU 制御（試算比77%）などがある。NOVARE とみられる施設の初年度は熱源の調整不足と水搬送動力の増加が課題で、熱融通効果の実測定量はまだ確認できない。",
+  "reasoning": "教材 7.3（原本 E15-0185、E15-0186、E15-0187）と 13.1 による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.3",
+   "13.1"
+  ],
+  "original_location": "E15-0185（reports/equipment/15_SHIMIZU.md L483-483）；E15-0186（reports/equipment/15_SHIMIZU.md L484-484）；E15-0187（reports/equipment/15_SHIMIZU.md L485-485）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-005",
+   "C-SHIMIZU-EF-001",
+   "C-SHIMIZU-EF-003",
+   "C-SHIMIZU-EF-002",
+   "C-SHIMIZU-EF-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "結論4の学会経路の実績を、有報に記載された運用実績と混同する。",
+  "conditions": "結論4は台帳上「弱（推論・推定・解釈）」に分類される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q080",
+  "answer": "「当社」は清水建設本体（単体）を指す。グループ会社の事実は、法人名を明記して区別している。",
+  "reasoning": "教材 1.3 と 3.1（原本 E15-0005）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.3",
+   "3.1"
+  ],
+  "original_location": "E15-0005（reports/equipment/15_SHIMIZU.md L14-14）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "グループ会社の事実を「当社」の事実として読む。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q081",
+  "answer": "約+60.6%（原本の表記は+60.7%。億円に丸めた値で計算したための差）。当社投資開発事業167億円、道路舗装事業105億円、その他305億円。",
+  "reasoning": "教材 5.2（原本 E15-0026）の値で、(906−564)÷564×100≒60.64。原本の+60.7%は丸める前の値による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "E15-0026（reports/equipment/15_SHIMIZU.md L89-89）",
+  "evidence_ids": [
+   "C-SHIMIZU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "丸めた値での計算結果と原本の表記の小さな差を、誤りと判断してしまう。",
+  "conditions": "億円単位に丸めた値による計算。",
+  "check": {
+   "expr": "(906-564)/564*100",
+   "expected": "60.64",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q082",
+  "answer": "FY2024 有報は325,340t、公式サイトと FY2025 有報は325,527t で、差は187t（増加）。Scope1+2 基準値の微修正にあたる。一方 Scope3（カテゴリ1+11）の基準値は9,451,379t から6,669,794t へ約29%遡及修正されており、規模がまったく違う。FY2025 有報は両方とも公式サイトの値に揃え、チャネル間の不一致は解消した。",
+  "reasoning": "教材 5.7 の表（原本 E15-0071、E15-0072、E15-0073）の値で、325,527−325,340＝187。11.3 は Scope1+2 基準値の微修正を再定義の一つに数える（E15-0137）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "6.3",
+   "11.3"
+  ],
+  "original_location": "E15-0071（reports/equipment/15_SHIMIZU.md L207-211）；E15-0072（reports/equipment/15_SHIMIZU.md L212-214）；E15-0073（reports/equipment/15_SHIMIZU.md L215-218）；E15-0137（reports/equipment/15_SHIMIZU.md L366-368）",
+  "evidence_ids": [
+   "C-SHIMIZU-E-019",
+   "C-SHIMIZU-E-022",
+   "C-SHIMIZU-E-023",
+   "C-SHIMIZU-EF-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Scope1+2 と Scope3 の修正の大きさを同列に扱う。",
+  "conditions": "公式サイトのページは更新日不明。",
+  "check": {
+   "expr": "325527-325340",
+   "expected": "187",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q083",
+  "answer": "①技術判断の権限は設計段階の資格者（設備設計職）と見積段階の採用検討（設備見積職）に置かれる。②施工の実体は契約境界の外（専門設備工事業者）にある。③グループ子会社の役割は施工の一部（第一設備工業）と技術商品の流通（テクネット）の2種類。④研究の名義と費用は本体に集中している。これらが合わさって、知識は本体（研究・設計・見積）に蓄積され、施工は外部に出され、価値は請負代金に入り、運用便益は顧客に残るという構造が互いに支え合う。",
+  "reasoning": "教材 6.5（原本 E15-0103、E15-0104、E15-0105、E15-0106）と 4.3、6.5 末尾の結論との対応（E15-0184）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.5",
+   "4.3"
+  ],
+  "original_location": "E15-0103（reports/equipment/15_SHIMIZU.md L298-300）；E15-0104（reports/equipment/15_SHIMIZU.md L301-301）；E15-0105（reports/equipment/15_SHIMIZU.md L302-304）；E15-0106（reports/equipment/15_SHIMIZU.md L305-305）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "子会社が施工の主体だと書く。",
+  "conditions": "考察であり、求人票は募集側の記述である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q084",
+  "answer": "(1) 空調技術の価値は設計提案による受注差別化として回収されると会社自身が記述しており、熱・設備の運転収益の独立開示はない。(2) 支持。研究の名義と費用の94.9〜98.6%が本体にあり、利益減少年にも研究開発費が増えたことによる。判定は旧版 v1 に対するもので、後継版 H-ALL-E-01 には清水での直接の検証がない。",
+  "reasoning": "教材 7.1 の知見3（原本 E15-0112）、9.4・11.6（E15-0130、E15-0141）、9.1 の囲みによる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "9.4",
+   "11.6"
+  ],
+  "original_location": "E15-0112（reports/equipment/15_SHIMIZU.md L321-321）；E15-0130（reports/equipment/15_SHIMIZU.md L349-349）；E15-0141（reports/equipment/15_SHIMIZU.md L379-380）",
+  "evidence_ids": [
+   "C-SHIMIZU-ER-004",
+   "C-SHIMIZU-E-005",
+   "C-SHIMIZU-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "common_errors": "v1 への支持を後継版への支持と取り違える。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E15-Q085",
+  "answer": "有報の研究開発節に占める空調・エネルギー系の語の比率で、語の計数による代理指標。同一の語彙・同一の節切出し規則で数える。研究費の配分そのものは表さない。",
+  "reasoning": "教材 3.3（原本 E15-0009、E15-0176、E15-0206）、10.2、14.1 の限界5 による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.3",
+   "10.2",
+   "14.1"
+  ],
+  "original_location": "E15-0009（reports/equipment/15_SHIMIZU.md L22-22）；E15-0176（reports/equipment/15_SHIMIZU.md L458-458）；E15-0206（reports/equipment/15_SHIMIZU.md L515-515）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "主題比率を空調研究への研究費の割合と読む。",
+  "conditions": "規則が違えば、比率の変化が主題の変化か数え方の変化か区別できない（10.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

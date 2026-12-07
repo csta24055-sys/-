@@ -1,0 +1,1893 @@
+[
+ {
+  "id": "E02-Q001",
+  "answer": "①技術判断の対象による知識の分担（本体＝需要家空調・系統応答、Kenes＝所有熱源の運転、ニュージェック＝設計）。②所有境界（熱源までが Kenes、空気側は顧客。熱源の運用便益＝光熱費の削減は顧客に帰属し、Kenes にはサービス料と保守・更新・故障の費用リスクが残る）。③会計境界（Scope1 は発電、建物設備は Scope3 のカテゴリ13・11、内包炭素は金額按分）。",
+  "reasoning": "教材 1.1 と 7.3 が原本の結論として「3つの切れ目」を挙げる（E02-0203）。第1は E02-0204、第2は E02-0205、第3は E02-0206 に対応する。第2の切れ目の便益の読みは旧版 H-XE-05 を改訂した H-ALL-EF-05 の(a)顧客調達型によるもので、後継版は未検証である（1.1、7.3、E02-0205）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.1",
+   "7.3"
+  ],
+  "original_location": "E02-0203（reports/equipment/02_KEPCO.md L398-398）；E02-0204（reports/equipment/02_KEPCO.md L399-399）；E02-0205（reports/equipment/02_KEPCO.md L400-400）；E02-0206（reports/equipment/02_KEPCO.md L401-401）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ALL-EF-05",
+   "H-XE-05"
+  ],
+  "common_errors": "第2の切れ目を「運用便益は熱源を所有する Kenes に帰属する」と書く誤り。これは旧版 H-XE-05 の主張で、原本は W7 修正で読み替えた。",
+  "conditions": "第2の切れ目は H-ALL-EF-05 の(a)型の読みに依存し、後継版は未検証という条件付きである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q002",
+  "answer": "イ",
+  "reasoning": "4.1 の表で、ニュージェックは議決権92%の子会社で土木・建築等の調査・設計・工事監理を担う（E02-0009）。アの役割は Kenes のもの（E02-0006）で、関電ファシリティーズは当社所有建物等の設備管理・清掃・警備の受託（E02-0007）。ウのきんでんは持分法関連会社（議決権37.2%）で配電工事と環境関連工事の施工（E02-0012）、情報通信・DC はオプテージ（E02-0011）。エの役割は関電プラント（E02-0010）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1",
+   "3.1"
+  ],
+  "original_location": "E02-0006（reports/equipment/02_KEPCO.md L16-16）；E02-0007（reports/equipment/02_KEPCO.md L17-17）；E02-0009（reports/equipment/02_KEPCO.md L19-19）；E02-0010（reports/equipment/02_KEPCO.md L20-20）；E02-0011（reports/equipment/02_KEPCO.md L21-21）；E02-0012（reports/equipment/02_KEPCO.md L22-22）",
+  "evidence_ids": [
+   "C-KEPCO-E-007",
+   "C-KEPCO-E2-018",
+   "C-KEPCO-ER-010",
+   "C-KEPCO-E-010",
+   "C-KEPCO-E-012",
+   "C-KEPCO-E-013",
+   "C-KEPCO-E2-007",
+   "C-PWR-E-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "熱源の所有・運転を「設備管理」という語の近さから関電ファシリティーズと取り違える誤り。",
+  "conditions": "役割は公開資料で確認できた範囲である。きんでんの行は証拠が弱いと評価されている（4.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q003",
+  "answer": "①1951年5月、電気事業再編成令により関西配電と日本発送電から設備の出資・譲渡を受けて設立。②2020年4月、一般送配電事業が関西電力送配電株式会社へ承継された。③191社（連結子会社92社、非連結子会社12社、関連会社87社）。④発電・小売を担い、需要側空調・蓄熱の研究者が所属する。",
+  "reasoning": "4.1 の本文と表による（①E02-0003、②③E02-0004、④E02-0005）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "E02-0003（reports/equipment/02_KEPCO.md L9-9）；E02-0004（reports/equipment/02_KEPCO.md L11-11）；E02-0005（reports/equipment/02_KEPCO.md L15-15）",
+  "evidence_ids": [
+   "C-KEPCO-E-001",
+   "C-KEPCO-E-037",
+   "C-KEPCO-E-003",
+   "C-KEPCO-E-002",
+   "S-KEPCO-E-005",
+   "C-KEPCO-E-005",
+   "C-KEPCO-E-006",
+   "C-KEPCO-E-015",
+   "C-KEPCO-ER-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "関係会社191社をすべて連結子会社と読む誤り。",
+  "conditions": "法人番号は根拠の gBizINFO の原ページを取得しておらず、原本は単一資料に基づく値として扱う（4.1、E02-0003）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q004",
+  "answer": "原本の考察では、電力会社の設備層の中心は発電所の機械設備ではなく、需要家建物の空調・熱源、地域熱供給、データセンターの冷却、そして排出会計の境界だからである。そのため発電設備は排出会計の駆動源としてのみ扱う。電気集塵などの発電所環境設備は、公開資料から数値を得られず未確認とした。",
+  "reasoning": "4.1 末尾の【考察】による（E02-0013）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "E02-0013（reports/equipment/02_KEPCO.md L24-24）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "発電所環境設備を「存在しない」「対象外で無関係」とする誤り。原本は数値を得られず未確認としている。",
+  "conditions": "考察（推論）であり、焦点の置き方は原本の研究設計である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q005",
+  "answer": "①誤 ②正 ③正",
+  "reasoning": "①原本は「有報に記載がないことは、事業や研究がないことを意味しない」という原則を立てる（2.5、E02-0018）。実際に本体名義の「空調」文献が126件ある（5.3、E02-0068）。②5.3 のとおり（E02-0068）。③2.5 のとおり（E02-0018）。有報の扱いは 5.3（E02-0066）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.5",
+   "5.3",
+   "17.2"
+  ],
+  "original_location": "E02-0018（reports/equipment/02_KEPCO.md L35-35）；E02-0066（reports/equipment/02_KEPCO.md L111-111）；E02-0068（reports/equipment/02_KEPCO.md L117-117）",
+  "evidence_ids": [
+   "S-KEPCO-E-006",
+   "S-KEPCO-E-007",
+   "V-PWR-E-006",
+   "C-KEPCO-E-015",
+   "C-KEPCO-E-024",
+   "C-KEPCO-E2-003",
+   "C-KEPCO-ER-006",
+   "M-KEPCO-ER-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "有報の不記載を研究の不在と読む誤り。この誤りは第1層の誤りの源（V-PWR-E-006）だった。",
+  "conditions": "J-STAGE 件数は所属の文字列一致で、題名は本文を読まずに分類している（10.3、14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q006",
+  "answer": "①約17.70%。②本体10%、Kenes 0%。③差は制度の時期ではなく、法人の役割で説明できる（H-PWR-E-08 への反例 K-XE-001 の還元で contradicts）。",
+  "reasoning": "①126/712×100≒17.70（5.3、E02-0068。原本表記は17.7%）。②6/60×100＝10、0/15×100＝0（11.1・15.3、E02-0160）。③同じ時期に本体と Kenes で差があるため、制度に追随して評価目的が切り替わるという H-PWR-E-08 では説明できず、法人の役割で説明できる（11.1、E02-0160）。ガス会社の蓄熱研究の負荷平準化語彙2.2%（E02-0024）も K-XE-001 の観測である。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "11.1",
+   "15.3"
+  ],
+  "original_location": "E02-0068（reports/equipment/02_KEPCO.md L117-117）；E02-0160（reports/equipment/02_KEPCO.md L303-303）；E02-0024（reports/equipment/02_KEPCO.md L49-49）",
+  "evidence_ids": [
+   "C-KEPCO-ER-006",
+   "M-KEPCO-ER-013",
+   "K-XE-001",
+   "V-KEPCO-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-08"
+  ],
+  "common_errors": "0/15 を「Kenes は需給調整に無関係と証明された」と強める誤り。題名の語彙の集計である。",
+  "conditions": "題名の文字列による集計で、本文は読んでいない（10.3、E02-0079）。",
+  "check": {
+   "expr": "126/712*100",
+   "expected": "17.70",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q007",
+  "answer": "①H-KEPCO-E-02：建築設備・空気環境の技術判断は親会社ではなく子会社に分離して置かれる。H-PWR-E-02：研究は親会社、事業実装は子会社（予測2：制御開発は親会社に偏る）。②H-KEPCO-E-02 は反例 K-PWR-E-005・V-KEPCO-ER-003 で contradicts（本体名義に空調文献126件）。H-PWR-E-02 は V-KEPCO-ER-007 で mixed（予測2が Kenes 名義の遠隔自動運転・統合制御で不成立）。③H-KEPCO-ER-002：空調・熱源の知識は「本体＝研究、子会社＝事業実装」ではなく技術判断の対象で分担される（本体は需要家側の個別分散空調の制御・DR・需要分析・室内環境検証、Kenes は所有・運転する熱源の運転最適化・性能検証・LCC 設計）。登録済み・現行だが、原本作成時は未検証（台帳付録には inconclusive の記録1件）。",
+  "reasoning": "9.2（E02-0159）、11.1（E02-0159、E02-0068）、11.2・12.1（E02-0163）、9.3 の H-KEPCO-ER-002 の要旨と 9.1 の状態（E02-0173）。反証された仮説の一覧は 11.3（E02-0170）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "11.1",
+   "11.2",
+   "12.1"
+  ],
+  "original_location": "E02-0159（reports/equipment/02_KEPCO.md L302-302）；E02-0163（reports/equipment/02_KEPCO.md L308-308）；E02-0068（reports/equipment/02_KEPCO.md L117-117）；E02-0170（reports/equipment/02_KEPCO.md L321-324）",
+  "evidence_ids": [
+   "K-PWR-E-005",
+   "V-KEPCO-ER-003",
+   "V-KEPCO-ER-007",
+   "C-KEPCO-ER-008",
+   "C-KEPCO-ER-006",
+   "M-KEPCO-ER-013",
+   "V-PWR-E-005",
+   "V-PWR-E-006",
+   "V-KEPCO-ER-002",
+   "V-XE-003",
+   "V-KEPCO-ER-004",
+   "X-PWR-E-007",
+   "X-PWR-E-015"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-E-02",
+   "H-PWR-E-02",
+   "H-KEPCO-ER-002"
+  ],
+  "common_errors": "H-PWR-E-02 も contradicts と覚える誤り（判定は mixed）。また改訂仮説を「検証済みの法則」と扱う誤り。",
+  "conditions": "改訂仮説は作成者自身が検証できないため原本作成時は未検証（10.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q008",
+  "answer": "①2000年の新関電ビル計画が電力負荷平準化を掲げ、のちに中之島フェスティバルタワー（2012年）の水蓄熱槽でプラント効率が主目的になったと事業者が説明したこと。②反例 K-PWR-E-004、V-KEPCO-ER-002 で contradicts。③「負荷平準化から効率へ」という一方向の移行。効率は2005年の時点から評価軸だった（2005→2007年にプラントCOP13%向上が報告されている）。④H-KEPCO-ER-001（効率は全期間の共通軸、付加目的は本体名義の研究に現れる）。原本作成時は未検証。",
+  "reasoning": "8.1（E02-0023、E02-0031）、9.2・11.1・12.1（E02-0158）、5.4・4.2（E02-0027）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "11.1",
+   "12.1",
+   "5.4"
+  ],
+  "original_location": "E02-0158（reports/equipment/02_KEPCO.md L301-301）；E02-0027（reports/equipment/02_KEPCO.md L54-54）；E02-0023（reports/equipment/02_KEPCO.md L48-48）；E02-0031（reports/equipment/02_KEPCO.md L58-58）",
+  "evidence_ids": [
+   "K-PWR-E-004",
+   "V-KEPCO-ER-002",
+   "C-KEPCO-E2-012",
+   "C-KEPCO-E2-011",
+   "M-KEPCO-E2-016",
+   "M-KEPCO-E2-017",
+   "M-KEPCO-E2-014",
+   "M-KEPCO-E2-015",
+   "C-KEPCO-E-025",
+   "C-KEPCO-E-027"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-E-01",
+   "H-KEPCO-ER-001"
+  ],
+  "common_errors": "負荷平準化が否定されたと読む誤り。崩れたのは「一方向の移行」で、負荷平準化が起点にあったこと自体（4.2）は否定されていない。",
+  "conditions": "H-KEPCO-ER-001 は登録済み・現行だが原本作成時は未検証。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q009",
+  "answer": "ウ",
+  "reasoning": "11.1 の表で、K-XE-002 → V-KEPCO-ER-005 だけが mixed で、三層は併存するが研究層が本体と Kenes・ニュージェックに重なった（E02-0161）。ア（E02-0157）・イ（E02-0158）・エ（E02-0162）はいずれも contradicts。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1"
+  ],
+  "original_location": "E02-0157（reports/equipment/02_KEPCO.md L300-300）；E02-0158（reports/equipment/02_KEPCO.md L301-301）；E02-0161（reports/equipment/02_KEPCO.md L304-304）；E02-0162（reports/equipment/02_KEPCO.md L305-305）",
+  "evidence_ids": [
+   "K-PWR-E-003",
+   "V-KEPCO-ER-001",
+   "K-PWR-E-004",
+   "V-KEPCO-ER-002",
+   "C-KEPCO-E2-012",
+   "K-XE-002",
+   "V-KEPCO-ER-005",
+   "K-XE-003",
+   "V-KEPCO-ER-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "mixed を「支持」と読み替える誤り（11.1 の注意）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q010",
+  "answer": "どちらも contradicts（K-PWR-E-003 → V-KEPCO-ER-001、K-XE-003 → V-KEPCO-ER-006）。関西電力は「DC を持つが DC 熱環境研究なし」型で、オプテージ名義0件、本体の DC 熱環境題名0件だった。改訂先 H-KEPCO-ER-004 は、DC 熱環境の技術成果は DC の所有（資本）ではなく、冷却設備の設計・施工・運転の技術判断を担う法人の名義に現れるとする（原本作成時は未検証）。",
+  "reasoning": "11.1 の表と 12.1（E02-0157、E02-0162）、知見6（7.1、E02-0155）、H-KEPCO-ER-004 の要旨（9.3）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "12.1",
+   "7.1",
+   "15.1"
+  ],
+  "original_location": "E02-0157（reports/equipment/02_KEPCO.md L300-300）；E02-0162（reports/equipment/02_KEPCO.md L305-305）；E02-0155（reports/equipment/02_KEPCO.md L290-290）；E02-0128（reports/equipment/02_KEPCO.md L232-234）",
+  "evidence_ids": [
+   "K-PWR-E-003",
+   "V-KEPCO-ER-001",
+   "K-XE-003",
+   "V-KEPCO-ER-006",
+   "C-KEPCO-ER-006",
+   "C-KEPCO-ER-008",
+   "C-KEPCO-E-011",
+   "C-KEPCO-E2-007"
+  ],
+  "hypothesis_ids": [
+   "H-TEPCO-E-03",
+   "H-PWR-E-05",
+   "H-KEPCO-ER-004"
+  ],
+  "common_errors": "「関西電力は DC を持たない」「DC 研究をしている」とする誤り。DC は開設・着工しているが、グループ名義の DC 熱環境研究がない。",
+  "conditions": "DC の冷却の担い手は未確認（5.8、E02-0128）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q011",
+  "answer": "研究・事業実装・施工の三層が併存すること自体は否定されなかった。違ったのは層の重なり方で、研究層が本体と Kenes・ニュージェックに重なっていた。改訂先は H-KEPCO-ER-003（三層は需要側事業の有無ではなく、各法人が担う技術判断の対象で決まる。原本作成時は未検証）。電源開発は需要側施設がない例外とされる。",
+  "reasoning": "11.1 の読み方（E02-0161）、13.7 の修正2（E02-0195）、9.3・15.1（E02-0196）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "12.1",
+   "13.7",
+   "9.3"
+  ],
+  "original_location": "E02-0161（reports/equipment/02_KEPCO.md L304-304）；E02-0195（reports/equipment/02_KEPCO.md L383-386）；E02-0196（reports/equipment/02_KEPCO.md L387-387）",
+  "evidence_ids": [
+   "K-XE-002",
+   "V-KEPCO-ER-005"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-12",
+   "H-KEPCO-ER-003"
+  ],
+  "common_errors": "mixed を「支持」とみなして H-PWR-E-12 がそのまま成り立つとする誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q012",
+  "answer": "①登録済み・現行だが、作成者自身は検証できないため、原本作成時はすべて未検証。②その後に記録された判定が各1件（001・002 は inconclusive、003 は mixed、004 は supports）載っているが、いずれも1件の記録であり、法則として扱ってはいけない。",
+  "reasoning": "9.1 の表と注意、9.3、10.4、11.3（E02-0173）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1",
+   "9.3",
+   "10.4",
+   "11.3"
+  ],
+  "original_location": "E02-0173（reports/equipment/02_KEPCO.md L327-327）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-KEPCO-ER-001",
+   "H-KEPCO-ER-002",
+   "H-KEPCO-ER-003",
+   "H-KEPCO-ER-004"
+  ],
+  "common_errors": "「登録済み・現行」を「正しい」と読む誤り。004 の supports 1件で法則化する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q013",
+  "answer": "イ",
+  "reasoning": "11.2 の表で H-XE-04 は inconclusive、理由はきんでんの工種×得意先のデータがないこと（E02-0168）。アは supports（観測点が少ない、E02-0165）。ウは FY2023 32.0%、FY2025 30.1%で40%未満を維持し supports（関西電力部分、E02-0164）。エは後継版に引き継がない（E02-0169）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "9.5"
+  ],
+  "original_location": "E02-0164（reports/equipment/02_KEPCO.md L309-309）；E02-0165（reports/equipment/02_KEPCO.md L310-310）；E02-0168（reports/equipment/02_KEPCO.md L313-313）；E02-0169（reports/equipment/02_KEPCO.md L314-318）",
+  "evidence_ids": [
+   "V-KEPCO-ER-008",
+   "V-KEPCO-ER-009",
+   "V-KEPCO-ER-012",
+   "V-KEPCO-ER-013",
+   "V-ALL-E-008",
+   "V-ALL-EF-005",
+   "C-KEPCO-ER-010",
+   "K-SOJITZ-ER-001",
+   "V-KRV-E-008",
+   "K-MEC-ER-003",
+   "V-KRV-E-015"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-09",
+   "H-PWR-E-07",
+   "H-XE-04",
+   "H-XE-05"
+  ],
+  "common_errors": "エを選ぶ誤り。旧版への supports と後継版への支持を混同している。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q014",
+  "answer": "(1)旧版の中核命題「運用便益は所有・運転主体に収益として帰属する」は、Kenes の契約記載（電気・ガス等は原則として顧客が用意）と逆向きであり、その命題への支持としては引き継げない。(2)後継版の予測1と Kenes の公開記載は矛盾しないが、Kenes の記載は後継版の改訂根拠そのもの（標本内）で、料金の定額性と成果連動条項の有無も未確認のため、後継版の検定に数えない。観測（熱源の Kenes 所有、15年契約、初期費用0円、顧客がエネルギーを手配、性能指標の所在）は維持され、後継版の(a)顧客調達型に分類し直される。",
+  "reasoning": "12.2 の(4)検定結果の扱い（E02-0169）、標本内の扱い（E02-0133）、後継版の主張（9.4、E02-0180）、16.3 の教訓1・3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.2",
+   "16.3"
+  ],
+  "original_location": "E02-0169（reports/equipment/02_KEPCO.md L314-318）；E02-0133（reports/equipment/02_KEPCO.md L243-243）；E02-0180（reports/equipment/02_KEPCO.md L344-344）",
+  "evidence_ids": [
+   "V-KEPCO-ER-013",
+   "V-ALL-E-008",
+   "V-ALL-EF-005",
+   "C-KEPCO-ER-010",
+   "K-SOJITZ-ER-001",
+   "V-KRV-E-008",
+   "K-MEC-ER-003",
+   "V-KRV-E-015"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "「旧版が支持されたなら後継版も支持される」とする誤り。",
+  "conditions": "H-ALL-EF-05 は登録のみで検証記録なし。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q015",
+  "answer": "v1（H-XE-05、旧版）：運用便益は熱源を所有・運転する主体に収益として帰属する。v2（H-ALL-E-05、旧版、改訂根拠 V-ALL-E-008 mixed）：帰属を業種名ではなく契約形態で決める。v3（H-ALL-EF-05、登録済み・現行、検証記録なし、改訂根拠 V-ALL-EF-005 mixed）：Kenes・鹿島ES の契約ではエネルギーの調達・支払いは顧客で、運用便益は顧客に帰属し、提供者は資本・保守・運転管理の対価として長期定額料金を受け取り費用リスクを負う。類型は(a)顧客調達型ユーティリティ/ES、(b)熱販売型DHC、(c)設計・施工・保守の請負。設計・施工側に設計料・工事代金として戻る点は(c)請負型と同じ読みで変わらないが、関西電力についてこの点は検定していない。",
+  "reasoning": "9.4（E02-0180）、12.2 の(2)(3)（E02-0130、E02-0134）、11.3 の後継版が未検証の整理（E02-0174）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.4",
+   "12.2",
+   "11.3"
+  ],
+  "original_location": "E02-0180（reports/equipment/02_KEPCO.md L344-344）；E02-0130（reports/equipment/02_KEPCO.md L240-240）；E02-0134（reports/equipment/02_KEPCO.md L244-244）；E02-0174（reports/equipment/02_KEPCO.md L328-328）",
+  "evidence_ids": [
+   "V-ALL-EF-005",
+   "V-KEPCO-ER-013",
+   "C-KEPCO-ER-010"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-E-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "v3 を検証済みとする誤り。(b)熱販売型と(a)を混同する誤り。",
+  "conditions": "後継版は登録のみで未検証。原本は仮説の再検証をしていない（10.4、E02-0214）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q016",
+  "answer": "①顧客（光熱費の削減）。②サービスに必要な電気・ガス等は原則として顧客が手配する（顧客がエネルギーを調達・支払う）。③資本・保守・運転管理の対価としてのサービス料（標準15年、初期費用0円）と、保守・更新・故障の費用リスク。④Kenes の料金が定額か、効率（COP・エネルギーコスト）と連動する条項があるか（契約書は非公開）。",
+  "reasoning": "4.3 の価値連鎖表（E02-0119、E02-0123、E02-0125）、12.2 の読み替え（E02-0131、E02-0132）、13.5 の導出4 と 13.7 の修正1（E02-0183）。H-ALL-EF-05 の(a)型の読みで未検証。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3",
+   "12.2",
+   "13.5"
+  ],
+  "original_location": "E02-0119（reports/equipment/02_KEPCO.md L217-217）；E02-0123（reports/equipment/02_KEPCO.md L221-221）；E02-0125（reports/equipment/02_KEPCO.md L223-223）；E02-0131（reports/equipment/02_KEPCO.md L241-241）；E02-0132（reports/equipment/02_KEPCO.md L242-242）；E02-0183（reports/equipment/02_KEPCO.md L365-366）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "C-KEPCO-ER-011",
+   "V-ALL-EF-005"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "「Kenes は省エネで下がった光熱費を収益にしている」と読む誤り（17.2）。",
+  "conditions": "H-ALL-EF-05 の(a)顧客調達型の読みで、後継版は未検証。Kenes の契約記載は標本内。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q017",
+  "answer": "①誤 ②正 ③誤",
+  "reasoning": "①削減率は顧客の光熱費の側の数値で、算定条件非公開の自己申告（12.2、E02-0131）。②料金体系の詳細と成果連動条項の有無は未確認（E02-0132）。③Kenes の契約記載は後継版の改訂根拠そのもの（標本内）で、関西電力の事例をもって後継版が成立したとは言えない（E02-0133、14.3）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.2",
+   "14.3"
+  ],
+  "original_location": "E02-0131（reports/equipment/02_KEPCO.md L241-241）；E02-0132（reports/equipment/02_KEPCO.md L242-242）；E02-0133（reports/equipment/02_KEPCO.md L243-243）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "V-ALL-EF-005",
+   "C-KEPCO-ER-011"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "③で、改訂根拠と同じ資料で改訂後の仮説を確かめたつもりになる誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q018",
+  "answer": "①Kenes は所有者として運転の改善で便益を得る立場にあるから集中している、という解釈。②この解釈は旧版 H-XE-05 に依っていたが、H-XE-05 は H-ALL-E-05 を経て H-ALL-EF-05（登録のみ・未検証）に改訂され、その(a)顧客調達型の読みでは電気・ガス等を原則顧客が用意するため、運転改善によるエネルギー費の削減は顧客に帰属する（V-ALL-EF-005）。③保守・更新・故障の費用リスクと、顧客に訴求する削減率（約40%・約10%、販売主体の自己申告）の実現。研究開発の集中がこれらで説明できるかは公開資料で未確認。④熱源性能の4要素という物理の整理。",
+  "reasoning": "6.3 の本文と後段（E02-0098）、12.2 の(5)本文への波及。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "12.2"
+  ],
+  "original_location": "E02-0098（reports/equipment/02_KEPCO.md L163-168）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "V-ALL-EF-005"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "撤回を「Kenes は運転最適化を研究していない」と読む誤り。撤回されたのは動機の説明で、研究の観測ではない。",
+  "conditions": "新しい動機の説明は原本で未確認のまま残っている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q019",
+  "answer": "①熱抵抗 ②運転の平準化 ③熱抵抗 ④運転の平準化",
+  "reasoning": "6.3 の表と本文（E02-0098）。中之島では熱抵抗はアプローチ温度3℃と汚れによる増分、平準化は部分負荷を避ける運転で表される。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "17.1"
+  ],
+  "original_location": "E02-0098（reports/equipment/02_KEPCO.md L163-168）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "V-ALL-EF-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "容量（蓄熱槽）を運転で動く要素と答える誤り。原本は温度差と容量の動かし方を特定していない。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q020",
+  "answer": "約28%",
+  "reasoning": "0.70×0.40＝0.28 → 約28%（5.4、E02-0035。夜間移行率 r は 13.3、E02-0185）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "13.3"
+  ],
+  "original_location": "E02-0035（reports/equipment/02_KEPCO.md L64-64）；E02-0185（reports/equipment/02_KEPCO.md L368-368）",
+  "evidence_ids": [
+   "C-KEPCO-E2-013",
+   "M-KEPCO-E2-019",
+   "M-KEPCO-E2-018",
+   "C-KEPCO-E2-014",
+   "M-KEPCO-E2-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "40%をそのまま生産熱量全体の割合と読む誤り。40%は冷熱に対する割合である。",
+  "conditions": "「約」の値どうしの積なので概数である。",
+  "check": {
+   "expr": "70*40/100",
+   "expected": "28",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q021",
+  "answer": "①中之島三丁目の計画時の試算による省エネ（空気熱源比）。②2005年の運転データによるシミュレーションの省エネ（空冷水冷併用方式比）。③プラントCOPの2005→2007年の向上。④別プラント（中之島ウエスト）の試算で、原油換算の化石燃料の削減（1,465.8→1,033.4kL）。⑤補助事業資料の「個別熱源方式比で約30%の省エネ」は抽出が断片的で信頼度が低く、学会論文の範囲で確認できないため採用しない。",
+  "reasoning": "5.4 の囲み（E02-0027、E02-0082）と「約30%省エネ」の扱い（E02-0083）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "4.2"
+  ],
+  "original_location": "E02-0027（reports/equipment/02_KEPCO.md L54-54）；E02-0082（reports/equipment/02_KEPCO.md L139-139）；E02-0083（reports/equipment/02_KEPCO.md L140-140）",
+  "evidence_ids": [
+   "C-KEPCO-E2-011",
+   "M-KEPCO-E2-016",
+   "M-KEPCO-E2-017",
+   "C-KEPCO-E2-012",
+   "M-KEPCO-E2-014",
+   "M-KEPCO-E2-015",
+   "C-KEPCO-E-032",
+   "M-KEPCO-E-018",
+   "C-KEPCO-E-033",
+   "C-KEPCO-E2-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "基準の違う数値を同じ「省エネ率」として並べる誤り。",
+  "conditions": "性能検証は運営当事者の共著で自己評価の面がある（4.2、E02-0032）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q022",
+  "answer": "イ",
+  "reasoning": "5.4 の「約30%省エネ」の扱いと 17.2（E02-0083）。W1B が指摘した不一致は解消していない。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "17.2"
+  ],
+  "original_location": "E02-0083（reports/equipment/02_KEPCO.md L140-140）",
+  "evidence_ids": [
+   "C-KEPCO-E-033",
+   "C-KEPCO-E2-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "29.5%（別プラントの試算）と約30%を同じ数字とみなす誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q023",
+  "answer": "①約29.50% ②7.7年（約8年） ③補助金が回収期間を約8年縮め、回収期間が契約期間（15年）に収まるかどうかを左右する。",
+  "reasoning": "①(1465.8−1033.4)/1465.8×100≒29.50（5.4、E02-0082）。②23.1−15.4＝7.7（6.5、E02-0117；13.3、E02-0186）。③6.5 の LCC の考察（E02-0117）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "6.5",
+   "13.3"
+  ],
+  "original_location": "E02-0082（reports/equipment/02_KEPCO.md L139-139）；E02-0117（reports/equipment/02_KEPCO.md L204-208）；E02-0186（reports/equipment/02_KEPCO.md L369-369）",
+  "evidence_ids": [
+   "C-KEPCO-E-032",
+   "M-KEPCO-E-018",
+   "C-KEPCO-E2-019",
+   "C-KEPCO-ER-008",
+   "M-KEPCO-ER-017",
+   "C-KEPCO-E-031",
+   "M-KEPCO-E-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "①を中之島三丁目の省エネ率と混同する誤り。",
+  "conditions": "投資回収の資料は分母が51,073千円と52,073千円の2通りに読める不一致があり、確認できない（E02-0117）。",
+  "check": {
+   "expr": "(1465.8-1033.4)/1465.8*100",
+   "expected": "29.50",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q024",
+  "answer": "①排水（熱を捨てた・受け取った河川水）の再取水を避けるため（取水は堂島川、排水は土佐堀川）。②ヒートポンプを蓄熱槽と直結運転し、効率低下要因である部分負荷運転を避ける。小負荷時は蓄熱槽からの放熱で賄う。",
+  "reasoning": "5.4 の「河川水熱源」（E02-0080）と「部分負荷の回避」（E02-0081）、3.2 の中之島三丁目の説明（E02-0026）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "3.2"
+  ],
+  "original_location": "E02-0080（reports/equipment/02_KEPCO.md L137-137）；E02-0081（reports/equipment/02_KEPCO.md L138-138）；E02-0026（reports/equipment/02_KEPCO.md L53-53）",
+  "evidence_ids": [
+   "C-KEPCO-E-026",
+   "C-KEPCO-E-029",
+   "C-KEPCO-E-030",
+   "C-KEPCO-E2-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "2017年度の河川水月平均の利用温度差は排熱時に最大+3.7℃、吸熱時に最大−1.0℃（E02-0080）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q025",
+  "answer": "①製氷用IHPの2012年以降の効率低下への対応、河川水熱交換器の毎年の細管清掃と2012年の部分交換など、保全労務と部品交換。②性能検証は運営当事者と設計事務所・大学の共著で学会に残り、組織外から検証できる形だが、評価主体と運営主体が一致する自己評価である。③2018年以降の中之島の年間実績COP は公開資料で得られず、熱供給の2018年以降の実績は最大の欠測の一つである。",
+  "reasoning": "7.1 の知見5（E02-0154）、5.4（E02-0035、E02-0084）、4.2 第3期の考察（E02-0032）、14.2（E02-0102）、7.3（E02-0210）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "7.1",
+   "4.2",
+   "14.2",
+   "7.3"
+  ],
+  "original_location": "E02-0154（reports/equipment/02_KEPCO.md L289-289）；E02-0084（reports/equipment/02_KEPCO.md L141-141）；E02-0035（reports/equipment/02_KEPCO.md L64-64）；E02-0032（reports/equipment/02_KEPCO.md L59-59）；E02-0102（reports/equipment/02_KEPCO.md L174-174）；E02-0210（reports/equipment/02_KEPCO.md L406-406）",
+  "evidence_ids": [
+   "C-KEPCO-E2-014",
+   "C-KEPCO-E2-013",
+   "M-KEPCO-E2-019",
+   "M-KEPCO-E2-018",
+   "C-KEPCO-E2-016",
+   "R-KEPCO-E2-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "学会報告を独立の第三者評価と読む誤り。",
+  "conditions": "知見5 の証拠の強さは「中」。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q026",
+  "answer": "①ビル用マルチエアコン等の室外機に制御用コンピューターを付けて自動制御する。②セントラル空調。③空調使用電力量・CO2。④250地点以上。",
+  "reasoning": "5.3 の Save-Air の範囲（E02-0070）、5.2（E02-0055）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "5.3",
+   "3.2"
+  ],
+  "original_location": "E02-0070（reports/equipment/02_KEPCO.md L119-119）；E02-0055（reports/equipment/02_KEPCO.md L93-93）",
+  "evidence_ids": [
+   "C-KEPCO-E2-020",
+   "C-KEPCO-E2-021",
+   "M-KEPCO-E2-022",
+   "M-KEPCO-E2-023"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セントラル空調の熱源も制御すると考える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q027",
+  "answer": "主催者（省エネルギーセンター）資料では約15%（実績平均）、Kenes の説明では約10〜20%（モデル条件）。性格が違うので混ぜて引用しない。算定条件・母集団は公開資料で得られていない。構造モデルでは、販売主体の自己申告であるとして定量的には入れていない。",
+  "reasoning": "5.2（E02-0055）、14.2（E02-0102）、13.8（E02-0192）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "14.2",
+   "13.8"
+  ],
+  "original_location": "E02-0055（reports/equipment/02_KEPCO.md L93-93）；E02-0102（reports/equipment/02_KEPCO.md L174-174）；E02-0192（reports/equipment/02_KEPCO.md L378-378）",
+  "evidence_ids": [
+   "C-KEPCO-E2-020",
+   "C-KEPCO-E2-021",
+   "M-KEPCO-E2-022",
+   "M-KEPCO-E2-023"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「Save-Air の省エネ率は15〜20%」のように2種類を混ぜる誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q028",
+  "answer": "Kenes の説明図では空調熱源設備などが Kenes 所有、空調機・外調機・給排気設備は顧客所有である。グループの事業価値が及ぶのは熱源と個別空調の室外機制御までで、換気量・外気処理・空気清浄度を決める空気側は顧客に残る。そのため省エネの成果指標は電力量・CO2・COP で表され、室内空気質の成果は契約・公開資料の指標に現れない。言えること：空調の省エネは換気量削減や外気処理の抑制でも達成でき得るので、空気質とのトレードオフが販売指標の外側に置かれている点は設備工学上の留意点である。言えないこと：Save-Air が換気量を変えるかは公開資料で確認できず、トレードオフが実際に生じている（空気質を悪化させている）とは主張しない。",
+  "reasoning": "5.3 の所有区分（E02-0071）、6.2 の考察1・2（E02-0073、E02-0074）、知見2（7.1、E02-0151）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2",
+   "5.3",
+   "7.1"
+  ],
+  "original_location": "E02-0071（reports/equipment/02_KEPCO.md L120-120）；E02-0073（reports/equipment/02_KEPCO.md L124-124）；E02-0074（reports/equipment/02_KEPCO.md L125-125）；E02-0151（reports/equipment/02_KEPCO.md L286-286）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "C-KEPCO-ER-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「Save-Air は空気質を犠牲にして省エネしている」と強める誤り（17.2）。",
+  "conditions": "考察（E02-0073）と知見2 の証拠は弱い（推論）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q029",
+  "answer": "①正 ②誤 ③正",
+  "reasoning": "①5.3（E02-0071）。②原本はトレードオフが実際に生じているとは主張しない（6.2、E02-0074）。③5.3 の題名（E02-0067）と 6.2 の考察3（E02-0075）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "6.2"
+  ],
+  "original_location": "E02-0071（reports/equipment/02_KEPCO.md L120-120）；E02-0074（reports/equipment/02_KEPCO.md L125-125）；E02-0075（reports/equipment/02_KEPCO.md L126-126）；E02-0067（reports/equipment/02_KEPCO.md L112-116）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "C-KEPCO-ER-007",
+   "C-KEPCO-E-008",
+   "RUN-KEPCO-ER-01"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "②を正とする誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q030",
+  "answer": "Kenes 名義：熱源の運転の自動化・最適化（ACSES による性能検証2012年、地域熱供給プラントの高度運転支援2017〜2018年、LCC最小化の熱源構成最適化ツール2020年、遠隔自動運転2022年、八重洲ビルでのセントラル熱源と個別空調の統合制御2023年）。本体名義：需要家側（VRF最適制御2021〜2025年、EHPのVPP活用2023年、蓄熱槽付き地域熱供給のDR制御2023年、既存建物の氷蓄熱による需給調整2024年）。商品：おまかSave-Pro（2025年3月発売）、おまかSave-Air（2025年度省エネ大賞受賞）。",
+  "reasoning": "5.5 の2つの表と本文（E02-0085、E02-0091、E02-0096）、知見1（7.1、E02-0150）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5",
+   "7.1"
+  ],
+  "original_location": "E02-0085（reports/equipment/02_KEPCO.md L144-144）；E02-0091（reports/equipment/02_KEPCO.md L151-151）；E02-0096（reports/equipment/02_KEPCO.md L157-157）；E02-0150（reports/equipment/02_KEPCO.md L285-285）",
+  "evidence_ids": [
+   "C-KEPCO-ER-008",
+   "C-KEPCO-ER-007",
+   "C-KEPCO-E-008",
+   "C-KEPCO-E2-020",
+   "C-KEPCO-E2-019",
+   "C-KEPCO-ER-006",
+   "C-KEPCO-ER-009",
+   "V-KEPCO-ER-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本体名義を発電・送配電の研究だけと考える誤り。",
+  "conditions": "題名は本文を読まずに分類している（14.2、E02-0079）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q031",
+  "answer": "本体（系統・小売に接する）：空調を電力系統の調整資源（VPP・DR）として扱い、目的関数に建物のエネルギー最小化だけでなく系統・市場への応答を含む。Kenes（熱源の所有者）：効率・運転最適化・LCC。根拠は H-KEPCO-ER-001 で、登録済み・現行だが原本作成時は未検証。",
+  "reasoning": "6.4（E02-0099）、9.3 の H-KEPCO-ER-001 の要旨。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "9.3"
+  ],
+  "original_location": "E02-0099（reports/equipment/02_KEPCO.md L169-169）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-KEPCO-ER-001"
+  ],
+  "common_errors": "H-KEPCO-ER-001 を検証済みの結論として扱う誤り。",
+  "conditions": "考察であり、仮説は未検証。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q032",
+  "answer": "①本体の VRF 最適制御研究（2021年〜）の後に Save-Air の受賞（2025年）、Kenes の遠隔自動運転研究（2022年）の後に Save-Pro の発売（2025年）が続く。②研究と商品の技術的な同一性（同じ技術が研究から商品に移ったこと）は公開資料で確認していない。③「本体の研究が約3年で Save-Air になった」と断定すること。示唆を証明に強めてはいけない。",
+  "reasoning": "6.4 の本文と囲み（E02-0100）、13.3 の遅れ τ（E02-0189）、6.6 の間接の経路（E02-0144）、14.3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "6.6",
+   "13.3",
+   "14.3"
+  ],
+  "original_location": "E02-0100（reports/equipment/02_KEPCO.md L170-170）；E02-0189（reports/equipment/02_KEPCO.md L373-373）；E02-0144（reports/equipment/02_KEPCO.md L272-274）",
+  "evidence_ids": [
+   "C-KEPCO-ER-009",
+   "V-ALL-EF-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時間的な並びを技術移転の証拠とする誤り。",
+  "conditions": "証拠は弱い（推論）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q033",
+  "answer": "約−13.75%（原本表記−13.8%）。火力原単位はほぼ変わらず（0.508→0.507）、火力発電電力量が−13.6%減ったので、Scope1 の変化は発電量の変化から来たと読める。発電量が減ったのは高浜1・2号機の再稼働で原子力が26,544→42,085百万kWhに増えたためである。建物設備の効率は Scope1≒自社火力発電電力量×e のどちらの項にも入らず、Scope1 の動きにはほとんど現れない。",
+  "reasoning": "(1987.8−2304.8)/2304.8×100≒−13.75（5.7、E02-0110、E02-0111）。5.6 と 13.5 の導出1（E02-0097）、6.5（E02-0101）。H-XE-03 は V-KEPCO-ER-011 で旧版に対して supports。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.6",
+   "5.7",
+   "13.5",
+   "6.5"
+  ],
+  "original_location": "E02-0097（reports/equipment/02_KEPCO.md L160-160）；E02-0110（reports/equipment/02_KEPCO.md L194-194）；E02-0111（reports/equipment/02_KEPCO.md L195-195）；E02-0101（reports/equipment/02_KEPCO.md L171-171）",
+  "evidence_ids": [
+   "C-KEPCO-ER-003",
+   "M-KEPCO-ER-008",
+   "C-KEPCO-ER-002",
+   "M-KEPCO-ER-006",
+   "M-KEPCO-ER-007",
+   "RUN-KEPCO-ER-02",
+   "C-PWR-E-017",
+   "V-KEPCO-ER-011"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "common_errors": "Scope1 の減少を建物設備や需要側の省エネの成果と読む誤り。",
+  "conditions": "観測された大きな変化は1回だけで、燃料構成は分解に入れていない（14.3）。後継版 H-ALL-EF-03 では「資産イベント」ではなく火力の稼働（活動量）項として読み替える（12.3）。5.6 の単位は証拠が弱い。",
+  "check": {
+   "expr": "(1987.8-2304.8)/2304.8*100",
+   "expected": "-13.75",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q034",
+  "answer": "①約1,719.35万t-CO2eq。②約−11.6%で、火力発電電力量の前年比とほぼ同じになる（原単位を固定したので当然そうなる）。③e を固定したのは教材用の仮定で、FY2025 の排出は翌期の有報で開示される見込みの欠測である。欠測を推計値で埋めて実績として扱ってはいけない。",
+  "reasoning": "35,305百万kWh＝35,305,000MWh、×0.487t＝17,193,535t≒1,719.35万t（5.2、E02-0057；13.3 の e、E02-0187；13.5 の導出1、E02-0097）。(1719.35−1944.7)/1944.7×100≒−11.6。FY2025 の値は欠測（5.2、E02-0059）。16.2 の読み方の手順に対応する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "13.3",
+   "13.5",
+   "16.2"
+  ],
+  "original_location": "E02-0057（reports/equipment/02_KEPCO.md L95-95）；E02-0059（reports/equipment/02_KEPCO.md L97-97）；E02-0187（reports/equipment/02_KEPCO.md L370-370）；E02-0097（reports/equipment/02_KEPCO.md L160-160）",
+  "evidence_ids": [
+   "C-KEPCO-E2-008",
+   "C-KEPCO-ER-002",
+   "C-KEPCO-ER-001",
+   "M-KEPCO-ER-002",
+   "M-KEPCO-ER-003",
+   "RUN-KEPCO-ER-02",
+   "C-KEPCO-ER-003",
+   "M-KEPCO-ER-008",
+   "M-KEPCO-ER-006",
+   "M-KEPCO-ER-007",
+   "C-PWR-E-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "万t への換算で桁を誤る誤り（百万kWh→MWh は×1,000、t→万t は÷10,000）。",
+  "conditions": "e の固定は仮定。原本では原単位の変化は年4%以内という観測があるだけである。",
+  "check": {
+   "expr": "35305*1000*0.487/10000",
+   "expected": "1719.35",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "火力1MWh当たりの Scope1 を FY2025 も0.487t とする仮定は教材用の仮定値（実データではない）。FY2025 の Scope1 は原本で欠測。"
+ },
+ {
+  "id": "E02-Q035",
+  "answer": "①約48.33倍。②2023年度から算定対象に Kenes が追加された定義変更と同時に跳ねており、算定範囲の変化だから。③カテゴリ13 はエネルギー使用量×原単位で算定されるため、電力の排出係数の変化が効率改善と混ざる。",
+  "reasoning": "14.5/0.3≒48.33（5.7 の表、E02-0110、E02-0111、E02-0112）。2023年度から Kenes を追加（5.7、E02-0106）。6.5 の考察2 と 13.5 の導出3（E02-0115）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "6.5",
+   "13.5"
+  ],
+  "original_location": "E02-0115（reports/equipment/02_KEPCO.md L202-202）；E02-0110（reports/equipment/02_KEPCO.md L194-194）；E02-0111（reports/equipment/02_KEPCO.md L195-195）；E02-0112（reports/equipment/02_KEPCO.md L196-196）；E02-0106（reports/equipment/02_KEPCO.md L182-185）",
+  "evidence_ids": [
+   "C-KEPCO-E-022",
+   "C-KEPCO-ER-003",
+   "C-KEPCO-E2-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "定義変更による跳ね上がりを実態の変化と読む誤り。",
+  "conditions": "考察2 は証拠が弱い（推論）。GHG は図版の目視読取り（14.1）。",
+  "check": {
+   "expr": "14.5/0.3",
+   "expected": "48.33",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q036",
+  "answer": "①約13.44%で、設備投資の+13.1%とほぼ比例する。②比はほぼ一定（変動係数0.2%）で、カテゴリ2 が設備投資額×単一の原単位の按分で算定されていることと整合する（H-PWR-E-07 は V-KEPCO-ER-009 で supports）。③観測点が2点しかないこと。同じ定義の2022年度設備投資が取得できず、代理（連結CFの固定資産取得支出）を使うと変動係数が3.7%になること。",
+  "reasoning": "(144.3−127.2)/127.2×100≒13.44（5.7 の表、E02-0111、E02-0112）。比と変動係数は 5.7（E02-0113）、検定結果は 9.5・11.2（E02-0165）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "9.5",
+   "11.2"
+  ],
+  "original_location": "E02-0113（reports/equipment/02_KEPCO.md L198-198）；E02-0111（reports/equipment/02_KEPCO.md L195-195）；E02-0112（reports/equipment/02_KEPCO.md L196-196）；E02-0165（reports/equipment/02_KEPCO.md L310-310）",
+  "evidence_ids": [
+   "C-KEPCO-ER-004",
+   "M-KEPCO-ER-009",
+   "M-KEPCO-ER-010",
+   "V-KEPCO-ER-009"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-07"
+  ],
+  "common_errors": "supports を「年次一定が証明された」と強める誤り。",
+  "conditions": "証拠は弱い（推論・推定）。H-PWR-E-07 の反証条件は資本財が資材別になって一定比が崩れること（16.1）。",
+  "check": {
+   "expr": "(144.3-127.2)/127.2*100",
+   "expected": "13.44",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q037",
+  "answer": "①168万t-CO2。②どちらも168万t で同じになる。設備投資額が同じなら、資材・設計の違いによる内包炭素の差は開示値に現れない（内包炭素の信号は金額按分の資本財に埋もれる＝知見4）。③建築物 LCA の制度化や排出算定規則の改訂で資本財が資材別になれば、カテゴリ2/設備投資の一定比が崩れ、設計選択が開示値に現れる（H-PWR-E-07 の反証条件）。",
+  "reasoning": "600,000×2.80＝1,680,000t＝168万t（13.5 の導出2、E02-0106；13.3 の k、E02-0188）。6.5 の考察1（E02-0114）、知見4（E02-0153）、16.1（E02-0200）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.5",
+   "13.3",
+   "6.5",
+   "16.1"
+  ],
+  "original_location": "E02-0106（reports/equipment/02_KEPCO.md L182-185）；E02-0114（reports/equipment/02_KEPCO.md L201-201）；E02-0153（reports/equipment/02_KEPCO.md L288-288）；E02-0188（reports/equipment/02_KEPCO.md L371-371）；E02-0200（reports/equipment/02_KEPCO.md L393-393）",
+  "evidence_ids": [
+   "C-KEPCO-E-022",
+   "C-KEPCO-E2-009",
+   "V-KEPCO-ER-009",
+   "V-PWR-E-007",
+   "C-KEPCO-ER-004",
+   "M-KEPCO-ER-009",
+   "M-KEPCO-ER-010"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-07"
+  ],
+  "common_errors": "低炭素資材を選べば開示値も下がると考える誤り。",
+  "conditions": "k は観測点2点からの値（14.3）。将来像は条件付きの見取り図で予測ではない。",
+  "check": {
+   "expr": "600000*2.80/10000",
+   "expected": "168",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "設備投資額600,000百万円は教材用の仮定値（実データではない）。A案・B案も教材用の想定。"
+ },
+ {
+  "id": "E02-Q038",
+  "answer": "2021年度は本体と送配電の2社、2022年度から Kenes・関電不動産開発・オプテージを加えた5社へと算定境界が広がっているため。境界が変わった年度間の増加は、算定範囲の変化を含む。",
+  "reasoning": "5.7 の表の「2021（2社）」「2022（5社）」と本文（E02-0105、E02-0109、E02-0110）、3.3 の算定境界、17.2 のよくある誤解。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "3.3",
+   "17.2"
+  ],
+  "original_location": "E02-0105（reports/equipment/02_KEPCO.md L181-181）；E02-0108（reports/equipment/02_KEPCO.md L189-189）；E02-0109（reports/equipment/02_KEPCO.md L193-193）；E02-0110（reports/equipment/02_KEPCO.md L194-194）",
+  "evidence_ids": [
+   "C-KEPCO-E-022",
+   "C-KEPCO-E2-009",
+   "C-KEPCO-ER-001",
+   "RUN-KEPCO-ER-02"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "年度間の差をそのまま排出増と読む誤り。",
+  "conditions": "値は有報の図版からの読取り（5.7、E02-0108）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q039",
+  "answer": "①Σ設備投資額×原単位。②売却量×原単位×残存法定耐用年数。③賃貸不動産・通信機器・エネルギー関連設備の顧客使用（2023年度から Kenes を追加）。④Scope1,2 を2013年度比70%減、Scope1,2,3 を50%減。",
+  "reasoning": "5.7 の主な算定式（E02-0106）と目標（E02-0104）、3.3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.7",
+   "3.3"
+  ],
+  "original_location": "E02-0106（reports/equipment/02_KEPCO.md L182-185）；E02-0104（reports/equipment/02_KEPCO.md L180-180）",
+  "evidence_ids": [
+   "C-KEPCO-E-022",
+   "C-KEPCO-E2-009",
+   "C-KEPCO-E-021",
+   "M-KEPCO-E-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "基準年の図示値（Scope1,2 で約4,710万t）は図版の読取りで誤差を含み得る（E02-0104）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q040",
+  "answer": "Kenes が所有し顧客が使う熱源の排出は、関西電力の Scope3 カテゴリ13（下流リース）に入る。運転最適化で COP が上がる → 同じ熱をつくるエネルギー使用量が減る → カテゴリ13（エネルギー使用量×原単位）が減る。Scope1 は自社火力発電電力量×火力原単位でほぼ決まるので、この経路では動かない。ただしカテゴリ13 の原単位を通じて電力の排出係数の変化も混ざる。",
+  "reasoning": "6.5（E02-0101、E02-0115）、13.5 の導出1・3、知見3（7.1、E02-0152）、H-XE-03 の検定（11.2、E02-0167）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.5",
+   "13.5",
+   "7.1",
+   "11.2"
+  ],
+  "original_location": "E02-0101（reports/equipment/02_KEPCO.md L171-171）；E02-0115（reports/equipment/02_KEPCO.md L202-202）；E02-0152（reports/equipment/02_KEPCO.md L287-287）；E02-0167（reports/equipment/02_KEPCO.md L312-312）",
+  "evidence_ids": [
+   "V-KEPCO-ER-011",
+   "C-KEPCO-E-022",
+   "C-KEPCO-ER-003"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "common_errors": "Kenes の効率改善が Scope1 を減らすと考える誤り。",
+  "conditions": "知見3 と考察2 の証拠は弱い（推論）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q041",
+  "answer": "①誤 ②正 ③正",
+  "reasoning": "①建物単位の LCA・WLC・CASBEE は有報に開示がないが、統合報告書・ESG データは取得できず未確認で、原本は「WLC を算定していない」とは結論しない（6.5、E02-0116）。②5.7（E02-0104）。③5.7 の除外（E02-0107）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.5",
+   "5.7",
+   "17.2"
+  ],
+  "original_location": "E02-0116（reports/equipment/02_KEPCO.md L203-203）；E02-0104（reports/equipment/02_KEPCO.md L180-180）；E02-0107（reports/equipment/02_KEPCO.md L186-186）",
+  "evidence_ids": [
+   "C-KEPCO-E-024",
+   "C-KEPCO-E-021",
+   "M-KEPCO-E-013",
+   "C-KEPCO-E-023"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "①を正とする誤り。欠測と不在を混同している。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q042",
+  "answer": "①Kenes の採用ページが、設備設計の職務にイニシャルコスト・メンテナンスコスト・光熱水費・CO2 を含むトータル提案を挙げる。②Kenes が LCC 最小化の熱源構成ツールを学会に報告している。③ユーティリティサービスは標準15年契約で、所有者が15年の LCC を負う形である。④中之島ウエストの試算で投資回収は補助金ありで15.4年、なしで23.1年で、補助金が回収期間を約8年縮め、契約期間に収まるかどうかを左右する。",
+  "reasoning": "6.5 の考察4（E02-0117）、13.3 の P・L（E02-0186）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.5",
+   "13.3"
+  ],
+  "original_location": "E02-0117（reports/equipment/02_KEPCO.md L204-208）；E02-0186（reports/equipment/02_KEPCO.md L369-369）",
+  "evidence_ids": [
+   "C-KEPCO-E2-019",
+   "C-KEPCO-ER-008",
+   "M-KEPCO-ER-017",
+   "C-KEPCO-E-031",
+   "M-KEPCO-E-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "投資回収の資料には分母が2通りに読める不一致がある（E02-0117）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q043",
+  "answer": "①約36.32%（原本表記 約36%）。②研究開発費は大幅に増えたが、その内訳に空調・換気・空気清浄度・WLC を名指しする研究課題はない。",
+  "reasoning": "(16127−11830)/11830×100≒36.32（5.1、E02-0050；6.1、E02-0062）。最新年度の定義は 5.1（E02-0048）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "6.1"
+  ],
+  "original_location": "E02-0048（reports/equipment/02_KEPCO.md L82-82）；E02-0050（reports/equipment/02_KEPCO.md L86-86）；E02-0062（reports/equipment/02_KEPCO.md L102-102）",
+  "evidence_ids": [
+   "C-KEPCO-E2-001",
+   "C-KEPCO-E2-002",
+   "M-KEPCO-E2-001",
+   "M-KEPCO-E-008",
+   "C-KEPCO-E2-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "研究開発費の増加を空調研究の増加と読む誤り。",
+  "conditions": "名指しがないことは研究がないことを意味しない（2.5）。",
+  "check": {
+   "expr": "(16127-11830)/11830*100",
+   "expected": "36.32",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q044",
+  "answer": "①約174,784.08百万円（比率が丸めた値なので概数）。②H-PWR-E-09：送配電比率は火力発電の連結外化（JERA 移管）の有無で決まり、火力を連結内に持つ関西電力・電源開発は40%未満。関西電力は FY2023 32.0%、FY2025 30.1%で40%未満を維持し、関西電力部分は V-KEPCO-ER-008 で supports。FY2026分は未検定。",
+  "reasoning": "580,678×0.301≒174,784.08（5.1、E02-0051）。9.5・11.2・15.1（E02-0164）、未検定は 11.3（E02-0175）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "9.5",
+   "11.2",
+   "15.1"
+  ],
+  "original_location": "E02-0051（reports/equipment/02_KEPCO.md L87-87）；E02-0164（reports/equipment/02_KEPCO.md L309-309）",
+  "evidence_ids": [
+   "M-KEPCO-E2-002",
+   "C-KEPCO-E2-004",
+   "M-KEPCO-E2-003",
+   "C-KEPCO-ER-005",
+   "M-KEPCO-ER-011",
+   "M-KEPCO-ER-012",
+   "M-PWR-E-007",
+   "V-KEPCO-ER-008"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-09"
+  ],
+  "common_errors": "supports を全電力会社について確認されたと読む誤り（関西電力部分のみ）。",
+  "conditions": "設備投資の行は証拠が弱いと評価されている（5.1）。",
+  "check": {
+   "expr": "580678*0.301",
+   "expected": "174784.08",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q045",
+  "answer": "①約33.13% ②約3.58% ③冷凍・ボイラー・エネルギー管理の延べ人数が設計系（建築設備士・1級建築士）より一桁多く、Kenes の重心は運転・保安・保全にある。ただし延べ人数なので、実人数の比率は不明である。",
+  "reasoning": "278/839×100≒33.13、30/839×100≒3.58（5.9 の表、E02-0139；5.1、E02-0053）。6.6 の考察1（E02-0142）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.9",
+   "6.6"
+  ],
+  "original_location": "E02-0139（reports/equipment/02_KEPCO.md L255-262）；E02-0142（reports/equipment/02_KEPCO.md L267-267）；E02-0053（reports/equipment/02_KEPCO.md L89-89）",
+  "evidence_ids": [
+   "C-KEPCO-E2-017",
+   "M-KEPCO-E2-008",
+   "C-KEPCO-E2-018",
+   "M-KEPCO-E2-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "延べ人数を実人数として「従業員の3分の1が冷凍保安の資格者」と言い切る誤り。",
+  "conditions": "",
+  "check": {
+   "expr": "278/839*100",
+   "expected": "33.13",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q046",
+  "answer": "①熱供給の拠点形成（2005〜2017年）と性能検証の蓄積。②研究開発費の大幅増（+36%、ただし内訳に空調の名指しなし）、需要側の空調制御サービス（Save-Air・Save-Pro）の表彰・発売、DC への資本投下。③熱源設備を所有・運転する主体が Kenes であること。",
+  "reasoning": "6.1（E02-0061〜E02-0065）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1"
+  ],
+  "original_location": "E02-0061（reports/equipment/02_KEPCO.md L101-101）；E02-0062（reports/equipment/02_KEPCO.md L102-102）；E02-0063（reports/equipment/02_KEPCO.md L103-103）；E02-0064（reports/equipment/02_KEPCO.md L104-104）；E02-0065（reports/equipment/02_KEPCO.md L106-106）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q047",
+  "answer": "①2013年6月から受変電・熱源・エリアエネルギー管理（A-EMS）の設備とエネルギーマネジメント（延床約306,000m²、技術者24時間常駐。A-EMS は周辺の既存施設を含む）。②中之島（2河川を使う地域冷暖房）、堺・姫路のエネルギーセンター、東南アジアの日系工場向けの電気・蒸気・熱供給設備のうち2つ。③間接。冷却の担い手は未確認。④Kenes（資本金152億円）の貸借対照表に載り、連結設備投資580,678百万円のなかでは内訳として識別できない。",
+  "reasoning": "4.2 第4期（E02-0034）、5.8（E02-0127、E02-0128、E02-0136）、4.3 の運転・保守（E02-0122）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2",
+   "5.8",
+   "4.3"
+  ],
+  "original_location": "E02-0034（reports/equipment/02_KEPCO.md L63-63）；E02-0127（reports/equipment/02_KEPCO.md L227-231）；E02-0128（reports/equipment/02_KEPCO.md L232-234）；E02-0122（reports/equipment/02_KEPCO.md L220-220）；E02-0136（reports/equipment/02_KEPCO.md L248-248）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "C-KEPCO-E-026",
+   "C-KEPCO-E2-025",
+   "C-KEPCO-E-009",
+   "C-KEPCO-ER-008",
+   "C-KEPCO-E-011",
+   "C-KEPCO-E2-007",
+   "C-KEPCO-E-010",
+   "C-KEPCO-E-017",
+   "C-KEPCO-E2-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "中之島の「全国で唯一」を確認済みの事実と扱う誤り（事業者の自己申告）。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q048",
+  "answer": "権限：熱源設備の設計・運転・更新は所有者としての Kenes、自社建物の設備管理は関電ファシリティーズ、需要家空調の制御方式・DR の研究は本体。直接の経路：Kenes の所有・運転契約。保全と運転最適化は顧客の光熱費削減に変わり（運用便益は顧客）、Kenes には資本・保守・運転管理の対価としてサービス料が戻り、保守・更新・故障の費用リスクが残る。この読みは旧版 H-XE-05 を改訂した H-ALL-EF-05 の(a)型によるもので、後継版は未検証。間接の経路：本体の研究が約3年の遅れで Kenes の商品になったと示唆される（技術的同一性は未確認）。",
+  "reasoning": "4.3・6.6 の考察2（E02-0143）、6.6 の考察3（E02-0144）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.6",
+   "4.3"
+  ],
+  "original_location": "E02-0143（reports/equipment/02_KEPCO.md L268-271）；E02-0144（reports/equipment/02_KEPCO.md L272-274）",
+  "evidence_ids": [
+   "C-KEPCO-ER-009",
+   "V-ALL-EF-005"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05",
+   "H-XE-05"
+  ],
+  "common_errors": "直接の経路で「運転最適化の便益が Kenes の収益になる」と書く誤り（W7 修正前の旧い読み）。",
+  "conditions": "権限の考察（E02-0143）は証拠が弱い（推論）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q049",
+  "answer": "①仮説を改訂した根拠そのものと同じ資料であること。標本内の資料は後継版の検定に数えない（例：Kenes の契約記載は H-ALL-EF-05 の改訂根拠そのもの）。②本文が引用する旧版と後継版の差が本文の記述に与える影響を、本文・仮説のいずれの作成者でもない担当が、台帳と本文に基づいて確認した記録。仮説の再検証ではない。",
+  "reasoning": "3.4 の用語（E02-0133、E02-0169、E02-0176）、12.2（E02-0133）、12.3（E02-0176）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.4",
+   "12.2",
+   "12.3"
+  ],
+  "original_location": "E02-0133（reports/equipment/02_KEPCO.md L243-243）；E02-0169（reports/equipment/02_KEPCO.md L314-318）；E02-0176（reports/equipment/02_KEPCO.md L337-337）",
+  "evidence_ids": [
+   "V-KEPCO-ER-013",
+   "V-ALL-E-008",
+   "V-ALL-EF-005",
+   "C-KEPCO-ER-010",
+   "K-SOJITZ-ER-001",
+   "V-KRV-E-008",
+   "K-MEC-ER-003",
+   "V-KRV-E-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "後継版確認を仮説の再検証と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q050",
+  "answer": "①原本の本文は横断統合（ALL-equipment-W7、W7FIX）で仮説が改訂される前に書かれ、後継版を引用していなかったため。②影響なし1件（H-XE-04）、限定2件（H-XE-01、H-XE-03）、結論に影響1件（H-XE-05）。③H-XE-05 の後継版 H-ALL-EF-05（改訂根拠 V-ALL-EF-005）に合わせ、考察・検定結果・構造モデルの図・結論を改めた。仮説の再検証は行っていない。",
+  "reasoning": "12.3（E02-0176、E02-0181、表の E02-0177〜E02-0180）、12.4（E02-0214）、10.4。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "12.4",
+   "10.4"
+  ],
+  "original_location": "E02-0176（reports/equipment/02_KEPCO.md L337-337）；E02-0181（reports/equipment/02_KEPCO.md L346-346）；E02-0177（reports/equipment/02_KEPCO.md L341-341）；E02-0178（reports/equipment/02_KEPCO.md L342-342）；E02-0179（reports/equipment/02_KEPCO.md L343-343）；E02-0180（reports/equipment/02_KEPCO.md L344-344）；E02-0214（reports/equipment/02_KEPCO.md L439-439）",
+  "evidence_ids": [
+   "V-KEPCO-ER-010",
+   "V-ALL-EF-003",
+   "V-KRV-E-012",
+   "V-KEPCO-ER-011",
+   "K-CHUBU-ER-001",
+   "V-KEPCO-ER-012",
+   "V-ALL-EF-005",
+   "V-KEPCO-ER-013"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-03",
+   "H-XE-04",
+   "H-XE-05"
+  ],
+  "common_errors": "「結論に影響」を H-XE-01 と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q051",
+  "answer": "①役割を「建物設備の領域での」技術判断（設計・施工・運転、または所有者としての計測・運用改善）に限定した。②V-ALL-EF-003 は後継版の符号で本体126件を「役割なしと予測、文献あり」の不一致（反例候補、標本内）とした。③本文の supports は旧版の役割分類に基づくため。需要家空調・系統応答の研究開発を建物設備領域の技術判断に数えるかを事前に固定して初めて判定できる。あわせて、関電ファシリティーズに空調文献がないという緊張は後継版の「運転」役割の下でも反例候補として残る。④H-XE-01 の検証23件中20件が当該社 W5 による自社への当てはめだった。",
+  "reasoning": "12.3 の表と後段（E02-0177）、11.2（E02-0166）、13.6、15.4 の注意。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "13.6",
+   "15.4",
+   "11.2"
+  ],
+  "original_location": "E02-0177（reports/equipment/02_KEPCO.md L341-341）；E02-0166（reports/equipment/02_KEPCO.md L311-311）",
+  "evidence_ids": [
+   "V-KEPCO-ER-010",
+   "V-ALL-EF-003"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-ALL-E-01"
+  ],
+  "common_errors": "V-KEPCO-ER-010 の supports を後継版の支持と読む誤り。",
+  "conditions": "H-ALL-E-01 は検証記録なし。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q052",
+  "answer": "①同じ年度の火力・原子力の発電電力量（原子力の長期停止や再稼働の有無）と照らし、原単位ではなく発電量から来たかを確かめる。②算定定義の変更や燃料構成など別の項（原本は燃料構成を分解に入れていない）。③「資産イベント」ではなく、燃焼資産の保有主体の主項である火力の稼働（活動量×原単位）項として読む。④みなせない。建物設備の効率は Scope1 の式のどちらの項にも入らず、原子力の稼働などで Scope1 は建物設備と無関係に二桁%動きうる。",
+  "reasoning": "16.2 の手順（E02-0097、E02-0103）、12.3 の H-XE-03 の読み替え（E02-0178）、16.1（E02-0201）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "12.3",
+   "16.1",
+   "14.2"
+  ],
+  "original_location": "E02-0178（reports/equipment/02_KEPCO.md L342-342）；E02-0097（reports/equipment/02_KEPCO.md L160-160）；E02-0103（reports/equipment/02_KEPCO.md L175-175）；E02-0201（reports/equipment/02_KEPCO.md L394-394）",
+  "evidence_ids": [
+   "V-KRV-E-012",
+   "V-KEPCO-ER-011",
+   "C-KEPCO-ER-003",
+   "M-KEPCO-ER-008",
+   "C-KEPCO-ER-002",
+   "M-KEPCO-ER-006",
+   "M-KEPCO-ER-007",
+   "RUN-KEPCO-ER-02",
+   "C-PWR-E-017"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03",
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "Scope1 の大きな減少を需要側の省エネの成果とする誤り。",
+  "conditions": "後継版 H-ALL-EF-03 の予測（2026〜2028年度の±5%超の変化）の検定は未了。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q053",
+  "answer": "①2〜3年後に Kenes 名義の DR 関連文献やサービス機能が現れると見込む（H-KEPCO-ER-001 の予測2）。②現れなければ役割仮説が弱まる。③これは予測ではなく引き金となる条件ごとの見取り図なので、「2〜3年後に Kenes が DR サービスを始める」のように条件を落として予測に変えてはいけない。",
+  "reasoning": "16.1 の表と冒頭・末尾（E02-0197、E02-0198）、9.3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "9.3"
+  ],
+  "original_location": "E02-0197（reports/equipment/02_KEPCO.md L390-390）；E02-0198（reports/equipment/02_KEPCO.md L391-391）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-KEPCO-ER-001"
+  ],
+  "common_errors": "条件を落として断定的な予測にする誤り。",
+  "conditions": "H-KEPCO-ER-001 は原本作成時未検証。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q054",
+  "answer": "2〜4年後に Kenes 名義の DC 冷却の性能開示や文献が現れると見込む。冷却を合弁や外部に委ねる限り、グループ名義の DC 熱環境知識は蓄積しない。現時点では、曽根崎 DC・合弁のハイパースケール DC の冷却の担い手は未確認で、DC の冷却方式・PUE も不明である。",
+  "reasoning": "16.1（E02-0199）、9.3 の H-KEPCO-ER-004、知見6（7.1、E02-0155）、5.8（E02-0128）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "9.3",
+   "7.1",
+   "5.8"
+  ],
+  "original_location": "E02-0199（reports/equipment/02_KEPCO.md L392-392）；E02-0155（reports/equipment/02_KEPCO.md L290-290）；E02-0128（reports/equipment/02_KEPCO.md L232-234）",
+  "evidence_ids": [
+   "C-KEPCO-ER-006",
+   "V-KEPCO-ER-006",
+   "C-KEPCO-ER-008",
+   "C-KEPCO-E-011",
+   "C-KEPCO-E2-007"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-ER-004"
+  ],
+  "common_errors": "DC 投資があれば DC 熱環境研究が自動的に現れると考える誤り（知見6 と逆）。",
+  "conditions": "条件付きの見取り図であり予測ではない。H-KEPCO-ER-004 は原本作成時未検証。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q055",
+  "answer": "更新時の機器選定（河川水・蓄熱の維持か転換か）と費用負担の配分によって、所有型モデルの更新段階の LCC が初めて観測できる。現時点では、遅れのうち熱源の更新周期がまだ一巡しておらず、中之島の2005年設置機器は20年を超えているが更新の時期と費用は未確認だからである。",
+  "reasoning": "16.1（E02-0202）、13.3 の遅れ3種類（E02-0189）、14.4。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.1",
+   "13.3",
+   "14.4"
+  ],
+  "original_location": "E02-0202（reports/equipment/02_KEPCO.md L395-395）；E02-0189（reports/equipment/02_KEPCO.md L373-373）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "条件付きの見取り図であり予測ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q056",
+  "answer": "(1)それが顧客の光熱費の側の数字であること（運用便益は顧客に帰属し、Kenes の収益ではない）。(2)算定条件・母集団が公開されているか（自己申告かどうか）。(3)空気側（換気量など）への影響が指標の外に置かれていないか。",
+  "reasoning": "16.2 の末尾（E02-0131、E02-0102、E02-0074）、12.2、14.2、6.2。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "12.2",
+   "14.2",
+   "6.2"
+  ],
+  "original_location": "E02-0131（reports/equipment/02_KEPCO.md L241-241）；E02-0102（reports/equipment/02_KEPCO.md L174-174）；E02-0074（reports/equipment/02_KEPCO.md L125-125）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "発表された省エネ率を Kenes の収益の伸びと読む誤り。",
+  "conditions": "運用便益の帰属は H-ALL-EF-05 の(a)型の読みで未検証。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q057",
+  "answer": "①H-ALL-EF-05 の(a)型の読みで後継版は未検証。Kenes の契約記載は改訂根拠そのもの（標本内）。料金の定額性・成果連動条項は未確認。②観測された大きな変化は1回（2022→2023年度）だけで、燃料構成は分解に入れていない。③カテゴリ2/設備投資の観測点は2点で、代理を使うと変動係数3.7%になる。GHG 全般：図版の目視読取りに頼っており、FY2025 の排出は未開示、カテゴリ別の算定対象会社の内訳もない。",
+  "reasoning": "14.3 の表（E02-0205、E02-0133、E02-0132；E02-0206、E02-0097、E02-0103；E02-0153、E02-0165、E02-0113）、14.2・6.5 の限界（E02-0118）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.3",
+   "14.2",
+   "5.7"
+  ],
+  "original_location": "E02-0205（reports/equipment/02_KEPCO.md L400-400）；E02-0206（reports/equipment/02_KEPCO.md L401-401）；E02-0153（reports/equipment/02_KEPCO.md L288-288）；E02-0133（reports/equipment/02_KEPCO.md L243-243）；E02-0132（reports/equipment/02_KEPCO.md L242-242）；E02-0097（reports/equipment/02_KEPCO.md L160-160）；E02-0103（reports/equipment/02_KEPCO.md L175-175）；E02-0165（reports/equipment/02_KEPCO.md L310-310）；E02-0113（reports/equipment/02_KEPCO.md L198-198）；E02-0118（reports/equipment/02_KEPCO.md L210-210）",
+  "evidence_ids": [
+   "C-KEPCO-ER-004",
+   "V-KEPCO-ER-009",
+   "V-ALL-EF-005",
+   "C-KEPCO-ER-011",
+   "C-KEPCO-ER-003",
+   "M-KEPCO-ER-008",
+   "C-KEPCO-ER-002",
+   "M-KEPCO-ER-006",
+   "M-KEPCO-ER-007",
+   "RUN-KEPCO-ER-02",
+   "C-PWR-E-017",
+   "M-KEPCO-ER-009",
+   "M-KEPCO-ER-010"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "条件を外して結論を一般法則のように使う誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q058",
+  "answer": "①kepco.co.jp 配下の資料 ②室内環境と DC 冷却の実測 ③熱供給の2018年以降の実績。室内環境の実測値（温度分布・換気量・粒子濃度）はグループの開示単位で1件も得られず、DC の冷却方式・PUE は有報に記載がなく kepco.co.jp も未取得のため不明である。",
+  "reasoning": "7.3・14.4（E02-0207〜E02-0210）、14.2（E02-0076、E02-0078）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.3",
+   "14.4",
+   "14.2"
+  ],
+  "original_location": "E02-0207（reports/equipment/02_KEPCO.md L403-403）；E02-0208（reports/equipment/02_KEPCO.md L404-404）；E02-0209（reports/equipment/02_KEPCO.md L405-405）；E02-0210（reports/equipment/02_KEPCO.md L406-406）；E02-0076（reports/equipment/02_KEPCO.md L129-129）；E02-0078（reports/equipment/02_KEPCO.md L131-131）",
+  "evidence_ids": [
+   "C-KEPCO-E2-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "欠測をゼロ（存在しない）と扱う誤り。",
+  "conditions": "欠測はゼロではない（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q059",
+  "answer": "①排出の流れは物理的な熱流ではない。カテゴリ13・11 は推計式で決まり、電力係数の変化が効率と混ざる。②知識の流れは文献件数で代理しており、研究の対象が自社施設か顧客施設かを区別できない。③Save-Air の効果は販売主体の自己申告で、モデルに定量的には入れていない。④空気側の性能（温度分布・換気量・清浄度）は企業の開示単位で観測できず、室内環境と企業変数を結ぶ回路は作れていない。",
+  "reasoning": "13.8（E02-0190〜E02-0193）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.8"
+  ],
+  "original_location": "E02-0190（reports/equipment/02_KEPCO.md L376-376）；E02-0191（reports/equipment/02_KEPCO.md L377-377）；E02-0192（reports/equipment/02_KEPCO.md L378-378）；E02-0193（reports/equipment/02_KEPCO.md L379-379）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "モデル図の矢印（所有→運転→COP→光熱費）を熱の流れと読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q060",
+  "answer": "ア",
+  "reasoning": "W5 草稿の図の [COP・エネルギーコスト] → [サービス料] は旧版 H-XE-05 に基づいていたため、H-ALL-EF-05 への改訂を受けて外され、熱源効率の改善は顧客の光熱費に結ばれた（13.7 の修正1、E02-0183）。イ・ウ・エは現行の図にある関係（13.4、E02-0182）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.4",
+   "13.7"
+  ],
+  "original_location": "E02-0182（reports/equipment/02_KEPCO.md L352-364）；E02-0183（reports/equipment/02_KEPCO.md L365-366）",
+  "evidence_ids": [
+   "V-ALL-EF-005",
+   "C-KEPCO-ER-010"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "イを選ぶ誤り。カテゴリ13 への分岐は現行の図に残っている。",
+  "conditions": "サービス料が COP・エネルギーコストと連動するかは公開資料で未確認。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q061",
+  "answer": "①V-KEPCO-ER-010（M1）、V-KEPCO-ER-011（M3）。②いずれも旧版（H-XE-01・H-XE-03）に対する判定で、H-XE-01 の支持は後継版 H-ALL-E-01 に引き継がれない。H-XE-03 の観測は後継版でも成立するが、変化は「資産イベント」ではなく火力の稼働（活動量）項として読み替える。③研究層が本体と運転子会社に重なる（共通モデルは単純な三層）。火力・原子力を連結内に持つため Scope1 が原子力の稼働に強く連動し、送配電の投資比率も中部電力・東京電力と異なる。DC 資本と DC 熱環境研究が切り離されている。",
+  "reasoning": "13.6（E02-0194、E02-0177、E02-0178）、13.7（E02-0195）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.6",
+   "13.7"
+  ],
+  "original_location": "E02-0194（reports/equipment/02_KEPCO.md L382-382）；E02-0195（reports/equipment/02_KEPCO.md L383-386）；E02-0177（reports/equipment/02_KEPCO.md L341-341）；E02-0178（reports/equipment/02_KEPCO.md L342-342）",
+  "evidence_ids": [
+   "V-KEPCO-ER-010",
+   "V-KEPCO-ER-011",
+   "V-ALL-EF-003",
+   "V-KRV-E-012"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-03"
+  ],
+  "common_errors": "旧版への支持をモデルの確証と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q062",
+  "answer": "①配電工事では電力グループ依存度が高く、空調・建築設備工事では低く、建築設備の技術・人材は電力グループ外の一般民間市場で形成・評価される。九電工・ユアテックで確認された（V-XE-001）。②判定不能。きんでんは空調工種の関電向け比率について上限約23%しか言えず、工種×得意先のデータがない（V-KEPCO-ER-012 は inconclusive）。③後継版は空調・建築設備のアンカー比率の上限を5%未満から20%未満に改めた（根拠の一つはトーエネック12.5%）が、きんでんの環境関連工事の関電向け上限約23%は20%の閾値をまたぐため、どちらとも決められない。",
+  "reasoning": "15.2・9.5（E02-0135）、12.3・15.2（E02-0179）、4.3 の施工の行（E02-0121）、11.2（E02-0168）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "15.2",
+   "9.5",
+   "12.3",
+   "4.3"
+  ],
+  "original_location": "E02-0135（reports/equipment/02_KEPCO.md L246-246）；E02-0179（reports/equipment/02_KEPCO.md L343-343）；E02-0121（reports/equipment/02_KEPCO.md L219-219）；E02-0168（reports/equipment/02_KEPCO.md L313-313）",
+  "evidence_ids": [
+   "V-XE-001",
+   "V-KEPCO-ER-012",
+   "K-CHUBU-ER-001",
+   "C-PWR-E-009",
+   "M-PWR-E-003"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-11",
+   "H-XE-04",
+   "H-ALL-EF-04"
+  ],
+  "common_errors": "上限約23%を実際の比率と読み、「20%を超えるので反証」とする誤り。",
+  "conditions": "H-ALL-EF-04 は検証記録なし。4.3 の施工の行は証拠が弱い。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q063",
+  "answer": "検証可能：学会に継続報告されたことで、設備の性能が組織外から検証できる形で残った。自己評価：評価主体と運営主体が一致している（R-KEPCO-E2-002）。この二面性は、5節以降の性能数値すべてを読むときの注意になる。",
+  "reasoning": "4.2 第3期の【考察】（E02-0032）。2012年の中之島フェスティバルタワーでプラント効率が主目的になったという説明も事業者自身の説明である（E02-0031）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "E02-0031（reports/equipment/02_KEPCO.md L58-58）；E02-0032（reports/equipment/02_KEPCO.md L59-59）",
+  "evidence_ids": [
+   "C-KEPCO-E-027",
+   "C-KEPCO-E2-016",
+   "R-KEPCO-E2-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "学会報告を独立した第三者評価とみなす誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q064",
+  "answer": "本体の電力需給（夜間電力の活用＝負荷平準化）と結び付いて始まった。根拠は2000年2月の新関電ビル計画が河川水利用・氷蓄熱の地域冷暖房、オール電化、電力負荷平準化を掲げたこと。比較の根拠は、ガス会社の蓄熱研究では負荷平準化語彙が2.2%と低いこと（K-XE-001）。",
+  "reasoning": "4.2 第2期（E02-0023、E02-0024）、15.3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2",
+   "15.3"
+  ],
+  "original_location": "E02-0023（reports/equipment/02_KEPCO.md L48-48）；E02-0024（reports/equipment/02_KEPCO.md L49-49）",
+  "evidence_ids": [
+   "C-KEPCO-E-025",
+   "K-XE-001"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-08"
+  ],
+  "common_errors": "この起点の考察を「効率は後から加わった」という H-KEPCO-E-01 の一方向移行の主張と同一視する誤り。一方向移行は K-PWR-E-004 で反証されている。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q065",
+  "answer": "①2005年1月。取水は堂島川、排水は土佐堀川。河川水を全面利用するヒートポンプ方式で、冷却塔・空気熱交換器を持たない。ダイナミックアイス方式の氷蓄熱。②2017年4月。熱回収ヒートポンプ（定格COP5.13）、供給系統直結機（COP5.88）、河川水熱交換器（アプローチ温度3℃）、水蓄熱槽。",
+  "reasoning": "3.2 と 4.2 第3期・第4期（E02-0026、E02-0038）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.2",
+   "4.2"
+  ],
+  "original_location": "E02-0026（reports/equipment/02_KEPCO.md L53-53）；E02-0038（reports/equipment/02_KEPCO.md L67-67）",
+  "evidence_ids": [
+   "C-KEPCO-E2-010",
+   "C-KEPCO-E-026",
+   "C-KEPCO-E-025",
+   "C-KEPCO-E-028",
+   "M-KEPCO-E-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "三丁目（氷蓄熱）とウエスト（水蓄熱槽）の蓄熱方式を取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q066",
+  "answer": "①4月に送配電を分社（法的分離）、6月に指名委員会等設置会社へ移行。②2022年度から算定対象を Kenes・関電不動産開発・オプテージに広げ、2023年度から熱供給事業者別の原単位を使う。③2023年8月・10月に高浜1・2号機の本格運転を再開し、7基体制となった。④Kenes の大規模設備の遠隔最適運用「おまかSave-Pro」。⑤国会での委員の発言による二次的言及にとどまり、第三者委員会報告書の原文を照合していないため、事実として扱わない。",
+  "reasoning": "4.2 第5期（E02-0041、E02-0044、E02-0045、E02-0046）と【限界】（E02-0047）。本体名義の空調文献の推移も第5期の事実（E02-0043）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "E02-0041（reports/equipment/02_KEPCO.md L72-72）；E02-0043（reports/equipment/02_KEPCO.md L74-74）；E02-0044（reports/equipment/02_KEPCO.md L75-75）；E02-0045（reports/equipment/02_KEPCO.md L76-76）；E02-0046（reports/equipment/02_KEPCO.md L77-77）；E02-0047（reports/equipment/02_KEPCO.md L78-78）",
+  "evidence_ids": [
+   "C-KEPCO-E-005",
+   "C-KEPCO-E-034",
+   "C-KEPCO-ER-007",
+   "C-KEPCO-E-022",
+   "C-KEPCO-ER-002",
+   "C-KEPCO-E-008",
+   "C-KEPCO-E2-026"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "⑤の金額を事実として引用する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q067",
+  "answer": "①曽根崎DCを2026年1月に開設。合弁の関西電力サイラスワンがハイパースケールDC第1号案件を2025年8月に京都府精華町で着工。②火力35,305百万kWh（前年比−11.6%）、原子力46,009百万kWh。③FY2024 で Scope1 1,944.7万t-CO2eq、Scope3 3,669.5万t-CO2eq。FY2025 の値は翌期の有報で開示される見込みで、現時点では欠測。",
+  "reasoning": "5.2（E02-0056、E02-0057、E02-0059）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "E02-0056（reports/equipment/02_KEPCO.md L94-94）；E02-0057（reports/equipment/02_KEPCO.md L95-95）；E02-0059（reports/equipment/02_KEPCO.md L97-97）",
+  "evidence_ids": [
+   "C-KEPCO-E2-007",
+   "C-KEPCO-E2-008",
+   "C-KEPCO-ER-002",
+   "C-KEPCO-ER-001",
+   "M-KEPCO-ER-002",
+   "M-KEPCO-ER-003",
+   "RUN-KEPCO-ER-02"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025 の GHG を推計で埋めて実績とする誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q068",
+  "answer": "一致：ゼロカーボンの数値目標は、資本配分（研究開発費の増加）と需要側サービス（Save 系）として行動に現れている。不一致：空調・WLC は研究開発の名指し課題になっておらず、表彰された省エネ率の算定条件も公開されていない。",
+  "reasoning": "7.2（E02-0156）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.2"
+  ],
+  "original_location": "E02-0156（reports/equipment/02_KEPCO.md L291-293）",
+  "evidence_ids": [
+   "C-KEPCO-E-021",
+   "C-KEPCO-E2-003",
+   "C-KEPCO-E2-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q069",
+  "answer": "①(1)自社の観察から立てた W1 の候補仮説 H-KEPCO-E-01〜04（独立初期考察 snapshot_v1 で凍結）、(2)電力クラスタの比較（W2）と異業種横断（W4）で他社から持ち込まれた仮説。②反例6件（K-PWR-E-003〜005、K-XE-001〜003）を受けた発見元の仮説の再検証（起点再検証、V-KEPCO-ER-001〜006）と、未検証だった登録仮説7件の検定（V-KEPCO-ER-007〜013）。",
+  "reasoning": "2.4・8.1（E02-0014）、8.3（E02-0016、E02-0017）、10.1・10.2（E02-0017）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.4",
+   "8.1",
+   "8.3",
+   "10.1",
+   "10.2"
+  ],
+  "original_location": "E02-0014（reports/equipment/02_KEPCO.md L27-27）；E02-0016（reports/equipment/02_KEPCO.md L29-29）；E02-0017（reports/equipment/02_KEPCO.md L30-33）",
+  "evidence_ids": [
+   "V-PWR-E",
+   "V-XE",
+   "K-PWR-E-003",
+   "K-XE-001",
+   "C-KEPCO-ER-001",
+   "RUN-KEPCO-ER-01",
+   "S-KEPCO-ER-001",
+   "RUN-KEPCO-ER-02",
+   "S-KEPCO-ER-002",
+   "S-KEPCO-ER-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q070",
+  "answer": "H-KEPCO-E-03：GHG 会計はエネルギー供給事業の境界を中心に組まれ、建物の素材・施工段階の内包炭素は資本財・不動産販売などの粗い項目に埋もれ、設計判断に接続していない。候補・現行で、W2 で支持された（V-PWR-E-007）。H-KEPCO-E-04：DC やユーティリティ事業へ展開するとき、冷却・熱環境は付随制約となり、供給主体が顧客設備の運転を代行する構造が価値の中心になる。「価値の中心」が観測量として定義されていないため検証不能（V-PWR-E-008）で、記録版 H-PWR-E-06 も検証不能。",
+  "reasoning": "9.2（E02-0171、E02-0172）、11.3。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "11.3"
+  ],
+  "original_location": "E02-0171（reports/equipment/02_KEPCO.md L325-325）；E02-0172（reports/equipment/02_KEPCO.md L326-326）",
+  "evidence_ids": [
+   "V-PWR-E-007",
+   "V-PWR-E-008"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-E-03",
+   "H-KEPCO-E-04",
+   "H-PWR-E-06"
+  ],
+  "common_errors": "検証不能を「反証された」と混同する誤り。",
+  "conditions": "H-KEPCO-E-03 の支持は W2 の判定1件であり、法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q071",
+  "answer": "エ",
+  "reasoning": "11.3・17.1 の反証された仮説は H-KEPCO-E-01・02、H-PWR-E-08、H-TEPCO-E-03、H-CHUBU-E-03（E02-0170）。H-KEPCO-E-03 は W2 で支持された（E02-0171）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.3",
+   "17.1"
+  ],
+  "original_location": "E02-0170（reports/equipment/02_KEPCO.md L321-324）；E02-0171（reports/equipment/02_KEPCO.md L325-325）",
+  "evidence_ids": [
+   "V-PWR-E-005",
+   "V-PWR-E-006",
+   "V-KEPCO-ER-002",
+   "V-KEPCO-ER-003",
+   "V-XE-003",
+   "V-KEPCO-ER-004",
+   "X-PWR-E-007",
+   "X-PWR-E-015",
+   "V-PWR-E-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q072",
+  "answer": "①J-STAGE 件数は所属の文字列一致で、2026年分は暫定である。②題名は本文を読まずに分類しており、共著先（大学・設計事務所）が主導した研究を含み得る。③研究の対象が自社施設か顧客施設かは区別できない。",
+  "reasoning": "7.1 の知見1（E02-0150）、10.3・14.2（E02-0079）、13.2・13.8（E02-0191）、14.1（E02-0212）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "10.3",
+   "13.2",
+   "14.1",
+   "14.2"
+  ],
+  "original_location": "E02-0150（reports/equipment/02_KEPCO.md L285-285）；E02-0079（reports/equipment/02_KEPCO.md L132-132）；E02-0191（reports/equipment/02_KEPCO.md L377-377）；E02-0212（reports/equipment/02_KEPCO.md L419-425）",
+  "evidence_ids": [
+   "C-KEPCO-ER-006",
+   "C-KEPCO-ER-009",
+   "V-KEPCO-ER-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "名義＝研究を主導した組織と断定する誤り。",
+  "conditions": "知見1 の証拠は弱い（推論）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q073",
+  "answer": "①13.3÷7＝1.9倍。②往還温度差が大きいほど同じ水量で多くの熱を運べるので、13.3℃を維持したことは、熱を少ない水量で運べる状態を保ったことを意味する（熱源性能の4要素のうち「温度差の確保」に当たる）。",
+  "reasoning": "①13.3/7＝1.9（往還温度差の値は 5.4、E02-0035；13.3 の ΔT、E02-0184）。②2.1 の往還温度差の一般的な定義と 6.3 の4要素。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.1",
+   "5.4",
+   "13.3"
+  ],
+  "original_location": "E02-0035（reports/equipment/02_KEPCO.md L64-64）；E02-0184（reports/equipment/02_KEPCO.md L367-367）",
+  "evidence_ids": [
+   "C-KEPCO-E2-013",
+   "M-KEPCO-E2-019",
+   "M-KEPCO-E2-018",
+   "C-KEPCO-E2-014",
+   "C-KEPCO-E-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "水量が往還温度差に比例すると逆に置く誤り。",
+  "conditions": "簡略式は比熱一定などを仮定した教材用の関係で、原本は温度差の動かし方を特定していない（6.3）。",
+  "check": {
+   "expr": "13.3/7",
+   "expected": "1.9",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "比較用の往還温度差7℃は教材用の仮定値（実データではない）。反比例の簡略式も教材用。"
+ },
+ {
+  "id": "E02-Q074",
+  "answer": "【観測事実】は証拠 ID で原典に遡れる記述、【考察】は観測事実からの推論、【仮説】は事前登録した反証可能な主張、【検証結果】は独立検証の判定。K- は反例、RUN- は再現計算。",
+  "reasoning": "1.3 の表と本文（E02-0002）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.3"
+  ],
+  "original_location": "E02-0002（reports/equipment/02_KEPCO.md L4-4）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "【考察】を観測事実と同じ強さの記述として読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E02-Q075",
+  "answer": "価値の流れ：Kenes の熱源所有（初期0円・15年契約）→ 運転最適化・保全 → COP・エネルギーコスト → 顧客の光熱費削減（運用便益は顧客。電気・ガス等は原則顧客が手配）。運転最適化・保全からは保守・更新・故障の費用リスクとして Kenes の費用にも矢印が出る。排出の流れ：原子力稼働・火力発電量 → Scope1、COP・エネルギーコスト →（分岐）Scope3 カテゴリ13、設備投資額 →（×単一原単位）Scope3 カテゴリ2。サービス料は「Kenes の熱源所有」から（資本・保守・運転管理の対価として）出る矢印の終点で、COP・エネルギーコストとの連動は未確認。",
+  "reasoning": "13.4 の表と3本の流れ（E02-0182）、13.5 の導出4・13.7 の修正1（E02-0183）、電気・ガスの手配（E02-0123）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.4",
+   "13.5"
+  ],
+  "original_location": "E02-0182（reports/equipment/02_KEPCO.md L352-364）；E02-0183（reports/equipment/02_KEPCO.md L365-366）；E02-0123（reports/equipment/02_KEPCO.md L221-221）",
+  "evidence_ids": [
+   "V-ALL-EF-005",
+   "C-KEPCO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "サービス料を COP・エネルギーコストの終点と読む誤り（W7 修正前の図）。",
+  "conditions": "図の矢印は熱の流れではなく、役割と金銭・会計の帰属の流れ（13.8）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

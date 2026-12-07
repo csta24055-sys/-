@@ -1,0 +1,1914 @@
+[
+ {
+  "id": "E04-Q001",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "J-POWER グループで送変電事業を担う法人の名称と設立時期・議決権比率を答えよ。また、提出会社（本体）自身は送変電事業を行っているか。",
+  "textbook_sections": [
+   "3.1",
+   "4.1"
+  ],
+  "unit_ids": [
+   "E04-0004"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E04-Q002",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "J-POWER の環境・GHG データの集計範囲として、教材の記述に合うものを一つ選べ。",
+  "choices": [
+   "ア 有報の連結範囲と同じで、連結子会社をすべて含む",
+   "イ 提出会社（本体）単体の値だけを集計している",
+   "ウ J-POWER と国内外の連結子会社・持分法適用会社の出資比率相当分で、有報の連結範囲と一致しない",
+   "エ 国内の発電所だけを集計し、海外は含まない"
+  ],
+  "textbook_sections": [
+   "3.1",
+   "4.1"
+  ],
+  "unit_ids": [
+   "E04-0006"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E04-Q003",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "J-POWER の設備投資のセグメント比較が FY2024 の前後で連続しないのはなぜか。有報の区分の変化に即して説明せよ。",
+  "textbook_sections": [
+   "2.4",
+   "4.1"
+  ],
+  "unit_ids": [
+   "E04-0003"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q004",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本によれば、J-POWER の設備工学上の中心は何か。また、建物の室内環境や地域熱供給のように対応しない領域を、原本はどう記す方針か。",
+  "textbook_sections": [
+   "1.1",
+   "17.1"
+  ],
+  "unit_ids": [
+   "E04-0011"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E04-Q005",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "FY2024末の J-POWER の連結従業員数と提出会社の従業員数を答えよ。また、この差を受けて原本が採っている書き分けは何か。",
+  "textbook_sections": [
+   "2.2",
+   "4.1"
+  ],
+  "unit_ids": [
+   "E04-0005"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q006",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本は J-POWER の歴史を設備工学上の出来事で五つの期に分ける。五つの期の名称を順に答え、2004年4月の子会社集約で施工・保守・事業支援系子会社がどの3社に集約されたかを述べよ。",
+  "textbook_sections": [
+   "4.2"
+  ],
+  "unit_ids": [
+   "E04-0012",
+   "E04-0013",
+   "E04-0014",
+   "E04-0015",
+   "E04-0016"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E04-Q007",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "大間原子力と大間幹線は、FY2018〜FY2022 の有報でどのように記載されていたか。また、この事実は原本のどの読みの前提になっているか。",
+  "textbook_sections": [
+   "5.1",
+   "6.2"
+  ],
+  "unit_ids": [
+   "E04-0031",
+   "E04-0037"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q008",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "5.1節の表で、改良工事費/総額の比率が最も低い年度と、その値を答えよ。また比率が47%を下回る年度をすべて挙げ、それらの年度に共通する事情を教材の記述から述べよ。",
+  "textbook_sections": [
+   "5.1",
+   "6.2"
+  ],
+  "unit_ids": [
+   "E04-0019",
+   "E04-0020",
+   "E04-0025",
+   "E04-0030",
+   "E04-0052"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q009",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "5.5節の数値を使い、FY2025 の既存設備の改良工事費（79,922百万円）が設備投資総額（188,576百万円）に占める比率を%で求めよ（小数第2位まで）。",
+  "textbook_sections": [
+   "5.1",
+   "5.5"
+  ],
+  "unit_ids": [
+   "E04-0025",
+   "E04-0047"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q010",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "FY2024 の改良工事費71,023百万円と FY2025 の79,922百万円から、FY2025 の前年比増加率を%で求めよ（小数第1位まで）。",
+  "textbook_sections": [
+   "5.1",
+   "5.5"
+  ],
+  "unit_ids": [
+   "E04-0024",
+   "E04-0025",
+   "E04-0047"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q011",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "W6V が取得した FY2016 と FY2017 の改良工事費（58,120百万円、47,595百万円）から、FY2017 の前年比変化率を%で求めよ（小数第1位まで）。また、この値が原本の仮説の検証で何を示したかを述べよ。",
+  "textbook_sections": [
+   "5.1",
+   "11.5",
+   "12.2",
+   "9.4",
+   "13.5"
+  ],
+  "unit_ids": [
+   "E04-0029",
+   "E04-0125",
+   "E04-0148",
+   "E04-0139",
+   "E04-0173"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-002",
+   "H-JPOWER-EF-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q012",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "次の文の正誤を答えよ。「J-POWER の既存設備の改良工事費は、FY2018〜FY2025 の各年度で前年比の減少が一度もない。」",
+  "textbook_sections": [
+   "5.1",
+   "7.4"
+  ],
+  "unit_ids": [
+   "E04-0027",
+   "E04-0124"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E04-Q013",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "改訂版仮説 H-JPOWER-EF-001 の予測②の基準値は、FY2022〜FY2024 の改良工事費の3年平均である。5.1節の表の値（60,399、63,586、71,023百万円）からこの平均を求めよ（百万円、整数に四捨五入）。",
+  "textbook_sections": [
+   "5.1",
+   "9.4"
+  ],
+  "unit_ids": [
+   "E04-0022",
+   "E04-0023",
+   "E04-0024",
+   "E04-0149"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-EF-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q014",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材用の仮定値（実データではない）を使う。ある後続タスクが、第75〜77期の注記から FY2026・FY2027・FY2028 の改良工事費をそれぞれ70,000、60,000、62,000百万円と得たとする（教材用の仮定値（実データではない））。注記の範囲表記は変わっていないものとする。①3年平均（百万円）を求めよ。②H-JPOWER-EF-001 の反証条件の二つの部分それぞれについて、該当するかを判定せよ。",
+  "textbook_sections": [
+   "9.4",
+   "16.2"
+  ],
+  "unit_ids": [
+   "E04-0149"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-EF-001"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q015",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "5.5節の FY2025 の設備投資の前年差（総額+56,101百万円、海外+37,983、送変電+15,557、発電+2,789百万円）から、総額の増加のうち海外と送変電の合計が占める割合を%で求めよ（小数第1位まで）。また、この結果から FY2025 の総額増を「移行投資の顕在化」の観測とみなせるか述べよ。",
+  "textbook_sections": [
+   "5.5",
+   "7.4",
+   "16.1"
+  ],
+  "unit_ids": [
+   "E04-0046",
+   "E04-0124",
+   "E04-0185"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-EF-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q016",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "次の文の正誤を答えよ。「改良工事費の注記の対象は FY2024 から『発電事業及び送変電事業』と表記されるようになったが、原本は FY2023 以前の『電気事業』と同じ範囲であることを確認している。」",
+  "textbook_sections": [
+   "3.1",
+   "5.1",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E04-0026",
+   "E04-0209"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q017",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "「同一窓」とは何か。原本が W5 草稿の変動係数「0.10対0.19」を置き換えた理由と、置き換え後の FY2018〜FY2025 の値を説明せよ。",
+  "textbook_sections": [
+   "3.3",
+   "5.1",
+   "10.5"
+  ],
+  "unit_ids": [
+   "E04-0028"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q018",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "石炭1t当たりの NOx は FY2024 に1.51 kg、FY2025 に1.08 kg であった。FY2025 の変化率を%で求めよ（小数第2位まで）。また、この段差によって反証された W1 の仮説と、その段差の原因について原本が認めている水準を述べよ。",
+  "textbook_sections": [
+   "5.3",
+   "7.1",
+   "11.1"
+  ],
+  "unit_ids": [
+   "E04-0050",
+   "E04-0119",
+   "E04-0120"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q019",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "次の文の正誤を答えよ。「原本は、FY2025 の石炭当たり NOx・SOx・ばいじんの段差の原因が松島火力の停止であることを、発電所別データで確かめた。」",
+  "textbook_sections": [
+   "6.3",
+   "7.1",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E04-0051",
+   "E04-0120",
+   "E04-0211"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E04-Q020",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "FY2025 の石炭当たり排出の段差について、松島停止以外に原本が排除できていない代替説明を四つ挙げよ。また、それらを判別するために何が必要とされているか、段差の年に動いていた他の指標とあわせて述べよ。",
+  "textbook_sections": [
+   "6.3",
+   "7.1",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E04-0051",
+   "E04-0120",
+   "E04-0211"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q021",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "FY2025 の石炭灰142万tと石炭使用量1,368万tから、石炭灰/石炭使用量を%で求めよ（小数第2位まで）。また、この比の動きが排出段差の読みにどう関係するか述べよ。",
+  "textbook_sections": [
+   "5.3",
+   "6.3"
+  ],
+  "unit_ids": [
+   "E04-0041",
+   "E04-0043",
+   "E04-0051"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q022",
+  "type": "資料・グラフ読み取り",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "石炭灰量について、教材に示された資料間・年度間の不一致を二つ挙げ、原本がそれをどう扱っているか述べよ。",
+  "textbook_sections": [
+   "5.3",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E04-0043",
+   "E04-0207"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q023",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "揚水動力を除く Scope2 は FY2024 に14万t、FY2025 に10万tであった。変化率を%で求めよ（小数第1位まで）。また、FY2025 の Scope2（ロケーション基準）107万tが急増したように見える理由を述べよ。",
+  "textbook_sections": [
+   "5.4",
+   "6.3",
+   "7.2"
+  ],
+  "unit_ids": [
+   "E04-0044",
+   "E04-0072",
+   "E04-0051"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q024",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "揚水動力の扱いについて、関西電力と J-POWER を比べよ。また、H-JPOWER-E-03 を関西電力へ転用した結果と、その理由を述べよ。",
+  "textbook_sections": [
+   "5.7",
+   "15.1",
+   "9.1"
+  ],
+  "unit_ids": [
+   "E04-0072",
+   "E04-0130"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q025",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "FY2025 の国内発電の Scope1（3,578万t）を石炭使用量（1,368万t）で割った値を t/t で求めよ（小数第3位まで）。この値を5.7節の国内 CO2/石炭の系列と比べ、原本がこの比から引き出す結論（国内 Scope1 の年変化の主項）を述べよ。",
+  "textbook_sections": [
+   "5.4",
+   "5.7",
+   "7.2"
+  ],
+  "unit_ids": [
+   "E04-0041",
+   "E04-0044",
+   "E04-0070",
+   "E04-0121"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q026",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本が「熱・エネルギー面で効いているのは設備の効率より稼働・構成である」とする根拠を二つ挙げ、運転制御の性能の効果がどこに現れると考えられているか、その検証状態とあわせて述べよ。",
+  "textbook_sections": [
+   "6.5",
+   "13.2"
+  ],
+  "unit_ids": [
+   "E04-0075",
+   "E04-0076"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q027",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "7.2節の表をもとに、J-POWER の四つの開示指標（国内 CO2〔Scope1〕、Scope2、Scope3 カテゴリ2、Scope3 カテゴリ11）がそれぞれ何で動くかを答え、全体として何がいえるか述べよ。",
+  "textbook_sections": [
+   "7.2",
+   "5.8"
+  ],
+  "unit_ids": [
+   "E04-0121",
+   "E04-0070",
+   "E04-0044",
+   "E04-0080",
+   "E04-0081"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q028",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "13.4節の式「開示CO2 ≈ e × A ＋ ΔB」を、教材用の仮定値（実データではない）で使う。排出係数 e は2.65 t/t で一定、活動量 A（石炭使用量）がある年に1,300万t、翌年に1,365万t、算定定義の変更 ΔB は両年とも0とする（教材用の仮定値（実データではない））。開示 CO2 の増加率を%で求め、この式から年変化を説明する二つの要因を答えよ。",
+  "textbook_sections": [
+   "13.4",
+   "7.2"
+  ],
+  "unit_ids": [
+   "E04-0165",
+   "E04-0121"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q029",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "13.4節の式「NOx等 ≈ e_x(Φ) × A」を、教材用の仮定値（実データではない）で使う。石炭使用量 A は2年とも1,000万tで変わらず、石炭当たり NOx の係数 e_x が1.50 kg/t から1.10 kg/t へ変わったとする（教材用の仮定値（実データではない））。①NOx 排出量の変化率（%、小数第2位まで）を求めよ。②モデルの上で、この変化はどの変数の変化として表されるか。③この計算結果だけから、変化の原因を構成 Φ の変化と断定できるか、原本の検証状態に即して述べよ。",
+  "textbook_sections": [
+   "13.4",
+   "13.5",
+   "16.2"
+  ],
+  "unit_ids": [
+   "E04-0165",
+   "E04-0169"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q030",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本で使われる「同期」という語の意味を説明し、原本が排出段差と松島停止の関係をこの水準にした経緯を述べよ。",
+  "textbook_sections": [
+   "3.3",
+   "7.1",
+   "16.3"
+  ],
+  "unit_ids": [
+   "E04-0213",
+   "E04-0119"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E04-Q031",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-JPOWER-ER-002 の予測1（FY2025 の改良工事費が65,000〜85,000百万円）は実際の値79,922百万円と一致し、V-VAL-E-013 で「支持」とされた。それでも原本がこれを支持の根拠に数えないのはなぜか。",
+  "textbook_sections": [
+   "10.4",
+   "11.5",
+   "3.3"
+  ],
+  "unit_ids": [
+   "E04-0148"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q032",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "W5 は H-JPOWER-ER-001 と H-JPOWER-ER-002 を作ったが、自らは検証しなかった。その理由と、代わりにそれぞれがどのように検証されたかを述べよ。",
+  "textbook_sections": [
+   "8.3",
+   "10.2",
+   "10.3"
+  ],
+  "unit_ids": [
+   "E04-0148",
+   "E04-0123"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-001",
+   "H-JPOWER-ER-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q033",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "「索引観測」と「通読範囲」の意味をそれぞれ説明せよ。また、原本の「確認できない」という記述をどう読むべきか述べよ。",
+  "textbook_sections": [
+   "3.3",
+   "1.3",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E04-0008",
+   "E04-0208",
+   "E04-0210"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q034",
+  "type": "選択",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "W1 の仮説 H-JPOWER-E-01（環境設備性能の安定・灰需要の上限）の現在の状態として、教材の記述に合うものを一つ選べ。",
+  "choices": [
+   "ア 支持（情報量小）で、現行モデルでも主張がそのまま使われている",
+   "イ registered・未検証で、FY2026 データ公表後に検定される",
+   "ウ 反証（改訂済）の旧版で、後継は H-PWR-E-10（v2）である",
+   "エ 判定不能（inconclusive）のまま、改訂されていない"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.2",
+   "12.2"
+  ],
+  "unit_ids": [
+   "E04-0127",
+   "E04-0128"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-01",
+   "H-PWR-E-10"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q035",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "H-PWR-E-10（v2）の主張、現在の状態、FY2026 についての予測を答えよ。また、なぜ現時点で検定できないのか述べよ。",
+  "textbook_sections": [
+   "9.2",
+   "11.6",
+   "10.4"
+  ],
+  "unit_ids": [
+   "E04-0128",
+   "E04-0145"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-10"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q036",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例 K-PWR-E-008 を受けた再検証 V-JPOWER-ER-001 の結果を、NOx/石炭と灰有効利用率の二点から説明せよ。また、なぜ追加の改訂は行われなかったのか述べよ。",
+  "textbook_sections": [
+   "10.1",
+   "11.1",
+   "12.1"
+  ],
+  "unit_ids": [
+   "E04-0141"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-01",
+   "H-PWR-E-10"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q037",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "反例 K-XE-002 による H-PWR-E-12 の再検証（V-JPOWER-ER-002、mixed）で、何が維持され、何が見えたのか。その結果、知識所在の仮説の「駆動差」はどう書き換えられたか。",
+  "textbook_sections": [
+   "11.2",
+   "12.2",
+   "9.3"
+  ],
+  "unit_ids": [
+   "E04-0142",
+   "E04-0134"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-12",
+   "H-JPOWER-ER-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q038",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "層横断の共通モデル M1（H-XE-01：知識所在は本体の役割で決まる）を電源開発のデータで検証した V-JPOWER-ER-003 の判定は mixed であった。支持された点と支持されない点を述べ、発見元へ返した反例の内容を答えよ。",
+  "textbook_sections": [
+   "11.3",
+   "12.1",
+   "12.2"
+  ],
+  "unit_ids": [
+   "E04-0143",
+   "E04-0180"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q039",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "共通モデル M3（H-XE-03：Scope1+2 変化の会計回路）の検証 V-JPOWER-ER-004 で、整合しない点として挙げられたことを数値を含めて述べよ。また、返された反例 K-JPOWER-ER-002 の内容を答えよ。",
+  "textbook_sections": [
+   "11.4",
+   "12.1",
+   "13.6"
+  ],
+  "unit_ids": [
+   "E04-0144"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q040",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-JPOWER-ER-001 は W6V の外部標本検証（V-VAL-E-012）で mixed と判定された。整合した点と整合しなかった点を述べ、そこから「事前分類」が必要とされた理由を説明せよ。",
+  "textbook_sections": [
+   "7.3",
+   "10.5",
+   "11.5",
+   "15.1"
+  ],
+  "unit_ids": [
+   "E04-0123",
+   "E04-0142"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-001",
+   "H-VAL-E-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q041",
+  "type": "選択",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "H-JPOWER-ER-001（知識所在は需要側領域の技術判断で決まる）の現状として、教材の記述に合うものを一つ選べ。",
+  "choices": [
+   "ア W6V で supports と判定され、法則として確立した",
+   "イ W6V の外部標本検証で mixed と判定され、統合版 H-VAL-E-001 に分岐統合された",
+   "ウ W5 自身が検証して contradicts とし、棄却された",
+   "エ まだどの検証も受けておらず、検証記録がない"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "7.3"
+  ],
+  "unit_ids": [
+   "E04-0135",
+   "E04-0123"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-001",
+   "H-VAL-E-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E04-Q042",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "統合版 H-VAL-E-001 の版・状態・判定期日を答えよ。また、原本は電源開発をこの統合版の中でどのように位置づけているか。",
+  "textbook_sections": [
+   "9.1",
+   "9.3",
+   "7.3"
+  ],
+  "unit_ids": [
+   "E04-0136",
+   "E04-0123"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q043",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-JPOWER-ER-001 に事前登録された予測③と反証条件を述べよ。予測③が成り立つための前提条件は何か。",
+  "textbook_sections": [
+   "9.3",
+   "16.1"
+  ],
+  "unit_ids": [
+   "E04-0142",
+   "E04-0187"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q044",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "改訂版 H-JPOWER-EF-001 の版と状態、主張を答えよ。また、旧版 H-JPOWER-ER-002 からの主な変更点を二つ述べよ。",
+  "textbook_sections": [
+   "9.4",
+   "12.2"
+  ],
+  "unit_ids": [
+   "E04-0140",
+   "E04-0149",
+   "E04-0125"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-EF-001",
+   "H-JPOWER-ER-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q045",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-JPOWER-EF-001 の検定にはどのような制約が課されているか。検定に使ってはならないデータの範囲、検定を行う主体、確認が必要な注記の条件を述べよ。また、原本が挙げる競合仮説を三つ答えよ。",
+  "textbook_sections": [
+   "9.4",
+   "10.6"
+  ],
+  "unit_ids": [
+   "E04-0149",
+   "E04-0054"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-EF-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q046",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "9.1節の表で「支持」とされた W1 の三つの仮説（H-JPOWER-E-02、E-03、E-04）には、それぞれどのような限定が付いているか。",
+  "textbook_sections": [
+   "9.1"
+  ],
+  "unit_ids": [
+   "E04-0129",
+   "E04-0130",
+   "E04-0131"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-02",
+   "H-JPOWER-E-03",
+   "H-JPOWER-E-04"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q047",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "原本本文の執筆後に共通モデル M1・M3 の後継版が出た。後継版との差分の確認は誰がどのように行い、その要約はどうだったか。H-XE-01 の後継版の名称もあわせて答えよ。",
+  "textbook_sections": [
+   "12.3"
+  ],
+  "unit_ids": [
+   "E04-0151",
+   "E04-0152",
+   "E04-0153",
+   "E04-0154"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-ALL-E-01",
+   "H-XE-03",
+   "H-ALL-EF-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q048",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "次の文の正誤を答えよ。「原本は、J-POWER では建物設備の知識が本体から子会社へ移ったと結論している。」",
+  "textbook_sections": [
+   "6.4",
+   "7.3",
+   "17.2"
+  ],
+  "unit_ids": [
+   "E04-0066",
+   "E04-0122"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q049",
+  "type": "選択",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "知見3（建物設備の知識）について、原本の確認の水準を正しく表しているものを一つ選べ。",
+  "choices": [
+   "ア J-POWER には建物設備の技術判断を担う職務が存在しないことが証明された",
+   "イ 建物設備の知識は子会社に移ったことが、子会社名義の研究件数で確認された",
+   "ウ 社内技術資料と部門史を通読した結果、建物設備の職務は全期間を通じて無かった",
+   "エ 建物設備の技術判断を担う部門・職務は、採用ページ・有報の通読範囲で確認できない（不存在の証明ではない）"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "14.1",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E04-0122",
+   "E04-0210",
+   "E04-0035"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q050",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "5.2節の J-STAGE 索引観測から、所属＝電源開発の全文献1,140件に占める空調ヒット15件の割合（%、小数第2位まで）を求めよ。また、ダムのヒット286件は空調の何倍か（小数第2位まで）。最後に、この数値を読むうえでの注意を一つ述べよ。",
+  "textbook_sections": [
+   "5.2",
+   "13.5",
+   "3.3"
+  ],
+  "unit_ids": [
+   "E04-0032",
+   "E04-0174",
+   "E04-0035"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q051",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "4.3節の価値連鎖の表で、次の機能を担う主体を答えよ。①土木・建築・電気・機械設備の施工・保守、②環境対策設備のエンジニアリング・施工・保守、③乾式脱硫・脱硝向けの活性コークス供給、④厚生施設等の運営・ビル管理、⑤発電設備の発注・資金投入・所有。",
+  "textbook_sections": [
+   "4.3"
+  ],
+  "unit_ids": [
+   "E04-0091",
+   "E04-0093",
+   "E04-0095",
+   "E04-0096",
+   "E04-0062"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q052",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は J-POWER の設備関連の技術判断が四つに分散しているとする。その四つを挙げ、本体と子会社の責任の分担を述べよ。また、建築設備（空調・換気）はこの構造の中でどう位置づけられるか。",
+  "textbook_sections": [
+   "6.8",
+   "7.6"
+  ],
+  "unit_ids": [
+   "E04-0114",
+   "E04-0116",
+   "E04-0193"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-04"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q053",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "建築設備職務の可視性について、J-POWER と東京電力・中部電力を比べよ。H-JPOWER-E-04 の東京電力への転用結果から、何を一般化してはいけないといえるか。",
+  "textbook_sections": [
+   "15.1",
+   "15.2",
+   "6.8"
+  ],
+  "unit_ids": [
+   "E04-0117",
+   "E04-0131"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-04"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q054",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "原本は、2004年の子会社集約と2019〜2020年の送変電分離によって何が起きたと考察しているか。また、この考察は「建物設備の機能がグループのどこにも無い」という意味か。",
+  "textbook_sections": [
+   "6.1",
+   "6.7"
+  ],
+  "unit_ids": [
+   "E04-0036",
+   "E04-0107"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q055",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "建築設備工学の「室内清浄度」と、J-POWER で物理的にこれに対応する「排煙処理」を、決まり方と便益の帰属の二点で比べよ。また、両者の空気質とエネルギーのトレードオフを J-POWER について定量化できない理由を述べよ。",
+  "textbook_sections": [
+   "6.4"
+  ],
+  "unit_ids": [
+   "E04-0064",
+   "E04-0065"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q056",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "WLC の算定境界からみた J-POWER の開示の「三つの回路」を述べよ。また、建築物 LCA の機能単位に相当するものと、WLC が成立していないとされる理由を説明せよ。",
+  "textbook_sections": [
+   "6.6",
+   "5.8"
+  ],
+  "unit_ids": [
+   "E04-0086",
+   "E04-0087"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q057",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "改良工事費の増加傾向は、LCC の観点でどのような選択が続いていることを示すと原本は読むか。その選択が炭素の面でもつトレードオフと、その評価の状況を述べよ。",
+  "textbook_sections": [
+   "6.6"
+  ],
+  "unit_ids": [
+   "E04-0088"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q058",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "Scope3 カテゴリ2（資本財）は設備投資額に排出原単位を乗じる金額按分で算定される。教材用の仮定値（実データではない）として、ある年の設備投資額を200,000百万円、原単位を3.3 t-CO2/百万円とする（教材用の仮定値（実データではない））。①資本財排出（t-CO2）を求めよ。②同じ年に低炭素コンクリートを大量に採用したが設備投資額は変わらなかった場合、開示される資本財排出はどうなるか。原本の考察に即して答えよ。",
+  "textbook_sections": [
+   "5.8",
+   "6.6",
+   "13.5"
+  ],
+  "unit_ids": [
+   "E04-0080",
+   "E04-0086",
+   "E04-0171"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q059",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "資本財排出と設備投資の比がほぼ一定（変動係数0.6%）であることは、どの範囲で成り立つ性質か。他業種の例と未確認の点をあわせて述べよ。",
+  "textbook_sections": [
+   "13.5",
+   "15.2",
+   "9.6"
+  ],
+  "unit_ids": [
+   "E04-0089",
+   "E04-0132"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-07"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q060",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本の表4（6.7節）で、J-POWER と都市・施設・資材との接続が「潜在」に区分されているものを一つ選べ。",
+  "choices": [
+   "ア 建設資材（セメント・石こうボード等）",
+   "イ 需要側の建物エネルギー（DR・VPP・オンサイト PPA）",
+   "ウ 地域冷暖房・熱供給・地熱の熱利用",
+   "エ 建物の室内環境（空調・換気性能）"
+  ],
+  "textbook_sections": [
+   "6.7"
+  ],
+  "unit_ids": [
+   "E04-0103",
+   "E04-0106",
+   "E04-0108",
+   "E04-0109"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q061",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "J-POWER の事業価値の源泉を原本は何とするか。また、設備性能の改善は主にどのような形で価値化されるとするか。",
+  "textbook_sections": [
+   "6.7"
+  ],
+  "unit_ids": [
+   "E04-0110"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q062",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "脱硫石こうとフライアッシュはそれぞれどこへ流れるか。また、灰有効利用率（FY2022〜FY2025）の推移を答え、この接続が「直接」に区分される理由を述べよ。",
+  "textbook_sections": [
+   "5.3",
+   "5.6",
+   "5.9",
+   "6.7"
+  ],
+  "unit_ids": [
+   "E04-0099",
+   "E04-0059",
+   "E04-0084",
+   "E04-0103"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q063",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "高効率化・バイオマス混焼などの公式発信と、実際の指標との間に原本はどのような対比を見ているか。磯子火力の説明の扱いと、原本がこの不一致について推定しないことをあわせて述べよ。",
+  "textbook_sections": [
+   "7.5",
+   "5.6"
+  ],
+  "unit_ids": [
+   "E04-0126",
+   "E04-0061"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q064",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "原本の構造モデルの変数 Φ・A・e・B・I_r・I_n の意味を説明し、それぞれについて教材が挙げる成立条件・注意を一つずつ述べよ。",
+  "textbook_sections": [
+   "13.2"
+  ],
+  "unit_ids": [
+   "E04-0156",
+   "E04-0157",
+   "E04-0158",
+   "E04-0159",
+   "E04-0160"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q065",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "13.4節の二つの式の空欄を埋めよ。「開示CO2 ≈ （ ① ）×（ ② ）＋（ ③ ）」「NOx等 ≈ （ ④ ）× A」。また、①〜④が何を表すかを答えよ。",
+  "textbook_sections": [
+   "13.4"
+  ],
+  "unit_ids": [
+   "E04-0165"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q066",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "構造モデルの変数 C_ext と L はそれぞれ何を表し、どのような代理・証拠の制約があるか。",
+  "textbook_sections": [
+   "13.2",
+   "13.3"
+  ],
+  "unit_ids": [
+   "E04-0161",
+   "E04-0162",
+   "E04-0164"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q067",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "13.3節の関係図で、①規制・市場が資本配分に効くまでの遅れ、②資本フローが構成 Φ を変えるときの遅れと設備寿命は、それぞれどう示されているか。",
+  "textbook_sections": [
+   "13.3"
+  ],
+  "unit_ids": [
+   "E04-0164"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q068",
+  "type": "選択",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "13.5節の「パラメータと検証状態」の表で、状態が「支持」（恒等式的・算定慣行を含む）とされていない関係を一つ選べ。",
+  "choices": [
+   "ア CO2 ＝ e × 石炭",
+   "イ ΔScope2 ＝ ΔB",
+   "ウ 資本財 ＝ 3.3 t/百万円 × 設備投資",
+   "エ NOx ＝ e_x(Φ) × 石炭"
+  ],
+  "textbook_sections": [
+   "13.5"
+  ],
+  "unit_ids": [
+   "E04-0168",
+   "E04-0169",
+   "E04-0170",
+   "E04-0171"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-10"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q069",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "13.5節で CO2 ＝ e × 石炭の関係が「支持（恒等式的）」とされていることは、設備について何がわかったという意味か。誤解されやすい点に注意して説明せよ。",
+  "textbook_sections": [
+   "13.5",
+   "6.5"
+  ],
+  "unit_ids": [
+   "E04-0168",
+   "E04-0075"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q070",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は熱回路の類比が破綻する箇所を四つ明示している。それらを挙げよ。",
+  "textbook_sections": [
+   "13.7"
+  ],
+  "unit_ids": [
+   "E04-0175",
+   "E04-0176",
+   "E04-0177",
+   "E04-0178"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q071",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "構造モデルの各部分は反例と改訂を通って今の形になった。①構成 Φ を変数に入れた理由、②活動量 A を主項に置く理由、③I_r の増加を「逓増」ではなく「増加傾向」とする理由を、それぞれの反例・観測に結びつけて述べよ。",
+  "textbook_sections": [
+   "13.6",
+   "12.2"
+  ],
+  "unit_ids": [
+   "E04-0141",
+   "E04-0156",
+   "E04-0144",
+   "E04-0125"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-01",
+   "H-XE-03",
+   "H-JPOWER-ER-002"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q072",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "共通モデル M3（H-XE-03）が想定していた排出の主体と、電源開発の違いを述べよ。共通モデル§4で同じ側に位置づけられる他社はどこか。",
+  "textbook_sections": [
+   "9.5",
+   "12.2",
+   "15.2"
+  ],
+  "unit_ids": [
+   "E04-0181"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q073",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本の結論「建物の空調・換気は J-POWER の事業・部門・研究のいずれでも中心として現れない」は、どの範囲の資料のもとで成り立つか。また、何が未確認として残るか。",
+  "textbook_sections": [
+   "14.2",
+   "7.6"
+  ],
+  "unit_ids": [
+   "E04-0189",
+   "E04-0035"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q074",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "14.1節が挙げる原本の主な限界を、①資料の独立性、②石炭灰量、③J-STAGE 件数、④送変電投資と注記の範囲、⑤不在の記述、⑥排出段差の原因、の六点について簡潔に述べよ。",
+  "textbook_sections": [
+   "14.1"
+  ],
+  "unit_ids": [
+   "E04-0206",
+   "E04-0207",
+   "E04-0208",
+   "E04-0209",
+   "E04-0210",
+   "E04-0211"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q075",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "7.6節の「仮説の状態」で、未検証とされている仮説を挙げよ。また、H-JPOWER-ER-002 の状態と、その改訂版を検定する時期を答えよ。",
+  "textbook_sections": [
+   "7.6",
+   "11.6"
+  ],
+  "unit_ids": [
+   "E04-0196"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-10",
+   "H-PWR-E-09",
+   "H-PWR-E-07",
+   "H-JPOWER-ER-002",
+   "H-JPOWER-EF-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q076",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本の結論のうち、知見4（資本配分の二層）について、観測事実に基づく部分と、仮説の状態の部分を分けて述べよ。",
+  "textbook_sections": [
+   "7.4",
+   "7.6"
+  ],
+  "unit_ids": [
+   "E04-0124",
+   "E04-0192",
+   "E04-0125"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-002",
+   "H-JPOWER-EF-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q077",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "H-PWR-E-09（送配電比率は JERA 移管の有無で決まる）について、電源開発部分の予測、FY2025 の電源開発の送変電比率、そして時系列での検定ができない理由を答えよ。",
+  "textbook_sections": [
+   "9.6",
+   "11.6",
+   "15.1"
+  ],
+  "unit_ids": [
+   "E04-0146",
+   "E04-0182",
+   "E04-0045"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-09"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q078",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "教材用の仮定値（実データではない）による状況を考える。FY2026 に高経年機の停止がなく、炭種拡大が進み、石炭当たり NOx が1.45 kg/t になったとする（教材用の仮定値（実データではない））。16.1節の条件付き将来像と H-PWR-E-10 の予測に照らすと、この観測はどう読めるか。判定を下すうえでの注意も述べよ。",
+  "textbook_sections": [
+   "16.1",
+   "9.2",
+   "16.2"
+  ],
+  "unit_ids": [
+   "E04-0184",
+   "E04-0145",
+   "E04-0169"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-10"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q079",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "将来のある年度に、設備投資総額が大きく増えたという開示が出たとする。原本のモデルと16.2節の読み方に従うと、これを「移行投資の顕在化」の観測とみなすには何を確かめる必要があるか。また、改良工事費はどの仮説に照らしてどう見るべきか。",
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "5.5"
+  ],
+  "unit_ids": [
+   "E04-0185",
+   "E04-0149"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-EF-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q080",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "将来、J-POWER 本体所属の空調・需要側エネルギー管理の発表が増えたとする。これを H-JPOWER-ER-001 の予測③や統合版 H-VAL-E-001 の検証に使うには、どのような手順が必要か。手順を守らない場合に生じる問題も述べよ。",
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "10.5"
+  ],
+  "unit_ids": [
+   "E04-0187",
+   "E04-0123"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-ER-001",
+   "H-VAL-E-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q081",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "将来、算定規則が改定され、資本財の排出が資材別・LCA ベースの算定に移ったとする。原本の条件付き将来像に従うと、開示と仮説にどのような変化が起きるか。",
+  "textbook_sections": [
+   "16.1",
+   "6.6"
+  ],
+  "unit_ids": [
+   "E04-0186",
+   "E04-0086"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-07"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q082",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "16.1節のシナリオ5（灰需要の制約）の引き金・筋書きを述べよ。また、この筋書きを現時点で使うときの留意点は何か。",
+  "textbook_sections": [
+   "16.1",
+   "14.3"
+  ],
+  "unit_ids": [
+   "E04-0188",
+   "E04-0172"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q083",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "電源開発株式会社の設立の年月と根拠法、民営化と上場の経緯を答えよ。また、FY2024末の本体（提出会社）の発電事業と海外事業の人員、本体の平均年齢・平均勤続を答えよ。",
+  "textbook_sections": [
+   "4.1"
+  ],
+  "unit_ids": [
+   "E04-0002",
+   "E04-0111"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q084",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "5.1節の表から、設備投資総額が FY2018〜FY2025 で最も小さい年度と最も大きい年度を答えよ。また、W7 修正で原本に補われた改良工事費の年度と、その補い方を述べよ。",
+  "textbook_sections": [
+   "5.1",
+   "2.3"
+  ],
+  "unit_ids": [
+   "E04-0017",
+   "E04-0018",
+   "E04-0021",
+   "E04-0025",
+   "E04-0009",
+   "E04-0209"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q085",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "建物の空調・換気について、原本が通読範囲で観察したことを、①事業メニュー、②採用ページの部門・職務、③室内環境の性能値、④研究（索引）の四点からまとめよ。",
+  "textbook_sections": [
+   "4.4",
+   "5.6",
+   "5.2"
+  ],
+  "unit_ids": [
+   "E04-0055",
+   "E04-0056",
+   "E04-0057",
+   "E04-0058"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q086",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "J-POWER の熱効率に関する公式説明として、竹原新1号機と大崎クールジェンの数値を答えよ。また、高効率機導入の効果を稼働構成から分離できない理由を述べよ。",
+  "textbook_sections": [
+   "5.7",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E04-0069",
+   "E04-0078"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q087",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "建築設備の「熱源・搬送・制御」の等価回路と対比したとき、J-POWER では「熱源」「負荷」はそれぞれ何にあたり、熱はどこへ出るか。また、13.4節の熱回路の類比で「抵抗」「容量」に対応づけられているものを答えよ。",
+  "textbook_sections": [
+   "6.5",
+   "13.4"
+  ],
+  "unit_ids": [
+   "E04-0077",
+   "E04-0166"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q088",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "4.3節の価値連鎖の表で、次の機能を担う主体を答えよ。①運転・監視、②電力施設・一般建築施設の設計・監理・調査、③フライアッシュ販売・石炭輸送、④石炭灰肥料。また、6.7節の接続の区分で、地域環境（大気・海域・騒音）と低炭素建設材料・ブルーカーボンはそれぞれどの区分か。",
+  "textbook_sections": [
+   "4.3",
+   "6.7"
+  ],
+  "unit_ids": [
+   "E04-0092",
+   "E04-0094",
+   "E04-0097",
+   "E04-0104",
+   "E04-0105"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q089",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "FY2025 の大気排出の kWh 当たり原単位（NOx・SOx・ばいじん）と FY2024 の NOx・SOx の値を答えよ。また、FY2025 時点で事業等のリスクとして挙げられている脱炭素関連の制度・方針を三つ答えよ。",
+  "textbook_sections": [
+   "5.3",
+   "5.9",
+   "5.5"
+  ],
+  "unit_ids": [
+   "E04-0042",
+   "E04-0102",
+   "E04-0048"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q090",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "層横断の共通モデル M1（H-XE-01）と M3（H-XE-03）について、電源開発への適用の判定、その結果として7.6節がまとめる対応、それぞれの後継版の名称と状態を答えよ。",
+  "textbook_sections": [
+   "9.1",
+   "9.5",
+   "7.6"
+  ],
+  "unit_ids": [
+   "E04-0137",
+   "E04-0138",
+   "E04-0195",
+   "E04-0152",
+   "E04-0153"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-03",
+   "H-ALL-E-01",
+   "H-ALL-E-03",
+   "H-ALL-EF-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q091",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "電力クラスタの三層回路（研究・実装・施工）は、どの会社に当てはまると原本は読むか。電源開発は「層が欠ける」のではなくどう読めるとされるか。その読みの証拠の水準も述べよ。",
+  "textbook_sections": [
+   "12.2",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E04-0179",
+   "E04-0134"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-E-12",
+   "H-VAL-E-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q092",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "7.6節の観測事実に基づく結論のうち、結論2（空気清浄度）と結論3（排出・WLC の開示値）の内容を述べよ。また、7.6節の仮説の状態のうち、知識所在の仮説がどう扱われたかを述べよ。",
+  "textbook_sections": [
+   "7.6"
+  ],
+  "unit_ids": [
+   "E04-0190",
+   "E04-0191",
+   "E04-0194"
+  ],
+  "hypothesis_ids": [
+   "H-JPOWER-E-01",
+   "H-JPOWER-ER-001",
+   "H-VAL-E-001"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q093",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "次の文の正誤を答えよ。「原本の16.1節の将来像は、引き金と観測指標を伴う条件付きの筋書きであり、予測や株価見通しではない。」",
+  "textbook_sections": [
+   "16.1"
+  ],
+  "unit_ids": [
+   "E04-0183"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E04-Q094",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "WLC・LCA・LCC について、原本が通読範囲で確認できなかったことは何か。また、14.1節の「全体」の行で未取得とされているデータを挙げよ。",
+  "textbook_sections": [
+   "5.8",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E04-0085",
+   "E04-0197"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ }
+]

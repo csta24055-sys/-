@@ -1,0 +1,1395 @@
+[
+ {
+  "id": "E22-Q001",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "三機工業の現法人は、いつ、どのような経緯で設立された法人か。また、「1925年創立・三井物産機械部が母体」という説明の根拠には、どのような限定が付いているか。",
+  "textbook_sections": [
+   "4.1"
+  ],
+  "unit_ids": [
+   "E22-0002",
+   "E22-0030"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E22-Q002",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "三機工業と三井グループとの関係について、教材4.3の記述に合うものを一つ選べ。",
+  "choices": [
+   "ア 2026年3月末の大株主上位10位に、三井系の事業会社が入っている。",
+   "イ 2013年3月末の筆頭株主は三井生命だったが、原本は「資本支配ではない」という判断を維持している。",
+   "ウ 三機と三井不動産は互いに相手の株式を保有する持ち合いの関係にある。",
+   "エ 三機は三井物産を親会社とする連結子会社である。"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "9.5"
+  ],
+  "unit_ids": [
+   "E22-0004",
+   "E22-0125",
+   "E22-0096",
+   "E22-0140"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-04"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E22-Q003",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "三機工業の四つの事業区分を挙げよ。また、FY2025に連結売上の何%を建築設備事業が占めたか。",
+  "textbook_sections": [
+   "4.2",
+   "3.1"
+  ],
+  "unit_ids": [
+   "E22-0003",
+   "E22-0005"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q004",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "次の文の正誤を答え、理由を述べよ。「FY2025の単体の完成工事総利益率は22.0%、2026年度中間期の売上総利益率は23.3%なので、三機の採算は半年で1.3pt改善したと計算できる。」",
+  "textbook_sections": [
+   "2.2",
+   "5.2",
+   "5.3"
+  ],
+  "unit_ids": [
+   "E22-0006",
+   "E22-0032",
+   "E22-0035"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E22-Q005",
+  "type": "穴埋め",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "空欄を埋めよ。三機の単体の完成工事総利益率は、11.1%（FY2011）→（①）（FY2014）→14.7%（FY2023）→（②）（FY2025）と推移した。繰越高/完成工事高（滞留時間）は（③）年（FY2015）から（④）年（FY2025）に上がった。同じ期間、単体の従業員数は1,918人（FY2012）から2,128人（FY2025）と（⑤）だった。",
+  "textbook_sections": [
+   "5.1",
+   "6.1"
+  ],
+  "unit_ids": [
+   "E22-0018",
+   "E22-0019",
+   "E22-0020"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E22-Q006",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "教材5.1の値を使い、単体の完成工事総利益率の FY2014→FY2025 の変化を計算せよ。答えはどの単位で書くべきかも述べよ。",
+  "textbook_sections": [
+   "5.1",
+   "2.1"
+  ],
+  "unit_ids": [
+   "E22-0018"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q007",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "繰越高/完成工事高（B/Q）は FY2015 の0.60年から FY2025 の1.04年に上がった。B/Q は何倍になったか（小数第2位まで）。また、この値が上がったことは受注→繰越→完成工事の流れのうえで何を意味するか、一文で述べよ。",
+  "textbook_sections": [
+   "5.1",
+   "6.1",
+   "13.2"
+  ],
+  "unit_ids": [
+   "E22-0019",
+   "E22-0175"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q008",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "FY2016→FY2018 に、単体の従業員は+1.8%、完成工事高は+27.6%だった。完成工事高の伸び率は従業員の伸び率の何倍か（小数第1位まで）。また、この観測が「人的容量が収益機会の上限」という仮説（H-SANKI-E-01）に対して何を意味するかを説明せよ。",
+  "textbook_sections": [
+   "12.1",
+   "13.2",
+   "6.1"
+  ],
+  "unit_ids": [
+   "E22-0177",
+   "E22-0150",
+   "E22-0133",
+   "E22-0118"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q009",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-SANKI-E-01（人的容量が収益機会の上限）について、FY2025 は従業員+1.2%で売上が受注に遅れ、仮説の予測どおりの年だった。それでも原本が「強い形は棄却相当」とするのはなぜか。2026年度中間期の観察にも触れて説明せよ。",
+  "textbook_sections": [
+   "12.1",
+   "7.2"
+  ],
+  "unit_ids": [
+   "E22-0133",
+   "E22-0150",
+   "E22-0127"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q010",
+  "type": "選択",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "容量逼迫モデル H-HVC-E-01 が H-SANKI-ER-01 へ改訂された理由として、教材12.2の記述に合うものを一つ選べ。",
+  "choices": [
+   "ア 関電工の反例を受けた三機の再検証で、粗利率の変化と1期前の Δ繰越比の相関が−0.14 となり、FY2024 に三機とダイダンで反証条件が成立したため。",
+   "イ 三機で、受注伸び(t−1)と粗利率の変化に統計的に有意な正の相関（0.38）が確認されたため。",
+   "ウ H-HVC-E-01 の検証 V-XE-007 が反証と判定したため。",
+   "エ 三機で、要員数の増減と粗利率の変化が強く連動していたため。"
+  ],
+  "textbook_sections": [
+   "12.2",
+   "11.1",
+   "10.3"
+  ],
+  "unit_ids": [
+   "E22-0153",
+   "E22-0134",
+   "E22-0124"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-01",
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q011",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "現行の採算候補 H-SANKI-ER-01 について、①版、②台帳の状態、③W6V の独立検証の ID と判定、④予測1が判定される資料と時期を答えよ。",
+  "textbook_sections": [
+   "9.1",
+   "9.2",
+   "3.3"
+  ],
+  "unit_ids": [
+   "E22-0135",
+   "E22-0157"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E22-Q012",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "次の(a)〜(d)について、教材の記述に照らして正しければ○、誤りなら×を付けよ。\n(a) 原本の検証により、三機の採算は受注時の価格再設定で決まることが確かめられた。\n(b) 三機では、受注伸び(t−1)と繰越比水準(t−1)の相関（0.38と0.34）がほぼ同じで、両者は互いに相関しているため、ほとんど識別できない。\n(c) 受注時の価格は観測されておらず、原本は受注伸びをその代理として使っている。\n(d) 粗利率の変化と Δ繰越比(t−1) の相関は、三機で0.4以上の正の値だった。",
+  "textbook_sections": [
+   "7.1",
+   "10.2",
+   "17.2"
+  ],
+  "unit_ids": [
+   "E22-0126",
+   "E22-0176",
+   "E22-0198",
+   "E22-0159",
+   "E22-0160"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q013",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-SANKI-ER-01 と同じ観測（受注が減っても利益率が上がる、受注伸び(t−1)との相関0.38など）と両立する代替説明を、原本は三つ挙げている。三つを挙げ、それぞれ「採算が決まる時点（または遅れが生じる仕組み）」が H-SANKI-ER-01 とどう違うかを説明せよ。また、現在のデータでどれかに絞れない理由を述べよ。",
+  "textbook_sections": [
+   "7.1",
+   "13.4",
+   "6.1"
+  ],
+  "unit_ids": [
+   "E22-0126",
+   "E22-0184",
+   "E22-0040"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01",
+   "H-VAL-E-007"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q014",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本の結論「2015年以降の採算の上昇は、要員の上限・逼迫の増分・産業空調の構成のどれでも説明されなかった」は、どのようなデータと条件のもとで成り立つか。また「説明されなかった」はどういう強さの言明として読むべきか。",
+  "textbook_sections": [
+   "14.3",
+   "10.2",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E22-0198",
+   "E22-0161",
+   "E22-0159",
+   "E22-0160",
+   "E22-0162",
+   "E22-0213"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q015",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "高砂の仮説 H-TAKASAGO-E-01（利益水準は産業設備比率の上昇が牽引）を三機に転用した検定は、どのような観測で反証されたか。また、本タスクでこの仮説を改訂しなかった理由と、後継版との照合の結果を述べよ。",
+  "textbook_sections": [
+   "12.3",
+   "11.1",
+   "11.3"
+  ],
+  "unit_ids": [
+   "E22-0141",
+   "E22-0152",
+   "E22-0166"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-E-01",
+   "H-HVC-E-02",
+   "H-TAKASAGO-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q016",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は「産業空調（空気清浄度の技術）は採算の源泉ではなく、需要循環への露出として事業に現れる」と考察する。この考察を支える三つの観測事実を挙げ、そこから考察がどう導かれるかを説明せよ。",
+  "textbook_sections": [
+   "6.2",
+   "7.3",
+   "5.5"
+  ],
+  "unit_ids": [
+   "E22-0048",
+   "E22-0152",
+   "E22-0051",
+   "E22-0128"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-02",
+   "H-TAKASAGO-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q017",
+  "type": "選択",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "教材5.5の部門別受注についての記述として正しいものを一つ選べ。",
+  "choices": [
+   "ア 2023年度の単体の部門別受注は、ビル空調衛生が産業空調より大きかった。",
+   "イ 産業受注比率は FY2023 から FY2025 にかけて上昇し、一方向に産業側へ移った。",
+   "ウ 産業空調の受注は非産業の受注より1.86倍大きく変動し、高砂熱学の産業受注と相関0.69で同期した。",
+   "エ データセンタ向けの受注額は開示されており、産業空調受注の主要部分を占める。"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "unit_ids": [
+   "E22-0047",
+   "E22-0048",
+   "E22-0065"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E22-Q018",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "空調分野で、顧客の設備が生む運用段階の便益（省エネなど）が三機に戻りにくいのはなぜか。教材の「誰が何を担うか」の整理と熱回路の類比を使って説明し、三機に戻る経路を挙げよ。",
+  "textbook_sections": [
+   "4.4",
+   "6.3",
+   "7.5"
+  ],
+  "unit_ids": [
+   "E22-0093",
+   "E22-0068",
+   "E22-0067",
+   "E22-0102",
+   "E22-0200",
+   "E22-0103"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q019",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "空調の請負施工と森ヶ崎事業（DBO）を、①事業の内容、②設備の所有、③三機が負う責任の期間、④運用便益の帰属、の4点で比較せよ。また、森ヶ崎事業を「空調でも運用責任を負う型が広がる証拠」と読めない理由を述べよ。",
+  "textbook_sections": [
+   "4.4",
+   "5.7",
+   "13.5",
+   "14.2"
+  ],
+  "unit_ids": [
+   "E22-0093",
+   "E22-0095",
+   "E22-0062",
+   "E22-0130",
+   "E22-0186",
+   "E22-0190",
+   "E22-0104"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q020",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "森ヶ崎水再生センター消化ガス発電事業について、①方式、②局への供給内容、③審査で配点の中心となった2項目とその要件、を答えよ。また、「年間約3,200万kWh・約1万t-CO2削減」という数値は原本でどう扱われているか。",
+  "textbook_sections": [
+   "5.7",
+   "2.3",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E22-0061",
+   "E22-0062",
+   "E22-0063",
+   "E22-0064",
+   "E22-0070"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q021",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "（新しい条件の想定）三機が新たに大型の PPP 事業を受注し、①20年間、発注者から運転・保全の対価を長期定額で受け取る場合と、②省エネ成果に連動する収益が料金の主要な要素になる場合を考える。H-XE-05 の後継版 H-ALL-EF-05 の3類型に照らすと、それぞれ三機の構造の「例外経路」にあたるか。理由とともに答えよ。",
+  "textbook_sections": [
+   "12.6",
+   "16.2",
+   "13.5"
+  ],
+  "unit_ids": [
+   "E22-0171",
+   "E22-0196",
+   "E22-0149"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-EF-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q022",
+  "type": "数理モデル計算",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "カテゴリ11は2020年度の6,027,209 t から2025年度の1,911,064 t に減った。減少率（%）を小数第1位まで計算せよ。",
+  "textbook_sections": [
+   "5.8"
+  ],
+  "unit_ids": [
+   "E22-0072"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q023",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "2023年度のカテゴリ11は、絶対量の前年比が−1.0%、売上（連結売上高）の前年比が+16.3%だった。原単位（排出量÷売上高）の前年比を、(1−0.010)÷(1+0.163)−1 として%で計算し（小数第1位まで）、教材の値と比べよ。そのうえで、この年の原単位低下が何によるものか、また「原単位は滑らかに減っている」という言い方がどこまで許されるかを説明せよ。",
+  "textbook_sections": [
+   "7.4",
+   "5.8",
+   "12.7"
+  ],
+  "unit_ids": [
+   "E22-0088",
+   "E22-0074"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q024",
+  "type": "資料・グラフ読み取り",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "教材5.8の「原単位の前年比」と「絶対量の前年比」の表を読み、①原単位の低下が最も大きかった年度とその値、②原単位と絶対量の前年比の差が最も大きかった年度、を答えよ。また、W5 草稿と台帳が原単位の前年比として記した「−19〜−28%（2023年度のみ−1%）」は、実際には何の値だったか。",
+  "textbook_sections": [
+   "5.8",
+   "10.4",
+   "12.7"
+  ],
+  "unit_ids": [
+   "E22-0074",
+   "E22-0214",
+   "E22-0154"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q025",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "カテゴリ11の大幅減（2020→2025年度で絶対量−68%、原単位−76%）について、原本が挙げる三つの可能な原因を挙げ、それらを識別できない理由を説明せよ。",
+  "textbook_sections": [
+   "7.4",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E22-0129",
+   "E22-0088",
+   "E22-0089",
+   "E22-0076",
+   "E22-0091",
+   "E22-0201"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-02",
+   "H-HVC-E-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q026",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "新しい反例 K-SANKI-ER-001 は、H-HVC-E-05（Cat11 は構成支配・非単調）に対してどのような反例か。W7 の訂正（原単位の前年比を絶対量の前年比と取り違えていた件）のあとで、①反例として変わらない部分と、②根拠として使わなくなった部分を述べよ。",
+  "textbook_sections": [
+   "12.4",
+   "12.7",
+   "9.3"
+  ],
+  "unit_ids": [
+   "E22-0154",
+   "E22-0138",
+   "E22-0214"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-05"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q027",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "カテゴリ11をめぐる二つの仮説 H-HVC-E-05 と H-SANKI-ER-02 を、主張・対象・三機での検証の状態の3点で比較し、両者がまだ決着していない理由を述べよ。",
+  "textbook_sections": [
+   "9.3",
+   "13.4",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E22-0138",
+   "E22-0139",
+   "E22-0163",
+   "E22-0185"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-05",
+   "H-SANKI-ER-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q028",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "次の文の正誤を答え、理由を述べよ。「H-SANKI-ER-02 の命題にある『年−15%以上の滑らかな減少』は、2021〜2025年度の原単位前年比のすべてで満たされている。」",
+  "textbook_sections": [
+   "9.3",
+   "5.8"
+  ],
+  "unit_ids": [
+   "E22-0139",
+   "E22-0074"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q029",
+  "type": "反例解釈",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-HVC-E-03（空調設備工事3社は建物LCA の算定結果を2028年度前に開示しない）は反証済とされる。三機自身はまだ建物単位の LCA を公表していないのに、なぜ仮説全体が反証済になるのか。反証した観測を示して説明せよ。",
+  "textbook_sections": [
+   "12.5",
+   "9.4"
+  ],
+  "unit_ids": [
+   "E22-0143",
+   "E22-0155",
+   "E22-0090"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q030",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "H-HVC-E-03 の改訂版 H-SHINRYO-ER-02 は何を予測する仮説か。三機に対する中間判定 V-SANKI-EF-001 の判定と、この改訂版を2026-12以降の新しいデータで判定する理由を答えよ。",
+  "textbook_sections": [
+   "9.4",
+   "12.5"
+  ],
+  "unit_ids": [
+   "E22-0144",
+   "E22-0156"
+  ],
+  "hypothesis_ids": [
+   "H-SHINRYO-ER-02",
+   "H-HVC-E-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q031",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "Scope3（Scope1,2 を含まない値）は2020年度の6,395,143 t から2025年度の2,398,895 t に減った。減少率（%）を小数第1位まで計算せよ。そのうえで、2030年の Scope3 目標（25%削減）と並べたとき、原本が「公式発信と実際の行動の不一致・未確認の点」として何を指摘しているかを述べよ。",
+  "textbook_sections": [
+   "5.8",
+   "6.5"
+  ],
+  "unit_ids": [
+   "E22-0071",
+   "E22-0077",
+   "E22-0132",
+   "E22-0076",
+   "E22-0131"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q032",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "2025年度のカテゴリ11（1,911,064 t）が Scope3（2,398,895 t）に占める比率を%で計算せよ（小数第1位まで）。この結果は、新菱の仮説 H-SHINRYO-E-03（Cat11比率9割超が恒常）を三機に転用した検定にとって何を意味するか。",
+  "textbook_sections": [
+   "5.8",
+   "12.4",
+   "15.2"
+  ],
+  "unit_ids": [
+   "E22-0073",
+   "E22-0142",
+   "E22-0167"
+  ],
+  "hypothesis_ids": [
+   "H-SHINRYO-E-03",
+   "H-HVC-E-06",
+   "H-SHINRYO-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q033",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "三機グループの Scope1,2（マーケットベース）は9,382 t（2020年度）から4,400 t（2025年度）に減った。原本はこの減り方を何によるものと考察したか。年5%を超えた変化の年と会社が開示した要因を使って説明せよ。また、エネルギー使用量の年1割前後の変動についての本文の読みは、後継版 H-ALL-EF-03 との照合でどう修正されたか。",
+  "textbook_sections": [
+   "5.6",
+   "6.4",
+   "12.6"
+  ],
+  "unit_ids": [
+   "E22-0057",
+   "E22-0058",
+   "E22-0059",
+   "E22-0060",
+   "E22-0066",
+   "E22-0170",
+   "E22-0148"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03",
+   "H-ALL-EF-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q034",
+  "type": "選択",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "本文が引用した旧版仮説と後継版の照合（6件）のうち、「限定（読み替え）」と判定された組み合わせとして正しいものを一つ選べ。",
+  "choices": [
+   "ア H-XE-01、H-XE-02、H-XE-03",
+   "イ H-HVC-E-02、H-SHINRYO-E-03、H-XE-01",
+   "ウ H-SHINRYO-E-03、H-XE-03、H-XE-05",
+   "エ H-XE-02、H-XE-03、H-XE-05"
+  ],
+  "textbook_sections": [
+   "11.3"
+  ],
+  "unit_ids": [
+   "E22-0172",
+   "E22-0166",
+   "E22-0167",
+   "E22-0168",
+   "E22-0169",
+   "E22-0170",
+   "E22-0171"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-02",
+   "H-XE-03",
+   "H-XE-05",
+   "H-HVC-E-02",
+   "H-SHINRYO-E-03"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q035",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "H-XE-02（採算の分担）の後継版 H-ALL-E-02 との照合で、本文の「1期遅れは整合」と「FY2015 に採算改善が逼迫に先行」という二つの観察の位置づけはどう変わったか。理由とともに説明し、H-SANKI-ER-01 と H-VAL-E-007 がどういう関係で読まれるかも述べよ。",
+  "textbook_sections": [
+   "12.6",
+   "11.2"
+  ],
+  "unit_ids": [
+   "E22-0169",
+   "E22-0147",
+   "E22-0158"
+  ],
+  "hypothesis_ids": [
+   "H-XE-02",
+   "H-ALL-E-02",
+   "H-SANKI-ER-01",
+   "H-VAL-E-007"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q036",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "「カテゴリ11（Cat11）」と「売上原単位」を、三機のような設備工事会社の場合に即して説明せよ。",
+  "textbook_sections": [
+   "3.2",
+   "6.4"
+  ],
+  "unit_ids": [
+   "E22-0072",
+   "E22-0087",
+   "E22-0073"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E22-Q037",
+  "type": "用語説明",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "「繰越高/完成工事高（滞留時間 B/Q）」と「Δ繰越比」の違いを説明せよ。原本の採算の相関分析では、それぞれ何を表す変数として使われているか。",
+  "textbook_sections": [
+   "3.1",
+   "10.2"
+  ],
+  "unit_ids": [
+   "E22-0019",
+   "E22-0175",
+   "E22-0040",
+   "E22-0176"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q038",
+  "type": "記述",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本の等価構造モデルの「採算の経路」D → O(t) → B → Q(t) → m(t+1〜2) を、各記号の意味を示しながら説明せよ。このうち観測されていない変数はどれで、どのように扱われているか。また、この経路から FY2025 と2026年度中間期の観察について、どのような見通しが導かれるか。",
+  "textbook_sections": [
+   "13.2",
+   "13.3"
+  ],
+  "unit_ids": [
+   "E22-0173",
+   "E22-0174",
+   "E22-0199",
+   "E22-0183"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q039",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本の構造モデルが使う熱回路の類比について、原本が明記する「類比が成り立たない点」を四つ挙げよ。",
+  "textbook_sections": [
+   "14.2",
+   "13.3"
+  ],
+  "unit_ids": [
+   "E22-0187",
+   "E22-0188",
+   "E22-0189",
+   "E22-0190",
+   "E22-0173"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q040",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "（教材用の仮定値（実データではない））ある期の前期の受注伸びが−3%（負）だったとする。その翌期に、三機の単体粗利率が19.0%から21.4%に、高砂の粗利率が20.0%から22.1%に上がったと仮定する。①三機の粗利率の変化（pt）を計算せよ。②高砂の変化も求め、H-SANKI-ER-01 の事前登録された反証条件が成立するかを判定せよ。③高砂の粗利率が20.0%から21.0%への上昇にとどまった場合はどうか。",
+  "textbook_sections": [
+   "9.2",
+   "10.3",
+   "16.3"
+  ],
+  "unit_ids": [
+   "E22-0153"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q041",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "（教材用の仮定値（実データではない））FY2026 の単体完成工事総利益率が20.5%だったと仮定する。FY2025 の22.0%からの変化（pt）を計算し、H-SANKI-ER-01 の予測（FY2026 の単体粗利率は22.0%から2pt以上は低下しない）と照らして判定せよ。また、この結果で H-SANKI-ER-01 が「支持された」と言えるかを述べよ。",
+  "textbook_sections": [
+   "9.2",
+   "16.3",
+   "16.2"
+  ],
+  "unit_ids": [
+   "E22-0153",
+   "E22-0192",
+   "E22-0184"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01",
+   "H-VAL-E-007"
+  ],
+  "uses_assumed_values": true,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q042",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "原本の条件付き将来像は予測ではない、とされる。将来像1「受注残の消化が続く場合」について、①トリガー、②H-SANKI-ER-01 に従った場合に予想される変化、③反証となる兆候として原本が挙げる観測と、そうならなかった場合に検討すべきこと、④判定時期を答えよ。",
+  "textbook_sections": [
+   "16.1",
+   "16.2"
+  ],
+  "unit_ids": [
+   "E22-0191",
+   "E22-0192"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01",
+   "H-VAL-E-007"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q043",
+  "type": "新条件への応用",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "（新しい条件の想定）2027年に、三機が統合報告書に顧客の施工物件の段階別 WLC（A1〜C4）の表を載せたとする。この観測は、H-HVC-E-03 と改訂版 H-SHINRYO-ER-02 のそれぞれにとって何を意味するか。また、同じ時期に三機がカテゴリ11の算定注記を公表した場合、何に決着がつきうるか。",
+  "textbook_sections": [
+   "16.2",
+   "9.4",
+   "9.3",
+   "14.3"
+  ],
+  "unit_ids": [
+   "E22-0194",
+   "E22-0143",
+   "E22-0144"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-03",
+   "H-SHINRYO-ER-02",
+   "H-HVC-E-05",
+   "H-SANKI-ER-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q044",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "原本は、技術知識の所在と施工の人的容量の所在を分けて考える。それぞれどこにあると考察されているか、根拠とともに説明せよ。また、「技術の需要」と「社員が担当できるか」を区別する必要があるのはなぜか。",
+  "textbook_sections": [
+   "6.6",
+   "5.12",
+   "4.4"
+  ],
+  "unit_ids": [
+   "E22-0118",
+   "E22-0146",
+   "E22-0023",
+   "E22-0024",
+   "E22-0094",
+   "E22-0119",
+   "E22-0120",
+   "E22-0108",
+   "E22-0197"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q045",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "2026年度中間期（連結・非監査）の売上総利益率は23.3%、前年同期は19.2%だった。変化を pt で計算せよ。同じ期間に連結受注高は前年同期比−1.5%だった。この組み合わせについて、会社自身の説明と原本の考察を述べよ。",
+  "textbook_sections": [
+   "5.3",
+   "6.1",
+   "7.7"
+  ],
+  "unit_ids": [
+   "E22-0035",
+   "E22-0036",
+   "E22-0039",
+   "E22-0199",
+   "E22-0041"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q046",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "次の文の正誤を答え、理由を述べよ。「温度成層型空調 BroDOUP によって、エネルギー使用量が40%程度削減されることが第三者の検証で確かめられている。」",
+  "textbook_sections": [
+   "5.4",
+   "14.1"
+  ],
+  "unit_ids": [
+   "E22-0042",
+   "E22-0212",
+   "E22-0053"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": true
+ },
+ {
+  "id": "E22-Q047",
+  "type": "比較",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "FY2022→FY2025 の粗利率の動きについて、空調設備3社とダイダン、関電工の観察を比べよ。この比較から言えることと、言えないことをそれぞれ述べよ。",
+  "textbook_sections": [
+   "7.6",
+   "15.1",
+   "15.3"
+  ],
+  "unit_ids": [
+   "E22-0123",
+   "E22-0124"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q048",
+  "type": "数理モデル計算",
+  "category": "構造理解",
+  "level": "初級",
+  "prompt": "FY2025 のファシリティシステム部門の売上12,655百万円が、単体の完成工事高220,235百万円に占める比率を%で計算せよ（小数第1位まで）。この比率は、構造モデルではどの経路の何を表すパラメータとして使われているか。",
+  "textbook_sections": [
+   "5.1",
+   "13.2",
+   "6.3"
+  ],
+  "unit_ids": [
+   "E22-0022",
+   "E22-0017",
+   "E22-0180",
+   "E22-0093"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q049",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "原本の W5 が行った三つの作業を挙げよ。また、他者が作成した登録仮説を「作成者が使っていないデータ」で検定する理由を、教材の説明に沿って述べよ。",
+  "textbook_sections": [
+   "2.3",
+   "10.1"
+  ],
+  "unit_ids": [
+   "E22-0007",
+   "E22-0008"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q050",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本の仮説一覧（教材9.1）で、検証の判定が supports（支持）となっている仮説と検証の組を二つ挙げよ。また、中心の採算仮説 H-SANKI-ER-01 の判定は何か。",
+  "textbook_sections": [
+   "9.1",
+   "9.5"
+  ],
+  "unit_ids": [
+   "E22-0140",
+   "E22-0146",
+   "E22-0135"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-04",
+   "H-XE-01",
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q051",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "H-SANKI-E-02（産業空調投資が受注変動の感応度を高める）と H-SANKI-E-03（Scope3 削減の算定前提依存）について、それぞれの版・状態と判定の要旨を答えよ。",
+  "textbook_sections": [
+   "9.1",
+   "9.5",
+   "12.4"
+  ],
+  "unit_ids": [
+   "E22-0136",
+   "E22-0164",
+   "E22-0137",
+   "E22-0151"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-02",
+   "H-SANKI-E-03",
+   "H-SANKI-ER-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q052",
+  "type": "因果",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "成層空調（BroDOUP）と極低湿度（−80℃露点クラス）について、原本の「物理と事業の接続」の考察を説明せよ。それぞれ物理的にどう効くか、またその効き方を事業上の効き方と同じものと見てはいけないのはなぜか。",
+  "textbook_sections": [
+   "6.2",
+   "5.4"
+  ],
+  "unit_ids": [
+   "E22-0049",
+   "E22-0050",
+   "E22-0043",
+   "E22-0189"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q053",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "将来像4「要員KPI が未達のまま繰越が増える場合」について、原本はどのような変化を想定し、何を見るべき指標とするか。会社が挙げる人手不足への対応策と結びつけて説明せよ。",
+  "textbook_sections": [
+   "16.2",
+   "5.11",
+   "4.2"
+  ],
+  "unit_ids": [
+   "E22-0195",
+   "E22-0110",
+   "E22-0034",
+   "E22-0107",
+   "E22-0117",
+   "E22-0202"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q054",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "原本が「未確認として残す事項」として結論の表に挙げるものを六つ答えよ。",
+  "textbook_sections": [
+   "14.4",
+   "7.7"
+  ],
+  "unit_ids": [
+   "E22-0203",
+   "E22-0211"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q055",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "歴史的全期間を扱ううえで、原本が挙げるデータの限界を三つ答えよ。また、この限界のために実施できていない H-SANKI-ER-01 の予測はどれか。",
+  "textbook_sections": [
+   "14.1",
+   "4.1",
+   "9.2"
+  ],
+  "unit_ids": [
+   "E22-0029",
+   "E22-0030",
+   "E22-0216",
+   "E22-0135"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q056",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "原本は三機の長期史の構造を3点にまとめている。その3点を答えよ。",
+  "textbook_sections": [
+   "4.5"
+  ],
+  "unit_ids": [
+   "E22-0026",
+   "E22-0027",
+   "E22-0021",
+   "E22-0013",
+   "E22-0014",
+   "E22-0015"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q057",
+  "type": "正誤",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "次の文の正誤を答え、理由を述べよ。「ESGデータ2026 には2020年度 Scope3 を9,395,143 t とする記載があり、統合報告書・ウェブの6,395,143 t と一致しない。この不整合があるため、カテゴリ11の比率についての結論は成り立たなくなった。」",
+  "textbook_sections": [
+   "5.8"
+  ],
+  "unit_ids": [
+   "E22-0080",
+   "E22-0081"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q058",
+  "type": "理由説明",
+  "category": "構造理解",
+  "level": "中級",
+  "prompt": "H-HVC-E-01 には V-XE-007（支持）という検証もある。それでも原本が三機について H-HVC-E-01 を改訂したのはなぜか。また改訂後の H-SANKI-ER-01 が「正しいと分かった」とは言えない理由を述べよ。",
+  "textbook_sections": [
+   "12.2",
+   "9.1",
+   "13.4"
+  ],
+  "unit_ids": [
+   "E22-0134",
+   "E22-0153",
+   "E22-0135",
+   "E22-0183"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-01",
+   "H-SANKI-ER-01"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q059",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "FY2025（2025年4月〜2026年3月）の三機について、①連結売上高と経常利益、②単体の受注高・繰越高、③当期の施策として挙げられた三つ、を答えよ。",
+  "textbook_sections": [
+   "5.2",
+   "4.1"
+  ],
+  "unit_ids": [
+   "E22-0031",
+   "E22-0032",
+   "E22-0033",
+   "E22-0101"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q060",
+  "type": "成立条件",
+  "category": "構造理解",
+  "level": "上級",
+  "prompt": "原本の考察のうち、①空気清浄度・成層空調の技術の評価、②エネルギー・自社施設の評価、③建物 LCA、④顧客との関係、⑤人材、の五つの領域について、それぞれどのデータが未取得・未開示であるために結論が限定されているかを答えよ。",
+  "textbook_sections": [
+   "14.1"
+  ],
+  "unit_ids": [
+   "E22-0052",
+   "E22-0069",
+   "E22-0092",
+   "E22-0215",
+   "E22-0105",
+   "E22-0106",
+   "E22-0121"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q061",
+  "type": "資料・グラフ読み取り",
+  "category": "暗記",
+  "level": "中級",
+  "prompt": "教材13.2の「モデルの数値パラメータ」の表を読み、①産業受注の変動倍率、②自社排出（Scope1,2）の値と変化の形、③Cat11 原単位の値と前年比の範囲、を答えよ。また③の前年比の範囲が、「Cat11 は算定上の系統経路が支配」という見方に対してどんな留保を生むかを述べよ。",
+  "textbook_sections": [
+   "13.2",
+   "13.4"
+  ],
+  "unit_ids": [
+   "E22-0179",
+   "E22-0181",
+   "E22-0182",
+   "E22-0185"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-ER-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q062",
+  "type": "一問一答",
+  "category": "暗記",
+  "level": "上級",
+  "prompt": "将来像2「半導体・電池・DC の投資が止まる場合」について、原本が想定する変化を三つ答えよ。",
+  "textbook_sections": [
+   "16.2"
+  ],
+  "unit_ids": [
+   "E22-0193"
+  ],
+  "hypothesis_ids": [
+   "H-SANKI-E-02"
+  ],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ },
+ {
+  "id": "E22-Q063",
+  "type": "正誤",
+  "category": "暗記",
+  "level": "初級",
+  "prompt": "次の文の正誤を答え、理由を述べよ。「研究開発費は2014年度1,014百万円から2023年度1,531百万円へ、さらに統合報告書では2025年度19.7億円と増えており、FY2024 の2,089百万円も含めて一つの系列として推移を読める。」",
+  "textbook_sections": [
+   "5.10",
+   "2.3"
+  ],
+  "unit_ids": [
+   "E22-0025",
+   "E22-0099",
+   "E22-0210"
+  ],
+  "hypothesis_ids": [],
+  "uses_assumed_values": false,
+  "in_textbook": false
+ }
+]

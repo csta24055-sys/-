@@ -1,0 +1,2322 @@
+[
+ {
+  "id": "G14-Q001",
+  "answer": "決算公告（単体の貸借対照表と個別注記表）だけである。損益計算書・株主資本等変動計算書が含まれないため、売上高・営業利益・配当額・設備投資額が単体で欠測する。",
+  "reasoning": "教材2.3：当社の開示は決算公告（単体の貸借対照表と個別注記表）だけで、損益計算書・株主資本等変動計算書は公告に含まれない（G14-0006）。そのため売上高・営業利益・配当額・設備投資額が欠測し、原本は欠測をゼロとして扱わない（G14-0016）。",
+  "prerequisites": [
+   "教材2.3節の内容"
+  ],
+  "textbook_sections": [
+   "2.3"
+  ],
+  "original_location": "G14-0006（reports/general/14_MJD.md L12-12）; G14-0016（reports/general/14_MJD.md L34-34）",
+  "evidence_ids": [
+   "S-MJD-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "決算公告に損益計算書が含まれると思い込み、売上高が分かると考える。欠測をゼロとみなす。",
+  "conditions": "欠測はゼロではない。売上は下限・上限で挟んで扱う（教材2.3・10.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q002",
+  "answer": "(1)1890〜1937年の三菱社・三菱合資会社の建築部門、(2)1937〜2001年の三菱地所の社内設計部門、(3)2001年以降の株式会社三菱地所設計。財務史は(3)だけで、しかも決算公告が得られるFY2016以降に限られる。",
+  "reasoning": "教材4.1：原本は境界を三期に分け、財務史は(3)の時期だけで決算公告が得られるFY2016以降に限られ、(1)(2)の組織史は自社沿革による（G14-0008）。創業1890年9月・設立2001年3月（G14-0004）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G14-0008（reports/general/14_MJD.md L15-15）; G14-0004（reports/general/14_MJD.md L10-10）",
+  "evidence_ids": [
+   "C-MJD-G-004",
+   "C-MJD-G-001",
+   "C-MJD-G-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "創業（1890年）から財務が追えると考える。分社（2001年）直後から単体財務があると誤る。",
+  "conditions": "(1)(2)は自社沿革による組織史だけで、設計部門の規模・損益は未確認（教材4.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q003",
+  "answer": "ア",
+  "reasoning": "教材2.2：当社は非上場で、三菱地所が議決権の100%を直接保有する連結子会社（G14-0005）。教材4.1：株価・時価総額・外部株主による評価は構造的に存在しない（G14-0068）のでイは誤り。教材2.2：親会社セグメントには当社以外の子会社が含まれ、セグメント値を当社の値として扱わない（G14-0009）のでウは誤り。エ：当社は連結子会社であり、持分法の記述は教材に無く、連結子会社と明記されているので誤り。",
+  "prerequisites": [
+   "教材2.2・4.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.2",
+   "4.1"
+  ],
+  "original_location": "G14-0005（reports/general/14_MJD.md L11-11）; G14-0068（reports/general/14_MJD.md L142-142）; G14-0009（reports/general/14_MJD.md L16-16）",
+  "evidence_ids": [
+   "C-MJD-G-008",
+   "C-MJD-G-036",
+   "C-MJD-G-009",
+   "C-MJD-G-023",
+   "C-MJD-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セグメントの値を当社単体の値と同一視してウを選ぶ。",
+  "conditions": "セグメントと当社単体の区別は章全体の前提（教材2.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q004",
+  "answer": "①進捗度計上額（進捗度に基づき計上した収益）②設計監理小計 ③上限 ④下限",
+  "reasoning": "教材2.3：下限は進捗度計上額、上限は親会社有報の設計監理小計（G14-0300）。教材5.3：親会社向け売上／進捗度計上額は比率の上限（G14-0097）、親会社向け売上／設計監理小計は下限側の比率（G14-0098）。分母が小さいほど比率は大きくなる。",
+  "prerequisites": [
+   "教材2.3・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "5.3"
+  ],
+  "original_location": "G14-0300（reports/general/14_MJD.md L614-614）; G14-0097（reports/general/14_MJD.md L179-179）; G14-0098（reports/general/14_MJD.md L180-180）",
+  "evidence_ids": [
+   "C-RED-G-012",
+   "C-MJD-GF-001",
+   "M-MJD-GF-001",
+   "M-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "売上の「下限」で割ると比率も「下限」になると取り違える。",
+  "conditions": "真の比率は上限と下限の間にある（教材5.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q005",
+  "answer": "誤り。",
+  "reasoning": "教材5.1：この比率はセグメント単位の値で、セグメントには当社以外の子会社も含まれるため当社単体の比率ではない。当社単体の比率はFY2021以降しか測れない（G14-0033）。教材7.1：分社後の全期間について当社単体で「連結外が過半」とは確認できない（G14-0144）。",
+  "prerequisites": [
+   "教材5.1・2.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "2.2"
+  ],
+  "original_location": "G14-0033（reports/general/14_MJD.md L64-65）; G14-0144（reports/general/14_MJD.md L265-265）",
+  "evidence_ids": [
+   "C-RED-G-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セグメント単位と当社単体を混同する（教材17.3の第1項）。",
+  "conditions": "セグメント単位では外部顧客が毎年過半だったことは言える（教材5.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q006",
+  "answer": "最大級（規模の頂点）の案件と継続的な受託（年47〜66億円規模）を与えるが、売上の過半を占めるとは限らない顧客。売上の大部分が親会社の開発の進行で決まる「依存」とは異なる。",
+  "reasoning": "教材3.2：アンカー顧客は最大級の案件と継続的な受託を与えるが売上の過半を占めるとは限らない顧客（G14-0144, G14-0204）。教材7.1：親会社は年47〜66億円規模の継続的受託と最大級の案件を与える（G14-0204）。教材12.2：変わったのは「売上の大部分を親会社の開発の進行が決める」という読み。",
+  "prerequisites": [
+   "教材3.2・7.1節の内容"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "7.1"
+  ],
+  "original_location": "G14-0144（reports/general/14_MJD.md L265-265）; G14-0204（reports/general/14_MJD.md L373-379）",
+  "evidence_ids": [
+   "C-RED-G-010",
+   "C-RED-G-012",
+   "C-MJD-GF-001",
+   "C-MJD-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-003"
+  ],
+  "common_errors": "「アンカー顧客＝親会社は重要でない」と読む。逆に「過半を占める主要顧客」と読む。",
+  "conditions": "アンカー顧客型はH-RED-G-003（登録済み）の内容で、法則ではない。FY2021・FY2022は親会社が過半だった可能性を排除できない（教材7.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q007",
+  "answer": "502人減った。連結人員はほぼ不変（−0.5%）で本体人員だけが段差で減る「グループ内の境界変更」の例とされ、電力の法的分離と同じ形とされた（X-XG-006、H-PWR-G-10）。",
+  "reasoning": "教材5.1：分社で親会社本体の人員は502人減った（G14-0025）。異業種検証でグループ内の境界変更の例とされ、電力の法的分離と同じ形とされた（G14-0026）。",
+  "prerequisites": [
+   "教材5.1・3.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "3.2"
+  ],
+  "original_location": "G14-0025（reports/general/14_MJD.md L50-50）; G14-0026（reports/general/14_MJD.md L51-51）",
+  "evidence_ids": [
+   "C-MJD-G-002",
+   "C-RED-G-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結人員も減ったと誤解する。",
+  "conditions": "分社の目的を説明した一次資料は得られていない（教材5.1、G14-0029）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q008",
+  "answer": "約40.37%（教材の表記では40.4%）。比率の上限に当たる。",
+  "reasoning": "6,572÷16,278×100＝40.37%（G14-0052の値、教材5.3では40.4%、G14-0097）。進捗度計上額は総売上の下限なので、それで割った比率は上限になる（教材5.3、G14-0097）。",
+  "prerequisites": [
+   "教材5.2・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.3"
+  ],
+  "original_location": "G14-0052（reports/general/14_MJD.md L102-110）; G14-0097（reports/general/14_MJD.md L179-179）",
+  "evidence_ids": [
+   "M-MJD-G-002",
+   "M-MJD-G-003",
+   "M-MJD-G-004",
+   "M-MJD-G-005",
+   "M-MJD-G-006",
+   "M-RED-G-337",
+   "M-RED-G-338",
+   "C-MJD-G-027",
+   "M-MJD-G-007",
+   "C-RED-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "進捗度計上額を売上そのものとみなして「親会社比率は40.4%」と断定する。",
+  "conditions": "真の比率は下限側（設計監理小計で割った値）との間にある。",
+  "check": {
+   "expr": "6572/16278*100",
+   "expected": "40.37",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q009",
+  "answer": "約23.27%（教材の表記では23.3%）。上限40.4%も50%を下回るので、FY2025は親会社向けが過半でないと言える。",
+  "reasoning": "6,572÷28,247×100＝23.27%（教材5.3・11.1で23.3%、G14-0098, G14-0230）。設計監理小計は売上の上限なので、これは比率の下限側（G14-0098）。幅23.3〜40.4%の全体が50%未満なので過半ではない（教材10.2）。",
+  "prerequisites": [
+   "教材5.3・5.5・10.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "5.5",
+   "10.2"
+  ],
+  "original_location": "G14-0098（reports/general/14_MJD.md L180-180）; G14-0113（reports/general/14_MJD.md L204-204）; G14-0230（reports/general/14_MJD.md L429-433）",
+  "evidence_ids": [
+   "C-MJD-GF-001",
+   "M-MJD-GF-001",
+   "M-MJD-GF-002",
+   "M-MJD-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "下限だけを見て判断する。上限が50%を超える年でも過半でないと結論してしまう。",
+  "conditions": "幅が50%をまたぐ年（FY2021・FY2022）は過半かどうかを決めない（教材10.2）。",
+  "check": {
+   "expr": "6572/28247*100",
+   "expected": "23.27",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q010",
+  "answer": "FY2021（31.3〜64.0%）とFY2022（28.8〜50.8%）は幅が50%をまたぐので決めない（親会社が過半だった可能性を排除できない）。FY2023（上限42.8%）、FY2024（23.8〜41.7%）、FY2025（23.3〜40.4%）は上限が50%を下回るので過半ではないと言える。",
+  "reasoning": "教材5.3の表：上限はFY2021 64.0%、FY2022 50.8%、FY2023 42.8%、FY2024 41.7%、FY2025 40.4%（G14-0097）、下限側はFY2021 31.3%、FY2022 28.8%、FY2024 23.8%、FY2025 23.3%（G14-0098）。教材7.1：過半を下回ったと言えるのは上限が50%を切ったFY2023以降（G14-0143）。教材10.2：幅が50%をまたぐ年は過半かどうかを決めない。",
+  "prerequisites": [
+   "教材5.3・7.1・10.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "7.1",
+   "10.2"
+  ],
+  "original_location": "G14-0098（reports/general/14_MJD.md L180-180）; G14-0143（reports/general/14_MJD.md L261-264）; G14-0097（reports/general/14_MJD.md L179-179）",
+  "evidence_ids": [
+   "C-MJD-GF-001",
+   "M-MJD-GF-001",
+   "M-MJD-GF-002",
+   "C-RED-G-010",
+   "C-RED-G-012",
+   "C-MJD-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-003"
+  ],
+  "common_errors": "FY2023は下限が未取得なので判定できないと誤る（上限が50%未満なら判定できる）。FY2022の下限28.8%だけを見て過半でないとする。",
+  "conditions": "FY2023は設計監理小計が未取得で下限側を算出していない（教材14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q011",
+  "answer": "分子（親会社向け売上）が同じなら、分母が小さいほど比率は大きくなる。真の売上は下限（進捗度計上額）以上・上限（設計監理小計）以下なので、最小の分母で割った値が比率の最大値、最大の分母で割った値が比率の最小値になり、真の比率はその間にある。",
+  "reasoning": "教材5.3のコラム：分母が小さいほど比率は大きくなる。売上の下限で割ると比率の上限、売上の上限で割ると比率の下限が得られ、真の比率はこの二つの間にある（G14-0097, G14-0098）。",
+  "prerequisites": [
+   "教材5.3・3.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "3.2"
+  ],
+  "original_location": "G14-0097（reports/general/14_MJD.md L179-179）; G14-0098（reports/general/14_MJD.md L180-180）",
+  "evidence_ids": [
+   "C-RED-G-012",
+   "C-MJD-GF-001",
+   "M-MJD-GF-001",
+   "M-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「下限で割ったから下限」と語感で判断する。",
+  "conditions": "設計監理小計には当社以外の分も含まれうるので上限として使う（教材2.3・9.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q012",
+  "answer": "約1.25倍（年）。回転期間の上限側の値。",
+  "reasoning": "20,348÷16,278＝1.250（G14-0059：売掛金が進捗度計上額の1.25倍）。進捗度計上額は売上の下限なので、これは回転期間の上限側（教材5.4、G14-0059；教材5.3、G14-0099）。",
+  "prerequisites": [
+   "教材5.2・5.4・7.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.4",
+   "7.4"
+  ],
+  "original_location": "G14-0059（reports/general/14_MJD.md L125-128）; G14-0099（reports/general/14_MJD.md L181-181）",
+  "evidence_ids": [
+   "C-MJD-GR-013",
+   "C-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "上限・下限を逆にする。",
+  "conditions": "売掛金には未請求の進捗計上分が含まれうるため、この遅れには請求前の遅れと回収の遅れが混在する（教材7.4）。",
+  "check": {
+   "expr": "20348/16278",
+   "expected": "1.25",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q013",
+  "answer": "約0.72倍。FY2025の回転期間は約0.72〜1.25年の幅にある。",
+  "reasoning": "20,348÷28,247＝0.720（G14-0099：FY2025 0.72倍）。設計監理小計は売上の上限なので回転期間の下限。教材5.4：FY2025の回転期間は約0.72〜1.25年（G14-0059）。教材13.3：処理→蓄積→回収の遅れ（G14-0259）。",
+  "prerequisites": [
+   "教材5.3・5.4・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "5.4",
+   "13.3"
+  ],
+  "original_location": "G14-0059（reports/general/14_MJD.md L125-128）; G14-0099（reports/general/14_MJD.md L181-181）; G14-0259（reports/general/14_MJD.md L520-520）",
+  "evidence_ids": [
+   "C-MJD-GR-013",
+   "C-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "一点の値（たとえば1.25年）を回転期間そのものとして示す。",
+  "conditions": "回転期間は幅でしか示せない（教材13.5）。",
+  "check": {
+   "expr": "20348/28247",
+   "expected": "0.72",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q014",
+  "answer": "FY2025の貸借対照表には契約資産の区分がなく、売掛金に未請求の進捗計上分（契約資産に当たるもの）が含まれうるため。売掛金の遅れは請求前の遅れと請求後の回収の遅れが混在している。",
+  "reasoning": "教材5.4・6.3：FY2025の貸借対照表には契約資産の区分がなく、売掛金には未請求の進捗計上分が含まれうるため、売掛金の膨張を「回収の遅れ」とだけは読めない（G14-0065）。教材7.4：遅れには請求前の遅れと請求後の回収の遅れが混在する（G14-0207）。",
+  "prerequisites": [
+   "教材5.4・6.3・3.1・14.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "6.3",
+   "3.1",
+   "14.2"
+  ],
+  "original_location": "G14-0065（reports/general/14_MJD.md L135-135）; G14-0207（reports/general/14_MJD.md L388-391）; G14-0306（reports/general/14_MJD.md L620-620）",
+  "evidence_ids": [
+   "C-MJD-GF-002",
+   "M-MJD-GF-003",
+   "C-MJD-G-041",
+   "C-MJD-G-043",
+   "C-MJD-GR-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "売掛金＝請求済み未回収代金という一般的な定義だけで判断する。",
+  "conditions": "契約資産が含まれるかは公告に明記がない（教材14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q015",
+  "answer": "競合する説明は、(1)案件の大型化、(2)回収条件の変化、(3)人員と賞与水準の上昇。売上の直接値がないため、これらを分離できない。",
+  "reasoning": "教材6.3：売掛金（約2.1倍、G14-0101）と賞与引当金（約2.4倍、G14-0102）の増加が、大型化・回収条件の変化・人員と賞与水準の上昇のどれによるかは、売上の直接値がないため分離できない（G14-0109）。",
+  "prerequisites": [
+   "教材6.3節の内容"
+  ],
+  "textbook_sections": [
+   "6.3"
+  ],
+  "original_location": "G14-0109（reports/general/14_MJD.md L192-192）; G14-0101（reports/general/14_MJD.md L183-183）; G14-0102（reports/general/14_MJD.md L184-184）",
+  "evidence_ids": [
+   "C-MJD-G-032",
+   "M-MJD-G-025",
+   "M-MJD-G-011",
+   "C-MJD-G-033"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「売掛金が増えた＝大型化した」と一つの説明に飛びつく。",
+  "conditions": "原本はこれを未分離のまま残している（教材6.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q016",
+  "answer": "約2.07倍（教材の表記では約2.1倍）。",
+  "reasoning": "20,348÷9,847＝2.066…≒2.07倍。教材5.3：売掛金はFY2016からFY2025で約2.1倍（G14-0101）。",
+  "prerequisites": [
+   "教材5.2・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.3"
+  ],
+  "original_location": "G14-0101（reports/general/14_MJD.md L183-183）; G14-0082（reports/general/14_MJD.md L162-162）; G14-0073（reports/general/14_MJD.md L153-153）",
+  "evidence_ids": [
+   "C-MJD-G-032"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "差（10,501百万円）と倍率を混同する。",
+  "conditions": "増加の要因は分離できない（教材6.3）。",
+  "check": {
+   "expr": "20348/9847",
+   "expected": "2.07",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q017",
+  "answer": "約2.45倍（教材の表記では約2.4倍）。",
+  "reasoning": "1,656.7÷676.8＝2.447…≒2.45倍。教材5.3・3.1：賞与引当金はFY2016からFY2025で約2.4倍（G14-0102）。",
+  "prerequisites": [
+   "教材5.3・3.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "3.1"
+  ],
+  "original_location": "G14-0102（reports/general/14_MJD.md L184-184）",
+  "evidence_ids": [
+   "M-MJD-G-025",
+   "M-MJD-G-011",
+   "C-MJD-G-033"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "2.4倍を「2.4%増」と読み違える。",
+  "conditions": "人員・賞与水準の上昇と結びつけて断定はできない（教材6.3）。",
+  "check": {
+   "expr": "1656.7/676.8",
+   "expected": "2.45",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q018",
+  "answer": "約3,593百万円。",
+  "reasoning": "19,243＋1,956−17,606＝3,593百万円。教材6.2：当期純利益を差し引くと約3,593百万円が流出した（G14-0044）。同年に資本剰余金は3,112,939千円から316,169千円へ減った（G14-0044）。",
+  "prerequisites": [
+   "教材5.2・6.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.2"
+  ],
+  "original_location": "G14-0044（reports/general/14_MJD.md L84-84）; G14-0074（reports/general/14_MJD.md L154-154）",
+  "evidence_ids": [
+   "C-RED-G-013",
+   "M-RED-G-261",
+   "M-RED-G-265"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "純資産の減少額（1,637百万円）だけを流出額とする。",
+  "conditions": "流出の形式（配当か資本の払戻しか）は未確認（教材6.2、G14-0050）。",
+  "check": {
+   "expr": "19243+1956-17606",
+   "expected": "3593",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q019",
+  "answer": "根拠は、利益剰余金が黒字（15,831百万円）で、欠損の填補ではないこと（V-RED-G-006）。分社時に厚く置かれた資本を親会社へ戻した時期と読む（資本金も2,000百万円から300百万円へ圧縮）。分配の形式（配当か資本の払戻しか）は、株主資本等変動計算書がないため未確認である。",
+  "reasoning": "教材6.2：資本金はFY2014末・FY2015末の2,000百万円からFY2016末までに300百万円へ圧縮（G14-0035, G14-0043）。流出は分配と整合し、根拠は利益剰余金が黒字（15,831百万円）で欠損の填補ではないこと（G14-0049）。分配の形式は未確認（G14-0050）。",
+  "prerequisites": [
+   "教材6.2・7.3節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "7.3"
+  ],
+  "original_location": "G14-0049（reports/general/14_MJD.md L95-95）; G14-0050（reports/general/14_MJD.md L96-96）; G14-0043（reports/general/14_MJD.md L83-83）; G14-0035（reports/general/14_MJD.md L71-71）",
+  "evidence_ids": [
+   "M-MJD-G-028",
+   "C-MJD-G-010",
+   "M-MJD-G-027"
+  ],
+  "hypothesis_ids": [
+   "H-MJD-G-03"
+  ],
+  "common_errors": "流出を欠損の填補（損失の穴埋め）と読む。配当と断定する。",
+  "conditions": "V-RED-G-006はH-MJD-G-03を支持した検証で、法則ではない（教材9.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q020",
+  "answer": "約3.92倍。CMS預け金は取得できた9期（FY2016〜FY2019、FY2021〜FY2025）の中で最小になった（FY2020は未抽出なので10期での比較はできない）。",
+  "reasoning": "3,513÷897＝3.916…≒3.92倍。教材5.3：CMS預け金は取得できた期のすべてで現金預金を上回る（3.4〜18.5倍、G14-0103）。教材5.4：FY2025のCMS預け金は取得できた9期で最小（G14-0059）。",
+  "prerequisites": [
+   "教材5.2・5.3・5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.3",
+   "5.4"
+  ],
+  "original_location": "G14-0103（reports/general/14_MJD.md L185-185）; G14-0059（reports/general/14_MJD.md L125-128）",
+  "evidence_ids": [
+   "C-RED-G-014",
+   "C-MJD-GR-013",
+   "C-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「10期で最小」と書く（FY2020は未抽出）。",
+  "conditions": "1期の観測で、原本は構造変化とは断定しない（教材5.4、G14-0060）。",
+  "check": {
+   "expr": "3513/897",
+   "expected": "3.92",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q021",
+  "answer": "約76.54%。教材の示す範囲（FY2018〜FY2025に51〜98%）の中にある。",
+  "reasoning": "純資産の増加＝23,585−22,966＝619。推定分配＝2,639−619＝2,020。2,020÷2,639×100＝76.54%。教材5.3・7.3：推定分配はFY2018〜FY2025に当期純利益の51〜98%（G14-0104）。",
+  "prerequisites": [
+   "教材5.2・5.3・7.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.3",
+   "7.3"
+  ],
+  "original_location": "G14-0104（reports/general/14_MJD.md L186-186）; G14-0081（reports/general/14_MJD.md L161-161）; G14-0082（reports/general/14_MJD.md L162-162）",
+  "evidence_ids": [
+   "C-RED-G-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "純資産の増加額そのものを分配とする。",
+  "conditions": "推定値であり、分配の形式（配当か資本の払戻しか）は未確認（教材7.3、G14-0050）。ここでの式は推定の考え方を単純化したもの。",
+  "check": {
+   "expr": "(2639-(23585-22966))/2639*100",
+   "expected": "76.54",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q022",
+  "answer": "約8.94倍（教材では約9倍）。純資産比率は約70.8%（教材では71%）。外部から資金を調達する必要はなく、資本は事業の制約になっていない。事業の制約は人員と時間である。",
+  "reasoning": "23,585÷2,639＝8.937…≒8.94倍、23,585÷33,328＝70.77%。教材5.3：純資産はFY2025の当期純利益の約9倍、純資産比率71%で、資本は制約でなく事業の制約は人員と時間（G14-0108）。",
+  "prerequisites": [
+   "教材5.2・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.3"
+  ],
+  "original_location": "G14-0108（reports/general/14_MJD.md L191-191）; G14-0082（reports/general/14_MJD.md L162-162）",
+  "evidence_ids": [
+   "C-MJD-G-031"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "純資産が厚いから「資本が強みで制約」と読み違える。",
+  "conditions": "制約が人員であるという読みは構造モデルの仮定でもある（教材13.2）。",
+  "check": {
+   "expr": "23585/2639",
+   "expected": "8.94",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q023",
+  "answer": "(1)CMS預け金：取得できた全期で現金預金を上回る（3.4〜18.5倍）。(2)親会社向け売掛金：FY2025で7,062百万円。(3)分配：推定で純利益の51〜98%（FY2018〜FY2025）。FY2017には分社時の厚い資本剰余金が戻された。関わる仮説H-MJD-G-03（資本・資金の親会社近接管理）はV-RED-G-006で支持され、本文では登録維持（台帳表示は候補）である。",
+  "reasoning": "教材7.3：利益はCMS預け金・親会社向け売掛金・分配（純利益の51〜98%）で親会社の近くにとどまり、FY2017には資本剰余金が戻された（G14-0206）。教材6.2：資産の大部分は売掛金と親会社への預け金（G14-0107）。教材5.3（G14-0103, G14-0104）。教材9.4：H-MJD-G-03はV-RED-G-006で支持、本文は登録維持（G14-0214）。",
+  "prerequisites": [
+   "教材6.2・7.3・9.4節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "7.3",
+   "9.4"
+  ],
+  "original_location": "G14-0206（reports/general/14_MJD.md L385-387）; G14-0107（reports/general/14_MJD.md L190-190）; G14-0103（reports/general/14_MJD.md L185-185）; G14-0104（reports/general/14_MJD.md L186-186）; G14-0214（reports/general/14_MJD.md L408-408）",
+  "evidence_ids": [
+   "C-RED-G-013",
+   "C-RED-G-014"
+  ],
+  "hypothesis_ids": [
+   "H-MJD-G-03"
+  ],
+  "common_errors": "H-MJD-G-03を確立した法則として書く。分配率を実測値と書く。",
+  "conditions": "分配率は純資産の増減からの推定値。台帳上の状態は候補で、教材は本文と台帳のどちらが正しいかを判断しない（教材9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q024",
+  "answer": "約1.07倍。親会社との精算条件の論点だが、理由は未確認として扱っている（FY2020も1.11倍、他の期は0.55〜0.97倍）。",
+  "reasoning": "7,062÷6,572＝1.0746…≒1.07倍（G14-0066）。教材5.4・6.3：親会社との精算条件の論点だが理由は未確認。",
+  "prerequisites": [
+   "教材5.4・6.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "6.3"
+  ],
+  "original_location": "G14-0066（reports/general/14_MJD.md L136-136）",
+  "evidence_ids": [
+   "C-MJD-GF-002",
+   "M-RED-G-336"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "1倍を超えることを回収遅延の証拠と断定する。",
+  "conditions": "理由は未確認（教材14.2）。",
+  "check": {
+   "expr": "7062/6572",
+   "expected": "1.07",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q025",
+  "answer": "親会社との取引価格は「市場価格・総原価を勘案して交渉の上決定」とされ、交渉で決まるため。価格が市場で決まる経路が弱く、結合Gは資金と監督の経路として働く。",
+  "reasoning": "教材4.3：当社は三菱地所のCMSに参加し、親会社との取引価格は「市場価格・総原価を勘案して交渉の上決定」と注記（G14-0130）。教材13.3：結合は資金と監督の経路で、取引価格は交渉で決まるため市場価格による調整の弁は弱い（G14-0261）。",
+  "prerequisites": [
+   "教材13.3・4.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "4.3"
+  ],
+  "original_location": "G14-0261（reports/general/14_MJD.md L522-522）; G14-0130（reports/general/14_MJD.md L233-233）",
+  "evidence_ids": [
+   "C-MJD-G-013",
+   "C-MJD-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "取引価格が市場価格そのものだと読む。",
+  "conditions": "ΔP（外部価格の変化）の経路は観測されていない（教材13.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q026",
+  "answer": "約53.93%。教材11.3の「自社公表892名で53.9%」と一致する。",
+  "reasoning": "892÷1,654×100＝53.93%。教材11.3：当社の人員シェアは自社公表892名で53.9%（G14-0232）。社員数892名（G14-0053）、セグメント従業員1,654人（G14-0064）。",
+  "prerequisites": [
+   "教材5.4・11.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "11.3"
+  ],
+  "original_location": "G14-0232（reports/general/14_MJD.md L438-441）; G14-0053（reports/general/14_MJD.md L111-111）; G14-0064（reports/general/14_MJD.md L134-134）",
+  "evidence_ids": [
+   "M-MJD-G-001",
+   "M-MJD-GR-005",
+   "C-MJD-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に事業所表の合計1,693人を使う。",
+  "conditions": "人員の定義を就業人員715人に変えると過半を下回る（次問）。分母の取り方は照合のための置き方。",
+  "check": {
+   "expr": "892/1654*100",
+   "expected": "53.93",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q027",
+  "answer": "約43.23%。定義により53.9%と43.2%に分かれるので、「人員の過半」は定義に依存し、一概には言えない。",
+  "reasoning": "715÷1,654×100＝43.23%（教材11.3：就業人員715人で43.2%、G14-0232）。教材7.2：人員は43〜54%（定義による）で、「人員の過半」は定義に依存（G14-0205）。",
+  "prerequisites": [
+   "教材5.4・11.3・7.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "11.3",
+   "7.2"
+  ],
+  "original_location": "G14-0232（reports/general/14_MJD.md L438-441）; G14-0205（reports/general/14_MJD.md L380-384）; G14-0053（reports/general/14_MJD.md L111-111）",
+  "evidence_ids": [
+   "C-MJD-GR-004",
+   "C-MJD-GR-005",
+   "M-MJD-G-001",
+   "M-MJD-GR-005",
+   "C-MJD-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "どちらか一方の定義だけで「過半」と断定する。",
+  "conditions": "ただし人員＞売上＞固定資産の順序は定義を変えても保たれる（教材11.4）。",
+  "check": {
+   "expr": "715/1654*100",
+   "expected": "43.23",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q028",
+  "answer": "(1)177人、(2)39人。いずれも差の原因は未解明（未確認）である。",
+  "reasoning": "892−715＝177（G14-0053）。1,693−1,654＝39（G14-0064, G14-0301）。教材5.6：892名と715人の差は出向者・海外現地法人・4月1日入社者の扱いの違いが候補だが未確認（G14-0176）。教材14.2：39人の差は未解明。",
+  "prerequisites": [
+   "教材5.4・14.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "14.2"
+  ],
+  "original_location": "G14-0053（reports/general/14_MJD.md L111-111）; G14-0064（reports/general/14_MJD.md L134-134）; G14-0301（reports/general/14_MJD.md L615-615）",
+  "evidence_ids": [
+   "M-MJD-G-001",
+   "M-MJD-GR-005",
+   "C-MJD-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "177人の差を出向者の数と断定する。",
+  "conditions": "社員数は2026年4月1日、就業人員は2026年3月末と時点も異なる（教材5.4）。",
+  "check": {
+   "expr": "1693-1654",
+   "expected": "39",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q029",
+  "answer": "約57.63%（教材では57.6%）。当社が設計監理小計の57%以上を占めることが、「設計監理小計が当社売上の最良の代理」という部分の根拠となり、W5でこの小計を代理とする予測が事前登録された。",
+  "reasoning": "16,278÷28,247×100＝57.63%（教材5.5：FY2025 57.6%、G14-0115）。教材9.3：当社の売上に最も近い公開の代理指標は設計監理の小計（G14-0118）、設計監理の小計（当社が57%以上）を代理とする予測を事前登録（G14-0232）。",
+  "prerequisites": [
+   "教材5.5・9.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "9.3"
+  ],
+  "original_location": "G14-0115（reports/general/14_MJD.md L206-206）; G14-0118（reports/general/14_MJD.md L210-210）; G14-0232（reports/general/14_MJD.md L438-441）",
+  "evidence_ids": [
+   "C-MJD-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-MJD-GR-001"
+  ],
+  "common_errors": "セグメント全体を最良の代理と答える。",
+  "conditions": "H-MJD-GR-001は独立検証で判定不能（inconclusive）であり、代理の妥当性は未判定（教材9.3）。",
+  "check": {
+   "expr": "16278/28247*100",
+   "expected": "57.63",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q030",
+  "answer": "下限は約18.41%。上限は約31.95%（教材では32.0%）。当社売上のセグメント内シェアは18.4〜32.0%の幅にある。",
+  "reasoning": "16,278÷88,412×100＝18.41%、28,247÷88,412×100＝31.95%。教材5.5：当社の売上がセグメントに占める比率は18.4%（下限）〜32.0%（上限）（G14-0114）。営業収益（G14-0111）、設計監理小計（G14-0113）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G14-0114（reports/general/14_MJD.md L205-205）; G14-0111（reports/general/14_MJD.md L196-199）; G14-0113（reports/general/14_MJD.md L204-204）",
+  "evidence_ids": [
+   "C-MJD-GR-005",
+   "M-MJD-G-039",
+   "M-MJD-G-041",
+   "M-RED-G-415",
+   "M-MJD-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セグメント営業収益を当社の売上とみなす。",
+  "conditions": "売上・固定資産のシェアは人員シェアより小さく、売上・固定資産でセグメントを当社の代理とすることはできない（教材11.3）。",
+  "check": {
+   "expr": "16278/88412*100",
+   "expected": "18.41",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q031",
+  "answer": "誤り。",
+  "reasoning": "教材5.5：セグメント全体の営業利益の伸びは、親会社有報が「流通事業の増益」と説明しており、原本はこれを当社の収益力の変化と読まない（G14-0117）。営業利益の値はG14-0112。",
+  "prerequisites": [
+   "教材5.5・17.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "17.3"
+  ],
+  "original_location": "G14-0117（reports/general/14_MJD.md L209-209）; G14-0112（reports/general/14_MJD.md L200-203）",
+  "evidence_ids": [
+   "M-MJD-G-040",
+   "M-MJD-G-042",
+   "M-MEC-G-027"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セグメントの値を当社の値と読む。",
+  "conditions": "セグメントには当社以外の子会社が含まれる（教材2.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q032",
+  "answer": "約10.24倍（教材では約10倍）。",
+  "reasoning": "2,324÷227＝10.24倍。教材6.1：FY2005からFY2007にかけて約10倍になった（G14-0038）。教材5.1：営業利益はFY2005の227百万円からFY2007の2,324百万円まで振れた（G14-0032）。",
+  "prerequisites": [
+   "教材5.1・6.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "6.1"
+  ],
+  "original_location": "G14-0032（reports/general/14_MJD.md L63-63）; G14-0038（reports/general/14_MJD.md L75-75）",
+  "evidence_ids": [
+   "M-RED-G-210",
+   "M-RED-G-216",
+   "M-RED-G-225",
+   "M-RED-G-237"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業収益と営業利益を取り違える。",
+  "conditions": "セグメントには当社以外も含まれ、当社単独の利益率は未確認（教材6.1）。",
+  "check": {
+   "expr": "2324/227",
+   "expected": "10.24",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q033",
+  "answer": "受託型の設計事業では売上が平準化していても、固定費（人員）に対する稼働の差で利益が振れる構造と読む。この読みは構造モデルの「需要→容量」の関係（固定的な容量と稼働の差）に使われる。限界は、セグメントに当社以外も含まれるので当社単独の利益率は未確認であること。",
+  "reasoning": "教材6.1：受託型の設計事業では固定費（人員）に対する稼働の差で利益が振れる（G14-0038）。セグメントには当社以外も含まれ当社単独の利益率は未確認（G14-0039）。教材13.3：営業利益の大きな振れは固定的な容量と稼働の差の表れ（G14-0258）。営業収益の範囲（G14-0031）。",
+  "prerequisites": [
+   "教材6.1・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "13.3"
+  ],
+  "original_location": "G14-0038（reports/general/14_MJD.md L75-75）; G14-0039（reports/general/14_MJD.md L76-76）; G14-0258（reports/general/14_MJD.md L519-519）; G14-0031（reports/general/14_MJD.md L59-62）",
+  "evidence_ids": [
+   "C-MJD-GR-001",
+   "M-RED-G-207",
+   "M-RED-G-239",
+   "M-RED-G-215",
+   "M-RED-G-218",
+   "M-RED-G-221"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "利益の振れを単価や外部価格の変動で説明する。",
+  "conditions": "当社の主駆動は価格ではなく需要量と人員容量（教材13.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q034",
+  "answer": "(1)アンカー顧客型の受託構造、(2)資本は親、労働は子、(3)資金の戻り路、(4)時間遅れの大きい容量、(5)人材往来の非対称。",
+  "reasoning": "教材7節：原本は主な知見を5点にまとめる（G14-0203）。知見1（G14-0204）、知見2（G14-0205）、知見3（G14-0206）、知見4（G14-0207）、知見5（G14-0208）。",
+  "prerequisites": [
+   "教材7.1・7.2・7.3・7.4・7.5節の内容"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "7.2",
+   "7.3",
+   "7.4",
+   "7.5"
+  ],
+  "original_location": "G14-0203（reports/general/14_MJD.md L371-371）; G14-0204（reports/general/14_MJD.md L373-379）; G14-0205（reports/general/14_MJD.md L380-384）; G14-0206（reports/general/14_MJD.md L385-387）; G14-0207（reports/general/14_MJD.md L388-391）; G14-0208（reports/general/14_MJD.md L392-395）",
+  "evidence_ids": [
+   "C-RED-G-010",
+   "C-RED-G-012",
+   "C-MJD-GF-001",
+   "C-MJD-GR-010",
+   "C-MJD-GR-004",
+   "C-MJD-GR-005",
+   "C-RED-G-013",
+   "C-RED-G-014",
+   "C-MJD-G-041",
+   "C-MJD-G-043",
+   "C-MJD-GR-013",
+   "C-MJD-GF-002",
+   "C-RED-G-015",
+   "C-RED-G-017",
+   "C-MJD-G-044"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "当初仮説の「親会社開発への依存」を知見として挙げる。",
+  "conditions": "いずれも法則ではなく、証拠の強さは知見5が中、他は弱（教材7.5の表）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q035",
+  "answer": "エ",
+  "reasoning": "教材7.5の表：知見1〜4は「弱（推論・推定・解釈）」、知見5（人材往来の非対称）だけが「中（企業自身の開示のみ）」である（G14-0208）。",
+  "prerequisites": [
+   "教材7.5節の内容"
+  ],
+  "textbook_sections": [
+   "7.5"
+  ],
+  "original_location": "G14-0208（reports/general/14_MJD.md L392-395）; G14-0204（reports/general/14_MJD.md L373-379）; G14-0207（reports/general/14_MJD.md L388-391）",
+  "evidence_ids": [
+   "C-RED-G-015",
+   "C-RED-G-017",
+   "C-MJD-G-044",
+   "C-RED-G-010",
+   "C-RED-G-012",
+   "C-MJD-GF-001",
+   "C-MJD-GR-010",
+   "C-MJD-G-041",
+   "C-MJD-G-043",
+   "C-MJD-GR-013",
+   "C-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "証拠の強さと学習上の重要度を混同し、最重要の知見1を選ぶ。",
+  "conditions": "証拠の強さは台帳から機械的に決まり、学習上の重要度とは別（教材1.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q036",
+  "answer": "(a)職能別採用、約5年の職能内育成、資格取得を経るため、人員は需要に合わせて短期に増やせない。(b)売掛金の回転期間は売上の下限・上限で割って約0.6〜1.3年の幅（FY2025は約0.72〜1.25年）。(c)売掛金には未請求の進捗計上分が含まれうるため、請求前の遅れと請求後の回収の遅れが混在する。",
+  "reasoning": "教材7.4（G14-0207）。教材4.6：若手期は職能の中で資格と実務を積む期間で、これが人員を「需要に合わせて短期に増やせない容量」にする（G14-0156）。採用は職能別の入口（G14-0149）。",
+  "prerequisites": [
+   "教材7.4・4.6節の内容"
+  ],
+  "textbook_sections": [
+   "7.4",
+   "4.6"
+  ],
+  "original_location": "G14-0207（reports/general/14_MJD.md L388-391）; G14-0156（reports/general/14_MJD.md L287-287）; G14-0149（reports/general/14_MJD.md L277-277）",
+  "evidence_ids": [
+   "C-MJD-G-041",
+   "C-MJD-G-043",
+   "C-MJD-GR-013",
+   "C-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "回転期間を1点の値で答える。",
+  "conditions": "容量の時間遅れは定性的な観察だけで、定量の検定はしていない（教材11.5、G14-0267）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q037",
+  "answer": "言える：当社の人員シェア（43〜54%）＞売上シェア＞固定資産シェア（約4%）という順序は、人員の定義を変えても保たれる。言えない：「子会社（当社）が人員の過半を占める」ことは定義に依存し、一概には言えない。また命題は不動産業の企業集団に限って読む。",
+  "reasoning": "教材7.2：固定資産はセグメントの約4%、人員は43〜54%（定義による）、順序は定義を変えても保たれるが「人員の過半」は定義に依存（G14-0205）。教材11.4：順序（人員43.2〜53.9%＞売上18.4〜32.0%＞固定資産約3.9%）はどの組合せでも保たれ、不動産業の企業集団に限定（G14-0233）。教材14.3（G14-0289）。",
+  "prerequisites": [
+   "教材7.2・11.4・14.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "11.4",
+   "14.3"
+  ],
+  "original_location": "G14-0205（reports/general/14_MJD.md L380-384）; G14-0233（reports/general/14_MJD.md L442-445）; G14-0289（reports/general/14_MJD.md L584-584）",
+  "evidence_ids": [
+   "C-MJD-GR-004",
+   "C-MJD-GR-005"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-010",
+   "H-MEC-GR-001"
+  ],
+  "common_errors": "「子会社が人員の過半を占める」を命題の中身とする。",
+  "conditions": "後継版H-MEC-GR-001は範囲を資産保有型の不動産集団に限定している（教材9.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q038",
+  "answer": "親会社→当社：取締役3名、出向、出向者賞与負担金という恒常的な経路がある。当社→親会社：社員層では出向・復職の往来があるが、経営層への上向きの移動は例外的で、近年は1/37（親会社役員略歴の当社入社37件中、当社の役職歴を持つのは1名）にとどまる。",
+  "reasoning": "教材7.5（G14-0208）。教材4.4：FY2024・FY2025の親会社役員略歴（当社入社37件）のうち当社の役職歴を持つのは1名（G14-0121）、2026年4月の取締役8名のうち3名が親会社の役職者（G14-0057）。",
+  "prerequisites": [
+   "教材7.5・4.4節の内容"
+  ],
+  "textbook_sections": [
+   "7.5",
+   "4.4"
+  ],
+  "original_location": "G14-0208（reports/general/14_MJD.md L392-395）; G14-0121（reports/general/14_MJD.md L221-221）; G14-0057（reports/general/14_MJD.md L120-122）",
+  "evidence_ids": [
+   "C-RED-G-015",
+   "C-RED-G-017",
+   "C-MJD-G-044",
+   "C-MJD-G-050",
+   "C-MJD-G-056",
+   "C-MJD-G-022"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-004"
+  ],
+  "common_errors": "「社員層でも当社から親会社への移動はない」と誤る。",
+  "conditions": "関わる仮説H-RED-G-004は登録済み・未検証（教材9.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q039",
+  "answer": "イ",
+  "reasoning": "教材9.2：H-RED-G-003（v2）は登録済みで、V-MJD-GR-006で予測3のみ支持（予測1・2は未到来）（G14-0211）。W7修正で「3〜4割で安定」は当社単体の比率と合わないと注記された（G14-0222）が、「アンカー顧客で非連動」部分は支持、「3〜4割で安定」の当てはまりは未確定とされ、改訂は行わずFY2026以降の検定と作成者以外の判断に委ねられた（G14-0224）。アは法則化で誤り。ウは旧版H-MJD-G-01の処理。エはH-MJD-GR-001の状態。",
+  "prerequisites": [
+   "教材9.2・14.4・17.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "14.4",
+   "17.2"
+  ],
+  "original_location": "G14-0211（reports/general/14_MJD.md L405-405）; G14-0224（reports/general/14_MJD.md L419-419）; G14-0222（reports/general/14_MJD.md L417-417）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-003"
+  ],
+  "common_errors": "W7の注記を「反証された」と読みウを選ぶ。判定期日をH-MJD-GR-001と混同しエを選ぶ。",
+  "conditions": "H-RED-G-003は登録済みの仮説であり、法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q040",
+  "answer": "予測と反証条件の対象は未来期間（FY2026〜FY2028）であり、FY2021・FY2022は仮説の形成に使われた標本内のデータだから。標本内で反証条件が文言上満たされても反証とは扱わず、支持の根拠にもしない。検定は形成に使っていない未来期間で行う。",
+  "reasoning": "教材10.3：反証条件はFY2021・FY2022に当てはめると文言上満たされるが、対象は未来期間で、既存期間は標本内なので反証とせず支持の根拠にもしない（G14-0223）。仮説の検定は形成に使っていない未来期間で行う（G14-0215, G14-0226）。",
+  "prerequisites": [
+   "教材10.3・3.2節の内容"
+  ],
+  "textbook_sections": [
+   "10.3",
+   "3.2"
+  ],
+  "original_location": "G14-0223（reports/general/14_MJD.md L418-418）; G14-0215（reports/general/14_MJD.md L409-409）; G14-0226（reports/general/14_MJD.md L423-423）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-003"
+  ],
+  "common_errors": "文言上満たされたので反証されたと結論する。逆に、反証されなかったので支持されたと結論する。",
+  "conditions": "標本外のFY2026以降の公告で検定される（教材16.2の手順7）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q041",
+  "answer": "誤り。",
+  "reasoning": "教材10.3：FY2021・FY2022は標本内のデータで、反証とは扱わない（支持の根拠にもしない）（G14-0223）。教材9.2：H-RED-G-003は登録済みで、改訂は行われていない（G14-0224）。",
+  "prerequisites": [
+   "教材10.3・9.2節の内容"
+  ],
+  "textbook_sections": [
+   "10.3",
+   "9.2"
+  ],
+  "original_location": "G14-0223（reports/general/14_MJD.md L418-418）; G14-0224（reports/general/14_MJD.md L419-419）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-003"
+  ],
+  "common_errors": "反証条件を標本内データに機械的に当てはめる。",
+  "conditions": "旧版になったのはH-MJD-G-01である（教材9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q042",
+  "answer": "ウ",
+  "reasoning": "教材9.3：H-MJD-GR-001（v3、登録済み）はW6Vの独立検証V-VAL-G-037で判定不能（inconclusive）とされ、判定期日は2029年6月（G14-0218, G14-0226）。統合仮説H-VAL-G-07（v4、registered）が並立し（G14-0227）、原本はH-MJD-GR-001を当社の改訂版として引き続き引用する（G14-0228）。アは反証の記述が無いので誤り。イはH-VAL-G-07が採用されたとする点で誤り（採否は今後の独立検証で決まる）。エは「人員の過半で代理可」がH-RED-G-007の主張なので誤り。",
+  "prerequisites": [
+   "教材9.3・11.5・17.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "11.5",
+   "17.2"
+  ],
+  "original_location": "G14-0218（reports/general/14_MJD.md L412-412）; G14-0226（reports/general/14_MJD.md L423-423）; G14-0227（reports/general/14_MJD.md L424-424）; G14-0228（reports/general/14_MJD.md L425-425）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-MJD-GR-001",
+   "H-VAL-G-07"
+  ],
+  "common_errors": "統合仮説の登録を「旧仮説の置き換え」と読みイを選ぶ。",
+  "conditions": "H-VAL-G-07の採否は今後の独立検証で決まる（教材9.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q043",
+  "answer": "(a)H-MJD-G-01は「親会社開発に依存する受託構造」（売上の大部分を親会社の開発の進行が決める）。H-RED-G-003は「親会社はアンカー顧客（3〜4割）で、年次の投資変動とは連動しない」。(b)V-RED-G-004で反証され、反例K-RED-G-003が発見元に戻され、再検証V-MJD-GR-001でも反証が維持された。(c)最大の旗艦案件（Torch Tower）は親会社の施行で、親会社は規模の頂点と継続性を与える。",
+  "reasoning": "教材9.1・12.2：H-MJD-G-01は親会社開発に依存する受託構造で、V-RED-G-004（反証）・V-MJD-GR-001（反証を維持）＝contradicts、旧版（G14-0210）。H-RED-G-003の内容（G14-0211）。教材11.1：「親会社開発への強い依存」は成立しないが、規模の頂点は親会社の施行（G14-0230）。教材7.1（G14-0144）。",
+  "prerequisites": [
+   "教材9.1・12.2・11.1節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "12.2",
+   "11.1"
+  ],
+  "original_location": "G14-0210（reports/general/14_MJD.md L404-404）; G14-0211（reports/general/14_MJD.md L405-405）; G14-0230（reports/general/14_MJD.md L429-433）; G14-0144（reports/general/14_MJD.md L265-265）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-MJD-G-01",
+   "H-RED-G-003"
+  ],
+  "common_errors": "改訂を「親会社は重要でない」という意味に読む。",
+  "conditions": "H-RED-G-003の「3〜4割で安定」の当てはまりは未確定（教材9.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q044",
+  "answer": "(1)FY2025の親会社向け売上6,572百万円は設計監理小計の23.3%、進捗度計上額の40.4%（上限）にとどまる（ただし比率は幅でしか示せない）。(2)FY2025の収益計上物件は市街地再開発事業である（施行者と親会社の関与は未確認）。(3)掲載実績40件のうち発注者を判別できる18件中14件が連結外（自社選定の40件の表題からの判別に限られ、受注全体を代表しない。SPC・共同事業という競合仮説も未検定）。",
+  "reasoning": "教材11.1（G14-0230）。教材10.4：発注者の判別は自社が選んだ40件の表題に限られ受注全体の代表ではない（G14-0230）、SPC・共同事業という競合仮説は未検定（G14-0303）。",
+  "prerequisites": [
+   "教材11.1・10.4節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "10.4"
+  ],
+  "original_location": "G14-0230（reports/general/14_MJD.md L429-433）; G14-0303（reports/general/14_MJD.md L617-617）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-MJD-G-01"
+  ],
+  "common_errors": "18件中14件を「受注全体の78%が連結外」と一般化する。",
+  "conditions": "規模の頂点（Torch Tower）は親会社の施行である（教材11.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q045",
+  "answer": "経営層では反例が維持された（当社の役職歴を持つ親会社役員は37名中1名）。社員層では親会社への出向・復職の往来がある。よって往来が伝達経路という部分は残り、判定は混合。旧版H-MJD-G-02（親会社経営層の相当部分が設計出向経験を持つ）は、H-RED-G-004「下向きの経路は恒常的で、上向きは経営層では例外的」に改訂された（未検証）。",
+  "reasoning": "教材11.2（G14-0231）。教材12.3：H-MJD-G-02の主張とV-RED-G-005・V-MJD-GR-002の混合判定（G14-0212）、改訂版H-RED-G-004は未検証（G14-0213）。",
+  "prerequisites": [
+   "教材11.2・12.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "12.3"
+  ],
+  "original_location": "G14-0231（reports/general/14_MJD.md L434-437）; G14-0212（reports/general/14_MJD.md L406-406）; G14-0213（reports/general/14_MJD.md L407-407）",
+  "evidence_ids": [
+   "C-MJD-G-043",
+   "C-MJD-G-044"
+  ],
+  "hypothesis_ids": [
+   "H-MJD-G-02",
+   "H-RED-G-004"
+  ],
+  "common_errors": "経営層の1/37だけを見て「往来はない」と全否定する。",
+  "conditions": "H-RED-G-004の検定にはFY2026以降の公告・役員構成が必要（教材9.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q046",
+  "answer": "施工業（総合建設・設備工事・関電工）では労働が本体に置かれ、命題は一般には成り立たない。一方、不動産集団の中の当社では人員43.2〜53.9%＞売上18.4〜32.0%＞固定資産約3.9%の順序がどの定義の組合せでも保たれ、V-MJD-GR-004は「支持・範囲限定」。命題は不動産業の企業集団に限定し、「子会社が人員の過半」ではなく順序の命題として扱うことになった。",
+  "reasoning": "教材11.4（G14-0233）。教材9.6：H-RED-G-010は範囲を不動産業の集団に限定して登録維持（G14-0219）。教材15.2：X-XG-009〜012は総合建設・設備工事で不成立、商社・エクシオで成立、反例K-XG-008の根拠（G14-0239）。",
+  "prerequisites": [
+   "教材11.4・12.1・15.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.4",
+   "12.1",
+   "15.2"
+  ],
+  "original_location": "G14-0233（reports/general/14_MJD.md L442-445）; G14-0219（reports/general/14_MJD.md L413-413）; G14-0239（reports/general/14_MJD.md L461-463）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-010",
+   "H-MEC-GR-001"
+  ],
+  "common_errors": "反例があるので命題全体が棄却されたと読む。",
+  "conditions": "現行の版は後継H-MEC-GR-001（資産保有型の不動産集団に限定、施工業種を除外）（教材9.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q047",
+  "answer": "H-RED-G-007：親会社セグメントの代理可能性は指標で異なり、人員は子会社が過半を占めるので代理になりうる。H-MJD-GR-001：人員の過半は定義に依存し、設計監理小計が当社売上の最良の代理である。きっかけは、当社の人員シェアが自社公表892名で53.9%、就業人員715人で43.2%と定義によって分かれたこと（V-MJD-GR-003・V-MJD-GR-005、混合）。売上（上限32.0%）と固定資産（約3.9%）の非代用は支持された。",
+  "reasoning": "教材9.1：H-RED-G-007（V-MJD-GR-005＝mixed、旧版）（G14-0217）、H-MJD-GR-001（G14-0218）。教材11.3・12.4（G14-0232）。",
+  "prerequisites": [
+   "教材9.1・12.4・11.3節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "12.4",
+   "11.3"
+  ],
+  "original_location": "G14-0217（reports/general/14_MJD.md L411-411）; G14-0218（reports/general/14_MJD.md L412-412）; G14-0232（reports/general/14_MJD.md L438-441）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-007",
+   "H-MJD-GR-001"
+  ],
+  "common_errors": "H-MJD-GR-001を「人員は過半で代理可」と書く。",
+  "conditions": "H-MJD-GR-001は判定不能のまま（教材9.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q048",
+  "answer": "作成者外のデータで判定できる予測がないため。必要なデータはFY2026〜FY2028の当社の進捗度計上額と、親会社有報の設計監理の営業収益・就業人員で、判定期日は2029年6月。",
+  "reasoning": "教材9.3：V-VAL-G-037は作成者外のデータで判定できる予測がないため判定不能とし、必要なデータはFY2026〜FY2028の当社進捗度計上額と親会社有報の設計監理の営業収益・就業人員、判定期日は2029年6月（G14-0226）。",
+  "prerequisites": [
+   "教材9.3・3.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "3.2"
+  ],
+  "original_location": "G14-0226（reports/general/14_MJD.md L423-423）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-MJD-GR-001"
+  ],
+  "common_errors": "判定不能を「反証」や「支持」と取り違える。",
+  "conditions": "判定不能は支持でも反証でもない状態（教材3.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q049",
+  "answer": "W6Vが、当社のH-MJD-GR-001と東武不動産側の改訂H-TOBU_REAL_ESTATE-GR-001を、同じ親仮説H-RED-G-007の両立する会社別分岐として位置づけ、登録した統合仮説（v4、registered）。分岐変数は、子会社が過半を占める小計の開示の有無と、人員の定義である。採否は今後の独立検証で決まる。",
+  "reasoning": "教材9.3（G14-0227）。原本はH-MJD-GR-001を当社の改訂版として引き続き引用し、H-VAL-G-07の採否は今後の独立検証で決まる（G14-0228）。",
+  "prerequisites": [
+   "教材9.3・12.4節の内容"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "12.4"
+  ],
+  "original_location": "G14-0227（reports/general/14_MJD.md L424-424）; G14-0228（reports/general/14_MJD.md L425-425）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-VAL-G-07",
+   "H-MJD-GR-001",
+   "H-RED-G-007"
+  ],
+  "common_errors": "統合仮説を「支持が確定した上位法則」と読む。",
+  "conditions": "registered（登録済み）であって、検証で支持されたわけではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q050",
+  "answer": "未検証・未判定：H-RED-G-004（未検証）、H-RED-G-005（未検証）、H-MJD-GR-001（独立検証で判定不能、統合仮説H-VAL-G-07が並立）。判定不能：H-MJD-G-04。",
+  "reasoning": "教材14.4：未検証・未判定の仮説はH-RED-G-004、H-RED-G-005、H-MJD-GR-001の3件（G14-0290）。H-MJD-G-04は判定不能（G14-0291）。",
+  "prerequisites": [
+   "教材14.4・1.2節の内容"
+  ],
+  "textbook_sections": [
+   "14.4",
+   "1.2"
+  ],
+  "original_location": "G14-0290（reports/general/14_MJD.md L585-588）; G14-0291（reports/general/14_MJD.md L589-589）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-004",
+   "H-RED-G-005",
+   "H-MJD-GR-001",
+   "H-MJD-G-04"
+  ],
+  "common_errors": "H-RED-G-003を未検証に含める（一部支持されている）。",
+  "conditions": "これらは今後の公告・有報で検定する（教材14.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q051",
+  "answer": "①CMS預け金 ②親会社向け売掛金 ③なし（未検証） ④2026",
+  "reasoning": "教材9.4：H-RED-G-005はCMS預け金と親会社向け売掛金は逆に動き合計は平準化する、検証なし、形成データはFY2016〜FY2025、検定はFY2026以降（G14-0215）。モデル上も未検証（G14-0265）。",
+  "prerequisites": [
+   "教材9.4・11.5節の内容"
+  ],
+  "textbook_sections": [
+   "9.4",
+   "11.5"
+  ],
+  "original_location": "G14-0215（reports/general/14_MJD.md L409-409）; G14-0265（reports/general/14_MJD.md L527-527）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-005"
+  ],
+  "common_errors": "売掛金全体（20,348百万円）と親会社向け売掛金を取り違える。",
+  "conditions": "FY2016〜FY2025は標本内なので、その期間の動きで支持・反証はしない（教材10.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q052",
+  "answer": "内容：職能分岐型の人材形成と、設備系を含む経営層。検証：V-RED-G-007でinconclusive（判定不能）。現状：候補。理由：過去の役員一覧が未取得であるため。",
+  "reasoning": "教材9.5：H-MJD-G-04（v1、候補）はV-RED-G-007で判定不能、過去の役員一覧が未取得（G14-0216）。教材11.5（G14-0291）。",
+  "prerequisites": [
+   "教材9.5・11.5節の内容"
+  ],
+  "textbook_sections": [
+   "9.5",
+   "11.5"
+  ],
+  "original_location": "G14-0216（reports/general/14_MJD.md L410-410）; G14-0291（reports/general/14_MJD.md L589-589）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "職能別採用が観測されたので支持されたと考える。",
+  "conditions": "判定不能は支持でも反証でもない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q053",
+  "answer": "誤り。",
+  "reasoning": "教材9.6：本文執筆後、他社の報告作成者がH-RED-G-010を改訂し、後継版H-MEC-GR-001（v2、registered、最新検証V-VAL-G-035：inconclusive）が現行の版である。「登録維持」は本文執筆時点の処理として読む（G14-0244）。教材12.6：本文への影響は影響なし1件（G14-0245）、本文そのものは変更していない（G14-0243）。",
+  "prerequisites": [
+   "教材9.6・12.6節の内容"
+  ],
+  "textbook_sections": [
+   "9.6",
+   "12.6"
+  ],
+  "original_location": "G14-0244（reports/general/14_MJD.md L482-482）; G14-0245（reports/general/14_MJD.md L484-484）; G14-0243（reports/general/14_MJD.md L478-478）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-010",
+   "H-MEC-GR-001"
+  ],
+  "common_errors": "本文の「登録維持」をそのまま現在の状態とみなす。",
+  "conditions": "後継版でも当社の順序（人員＞売上＞固定資産）は範囲内で成り立つ（教材9.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q054",
+  "answer": "ア",
+  "reasoning": "教材9.1・9.4：本文ではH-MJD-G-03はV-RED-G-006で支持され「登録維持」とされる（G14-0214, G14-0264）。教材9.1の注記：分解済み原本の付録（台帳上の現状）ではcandidate（候補・現行、supports 1）と表示される。教材はどちらが正しいかを判断しない。",
+  "prerequisites": [
+   "教材9.1・9.4・17.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.4",
+   "17.2"
+  ],
+  "original_location": "G14-0214（reports/general/14_MJD.md L408-408）; G14-0264（reports/general/14_MJD.md L526-526）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-MJD-G-03"
+  ],
+  "common_errors": "本文と台帳の表示が一致していると思い込む。",
+  "conditions": "教材は本文の処理を主とし、台帳の表示を併記する（教材9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q055",
+  "answer": "親会社の開発パイプラインDp（アンカー受託、年47〜66億円）とその他の需要Dx（親会社向け以外が過半なのはFY2023以降）が容量L（技術人員715〜892人、育成τ_L≈5年）に流れ込む。Lが処理（進捗度計上額163億円以上）を生み、処理は蓄積W（仕掛・売掛金203億円、τ_W≈0.7〜1.25年）になる。Wは回収されて純資産E（236億円）になり、CMS預け金・分配（純利益の51〜98%）で親会社へ戻る。親会社からは結合G（取締役3/8・出向・賞与負担金）が当社へ向かう。",
+  "reasoning": "教材13.3の流れ1〜4（G14-0247）。教材13.2の変数表（G14-0248〜G14-0256）。",
+  "prerequisites": [
+   "教材13.2・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "13.3"
+  ],
+  "original_location": "G14-0247（reports/general/14_MJD.md L493-506）; G14-0248（reports/general/14_MJD.md L508-508）; G14-0249（reports/general/14_MJD.md L509-509）; G14-0251（reports/general/14_MJD.md L511-511）; G14-0253（reports/general/14_MJD.md L513-513）; G14-0254（reports/general/14_MJD.md L514-514）; G14-0255（reports/general/14_MJD.md L515-515）; G14-0256（reports/general/14_MJD.md L516-516）",
+  "evidence_ids": [
+   "C-RED-G-011",
+   "C-MJD-GR-003",
+   "C-MJD-G-037",
+   "C-MJD-G-043",
+   "C-MJD-GR-013",
+   "C-MJD-GF-002",
+   "M-MJD-G-003",
+   "C-RED-G-014",
+   "C-MJD-G-050",
+   "C-RED-G-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Wを純資産と混同する。Gの向きを逆（当社→親会社）にする。",
+  "conditions": "熱回路の語彙は役割の整理のためだけで、保存則・線形性は仮定しない（教材13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q056",
+  "answer": "892名で割ると約18.25百万円、715人で割ると約22.77百万円。教材の「1人当たり18〜23百万円以上」と一致する。",
+  "reasoning": "16,278÷892＝18.25、16,278÷715＝22.77（百万円）。教材13.2：処理は進捗度計上額で163億円以上、1人当たり18〜23百万円以上（G14-0247, G14-0252）。人員の定義（G14-0053）。",
+  "prerequisites": [
+   "教材13.2・5.4節の内容"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "5.4"
+  ],
+  "original_location": "G14-0252（reports/general/14_MJD.md L512-512）; G14-0247（reports/general/14_MJD.md L493-506）; G14-0053（reports/general/14_MJD.md L111-111）",
+  "evidence_ids": [
+   "M-RED-G-338",
+   "M-MJD-G-001",
+   "M-MJD-GR-005",
+   "C-MJD-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「以上」を落とし、1人当たりの売上そのものと読む（進捗度計上額は売上の下限）。",
+  "conditions": "人員の定義が二つあり、容量Lの水準に約2割の幅がある（教材13.5）。",
+  "check": {
+   "expr": "16278/892",
+   "expected": "18.25",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q057",
+  "answer": "人員は採用・育成の遅れ（数年）を経てしか増えないので、短期の変化は1件当たりの規模と稼働で吸収される。FY2025には売上件数が1,519件から1,464件に減る一方、設計監理の営業収益は増え、増収は1件当たり金額の増加で説明された。",
+  "reasoning": "教材13.3：需要→容量の関係（G14-0257, G14-0258）。教材5.4：設計監理の営業収益26,362→28,247百万円、売上件数1,519→1,464件、増収理由は1件当たり金額の増加（G14-0054）。",
+  "prerequisites": [
+   "教材13.3・5.4節の内容"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "5.4"
+  ],
+  "original_location": "G14-0258（reports/general/14_MJD.md L519-519）; G14-0257（reports/general/14_MJD.md L518-518）; G14-0054（reports/general/14_MJD.md L112-117）",
+  "evidence_ids": [
+   "C-MJD-GR-001",
+   "M-MJD-GR-001",
+   "M-MJD-GR-002",
+   "M-MJD-GR-003",
+   "M-MJD-GR-004",
+   "C-MJD-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "需要増は即座に人員増で吸収されると考える。",
+  "conditions": "容量の時間遅れは定性的な観察だけで定量の検定はしていない（教材11.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q058",
+  "answer": "(1)保存則はない（分配・減資は意思決定で、資本はFY2017のように不連続に変わる）。(2)売上高の直接値がなく、処理量は下限と上限で挟むだけ。(3)人員の定義が二つあり、容量Lの水準に約2割の幅がある。(4)τ_Wは約0.6〜1.3年の幅でしか示せず、回収の遅れと請求前の遅れを分けられない。(5)案件の質や技術の間接価値が変数に入っていない。(6)標本は公告10期（売上相当は5期）と短く、危機の局面（COVID期）を1回しか含まない。",
+  "reasoning": "教材13.5（G14-0269〜G14-0274）。教材13.2：保存則や線形性は仮定しない（G14-0246）。",
+  "prerequisites": [
+   "教材13.5・13.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "13.2"
+  ],
+  "original_location": "G14-0269（reports/general/14_MJD.md L533-533）; G14-0270（reports/general/14_MJD.md L534-534）; G14-0271（reports/general/14_MJD.md L535-535）; G14-0272（reports/general/14_MJD.md L536-536）; G14-0273（reports/general/14_MJD.md L537-537）; G14-0274（reports/general/14_MJD.md L538-538）; G14-0246（reports/general/14_MJD.md L490-491）",
+  "evidence_ids": [
+   "C-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "熱回路のように保存則で数値を予測できると考える。",
+  "conditions": "モデルは等価構造モデル（定性＋一部定量）で、法則ではない（教材13）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q059",
+  "answer": "異業種共通モデルの主駆動は外部価格の変化ΔPと価格改定の遅れτだが、当社の主駆動は価格ではなく需要量（Dp、Dx）と人員容量Lである。価格は親会社との交渉で決まり、ΔPの経路は観測されていない。共通モデルは当社を「子会社単体の財務が欠測する固有モデル維持企業」としており、本報告も固有モデルを維持する。",
+  "reasoning": "教材13.5・15.2（G14-0276）。教材13.5：共通モデルは当社を固有モデル維持企業とし、本報告も固有モデルを維持（G14-0278）。",
+  "prerequisites": [
+   "教材13.5・15.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "15.2"
+  ],
+  "original_location": "G14-0276（reports/general/14_MJD.md L542-542）; G14-0278（reports/general/14_MJD.md L547-547）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "当社でも価格改定の遅れが主駆動だと考える。",
+  "conditions": "取引価格は交渉で決まる（教材4.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q060",
+  "answer": "売上の直接値がなく、売上は下限（進捗度計上額）と上限（設計監理小計）で挟むしかないから。Wを下限で割ると回転期間の上限、上限で割ると下限が得られ、τ_Wはその間の幅として示される。",
+  "reasoning": "教材13.3の式（G14-0099, G14-0272）。教材10.2・13.5：処理量は下限と上限で挟むだけ（G14-0270）。教材5.3：売掛金／進捗度計上額1.10〜1.30倍、売掛金／設計監理小計0.63〜0.72倍（G14-0099）。",
+  "prerequisites": [
+   "教材13.3・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "5.3"
+  ],
+  "original_location": "G14-0272（reports/general/14_MJD.md L536-536）; G14-0099（reports/general/14_MJD.md L181-181）; G14-0270（reports/general/14_MJD.md L534-534）",
+  "evidence_ids": [
+   "C-MJD-GF-002",
+   "C-MJD-GR-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "式を新しい数値を作るためのものと考える。",
+  "conditions": "この式は原本の幅がどう作られたかを示すもので、回収の遅れと請求前の遅れは分けられない（教材13.3・13.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q061",
+  "answer": "(a)アンカー受託と非連動（範囲つき：当社単体で親会社向け以外が過半と言えるのはFY2023以降、「3〜4割で安定」は未確定）、資本・資金の親会社近接（V-RED-G-006）。(b)預け金と売掛金の逆相関（H-RED-G-005）。(c)人員の代理可能性（H-MJD-GR-001、V-VAL-G-037、判定期日2029-06）と職能分岐型の人材形成（H-MJD-G-04）。(d)容量の時間遅れ（定量の検定なし）。",
+  "reasoning": "教材11.5の表（G14-0263〜G14-0267, G14-0291）。教材13.4の要約。",
+  "prerequisites": [
+   "教材11.5・13.4節の内容"
+  ],
+  "textbook_sections": [
+   "11.5",
+   "13.4"
+  ],
+  "original_location": "G14-0263（reports/general/14_MJD.md L525-525）; G14-0264（reports/general/14_MJD.md L526-526）; G14-0265（reports/general/14_MJD.md L527-527）; G14-0266（reports/general/14_MJD.md L528-528）; G14-0267（reports/general/14_MJD.md L529-529）; G14-0291（reports/general/14_MJD.md L589-589）",
+  "evidence_ids": [
+   "C-MJD-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "容量の時間遅れを「検証で支持された」と誤る。",
+  "conditions": "支持された部分も法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q062",
+  "answer": "セグメント単位ではFY2004〜FY2019の各年に外部顧客が過半と言える（当社単体ではない）。当社単体では、親会社向けの比率の上限が50%を切ったFY2023以降についてだけ「親会社向け以外が過半」と言える。FY2021・FY2022は親会社が過半だった可能性を排除できず、FY2001〜FY2020の当社単体の比率は分からない。",
+  "reasoning": "教材14.3：セグメント単位ではFY2004〜FY2019、当社単体ではFY2023以降についてだけ言える（G14-0143, G14-0144）。教材14.1：当社単体の比率はFY2021以降の5期しかなく、FY2001〜FY2020は分からない（G14-0305）。",
+  "prerequisites": [
+   "教材14.3・7.1・14.1節の内容"
+  ],
+  "textbook_sections": [
+   "14.3",
+   "7.1",
+   "14.1"
+  ],
+  "original_location": "G14-0143（reports/general/14_MJD.md L261-264）; G14-0144（reports/general/14_MJD.md L265-265）; G14-0305（reports/general/14_MJD.md L619-619）",
+  "evidence_ids": [
+   "C-RED-G-010",
+   "C-RED-G-012",
+   "C-MJD-GF-001",
+   "C-MJD-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セグメント単位の結果を当社単体の全期間に広げる。",
+  "conditions": "親会社以外のグループ会社向け売上は一部しか開示されないため、連結外だけの比率はさらに小さくなりうる（教材13.2、G14-0250）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q063",
+  "answer": "「親会社向け以外」には、親会社以外のグループ会社（兄弟会社）向けの売上も含まれるが、それは一部しか開示されない（例：FY2025のサンシャインシティ向け548,527千円）。そのため連結外の顧客だけの比率は、親会社向け以外の比率より小さくなりうる。",
+  "reasoning": "教材13.2：親会社以外のグループ会社向け売上は一部しか開示されないため、連結外だけの比率はこれより小さくなりうる（G14-0250）。教材4.5：兄弟会社向けはFY2016丸の内熱供給向け293,994千円、FY2025サンシャインシティ向け548,527千円（G14-0140）。",
+  "prerequisites": [
+   "教材13.2・4.5節の内容"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "4.5"
+  ],
+  "original_location": "G14-0250（reports/general/14_MJD.md L510-510）; G14-0140（reports/general/14_MJD.md L257-257）",
+  "evidence_ids": [
+   "C-RED-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「親会社向け以外」＝「連結外」と同一視する。",
+  "conditions": "FY2021・FY2022はDxが過半かどうか自体が決まらない（教材13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q064",
+  "answer": "(1)1.35倍。(2)1.3倍を超え、件数減少・単価上昇も続いているので、将来像2「案件の大型化と回収の遅れ」の引き金に当たる。その場合、蓄積Wが膨らみCMS預け金が減る（H-RED-G-005の逆相関が働く局面）。追加で、CMS預け金が現金預金を下回るかを見る。下回れば資金近接管理の形（H-MJD-G-03）が変わる兆候となる。",
+  "reasoning": "21,600÷16,000＝1.35。教材16.1の将来像2：引き金は売上件数の減少と単価の上昇が続き売掛金/進捗度計上額が1.3倍を超えること。その場合Wが膨らみCMS預け金が減り、預け金が現金預金を下回ればH-MJD-G-03の形が変わる兆候（G14-0281）。将来像は予測ではなく条件付き（G14-0279）。",
+  "prerequisites": [
+   "教材16.1・16.2・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "13.3"
+  ],
+  "original_location": "G14-0281（reports/general/14_MJD.md L558-560）; G14-0279（reports/general/14_MJD.md L551-551）",
+  "evidence_ids": [
+   "C-MJD-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-005",
+   "H-MJD-G-03"
+  ],
+  "common_errors": "引き金が観測されたことを「H-RED-G-005が支持された」と即断する。",
+  "conditions": "将来像は予測ではない。FY2026以降の値は標本外として仮説の検定に使う（教材16.2）。",
+  "check": {
+   "expr": "21600/16000",
+   "expected": "1.35",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "売掛金21,600百万円・進捗度計上額16,000百万円・件数と単価の動きは教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G14-Q065",
+  "answer": "(1)約29.1%で35%を下回るので、将来像1「旗艦案件の端境期」の引き金に当たる。(2)約11.52%減。2期で10%以上減ったので、旗艦案件への量的依存が見かけ以上に大きかったことになり、H-RED-G-003の反証条件の点検が必要になる。",
+  "reasoning": "(1)4,800÷16,500×100＝29.09%。(2)(16,500−14,600)÷16,500×100＝11.52%。教材16.1の将来像1：Torch Tower竣工後に比率が35%を下回る場合、進捗度計上額が維持されればH-RED-G-003の支持が強まり、2期で10%以上減れば量的依存が大きかったことになり反証条件の点検が必要（G14-0280）。",
+  "prerequisites": [
+   "教材16.1・10.3節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "10.3"
+  ],
+  "original_location": "G14-0280（reports/general/14_MJD.md L553-557）; G14-0223（reports/general/14_MJD.md L418-418）",
+  "evidence_ids": [
+   "C-MJD-GR-011"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-003"
+  ],
+  "common_errors": "比率が35%を下回っただけで「連結外の需要が自立した基盤」と確定させる（進捗度計上額の維持が条件）。",
+  "conditions": "引き金はTorch Towerの竣工（2028年予定）後に限られる。将来像は予測ではない（教材16.1）。",
+  "check": {
+   "expr": "(16500-14600)/16500*100",
+   "expected": "11.52",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "親会社向け売上4,800百万円・進捗度計上額16,500→14,600百万円は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G14-Q066",
+  "answer": "(1)約18.18%。(2)将来像3「人員容量の制約」の引き金（受注件数増・就業人員横ばい）に当たり、稼働が上がって利益率の上限が上がる、外注・設計監修型の業務の比率が上がる可能性がある、と読む。ただし人員の定義差（892名と715人）の解明が先に必要である。",
+  "reasoning": "3,000÷16,500×100＝18.18%（教材5.3：実績の利益率上限は15.9〜19.3%、G14-0100）。教材16.1の将来像3（G14-0282）。教材16.2の手順5：人員の定義を先にそろえる。",
+  "prerequisites": [
+   "教材16.1・16.2・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "5.3"
+  ],
+  "original_location": "G14-0282（reports/general/14_MJD.md L561-563）; G14-0100（reports/general/14_MJD.md L182-182）",
+  "evidence_ids": [
+   "C-MJD-GR-011",
+   "C-MJD-GR-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "利益率上限を実際の利益率と読む（進捗度計上額は売上の下限）。",
+  "conditions": "将来像は予測ではない。仮定値の結果を実データの判定に使わない。",
+  "check": {
+   "expr": "3000/16500*100",
+   "expected": "18.18",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "受注件数・就業人員の動き、当期純利益3,000百万円・進捗度計上額16,500百万円は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G14-Q067",
+  "answer": "構造変化とは区別して読むべきである。将来像4「本店移転の一時費用」に当たり、当期純利益と分配率が一時的に変動すると予想されている。手順6のとおり、本店移転のような一時費用を構造変化から除いて評価する。移転はFY2025の繰延税金資産の「本社移転関連費用」160,585千円にも痕跡がある。",
+  "reasoning": "教材16.1の将来像4：FY2026の決算公告に移転関連の費用・資産除去が計上されたら、当期純利益と分配率が一時的に変動し、構造変化とは区別して読む（G14-0283）。教材16.2の手順6。教材5.4・6.4：繰延税金資産の本社移転関連費用（G14-0056）、本店移転（G14-0061）。",
+  "prerequisites": [
+   "教材16.1・16.2・6.4節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "6.4"
+  ],
+  "original_location": "G14-0283（reports/general/14_MJD.md L564-566）; G14-0056（reports/general/14_MJD.md L119-119）; G14-0061（reports/general/14_MJD.md L130-130）",
+  "evidence_ids": [
+   "C-MJD-G-034",
+   "C-MJD-GR-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "利益の減少をただちに受託構造の悪化と読む。",
+  "conditions": "新本店は2027年1月5日から業務開始と公表（教材4.2）。賃貸条件は未確認。",
+  "check": null,
+  "assumed_values_note": "FY2026の当期純利益2,100百万円と費用計上の状況は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G14-Q068",
+  "answer": "(a)資金の戻り路が変わる。(b)資本は親・労働は子の配置そのものは、人員と資産の配置が変わらない限り維持される。注意：将来像5が引くH-RED-G-010は旧版で、現行の版はH-MEC-GR-001である。",
+  "reasoning": "教材16.1の将来像5：引き金はCMSからの離脱または分配率の大きな変更、資金の戻り路が変わるが配置は維持される（G14-0284）。教材16.1の注意・9.6：H-RED-G-010は旧版、現行はH-MEC-GR-001（G14-0244）。",
+  "prerequisites": [
+   "教材16.1・9.6節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "9.6"
+  ],
+  "original_location": "G14-0284（reports/general/14_MJD.md L567-569）; G14-0244（reports/general/14_MJD.md L482-482）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-RED-G-010",
+   "H-MEC-GR-001"
+  ],
+  "common_errors": "CMS離脱で「資本は親、労働は子」も崩れると考える。",
+  "conditions": "将来像は引き金が観測された場合の条件付きの読みで、予測ではない（教材16.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q069",
+  "answer": "誤り。",
+  "reasoning": "教材16.1：将来像は予測ではなく、観測可能な引き金とその場合に予想される構造上の変化の組合せであり、引き金が起きると原本が予測しているわけではない（G14-0279）。35%は将来像1の引き金の条件（G14-0280）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G14-0279（reports/general/14_MJD.md L551-551）; G14-0280（reports/general/14_MJD.md L553-557）",
+  "evidence_ids": [
+   "C-MJD-GR-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "引き金の条件を予測値と読む。",
+  "conditions": "将来像は株価や企業の優劣には触れない（教材16.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q070",
+  "answer": "結論してはいけない。手順1（境界を確かめる）：セグメントには当社以外の子会社（メック・デザイン・インターナショナル、不動産仲介、駐車場運営）が含まれ、セグメント値は当社の値ではない。実際、FY2023〜FY2025の営業利益の伸びは「流通事業の増益」と説明されている。手順2（売上を挟む）：当社については進捗度計上額（下限）と設計監理小計（上限）を取って幅で見る必要がある。",
+  "reasoning": "教材16.2の手順1・2（G14-0009, G14-0300）。教材5.5：セグメント全体の営業利益の伸びは流通事業の増益と説明され、当社の収益力の変化と読まない（G14-0117）。進捗度計上額は売上の下限（G14-0097）。",
+  "prerequisites": [
+   "教材16.2・5.5・2.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "5.5",
+   "2.2"
+  ],
+  "original_location": "G14-0009（reports/general/14_MJD.md L16-16）; G14-0117（reports/general/14_MJD.md L209-209）; G14-0300（reports/general/14_MJD.md L614-614）; G14-0097（reports/general/14_MJD.md L179-179）",
+  "evidence_ids": [
+   "C-MJD-G-023",
+   "C-MJD-GR-005",
+   "C-RED-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セグメントの値を当社の値と読む。",
+  "conditions": "当社単体の決算公告には損益計算書がなく、営業利益は単体で欠測する（教材2.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q071",
+  "answer": "(a)売上高・営業利益・配当・設備投資は単体で欠測し、売上は下限・上限で扱った。(b)財務史は2001年以降、しかもFY2016以降に限られ、当社単体の親会社比率はFY2021以降の5期しかない（FY2023は下限側未算出、FY2001〜FY2020は不明）。(c)歴代社長の一覧と経歴、危機・失敗・行政処分・訴訟の独立資料、報道が未取得で、公式資料（成功した竣工物件の年表である公式沿革など）に偏っている。(d)建設費・人手不足・働き方規制、競合の規模、公共発注の制度は未取得で、影響を推定しない。",
+  "reasoning": "教材14.1（G14-0300, G14-0008, G14-0305, G14-0302, G14-0201）。教材2.4：公式沿革は成功した竣工物件の年表で危機・失敗の記載はなく、報道・行政処分・訴訟の独立資料はほとんど探索できていない（G14-0017）。",
+  "prerequisites": [
+   "教材14.1・2.4節の内容"
+  ],
+  "textbook_sections": [
+   "14.1",
+   "2.4"
+  ],
+  "original_location": "G14-0300（reports/general/14_MJD.md L614-614）; G14-0008（reports/general/14_MJD.md L15-15）; G14-0305（reports/general/14_MJD.md L619-619）; G14-0302（reports/general/14_MJD.md L616-616）; G14-0017（reports/general/14_MJD.md L35-35）; G14-0201（reports/general/14_MJD.md L363-366）",
+  "evidence_ids": [
+   "C-MJD-G-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "欠測を「影響なし」や「ゼロ」と扱う。",
+  "conditions": "外部変数の影響を推定しないのは、未取得であるため（教材5.7）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q072",
+  "answer": "冒頭：「W7修正版・独立再検証済み」（監査AUDIT-general-B5-W7はneeds_fix、修正MJD-general-W7FIX、再検証AUDIT-general-R4-W7はpass_with_minor）。末尾：独立監査AUDIT-general-B5-W7（needs_fix：major 1・minor 2）への対応を修正記録に記し、「本修正版は再検証待ちである」。",
+  "reasoning": "教材14.5：冒頭の状態表示（G14-0001）と、主な限界の末尾の「再検証待ち」の記述（G14-0307）は時点が異なり、教材は冒頭の状態表示と併せて読むことを勧める。",
+  "prerequisites": [
+   "教材14.5・1.3節の内容"
+  ],
+  "textbook_sections": [
+   "14.5",
+   "1.3"
+  ],
+  "original_location": "G14-0001（reports/general/14_MJD.md L2-2）; G14-0307（reports/general/14_MJD.md L622-622）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "末尾の記述だけを見て、再検証が行われていないと判断する。",
+  "conditions": "未解決の指摘が残っている（教材1.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q073",
+  "answer": "当社は職能別の入口で採用し、総合職として一括採用して配属する形ではない。東武不動産の総合職型の前提とは逆なので、総合職・汎用人材の前提の転用（X-RED-G-008）は適用外とされた。資産の容量・流量モデル（X-RED-G-002）も、当社が資産を持たないので適用外。東武の代理可能性仮説の当社への適用（X-RED-G-005）は部分支持で、当社発の仮説の東武への転用はH-MJD-G-01が部分支持（X-RED-G-006）、H-MJD-G-03が提案のまま（X-RED-G-007）。",
+  "reasoning": "教材4.6・15.1：職能別採用で東武不動産の総合職型とは逆（G14-0149）。教材10.5：X-RED-G-002・X-RED-G-008は適用外（G14-0237）、X-RED-G-005は部分支持（G14-0236）、X-RED-G-006・X-RED-G-007（G14-0238）。",
+  "prerequisites": [
+   "教材15.1・4.6・10.5節の内容"
+  ],
+  "textbook_sections": [
+   "15.1",
+   "4.6",
+   "10.5"
+  ],
+  "original_location": "G14-0149（reports/general/14_MJD.md L277-277）; G14-0237（reports/general/14_MJD.md L455-457）; G14-0236（reports/general/14_MJD.md L453-454）; G14-0238（reports/general/14_MJD.md L458-460）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "東武不動産の総合職型の前提をそのまま当社に当てはめる。",
+  "conditions": "採用人数・倍率は未確認（教材4.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q074",
+  "answer": "ウ",
+  "reasoning": "教材10.5：X-XG-035（主要顧客比率は親の投資と連動しない、H-EIC-G-009）は支持（G14-0235）。アのX-RED-G-002は当社が資産を持たないので適用外（G14-0237）。イのX-XG-009〜012は総合建設・設備工事で不成立（G14-0239）。エのX-RED-G-007は提案のまま（G14-0238）。",
+  "prerequisites": [
+   "教材10.5・15.2節の内容"
+  ],
+  "textbook_sections": [
+   "10.5",
+   "15.2"
+  ],
+  "original_location": "G14-0235（reports/general/14_MJD.md L449-452）; G14-0237（reports/general/14_MJD.md L455-457）; G14-0238（reports/general/14_MJD.md L458-460）; G14-0239（reports/general/14_MJD.md L461-463）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "総合建設・設備工事と商社・エクシオの成否を取り違えイを選ぶ。",
+  "conditions": "転用の結果も検証の一部であり、法則化ではない（教材10.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q075",
+  "answer": "1階差分の相関で調べられ、ρ≦0.29だった（RUN-RED-G-02）。",
+  "reasoning": "教材7.1・10.4：親会社向け売上は親会社の投資の年次変動に連動しない（1階差分ρ≦0.29、RUN-RED-G-02）（G14-0204）。教材10.5：X-XG-035（主要顧客比率は親の投資と連動しない）の転用も支持（G14-0235）。",
+  "prerequisites": [
+   "教材7.1・10.4節の内容"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "10.4"
+  ],
+  "original_location": "G14-0204（reports/general/14_MJD.md L373-379）; G14-0235（reports/general/14_MJD.md L449-452）",
+  "evidence_ids": [
+   "C-RED-G-010",
+   "C-RED-G-012",
+   "C-MJD-GF-001",
+   "C-MJD-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-003"
+  ],
+  "common_errors": "水準どうしの相関と取り違える。",
+  "conditions": "非連動の部分はH-RED-G-003のうち支持された部分（教材9.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q076",
+  "answer": "営業収益26,362→28,247百万円（増）、受注件数1,419→1,448件（増）、売上件数1,519→1,464件（減）。増収は1件当たり金額の増加で説明され、案件が大型化している可能性がある。ほかに売掛金が進捗度計上額の1.25倍に膨らみ、CMS預け金が取得できた9期で最小になった。これらは大型案件の長期化と資金の戻り方の変化を示す候補だが、1期の観測であり、構造変化とは断定しない。",
+  "reasoning": "教材5.4（G14-0054, G14-0059, G14-0060）。教材14.3：最新年度の特徴は1期の観測で構造変化とは断定しない。",
+  "prerequisites": [
+   "教材5.4・14.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "14.3"
+  ],
+  "original_location": "G14-0054（reports/general/14_MJD.md L112-117）; G14-0059（reports/general/14_MJD.md L125-128）; G14-0060（reports/general/14_MJD.md L129-129）",
+  "evidence_ids": [
+   "C-MJD-GR-001",
+   "M-MJD-GR-001",
+   "M-MJD-GR-002",
+   "M-MJD-GR-003",
+   "M-MJD-GR-004",
+   "C-MJD-GR-002",
+   "C-MJD-GR-013",
+   "C-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "1期の観測から「構造が変わった」と断定する。",
+  "conditions": "大型化は「可能性」であり、件数と金額の関係からの推論である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q077",
+  "answer": "市場評価の代わりになるのは親会社の連結開示におけるセグメントの位置づけだけで、それは資本市場の価格形成ではない。他社の株価で代用しない。発行済株式は1株当たり純資産・純利益から逆算して約23,000株と推計された（推計）。",
+  "reasoning": "教材4.1：非上場の100%子会社で株価・時価総額・外部株主による評価は構造的に存在しない（G14-0068）。約23,000株の推計（G14-0069）。他社の株価で代用しない（G14-0071）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G14-0068（reports/general/14_MJD.md L142-142）; G14-0069（reports/general/14_MJD.md L143-143）; G14-0071（reports/general/14_MJD.md L146-146）",
+  "evidence_ids": [
+   "C-MJD-G-036",
+   "C-MJD-G-035"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "親会社の株価を当社の評価として使う。",
+  "conditions": "約23,000株は逆算による推計値。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q078",
+  "answer": "2028年竣工予定、延床約553,000㎡、地上62階。当社は都市計画から監理までを担い、施行者は三菱地所。規模の頂点（最大の旗艦案件）は親会社の施行であることを示し、「依存」は反証されても親会社がアンカー顧客であることの根拠となる。",
+  "reasoning": "教材4.5：Torch Towerは2028年竣工予定、延床約553,000㎡、地上62階、都市計画から監理まで、施行者は三菱地所（G14-0138）、FY2024の収益計上物件（G14-0139）。教材11.1：規模の頂点（Torch Tower）は親会社の施行（G14-0230）。",
+  "prerequisites": [
+   "教材4.5・11.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.5",
+   "11.1"
+  ],
+  "original_location": "G14-0138（reports/general/14_MJD.md L252-252）; G14-0139（reports/general/14_MJD.md L253-256）; G14-0230（reports/general/14_MJD.md L429-433）",
+  "evidence_ids": [
+   "C-MJD-GR-011",
+   "C-MJD-G-025",
+   "C-MJD-G-026",
+   "C-MJD-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "施行者を当社とする。",
+  "conditions": "将来像1の引き金はTorch Towerの竣工後の比率（教材16.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q079",
+  "answer": "(a)大手町ゲートビルディング13〜17階、2027年1月5日から業務開始と公表。(b)同ビルは三菱地所が開発し当社が設計・監理したもので、当社は自ら設計した親会社開発ビルのテナントになる（親会社・設計会社・ビルの三者が一体）。(c)FY2025決算公告の繰延税金資産に「本社移転関連費用」160,585千円が含まれる。",
+  "reasoning": "教材4.2（G14-0055）、教材5.4（G14-0056）、教材6.4（G14-0061）。",
+  "prerequisites": [
+   "教材4.2・5.4・6.4節の内容"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "5.4",
+   "6.4"
+  ],
+  "original_location": "G14-0055（reports/general/14_MJD.md L118-118）; G14-0056（reports/general/14_MJD.md L119-119）; G14-0061（reports/general/14_MJD.md L130-130）",
+  "evidence_ids": [
+   "C-MJD-GR-008",
+   "C-MJD-G-034",
+   "C-MJD-GR-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本店移転をFY2025中に完了したと誤る。",
+  "conditions": "賃貸条件は未確認（教材6.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q080",
+  "answer": "不一致とは読まない。「法人としての独立」と「グループ内機能」という二面を表した表現の差と読む。社員層では設計と親会社の間で双方向に人が動く（V-MJD-GR-002）など、グループ内機能の面が実在する。",
+  "reasoning": "教材6.5：公式発信は専門職能の協働と親会社グループの一員であることを強調し、「独立」の語は法人としての独立とグループ内機能の二面を表した表現の差と読む（G14-0194）。中堅期の親会社出向は双方向の往来（G14-0162）。",
+  "prerequisites": [
+   "教材6.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.5"
+  ],
+  "original_location": "G14-0194（reports/general/14_MJD.md L346-346）; G14-0162（reports/general/14_MJD.md L296-296）",
+  "evidence_ids": [
+   "C-MJD-G-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「独立」の語を理由に親会社との結合が弱いと読む。",
+  "conditions": "出向の実施率・人数は未確認で、採用広報が選んだ事例である（教材6.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q081",
+  "answer": "分社後しばらくは、当社の社長が親会社の専務執行役員（設計監理事業部門担当）を兼ねる（FY2005）など、経営トップ層が親会社の執行役員が兼ねる「親会社の一部門長」に近い位置にあった。近年（2026年4月）は取締役8名のうち5名が社内の専務・常務執行役員で過半を占め、親会社の役職者3名が監督・調整の役を担う形に変わった。",
+  "reasoning": "教材4.4：兼務の濃さは時期によって異なる（G14-0120）、取締役構成（G14-0057）、原本の考察（G14-0124）。",
+  "prerequisites": [
+   "教材4.4節の内容"
+  ],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "G14-0120（reports/general/14_MJD.md L216-220）; G14-0124（reports/general/14_MJD.md L225-225）; G14-0057（reports/general/14_MJD.md L120-122）",
+  "evidence_ids": [
+   "C-RED-G-017",
+   "C-MJD-G-017",
+   "C-MJD-G-018",
+   "C-MJD-G-050",
+   "C-MJD-G-056",
+   "C-MJD-G-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "親会社の役員が今も取締役の過半を占めると誤る。",
+  "conditions": "歴代社長の一覧、現社長の経歴は未確認で、経営判断の個人帰属は行わない（教材4.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q082",
+  "answer": "事業執行の軸：職能（意匠・構造・設備・CM・都市）を軸に、部長級が執行役員を兼ねる。資金と最上位の監督の軸：親会社（CMS、取締役3名、100%株主）とつながる。",
+  "reasoning": "教材4.3の表（G14-0132）。CMS参加と取引価格の注記（G14-0130）。",
+  "prerequisites": [
+   "教材4.3節の内容"
+  ],
+  "textbook_sections": [
+   "4.3"
+  ],
+  "original_location": "G14-0132（reports/general/14_MJD.md L236-238）; G14-0130（reports/general/14_MJD.md L233-233）",
+  "evidence_ids": [
+   "C-MJD-G-012",
+   "C-MJD-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "二つの軸を「国内と海外」などと取り違える。",
+  "conditions": "専門職位の権限の実態は未確認（教材4.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q083",
+  "answer": "①W1 ②異業種検証 ③発見元 ④独立検証",
+  "reasoning": "教材2.4・10.1：W1で独立初期考察を凍結し、クラスタ検証（XFER-general-RED-W2）と異業種検証（XFER-general-CROSS-W4）を行い、W5で反例が戻された仮説を発見元で再検証した（G14-0014）。W6Vの独立検証V-VAL-G-037（G14-0226）。W7修正の再取得（G14-0013）。",
+  "prerequisites": [
+   "教材2.4・10.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "10.1"
+  ],
+  "original_location": "G14-0014（reports/general/14_MJD.md L31-31）; G14-0013（reports/general/14_MJD.md L26-30）; G14-0226（reports/general/14_MJD.md L423-423）",
+  "evidence_ids": [
+   "S-RED-G-023",
+   "S-RED-G-024",
+   "S-MJD-G-006",
+   "S-RED-G-019",
+   "S-MJD-GR-003",
+   "M-MJD-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "共有仮説を参照してから初期考察を書いたと誤解する。",
+  "conditions": "初期考察は共有仮説を参照する前に凍結された（教材8.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q084",
+  "answer": "(1)親会社依存：W1は「親会社開発への依存」を中心に置いたが、本報告は「アンカー顧客型」を採った。(2)兄弟会社向け売上：W1の主張C-MJD-G-015は金額の対応が逆で、C-RED-G-016の対応（FY2016が丸の内熱供給向け293,994千円、FY2025がサンシャインシティ向け548,527千円）を採った。(3)社員数：W1は892名を唯一の値としたが、就業人員715人を併記した。（ほかに、第122期有報を「テキスト層なし」としたがW5で読めた、法人番号は記載があるが照合していない。）",
+  "reasoning": "教材12.5の表（G14-0241）。教材4.5：兄弟会社向けの訂正（G14-0140）。",
+  "prerequisites": [
+   "教材12.5・4.5節の内容"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "4.5"
+  ],
+  "original_location": "G14-0241（reports/general/14_MJD.md L467-472）; G14-0140（reports/general/14_MJD.md L257-257）",
+  "evidence_ids": [
+   "C-RED-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "兄弟会社向けの年と会社の対応を逆に覚える。",
+  "conditions": "原本は採用した側を明示して記録している（教材12.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q085",
+  "answer": "自社沿革は親会社の開発史を自社の歴史として書いており、社内設計部門が各物件をどの範囲まで設計したかを沿革からは区別できないから。設計部門の規模・損益も未確認である。",
+  "reasoning": "教材4.2：自社沿革は親会社の開発史を自社の歴史として書き、設計範囲は区別できない（G14-0022）。したがって分社前は同じ法人の中にあった時代としてだけ確認できる（G14-0023）。",
+  "prerequisites": [
+   "教材4.2・4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "4.1"
+  ],
+  "original_location": "G14-0022（reports/general/14_MJD.md L45-45）; G14-0023（reports/general/14_MJD.md L46-46）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "沿革に並ぶ親会社の主要開発をすべて当社（設計部門）の設計実績と読む。",
+  "conditions": "沿革は自社の開示であり、成功した竣工物件の年表である（教材2.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q086",
+  "answer": "(1)1890年に起点を置く親会社の社内設計組織を2001年に法人として切り出した100%子会社で、株価・外部株主による評価はない。(2)親会社は旗艦案件と継続的受託を与えるアンカー顧客で、「依存」仮説は反証された。ただし当社単体で親会社向け以外が過半と言えるのはFY2023以降で、「3〜4割で安定」の当てはまりは未確定。(3)資本と土地を持たない労働の容器で、容量（職能別人員）は時間遅れが大きく、余剰資金は親会社へ戻る。(4)順序（人員＞売上＞固定資産）は人員の定義を変えても保たれるが、人員の「過半」は定義に依存する。",
+  "reasoning": "教材17.1・1.2（G14-0286, G14-0287, G14-0289）。",
+  "prerequisites": [
+   "教材17.1・1.2節の内容"
+  ],
+  "textbook_sections": [
+   "17.1",
+   "1.2"
+  ],
+  "original_location": "G14-0286（reports/general/14_MJD.md L574-574）; G14-0287（reports/general/14_MJD.md L575-578）; G14-0289（reports/general/14_MJD.md L584-584）",
+  "evidence_ids": [
+   "C-MJD-G-002",
+   "C-MJD-G-036",
+   "C-RED-G-010",
+   "C-RED-G-012",
+   "C-MJD-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-003",
+   "H-MJD-G-01"
+  ],
+  "common_errors": "「当社は親会社に依存していない」と強めて書く。",
+  "conditions": "結論の多くは証拠の強さが弱（推論・推定・解釈）または仮説・検証の単位に載っており、法則ではない（教材1.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q087",
+  "answer": "進捗度計上額163億円以上（16,278百万円）、純利益26億円（2,639百万円）、売掛金203億円（20,348百万円）、CMS預け金35億円（3,513百万円）。",
+  "reasoning": "教材1.2：FY2025は進捗度計上額が163億円以上、純利益26億円、売掛金203億円、預け金35億円（G14-0288）。教材5.4の値（G14-0052）。",
+  "prerequisites": [
+   "教材1.2・5.4節の内容"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "5.4"
+  ],
+  "original_location": "G14-0288（reports/general/14_MJD.md L579-583）; G14-0052（reports/general/14_MJD.md L102-110）",
+  "evidence_ids": [
+   "C-MJD-GF-002",
+   "C-MJD-GR-001",
+   "C-MJD-GR-008",
+   "M-MJD-G-002",
+   "M-MJD-G-003",
+   "M-MJD-G-004",
+   "M-MJD-G-005",
+   "M-MJD-G-006",
+   "M-RED-G-337",
+   "M-RED-G-338",
+   "C-MJD-G-027",
+   "M-MJD-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "進捗度計上額を売上高と呼ぶ。",
+  "conditions": "FY2025の期末は2026年3月末（教材5.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q088",
+  "answer": "親会社からの出向者に係る賞与の負担金。FY2016〜FY2025の10期すべてで注記され、金額は487〜788百万円。構造モデルでは結合G（取締役3/8・出向・賞与負担金）に入る。",
+  "reasoning": "教材3.1・5.6：出向者賞与負担金はFY2016〜FY2025の10期すべてで注記、487〜788百万円（G14-0172）。教材13.2：結合Gの根拠（G14-0256）。",
+  "prerequisites": [
+   "教材3.1・5.6・13.2節の内容"
+  ],
+  "textbook_sections": [
+   "3.1",
+   "5.6",
+   "13.2"
+  ],
+  "original_location": "G14-0172（reports/general/14_MJD.md L313-313）; G14-0256（reports/general/14_MJD.md L516-516）",
+  "evidence_ids": [
+   "C-RED-G-015",
+   "C-MJD-G-050"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "当社から親会社への出向に係る負担金と取り違える。",
+  "conditions": "出向の実施率・人数は未確認（教材6.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q089",
+  "answer": "確認できていない。分社の目的を当社や親会社が説明した一次資料は得られていない（未確認）。",
+  "reasoning": "教材5.1・14.2：分社の目的を当社や親会社が説明した一次資料は得られていない（G14-0029）。",
+  "prerequisites": [
+   "教材5.1・14.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "14.2"
+  ],
+  "original_location": "G14-0029（reports/general/14_MJD.md L55-55）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "電力の法的分離と同じ形とされたことを、分社の目的の説明と取り違える（それは異業種検証での型の分類）。",
+  "conditions": "型の分類（グループ内の境界変更）と目的の説明は別物（教材5.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q090",
+  "answer": "セグメント単位の比率は、当社以外の子会社も含むセグメントの連結内売上比率で、一点の値（24.6〜40.3%、平均34.8%）。当社単体の比率は、親会社向け売上を進捗度計上額（下限）と設計監理小計（上限）で割った幅（例：FY2025 23.3〜40.4%）。集計単位も分母も異なり、FY2001〜FY2020の当社単体の比率は分からないので、両者を一つの時系列としてつなげられない。",
+  "reasoning": "教材5.1：セグメント単位の値で当社単体ではない（G14-0033）。教材5.3：上限・下限の比率（G14-0097, G14-0098）。教材14.1：分社後のFY2001〜FY2020の当社単体の比率は分からない（G14-0305）。",
+  "prerequisites": [
+   "教材5.1・5.3・14.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "5.3",
+   "14.1"
+  ],
+  "original_location": "G14-0033（reports/general/14_MJD.md L64-65）; G14-0097（reports/general/14_MJD.md L179-179）; G14-0098（reports/general/14_MJD.md L180-180）; G14-0305（reports/general/14_MJD.md L619-619）",
+  "evidence_ids": [
+   "C-RED-G-010",
+   "C-RED-G-012",
+   "C-MJD-GF-001",
+   "M-MJD-GF-001",
+   "M-MJD-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "値の水準が近いことを理由に同じ系列として扱う。",
+  "conditions": "当社単体の比率はFY2021以降の5期だけで、FY2023は下限側を算出していない（教材14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q091",
+  "answer": "分社は新事業の創業ではなく、既存の社内機能を法人として切り出した再編で、資本と土地・建物は親会社に残り、設計の人員が子会社に移ったから。その結果、当社の固定資産は総資産の約1割で、有形固定資産は213百万円にとどまる。外部資金を必要とせず、余剰は預け金と分配で親会社に戻るので、容量の制約は資本ではなく人員である。",
+  "reasoning": "教材8.2：分社は既存の社内機能を切り出した再編で、資本と土地・建物は親会社に残り設計の人員が子会社に移った。これがH-RED-G-010の起点（G14-0028）。教材5.3：固定資産は総資産の約1割、有形固定資産213百万円（G14-0105）。教材13.3：外部資金を必要とせず、余剰は親会社に戻り、容量の制約は資本ではなく人員（G14-0260）。",
+  "prerequisites": [
+   "教材8.2・5.3・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "8.2",
+   "5.3",
+   "13.3"
+  ],
+  "original_location": "G14-0028（reports/general/14_MJD.md L54-54）; G14-0105（reports/general/14_MJD.md L187-187）; G14-0260（reports/general/14_MJD.md L521-521）",
+  "evidence_ids": [
+   "C-MJD-G-029"
+  ],
+  "hypothesis_ids": [
+   "H-RED-G-010"
+  ],
+  "common_errors": "分社を新事業の創業と読む。",
+  "conditions": "H-RED-G-010は旧版で、現行の版はH-MEC-GR-001（教材9.6）。分社の目的を説明した一次資料はない（教材5.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q092",
+  "answer": "事業は建築・土木の設計監理と各種コンサルティング。価値連鎖では、親会社の開発（資本・土地・事業リスク）と施工会社（工事）の間にある専門サービス（原本の考察）。収益は履行義務の進捗に応じて認識し、工事損失引当金を計上する。",
+  "reasoning": "教材2.1：事業内容（G14-0135）、価値連鎖での位置は原本の考察（G14-0142）、収益認識と工事損失引当金（G14-0136）。",
+  "prerequisites": [
+   "教材2.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.1"
+  ],
+  "original_location": "G14-0135（reports/general/14_MJD.md L243-243）; G14-0136（reports/general/14_MJD.md L244-244）; G14-0142（reports/general/14_MJD.md L260-260）",
+  "evidence_ids": [
+   "C-MJD-G-027",
+   "C-MJD-G-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "当社を施工（工事）まで担う会社と誤る。",
+  "conditions": "価値連鎖での位置づけは原本の考察である（教材2.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q093",
+  "answer": "各段落で【観測事実】【考察】【仮説】【検証結果】【限界】【結論】を分けて示し、数値と重要な主張に証拠IDを付ける。株価の予測、個人への助言、企業の順位付けは行わない。主な資料は、当社の決算公告10期、親会社有報、当社サイトの会社概要・沿革・役員一覧・経営理念・採用情報、国会会議録（W5で第122期有報、本店移転の告知、プロジェクト一覧40件のDATA欄、NEWS一覧の表題を追加）。",
+  "reasoning": "教材1.3（G14-0002）。教材2.4：主な資料（G14-0011）、W5の追加資料（G14-0012）。",
+  "prerequisites": [
+   "教材1.3・2.4節の内容"
+  ],
+  "textbook_sections": [
+   "1.3",
+   "2.4"
+  ],
+  "original_location": "G14-0002（reports/general/14_MJD.md L4-4）; G14-0011（reports/general/14_MJD.md L20-20）; G14-0012（reports/general/14_MJD.md L21-25）",
+  "evidence_ids": [
+   "S-MJD-G-006",
+   "S-RED-G-020",
+   "S-RED-G-001",
+   "S-MJD-G-009",
+   "S-MEC-G-001",
+   "S-MJD-G-001",
+   "S-MJD-G-013",
+   "S-MJD-G-018",
+   "S-MJD-GR-001",
+   "S-MJD-GR-002",
+   "S-MJD-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "原本が企業の優劣を評価していると考える。",
+  "conditions": "資料は公式資料に偏っている（教材14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q094",
+  "answer": "H-TOBU_REAL_ESTATE-G-02（v1・東武W1）は「親セグメント指標は子会社の代理にならない」とする仮説で、当社側の再検証V-MJD-GR-003は混合（mixed）。現状は旧版（東武側でv3に改訂済み）。W7修正の注は、当社単体の親会社比率を上限・下限の両側で示す主張C-MJD-GF-001の追加にもとづき、「3〜4割で安定」が当社単体の値と合わないことを注記した。",
+  "reasoning": "教材9.1の表（G14-0220）。教材8.3：W7修正でC-MJD-GF-001が加わり、H-RED-G-003の「3〜4割で安定」が当社単体の値と合わないことが注記された（G14-0221, G14-0222）。",
+  "prerequisites": [
+   "教材9.1・8.3・12.1節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "8.3",
+   "12.1"
+  ],
+  "original_location": "G14-0220（reports/general/14_MJD.md L414-414）; G14-0221（reports/general/14_MJD.md L416-416）; G14-0222（reports/general/14_MJD.md L417-417）",
+  "evidence_ids": [
+   "C-MJD-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-TOBU_REAL_ESTATE-G-02",
+   "H-RED-G-003"
+  ],
+  "common_errors": "H-TOBU_REAL_ESTATE-G-02を「当社で支持された」と誤る。",
+  "conditions": "東武側の改訂の中身は本章の範囲外で、教材は状態だけを示す。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G14-Q095",
+  "answer": "(1)人員の「過半」は定義に依存する。(2)設計監理小計が売上の最良の代理である。(3)回収の遅れW（売掛金）が容量と並ぶ蓄積として働く。",
+  "reasoning": "教材15.1：クラスタモデルでは当社は「労働の容器」で、原本はそれを支持する一方、「過半」の定義依存、設計監理小計が最良の代理、回収の遅れWが容量と並ぶ蓄積として働くことを補う（G14-0277）。",
+  "prerequisites": [
+   "教材15.1節の内容"
+  ],
+  "textbook_sections": [
+   "15.1"
+  ],
+  "original_location": "G14-0277（reports/general/14_MJD.md L543-546）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-MJD-GR-001"
+  ],
+  "common_errors": "クラスタモデルを否定したと読む。",
+  "conditions": "(2)はH-MJD-GR-001の内容で、独立検証では判定不能（教材9.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

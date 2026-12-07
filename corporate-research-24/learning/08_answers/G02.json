@@ -1,0 +1,2865 @@
+[
+ {
+  "id": "G02-Q001",
+  "answer": "一般送配電事業が会社分割で関西電力送配電株式会社へ承継された（送配電の分社）。単体従業員はFY2019末18,141人からFY2020末8,770人へ減ったが、連結従業員はFY2019 31,850人、FY2020 31,933人でほぼ不変だった。",
+  "reasoning": "教材2.3・4.1（G02-0004）。分社は同じ企業集団の内部で人員を子会社へ移す操作なので、単体は段差で減り、連結は保存される。",
+  "prerequisites": [
+   "提出会社（単体）と連結の違い"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "4.1"
+  ],
+  "original_location": "G02-0004（reports/general/02_KEPCO.md L10-10）",
+  "evidence_ids": [
+   "C-KEPCO-G-004",
+   "C-PWR-G-021",
+   "M-PWR-G-078",
+   "M-PWR-G-079"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体の人員減を「人員削減」と読んでしまう誤り。連結はほぼ不変である。",
+  "conditions": "分社後の単体人員は送配電の技術系人員を含まない集団になっている（6.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q002",
+  "answer": "2020年4月の送配電分社で提出会社（単体）の範囲が不連続に変わり、単体の数値は分社前後で比較できなくなった（単体人員は18,141人→8,770人）。一方、連結従業員はほぼ不変（31,850人→31,933人）で、連結の範囲は分社の前後で連続しているから。",
+  "reasoning": "教材2.3は、分社で単体の数値が比較できなくなり、比較は連結で行うのを原則とすると述べる（G02-0004）。6.6は分社後の提出会社が送配電の技術系人員を含まない集団に変わったと述べる（G02-0139）。",
+  "prerequisites": [
+   "会社分割",
+   "単体と連結"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "6.6"
+  ],
+  "original_location": "G02-0004（reports/general/02_KEPCO.md L10-10）；G02-0139（reports/general/02_KEPCO.md L230-230）",
+  "evidence_ids": [
+   "C-KEPCO-G-004",
+   "C-PWR-G-021",
+   "M-PWR-G-078",
+   "M-PWR-G-079"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体の人員・平均給与などの変化を、同じ集団の変化として読んでしまう誤り。",
+  "conditions": "連結でも子会社層の増減（情報通信・不動産）は含まれるので、連結の変化を事業の構成と合わせて読む必要がある（6.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q003",
+  "answer": "2015年3月末は100社（子会社62、関連会社38）、2026年3月末は216社（連結子会社109、非連結子会社9、関連会社98）。両時点の集計定義が同一かは確認されていないので、単純な増加数として断定できない。",
+  "reasoning": "教材4.1（G02-0005）が両時点の社数と「集計定義が同一かは確認していない」ことを示し、7.3（G02-0157）は知見3でグループの外延の拡大として扱いつつ同じ注意を付す。",
+  "prerequisites": [
+   "教材4.1・7.3節の内容"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "7.3"
+  ],
+  "original_location": "G02-0005（reports/general/02_KEPCO.md L11-11）；G02-0157（reports/general/02_KEPCO.md L272-275）",
+  "evidence_ids": [
+   "C-KEPCO-GR-005",
+   "C-KEPCO-G-038",
+   "M-KEPCO-GR-024",
+   "M-KEPCO-G-085",
+   "C-KEPCO-GR-008",
+   "C-PWR-G-021",
+   "V-KEPCO-GR-006",
+   "V-XG-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "216−100=116社の純増と断定してしまう誤り。",
+  "conditions": "知見3の証拠の強さは「弱」である（7.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q004",
+  "answer": "ア",
+  "reasoning": "教材4.1・2.3（G02-0006）：2026年4月からはエネルギー・送配電・情報通信・不動産の4区分。データセンター事業は情報通信へ移り、「生活・ビジネスソリューション」は「不動産」へ名称変更された。イはFY2025までの区分名を含み、ウ・エは教材にない区分名を含むので誤り。",
+  "prerequisites": [
+   "教材2.3・4.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "4.1"
+  ],
+  "original_location": "G02-0006（reports/general/02_KEPCO.md L12-12）",
+  "evidence_ids": [
+   "C-KEPCO-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025のセグメント利益の区分（生活・ビジネスソリューションを含む）と混同しやすい。",
+  "conditions": "FY2025以前のセグメント値は新区分と直接比較できない（2.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q005",
+  "answer": "①関西配電 ②日本発送電（①②は順不同） ③大阪市",
+  "reasoning": "教材4.1：設立は関西配電と日本発送電からの出資・譲渡による（G02-0003）。大株主に大阪市6.13%、神戸市2.45%等の自治体が入る（G02-0007）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G02-0003（reports/general/02_KEPCO.md L9-9）；G02-0007（reports/general/02_KEPCO.md L13-13）",
+  "evidence_ids": [
+   "C-KEPCO-G-001",
+   "C-KEPCO-GR-009",
+   "C-KEPCO-G-025",
+   "M-KEPCO-G-084"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "大株主1位の信託口（13.10%）を自治体と取り違える誤り。",
+  "conditions": "大株主の比率は2026年3月末時点の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q006",
+  "answer": "ウ",
+  "reasoning": "教材2.4（G02-0013）：会社公式サイトは到達できず、公取委の報道発表原文は取得できなかったため、課徴金減免の自主申告の経緯などは未確認として扱う。ア・イは使った資料（G02-0008・G02-0011）、エはW7修正で読んだ資料（G02-0012）である。",
+  "prerequisites": [
+   "教材2.4節の内容"
+  ],
+  "textbook_sections": [
+   "2.4"
+  ],
+  "original_location": "G02-0010（reports/general/02_KEPCO.md L18-18）；G02-0012（reports/general/02_KEPCO.md L20-20）；G02-0013（reports/general/02_KEPCO.md L21-21）",
+  "evidence_ids": [
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-002",
+   "C-KEPCO-GF-003",
+   "C-KEPCO-GF-004",
+   "C-KEPCO-GF-005",
+   "M-KEPCO-GF-001",
+   "M-KEPCO-GF-002",
+   "M-KEPCO-GF-003",
+   "M-KEPCO-GF-004",
+   "M-KEPCO-GF-005",
+   "M-KEPCO-GF-006",
+   "M-KEPCO-GF-007",
+   "M-KEPCO-GF-008",
+   "C-KEPCO-G-057"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "W7修正で再取得したFY2025有報と、取得できなかった資料を混同しやすい。",
+  "conditions": "本体の募集要項も未取得で、主張には使っていない（2.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q007",
+  "answer": "①原子力停止・赤字・値上げ ②再稼働と金品受領問題 ③公募増資",
+  "reasoning": "教材4.2の表（G02-0016、G02-0017、G02-0018）による。",
+  "prerequisites": [
+   "教材4.2節の内容"
+  ],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "G02-0016（reports/general/02_KEPCO.md L29-29）；G02-0017（reports/general/02_KEPCO.md L30-30）；G02-0018（reports/general/02_KEPCO.md L31-31）",
+  "evidence_ids": [
+   "C-KEPCO-G-005",
+   "C-KEPCO-GR-002",
+   "C-KEPCO-GR-003",
+   "C-KEPCO-G-007",
+   "C-PWR-G-006",
+   "C-KEPCO-G-031",
+   "C-KEPCO-G-004",
+   "C-KEPCO-G-008",
+   "C-PWR-G-023",
+   "C-KEPCO-G-015",
+   "C-KEPCO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "(3)の期間を「業界横断の違反」の時期と取り違える誤り。カルテル・顧客情報は(4)の期間に認定された。",
+  "conditions": "時期区分は資料を整理するための枠であり、(1)期は証拠が薄い（4.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q008",
+  "answer": "五区分は資料を整理するための枠で、四つのまとめは歴史の解釈（考察）である。四つのまとめでは五区分の(4)と(5)が「2020年以降の境界再編・統治改革と財務回復」にまとめられている。(1)期は有報（FY2009以前）と社史を体系的に読んでおらず、成長期の転換点や社長・経営判断の過程が未確認で、証拠台帳の記録も十分でないため。",
+  "reasoning": "教材4.2（G02-0049、G02-0051〜G02-0053、G02-0020、G02-0055）と14.1（G02-0254）。",
+  "prerequisites": [
+   "教材4.2・14.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "14.1"
+  ],
+  "original_location": "G02-0020（reports/general/02_KEPCO.md L34-34）；G02-0049（reports/general/02_KEPCO.md L81-81）；G02-0051（reports/general/02_KEPCO.md L83-83）；G02-0052（reports/general/02_KEPCO.md L84-84）；G02-0053（reports/general/02_KEPCO.md L85-85）；G02-0055（reports/general/02_KEPCO.md L89-89）；G02-0254（reports/general/02_KEPCO.md L448-448）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "四つのまとめを観測事実の区分と読む誤り。まとめは【考察】である。",
+  "conditions": "(1)期について原子力の導入・拡大の年次なども未確認であり、この期間を根拠にした断定はできない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q009",
+  "answer": "「0」は発電がなかったという観測値であり、「−」は本研究で未取得（欠測）を表す。欠測は0ではないので、FY2016の原子力発電量をゼロと読んではならない。",
+  "reasoning": "教材5.1（G02-0073、G02-0079、G02-0026）と2.3（G02-0073）。FY2016・FY2017・FY2020の原子力発電量は未取得（G02-0105）。",
+  "prerequisites": [
+   "教材5.1・2.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "2.3",
+   "14.2"
+  ],
+  "original_location": "G02-0026（reports/general/02_KEPCO.md L46-46）；G02-0079（reports/general/02_KEPCO.md L135-135）；G02-0073（reports/general/02_KEPCO.md L126-126）；G02-0105（reports/general/02_KEPCO.md L173-173）",
+  "evidence_ids": [
+   "C-KEPCO-GR-001",
+   "M-PWR-G-013",
+   "M-PWR-G-014",
+   "M-KEPCO-GR-003",
+   "M-KEPCO-G-025",
+   "M-KEPCO-GR-009",
+   "M-KEPCO-GR-019",
+   "C-KEPCO-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「−」を発電ゼロと読む誤り（欠測のゼロ扱い）。",
+  "conditions": "未取得の年度の値を補って計算に使うことはできない（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q010",
+  "answer": "843,105百万円の損失（△843,105百万円）。",
+  "reasoning": "教材5.2（G02-0027）：△265,537、△353,190、△111,326、△113,052百万円。265,537＋353,190＋111,326＋113,052＝843,105。",
+  "prerequisites": [
+   "教材5.2・5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.1"
+  ],
+  "original_location": "G02-0027（reports/general/02_KEPCO.md L47-47）；G02-0076（reports/general/02_KEPCO.md L132-132）；G02-0077（reports/general/02_KEPCO.md L133-133）；G02-0078（reports/general/02_KEPCO.md L134-134）；G02-0079（reports/general/02_KEPCO.md L135-135）",
+  "evidence_ids": [
+   "C-KEPCO-G-005",
+   "M-KEPCO-G-019",
+   "M-KEPCO-GR-006",
+   "M-KEPCO-G-021",
+   "M-KEPCO-GR-007",
+   "M-KEPCO-GR-001",
+   "M-KEPCO-G-023",
+   "M-KEPCO-GR-008",
+   "M-KEPCO-GR-002",
+   "M-KEPCO-GR-017",
+   "M-KEPCO-G-025",
+   "M-KEPCO-GR-009",
+   "M-PWR-G-013",
+   "M-KEPCO-GR-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2015（241,651百万円の黒字）まで含めてしまう誤り。",
+  "conditions": "連結の値である。単体値とは異なる。",
+  "check": {
+   "expr": "265537+353190+111326+113052",
+   "expected": "843105",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q011",
+  "answer": "低下幅は11.4pt。単体はFY2014に9.4%まで下がった。",
+  "reasoning": "教材5.2（G02-0029）、5.1（G02-0024、G02-0074、G02-0075、G02-0079）。24.8−13.4＝11.4。6.4は損失4期で11.4pt低下したとまとめる（G02-0102）。",
+  "prerequisites": [
+   "教材5.2・6.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.4",
+   "5.1"
+  ],
+  "original_location": "G02-0029（reports/general/02_KEPCO.md L49-49）；G02-0024（reports/general/02_KEPCO.md L42-42）；G02-0074（reports/general/02_KEPCO.md L130-130）；G02-0075（reports/general/02_KEPCO.md L131-131）；G02-0079（reports/general/02_KEPCO.md L135-135）；G02-0102（reports/general/02_KEPCO.md L169-169）；G02-0202（reports/general/02_KEPCO.md L361-361）",
+  "evidence_ids": [
+   "C-KEPCO-GR-002",
+   "M-KEPCO-G-029",
+   "M-KEPCO-GR-015",
+   "M-KEPCO-GR-014",
+   "M-KEPCO-GR-004",
+   "M-KEPCO-GR-005",
+   "M-KEPCO-G-025",
+   "M-KEPCO-GR-009",
+   "M-PWR-G-013",
+   "M-KEPCO-GR-019",
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "K-KEPCO-GR-001",
+   "C-KEPCO-G-014",
+   "C-KEPCO-GF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2009の25.0%を起点にして11.6ptとする誤り。原本の起点はFY2010の24.8%である。",
+  "conditions": "単体と連結の値を混同しない。",
+  "check": {
+   "expr": "24.8-13.4",
+   "expected": "11.4",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q012",
+  "answer": "(1) 正 (2) 誤 (3) 正",
+  "reasoning": "教材5.2（G02-0028）：FY2012〜FY2015は無配。5.7（G02-0092）：FY2011 60円の後、FY2012〜FY2015は無配で、FY2021〜FY2023は各50円、FY2024 60円、FY2025 75円。FY2015は黒字だが無配なので(2)は誤り。",
+  "prerequisites": [
+   "教材5.2・5.7節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "5.7"
+  ],
+  "original_location": "G02-0028（reports/general/02_KEPCO.md L48-48）；G02-0092（reports/general/02_KEPCO.md L153-153）",
+  "evidence_ids": [
+   "C-KEPCO-G-006",
+   "C-KEPCO-G-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "黒字転換と配当再開を同じ年と思い込む誤り。",
+  "conditions": "FY2016〜FY2020の配当は教材に記載がないので、そこから推測しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q013",
+  "answer": "①8.36 ②11.50 ③3,033 ④未確認",
+  "reasoning": "教材5.2（G02-0030）。FY2013有報は原子力プラントが値上げの前提どおりに再稼動できなかったと記し、FY2014有報が2015年の再値上げを記す。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "G02-0030（reports/general/02_KEPCO.md L50-50）",
+  "evidence_ids": [
+   "C-KEPCO-GR-003",
+   "C-KEPCO-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "規制分野と自由化分野の率を取り違える誤り。2013年の値上げ率を推測で埋める誤り。",
+  "conditions": "料金改定は構造モデルでは離散ステップ R として扱われる（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q014",
+  "answer": "H-KEPCO-G-01（損益は原子力利用率に高感応で連動）の「年次連動」部分に対する反例（K-PWR-G-001、V-KEPCO-GR-001で反証）。経常費用は前年度より5,131億円減っており、年次の損益変化は原子力以外の要因で動いた。否定されなかったのは、停止期と稼働期の損益の「水準差」を原子力が説明するという部分で、これはH-PWR-G-03へ引き継がれた。",
+  "reasoning": "教材5.2（G02-0031）、11.1（G02-0174）、12.2・17.3（G02-0160）。",
+  "prerequisites": [
+   "教材5.2・11.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "11.1",
+   "17.3"
+  ],
+  "original_location": "G02-0031（reports/general/02_KEPCO.md L51-51）；G02-0174（reports/general/02_KEPCO.md L303-303）；G02-0160（reports/general/02_KEPCO.md L287-287）；G02-0080（reports/general/02_KEPCO.md L136-136）",
+  "evidence_ids": [
+   "C-PWR-G-008",
+   "V-KEPCO-GR-001",
+   "K-PWR-G-001",
+   "V-PWR-G-004",
+   "V-PWR-G-013",
+   "V-PWR-G-014",
+   "V-KEPCO-GR-002",
+   "M-KEPCO-G-027",
+   "M-KEPCO-G-030",
+   "M-PWR-G-014",
+   "M-KEPCO-G-032"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-01",
+   "H-PWR-G-03"
+  ],
+  "common_errors": "この反例で「原子力は損益と無関係」とまで言い過ぎる誤り。水準の層は否定されていない。",
+  "conditions": "H-PWR-G-03は予測1が支持された段階で、予測2は未検定である。法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q015",
+  "answer": "関西電力・関電プラント・関電不動産開発の役職員計75名（関西電力64名）が、元高浜町助役またはその関係企業から総額約3億6000万円相当の金品を受領した。根本原因は「内向きの企業体質」とされた。",
+  "reasoning": "教材5.3（G02-0035）。あわせて、八木会長・岩根社長らが取締役会へ報告せず公表しない方針を早期に決めたことは「極めて不適切」、30年以上誰も声を上げられなかったと認定した。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G02-0035（reports/general/02_KEPCO.md L57-61）",
+  "evidence_ids": [
+   "C-KEPCO-G-031",
+   "C-KEPCO-G-032",
+   "C-KEPCO-G-033",
+   "C-KEPCO-G-034",
+   "M-KEPCO-G-080",
+   "M-KEPCO-G-081"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "75名を関西電力単体の人数と取り違える誤り（関西電力は64名）。",
+  "conditions": "認定は第三者委員会報告によるもので、刑事上の判断ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q016",
+  "answer": "(1) 正 (2) 正 (3) 誤",
+  "reasoning": "教材5.3（G02-0036）が(1)(2)を示す。4.4（G02-0112）：第三者委員会は監査役が取締役会へ報告しなかったことを「正当ではなかった」とした。",
+  "prerequisites": [
+   "教材5.3・4.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "4.4"
+  ],
+  "original_location": "G02-0036（reports/general/02_KEPCO.md L62-62）；G02-0112（reports/general/02_KEPCO.md L187-187）",
+  "evidence_ids": [
+   "C-KEPCO-G-035",
+   "M-KEPCO-G-082",
+   "C-KEPCO-G-033"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "経営トップの判断（「極めて不適切」）と監査役の対応（「正当ではなかった」）の評価を取り違える誤り。",
+  "conditions": "会社は旧役員を被告とする損害賠償請求訴訟を提起しており、結果は未確認である（4.4、5.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q017",
+  "answer": "約39.40%。",
+  "reasoning": "教材5.3（G02-0034）：221,427÷561,939×100＝39.40…。原子力は電気事業内で最大の投資であった。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G02-0034（reports/general/02_KEPCO.md L56-56）",
+  "evidence_ids": [
+   "C-PWR-G-006",
+   "C-KEPCO-G-018",
+   "M-PWR-G-015",
+   "M-KEPCO-G-034"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に電気事業以外を除いた値を推測で使う誤り。教材の総額561,939百万円を使う。",
+  "conditions": "FY2019は分社前の年度である。",
+  "check": {
+   "expr": "221427/561939*100",
+   "expected": "39.40",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q018",
+  "answer": "(1) 196,125〜217,104百万円（約1,961億〜2,171億円）で推移した。(2) 211,541（FY2019）→153,850（FY2020）→135,955（FY2021）→△6,666（FY2022）と3年続けて減少し、FY2022は損失になった。",
+  "reasoning": "教材5.1の表（G02-0081〜G02-0087）と5.3（G02-0034）。",
+  "prerequisites": [
+   "教材5.1・5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "5.3"
+  ],
+  "original_location": "G02-0034（reports/general/02_KEPCO.md L56-56）；G02-0081（reports/general/02_KEPCO.md L137-137）；G02-0082（reports/general/02_KEPCO.md L138-138）；G02-0083（reports/general/02_KEPCO.md L139-139）；G02-0084（reports/general/02_KEPCO.md L140-140）；G02-0085（reports/general/02_KEPCO.md L141-141）；G02-0086（reports/general/02_KEPCO.md L142-142）；G02-0087（reports/general/02_KEPCO.md L143-143）",
+  "evidence_ids": [
+   "C-PWR-G-006",
+   "C-KEPCO-G-018",
+   "M-PWR-G-015",
+   "M-KEPCO-G-034",
+   "M-PWR-G-001",
+   "M-KEPCO-GR-010",
+   "M-PWR-G-002",
+   "M-KEPCO-GR-011",
+   "M-PWR-G-003",
+   "M-KEPCO-GR-012",
+   "M-PWR-G-004",
+   "M-KEPCO-GR-013",
+   "M-PWR-G-016",
+   "M-KEPCO-G-033",
+   "M-PWR-G-005",
+   "M-KEPCO-GF-001",
+   "M-KEPCO-G-002",
+   "M-KEPCO-G-016",
+   "M-PWR-G-017",
+   "M-KEPCO-G-005",
+   "M-KEPCO-GF-002",
+   "M-PWR-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2022の△を見落として黒字と読む誤り。",
+  "conditions": "FY2020の原子力発電量は未取得なので、この期間の減少を原子力で説明する根拠は表にない（5.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q019",
+  "answer": "高浜3・4号機の運転差止め仮処分の決定（会社は保全異議の申立て等を行い、その後の経過は未確認）。原子力の運転可否は司法判断によっても離散的に変わり得る例として位置づける。",
+  "reasoning": "教材5.3（G02-0033）と5.9（G02-0151）。構造モデルでは司法・規制がNに効く（13.3）。",
+  "prerequisites": [
+   "教材5.3・5.9節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "5.9"
+  ],
+  "original_location": "G02-0033（reports/general/02_KEPCO.md L55-55）；G02-0151（reports/general/02_KEPCO.md L256-256）",
+  "evidence_ids": [
+   "C-KEPCO-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "その後の経過（取消し等）を推測で補う誤り。原本は未確認とする。",
+  "conditions": "司法判断は熱回路の類比では「境界条件の離散的な変更」にあたるが、物理量に置き換えられない（13.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q020",
+  "answer": "(1) 誤 (2) 正 (3) 正",
+  "reasoning": "教材5.4（G02-0041）：関電は2021年4月・7月に立入検査を受け、2023年3月に独禁法第3条違反の認定を受けたが、課徴金減免制度により排除措置命令・課徴金納付命令とも免除された。",
+  "prerequisites": [
+   "教材5.4・3.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "3.2",
+   "17.3"
+  ],
+  "original_location": "G02-0041（reports/general/02_KEPCO.md L69-69）",
+  "evidence_ids": [
+   "C-KEPCO-G-010",
+   "C-PWR-G-023"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「命令を受けていない」を「違反の認定も受けていない」と読む誤り（17.3）。",
+  "conditions": "課徴金減免の自主申告の経緯は未確認である（2.4、14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q021",
+  "answer": "2023年2月に緊急指示、同年4月に業務改善命令を受け、5月に改善計画を提出した。大臣答弁では関電を含む7社とされた。",
+  "reasoning": "教材5.4（G02-0042）と15.1。",
+  "prerequisites": [
+   "教材5.4・15.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "15.1"
+  ],
+  "original_location": "G02-0042（reports/general/02_KEPCO.md L70-70）",
+  "evidence_ids": [
+   "C-KEPCO-G-011",
+   "C-PWR-G-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "7社を「関電以外に7社」と読む誤り。関電を含めて7社である。",
+  "conditions": "2024〜2026年の関電の行政処分は網羅調査していない（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q022",
+  "answer": "合計378,883百万円。新株の発行は2回（2024年12月2日の有償一般募集148,286,600株と、2025年1月6日のオーバーアロットメントに関連した有償第三者割当27,907,900株）。",
+  "reasoning": "教材5.4（G02-0044）と5.1（G02-0091）。281,440＋97,443＝378,883。",
+  "prerequisites": [
+   "教材5.4・5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "5.1"
+  ],
+  "original_location": "G02-0044（reports/general/02_KEPCO.md L72-72）；G02-0091（reports/general/02_KEPCO.md L148-152）",
+  "evidence_ids": [
+   "C-KEPCO-GF-001",
+   "M-KEPCO-GF-004",
+   "M-KEPCO-GF-005",
+   "C-KEPCO-G-016",
+   "M-KEPCO-GR-025",
+   "M-KEPCO-GF-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "自己株式の処分45,700,000株を3回目の新株発行と数える誤り。",
+  "conditions": "資金使途は原本で確認していない（5.1、14.1）。",
+  "check": {
+   "expr": "281440+97443",
+   "expected": "378883",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q023",
+  "answer": "新株の合計は176,194,500株（約176,194千株）。発行済株式の増加幅は1,114,927−938,733＝176,194千株で、2回の新株発行の合計とほぼ一致する。",
+  "reasoning": "教材5.1（G02-0091）。資本金は489,320百万円から630,040百万円へ増え、増加は2回の新株発行による。",
+  "prerequisites": [
+   "教材5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G02-0091（reports/general/02_KEPCO.md L148-152）",
+  "evidence_ids": [
+   "C-KEPCO-G-016",
+   "C-KEPCO-GF-001",
+   "M-KEPCO-GR-025",
+   "M-KEPCO-GF-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "自己株式の処分45,700,000株も発行済株式を増やすと考える誤り。自己株式の処分は発行済株式数を変えない（一般的な定義）。",
+  "conditions": "千株単位の丸めのため、完全一致ではなく端数の差がある。",
+  "check": {
+   "expr": "148286600+27907900",
+   "expected": "176194500",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q024",
+  "answer": "3月に業務改善計画を提出、6月に指名委員会等設置会社へ移行、社外出身の会長（2020年6月に社外取締役として就任）を置いた。あわせて4月に送配電を分社した。",
+  "reasoning": "教材5.4（G02-0039）、4.4（G02-0115）。6.5は社外会長・社外議長が第三者委員会の再発防止策と一致するとする（G02-0122）。",
+  "prerequisites": [
+   "教材5.4・4.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "4.4",
+   "6.5"
+  ],
+  "original_location": "G02-0039（reports/general/02_KEPCO.md L67-67）；G02-0115（reports/general/02_KEPCO.md L192-192）；G02-0122（reports/general/02_KEPCO.md L203-203）",
+  "evidence_ids": [
+   "C-KEPCO-G-004",
+   "C-KEPCO-G-008",
+   "C-KEPCO-G-029",
+   "C-KEPCO-GF-005",
+   "C-KEPCO-G-030",
+   "C-KEPCO-G-032"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "指名委員会等設置会社への移行を2021年とする誤り。",
+  "conditions": "機関設計の変更は再発防止策と一致するが、その効果は教材では検証されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q025",
+  "answer": "①4,056,638 ②518,530 ③35.1",
+  "reasoning": "教材5.5（G02-0056）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G02-0056（reports/general/02_KEPCO.md L94-94）",
+  "evidence_ids": [
+   "C-KEPCO-G-014",
+   "M-KEPCO-G-013",
+   "M-KEPCO-G-014",
+   "M-KEPCO-G-015",
+   "M-KEPCO-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "経常利益をFY2023の765,970百万円と取り違える誤り。",
+  "conditions": "FY2025は2025年4月〜2026年3月である（2.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q026",
+  "answer": "原子力の割合は約48.85%（教材では約48.8%）。これは自社発電に占める割合であり、他社受電67,017百万kWhが総供給の大きな部分を占めるので、「総供給の約半分が原子力」とは言えない。",
+  "reasoning": "教材5.5（G02-0059）と4.3（G02-0117）。46,009÷(12,871＋35,305＋46,009)×100＝48.849…。",
+  "prerequisites": [
+   "教材5.5・4.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "4.3"
+  ],
+  "original_location": "G02-0059（reports/general/02_KEPCO.md L97-97）；G02-0117（reports/general/02_KEPCO.md L196-196）",
+  "evidence_ids": [
+   "C-KEPCO-G-039",
+   "C-KEPCO-G-040",
+   "M-KEPCO-G-055",
+   "C-KEPCO-G-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "自社発電の比率を総供給の比率と混同する誤り。",
+  "conditions": "FY2025の値である。",
+  "check": {
+   "expr": "46009/(12871+35305+46009)*100",
+   "expected": "48.85",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q027",
+  "answer": "送配電の割合は約11.98%（約12%）。送配電は人員・投資の比重に比べて利益の比重が小さい規制事業である、という4.3の記述と一致する。",
+  "reasoning": "教材5.5（G02-0057）と4.3（G02-0119）。63,073÷(377,368＋63,073＋47,094＋39,039)×100＝11.977…。",
+  "prerequisites": [
+   "教材5.5・3.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "3.1",
+   "4.3"
+  ],
+  "original_location": "G02-0057（reports/general/02_KEPCO.md L95-95）；G02-0119（reports/general/02_KEPCO.md L198-198）",
+  "evidence_ids": [
+   "C-KEPCO-G-020",
+   "C-KEPCO-G-056"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "調整額や全社の経常利益を分母にする誤り。ここでは4セグメントの合計を分母とする。",
+  "conditions": "4.3の比率は原本の計算を含み、証拠の強さは「弱」である。",
+  "check": {
+   "expr": "63073/(377368+63073+47094+39039)*100",
+   "expected": "11.98",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q028",
+  "answer": "34.8%は提出会社（単体）の経営指標の値、約22.0%は連結の1株当たり当期純利益に対する比（75÷341.14×100＝約21.99%）。会社の方針の目安は連結配当性向25〜35%なので、比べるときはどちらの値か（分母の違い）を区別する必要がある。",
+  "reasoning": "教材5.7（G02-0060）。約22.0%は原本のW7修正の算術である。",
+  "prerequisites": [
+   "教材5.7・3.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "3.1",
+   "17.3"
+  ],
+  "original_location": "G02-0060（reports/general/02_KEPCO.md L98-101）",
+  "evidence_ids": [
+   "C-KEPCO-G-022",
+   "C-KEPCO-GF-004",
+   "C-KEPCO-G-024",
+   "M-KEPCO-G-048",
+   "M-KEPCO-GF-008",
+   "M-KEPCO-G-083",
+   "M-CORE-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体の34.8%を連結の方針（25〜35%）とそのまま比べる誤り。",
+  "conditions": "原本は方針への適合を評価していない。区別の必要を指摘するにとどまる。",
+  "check": {
+   "expr": "75/341.14*100",
+   "expected": "21.99",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q029",
+  "answer": "(1) 誤 (2) 正 (3) 誤",
+  "reasoning": "教材5.5（G02-0064）：2025年11月は事業成立性検討の一環として自主的な現地調査に着手しただけで、新設の意思決定はされていない。(2)はG02-0063のとおり。(3)：可決されると社外9名になる予定と記載されているが、可決は確認していない（G02-0062、14.1のG02-0258）。",
+  "prerequisites": [
+   "教材5.5・14.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "14.1"
+  ],
+  "original_location": "G02-0062（reports/general/02_KEPCO.md L103-106）；G02-0063（reports/general/02_KEPCO.md L107-107）；G02-0064（reports/general/02_KEPCO.md L108-108）；G02-0258（reports/general/02_KEPCO.md L452-452）",
+  "evidence_ids": [
+   "C-KEPCO-G-029",
+   "C-KEPCO-GF-005",
+   "C-KEPCO-G-036",
+   "C-KEPCO-G-052",
+   "C-KEPCO-G-042",
+   "C-KEPCO-G-041"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「予定」を「実績」と読む誤り。",
+  "conditions": "2026年6月24日（総会前）時点では取締役13名中8名が独立社外取締役である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q030",
+  "answer": "797,918百万円。",
+  "reasoning": "教材5.1の表：停止期は△353,190、△111,326、△113,052で平均△192,522.67、稼働期は765,970、531,686、518,530で平均605,395.33。差は605,395.33−(−192,522.67)＝797,918。5.6（G02-0097）の値と一致する。",
+  "prerequisites": [
+   "教材5.6・5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "5.1",
+   "6.3"
+  ],
+  "original_location": "G02-0097（reports/general/02_KEPCO.md L160-160）；G02-0077（reports/general/02_KEPCO.md L133-133）；G02-0078（reports/general/02_KEPCO.md L134-134）；G02-0079（reports/general/02_KEPCO.md L135-135）；G02-0088（reports/general/02_KEPCO.md L144-144）；G02-0089（reports/general/02_KEPCO.md L145-145）；G02-0090（reports/general/02_KEPCO.md L146-146）",
+  "evidence_ids": [
+   "C-KEPCO-GR-006",
+   "M-KEPCO-G-021",
+   "M-KEPCO-GR-007",
+   "M-KEPCO-GR-001",
+   "M-KEPCO-G-023",
+   "M-KEPCO-GR-008",
+   "M-KEPCO-GR-002",
+   "M-KEPCO-GR-017",
+   "M-KEPCO-G-025",
+   "M-KEPCO-GR-009",
+   "M-PWR-G-013",
+   "M-KEPCO-GR-019",
+   "M-KEPCO-G-008",
+   "M-KEPCO-G-017",
+   "M-PWR-G-019",
+   "M-KEPCO-G-011",
+   "M-KEPCO-GF-003",
+   "M-PWR-G-020",
+   "M-KEPCO-G-014",
+   "M-KEPCO-G-018",
+   "M-KEPCO-G-051",
+   "M-KEPCO-G-031"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "停止期にFY2011を含めてしまう誤り。原本の停止期はFY2012〜FY2014である。",
+  "conditions": "この分解は本タスクの計算で、証拠の強さは「弱」である。",
+  "check": {
+   "expr": "(765970+531686+518530)/3-(-353190-111326-113052)/3",
+   "expected": "797918",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q031",
+  "answer": "燃料価格の水準が両期で大きく違うと、平均損益の差が燃料の影響によるのか原子力の影響によるのかを分けられない。燃料の水準がほぼ同じなら、平均損益の差の一部を「感応度×利用率差」（原子力）に帰すことができるから。",
+  "reasoning": "教材5.6の囲みと13.3の導出の考え方1（G02-0097）。水準の式 OP_level≈OP_base−s×(停止pt) が水準差の30〜64%を説明する（G02-0210）。",
+  "prerequisites": [
+   "教材5.6・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "13.3",
+   "14.2"
+  ],
+  "original_location": "G02-0097（reports/general/02_KEPCO.md L160-160）；G02-0210（reports/general/02_KEPCO.md L383-383）",
+  "evidence_ids": [
+   "C-KEPCO-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "燃料の水準が近いことを「燃料は損益に効かない」と読む誤り。年次変化には燃料が効く。",
+  "conditions": "期ずれ差損益と料金改定の寄与額は未取得で、交絡は統制されていない（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q032",
+  "answer": "年次の損益変化に占める原子力の寄与は一部（数%〜2割程度）にとどまり、原子力と損益が逆向きに動く年もある。したがって年次の損益変化は原子力では説明しきれず、燃料・期ずれ・料金改定など他の要因が主に動かしている、と読める。",
+  "reasoning": "教材5.6（G02-0095）、6.3の表、13.3の導出の考え方2（G02-0095）。",
+  "prerequisites": [
+   "教材5.6・6.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "6.3",
+   "13.3"
+  ],
+  "original_location": "G02-0095（reports/general/02_KEPCO.md L158-158）",
+  "evidence_ids": [
+   "C-PWR-G-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「原子力寄与が小さい」ことを「原子力は水準にも効かない」と広げる誤り。",
+  "conditions": "この割合は推計であり、証拠の強さは「弱」である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q033",
+  "answer": "順位相関は−0.65、N＝14。負の符号は、燃料価格が上がった年度ほど損益の変化が悪い方向に出やすいという関係を示す。",
+  "reasoning": "教材5.6（G02-0094）、13.2の変数P（G02-0199）。9.2はこれをH-PWR-G-02の関電での材料とする。",
+  "prerequisites": [
+   "教材5.6・9.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "9.2",
+   "13.2"
+  ],
+  "original_location": "G02-0094（reports/general/02_KEPCO.md L157-157）；G02-0199（reports/general/02_KEPCO.md L358-358）",
+  "evidence_ids": [
+   "V-PWR-G-019"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-02"
+  ],
+  "common_errors": "相関を因果や法則として扱う誤り。原本は仮説・検証の記述として扱う。",
+  "conditions": "小標本で交絡は統制されていない。係数k・k′は推定していない（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q034",
+  "answer": "変化率は約−58.43%。この燃料急落による期ずれ差益の反動の可能性が高いとされ、FY2023→FY2024に原子力が増えても減益になった理由の候補とされる（ただし期ずれの金額は未取得）。",
+  "reasoning": "教材5.6（G02-0150）と11.1（G02-0175、「円建てLNG指標約−58%」）。(1,681−4,044)÷4,044×100＝−58.43。",
+  "prerequisites": [
+   "教材5.6・11.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "11.1"
+  ],
+  "original_location": "G02-0150（reports/general/02_KEPCO.md L251-255）；G02-0175（reports/general/02_KEPCO.md L304-304）",
+  "evidence_ids": [
+   "C-KEPCO-G-052",
+   "C-KEPCO-GR-010",
+   "C-PWR-G-022",
+   "C-PWR-G-024",
+   "V-KEPCO-GR-002",
+   "K-PWR-G-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "期ずれ差益の反動を確定した事実として扱う誤り。原本は「可能性が高い」とし、金額は未取得とする。",
+  "conditions": "FY2021は2,672円で、FY2021→FY2022は急騰である。",
+  "check": {
+   "expr": "(1681-4044)/4044*100",
+   "expected": "-58.43",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q035",
+  "answer": "会社が開示する「原子力利用率が1%悪化した場合の費用増」。FY2025実績ベースで約46億円。燃料価格の水準に応じて変わり、FY2019 37億円、FY2022 79億円、FY2023 52億円、FY2025 46億円で、37〜79億円/ptの幅がある。",
+  "reasoning": "教材3.2（G02-0059、G02-0198）、5.6（G02-0096）、13.2の変数s。",
+  "prerequisites": [
+   "教材3.2・5.6節の内容"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "5.6",
+   "13.2"
+  ],
+  "original_location": "G02-0059（reports/general/02_KEPCO.md L97-97）；G02-0096（reports/general/02_KEPCO.md L159-159）；G02-0198（reports/general/02_KEPCO.md L357-357）",
+  "evidence_ids": [
+   "C-KEPCO-G-039",
+   "C-KEPCO-G-040",
+   "M-KEPCO-G-055",
+   "C-PWR-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "感応度を定数として扱う誤り。燃料価格が高い年ほど大きい。",
+  "conditions": "停止期の原子力感応度は未取得である（10.3、14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q036",
+  "answer": "財務目標はROIC3.3%以上、ROE8.0%以上、純利益2,700億円以上ほか（Net Debt/EBITDA5倍程度、自己資本比率30%台半ばも含む）。前提は原子力利用率70%程度等である。",
+  "reasoning": "教材5.8（G02-0045、G02-0047、G02-0048、G02-0071）。",
+  "prerequisites": [
+   "教材5.8節の内容"
+  ],
+  "textbook_sections": [
+   "5.8"
+  ],
+  "original_location": "G02-0045（reports/general/02_KEPCO.md L75-75）；G02-0047（reports/general/02_KEPCO.md L77-77）；G02-0048（reports/general/02_KEPCO.md L78-78）；G02-0071（reports/general/02_KEPCO.md L119-119）",
+  "evidence_ids": [
+   "C-KEPCO-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "前提の原子力利用率を稼働期の実績平均約79%と混同する誤り。",
+  "conditions": "目標は計画であり、達成は観測されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q037",
+  "answer": "約1.43倍（教材では約1.4倍）。原本は、財務目標（Net Debt/EBITDA5倍程度、自己資本比率30%台半ば）を、投資拡大の後も財務容量を一定の範囲に保つ方針として読む（原本の考察）。",
+  "reasoning": "8,300億円＝830,000百万円。830,000÷580,678＝1.429…。教材6.2（G02-0071）、5.8（G02-0058）、7.2（G02-0156）。",
+  "prerequisites": [
+   "教材5.8・6.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "6.2",
+   "7.2"
+  ],
+  "original_location": "G02-0058（reports/general/02_KEPCO.md L96-96）；G02-0071（reports/general/02_KEPCO.md L119-119）；G02-0156（reports/general/02_KEPCO.md L271-271）",
+  "evidence_ids": [
+   "C-KEPCO-G-017",
+   "C-KEPCO-G-019",
+   "M-KEPCO-G-040",
+   "C-KEPCO-G-012",
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "C-KEPCO-G-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "億円と百万円の単位をそろえずに計算する誤り。",
+  "conditions": "方針としての読みは【考察】で、実績は未観測である。",
+  "check": {
+   "expr": "830000/580678",
+   "expected": "1.43",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q038",
+  "answer": "時期が重なることに注目し、第三者委員会が挙げた「原子力事業本部の閉鎖性」と「地元重視」が、原子力が財務の水準を決める会社であることと構造的な「接点」を持つとする。ただし両者が同じ原因から出たという証拠はないので、因果ではなく接点として読む。",
+  "reasoning": "教材6.1（G02-0054）。この単位の証拠の強さは「弱（推論・推定・解釈）」である。",
+  "prerequisites": [
+   "教材6.1節の内容"
+  ],
+  "textbook_sections": [
+   "6.1"
+  ],
+  "original_location": "G02-0054（reports/general/02_KEPCO.md L87-87）",
+  "evidence_ids": [
+   "C-KEPCO-G-032",
+   "C-KEPCO-G-054"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時期の一致を因果と読む誤り。",
+  "conditions": "接点の指摘は推論であり、検証された関係ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q039",
+  "answer": "約47.80%（教材では約48%）。残りは利益留保（純利益−配当）約47%と、その他の包括利益約6%である。",
+  "reasoning": "教材6.2（G02-0068、G02-0067）。378,883÷792,699×100＝47.79…。",
+  "prerequisites": [
+   "教材6.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.2"
+  ],
+  "original_location": "G02-0068（reports/general/02_KEPCO.md L115-115）；G02-0067（reports/general/02_KEPCO.md L114-114）",
+  "evidence_ids": [
+   "C-KEPCO-GF-003",
+   "C-KEPCO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "自己資本比率の上昇幅（+6.6pt）の割合と、自己資本の金額の割合を混同する誤り。",
+  "conditions": "原本のW7修正の算術で、証拠の強さは「弱」である。",
+  "check": {
+   "expr": "378883/792699*100",
+   "expected": "47.80",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q040",
+  "answer": "利益の積上げだけによるものではない。FY2024（+6.6pt）は公募増資・第三者割当と自己株式の処分による外部資本378,883百万円を含み、+6.6ptのうち約2.8〜4.0ptが外部資本によると推計される。FY2025（+3.3pt）には、把握した範囲では外部資本はない。",
+  "reasoning": "教材6.2（G02-0066、G02-0067、G02-0069、G02-0070）。",
+  "prerequisites": [
+   "教材6.2・2.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "2.2"
+  ],
+  "original_location": "G02-0066（reports/general/02_KEPCO.md L113-113）；G02-0067（reports/general/02_KEPCO.md L114-114）；G02-0070（reports/general/02_KEPCO.md L117-117）；G02-0069（reports/general/02_KEPCO.md L116-116）",
+  "evidence_ids": [
+   "C-KEPCO-GF-002",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "35.1%への上昇をすべて利益による回復と読む誤り。",
+  "conditions": "外部資本の寄与は反実仮想による推計の幅である（6.2の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q041",
+  "answer": "外部資本がなかった場合の比率（約27.8〜29.0%）は「外部資本がなかったら」という反実仮想で、そのときの総資産は観測できない。総資産についての仮定によって値が変わるので、寄与は仮定による幅で示される。",
+  "reasoning": "教材6.2（G02-0069）、14.1（G02-0257）、13.2の変数X（G02-0204）。",
+  "prerequisites": [
+   "教材6.2・14.1節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "14.1",
+   "14.2",
+   "13.2"
+  ],
+  "original_location": "G02-0069（reports/general/02_KEPCO.md L116-116）；G02-0257（reports/general/02_KEPCO.md L451-451）；G02-0204（reports/general/02_KEPCO.md L363-363）",
+  "evidence_ids": [
+   "C-KEPCO-GF-003",
+   "C-KEPCO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "幅の中央値を観測値のように扱う誤り。",
+  "conditions": "資金使途も確認されていない（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q042",
+  "answer": "約2.6〜3.8pt（6.6−4.0＝2.6、6.6−2.8＝3.8）。",
+  "reasoning": "教材13.3（G02-0213）：FY2024はX/総資産で約2.8〜4.0pt、残りの約2.6〜3.8ptが利益留保等による。",
+  "prerequisites": [
+   "教材13.3・6.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "6.2"
+  ],
+  "original_location": "G02-0213（reports/general/02_KEPCO.md L386-386）；G02-0067（reports/general/02_KEPCO.md L114-114）；G02-0069（reports/general/02_KEPCO.md L116-116）",
+  "evidence_ids": [
+   "C-KEPCO-GF-003",
+   "C-KEPCO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "上限と下限を対応させずに2.8〜4.0をそのまま残りとする誤り。",
+  "conditions": "Xは連続量ではなく経営判断による離散的な注入であり、FY2024の上昇はrの観測に使えない。",
+  "check": {
+   "expr": "6.6-4.0",
+   "expected": "2.6",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q043",
+  "answer": "(1) 誤 (2) 正 (3) 誤",
+  "reasoning": "教材6.2（G02-0065）：FY2008以前の経常損益は取得していないため、「最大」は観測範囲（FY2009以降）での比較に限る（14.1、G02-0259）。(2)はG02-0065のとおり。(3)：FY2026上期の実績は取得していない（G02-0072）。",
+  "prerequisites": [
+   "教材6.2・14.1節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "14.1",
+   "17.3"
+  ],
+  "original_location": "G02-0065（reports/general/02_KEPCO.md L111-111）；G02-0072（reports/general/02_KEPCO.md L121-121）；G02-0259（reports/general/02_KEPCO.md L453-453）",
+  "evidence_ids": [
+   "C-KEPCO-G-015",
+   "C-KEPCO-GR-002",
+   "C-KEPCO-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "観測範囲での最大を全期間の最大と言い換える誤り。",
+  "conditions": "FY2025はFY2023から2期続けて減益になった年度である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q044",
+  "answer": "関電の損益を「水準の層」と「年次変化の層」に分けて読む見方。水準の層は原子力の稼働状況が動かし、停止期と稼働期の損益水準の差の3〜6割程度を説明する。年次変化の層は燃料価格と燃料費調整の期ずれ、料金改定が支配する。",
+  "reasoning": "教材3.3・6.3（G02-0098、G02-0099、G02-0100）。",
+  "prerequisites": [
+   "教材3.3・6.3節の内容"
+  ],
+  "textbook_sections": [
+   "3.3",
+   "6.3",
+   "1.2"
+  ],
+  "original_location": "G02-0098（reports/general/02_KEPCO.md L163-163）；G02-0099（reports/general/02_KEPCO.md L164-164）；G02-0100（reports/general/02_KEPCO.md L165-165）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-PWR-G-03"
+  ],
+  "common_errors": "「原子力が年ごとの損益を決める」と、水準と年次を混ぜる誤り。",
+  "conditions": "二層構造は法則ではなく、H-PWR-G-03の予測1が支持された段階の読み方である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q045",
+  "answer": "水準の層：停止期と稼働期の平均経常損益の差797,918百万円のうち原子力寄与は30.1〜64.3%で、両期の燃料価格の水準はほぼ同じ。年次変化の層：円建てLNG指標の年度変化と経常損益の年次変化の順位相関は−0.65（N=14）で、FY2015の黒字転換は原子力がほぼゼロのまま起きた。水準は複数年平均の比較、年次は前年差の比較で裏づけられている点が違う。",
+  "reasoning": "教材6.3の表（G02-0097、G02-0094、G02-0031）。この読み方はW1の一層の見方を検証を経て置き換えた（G02-0101）。",
+  "prerequisites": [
+   "教材6.3・5.6節の内容"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "5.6",
+   "5.2"
+  ],
+  "original_location": "G02-0097（reports/general/02_KEPCO.md L160-160）；G02-0094（reports/general/02_KEPCO.md L157-157）；G02-0031（reports/general/02_KEPCO.md L51-51）；G02-0101（reports/general/02_KEPCO.md L167-167）",
+  "evidence_ids": [
+   "C-KEPCO-GR-006",
+   "V-PWR-G-019",
+   "C-PWR-G-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "年次の相関を水準の裏づけに使う、またはその逆の誤り。",
+  "conditions": "どちらの裏づけも推計・小標本である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q046",
+  "answer": "期ずれ差損益と料金改定の寄与額が取得されておらず、期ずれτの値は未開示（数か月〜1年）、年次の式の係数k・k′も未推定だから。",
+  "reasoning": "教材6.3（G02-0104）、13.2（G02-0200、G02-0201）、13.3（G02-0211）。",
+  "prerequisites": [
+   "教材6.3・13.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "13.2",
+   "13.3"
+  ],
+  "original_location": "G02-0104（reports/general/02_KEPCO.md L172-172）；G02-0200（reports/general/02_KEPCO.md L359-359）；G02-0201（reports/general/02_KEPCO.md L360-360）；G02-0211（reports/general/02_KEPCO.md L384-384）",
+  "evidence_ids": [
+   "C-KEPCO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "順位相関−0.65から燃料の寄与額を出せると考える誤り。",
+  "conditions": "年次の式 ΔOP≈−k×ΔP＋k′×ΔP（翌年度）＋s×ΔN＋ΔR は形を示すだけで、数値は推定されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q047",
+  "answer": "r＝1.5なら7.6年、r＝2.5なら4.56年（約4.6年）。実績は底から9年で、式の値より長い。",
+  "reasoning": "教材13.3（G02-0212）：11.4pt÷約1.5〜2.5pt/年で4.6〜7.6年、実績は9年。11.4÷1.5＝7.6、11.4÷2.5＝4.56。",
+  "prerequisites": [
+   "教材13.3・6.4節の内容"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "6.4"
+  ],
+  "original_location": "G02-0212（reports/general/02_KEPCO.md L385-385）；G02-0102（reports/general/02_KEPCO.md L169-169）；G02-0203（reports/general/02_KEPCO.md L362-362）",
+  "evidence_ids": [
+   "C-KEPCO-GR-007",
+   "V-VAL-G-001",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "式を確立した規則として扱う誤り。本文執筆後の独立確認で、会計上の近似として読むとされた（12.5）。",
+  "conditions": "rは利益留保による上昇速度で、外部資本を含む年（FY2024以降）には観測できない。",
+  "check": {
+   "expr": "11.4/1.5",
+   "expected": "7.6",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q048",
+  "answer": "(21.0−13.4)÷5＝1.52pt/年。構造モデルの変数 r（Eの年上昇速度、利益留保による）の「黒字期に約1.5pt/年（FY2014→FY2019）」にあたる。",
+  "reasoning": "教材5.1の表（G02-0079、G02-0084）と13.2の変数r（G02-0203）。",
+  "prerequisites": [
+   "教材5.1・13.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "13.2"
+  ],
+  "original_location": "G02-0079（reports/general/02_KEPCO.md L135-135）；G02-0084（reports/general/02_KEPCO.md L140-140）；G02-0203（reports/general/02_KEPCO.md L362-362）",
+  "evidence_ids": [
+   "M-KEPCO-G-025",
+   "M-KEPCO-GR-009",
+   "M-PWR-G-013",
+   "M-KEPCO-GR-019",
+   "M-PWR-G-004",
+   "M-KEPCO-GR-013",
+   "M-PWR-G-016",
+   "M-KEPCO-G-033",
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2024を含む期間で同じ計算をしてrとする誤り。FY2024以降は外部資本を含む。",
+  "conditions": "この期間に増資はない（5.1：資本金はFY2015〜FY2019に不変）。",
+  "check": {
+   "expr": "(21.0-13.4)/5",
+   "expected": "1.52",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q049",
+  "answer": "関電は総資産が大きく利益率が低いので、黒字の年でも自己資本比率の上昇は年1.5pt程度にとどまる。損失4期で11.4pt低下したため、黒字が7期続き増資もない期間を含みながら、震災前水準に戻るまで底から9年を要した。",
+  "reasoning": "教材6.4（G02-0102）、11.4のV-KEPCO-GR-007（G02-0180）、13.6（G02-0230：異業種共通モデルの「回復時定数は利益の符号で決まる」は関電で成立しない）。",
+  "prerequisites": [
+   "教材6.4・11.4節の内容"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "11.4",
+   "13.6"
+  ],
+  "original_location": "G02-0102（reports/general/02_KEPCO.md L169-169）；G02-0180（reports/general/02_KEPCO.md L309-309）；G02-0230（reports/general/02_KEPCO.md L409-409）",
+  "evidence_ids": [
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "K-KEPCO-GR-001",
+   "V-KEPCO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04",
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "黒字の有無（符号）だけで回復の速さが決まると考える誤り。",
+  "conditions": "年次N≦15の小標本で、交絡は統制していない（13.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q050",
+  "answer": "(1) 誤 (2) 誤",
+  "reasoning": "教材6.4（G02-0102）：震災前水準への回復（FY2023の25.2%、G02-0088）はFY2024の外部資本調達より前に達成されている。FY2024以降の上昇は外部資本を含むため、利益だけによる上昇速度の例には使えない。",
+  "prerequisites": [
+   "教材6.4・17.3節の内容"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "17.3"
+  ],
+  "original_location": "G02-0102（reports/general/02_KEPCO.md L169-169）；G02-0088（reports/general/02_KEPCO.md L144-144）",
+  "evidence_ids": [
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "K-KEPCO-GR-001",
+   "M-KEPCO-G-008",
+   "M-KEPCO-G-017",
+   "M-PWR-G-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2024の増資を回復の原因と取り違える誤り。",
+  "conditions": "このためV-KEPCO-GR-007（回復に9年）の判定は外部資本の影響を受けずに維持される（11.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q051",
+  "answer": "FY2025は約30.48%（教材の30.5%）。FY2019の20.6%から約10pt上がったが、2〜3割の範囲にとどまる。",
+  "reasoning": "176,966÷580,678×100＝30.47…。教材4.3（G02-0120）、11.5（G02-0185）、5.5（G02-0058）、5.3（G02-0034）。",
+  "prerequisites": [
+   "教材4.3・11.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "11.5",
+   "5.5"
+  ],
+  "original_location": "G02-0120（reports/general/02_KEPCO.md L199-199）；G02-0185（reports/general/02_KEPCO.md L318-318）；G02-0058（reports/general/02_KEPCO.md L96-96）；G02-0034（reports/general/02_KEPCO.md L56-56）",
+  "evidence_ids": [
+   "C-KEPCO-GR-008",
+   "V-VAL-G-020",
+   "C-KEPCO-G-017",
+   "C-KEPCO-G-019",
+   "M-KEPCO-G-040",
+   "C-PWR-G-006",
+   "C-KEPCO-G-018",
+   "M-PWR-G-015",
+   "M-KEPCO-G-034"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "送配電投資の金額の増加（約1.5倍）と比率の変化を混同する誤り。",
+  "conditions": "FY2026は計画値（26.9%）である。境界が不変でも約10ptの変動がある（11.3）。",
+  "check": {
+   "expr": "176966/580678*100",
+   "expected": "30.48",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q052",
+  "answer": "約56%（133,364百万円）。",
+  "reasoning": "教材4.3（G02-0121）。",
+  "prerequisites": [
+   "教材4.3節の内容"
+  ],
+  "textbook_sections": [
+   "4.3"
+  ],
+  "original_location": "G02-0121（reports/general/02_KEPCO.md L200-200）",
+  "evidence_ids": [
+   "C-KEPCO-G-054",
+   "M-KEPCO-G-039"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結全体の設備投資580,678百万円に対する割合と取り違える誤り。",
+  "conditions": "この比率は原本の計算を含み、証拠の強さは「弱」である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q053",
+  "answer": "関電は発電（原子力・火力・水力）を提出会社に保持し、火力を連結外へ移していないため、投資の多くが発電側に向かい送配電の比率が2〜3割にとどまる。H-PWR-G-07（送配電投資比率は事業境界で決まる）はV-KEPCO-GR-006で支持され、W6VのV-VAL-G-020も中部との差を発電の境界で説明できると判定した。",
+  "reasoning": "教材4.3（G02-0117）、7.3（G02-0157）、11.5（G02-0185）、13.6（G02-0229）、1.2・17.1（G02-0242）、9.5（G02-0168）。",
+  "prerequisites": [
+   "教材4.3・7.3節の内容"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "7.3",
+   "11.5",
+   "13.6",
+   "15.1"
+  ],
+  "original_location": "G02-0117（reports/general/02_KEPCO.md L196-196）；G02-0157（reports/general/02_KEPCO.md L272-275）；G02-0185（reports/general/02_KEPCO.md L318-318）；G02-0229（reports/general/02_KEPCO.md L407-407）；G02-0242（reports/general/02_KEPCO.md L428-428）；G02-0168（reports/general/02_KEPCO.md L295-295）",
+  "evidence_ids": [
+   "C-KEPCO-G-039",
+   "C-KEPCO-G-004",
+   "C-KEPCO-GR-008",
+   "C-PWR-G-021",
+   "C-KEPCO-GR-005",
+   "C-KEPCO-G-038",
+   "V-KEPCO-GR-006",
+   "V-XG-003",
+   "V-VAL-G-020"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-07",
+   "H-CHUBU-GR-03"
+  ],
+  "common_errors": "分社の有無だけで比率が決まると考える誤り。関電は分社しても比率は2〜3割のままである。",
+  "conditions": "境界が不変でも約10ptの変動があり、FY2026は計画値である。13.6の(c)は証拠の強さが「弱」。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q054",
+  "answer": "約19.23%（教材の19.2%）。取締役13名中8名が独立社外取締役で、議長も独立社外取締役である。",
+  "reasoning": "教材4.4（G02-0115）と5.5（G02-0062）。5÷26×100＝19.23。",
+  "prerequisites": [
+   "教材4.4・5.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "5.5"
+  ],
+  "original_location": "G02-0115（reports/general/02_KEPCO.md L192-192）；G02-0062（reports/general/02_KEPCO.md L103-106）",
+  "evidence_ids": [
+   "C-KEPCO-G-008",
+   "C-KEPCO-G-029",
+   "C-KEPCO-GF-005",
+   "C-KEPCO-G-030",
+   "C-KEPCO-G-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "総会後の予定値（社外9名、女性比率17.9%）を確定値として答える誤り。",
+  "conditions": "2026年6月24日は有報提出日で総会前の時点である。",
+  "check": {
+   "expr": "5/26*100",
+   "expected": "19.23",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q055",
+  "answer": "CCOの設置、コンプライアンス推進本部と組織風土改革会議の新設。現在は内部統制部会と組織風土改革会議を両輪とする体制をとる。",
+  "reasoning": "教材4.4（G02-0116）。一部のグループ会社でも不適切事象が発生したと有報に記載があるが、詳細は未確認である。",
+  "prerequisites": [
+   "教材4.4節の内容"
+  ],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "G02-0116（reports/general/02_KEPCO.md L193-193）",
+  "evidence_ids": [
+   "C-KEPCO-G-011",
+   "C-KEPCO-G-051"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "指名委員会等設置会社への移行（金品受領問題後の2020年）と取り違える誤り。",
+  "conditions": "体制の運用効果は教材では検証されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q056",
+  "answer": "取締役会へ報告せず公表しない方針をとった経営トップの判断を「極めて不適切」とした。会社は旧役員を被告とする損害賠償請求訴訟を提起しており、訴訟は係属中で結果は未確認である。",
+  "reasoning": "教材4.4（G02-0112）と5.5（G02-0062）。",
+  "prerequisites": [
+   "教材4.4・5.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "5.5"
+  ],
+  "original_location": "G02-0112（reports/general/02_KEPCO.md L187-187）；G02-0062（reports/general/02_KEPCO.md L103-106）",
+  "evidence_ids": [
+   "C-KEPCO-G-033",
+   "C-KEPCO-G-029",
+   "C-KEPCO-GF-005",
+   "C-KEPCO-G-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "訴訟の結果を推測で答える誤り。",
+  "conditions": "教材は未確認の事項を未確認のまま扱う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q057",
+  "answer": "読めない。これらは改革後に公表された事案だが、カルテル行為の起点は2018年で改革前にさかのぼる。また、どちらも多社同時の業界横断の類型であり、旧供給区域とグループ内情報系統という制度遺産に由来するので、関電固有の体質の継続を示すものではない。",
+  "reasoning": "教材6.5（G02-0124）、6.7（G02-0153）、17.3。",
+  "prerequisites": [
+   "教材6.5・6.7節の内容"
+  ],
+  "textbook_sections": [
+   "6.5",
+   "6.7",
+   "17.3"
+  ],
+  "original_location": "G02-0124（reports/general/02_KEPCO.md L205-205）；G02-0153（reports/general/02_KEPCO.md L261-261）",
+  "evidence_ids": [
+   "C-PWR-G-023",
+   "C-PWR-G-024",
+   "V-KEPCO-GR-003",
+   "V-KEPCO-GR-004"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-01"
+  ],
+  "common_errors": "公表時期（改革後）を行為の時期と同一視する誤り。",
+  "conditions": "二類型の区別はH-KEPCO-GR-01で識別されるが、その検証は判定不能（予測窓未到来）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q058",
+  "answer": "一致した点：2020年以降の機関設計の変更（社外会長・社外議長）が、第三者委員会の再発防止策（「取締役会長に社外の者を」）と一致する。一致しなかった期間：「社会的責任の全う」を基軸とする発信と、2019年以前の金品受領・役員報酬補填が長期にわたり一致していなかった。",
+  "reasoning": "教材6.5（G02-0122、G02-0123）。",
+  "prerequisites": [
+   "教材6.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.5"
+  ],
+  "original_location": "G02-0122（reports/general/02_KEPCO.md L203-203）；G02-0123（reports/general/02_KEPCO.md L204-204）",
+  "evidence_ids": [
+   "C-KEPCO-G-032",
+   "C-KEPCO-G-009",
+   "C-KEPCO-G-031",
+   "C-KEPCO-G-035"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "一致した点を「改革の効果が証明された」と読む誤り。",
+  "conditions": "一致・不一致は原本の考察である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q059",
+  "answer": "経営計画2026の「関西」「電力」を超える方針と同じ方向の人事配置に見える、というところまでである。個人の選任理由は公開資料から分からず推定しない。投資配分の実績が追随するかはFY2026〜FY2028の実績待ちで、H-KEPCO-G-03（新事業への配分は発信に時間差で追随）は未検証（V-PWR-G-006は判定不能）である。",
+  "reasoning": "教材6.5（G02-0125）、7.5（G02-0159）、9.1・9.5（G02-0162）。",
+  "prerequisites": [
+   "教材6.5・7.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.5",
+   "7.5",
+   "9.5"
+  ],
+  "original_location": "G02-0125（reports/general/02_KEPCO.md L206-206）；G02-0159（reports/general/02_KEPCO.md L280-280）；G02-0162（reports/general/02_KEPCO.md L289-289）",
+  "evidence_ids": [
+   "C-KEPCO-G-026",
+   "C-KEPCO-G-027",
+   "C-KEPCO-G-028",
+   "C-KEPCO-G-012",
+   "V-PWR-G-006"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-03"
+  ],
+  "common_errors": "人事の方向から「投資が実際に移った」と言い切る誤り。",
+  "conditions": "役員経歴は表レイアウトからの抽出で、氏名と経歴の対応に一部推定を含む（4.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q060",
+  "answer": "増加率は約55.31%。2020年の分社で提出会社は送配電の技術系人員を含まない集団に変わったので、FY2015とFY2025は同一集団ではなく、増加には構成変化が含まれる。なお同一境界のFY2015→FY2019でも約32%増えているが、要因は未確認である。",
+  "reasoning": "教材6.6（G02-0140、G02-0139、G02-0141）、4.5の表。(9,389,646−6,045,549)÷6,045,549×100＝55.31。",
+  "prerequisites": [
+   "教材6.6・4.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "4.5",
+   "14.2"
+  ],
+  "original_location": "G02-0140（reports/general/02_KEPCO.md L231-231）；G02-0139（reports/general/02_KEPCO.md L230-230）；G02-0141（reports/general/02_KEPCO.md L232-232）",
+  "evidence_ids": [
+   "C-KEPCO-G-047",
+   "C-KEPCO-G-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "平均給与の変化を一人ひとりの昇給と読む誤り。",
+  "conditions": "年齢構成の比率は未取得である（14.2）。",
+  "check": {
+   "expr": "(9389646-6045549)/6045549*100",
+   "expected": "55.31",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q061",
+  "answer": "0.50、2.44、−2.98で、期間によって符号と大きさが大きく変わる（連結人員の増分は情報通信・不動産の子会社層で生じた）。H-XG-02の内部成長の予測（0.4〜1.2）は成長企業ではない関電には適用対象外で、関電にはM&A年も内部成長もないため、V-KEPCO-GR-008は判定不能、関電では未検証扱いとなる。",
+  "reasoning": "教材6.6（G02-0142）、9.5（G02-0170）、11.4（G02-0181）。",
+  "prerequisites": [
+   "教材6.6・9.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "9.5",
+   "11.4",
+   "15.2"
+  ],
+  "original_location": "G02-0142（reports/general/02_KEPCO.md L234-234）；G02-0170（reports/general/02_KEPCO.md L297-297）；G02-0181（reports/general/02_KEPCO.md L310-310）",
+  "evidence_ids": [
+   "V-KEPCO-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "FY2010→FY2014の0.50が予測範囲に入るので支持された、と読む誤り。予測は関電に適用されない。",
+  "conditions": "分社期（FY2020→FY2025）は単体人員の段差を含む。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q062",
+  "answer": "ベテラン層の暗黙知の移転と、若手・中堅への権限委譲を両立させるという課題設定と読む。ただし運用実態の証拠はなく、若手・中堅・ベテランの年齢構成の比率そのものも公開値を得ていない（平均年齢42〜43歳、平均勤続19〜23年はほぼ一定）。",
+  "reasoning": "教材6.6（G02-0143、G02-0138）、4.5。",
+  "prerequisites": [
+   "教材6.6・4.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "4.5"
+  ],
+  "original_location": "G02-0143（reports/general/02_KEPCO.md L236-236）；G02-0138（reports/general/02_KEPCO.md L229-229）",
+  "evidence_ids": [
+   "C-KEPCO-G-049"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "平均年齢が一定であることから構成も不変と読む誤り。",
+  "conditions": "個人の適性や配属の有利不利は扱わない（6.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q063",
+  "answer": "約3.51pt分（教材では約3.5pt分）。",
+  "reasoning": "教材6.7（G02-0152）、5.9（G02-0147）。16,127百万円＝161.27億円、161.27÷46＝3.505…。",
+  "prerequisites": [
+   "教材6.7・5.9節の内容"
+  ],
+  "textbook_sections": [
+   "6.7",
+   "5.9"
+  ],
+  "original_location": "G02-0152（reports/general/02_KEPCO.md L259-259）；G02-0147（reports/general/02_KEPCO.md L245-245）",
+  "evidence_ids": [
+   "C-KEPCO-G-043",
+   "C-KEPCO-G-040",
+   "C-KEPCO-G-044"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "百万円と億円の換算を誤る（16,127÷46とする）誤り。",
+  "conditions": "感応度は燃料価格の水準で変わるので、比較は規模感の目安である。",
+  "check": {
+   "expr": "16127/4600",
+   "expected": "3.51",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q064",
+  "answer": "①地元重視 ②原子力事業本部 ③共感",
+  "reasoning": "教材5.9（G02-0149）。",
+  "prerequisites": [
+   "教材5.9節の内容"
+  ],
+  "textbook_sections": [
+   "5.9"
+  ],
+  "original_location": "G02-0149（reports/general/02_KEPCO.md L247-250）",
+  "evidence_ids": [
+   "C-KEPCO-G-034",
+   "C-KEPCO-G-032",
+   "C-KEPCO-G-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「内向きの企業体質」（根本原因の認定、5.3）と骨子の項目を混同する誤り。",
+  "conditions": "文化・権限は観測が間接的である（13.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q065",
+  "answer": "金品受領は、原子力事業の安定運営を至上命題とする価値と立地地域との関係の管理が結び付いた点に由来する「社固有」の類型で、社固有の統治欠陥として説明される。カルテル・顧客情報閲覧は、旧供給区域とグループ内情報系統という制度遺産に由来する「業界横断」の類型で、制度遺産の多社同時の顕在化として説明される。二つは別の機構で説明するのが証拠と整合する。",
+  "reasoning": "教材6.7（G02-0153）、7.4（G02-0158）、11.2のV-KEPCO-GR-003（G02-0176）、5.9（G02-0149）。",
+  "prerequisites": [
+   "教材6.7・7.4節の内容"
+  ],
+  "textbook_sections": [
+   "6.7",
+   "7.4",
+   "11.2"
+  ],
+  "original_location": "G02-0153（reports/general/02_KEPCO.md L261-261）；G02-0158（reports/general/02_KEPCO.md L276-279）；G02-0176（reports/general/02_KEPCO.md L305-305）；G02-0149（reports/general/02_KEPCO.md L247-250）",
+  "evidence_ids": [
+   "V-KEPCO-GR-003",
+   "V-KEPCO-GR-004",
+   "C-KEPCO-G-031",
+   "C-KEPCO-G-032",
+   "C-PWR-G-023",
+   "C-PWR-G-024",
+   "V-PWR-G-005",
+   "K-PWR-G-008",
+   "C-KEPCO-G-034",
+   "C-KEPCO-G-009"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-02",
+   "H-KEPCO-GR-01"
+  ],
+  "common_errors": "すべての不祥事を関電固有の閉鎖性で一括して説明する誤り（棄却されたH-KEPCO-G-02の見方）。",
+  "conditions": "知見4は【考察】で、識別仮説H-KEPCO-GR-01は判定不能である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q066",
+  "answer": "旧一電と販売子会社の「仁義切り」慣行が公取委に認定されたこと、再エネ業務管理システムのアカウント共用が全一般送配電事業者に及んでいたこと。",
+  "reasoning": "教材5.9・15.1（G02-0150）。",
+  "prerequisites": [
+   "教材5.9・15.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.9",
+   "15.1"
+  ],
+  "original_location": "G02-0150（reports/general/02_KEPCO.md L251-255）",
+  "evidence_ids": [
+   "C-KEPCO-G-052",
+   "C-KEPCO-GR-010",
+   "C-PWR-G-022",
+   "C-PWR-G-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "関電だけの事象と読む誤り。",
+  "conditions": "これらは業界横断類型の背景である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q067",
+  "answer": "(1) 停止期と稼働期の水準差のうち原子力で説明される部分は3〜6割と推計された（V-KEPCO-GR-005）。(2) 年次変化には原子力と逆向きの年が複数ある（K-PWR-G-001、K-PWR-G-002、V-KEPCO-GR-001）。(3) 例としてFY2012→FY2013は原子力が減ったのに損益が2,419億円改善し、会社は値上げと結び付けて記述している。証拠の強さは「弱（推論・推定・解釈）」で、「3〜6割」も推計の幅である。",
+  "reasoning": "教材7.1（G02-0155）。",
+  "prerequisites": [
+   "教材7.1節の内容"
+  ],
+  "textbook_sections": [
+   "7.1"
+  ],
+  "original_location": "G02-0155（reports/general/02_KEPCO.md L267-270）",
+  "evidence_ids": [
+   "C-KEPCO-GR-006",
+   "C-KEPCO-GR-003",
+   "V-KEPCO-GR-005",
+   "V-KEPCO-GR-001",
+   "K-PWR-G-001",
+   "K-PWR-G-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "知見を確立した因果と書く誤り。原本の知見は【考察】である。",
+  "conditions": "観測→考察→検証→知見の順にたどれる（7.1の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q068",
+  "answer": "11.4ptの毀損を利益の蓄積で戻すのに9年を要した（遅い蓄積）。FY2023に震災前水準に戻った後、FY2024に外部資本378,883百万円が入り（段差的な積み増し）、+6.6ptのうち約2.8〜4.0ptが外部資本による推計で、FY2025の35.1%は利益と外部資本の双方の結果である。投資拡大を前に外部資本を調達した順序は、財務容量の制約が経営判断に効いていることと「整合する」が、調達理由と資金使途は確認されていないので「証明された」ではなく【考察】にとどまる。",
+  "reasoning": "教材7.2（G02-0156）、1.2（G02-0241）。証拠の強さは「弱」。",
+  "prerequisites": [
+   "教材7.2・1.2節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "1.2"
+  ],
+  "original_location": "G02-0156（reports/general/02_KEPCO.md L271-271）；G02-0241（reports/general/02_KEPCO.md L427-427）",
+  "evidence_ids": [
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "C-KEPCO-G-014",
+   "C-KEPCO-G-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "調達の理由を「投資拡大のため」と断定する誤り。",
+  "conditions": "外部資本の寄与は仮定による幅である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q069",
+  "answer": "(1) 発電を保持する関電の送配電投資比率は分社の前後とも2〜3割にとどまる（V-KEPCO-GR-006）。(2) グループ内の分社では連結人員が保存され、単体人員だけが段差で減った（V-XG-003）。(3) グループの外延は関係会社100社（2015年）から216社（2026年）へ広がった。",
+  "reasoning": "教材7.3（G02-0157、G02-0005）。",
+  "prerequisites": [
+   "教材7.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.3"
+  ],
+  "original_location": "G02-0157（reports/general/02_KEPCO.md L272-275）；G02-0005（reports/general/02_KEPCO.md L11-11）",
+  "evidence_ids": [
+   "C-KEPCO-GR-008",
+   "C-PWR-G-021",
+   "C-KEPCO-GR-005",
+   "C-KEPCO-G-038",
+   "V-KEPCO-GR-006",
+   "V-XG-003",
+   "M-KEPCO-GR-024",
+   "M-KEPCO-G-085"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-07",
+   "H-PWR-G-10"
+  ],
+  "common_errors": "(3)を同一定義の増加と読む誤り。集計定義の同一性は未確認。",
+  "conditions": "証拠の強さは「弱」である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q070",
+  "answer": "イ",
+  "reasoning": "教材9.1の表と17.1（G02-0160、G02-0161、G02-0162、G02-0245）：H-KEPCO-G-01は年次連動部分が棄却され水準部分はH-PWR-G-03へ、H-KEPCO-G-02は業界横断類型を説明できず棄却、H-KEPCO-G-03は未検証（FY2026〜FY2028待ち）。アはG-01を法則とする点、ウはG-03を支持とする点、エはG-02を支持とする点が誤り。",
+  "prerequisites": [
+   "教材8.1・9.1節の内容"
+  ],
+  "textbook_sections": [
+   "8.1",
+   "9.1",
+   "17.1"
+  ],
+  "original_location": "G02-0160（reports/general/02_KEPCO.md L287-287）；G02-0161（reports/general/02_KEPCO.md L288-288）；G02-0162（reports/general/02_KEPCO.md L289-289）；G02-0245（reports/general/02_KEPCO.md L433-433）",
+  "evidence_ids": [
+   "V-PWR-G-004",
+   "V-PWR-G-013",
+   "V-PWR-G-014",
+   "V-KEPCO-GR-001",
+   "V-KEPCO-GR-002",
+   "V-PWR-G-005",
+   "V-KEPCO-GR-003",
+   "V-PWR-G-006",
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-01",
+   "H-KEPCO-G-02",
+   "H-KEPCO-G-03",
+   "H-PWR-G-03"
+  ],
+  "common_errors": "「棄却」と「改訂して引き継ぎ」の区別（G-01の水準部分）を落とす誤り。",
+  "conditions": "3仮説とも v1 candidate で、台帳上は旧版または候補である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q071",
+  "answer": "原子力停止期（2011〜2015年度）に、4期連続の経常損失（FY2011〜FY2014）、無配（FY2012〜FY2015）、自己資本比率の低下（24.8%→13.4%）が同時に起きたことから、原子力の稼働と損益が連動するという見方が自然に生まれた。",
+  "reasoning": "教材8.1の表と本文（G02-0160、G02-0027、G02-0028、G02-0029）。",
+  "prerequisites": [
+   "教材8.1・5.2節の内容"
+  ],
+  "textbook_sections": [
+   "8.1",
+   "5.2"
+  ],
+  "original_location": "G02-0160（reports/general/02_KEPCO.md L287-287）；G02-0027（reports/general/02_KEPCO.md L47-47）；G02-0028（reports/general/02_KEPCO.md L48-48）；G02-0029（reports/general/02_KEPCO.md L49-49）",
+  "evidence_ids": [
+   "V-PWR-G-004",
+   "V-PWR-G-013",
+   "V-PWR-G-014",
+   "V-KEPCO-GR-001",
+   "V-KEPCO-GR-002",
+   "C-KEPCO-G-005",
+   "C-KEPCO-G-006",
+   "C-KEPCO-GR-002",
+   "M-KEPCO-G-029"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-01"
+  ],
+  "common_errors": "背景の観測を、そのまま仮説の証明とみなす誤り。この仮説の年次連動部分は後に反証された。",
+  "conditions": "「立てられた背景」の列は、教材が原本の観測と仮説の要旨を対応づけたものである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q072",
+  "answer": "要旨は「原子力は水準、年次は燃料等」。本書時点の判定は「予測1支持、予測2は未検定」。予測1を支持した検証はV-KEPCO-GR-005（水準差の30.1〜64.3%を原子力で説明でき、予測範囲30〜90%に入った）。",
+  "reasoning": "教材9.2（G02-0164、G02-0178）、17.2。",
+  "prerequisites": [
+   "教材9.2・11.3節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "11.3",
+   "17.2"
+  ],
+  "original_location": "G02-0164（reports/general/02_KEPCO.md L291-291）；G02-0178（reports/general/02_KEPCO.md L307-307）",
+  "evidence_ids": [
+   "V-KEPCO-GR-005"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-03"
+  ],
+  "common_errors": "予測2まで支持されたと読む誤り、または法則として扱う誤り。",
+  "conditions": "下限は予測範囲の境界上にあり、検定力は低い。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q073",
+  "answer": "(1) 誤 (2) 正 (3) 正",
+  "reasoning": "教材9.2（G02-0163）：本タスクでは検証していない。主な検証はV-XG-014（混合）とV-PWR-G-019（v1転用で支持）。H-PWR-G-03とH-PWR-G-02は、いずれも旧版H-KEPCO-G-01を置き換える位置にある（G02-0160）。",
+  "prerequisites": [
+   "教材9.1・9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.2",
+   "13.4"
+  ],
+  "original_location": "G02-0163（reports/general/02_KEPCO.md L290-290）；G02-0160（reports/general/02_KEPCO.md L287-287）",
+  "evidence_ids": [
+   "V-XG-014",
+   "V-PWR-G-019",
+   "V-PWR-G-004",
+   "V-PWR-G-013",
+   "V-PWR-G-014",
+   "V-KEPCO-GR-001",
+   "V-KEPCO-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-02",
+   "H-KEPCO-G-01"
+  ],
+  "common_errors": "順位相関−0.65が関電での検証結果だと思い込む誤り。これは材料であって、本タスクの判定ではない。",
+  "conditions": "年次の式のk・k′・τは未推定である（13.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q074",
+  "answer": "要旨は「違反の内容単位で制度遺産を識別」（違反の単位が旧供給区域またはグループ内情報系統であるものは制度遺産として複数社で同時に成立・発覚する）。判定は判定不能。作成者外の新しい認定事案が2026-12-07時点の台帳になく、予測窓が未到来だから。",
+  "reasoning": "教材9.3（G02-0166、G02-0184）、11.5、17.2。",
+  "prerequisites": [
+   "教材9.3・11.5節の内容"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "11.5",
+   "17.2"
+  ],
+  "original_location": "G02-0166（reports/general/02_KEPCO.md L293-293）；G02-0184（reports/general/02_KEPCO.md L317-317）",
+  "evidence_ids": [
+   "V-VAL-G-024"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-01"
+  ],
+  "common_errors": "判定不能を反証と取り違える誤り。",
+  "conditions": "次の認定事案ごとに判定される（9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q075",
+  "answer": "判断に使った「多社同時」という指標が、建設業のリニア事件のような案件単位の談合でも成立し、機構を識別できない（識別力がない）からである。そこで、違反の内容単位（区域・情報系統）で識別する版H-KEPCO-GR-01（v3）を登録し、H-PWR-G-04（業界構造＋社固有類型）の識別子を改訂した。",
+  "reasoning": "教材11.2の本文と囲み（G02-0177）、12.3（G02-0165）、15.2。",
+  "prerequisites": [
+   "教材11.2・12.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "12.3",
+   "15.2"
+  ],
+  "original_location": "G02-0177（reports/general/02_KEPCO.md L306-306）；G02-0165（reports/general/02_KEPCO.md L292-292）",
+  "evidence_ids": [
+   "V-KEPCO-GR-004",
+   "K-XG-011",
+   "V-XG-016"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-04",
+   "H-KEPCO-GR-01"
+  ],
+  "common_errors": "整合する事例があることを「支持」と同一視する誤り。",
+  "conditions": "改訂後のH-KEPCO-GR-01は判定不能のままである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q076",
+  "answer": "FY2023→FY2024は原子力が増えた（推計寄与+約500億円）のに、それを上回る減益だったので、原子力の増加は増益という見方に合わない。原因の候補は前年度の燃料急落（円建てLNG指標約−58%）による期ずれ差益の反動で、原本は「可能性が高い」とするが、期ずれの金額は未取得で確定していない。",
+  "reasoning": "教材11.1（G02-0175）、12.1（G02-0188）。",
+  "prerequisites": [
+   "教材11.1・12.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.1"
+  ],
+  "original_location": "G02-0175（reports/general/02_KEPCO.md L304-304）；G02-0188（reports/general/02_KEPCO.md L328-331）",
+  "evidence_ids": [
+   "V-KEPCO-GR-002",
+   "K-PWR-G-002",
+   "K-PWR-G-001",
+   "K-PWR-G-008",
+   "K-XG-011"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-01"
+  ],
+  "common_errors": "期ずれ差益の反動を確定した原因として扱う誤り。",
+  "conditions": "推計寄与は感応度×発電量変化による推計である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q077",
+  "answer": "改善額は241,864百万円（約2,419億円）。この期間に原子力は−5,852百万kWh（15,155→9,303）減ったのに損益は改善しており、原子力利用率で年次の損益を説明する版は不成立という反証の追加データになる（会社は値上げと結び付けて記述）。",
+  "reasoning": "−111,326−(−353,190)＝241,864。教材11.1（G02-0174）、5.1（G02-0077、G02-0078）、7.1（G02-0155）。",
+  "prerequisites": [
+   "教材11.1・5.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "5.1",
+   "7.1"
+  ],
+  "original_location": "G02-0174（reports/general/02_KEPCO.md L303-303）；G02-0077（reports/general/02_KEPCO.md L133-133）；G02-0078（reports/general/02_KEPCO.md L134-134）；G02-0155（reports/general/02_KEPCO.md L267-270）",
+  "evidence_ids": [
+   "C-PWR-G-008",
+   "V-KEPCO-GR-001",
+   "K-PWR-G-001",
+   "M-KEPCO-G-021",
+   "M-KEPCO-GR-007",
+   "M-KEPCO-GR-001",
+   "M-KEPCO-G-023",
+   "M-KEPCO-GR-008",
+   "M-KEPCO-GR-002",
+   "M-KEPCO-GR-017",
+   "C-KEPCO-GR-006",
+   "C-KEPCO-GR-003",
+   "V-KEPCO-GR-005",
+   "K-PWR-G-002"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-01"
+  ],
+  "common_errors": "損失が縮小しただけなので「改善」ではないと考える誤り。年次変化としては+2,419億円の改善である。",
+  "conditions": "改善の要因の金額分解（料金改定の寄与額）は未取得である。",
+  "check": {
+   "expr": "-111326-(-353190)",
+   "expected": "241864",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q078",
+  "answer": "(1) 30.1〜64.3%の下限が予測範囲（30〜90%）の境界上にあり、検定力が低い。(2) 幅は感応度の値の選び方で生じ、燃料の水準が近い時期の感応度では37〜42%になる。停止期の原子力感応度は未取得である。(3) 比較は両期の燃料価格の水準がほぼ同じという条件の下で行われ、期ずれ・料金改定の寄与額は未取得である。",
+  "reasoning": "教材11.3（G02-0178）、10.3（G02-0097、G02-0256）、14.2。",
+  "prerequisites": [
+   "教材11.3・10.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "10.3",
+   "14.2"
+  ],
+  "original_location": "G02-0178（reports/general/02_KEPCO.md L307-307）；G02-0097（reports/general/02_KEPCO.md L160-160）；G02-0256（reports/general/02_KEPCO.md L450-450）",
+  "evidence_ids": [
+   "V-KEPCO-GR-005",
+   "C-KEPCO-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-03"
+  ],
+  "common_errors": "「支持」を法則の確立と読む誤り。",
+  "conditions": "関電の観測範囲（年次N≦15の小標本、交絡未統制）での結果である（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q079",
+  "answer": "送配電比率は20.6〜30.5%で推移し、50%を超える兆候はない、という観測で支持された。ただし境界が不変のままでも約10ptの変動があり、比率のすべてを境界で説明できるわけではない。またFY2026は計画値である。式では「送配電投資比率≈f(B)±10pt」と、±10pt程度の幅を残して表す。",
+  "reasoning": "教材11.3（G02-0179）、13.3（G02-0214）、9.5（G02-0168）、13.4。",
+  "prerequisites": [
+   "教材11.3・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "13.3",
+   "13.4"
+  ],
+  "original_location": "G02-0179（reports/general/02_KEPCO.md L308-308）；G02-0214（reports/general/02_KEPCO.md L387-387）；G02-0168（reports/general/02_KEPCO.md L295-295）",
+  "evidence_ids": [
+   "V-KEPCO-GR-006",
+   "C-KEPCO-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-07"
+  ],
+  "common_errors": "比率の年ごとの変動をすべて境界の変化で説明しようとする誤り。",
+  "conditions": "13.3の±10ptの式は証拠の強さが「弱」である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q080",
+  "answer": "予測1（低下幅÷底から3年の平均上昇速度の0.5〜2倍）は、作成者外の会社（伊藤忠・J-POWERほか）の増資のない回復4事例ですべて成立した。一方、予測3（外部資本注入年の上昇幅は前後の年平均の2倍を超える）は、注入年に大幅な損失がある東京電力FY2012と双日2004〜2005年で成り立たなかった。成立と不成立が混在するので「混合」で、W6Vは予測3を「注入年の損益が黒字」の条件付きに改めるべきとした。",
+  "reasoning": "教材11.5（G02-0182）、9.4（G02-0172）、15.2。",
+  "prerequisites": [
+   "教材11.5・9.4節の内容"
+  ],
+  "textbook_sections": [
+   "11.5",
+   "9.4",
+   "15.2"
+  ],
+  "original_location": "G02-0182（reports/general/02_KEPCO.md L313-313）；G02-0172（reports/general/02_KEPCO.md L299-299）",
+  "evidence_ids": [
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "予測1の成立だけを見て「支持」と答える誤り。",
+  "conditions": "本文執筆後、最新の検証はV-ALL-GF-002（inconclusive）で、予測1は判別力が低いとされた（12.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q081",
+  "answer": "FY2024の上昇は+6.6pt、前後の年は+4.8ptと+3.3ptで平均約4.05pt/年、比は約1.63（教材では約1.6）。この比は参考の算術であり、原本は予測3の成否を判定していない。本文執筆後の独立確認でも、窓の定義により比が約1.6（隣接年平均）と約3.5（前3年・後1年平均）に分かれ判定が逆になるとされた。",
+  "reasoning": "(31.8−25.2)÷(((25.2−20.4)＋(35.1−31.8))÷2)＝6.6÷4.05＝1.629…。教材11.5（G02-0183）と囲み、12.5（G02-0194）。",
+  "prerequisites": [
+   "教材11.5・5.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.5",
+   "5.1",
+   "12.5"
+  ],
+  "original_location": "G02-0183（reports/general/02_KEPCO.md L314-316）；G02-0087（reports/general/02_KEPCO.md L143-143）；G02-0088（reports/general/02_KEPCO.md L144-144）；G02-0089（reports/general/02_KEPCO.md L145-145）；G02-0090（reports/general/02_KEPCO.md L146-146）；G02-0194（reports/general/02_KEPCO.md L345-345）",
+  "evidence_ids": [
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-002",
+   "M-KEPCO-GF-007",
+   "M-KEPCO-G-005",
+   "M-KEPCO-GF-002",
+   "M-PWR-G-018",
+   "M-KEPCO-G-008",
+   "M-KEPCO-G-017",
+   "M-PWR-G-019",
+   "M-KEPCO-G-011",
+   "M-KEPCO-GF-003",
+   "M-PWR-G-020",
+   "M-KEPCO-G-014",
+   "M-KEPCO-G-018",
+   "M-KEPCO-G-051",
+   "M-KEPCO-G-031",
+   "V-ALL-GF-002",
+   "V-VAL-G-001",
+   "V-KEPCO-GR-007",
+   "V-ALL-GF-003"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "比1.6が2未満なので「予測3は不成立」と判定してしまう誤り。",
+  "conditions": "H-KEPCO-GR-02の検定設計は関電を適合データとして検証から除いており、判定は独立の検証者が別記録で行う必要がある。",
+  "check": {
+   "expr": "(31.8-25.2)/(((25.2-20.4)+(35.1-31.8))/2)",
+   "expected": "1.63",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q082",
+  "answer": "H-KEPCO-GR-02の検定設計は関電を適合データとして検証から除いており、判定は独立の検証者が別記録で行う必要があるから。W5は改訂仮説を作成したが自ら検証せず、W6Vが独立に検証し、W7修正は監査対応で仮説の判定を加えていない。「作った人が自分で判定しない」原則により、関電FY2024の外部資本事例による検定は未実施のままである。",
+  "reasoning": "教材10.1（G02-0010、G02-0191、G02-0183）、14.3（G02-0264）。",
+  "prerequisites": [
+   "教材10.1・11.5節の内容"
+  ],
+  "textbook_sections": [
+   "10.1",
+   "11.5",
+   "14.3"
+  ],
+  "original_location": "G02-0183（reports/general/02_KEPCO.md L314-316）；G02-0191（reports/general/02_KEPCO.md L335-335）；G02-0264（reports/general/02_KEPCO.md L458-458）；G02-0010（reports/general/02_KEPCO.md L18-18）",
+  "evidence_ids": [
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-002",
+   "M-KEPCO-GF-007",
+   "V-VAL-G-024",
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "比約1.6を使って原本が判定したと思い込む誤り。",
+  "conditions": "独立初期考察（W1）は共有仮説を参照せずに書かれ凍結された（2.4、10.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q083",
+  "answer": "後継版の予測3は「外部資本の注入年に当期純損失がある事例では、上昇幅は前後3年の年平均の2倍以下」で、損失年に限定された。黒字年の注入である関電FY2024は現行版の予測3の対象外になり、本文の「条件付き予測3に当てはまる未検証の検定機会」という位置づけは現行版には当てはまらない。関電の回復が旧版H-XG-04の反例であるという判定（V-KEPCO-GR-007）はV-ALL-GF-003でも維持され、変わらない。",
+  "reasoning": "教材12.5（G02-0194）、9.4。後継版には検証記録がない。",
+  "prerequisites": [
+   "教材12.5・9.4節の内容"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "9.4"
+  ],
+  "original_location": "G02-0194（reports/general/02_KEPCO.md L345-345）",
+  "evidence_ids": [
+   "V-ALL-GF-002",
+   "V-VAL-G-001",
+   "V-KEPCO-GR-007",
+   "V-ALL-GF-003"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01",
+   "H-XG-04"
+  ],
+  "common_errors": "後継版でも関電FY2024が検定機会のままだと考える誤り。",
+  "conditions": "「回復時間≈低下幅÷r」は確立した規則ではなく会計上の近似として読む（12.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q084",
+  "answer": "影響なし1件・限定1件・結論に影響0件。H-CHUBU-GR-02は範囲を規制当局・公的機関への提出資料一般と小売子会社の届出に広げ、文化変数等を加えたが、現行版の予測はいずれも本文の範囲の関電データで検定されておらず「未検証」は変わらない。関電の事案は規制提出資料の逸脱ではないので現行版の検定にもならない。",
+  "reasoning": "教材12.5（G02-0193、G02-0195、G02-0196）、17.1。確認では仮説の再検証はしておらず、本文そのものは変更していない。",
+  "prerequisites": [
+   "教材12.5・17.1節の内容"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "17.1"
+  ],
+  "original_location": "G02-0196（reports/general/02_KEPCO.md L348-348）；G02-0195（reports/general/02_KEPCO.md L346-346）；G02-0193（reports/general/02_KEPCO.md L341-341）",
+  "evidence_ids": [
+   "C-KEPCO-G-032",
+   "C-KEPCO-G-034",
+   "C-KEPCO-G-011",
+   "V-VAL-G-025",
+   "V-KRV-G-003"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-05",
+   "H-CHUBU-GR-02"
+  ],
+  "common_errors": "後継版の登録で結論が変わったと考える誤り。",
+  "conditions": "V-KRV-G-003は関電の材料を文化変数が中部1社に限られない傍証として用いたが、知見4と矛盾しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q085",
+  "answer": "ウ",
+  "reasoning": "教材9.5（G02-0173、G02-0192、G02-0041）：H-XG-05は関電が課徴金減免で命令を受けておらず、処分時期の分岐を観測できないため未検証（識別不能）。アはH-PWR-G-10が「本タスクでは再検証せず」（G02-0169）なので誤り。イはH-PWR-G-05が関電データでは検定できず未検証（G02-0167）なので誤り。エはFY2026が計画値（G02-0168）なので誤り。",
+  "prerequisites": [
+   "教材9.5・14.3節の内容"
+  ],
+  "textbook_sections": [
+   "9.5",
+   "14.3"
+  ],
+  "original_location": "G02-0173（reports/general/02_KEPCO.md L300-300）；G02-0192（reports/general/02_KEPCO.md L336-336）；G02-0167（reports/general/02_KEPCO.md L294-294）；G02-0169（reports/general/02_KEPCO.md L296-296）；G02-0168（reports/general/02_KEPCO.md L295-295）；G02-0041（reports/general/02_KEPCO.md L69-69）",
+  "evidence_ids": [
+   "V-XG-003",
+   "X-PWR-G-006",
+   "V-KEPCO-GR-006",
+   "C-KEPCO-G-010",
+   "C-PWR-G-023"
+  ],
+  "hypothesis_ids": [
+   "H-XG-05",
+   "H-PWR-G-05",
+   "H-PWR-G-10",
+   "H-PWR-G-07"
+  ],
+  "common_errors": "「支持」（H-PWR-G-10）と「本タスクでの再検証」を混同する誤り。",
+  "conditions": "H-PWR-G-05とH-XG-05は、関電の公開データで予測を識別できないため未検証のまま残す（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q086",
+  "answer": "還元された反例：K-PWR-G-001・K-PWR-G-002（原子力と損益の逆行）、K-PWR-G-008（不祥事の多社同時性）、K-XG-011（案件単位の同時性）。新規の反例：K-KEPCO-GR-001（黒字が続いても回復に9年。H-XG-04に対するもので、その発見元へ戻した）。",
+  "reasoning": "教材8.3（G02-0188、G02-0189）、12.1の表。",
+  "prerequisites": [
+   "教材8.3・12.1節の内容"
+  ],
+  "textbook_sections": [
+   "8.3",
+   "12.1"
+  ],
+  "original_location": "G02-0188（reports/general/02_KEPCO.md L328-331）；G02-0189（reports/general/02_KEPCO.md L332-332）",
+  "evidence_ids": [
+   "K-PWR-G-001",
+   "K-PWR-G-002",
+   "K-PWR-G-008",
+   "K-XG-011",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "K-KEPCO-GR-001を還元された反例と取り違える誤り。関電で新規に見つけ、他へ戻した反例である。",
+  "conditions": "反例は損益・不祥事・自己資本の三つの仮説系列を作り直す理由になった。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q087",
+  "answer": "関電→他社：X-PWR-G-001・X-PWR-G-002（H-KEPCO-G-01→東電・中部）は反証、X-PWR-G-003はJ-POWERに適用対象外、X-PWR-G-021（H-KEPCO-G-02→中部）は「関電固有」を否定する方向で支持された。他社→関電：中部の旧区域意識（X-PWR-G-009）が支持、東電の燃料支配（X-PWR-G-014）が支持、中部の牽制不全（X-PWR-G-020）が部分支持、JERA境界（X-PWR-G-005）が適用対象外、東電の資本循環（X-PWR-G-012）が判定保留。関電発の仮説は他社で否定され、初期仮説の改訂につながった。",
+  "reasoning": "教材10.4（G02-0186、G02-0187）、8.2、15.1。",
+  "prerequisites": [
+   "教材10.4・8.2節の内容"
+  ],
+  "textbook_sections": [
+   "10.4",
+   "8.2",
+   "15.1"
+  ],
+  "original_location": "G02-0186（reports/general/02_KEPCO.md L321-321）；G02-0187（reports/general/02_KEPCO.md L322-327）",
+  "evidence_ids": [
+   "X-PWR-G-001",
+   "X-PWR-G-002",
+   "X-PWR-G-003",
+   "X-PWR-G-021",
+   "V-PWR-G-018",
+   "X-PWR-G-009",
+   "X-PWR-G-014",
+   "X-PWR-G-020",
+   "X-PWR-G-005",
+   "X-PWR-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "X-PWR-G-021の「支持」を、H-KEPCO-G-02（関電固有説）の支持と読む誤り。支持されたのは「関電固有」を否定する方向である。",
+  "conditions": "X-PWR-G-012が判定保留なのは関電の売却・取得の年次系列が未作成のためである（V-PWR-G-018）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q088",
+  "answer": "r は自己資本比率Eの年上昇速度のうち利益留保によるもの（黒字期に約1.5pt/年、FY2014→FY2019）。X は外部資本の注入（FY2024に378,883百万円、Eの約2.8〜4.0ptに相当）。Xは連続量ではなく経営判断による離散的な注入なので、X/総資産という別の項として扱い、Xを含む年（FY2024以降）の上昇はrの観測に使わない。混ぜると利益による回復速度を過大に見積もるから。",
+  "reasoning": "教材13.2（G02-0203、G02-0204）、13.3（G02-0213）、16.2の手順4。",
+  "prerequisites": [
+   "教材13.2・13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "13.3",
+   "16.2"
+  ],
+  "original_location": "G02-0203（reports/general/02_KEPCO.md L362-362）；G02-0204（reports/general/02_KEPCO.md L363-363）；G02-0213（reports/general/02_KEPCO.md L386-386）",
+  "evidence_ids": [
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-003",
+   "C-KEPCO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2024の+6.6ptをrの観測値とする誤り。",
+  "conditions": "Xの比率寄与は仮定による幅である（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q089",
+  "answer": "イ",
+  "reasoning": "教材13.3（G02-0209）：原子力稼働Nは感応度sを通じて損益水準OP_levelを決める。アは燃料価格Pが期ずれτを通じて年次損益ΔOPに効くので誤り。ウは外部資本Xが自己資本Eに入るのであって損益水準を決めるのではないので誤り。エは牽制容量Gが低いと社固有の統治事象につながるのは立地地域関係Lであり、業界制度遺産Iは制度変更点で多社同時の違反につながるので誤り。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G02-0209（reports/general/02_KEPCO.md L370-380）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "燃料価格を水準の変数と取り違える誤り。",
+  "conditions": "関係は原本の推計に基づく見取り図で、係数の多くは未推定である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q090",
+  "answer": "①同年度 ②翌年度 ③s ④未推定",
+  "reasoning": "教材13.3（G02-0211、G02-0234）：燃料価格が上がった年度は減益の方向、翌年度は反転の方向に働くという期ずれの形を式にしたもの。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G02-0211（reports/general/02_KEPCO.md L384-384）；G02-0234（reports/general/02_KEPCO.md L417-417）",
+  "evidence_ids": [
+   "C-KEPCO-G-015",
+   "K-PWR-G-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "同年度と翌年度の符号を逆にする誤り。",
+  "conditions": "式は形を示すだけで、数値の予測には使えない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q091",
+  "answer": "N：停止期平均約9.5%、稼働期平均約79%。B（事業境界）：発電保持、送配電は子会社、関係会社216社。G（牽制容量）：社外取締役比率8/13（2026年6月24日、総会前）、総会後予定9/14（可決は未確認）、CCO・改革会議。L（立地地域との関係）：関電での値は示されていない。I（業界の制度遺産）：区域・情報系統。",
+  "reasoning": "教材13.2の表7（G02-0197、G02-0205〜G02-0208）。",
+  "prerequisites": [
+   "教材13.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.2"
+  ],
+  "original_location": "G02-0197（reports/general/02_KEPCO.md L356-356）；G02-0205（reports/general/02_KEPCO.md L364-364）；G02-0206（reports/general/02_KEPCO.md L365-365）；G02-0207（reports/general/02_KEPCO.md L366-366）；G02-0208（reports/general/02_KEPCO.md L367-367）",
+  "evidence_ids": [
+   "C-KEPCO-GR-006",
+   "C-KEPCO-G-004",
+   "C-KEPCO-G-038",
+   "C-KEPCO-G-029",
+   "C-KEPCO-GF-005",
+   "C-KEPCO-G-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "総会後の予定9/14を確定値として答える誤り。Lに値があると思い込む誤り。",
+  "conditions": "B・G・L・Iは数量ではなく構造の状態を表す。Nの値は証拠の強さが「弱」。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q092",
+  "answer": "(1) 外気温の外乱、(2) 熱容量による遅れ、(3) 定常の水準を決める低熱抵抗の並列経路、(4) 大きな熱容量（充電速度が利益率で制限され、外部資本は外部からの一時的な熱の投入にあたる）、(5) 境界条件の離散的な変更。",
+  "reasoning": "教材13.5の表（G02-0216〜G02-0220）。",
+  "prerequisites": [
+   "教材13.5節の内容"
+  ],
+  "textbook_sections": [
+   "13.5"
+  ],
+  "original_location": "G02-0216（reports/general/02_KEPCO.md L391-391）；G02-0217（reports/general/02_KEPCO.md L392-392）；G02-0218（reports/general/02_KEPCO.md L393-393）；G02-0219（reports/general/02_KEPCO.md L394-394）；G02-0220（reports/general/02_KEPCO.md L395-395）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "原子力を「外乱」に、燃料価格を「並列経路」に対応させる取り違え。",
+  "conditions": "類比は役割の整理のためだけに使い、方程式を当てはめて数値を出すことはしない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q093",
+  "answer": "(1) 熱は保存されるが、価格は規制と市場で決まり保存則がない。(2) 分社などの法的境界は流れを会計上分断する（分社の前後で単体の数値が比較できない）。(3) 統治事象は連続量ではなく、地域の受容や司法判断は物理量に置き換えられない。(4) 文化・権限は観測が間接的である。このため方程式で数値を出すことはできず、どれが外乱・遅れ・容量かの整理にとどめる。",
+  "reasoning": "教材13.5（G02-0222〜G02-0225）、16.2の手順7。",
+  "prerequisites": [
+   "教材13.5・16.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "16.2"
+  ],
+  "original_location": "G02-0222（reports/general/02_KEPCO.md L398-398）；G02-0223（reports/general/02_KEPCO.md L399-399）；G02-0224（reports/general/02_KEPCO.md L400-400）；G02-0225（reports/general/02_KEPCO.md L401-401）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "類比を物理法則と同じ精度のモデルとみなす誤り。",
+  "conditions": "設備・環境工学の語彙は理解の補助であり、原本の結論を強めるものではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q094",
+  "answer": "(1) 共通モデル（M1年次損益の二層、M2境界と人員・投資の保存、M3制度遺産としての情報境界）は関電で概ね成立する。(2) (a) 原子力比率が高く水準層の重みが東電・中部より大きい、(b) 金品受領型の社固有類型がある、(c) 火力を連結外へ移していないため送配電投資比率が2〜3割にとどまる。(3) 「回復時定数は利益の符号で決まる」は関電では成立しない（K-KEPCO-GR-001）。(4) 年次N≦15の小標本で、交絡（料金改定、需要、会計変更）は統制していない。",
+  "reasoning": "教材13.6（G02-0226〜G02-0230）、15.1。",
+  "prerequisites": [
+   "教材13.6・15.1節の内容"
+  ],
+  "textbook_sections": [
+   "13.6",
+   "15.1"
+  ],
+  "original_location": "G02-0226（reports/general/02_KEPCO.md L404-404）；G02-0227（reports/general/02_KEPCO.md L405-405）；G02-0228（reports/general/02_KEPCO.md L406-406）；G02-0229（reports/general/02_KEPCO.md L407-407）；G02-0230（reports/general/02_KEPCO.md L409-409）",
+  "evidence_ids": [
+   "C-KEPCO-G-040",
+   "C-KEPCO-G-031",
+   "C-KEPCO-GR-008",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「概ね成立」を「完全に成立」と読む誤り、または関電固有の差を落とす誤り。",
+  "conditions": "(c)は証拠の強さが「弱」である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q095",
+  "answer": "(a) 460億円、(b) 790億円の費用増の方向。原子力の稼働の変化なので「水準の層」の話である（燃料価格が高い局面では感応度が大きく、費用増も大きくなる）。損益の悪化は内部留保を通じて自己資本比率に遅れて効く。自己資本の毀損と回復に長い遅れが伴うかは、停止の規模と期間に依存するとされ、必ず起きるとは言えない。",
+  "reasoning": "教材16.1の条件2（G02-0233）と16.2の手順2〜4、13.2の変数s（G02-0198）。10×46＝460、10×79＝790。",
+  "prerequisites": [
+   "教材16.1・16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "13.2"
+  ],
+  "original_location": "G02-0233（reports/general/02_KEPCO.md L416-416）；G02-0198（reports/general/02_KEPCO.md L357-357）；G02-0099（reports/general/02_KEPCO.md L164-164）；G02-0151（reports/general/02_KEPCO.md L256-256）",
+  "evidence_ids": [
+   "C-KEPCO-G-007",
+   "C-KEPCO-G-052",
+   "C-KEPCO-G-040",
+   "C-PWR-G-007"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-03"
+  ],
+  "common_errors": "仮定値の結果を関電の実際の予測として扱う誤り。原本は株価・業績の予測をしない。",
+  "conditions": "仮定値は教材用で実データではない。感応度は燃料価格の水準で37〜79億円/ptの幅で変わる。",
+  "check": {
+   "expr": "10*46",
+   "expected": "460",
+   "tolerance": 0
+  },
+  "assumed_values_note": "利用率の低下幅10ptは教材用の仮定値（実データではない）。感応度46・79億円/ptは原本の値。"
+ },
+ {
+  "id": "G02-Q096",
+  "answer": "年次変化の層の話である。同年度は期ずれで減益の方向（−k×ΔP）、翌年度は反転の方向（＋k′×ΔP）に働く。原子力の利用率が変わらないのでs×ΔN＝0で、水準の層は動かない。先例はFY2022の経常損失（△6,666百万円、翌FY2023は765,970百万円）である。",
+  "reasoning": "教材16.1の条件3（G02-0234）、16.2の例、13.3の年次の式（G02-0211）、5.4（G02-0043）。",
+  "prerequisites": [
+   "教材16.1・16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "13.3"
+  ],
+  "original_location": "G02-0234（reports/general/02_KEPCO.md L417-417）；G02-0211（reports/general/02_KEPCO.md L384-384）；G02-0043（reports/general/02_KEPCO.md L71-71）",
+  "evidence_ids": [
+   "C-KEPCO-G-015",
+   "K-PWR-G-002"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-02",
+   "H-PWR-G-03"
+  ],
+  "common_errors": "燃料高騰を「水準の層」の変化と読む誤り。",
+  "conditions": "k・k′・τは未推定なので、影響の向きは言えても金額は出せない。",
+  "check": null,
+  "assumed_values_note": "燃料価格の上昇と原子力利用率不変という状況設定は教材用の仮定（実データではない）。"
+ },
+ {
+  "id": "G02-Q097",
+  "answer": "違反行為の単位を観測する。違反の単位が旧供給区域（区域外営業の相互抑制）またはグループ内情報系統（送配電情報・システムの小売共用）であれば多社同時に成立・発覚し、個別案件や地域関係に由来するものなら少数社にとどまる、と分かれれば予測どおりである。「多社同時」かどうかだけでは識別指標にならない。",
+  "reasoning": "教材16.1の条件6（G02-0237）、9.3（G02-0166）。",
+  "prerequisites": [
+   "教材16.1・16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "16.2",
+   "9.3"
+  ],
+  "original_location": "G02-0237（reports/general/02_KEPCO.md L420-420）；G02-0166（reports/general/02_KEPCO.md L293-293）",
+  "evidence_ids": [
+   "V-VAL-G-024"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-01"
+  ],
+  "common_errors": "多社同時であることだけで制度遺産と判定する誤り（V-KEPCO-GR-004で識別力がないとされた）。",
+  "conditions": "現時点では判定不能（予測窓未到来）で、次の認定事案ごとに判定される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q098",
+  "answer": "(1) 火力（自社発電35,305百万kWh）に費用が加わり、原子力の稼働価値が相対的に高まる方向。(2) 原子力・原子燃料への資本集中が長期化し、立地地域との関係（L）と牽制容量（G）の重要性が増す（現時点では現地調査の段階で、この項は証拠の強さ「弱」の推論）。(3) 有報はリスクとして記載しており、新事業比率が計画を下回るかはH-KEPCO-G-03の検定対象となる。",
+  "reasoning": "教材16.1の条件5・6・7（G02-0236、G02-0238、G02-0235）、5.5（G02-0064）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G02-0238（reports/general/02_KEPCO.md L421-421）；G02-0236（reports/general/02_KEPCO.md L419-419）；G02-0235（reports/general/02_KEPCO.md L418-418）；G02-0064（reports/general/02_KEPCO.md L108-108）",
+  "evidence_ids": [
+   "C-KEPCO-G-039",
+   "C-KEPCO-G-052",
+   "C-KEPCO-G-041",
+   "C-KEPCO-G-054",
+   "C-KEPCO-G-042"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-03"
+  ],
+  "common_errors": "条件付きの記述を「必ずそうなる」という予測に言い換える誤り。",
+  "conditions": "将来像は契機と構造の反応を記した見取り図であり、株価や業績の予測ではない（G02-0231）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q099",
+  "answer": "契機（トリガー）と構造の反応を記した条件付きの見取り図であり、株価や業績の予測ではない。条件1では、損益水準は稼働期の水準に近い状態を保ち、年次の変動は燃料と期ずれで生じ、財務容量は8,300億円規模の投資と還元へ配分される局面が続く。観測指標は原子力発電量、Net Debt/EBITDA、自己資本比率。",
+  "reasoning": "教材16.1（G02-0231、G02-0232）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G02-0231（reports/general/02_KEPCO.md L413-413）；G02-0232（reports/general/02_KEPCO.md L415-415）",
+  "evidence_ids": [
+   "C-KEPCO-G-019",
+   "C-KEPCO-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "将来像を業績予想として扱う誤り。",
+  "conditions": "どの将来像も「〜の場合」「〜の方向に働く」という条件付きの形である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q100",
+  "answer": "回復時間は6÷1.5＝4年。注意：(1) この式は確立した規則ではなく会計上の近似として読む（V-ALL-GF-002は予測1の判別力が低いとした）。(2) 関電では式の値（4.6〜7.6年）より実績（9年）が長く、式どおりに回復するとは限らない。また外部資本が入れば別の項（X/総資産）として扱い、rと混ぜない。",
+  "reasoning": "教材13.3（G02-0212）、12.5（G02-0194）、6.4（G02-0102）。6÷1.5＝4。",
+  "prerequisites": [
+   "教材13.3・12.5節の内容"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "12.5",
+   "6.4"
+  ],
+  "original_location": "G02-0212（reports/general/02_KEPCO.md L385-385）；G02-0194（reports/general/02_KEPCO.md L345-345）；G02-0102（reports/general/02_KEPCO.md L169-169）",
+  "evidence_ids": [
+   "C-KEPCO-GR-007",
+   "V-VAL-G-001",
+   "V-ALL-GF-002",
+   "V-KEPCO-GR-007",
+   "V-ALL-GF-003",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "式の値を確定的な予測として扱う誤り。",
+  "conditions": "低下幅6pt・r＝1.5pt/年は教材用の仮定値（実データではない）。後継版は対象を非自発的ショック・増資なし・回復期黒字に限定している。",
+  "check": {
+   "expr": "6/1.5",
+   "expected": "4",
+   "tolerance": 0
+  },
+  "assumed_values_note": "低下幅6pt、上昇速度1.5pt/年は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G02-Q101",
+  "answer": "ア",
+  "reasoning": "教材14.1（G02-0256）：停止期の原子力感応度は未取得。イはFY2024の外部資本調達の資金使途を確認していない（G02-0257）、ウは2024〜2026年の行政処分の網羅調査は未実施（G02-0261）、エは株価は二次データで公式値と照合していない（G02-0262）ので、いずれも誤り。",
+  "prerequisites": [
+   "教材14.1節の内容"
+  ],
+  "textbook_sections": [
+   "14.1"
+  ],
+  "original_location": "G02-0256（reports/general/02_KEPCO.md L450-450）；G02-0257（reports/general/02_KEPCO.md L451-451）；G02-0261（reports/general/02_KEPCO.md L455-455）；G02-0262（reports/general/02_KEPCO.md L456-456）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "W7修正で再取得したFY2025有報から資金使途まで確認したと思い込む誤り。",
+  "conditions": "未取得・未確認の事項は、ゼロや否定として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q102",
+  "answer": "(1) 正 (2) 誤 (3) 正 (4) 正",
+  "reasoning": "教材14.1（G02-0254、G02-0255、G02-0260、G02-0263）。公取委原文と会社公式サイトの資料は取得できず、課徴金減免の申告経緯は未確認である。",
+  "prerequisites": [
+   "教材14.1節の内容"
+  ],
+  "textbook_sections": [
+   "14.1"
+  ],
+  "original_location": "G02-0254（reports/general/02_KEPCO.md L448-448）；G02-0255（reports/general/02_KEPCO.md L449-449）；G02-0260（reports/general/02_KEPCO.md L454-454）；G02-0263（reports/general/02_KEPCO.md L457-457）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "認定文書の写し（使用した資料）と公取委の報道発表原文（未取得）を混同する誤り。",
+  "conditions": "限界は結論の強さを決める。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q103",
+  "answer": "(1) 二層の損益構造：原子力が損益の水準を決め、燃料・期ずれ・料金改定が年次変化を決める（水準差の3〜6割を原子力で説明でき、年次連動仮説は棄却）。(2) 利益による回復の遅い財務容量：11.4ptの毀損からの回復に9年を要し、FY2024に外部資本378,883百万円で段差的に積み増された。(3) 発電を保持する事業境界：送配電の投資比率は2〜3割にとどまり、分社では連結人員が保存された。(4) 社固有の統治事象（金品受領）と業界横断の制度遺産事象（カルテル・顧客情報）の並存。",
+  "reasoning": "教材1.2・17.1（G02-0239〜G02-0243）。",
+  "prerequisites": [
+   "教材1.2・17.1節の内容"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "17.1"
+  ],
+  "original_location": "G02-0239（reports/general/02_KEPCO.md L425-425）；G02-0240（reports/general/02_KEPCO.md L426-426）；G02-0241（reports/general/02_KEPCO.md L427-427）；G02-0242（reports/general/02_KEPCO.md L428-428）；G02-0243（reports/general/02_KEPCO.md L429-429）",
+  "evidence_ids": [
+   "V-KEPCO-GR-005",
+   "V-KEPCO-GR-001",
+   "V-KEPCO-GR-002",
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "C-PWR-G-021",
+   "V-KEPCO-GR-006",
+   "C-KEPCO-G-031",
+   "V-KEPCO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "(1)を「原子力が年ごとの損益を決める」と書く誤り。",
+  "conditions": "結論2は証拠の強さ「弱」で、外部資本の調達理由と資金使途は未確認。結論1は法則ではない（1.2の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q104",
+  "answer": "FY2025の自己資本比率35.1%・経常利益5,185億円という厚さには、FY2024の外部資本（比率で約2.8〜4.0pt相当）が含まれるので、利益だけで到達した厚さではない。また「最も厚い」は観測範囲（FY2009以降）での比較に限る。",
+  "reasoning": "教材1.2・17.1（G02-0244）、6.2（G02-0065）。",
+  "prerequisites": [
+   "教材1.2・17.1節の内容"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "17.1"
+  ],
+  "original_location": "G02-0244（reports/general/02_KEPCO.md L431-431）；G02-0065（reports/general/02_KEPCO.md L111-111）",
+  "evidence_ids": [
+   "C-KEPCO-G-014",
+   "C-KEPCO-GF-003",
+   "C-KEPCO-G-015",
+   "C-KEPCO-GR-002",
+   "C-KEPCO-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025の厚さを利益による回復だけの結果と読む誤り。",
+  "conditions": "外部資本の比率寄与は推計の幅で、証拠の強さは「弱」である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q105",
+  "answer": "W1の3件のうち2件（H-KEPCO-G-01、H-KEPCO-G-02）は反例により棄却・改訂され、1件（H-KEPCO-G-03）は未検証。改訂版のうちH-PWR-G-03とH-PWR-G-07は関電の標本外データで支持された。H-XG-04は関電で反証され（V-KEPCO-GR-007、K-KEPCO-GR-001）、改訂版H-KEPCO-GR-02はW6Vで混合と判定された（本文執筆後の最新検証はinconclusive）。",
+  "reasoning": "教材17.1（G02-0245）、9.4・12.4（G02-0171、G02-0172、G02-0180）、12.5。",
+  "prerequisites": [
+   "教材17.1・8.1節の内容"
+  ],
+  "textbook_sections": [
+   "17.1",
+   "8.1",
+   "12.4"
+  ],
+  "original_location": "G02-0245（reports/general/02_KEPCO.md L433-433）；G02-0171（reports/general/02_KEPCO.md L298-298）；G02-0172（reports/general/02_KEPCO.md L299-299）；G02-0180（reports/general/02_KEPCO.md L309-309）",
+  "evidence_ids": [
+   "V-VAL-G-001",
+   "V-KEPCO-GR-007",
+   "C-KEPCO-GF-001",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-01",
+   "H-KEPCO-G-02",
+   "H-KEPCO-G-03",
+   "H-PWR-G-03",
+   "H-PWR-G-07",
+   "H-XG-04",
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "H-KEPCO-GR-02を「支持」とする誤り。H-KEPCO-G-03を検証済みとする誤り。",
+  "conditions": "「支持」も検証された範囲の予測についての判定で、法則の確立ではない（9.1の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q106",
+  "answer": "【観測事実】【考察】【仮説】【検証結果】【限界】【結論】に区別する（【考察】は観測事実からの解釈で、事実の断定ではない。未確認の事項は「未確認」と明記する）。株価・業績の予測、投資判断、個人への助言、企業間の優劣づけは行わない。",
+  "reasoning": "教材1.3（G02-0002）と7節冒頭（G02-0154：知見は観測事実と検証結果から導いた考察で、因果の断定ではない）。",
+  "prerequisites": [
+   "教材1.3・7節の内容"
+  ],
+  "textbook_sections": [
+   "1.3",
+   "7"
+  ],
+  "original_location": "G02-0002（reports/general/02_KEPCO.md L4-4）；G02-0154（reports/general/02_KEPCO.md L265-265）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "知見を因果の断定と読む誤り。",
+  "conditions": "教材も同じ区別を保つ。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G02-Q107",
+  "answer": "W1は共有仮説を参照せずに書かれ、凍結された独立初期考察である。W5は反例の発見元再検証と未検証仮説の検証を行い、改訂仮説（H-KEPCO-GR-01、H-KEPCO-GR-02）を作成したが、それらを自らは検証していない。W6Vが改訂仮説を独立に検証し、W7修正は独立監査の指摘に対応したが仮説の判定は加えていない。「作った人が自分で判定しない」という原則が表れている。",
+  "reasoning": "教材10.1（G02-0010、G02-0191）と2.4（G02-0010）。",
+  "prerequisites": [
+   "教材10.1・2.4節の内容"
+  ],
+  "textbook_sections": [
+   "10.1",
+   "2.4"
+  ],
+  "original_location": "G02-0010（reports/general/02_KEPCO.md L18-18）；G02-0191（reports/general/02_KEPCO.md L335-335）",
+  "evidence_ids": [
+   "V-VAL-G-024",
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-01",
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "W5が改訂仮説を自ら支持と判定したと思い込む誤り。",
+  "conditions": "この原則のため、関電FY2024の外部資本事例による予測3の検定は未実施である（11.5、14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]
