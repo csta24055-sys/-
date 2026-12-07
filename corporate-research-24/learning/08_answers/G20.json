@@ -1,0 +1,2040 @@
+[
+ {
+  "id": "G20-Q001",
+  "answer": "単体は設備工事事業のみを営む。連結は当社、連結子会社15社、持分法適用関連会社2社などで構成され、設備工事事業と設備機器の製造・販売事業を主とする（保守はTMES〔旧丸誠〕、空調機器製造は日本ピーマック）。",
+  "reasoning": "教材2.2と4.1の表「単体の事業」「連結の構成」「主要子会社」による（G20-0003）。単体と連結で事業の範囲が違うことが、数値を読む前提になる。",
+  "prerequisites": [
+   "単体（提出会社）と連結の一般的な定義"
+  ],
+  "textbook_sections": [
+   "2.2",
+   "4.1"
+  ],
+  "original_location": "G20-0003（reports/general/20_TAKASAGO.md L8-8）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体にも機器製造や保守が含まれると考えてしまう。連結子会社数（15社）と持分法適用関連会社数（2社）を取り違える。",
+  "conditions": "FY2025時点の記述。2025年6月にTHS等が連結子会社に加わっており、連結の範囲は時期によって変わる（G20-0004）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q002",
+  "answer": "イ",
+  "reasoning": "教材2.3・4.1によると、2025年6月30日にタイのTHSイノベーションズの議決権60%を取得し、プロンプト・テクノ・サービスとともに連結子会社としたことで、連結従業員が不連続に増えた（G20-0004）。アは、本体の対数変化が+0.043にとどまる（G20-0074）ことと合わない。ウの収益認識基準はFY2021の会計の変更で人員とは関係がない。エの株式分割（2025年10月）は1株指標の話である。",
+  "prerequisites": [
+   "教材2.3節の内容"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "4.1"
+  ],
+  "original_location": "G20-0004（reports/general/20_TAKASAGO.md L9-9）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-015",
+   "C-TAKASAGO-G-055"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "人員の増加を本体の採用拡大と読んでしまう。株式分割や会計基準の変更と、連結範囲の変更を混同する。",
+  "conditions": "このためFY2025の前後で、連結人員・海外売上・販管費の系列は比較可能性が限られる（G20-0004）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q003",
+  "answer": "2025年4月から2026年3月まで。第146期。",
+  "reasoning": "教材2.3は、期の表記を事業年度の開始年とし、FY2025＝2025年4月〜2026年3月、第146期と示す（G20-0005）。",
+  "prerequisites": [
+   "事業年度（決算期）の考え方"
+  ],
+  "textbook_sections": [
+   "2.3"
+  ],
+  "original_location": "G20-0005（reports/general/20_TAKASAGO.md L10-10）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "暦年の2025年や、2024年4月〜2025年3月と取り違える。",
+  "conditions": "1株指標は、2025年10月1日の1株→2株の分割を調整して比較する（G20-0005）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q004",
+  "answer": "ア 14.1、イ 25.2、ウ 8.7、エ 19.2",
+  "reasoning": "教材5.1の時期区分表（G20-0021）による。5.2では単体粗利率の系列がFY2021 14.1%→FY2022 13.9%→FY2023 17.0%→FY2024 20.6%→FY2025 25.2%と示される（G20-0048）。",
+  "prerequisites": [
+   "教材5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "5.2"
+  ],
+  "original_location": "G20-0021（reports/general/20_TAKASAGO.md L41-41）；G20-0048（reports/general/20_TAKASAGO.md L98-98）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-018",
+   "M-TAKASAGO-G-044",
+   "M-TAKASAGO-G-060"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体粗利率（25.2%）と連結粗利率（22.1%）を混同する。FY2022にいったん13.9%へ下がっている点を見落とす。",
+  "conditions": "時期区分は研究者の整理で、証拠の強さは「弱（推論・推定）」である。FY2021は収益認識会計基準の適用初年度で、FY2020/FY2021をまたぐ比較には会計要因が混入する（G20-0048）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q005",
+  "answer": "誤り",
+  "reasoning": "教材11.1・17.3によると、原本の結論は「利益率の上昇の大半は専門工事層に共通する価格改定局面と時期が一致し、同社固有の成分は同業との差として識別できない」であり（G20-0188）、7.1の考察も「固有の採算選別・施工効率は、存在するとしても同業との差として観測できる大きさではない」とする（G20-0114）。「構造変化」はW1の旧版仮説H-TAKASAGO-G-01の主張で、V-TAKASAGO-GR-001（mixed）を経て未確定のまま改訂された（G20-0146）。",
+  "prerequisites": [
+   "教材7.1節の内容"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "11.1",
+   "17.3"
+  ],
+  "original_location": "G20-0188（reports/general/20_TAKASAGO.md L383-383）；G20-0114（reports/general/20_TAKASAGO.md L227-227）；G20-0146（reports/general/20_TAKASAGO.md L279-279）；G20-0134（reports/general/20_TAKASAGO.md L265-265）",
+  "evidence_ids": [
+   "V-TAKASAGO-GR-001",
+   "V-TAKASAGO-GR-005",
+   "K-HVC-G-001",
+   "V-HVC-G-001",
+   "V-HVC-G-014"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-01",
+   "H-TAKASAGO-GR-002"
+  ],
+  "common_errors": "旧版仮説の主張を原本の結論と取り違える。「識別できない」を「固有成分は無い」と言い換えてしまう（これも誤り）。",
+  "conditions": "判定はmixedであり、局面説が証明されたわけでもない（G20-0146）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q006",
+  "answer": "ア",
+  "reasoning": "教材7.2によると、CF基準（設備投資＋研究開発費＋子会社取得）では28%（G20-0115）、会社定義（人的投資・事業投資を含む）では64%（G20-0116）である。0.86は会社定義の実行率の期間経過に対する比率であり、実行率そのものではない。",
+  "prerequisites": [
+   "教材7.2節の内容"
+  ],
+  "textbook_sections": [
+   "7.2"
+  ],
+  "original_location": "G20-0115（reports/general/20_TAKASAGO.md L230-230）；G20-0116（reports/general/20_TAKASAGO.md L231-231）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "どちらの定義の値かを確かめずに28%を「実行率」として覚える。期間経過比0.86を実行率と混同する。",
+  "conditions": "会社定義の単位は証拠の強さが「弱（推論・推定）」で、会社定義の算定方法は開示されていない（G20-0156）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q007",
+  "answer": "誤り",
+  "reasoning": "教材9.2・9.3・17.2によると、両仮説は原本で「登録（未検証）」であり（G20-0135、G20-0138）、作成したタスク自身は検証していない。FY2026通期の実績と中計の最終報告で別担当が判定する（G20-0152）。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "9.3",
+   "17.2"
+  ],
+  "original_location": "G20-0135（reports/general/20_TAKASAGO.md L266-266）；G20-0138（reports/general/20_TAKASAGO.md L269-269）；G20-0152（reports/general/20_TAKASAGO.md L287-287）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAKASAGO-GR-001",
+   "H-TAKASAGO-GR-002"
+  ],
+  "common_errors": "「現行」の仮説を「検証済み」と思い込む。仮説を法則として扱う。",
+  "conditions": "教材が引く分解済み原本の付録（台帳上の現状）では、両仮説とも登録済み・現行で、inconclusiveの判定が一つ記録されている（9.2・9.3）。いずれにせよ支持（supports）ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q008",
+  "answer": "配当を基本とし、配当性向40%を目途に利益成長に応じて増配する累進配当とする。自己株式取得は機動的に行う。",
+  "reasoning": "教材5.5「還元方針」による（G20-0050）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G20-0050（reports/general/20_TAKASAGO.md L102-102）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-026",
+   "C-TAKASAGO-G-027",
+   "C-TAKASAGO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "配当性向の目途を30%などと誤る。自己株式取得を定例の還元と考える。",
+  "conditions": "この方針が続くことが、知見3（還元は規則で決まる）の成立条件である（14.2、G20-0121）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q009",
+  "answer": "空調・電気通信などの専門工事会社の上場大手をまとめて呼ぶ語。元請の総合建設会社と対比される。",
+  "reasoning": "教材3.3の用語と、2.1の「元請と専門工事」による。原本は同じ時期に、専門工事層の利益率が上がり、元請の総合建設5社の利益率が下がったことを観測している（G20-0111、G20-0112）。",
+  "prerequisites": [
+   "教材2.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.1",
+   "3.3"
+  ],
+  "original_location": "G20-0111（reports/general/20_TAKASAGO.md L224-224）；G20-0112（reports/general/20_TAKASAGO.md L225-225）",
+  "evidence_ids": [
+   "C-XG-002",
+   "C-XG-003",
+   "K-XG-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「建設業全体」と同じ意味に取る。",
+  "conditions": "同業比較は上場の大手に限られ、中小の下請層や非上場の同業は観測していない（G20-0132）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q010",
+  "answer": "需要に合わせて増減せず、育成に年数を要するために積み上がっていく量という意味。単体人員は需要の減った年（FY2014、FY2019、FY2020は売上減だが人員増）にも減らず、年平均2.4%（標準偏差1.7pt）と売上より平滑に増えた。",
+  "reasoning": "教材3.3の定義、6.5「人員の動き方」（G20-0090）、7.4知見4（G20-0122）による。",
+  "prerequisites": [
+   "教材3.3節の内容"
+  ],
+  "textbook_sections": [
+   "3.3",
+   "6.5",
+   "7.4"
+  ],
+  "original_location": "G20-0090（reports/general/20_TAKASAGO.md L185-185）；G20-0122（reports/general/20_TAKASAGO.md L241-241）",
+  "evidence_ids": [
+   "C-HVC-G-019",
+   "V-TAKASAGO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-002"
+  ],
+  "common_errors": "「粘着的」を「減りにくいが需要に応じて増える」と読み、需要との連動を残してしまう。",
+  "conditions": "G20-0090・G20-0122は証拠の強さが「弱（推論・推定）」である。職種別・年齢別の人数、離職率、協力会社の人員は欠測（G20-0091）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q011",
+  "answer": "1923年11月に高砂煖房工事株式会社として設立（旧高砂工業株式会社煖房工事部の権利義務を継承）。1943年7月に現商号へ改称。",
+  "reasoning": "教材4.1の表「設立と商号」による（G20-0002）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G20-0002（reports/general/20_TAKASAGO.md L7-7）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "上場年（1969年）と設立年を混同する。",
+  "conditions": "創業期の事業内容・顧客・危機は社史本文が未入手のため未確認である（G20-0011）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q012",
+  "answer": "工事の専業化（1943）→上場・全国化（1969〜73）→研究と海外の制度化（1980年代）→保守の統合（2012〜14）→施工プロセスの工業化（T-Base、2022）→海外連結（2025）と、事業の境界を少しずつ広げてきた系列として読む。各段階で中核である空調工事の設計・施工は変わっていない。",
+  "reasoning": "教材4.2の考察（G20-0023）と、1.2・17.1の結論（G20-0186）による。",
+  "prerequisites": [
+   "教材4.2節の内容"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "17.1"
+  ],
+  "original_location": "G20-0023（reports/general/20_TAKASAGO.md L46-46）；G20-0186（reports/general/20_TAKASAGO.md L381-381）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-011",
+   "C-TAKASAGO-G-012",
+   "C-TAKASAGO-G-001",
+   "C-TAKASAGO-G-002",
+   "C-TAKASAGO-G-003",
+   "C-TAKASAGO-G-004",
+   "C-TAKASAGO-G-005",
+   "C-TAKASAGO-G-006",
+   "C-TAKASAGO-G-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "境界の拡大を中核事業の転換（たとえば機器製造会社への転換）と読む。",
+  "conditions": "1923〜2009年の叙述は沿革の要約と国会会議録の断片に依存し、危機と失敗の長期系列は追えていない（G20-0024、G20-0025）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q013",
+  "answer": "中心は空調設備の設計・施工（単体）。周辺に保守・運用（TMES等）、機器製造（日本ピーマック）、海外の工事・エネルギーマネジメント（THS等）がある。セグメント利益は設備工事事業46,766百万円、設備機器の製造・販売907百万円。",
+  "reasoning": "教材4.3（G20-0070、G20-0028）と5.3の表による。利益の大宗は工事事業である。",
+  "prerequisites": [
+   "教材4.3節の内容"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "5.3"
+  ],
+  "original_location": "G20-0070（reports/general/20_TAKASAGO.md L147-147）；G20-0028（reports/general/20_TAKASAGO.md L59-59）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-011",
+   "C-TAKASAGO-G-015",
+   "C-TAKASAGO-G-012",
+   "V-HVC-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "機器製造を中核と見る。百万円と億円を取り違える。",
+  "conditions": "金額の単位は財務諸表の百万円である（1.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q014",
+  "answer": "約33.88%（原本の「約34%」）。単体人員は連結の約34%にすぎないが、受注・設計・施工管理という利益の源泉は単体に集中し、連結人員の多くは保守・海外・製造の子会社層にある、と考察する。",
+  "reasoning": "2,469÷7,287×100＝33.88…%（G20-0031、G20-0004）。6.4は「単体人員が連結の約34%」を数値の観測とし、「利益の源泉は単体に集中」をそこからの考察とする（G20-0073）。",
+  "prerequisites": [
+   "教材4.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.5",
+   "6.4"
+  ],
+  "original_location": "G20-0031（reports/general/20_TAKASAGO.md L64-64）；G20-0004（reports/general/20_TAKASAGO.md L9-9）；G20-0073（reports/general/20_TAKASAGO.md L152-152）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-049",
+   "C-TAKASAGO-G-015",
+   "C-TAKASAGO-G-055",
+   "X-XG-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "比率の観測と「本体の判断が利益を決める」という考察を同じ強さで扱う。",
+  "conditions": "FY2025の連結人員はTHS等の連結化で不連続に増えた後の値である（G20-0004）。考察部分は引用IDなし（報告書の整理）。",
+  "check": {
+   "expr": "2469/7287*100",
+   "expected": "33.88",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q015",
+  "answer": "0.043÷0.218≒0.20。原本のM&A年の本体の弾性0.20と一致し、長期の弾性0.58より小さい。境界の拡大（M&A）は連結の規模を段差で変えたが、本体の人員構成はほとんど変えていない。",
+  "reasoning": "0.043÷0.218＝0.197…≒0.20（G20-0074）。13.2の変数表は抵抗Rの値として「M&A年の本体の弾性は0.20、長期は0.58」を示す（G20-0168）。9.4のH-XG-02（本体人員の弾性は成長経路で決まる）は他社で検証済みとされ、高砂の値も同じである（G20-0144）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "13.2",
+   "9.4"
+  ],
+  "original_location": "G20-0074（reports/general/20_TAKASAGO.md L153-153）；G20-0168（reports/general/20_TAKASAGO.md L334-334）；G20-0144（reports/general/20_TAKASAGO.md L275-275）",
+  "evidence_ids": [
+   "C-HVC-G-019",
+   "X-XG-002"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "差（0.175）を求めてしまう。弾性の向き（本体÷連結）を逆にする。",
+  "conditions": "弾性の単位（C-HVC-G-019による人員増加率）は証拠の強さが「弱」。分社があれば単体系列が歪むが、高砂の単体系列では本体からの分社は確認されていない（G20-0151）。",
+  "check": {
+   "expr": "0.043/0.218",
+   "expected": "0.20",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q016",
+  "answer": "(7,287−5,858)÷5,858×100≒24.39%。M&Aの年には連結が+24%増えても本体は+4%にとどまった。人員の外部調達で本体の不足を補っているのではなく、連結の境界は本体を動かさない。",
+  "reasoning": "教材2.3の5,858名→7,287名（G20-0004）から計算する。7.4知見4は「M&Aの年には、連結が+24%増えても、本体は+4%にとどまった」とする（G20-0123）。",
+  "prerequisites": [
+   "教材2.3節の内容"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "7.4"
+  ],
+  "original_location": "G20-0004（reports/general/20_TAKASAGO.md L9-9）；G20-0123（reports/general/20_TAKASAGO.md L242-242）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-015",
+   "C-TAKASAGO-G-055",
+   "X-XG-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加数（1,429名）を答えてしまう。16.2の「よくある誤った応用」にある「M&Aで本体の人員不足を補っている」と読む。",
+  "conditions": "連結の増加はTHS等の連結化による不連続で、採用による増加ではない（G20-0004）。",
+  "check": {
+   "expr": "(7287-5858)/5858*100",
+   "expected": "24.39",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q017",
+  "answer": "約8.57倍（原本の「約8.6倍」）。丸誠・THS等の連結範囲の変更と会計基準の変更を調整していない比較であることを条件として読む。",
+  "reasoning": "50,642÷5,910＝8.568…≒8.57（G20-0043）。5.2と2.3の注意は、FY2010→FY2025の「売上約2倍、経常利益約8.6倍」が連結範囲の変更と会計基準の変更を調整していないとする（G20-0047）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "2.3"
+  ],
+  "original_location": "G20-0043（reports/general/20_TAKASAGO.md L92-92）；G20-0047（reports/general/20_TAKASAGO.md L97-97）",
+  "evidence_ids": [
+   "M-TAKASAGO-G-002",
+   "C-TAKASAGO-G-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "差（44,732百万円）と倍率を混同する。名目値の倍率を実質の成長と読む。",
+  "conditions": "数値は名目値。G20-0047は証拠の強さが「弱（推論・推定）」である。",
+  "check": {
+   "expr": "50642/5910",
+   "expected": "8.57",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q018",
+  "answer": "50,642÷423,923×100≒11.95%。原本は経常利益率が2.8%（FY2010）から11.9%（FY2025）へ上がったとする。",
+  "reasoning": "売上高423,923百万円（G20-0042）、経常利益50,642百万円（G20-0043）から計算する。5.2は「経常利益率は2.8%から11.9%へ上がった」とする（G20-0047）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "G20-0042（reports/general/20_TAKASAGO.md L91-91）；G20-0043（reports/general/20_TAKASAGO.md L92-92）；G20-0047（reports/general/20_TAKASAGO.md L97-97）",
+  "evidence_ids": [
+   "M-TAKASAGO-G-001",
+   "M-TAKASAGO-G-002",
+   "C-TAKASAGO-G-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "売上高と経常利益の年度をずらして割る。",
+  "conditions": "連結範囲・会計基準の変更は調整していない（G20-0047）。",
+  "check": {
+   "expr": "50642/423923*100",
+   "expected": "11.95",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q019",
+  "answer": "FY2010〜2014は低収益期（連結ROE 2.5〜5.2%、配当性向はFY2012に115.2%）。FY2015〜2020は漸進改善期（ROEはFY2015 6.4%→FY2019 10.8%、単体粗利率FY2013 10.1%→FY2020 12.9%）。FY2021〜2025は急速な利益率上昇期（単体粗利率14.1%→25.2%、ROE 8.7%→19.2%）。注意：後の2期の単位は証拠の強さが「弱（推論・推定）」で、時期区分そのものが研究者の整理である。",
+  "reasoning": "教材5.1の表と表の下の注記による（G20-0019、G20-0020、G20-0021）。",
+  "prerequisites": [
+   "教材5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G20-0019（reports/general/20_TAKASAGO.md L39-39）；G20-0020（reports/general/20_TAKASAGO.md L40-40）；G20-0021（reports/general/20_TAKASAGO.md L41-41）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-027",
+   "M-TAKASAGO-G-004",
+   "M-TAKASAGO-G-012",
+   "M-TAKASAGO-G-010",
+   "C-TAKASAGO-G-021",
+   "C-HVC-G-003",
+   "C-TAKASAGO-G-018",
+   "M-TAKASAGO-G-044",
+   "M-TAKASAGO-G-060"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "低収益期に配当性向が100%を超えた点を「還元の重視」と読む（利益が小さいため比率が上がったと読むのが自然で、教材は解釈を示していない）。",
+  "conditions": "財務で追えるのはFY2010以降で、1923〜2009年の財務系列は未取得（G20-0010）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q020",
+  "answer": "(252,009＋104,802)÷294,497＝356,812÷294,497≒1.21年分（原本は「約1.2年分」）。構造モデルの容量C（繰越）として扱う。期首繰越/売上がFY2013〜2020に0.78〜1.01年だったのに比べ、厚い。",
+  "reasoning": "5.3の単体の次期繰越（一般設備252,009、産業設備104,802百万円、G20-0029）を合計し、完成工事高で割る。13.2の変数表は容量Cを「年（完成工事高の何年分か）」で表し、FY2025末の単体繰越356,812百万円を約1.2年分とする（G20-0167）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "13.2"
+  ],
+  "original_location": "G20-0029（reports/general/20_TAKASAGO.md L60-62）；G20-0167（reports/general/20_TAKASAGO.md L333-333）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-014",
+   "M-TAKASAGO-G-113",
+   "M-TAKASAGO-G-108",
+   "M-TAKASAGO-G-118"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結の受注高（460,057百万円）で割る。一般設備だけで計算する。",
+  "conditions": "繰越が厚いことは、それ自体が粗利率上昇の原因とはされていない（新日本空調の例、G20-0104）。",
+  "check": {
+   "expr": "(252009+104802)/294497",
+   "expected": "1.21",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q021",
+  "answer": "4,887÷5,030×100≒97.16%（原本の約97%）。技術投資の多くは将来の新事業（水素・CN）より、現在の施工容量の拡張（BIM・T-Base）に向いており、技術は施工の生産性を上げ容量制約を緩める変数として主に機能しているとみられる。限界：技術の事業への貢献は開示されておらず、投資の向きからの推定であって効果の測定ではない。",
+  "reasoning": "5.3の資金と還元の行（G20-0030）から計算し、6.6の考察（G20-0106）と限界（G20-0108）による。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "6.6"
+  ],
+  "original_location": "G20-0030（reports/general/20_TAKASAGO.md L63-63）；G20-0106（reports/general/20_TAKASAGO.md L213-213）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-023",
+   "C-TAKASAGO-G-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "投資の向きを効果の測定と取り違える。研究開発費3,931百万円を設備投資に含めてしまう。",
+  "conditions": "「みられる」という考察の強さで読む（6.6）。",
+  "check": {
+   "expr": "4887/5030*100",
+   "expected": "97.16",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q022",
+  "answer": "(370＋210)−(350＋80)＝580−430＝150億円上回る。V-TAKASAGO-GR-004（contradicts）で、会社定義では成長投資580億円が還元430億円を上回るため「還元への移行」は成立しないとされた。",
+  "reasoning": "5.4の表（G20-0036）から、成長投資580億円・還元430億円（7.2、G20-0117）。11.2のV-TAKASAGO-GR-004による（G20-0148）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "7.2",
+   "11.2"
+  ],
+  "original_location": "G20-0036（reports/general/20_TAKASAGO.md L73-76）；G20-0117（reports/general/20_TAKASAGO.md L232-232）；G20-0148（reports/general/20_TAKASAGO.md L281-281）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-001",
+   "K-HVC-G-004",
+   "V-TAKASAGO-GR-004"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-02"
+  ],
+  "common_errors": "億円と百万円を換算して混ぜる（原本に換算値は無い）。CF基準の設備投資だけを成長投資とする。",
+  "conditions": "会社定義の算定方法は開示されていない（G20-0156）。人的投資を「投資」と呼ぶか「費用」と呼ぶかで表現が変わる（G20-0133）。",
+  "check": {
+   "expr": "370+210-(350+80)",
+   "expected": "150",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q023",
+  "answer": "580÷900×100≒64.44%。原本の会社定義の実行率64%に当たる。",
+  "reasoning": "5.4の表で事業投資370億円＋人的投資210億円＝580億円（G20-0036）。7.2は会社定義の実行率を64%、期間経過に対する比率を0.86とする（G20-0116）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "7.2"
+  ],
+  "original_location": "G20-0036（reports/general/20_TAKASAGO.md L73-76）；G20-0116（reports/general/20_TAKASAGO.md L231-231）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-001",
+   "C-TAKASAGO-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "CF基準の28%と混同する。",
+  "conditions": "G20-0116は証拠の強さが「弱（推論・推定）」。有報の「３年間で900億円超」と「2023‒2026年度で900億円以上」の表記揺れは未解消である（G20-0195）。",
+  "check": {
+   "expr": "580/900*100",
+   "expected": "64.44",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q024",
+  "answer": "中計の成長投資枠（分母、900億円）は会社の定義で人的投資・事業投資を含むのに、CF基準の実績（分子）は設備投資・研究開発費・子会社取得だけを数えるため、分母にある人的投資が分子に入らず実行率が低く見えた。定義をそろえると28%が64%になる。資産軽量の専門工事会社では、成長投資の主体が人件費・ソフトウェア・研究費という費用性・無形の支出になり、貸借対照表に資産として残りにくい。",
+  "reasoning": "教材7.2の囲み「分子と分母の不一致とは」（G20-0115、G20-0116）と考察（G20-0118）による。「還元優先・投資の低実行」という見方は定義の不一致から生じていた（G20-0118、G20-0189）。",
+  "prerequisites": [
+   "教材7.2節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "11.2"
+  ],
+  "original_location": "G20-0115（reports/general/20_TAKASAGO.md L230-230）；G20-0116（reports/general/20_TAKASAGO.md L231-231）；G20-0118（reports/general/20_TAKASAGO.md L233-233）；G20-0189（reports/general/20_TAKASAGO.md L384-384）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-004",
+   "V-TAKASAGO-GR-006",
+   "V-TAKASAGO-GR-008",
+   "V-TAKASAGO-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-GR-001"
+  ],
+  "common_errors": "どちらかの定義が「正しい」と決めてしまう。原本の論点は定義によって実行率が反転すること。",
+  "conditions": "会社定義の算定方法は未開示（G20-0156）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q025",
+  "answer": "人的投資（賃金の引き上げ〔一人当たり約1.2倍〕と人員の純増が主な内容とみられる）を「投資」と呼ぶか「費用」と呼ぶかで、知見2の結論の表現は変わる。しかし、定義によって実行率が反転するという結論の構造そのものは変わらない。",
+  "reasoning": "教材7.2末尾と14.2の表「知見2」による（G20-0133、G20-0156）。",
+  "prerequisites": [
+   "教材7.2節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "14.2"
+  ],
+  "original_location": "G20-0133（reports/general/20_TAKASAGO.md L258-258）；G20-0156（reports/general/20_TAKASAGO.md L293-293）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "算定方法が不明だから知見2全体が無効になる、と考える。",
+  "conditions": "会社定義の成長投資の算定方法は開示されていない（G20-0156）。結論は自社開示に依存する（G20-0155）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q026",
+  "answer": "主に純利益の3.06倍化による。株主還元の寄与は約1pt（上昇幅の約9%）と推計され、資本効率の改善は資本の縮小ではなく利益率（粗利率）の上昇による。販管費率の改善によるものでもない。",
+  "reasoning": "教材6.2（G20-0056）と囲み「つながりの整理」（粗利率の上昇→純利益の増加→ROEの上昇）による。",
+  "prerequisites": [
+   "教材6.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "5.2"
+  ],
+  "original_location": "G20-0056（reports/general/20_TAKASAGO.md L116-116）；G20-0044（reports/general/20_TAKASAGO.md L93-93）",
+  "evidence_ids": [
+   "C-HVC-G-016",
+   "V-HVC-G-013",
+   "M-TAKASAGO-G-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "自己株式取得による資本の縮小がROE上昇の主因だと考える。",
+  "conditions": "G20-0056は証拠の強さが「弱（推論・推定）」。粗利率が上がった理由（固有か局面か）は未決着（G20-0130）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q027",
+  "answer": "158,668−108,795＝49,873百万円の減少（原本の「約500億円」）。現金預金は17,205→32,273百万円と約150億円増えた。受注→施工→完成→回収の遅れ（年単位）が利益と現金の時期をずらしていることの表れ（時間遅れ）と読む。",
+  "reasoning": "5.4の単体の資金（G20-0035）から計算する。7.5知見5は中間期に債権が約500億円減り現金が約150億円増えたとし（G20-0126）、時間遅れが現金と利益の振れを生むと考察する（G20-0127）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "7.5"
+  ],
+  "original_location": "G20-0035（reports/general/20_TAKASAGO.md L70-72）；G20-0126（reports/general/20_TAKASAGO.md L247-247）；G20-0127（reports/general/20_TAKASAGO.md L248-248）",
+  "evidence_ids": [
+   "C-HVC-G-018",
+   "C-TAKASAGO-GR-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減少を需要の減少と読む。連結CFの数値と単体の残高を混ぜる。",
+  "conditions": "中間期1期の観察である（G20-0041）。",
+  "check": {
+   "expr": "158668-108795",
+   "expected": "49873",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q028",
+  "answer": "需要の減少ではなく、工事の進捗と回収の時期差（時間遅れ）と読むのが整合的とする。根拠は、会社が減収理由を大型工事の進捗が序盤にあることに求めている点と、繰越高が411,677百万円（+24.8%）で過去最高である点。ただし中間期1期の観察である。",
+  "reasoning": "教材6.1の考察「中間期の減収をどう読むか」（G20-0041）と5.4の観測（G20-0032）による。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "6.1"
+  ],
+  "original_location": "G20-0032（reports/general/20_TAKASAGO.md L67-67）；G20-0041（reports/general/20_TAKASAGO.md L84-84）",
+  "evidence_ids": [
+   "C-HVC-G-001",
+   "C-TAKASAGO-GR-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減収をそのまま需要減の兆候と読む。または「時期差であることが確定した」と強く言い過ぎる。",
+  "conditions": "1期の観察であり、14.2でも知見5の限界として挙げられる（G20-0041）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q029",
+  "answer": "ウ",
+  "reasoning": "教材7.1は「固有の採算選別・施工効率は、存在するとしても同業との差として観測できる大きさではない」とし、「無い」と「識別できない」は違うと強調する（G20-0114）。アは「無い」と断定しており誤り。イは誤りで、元請の総合建設5社の利益率は同期間に−0.1〜−8.2pt下がった（G20-0112）。エは誤りで、利益率の検証V-TAKASAGO-GR-001の判定はmixed（G20-0146）であり、連結の粗利率では高砂は同業と区別できない（G20-0113）。",
+  "prerequisites": [
+   "教材7.1節の内容"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "11.1"
+  ],
+  "original_location": "G20-0114（reports/general/20_TAKASAGO.md L227-227）；G20-0112（reports/general/20_TAKASAGO.md L225-225）；G20-0113（reports/general/20_TAKASAGO.md L226-226）；G20-0146（reports/general/20_TAKASAGO.md L279-279）",
+  "evidence_ids": [
+   "V-TAKASAGO-GR-001",
+   "K-XG-002",
+   "C-HVC-G-006",
+   "K-HVC-G-001"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-01",
+   "H-TAKASAGO-GR-002"
+  ],
+  "common_errors": "「識別できない」と「存在しない」を同一視する。",
+  "conditions": "連結の粗利率で同業と比べることが前提で、同業は上場の大手に限られる（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q030",
+  "answer": "連結の粗利率で比べると、高砂は同業の範囲の中にあり、同業と区別できない（優劣は言えない）。固有成分は同業との差でしか推定できず、単体（高砂）と連結（同業）を混同すると誤りを生むため、高砂も連結（22.1%）で比べる必要がある。",
+  "reasoning": "教材7.1・15.1の比較表（G20-0113）と、2.2・13.5の注意「単体と連結の混同は誤りを生む」（G20-0176）、原本の指標に単体と連結が混在すること（G20-0059）による。",
+  "prerequisites": [
+   "教材7.1節の内容"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "15.1",
+   "2.2"
+  ],
+  "original_location": "G20-0113（reports/general/20_TAKASAGO.md L226-226）；G20-0176（reports/general/20_TAKASAGO.md L346-346）；G20-0059（reports/general/20_TAKASAGO.md L121-121）",
+  "evidence_ids": [
+   "C-HVC-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体25.2%を同業の連結値と並べて「高砂が突出」と読む。",
+  "conditions": "G20-0113は証拠の強さが「弱（推論・推定）」。比較対象は上場の大手に限られる（G20-0132）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q031",
+  "answer": "高砂の単体粗利率は+4.1pt上がったが、元請の総合建設5社の利益率は−0.1〜−8.2pt下がった。動きが逆であるため、高砂の上昇は専門工事層に共通する局面であり、建設業全体の局面ではないとした。",
+  "reasoning": "教材7.1・15.2（G20-0111、G20-0112）と、11.1のV-TAKASAGO-GR-005（G20-0149）による。",
+  "prerequisites": [
+   "教材7.1節の内容"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "15.2"
+  ],
+  "original_location": "G20-0111（reports/general/20_TAKASAGO.md L224-224）；G20-0112（reports/general/20_TAKASAGO.md L225-225）；G20-0149（reports/general/20_TAKASAGO.md L282-282）",
+  "evidence_ids": [
+   "C-XG-002",
+   "C-XG-003",
+   "K-XG-002",
+   "V-TAKASAGO-GR-005"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-008"
+  ],
+  "common_errors": "建設業全体が好況だったと読む。",
+  "conditions": "元請からの転嫁という競合説明は、高砂のデータでは分離できない（G20-0149）。G20-0111は証拠の強さが「弱」。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q032",
+  "answer": "W1の旧版H-TAKASAGO-G-01（粗利率上昇は採算選別と施工効率による構造変化）に向けられた。判定はmixed：高砂の反証条件は未発動（2026年4〜9月の単体粗利率は−1.8pt）だが、連結で同業と比べると固有成分を識別できない。このため、原仮説を「固有成分の大きさ」を検定する形のH-TAKASAGO-GR-002（v2）に改めた。",
+  "reasoning": "教材11.1と12.2の改訂の流れ（G20-0104、G20-0146）による。反例は、受注残の厚さだけでは粗利率の上昇を説明できないことを示す（12.2）。",
+  "prerequisites": [
+   "教材11.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.2"
+  ],
+  "original_location": "G20-0104（reports/general/20_TAKASAGO.md L209-209）；G20-0146（reports/general/20_TAKASAGO.md L279-279）；G20-0134（reports/general/20_TAKASAGO.md L265-265）",
+  "evidence_ids": [
+   "C-HVC-G-007",
+   "K-HVC-G-001",
+   "V-TAKASAGO-GR-001",
+   "V-HVC-G-001",
+   "V-HVC-G-014"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-01",
+   "H-TAKASAGO-GR-002"
+  ],
+  "common_errors": "反例によって旧版が「反証」されたと読む（判定はmixed）。",
+  "conditions": "旧版の状態は「予測は成立、因果帰属は識別不能のため改訂」（G20-0134）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q033",
+  "answer": "V-TAKASAGO-GR-002・003（contradicts）でFY2019〜FY2020の2期連続成立が確認され、FY2014・FY2016・FY2024にも同型が見られた（三機・関電工・大成でも同型）。W1の旧版H-TAKASAGO-G-03（人員が容量制約で、M&Aで外部調達）は反証（需要減少年に反証条件が成立）された。人員が容量制約なら需要が減った年に人員を増やす理由が無いのに、実際は増えており、「粘着的ストック」の説明と合うから。",
+  "reasoning": "教材11.3・12.4（G20-0147、G20-0139）と6.5「人員の動き方」（G20-0090）による。",
+  "prerequisites": [
+   "教材11.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "12.4"
+  ],
+  "original_location": "G20-0147（reports/general/20_TAKASAGO.md L280-280）；G20-0139（reports/general/20_TAKASAGO.md L270-270）；G20-0090（reports/general/20_TAKASAGO.md L185-185）",
+  "evidence_ids": [
+   "K-HVC-G-002",
+   "K-HVC-G-003",
+   "V-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-003",
+   "V-HVC-G-003",
+   "C-HVC-G-019",
+   "V-TAKASAGO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-03"
+  ],
+  "common_errors": "反証されたのを「人員」に関するすべての仮説と読む（粘着性は維持）。",
+  "conditions": "G20-0090は証拠の強さが「弱」。16.1シナリオ3の「容量制約」は条件付きの想定で、原仮説の復活ではない（G20-0183）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q034",
+  "answer": "W1の旧版H-TAKASAGO-G-02（還元に比重が移り、成長投資枠の消化は限定的）に向けられた。V-TAKASAGO-GR-004はcontradicts：会社定義ではFY2023〜2025の成長投資580億円が還元430億円を上回り、「還元への移行」は成立しない。",
+  "reasoning": "教材11.2・12.3（G20-0148）と9.1の表（G20-0136）による。旧版の状態は「不成立（会社定義では両部分とも不成立）」。",
+  "prerequisites": [
+   "教材11.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "12.3"
+  ],
+  "original_location": "G20-0148（reports/general/20_TAKASAGO.md L281-281）；G20-0136（reports/general/20_TAKASAGO.md L267-267）",
+  "evidence_ids": [
+   "K-HVC-G-004",
+   "V-TAKASAGO-GR-004",
+   "V-HVC-G-002"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-02"
+  ],
+  "common_errors": "CF基準の数値で判定してしまう。",
+  "conditions": "会社定義の算定方法は未開示（G20-0156）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q035",
+  "answer": "V-TAKASAGO-GR-005（mixed）で、高砂の上昇は専門工事層に共通で建設業全体の局面ではないとされ、「業界」を専門工事層と読めば維持できるとされた。元請からの転嫁という競合説明は、高砂のデータでは分離できない。",
+  "reasoning": "教材11.1（G20-0149）と9.1・9.4（G20-0141）による。",
+  "prerequisites": [
+   "教材11.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.2",
+   "9.4"
+  ],
+  "original_location": "G20-0149（reports/general/20_TAKASAGO.md L282-282）；G20-0141（reports/general/20_TAKASAGO.md L272-272）",
+  "evidence_ids": [
+   "K-XG-002",
+   "V-TAKASAGO-GR-005",
+   "V-XG-007"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-008",
+   "H-SHINRYO-GR-01"
+  ],
+  "common_errors": "「維持」を「支持（supports）」と読む。判定はmixed。",
+  "conditions": "後継H-SHINRYO-GR-01でも、元請からの転嫁は機構の一部として仮定されたもので、分離されたわけではない（G20-0159）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q036",
+  "answer": "判定はcontradicts。K-XG-006が求めた計画内訳を会社の表で確認すると、M&A枠の実績は75億円で低いのはM&A部分だけであり、人的投資とBIM・T-Base・研究開発で計画全体の64%が実行されていた。高砂部分の予測はH-HVC-G-009（実行は約3割）でもH-XG-03（受け皿の有無で分かれる）でも不成立。新たな反例K-TAKASAGO-GR-001（会社定義で計画並みに実行）をH-HVC-G-009へ、K-TAKASAGO-GR-002（受け皿なしで実行）をH-XG-03へ返却した。",
+  "reasoning": "教材11.2・12.1・12.3（G20-0150）と9.1（G20-0142、G20-0145）による。",
+  "prerequisites": [
+   "教材11.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "12.1",
+   "12.3"
+  ],
+  "original_location": "G20-0150（reports/general/20_TAKASAGO.md L283-283）；G20-0142（reports/general/20_TAKASAGO.md L273-273）；G20-0145（reports/general/20_TAKASAGO.md L276-276）",
+  "evidence_ids": [
+   "K-XG-006",
+   "K-KANEMATSU-GR-001",
+   "K-TAKASAGO-GR-001",
+   "K-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-006",
+   "V-TAKASAGO-GR-008",
+   "V-XG-010",
+   "V-KANEMATSU-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-009",
+   "H-XG-03"
+  ],
+  "common_errors": "M&Aの低実行を成長投資全体の低実行と読む。",
+  "conditions": "返却した2つの反例の独立再検証はmixedであり、確定した事実ではない（12.6、G20-0196）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q037",
+  "answer": "判定はmixed。高砂の単体系列には本体からの分社が確認されず、連結化の年も単体は+4.4%で、粘着性の結論は変わらない。ただし、FY2024の売上/人の低下は、H-HVC-G-002の「受注残が厚い局面で売上/人が上がる」という予測と1期合わない。",
+  "reasoning": "教材11.3（G20-0151）と12.4（G20-0140）による。",
+  "prerequisites": [
+   "教材11.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "12.4"
+  ],
+  "original_location": "G20-0151（reports/general/20_TAKASAGO.md L284-284）；G20-0140（reports/general/20_TAKASAGO.md L271-271）",
+  "evidence_ids": [
+   "K-XG-010",
+   "V-TAKASAGO-GR-007",
+   "V-XG-009"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-002",
+   "H-ALL-G-06"
+  ],
+  "common_errors": "1期の不一致を粘着性そのものの反証と読む。",
+  "conditions": "後継H-ALL-G-06では局面依存の売上/人上昇の予測は撤回され、FY2024の低下は価格による調整の根拠として取り込まれた（12.5、G20-0158）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q038",
+  "answer": "誤り",
+  "reasoning": "教材12.6によると、K-TAKASAGO-GR-001の独立再検証はV-ALL-G-012でmixed、K-TAKASAGO-GR-002はV-ALL-G-013 contradicts（訂正済→V-ALL-GF-006）・V-ALL-GF-006 mixedである（G20-0196）。反例そのものが「確定した事実」になったわけではない。",
+  "prerequisites": [
+   "教材12.6節の内容"
+  ],
+  "textbook_sections": [
+   "12.6"
+  ],
+  "original_location": "G20-0196（reports/general/20_TAKASAGO.md L417-427）；G20-0150（reports/general/20_TAKASAGO.md L283-283）",
+  "evidence_ids": [
+   "K-XG-006",
+   "K-KANEMATSU-GR-001",
+   "K-TAKASAGO-GR-001",
+   "K-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-006",
+   "V-TAKASAGO-GR-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "発見者の判定だけで反例を確定扱いする。",
+  "conditions": "反例の扱いが発見者の判定に基づく場合は、独立判定とあわせて読む（12.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q039",
+  "answer": "内容：粗利率の上昇の大半は専門工事層の共通局面によるもので、固有成分は同業中央値との差±3pt以内にとどまる。状態：登録（未検証）。作成したタスクは検証しておらず、FY2026通期の実績と中計の最終報告で別担当が判定する。",
+  "reasoning": "教材9.2（G20-0135、G20-0152）による。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "14.3"
+  ],
+  "original_location": "G20-0135（reports/general/20_TAKASAGO.md L266-266）；G20-0152（reports/general/20_TAKASAGO.md L287-287）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAKASAGO-GR-002"
+  ],
+  "common_errors": "「固有成分はゼロ」と言っていると読む（±3pt以内という大きさの主張）。",
+  "conditions": "|e|≲3ptは仮説の主張する範囲で、検証された値ではない（13.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q040",
+  "answer": "同業の粗利率の中央値が2年累計で2pt以上低下する局面で、高砂と同業の差（連結の粗利率）を観測する。仮説が正しければ高砂の粗利率も同方向に下がる。高砂だけが粗利率を維持すれば、固有の構造変化（原仮説）を支持する証拠になる。",
+  "reasoning": "教材9.2「予測の形」と14.3、16.1シナリオ2（G20-0182）による。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "14.3",
+   "16.1"
+  ],
+  "original_location": "G20-0182（reports/general/20_TAKASAGO.md L363-366）；G20-0135（reports/general/20_TAKASAGO.md L266-266）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-049"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-GR-002"
+  ],
+  "common_errors": "上昇局面の観測だけで判定できると考える（上昇局面では共通成分と固有成分を分けられない）。",
+  "conditions": "比較は連結の粗利率で行う（G20-0176）。繰越の容量のため損益への現れ方と反転の検出は遅れる（G20-0171）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q041",
+  "answer": "内容：還元は規則で決まり、成長投資は費用性中心で、その実行率は定義に依存する（登録・未検証）。反証条件：次期中計の配分表で、M&Aが成長投資の過半を占めるかを観測する。",
+  "reasoning": "教材9.3（G20-0138）と14.3・16.1シナリオ4（G20-0184）による。",
+  "prerequisites": [
+   "教材9.3節の内容"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "14.3"
+  ],
+  "original_location": "G20-0138（reports/general/20_TAKASAGO.md L269-269）；G20-0184（reports/general/20_TAKASAGO.md L371-375）",
+  "evidence_ids": [
+   "C-HVC-G-024"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-GR-001"
+  ],
+  "common_errors": "反証条件を「配当性向が40%から外れること」と考える（原本が挙げる反証条件はM&Aの比重）。",
+  "conditions": "シナリオ4の単位の証拠の強さは「中」（16.1）。仮説は未検証で別担当が判定する（G20-0152）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q042",
+  "answer": "W1のH-TAKASAGO-G-02（還元に比重が移り、成長投資枠の消化は限定的）は不成立（会社定義では両部分とも不成立）の旧版。W2のH-HVC-G-001（v2、還元は方針連動、成長投資の実行は低位）は、V-TAKASAGO-GR-009で方針連動は支持、低実行は定義依存で不支持の旧版。W5のH-TAKASAGO-GR-001（v3、還元は規則、成長投資は費用性中心で実行率は定義に依存）は登録（未検証）。改訂を促したのは、W2では画像扱いで読めなかった中計2026キャピタルアロケーション表を本文として読み、成長投資の会社定義を確認したことである。",
+  "reasoning": "教材9.1の表（G20-0136、G20-0137、G20-0138）、9.3、12.3、2.4（G20-0008）による。",
+  "prerequisites": [
+   "教材9.1節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.3",
+   "12.3"
+  ],
+  "original_location": "G20-0136（reports/general/20_TAKASAGO.md L267-267）；G20-0137（reports/general/20_TAKASAGO.md L268-268）；G20-0138（reports/general/20_TAKASAGO.md L269-269）；G20-0008（reports/general/20_TAKASAGO.md L15-15）",
+  "evidence_ids": [
+   "V-HVC-G-002",
+   "V-TAKASAGO-GR-004",
+   "V-TAKASAGO-GR-009",
+   "C-TAKASAGO-GR-001",
+   "S-HVC-G-004"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-02",
+   "H-HVC-G-001",
+   "H-TAKASAGO-GR-001"
+  ],
+  "common_errors": "H-HVC-G-001を全体として「支持された」と読む（部分ごとに判定が分かれる）。",
+  "conditions": "現行版は未検証であり、法則として扱わない（G20-0152）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q043",
+  "answer": "一つは、他の検証から反例8件が返却され、発見元再検証（V-TAKASAGO-GR-001〜008）を行ったこと。もう一つは、W2では画像扱いで読めなかった「中期経営計画2026 キャピタルアロケーション」表を本文として読み、成長投資の会社定義を確認したことで、これが結論の一部を変えた。",
+  "reasoning": "教材8.3と2.4（G20-0007、G20-0008）による。",
+  "prerequisites": [
+   "教材8.3節の内容"
+  ],
+  "textbook_sections": [
+   "8.3",
+   "2.4"
+  ],
+  "original_location": "G20-0007（reports/general/20_TAKASAGO.md L14-14）；G20-0008（reports/general/20_TAKASAGO.md L15-15）",
+  "evidence_ids": [
+   "V-TAKASAGO-GR-001",
+   "V-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-003",
+   "V-TAKASAGO-GR-004",
+   "V-TAKASAGO-GR-005",
+   "V-TAKASAGO-GR-006",
+   "V-TAKASAGO-GR-007",
+   "V-TAKASAGO-GR-008",
+   "V-TAKASAGO-GR-009",
+   "V-TAKASAGO-GR-010",
+   "C-TAKASAGO-GR-001",
+   "S-HVC-G-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "新しい外部調査をしたと考える（追加収集は既存資料の再抽出に限られた）。",
+  "conditions": "作成者以外の検証が無かった仮説2件の検証（V-TAKASAGO-GR-009〜010）も行われた（G20-0007）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q044",
+  "answer": "作った者が自分で検証しないという独立性の規則による。FY2026通期の実績と中計の最終報告で、別担当が判定する。",
+  "reasoning": "教材8.3・10.1の原則4と11.4（G20-0007、G20-0152）による。",
+  "prerequisites": [
+   "教材8.3節の内容"
+  ],
+  "textbook_sections": [
+   "8.3",
+   "10.1",
+   "11.4"
+  ],
+  "original_location": "G20-0007（reports/general/20_TAKASAGO.md L14-14）；G20-0152（reports/general/20_TAKASAGO.md L287-287）",
+  "evidence_ids": [
+   "V-TAKASAGO-GR-001",
+   "V-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-003",
+   "V-TAKASAGO-GR-004",
+   "V-TAKASAGO-GR-005",
+   "V-TAKASAGO-GR-006",
+   "V-TAKASAGO-GR-007",
+   "V-TAKASAGO-GR-008",
+   "V-TAKASAGO-GR-009",
+   "V-TAKASAGO-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-GR-001",
+   "H-TAKASAGO-GR-002"
+  ],
+  "common_errors": "検証していない理由を資料不足と考える。",
+  "conditions": "そのため両仮説は登録（未検証）のままであり、法則として扱わない（1.2の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q045",
+  "answer": "イ",
+  "reasoning": "教材11.4の一覧による。V-TAKASAGO-GR-001はmixed（G20-0146）、V-TAKASAGO-GR-002・003はcontradicts（G20-0147）、V-TAKASAGO-GR-005はmixed（G20-0149）、V-TAKASAGO-GR-007はmixed（G20-0151）。よってイだけが正しい。",
+  "prerequisites": [
+   "教材11.4節の内容"
+  ],
+  "textbook_sections": [
+   "11.4"
+  ],
+  "original_location": "G20-0146（reports/general/20_TAKASAGO.md L279-279）；G20-0147（reports/general/20_TAKASAGO.md L280-280）；G20-0149（reports/general/20_TAKASAGO.md L282-282）；G20-0151（reports/general/20_TAKASAGO.md L284-284）",
+  "evidence_ids": [
+   "K-HVC-G-001",
+   "V-TAKASAGO-GR-001",
+   "K-HVC-G-002",
+   "K-HVC-G-003",
+   "V-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-003",
+   "K-XG-002",
+   "V-TAKASAGO-GR-005",
+   "K-XG-010",
+   "V-TAKASAGO-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "利益率の検証をsupportsと覚える。",
+  "conditions": "判定は各反例・仮説の部分についてのもの（9.1の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q046",
+  "answer": "「経営が還元を優先するようになった」と「利益が増えたので規則どおり増えた」の二通りに読める。原本は、配当性向が40%前後で安定していること（FY2024 40.1%、FY2025 40.2%、FY2026予想40.2%）と、自己株式取得が余剰の生じた年（FY2021、FY2024〜2025）だけに上乗せされ2026年4〜9月は0であることから、後者（利益水準と方針の機械的な帰結）を採った。",
+  "reasoning": "教材7.3の観測（G20-0119、G20-0120）と考察・囲み（G20-0121）による。",
+  "prerequisites": [
+   "教材7.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.3"
+  ],
+  "original_location": "G20-0119（reports/general/20_TAKASAGO.md L236-236）；G20-0120（reports/general/20_TAKASAGO.md L237-237）；G20-0121（reports/general/20_TAKASAGO.md L238-238）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-003",
+   "C-HVC-G-015",
+   "C-HVC-G-018",
+   "V-TAKASAGO-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-001",
+   "H-TAKASAGO-GR-001"
+  ],
+  "common_errors": "還元額の増加を経営の優先順位の変化と読む。",
+  "conditions": "方針と実績の照合であり、意図の直接観測ではない（10.2）。配当性向40%目途の方針が続くことが条件（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q047",
+  "answer": "誤り",
+  "reasoning": "教材5.5・17.3によると、原本にはFY2025の配当性向として44.4%（単体基準、G20-0050）と40.2%（G20-0119）の二つが出てくる。前者に「単体基準」と付いていることから基準が異なるとみられるが、後者の基準は原本に明記されていない。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "17.3"
+  ],
+  "original_location": "G20-0050（reports/general/20_TAKASAGO.md L102-102）；G20-0119（reports/general/20_TAKASAGO.md L236-236）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-026",
+   "C-TAKASAGO-G-027",
+   "C-TAKASAGO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "二つの値の一方を誤記と決めつける。",
+  "conditions": "比較するときは基準の違いに注意する（17.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q048",
+  "answer": "人員が容量（施工能力の上限）として成長を縛るなら需要に応じて人員が動くはずだが、本体人員は需要の増減にかかわらず年平均2.4%で積み上がり、需要の減った年にも増え続けた。そのため人員は需要に応じて動きにくい硬さ（抵抗）として働き、需要が減った年には売上/人の低下として現れる。",
+  "reasoning": "教材7.4（G20-0122、G20-0124）と6.5（G20-0090）、13.4「反例と修正（人員）」による。",
+  "prerequisites": [
+   "教材7.4節の内容"
+  ],
+  "textbook_sections": [
+   "7.4",
+   "13.4"
+  ],
+  "original_location": "G20-0122（reports/general/20_TAKASAGO.md L241-241）；G20-0124（reports/general/20_TAKASAGO.md L243-243）；G20-0090（reports/general/20_TAKASAGO.md L185-185）",
+  "evidence_ids": [
+   "C-HVC-G-019",
+   "V-TAKASAGO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-002",
+   "H-TAKASAGO-G-03"
+  ],
+  "common_errors": "「抵抗」を物理的な意味（保存則や線形性）で受け取る（熱回路の語彙は役割をそろえるための類推にすぎない）。",
+  "conditions": "G20-0122は証拠の強さが「弱」。後継H-ALL-G-06は、制約局面の調整は売上/人ではなく価格（利益率）で起きるとした（G20-0158）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q049",
+  "answer": "連結営業CFはFY2023に−13,100百万円、FY2025に+29,725百万円と大きく振れる（FY2015 −1,272、FY2019 −6,369、FY2022 25,826も）。受注→施工→完成→回収の遅れが年単位であるため、利益が計上される時期と現金が入る時期がずれ、現金と利益が振れる。",
+  "reasoning": "教材7.5（G20-0125、G20-0127）と5.2（G20-0049）による。構造モデルでは遅れτ3（回収）に当たる（13.3）。",
+  "prerequisites": [
+   "教材7.5節の内容"
+  ],
+  "textbook_sections": [
+   "7.5",
+   "5.2"
+  ],
+  "original_location": "G20-0125（reports/general/20_TAKASAGO.md L246-246）；G20-0127（reports/general/20_TAKASAGO.md L248-248）；G20-0049（reports/general/20_TAKASAGO.md L99-99）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-022",
+   "M-TAKASAGO-G-062",
+   "M-TAKASAGO-G-063",
+   "M-TAKASAGO-G-064",
+   "M-TAKASAGO-G-065"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業CFのマイナスを業績悪化と読む。",
+  "conditions": "G20-0125・G20-0049は証拠の強さが「弱」。τ3の値は示されていない（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q050",
+  "answer": "外部局面ΔP（工事費・労務費、需要）が約2年の遅れτ1（価格改定）を経て受注Oの採算に伝わる。受注Oは会社の選別（施工体制を勘案）を経て容量C（繰越）に入る。繰越は約1年の遅れτ2（施工）を経て完成工事高Sになり、その流れを抵抗R（本体人員・協力会社・省力化技術）が左右する。Sは遅れτ3を経て回収（債権・営業CF）される。粗利率mは層共通成分c(t)と固有成分eに分けて書かれ、利益πは配当（約0.4π、累進）、余剰時の自己株式取得、成長投資に分配される。境界B（M&A）は連結人員を段差で変え、本体を変えない。",
+  "reasoning": "教材13.3「関係と導出」の1〜7と13.2の変数表（G20-0165）による。",
+  "prerequisites": [
+   "教材13.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "13.3"
+  ],
+  "original_location": "G20-0165（reports/general/20_TAKASAGO.md L316-329）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "τ1とτ2の長さを取り違える。RをCの一部とする。",
+  "conditions": "熱回路の語彙は役割をそろえるためだけに使い、保存則や線形性は仮定しない（G20-0164）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q051",
+  "answer": "ア 2、イ +0.02、ウ +0.43、エ 10、オ 1",
+  "reasoning": "教材13.2の変数表（G20-0165、G20-0166）と13.4による。",
+  "prerequisites": [
+   "教材13.2節の内容"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "13.4"
+  ],
+  "original_location": "G20-0166（reports/general/20_TAKASAGO.md L332-332）；G20-0165（reports/general/20_TAKASAGO.md L316-329）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "τ1とτ2の値を取り違える。",
+  "conditions": "n=10と標本は小さく、相関は因果を示すものではない（13.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q052",
+  "answer": "言えること：同年ではほぼ相関がなく、2年遅らせると正の相関が出るので、約2年の価格改定の遅れτ1という見方を支える。言えないこと：n=10と標本が小さく、r=+0.43は因果を示すものではないので、工事費上昇が粗利率上昇を引き起こしたと証明されたとは言えない。",
+  "reasoning": "教材13.4「検証」と10.2の表「利益率の時期」（G20-0166）による。相関係数の解釈は一般的な定義による。",
+  "prerequisites": [
+   "教材13.4節の内容"
+  ],
+  "textbook_sections": [
+   "13.4",
+   "10.2"
+  ],
+  "original_location": "G20-0166（reports/general/20_TAKASAGO.md L332-332）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "相関を因果の証明と読む。",
+  "conditions": "標本が小さく、検証の強さは限られる（10.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q053",
+  "answer": "①価格の改定・受注の選別・配当は意思決定であり、受動的な伝導ではない。②収益認識基準の変更（FY2021）、連結範囲の変更（2012年の丸誠、2025年のTHS）、株式分割によって系列が不連続になる。③固有成分eは同業との差でしか推定できず、単体（高砂）と連結（同業）の混同は誤りを生む。④協力会社（下請）の容量と価格は観測できない。",
+  "reasoning": "教材13.5（G20-0174〜G20-0177）による。そもそも類推は保存則や線形性を仮定しない（G20-0164）。",
+  "prerequisites": [
+   "教材13.5節の内容"
+  ],
+  "textbook_sections": [
+   "13.5"
+  ],
+  "original_location": "G20-0174（reports/general/20_TAKASAGO.md L344-344）；G20-0175（reports/general/20_TAKASAGO.md L345-345）；G20-0176（reports/general/20_TAKASAGO.md L346-346）；G20-0177（reports/general/20_TAKASAGO.md L347-347）；G20-0164（reports/general/20_TAKASAGO.md L314-314）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "類推を物理法則として扱い、保存則が成り立つと考える。",
+  "conditions": "モデルは主に2010年度以降の法定開示に基づき自社開示に依存し、上場大手との比較の上に立つ（13.5適用範囲）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q054",
+  "answer": "主な入口は外部局面（ΔP）である。会社が自ら動かせる変数は、受注の選別、省力化技術による抵抗の低減、分配の規則の三つに限られる。",
+  "reasoning": "教材13.3「導出」の第1項（G20-0170）による。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G20-0170（reports/general/20_TAKASAGO.md L338-338）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "人員の増減を会社が需要に応じて動かせる変数と考える（人員は粘着的）。",
+  "conditions": "モデルの導出であり、検証済みの法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q055",
+  "answer": "繰越は局面の変化を1年前後遅らせて損益に伝える。利点として、局面が反転してもすぐには利益が落ちない（時間的な緩衝）。欠点として、反転を検出するのが遅れる。",
+  "reasoning": "教材13.3「導出」の第2項（G20-0171）による。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "16.2"
+  ],
+  "original_location": "G20-0171（reports/general/20_TAKASAGO.md L339-339）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "繰越が厚いことを粗利率上昇の原因と読む。",
+  "conditions": "遅れの長さはτ2（約1年）とτ1（約2年）で別である（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q056",
+  "answer": "需要が減ると売上/人の低下という形で調整の負担が現れ、固定費の重さが増す。後継H-ALL-G-06は、人員の粘着性を維持したうえで、受注残が厚く施工能力が制約となる局面での調整は売上/人ではなく価格（利益率）で起きるとした（「その局面でのみ売上/人が上がる」という機構を撤回）。これは別の局面（制約局面）についての修正である。",
+  "reasoning": "教材13.3「導出」第3項（G20-0172）と13.4「執筆後の修正」・12.5（G20-0158）による。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "13.4",
+   "12.5"
+  ],
+  "original_location": "G20-0172（reports/general/20_TAKASAGO.md L340-340）；G20-0158（reports/general/20_TAKASAGO.md L302-302）",
+  "evidence_ids": [
+   "K-SANKI-GR-001",
+   "K-XG-010",
+   "V-ALL-G-010",
+   "V-TAKASAGO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-002",
+   "H-ALL-G-06"
+  ],
+  "common_errors": "後継版の修正を粘着性そのものの否定と読む。",
+  "conditions": "後継H-ALL-G-06はv3 registeredで検証記録なし（12.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q057",
+  "answer": "(1) 19.9−19.7＝0.2pt。(2) 同業中央値は2.3pt低下しており、「2年累計で2pt以上低下」という条件を満たす。(3) 高砂も同方向に2.2pt下がり、差は±3pt以内にとどまるので、H-TAKASAGO-GR-002の予測（高砂も同方向に下がる）と整合する観測になる。ただし整合は証明ではなく、仮説の判定は別担当が行う。",
+  "reasoning": "9.2・14.3の判定条件と予測の形（G20-0182、G20-0135）を仮定値に当てはめる。比較は連結の粗利率で行う（G20-0176）。高砂だけが維持した場合は原仮説（固有の構造変化）を支持する証拠になる、という対比も9.2による。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "14.3",
+   "16.2"
+  ],
+  "original_location": "G20-0182（reports/general/20_TAKASAGO.md L363-366）；G20-0135（reports/general/20_TAKASAGO.md L266-266）；G20-0176（reports/general/20_TAKASAGO.md L346-346）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-049"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-GR-002"
+  ],
+  "common_errors": "単体粗利率と同業の連結粗利率を比べる。整合を「仮説の証明」と書く。",
+  "conditions": "仮定値は架空であり、実データと混ぜない。繰越の容量のため損益への現れ方は遅れる（G20-0171）。",
+  "check": {
+   "expr": "19.9-19.7",
+   "expected": "0.2",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "同業中央値22.0%→19.7%、高砂22.1%→19.9%は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G20-Q058",
+  "answer": "16,000÷30,000×100≒53.33%。シナリオ2（局面反転）は「配当は累進のため配当性向が上がる」と想定しており、計算はその想定と同じ向きになる。",
+  "reasoning": "13.3の分配の関係（配当≈0.4π〔累進〕＋自己株式〔余剰時〕、G20-0169）と、5.5の累進配当の方針（G20-0050）、16.1シナリオ2（G20-0182）による。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "13.3",
+   "5.5"
+  ],
+  "original_location": "G20-0182（reports/general/20_TAKASAGO.md L363-366）；G20-0169（reports/general/20_TAKASAGO.md L335-335）；G20-0050（reports/general/20_TAKASAGO.md L102-102）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-049",
+   "C-TAKASAGO-GR-003",
+   "C-TAKASAGO-GR-001",
+   "C-TAKASAGO-G-026",
+   "C-TAKASAGO-G-027"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "配当を0.4×30,000＝12,000に減らして計算する（累進配当は原則として減配しない）。",
+  "conditions": "仮定値は架空。0.4は配当性向40%前後という方針に対応し、方針が変われば変わる（13.3）。シナリオは条件付きの想定で予測ではない（G20-0180）。",
+  "check": {
+   "expr": "16000/30000*100",
+   "expected": "53.33",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "純利益40,000→30,000百万円、配当総額16,000百万円は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G20-Q059",
+  "answer": "(1) H-TAKASAGO-GR-001の反証条件として原本が挙げる観測に当たり、「成長投資は費用性中心」という仮説を見直す材料になる（判定は別担当が行う）。(2) 境界の拡大として、連結人員と海外売上が段差で増え、本体はほとんど変わらない（H-XG-02）。管理の範囲が広がる分、統制の負荷が増す可能性があり、海外子会社の管理リスクが同業で顕在化した例もある。",
+  "reasoning": "教材16.1シナリオ4（G20-0184）、13.3「導出」第4項（G20-0173）、9.3（G20-0138）による。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "13.3",
+   "9.3"
+  ],
+  "original_location": "G20-0184（reports/general/20_TAKASAGO.md L371-375）；G20-0173（reports/general/20_TAKASAGO.md L341-341）；G20-0138（reports/general/20_TAKASAGO.md L269-269）",
+  "evidence_ids": [
+   "C-HVC-G-024"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-GR-001",
+   "H-XG-02"
+  ],
+  "common_errors": "反証条件の観測を、直ちに仮説の「棄却確定」と書く。M&Aで本体の人員が増えると考える。",
+  "conditions": "シナリオ4の単位の証拠の強さは「中」。シナリオは条件付きの想定（G20-0180）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q060",
+  "answer": "契機（トリガー）を条件とする構造上のシナリオであり、株価や業績の予測ではない。条件が成り立てば構造モデルからこう動くと想定される、という形で、条件が成り立つかどうかは述べていない。シナリオ3は、定年退職の増加と採用難が重なり人員が減る場合の条件付きの想定であり、需要に応じた容量制約という反証された原仮説を復活させるものではない。",
+  "reasoning": "教材16.1の冒頭と「読み方の注意」（G20-0180、G20-0183）、11.3の結論（G20-0190）による。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G20-0180（reports/general/20_TAKASAGO.md L356-356）；G20-0183（reports/general/20_TAKASAGO.md L367-370）；G20-0190（reports/general/20_TAKASAGO.md L385-385）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-006",
+   "V-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-003"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-03"
+  ],
+  "common_errors": "シナリオを予測として読む。シナリオ3を原仮説の復活と読む。",
+  "conditions": "観測すべき契機は、T-Baseの現場労務削減時間、単体人員と完成工事高の増加率の差、工期の遅れの開示など（G20-0183）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q061",
+  "answer": "シナリオ1：条件は工事費の上昇が続きデータセンター・半導体の需要が継続すること。繰越が売上を上回るまま高い粗利率が完成工事高に順次置き換わり、人員と協力会社の容量が律速となって会社は受注の選別を強めるとみられる（観測すべき契機はFY2026通期の単体粗利率〔22%以上か〕、繰越/売上、受注予想620,000百万円の達成度）。シナリオ5：条件は成長投資の機会が限られ政策保有株式の売却が進むこと（目標は純資産比率15%以下）。余剰資金は自己株式取得と負債返済に回り、2026年度上期は借入返済が先行した。",
+  "reasoning": "教材16.1の表（G20-0181、G20-0185）による。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G20-0181（reports/general/20_TAKASAGO.md L358-362）；G20-0185（reports/general/20_TAKASAGO.md L376-378）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-045",
+   "C-HVC-G-002",
+   "C-TAKASAGO-G-029",
+   "C-HVC-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "シナリオ1の「容量が律速」を、反証された原仮説の「人員＝容量制約」と同じものと読む。",
+  "conditions": "いずれも条件付きの構造上のシナリオで予測ではない（G20-0180）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q062",
+  "answer": "前提は「会社の開示が正しい」「同業比較の物差し（連結の粗利率）が適切」「配当の方針が続く」の三つ。再検証の多くは自社開示に依存しており、独立資料だけに限ると主要な結論は判定不能になる（横断モデル文書の感度分析）。",
+  "reasoning": "教材14.3の囲み「成立条件の要点」（G20-0155、G20-0176、G20-0050）と10.3・14.1（G20-0155）による。",
+  "prerequisites": [
+   "教材14.3節の内容"
+  ],
+  "textbook_sections": [
+   "14.3",
+   "10.3",
+   "14.1"
+  ],
+  "original_location": "G20-0155（reports/general/20_TAKASAGO.md L292-292）；G20-0176（reports/general/20_TAKASAGO.md L346-346）；G20-0050（reports/general/20_TAKASAGO.md L102-102）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-026",
+   "C-TAKASAGO-G-027",
+   "C-TAKASAGO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「強（一次資料で直接確認）」の事実なら第三者の裏付けがあると考える（多くは企業自身の開示のみ）。",
+  "conditions": "条件が崩れれば結論も見直しの対象になる（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q063",
+  "answer": "1923〜2009年の一次資料、年齢別人員、協力会社の容量、会社定義の算定方法が欠測。結論は自社開示に依存し、改訂版の仮説は未検証である。",
+  "reasoning": "教材14.1末尾と1.2（G20-0192）による。資料面では、公式サイトがHTTP 503を返し、採用ページは未取得、社史2点は書誌のみ、1923〜2009年の財務系列は未取得である（G20-0010）。国会会議録は断片で、同業比較も単体と連結が混在する（G20-0195）。",
+  "prerequisites": [
+   "教材14.1節の内容"
+  ],
+  "textbook_sections": [
+   "14.1",
+   "1.2"
+  ],
+  "original_location": "G20-0192（reports/general/20_TAKASAGO.md L391-391）；G20-0010（reports/general/20_TAKASAGO.md L19-19）；G20-0195（reports/general/20_TAKASAGO.md L410-416）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-007",
+   "C-TAKASAGO-G-060",
+   "S-TAKASAGO-G-013",
+   "S-TAKASAGO-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "欠測をゼロや「問題なし」と読む。",
+  "conditions": "14.2の論点ごとの限界もあわせて読む。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q064",
+  "answer": "①本体人員のシェアが34%と低いこと（三機79%）。②成長投資の実質が費用性・無形の支出であること。②は、H-XG-03の「受け皿」概念に定義の統制を要求する。なお、高砂は横断の共通モデルで「専門工事層・価格の作り手側」に位置づき、これは共通モデルの想定と合う。",
+  "reasoning": "教材15.2（G20-0179、G20-0178）と15.1の表による。",
+  "prerequisites": [
+   "教材15.2節の内容"
+  ],
+  "textbook_sections": [
+   "15.2",
+   "15.1"
+  ],
+  "original_location": "G20-0179（reports/general/20_TAKASAGO.md L351-353）；G20-0178（reports/general/20_TAKASAGO.md L350-350）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XG-03"
+  ],
+  "common_errors": "利益率の高さを高砂固有の点に含める（固有成分は識別されていない）。",
+  "conditions": "比較は上場大手に限られる（G20-0132）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q065",
+  "answer": "総合建設は開発・工事機械などの有形資産、高砂は人的投資・BIM・研究開発などの費用性支出、兼松は離散的な取得で実行する。旧版H-XG-03の「成長投資の実行率は受け皿の有無で分かれる」を、分母と分子の定義を揃えれば実行率は受け皿の有無で系統的に分かれず、企業間の差は成長投資の構成にある、と改めた。",
+  "reasoning": "教材15.2と12.5の表（G20-0162）、15.2の「高砂固有の点」（G20-0179）による。",
+  "prerequisites": [
+   "教材15.2節の内容"
+  ],
+  "textbook_sections": [
+   "15.2",
+   "12.5"
+  ],
+  "original_location": "G20-0162（reports/general/20_TAKASAGO.md L306-306）；G20-0179（reports/general/20_TAKASAGO.md L351-353）",
+  "evidence_ids": [
+   "K-TAKASAGO-GR-002",
+   "V-ALL-G-013"
+  ],
+  "hypothesis_ids": [
+   "H-XG-03",
+   "H-ALL-G-02"
+  ],
+  "common_errors": "実行率の差が受け皿の有無で決まると、旧版のまま答える。",
+  "conditions": "H-ALL-G-02はv2 registeredで検証記録なし。後継の予測は前向きで未検証（12.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q066",
+  "answer": "①人員（H-HVC-G-002→H-ALL-G-06）：粘着性の記述は後継でもそのまま成り立つが、局面依存の売上/人上昇の予測は撤回され、FY2024の売上/人低下は不一致ではなく価格による調整（FY2023→FY2025に連結売上/人64.8→65.2→58.2百万円の中で連結経常利益率7.2%→9.2%→12.0%）の根拠として取り込まれた。②層構造（H-XG-01→H-ALL-G-05）：「局面が未到来のため未検証」は後継の前向き予測にも成り立つが、後継は形成局面の高砂を専門工事でも初期に約1ptの圧縮が生じうる例とし、旧版の「専門工事層は圧縮を負担しない」に高砂が当てはまるとは読めない。k=2の反発を層の共通特性とする部分にはエクシオが例外として残る。要約は影響なし3件・限定2件・結論に影響0件。",
+  "reasoning": "教材12.5の表と「限定」の2件の説明（G20-0157、G20-0158、G20-0161）、要約（G20-0163）による。本文そのものは変更されておらず、仮説の再検証も行われていない（G20-0157）。",
+  "prerequisites": [
+   "教材12.5節の内容"
+  ],
+  "textbook_sections": [
+   "12.5"
+  ],
+  "original_location": "G20-0157（reports/general/20_TAKASAGO.md L298-298）；G20-0158（reports/general/20_TAKASAGO.md L302-302）；G20-0161（reports/general/20_TAKASAGO.md L305-305）；G20-0163（reports/general/20_TAKASAGO.md L308-308）",
+  "evidence_ids": [
+   "K-SANKI-GR-001",
+   "K-XG-010",
+   "V-ALL-G-010",
+   "V-TAKASAGO-GR-007",
+   "C-ALL-G-005",
+   "C-KRV-G-011",
+   "V-KRV-G-008",
+   "V-ALL-G-011"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-002",
+   "H-ALL-G-06",
+   "H-XG-01",
+   "H-ALL-G-05"
+  ],
+  "common_errors": "「限定」を「結論が変わった」と読む。",
+  "conditions": "G20-0161は証拠の強さが「弱」。後継はいずれも検証記録なし（H-ALL-G-06、H-ALL-G-05）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q067",
+  "answer": "内容：コスト急騰時のリスク配分は層構造をとる（元請が圧縮を負担し、専門工事層は価格を改定する）。状態：条件となるコスト急騰局面が未到来のため未検証（V-TAKASAGO-GR-010、旧版）。",
+  "reasoning": "教材9.4・11.4（G20-0143、G20-0153）による。",
+  "prerequisites": [
+   "教材9.4節の内容"
+  ],
+  "textbook_sections": [
+   "9.4",
+   "11.4"
+  ],
+  "original_location": "G20-0143（reports/general/20_TAKASAGO.md L274-274）；G20-0153（reports/general/20_TAKASAGO.md L288-288）",
+  "evidence_ids": [
+   "V-TAKASAGO-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "common_errors": "FY2020→FY2023の観測で検証済みと考える。",
+  "conditions": "後継H-ALL-G-05の前向き予測についても未検証であることは同じ（G20-0161）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q068",
+  "answer": "一致：「施工プロセスの変革」はBIM・T-Baseへの投資（設備投資の大半をBIM関連ソフト開発）と、「人的資本への投資」は賃金の引き上げ（平均給与の約1.55倍化）・人員の純増・人的投資210億円と、「累進配当」は配当性向40%前後の維持と一致する。ずれ：CO2削減の実績（2024年度KGI−16.8%に対し−15.8%）、M&Aの実行額（中計の3年で75億円）、中計の利益目標（2026年度経常利益200億円）の早期超過。",
+  "reasoning": "教材7.6（G20-0128、G20-0129）と6.3（G20-0068、G20-0069）による。",
+  "prerequisites": [
+   "教材7.6節の内容"
+  ],
+  "textbook_sections": [
+   "7.6",
+   "6.3"
+  ],
+  "original_location": "G20-0128（reports/general/20_TAKASAGO.md L251-251）；G20-0129（reports/general/20_TAKASAGO.md L252-252）；G20-0068（reports/general/20_TAKASAGO.md L139-141）；G20-0069（reports/general/20_TAKASAGO.md L142-144）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-024",
+   "C-TAKASAGO-G-050",
+   "C-TAKASAGO-GR-001",
+   "C-TAKASAGO-GR-003",
+   "C-TAKASAGO-G-043",
+   "C-TAKASAGO-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "利益目標の早期超過を「計画どおり」と読む（計画と実績の乖離である）。",
+  "conditions": "計画が保守的だったのか外部局面の変化によるのかは識別できない（G20-0069）。M&Aについて会社は「投資規律を重視し、継続検討」としている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q069",
+  "answer": "株価の長期上昇の大半はFY2021以降の利益率上昇と同時期にある、という時期の重なりまでを述べる。評価の上昇が会社固有の施策によるのか専門工事層の局面によるのかは識別できておらず、株価と利益の因果、および市場の期待成分は分離していない。",
+  "reasoning": "教材6.2（G20-0057、G20-0130）と7.6「外部からの評価」による。株主総利回りの値は5.5（G20-0054）。",
+  "prerequisites": [
+   "教材6.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "7.6"
+  ],
+  "original_location": "G20-0130（reports/general/20_TAKASAGO.md L253-253）；G20-0057（reports/general/20_TAKASAGO.md L117-117）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-032",
+   "C-TAKASAGO-G-034"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時期の一致を因果と読む。",
+  "conditions": "株価は二次データで配当込みではなく、公式値と照合していない（G20-0055、G20-0058）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q070",
+  "answer": "売上高423,923百万円、経常利益50,642百万円、純利益37,470百万円、ROE19.2%、自己資本比率55.0%。2023年策定時の2026年度目標（経常利益200億円）を大きく上回った。",
+  "reasoning": "教材5.3の表（G20-0026）と1.2・17.1の結論（G20-0187）による。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "1.2"
+  ],
+  "original_location": "G20-0026（reports/general/20_TAKASAGO.md L55-55）；G20-0187（reports/general/20_TAKASAGO.md L382-382）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-021",
+   "M-TAKASAGO-G-057",
+   "M-TAKASAGO-G-058",
+   "M-TAKASAGO-G-059",
+   "M-TAKASAGO-G-060",
+   "C-TAKASAGO-G-020",
+   "C-TAKASAGO-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "経常利益の単位（百万円）と目標の単位（億円）を取り違える。",
+  "conditions": "目標の早期超過が計画の保守性によるのか外部局面によるのかは識別できない（G20-0069）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q071",
+  "answer": "90,756÷423,923×100≒21.41%（原本の「約21.4%」）。2025年6月のTHS等の連結化により、海外売上の系列はFY2025の前後で比較可能性が限られる。",
+  "reasoning": "5.3の売上の構成（G20-0027）から計算する。2.3は連結人員・海外売上・販管費の系列がFY2025の前後で比較可能性が限られるとする（G20-0004）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "2.3"
+  ],
+  "original_location": "G20-0027（reports/general/20_TAKASAGO.md L56-58）；G20-0004（reports/general/20_TAKASAGO.md L9-9）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-013",
+   "C-TAKASAGO-G-016",
+   "C-TAKASAGO-G-017",
+   "C-TAKASAGO-G-015",
+   "C-TAKASAGO-G-055"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "受注高の海外74,166百万円と売上の海外90,756百万円を取り違える。",
+  "conditions": "G20-0027は証拠の強さが「弱（推論・推定）」。",
+  "check": {
+   "expr": "90756/423923*100",
+   "expected": "21.41",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q072",
+  "answer": "907÷(46,766＋907)×100≒1.90%（原本の「約1.9%」）。三機工業と同じ、工事事業が利益の大宗を占める二層構造である。",
+  "reasoning": "5.3（G20-0028）から計算し、4.3の「設備機器の利益寄与は約1.9%で、三機工業と同じ二層構造」（G20-0071）と照らす。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "4.3"
+  ],
+  "original_location": "G20-0028（reports/general/20_TAKASAGO.md L59-59）；G20-0071（reports/general/20_TAKASAGO.md L148-148）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-012",
+   "V-HVC-G-012",
+   "C-TAKASAGO-G-017",
+   "X-HVC-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に設備機器を含めずに割る。",
+  "conditions": "G20-0071は証拠の強さが「弱（推論・推定）」。原本の約1.9%の算出方法は教材に明記されていないため、ここでは2セグメントの合計を分母として確かめる。",
+  "check": {
+   "expr": "907/(46766+907)*100",
+   "expected": "1.90",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q073",
+  "answer": "一般設備の次期繰越は176,557→252,009百万円に増え、産業設備は132,116→104,802百万円に減った（受注は一般設備211,819、産業設備130,815百万円）。限界：産業設備・一般設備の定義と、顧客業種別の内訳は未確認である。",
+  "reasoning": "教材5.3の表（G20-0029）と4.3（G20-0072）による。有報は生成AIの普及やデータセンター・半導体の需要増を事業機会に挙げている（G20-0072）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "4.3"
+  ],
+  "original_location": "G20-0029（reports/general/20_TAKASAGO.md L60-62）；G20-0072（reports/general/20_TAKASAGO.md L149-149）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-014",
+   "M-TAKASAGO-G-113",
+   "M-TAKASAGO-G-108",
+   "M-TAKASAGO-G-118",
+   "C-TAKASAGO-G-045"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "データセンター需要を産業設備の増加と決めつける（実際の繰越は産業設備が減っており、区分の定義も未確認）。",
+  "conditions": "単体の区分であり、連結の受注高460,057百万円とは範囲が違う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q074",
+  "answer": "繰越高は411,677百万円（+24.8%、過去最高）。通期の受注予想は620,000百万円。「施工体制を勘案した受注活動」を明記した。",
+  "reasoning": "教材5.4（G20-0032、G20-0033）と6.1の「受注残の積み上がり」による。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "6.1"
+  ],
+  "original_location": "G20-0032（reports/general/20_TAKASAGO.md L67-67）；G20-0033（reports/general/20_TAKASAGO.md L68-68）",
+  "evidence_ids": [
+   "C-HVC-G-001",
+   "C-HVC-G-002",
+   "C-TAKASAGO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "繰越高と受注予想を取り違える。",
+  "conditions": "同中間期の単体粗利率は24.1%（前年同期25.9%）、単体完成工事高は−12.4%（G20-0032）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q075",
+  "answer": "単体従業員はFY2014の1,858名からFY2025の2,469名へ年1〜6%で増えた。平均年間給与は8,043千円から12,457千円へ（FY2024→FY2025は+10.3%）。FY2021〜FY2023に連結は412名減ったが、その間も単体は99名増えた。",
+  "reasoning": "教材4.5の表（G20-0077、G20-0079、G20-0080）による。",
+  "prerequisites": [
+   "教材4.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.5"
+  ],
+  "original_location": "G20-0077（reports/general/20_TAKASAGO.md L162-162）；G20-0079（reports/general/20_TAKASAGO.md L164-164）；G20-0080（reports/general/20_TAKASAGO.md L165-165）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-005",
+   "M-TAKASAGO-G-071",
+   "C-TAKASAGO-GR-001",
+   "M-TAKASAGO-G-077",
+   "M-TAKASAGO-G-082"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結の減少を本体の減少と読む。",
+  "conditions": "平均給与には賞与・基準外賃金が含まれ、構成変化（若年化）の影響を分離していない（G20-0092）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q076",
+  "answer": "12,457÷8,043≒1.55倍。「人的資本への投資」という公式発信と、平均給与の約1.55倍化および会社集計の人的投資210億円が一致する、と扱う。",
+  "reasoning": "4.5（G20-0080）から計算し、6.3「公式発信と行動の一致」（G20-0068）と照らす。",
+  "prerequisites": [
+   "教材4.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.5",
+   "6.3"
+  ],
+  "original_location": "G20-0080（reports/general/20_TAKASAGO.md L165-165）；G20-0068（reports/general/20_TAKASAGO.md L139-141）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-001",
+   "M-TAKASAGO-G-077",
+   "M-TAKASAGO-G-082",
+   "C-TAKASAGO-G-024",
+   "C-TAKASAGO-G-050"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加額（4,414千円）を倍率と混同する。",
+  "conditions": "平均給与は賞与等を含み構成変化を分離していない（G20-0092）。一致は考察である。",
+  "check": {
+   "expr": "12457/8043",
+   "expected": "1.55",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q077",
+  "answer": "中身：定年退職者の増加による国内従業員の減少と、若手・専門人材の採用難。対応策：定年延長・再雇用、IoT・デジタル化による省人化、インターンシップ、通年採用・リージョナル採用。",
+  "reasoning": "教材4.5（G20-0083）による。6.5ではベテラン層の在籍延長が容量を維持する手段の一つとされる。",
+  "prerequisites": [
+   "教材4.5節の内容"
+  ],
+  "textbook_sections": [
+   "4.5",
+   "6.5"
+  ],
+  "original_location": "G20-0083（reports/general/20_TAKASAGO.md L174-176）",
+  "evidence_ids": [
+   "C-TAKASAGO-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "リスクを賃金上昇の負担と答える。",
+  "conditions": "16.1シナリオ3（定年退職の増加と採用難が重なる場合）の条件と対応する（G20-0183）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q078",
+  "answer": "FY2023に114.1、FY2025（暫定）に122.1。資機材価格の高止まりと労務費の高騰が続く一方で、データセンター・半導体の需要増が見込まれる。",
+  "reasoning": "教材5.6「外部環境」（G20-0103、G20-0102）による。",
+  "prerequisites": [
+   "教材5.6節の内容"
+  ],
+  "textbook_sections": [
+   "5.6"
+  ],
+  "original_location": "G20-0103（reports/general/20_TAKASAGO.md L208-208）；G20-0102（reports/general/20_TAKASAGO.md L207-207）",
+  "evidence_ids": [
+   "C-XG-001",
+   "C-TAKASAGO-G-045"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025の値が確定値であると読む（暫定）。",
+  "conditions": "構造モデルでは外部局面ΔPの一部に当たる（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q079",
+  "answer": "誤り",
+  "reasoning": "教材4.2によると、これは議員の発言であり、同社の関与内容と法的結論は未確認で、原本は違法性を示す資料として扱ってはならないと明記している（G20-0014）。17.3にも同じ注意がある。国会会議録は発言の断片で、事件の詳細・法的結論は未確認である（G20-0195）。",
+  "prerequisites": [
+   "教材4.2節の内容"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "17.3"
+  ],
+  "original_location": "G20-0014（reports/general/20_TAKASAGO.md L27-30）；G20-0195（reports/general/20_TAKASAGO.md L410-416）",
+  "evidence_ids": [
+   "C-TAKASAGO-G-008",
+   "C-TAKASAGO-G-010",
+   "C-TAKASAGO-G-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "国会での言及を事実認定と取り違える。",
+  "conditions": "1982年の答弁では同社側は被害者の位置づけである（G20-0014）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q080",
+  "answer": "①外部局面と約2年の価格改定の遅れ（ΔPとτ1）。②繰越という時間的な緩衝（容量C）。③粘着的な本体人員と省力化技術（抵抗R）。④規則的な分配と費用性中心の成長投資（分配の項：配当≈0.4π＋余剰時の自己株式、成長投資）。",
+  "reasoning": "教材1.2・17.1の結論（G20-0191）と13.2の変数表（G20-0165）による。",
+  "prerequisites": [
+   "教材1.2節の内容"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "17.1",
+   "13.2"
+  ],
+  "original_location": "G20-0191（reports/general/20_TAKASAGO.md L386-390）；G20-0165（reports/general/20_TAKASAGO.md L316-329）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "人員を容量Cに対応させる（原本は抵抗Rに置き直した）。",
+  "conditions": "この記述は【考察】であり、熱回路の語彙は類推で保存則や線形性を仮定しない（G20-0164）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q081",
+  "answer": "ア W1、イ W2、ウ W4、エ W5、オ pass_with_minor",
+  "reasoning": "教材2.4の段階表（G20-0007）と14.4（G20-0001）による。",
+  "prerequisites": [
+   "教材2.4節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "14.4"
+  ],
+  "original_location": "G20-0007（reports/general/20_TAKASAGO.md L14-14）；G20-0001（reports/general/20_TAKASAGO.md L2-2）",
+  "evidence_ids": [
+   "V-TAKASAGO-GR-001",
+   "V-TAKASAGO-GR-002",
+   "V-TAKASAGO-GR-003",
+   "V-TAKASAGO-GR-004",
+   "V-TAKASAGO-GR-005",
+   "V-TAKASAGO-GR-006",
+   "V-TAKASAGO-GR-007",
+   "V-TAKASAGO-GR-008",
+   "V-TAKASAGO-GR-009",
+   "V-TAKASAGO-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "W3を同業クラスタ検証と答える（教材の段階表にW3は無い）。",
+  "conditions": "監査状態の表示は対象外の扱い（C）だが、層の最終独立監査の判定はneeds_fixで、本報告への指摘は無い（14.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G20-Q082",
+  "answer": "主に2010年度以降の法定開示に依存しており、それ以前の長い歴史には当てはめていない。同業比較は上場の大手に限られ、中小の下請層や非上場の同業の利益率は観測していない。",
+  "reasoning": "教材7.6末尾・13.5「適用範囲」・14.2（G20-0131、G20-0132）による。",
+  "prerequisites": [
+   "教材7.6節の内容"
+  ],
+  "textbook_sections": [
+   "7.6",
+   "13.5",
+   "14.2"
+  ],
+  "original_location": "G20-0131（reports/general/20_TAKASAGO.md L256-256）；G20-0132（reports/general/20_TAKASAGO.md L257-257）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "1923年以来の全期間に知見が当てはまると考える。",
+  "conditions": "自社開示への依存もあわせて読む（G20-0155）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

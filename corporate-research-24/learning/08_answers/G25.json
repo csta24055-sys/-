@@ -1,0 +1,3123 @@
+[
+ {
+  "id": "G25-Q001",
+  "answer": "(1) 業界内・業界間で共通する構造と固有の構造は何か、(2) 財務・人材・組織・事業はどう連関するか、(3) 歴史的全期間と最新年度で構造は同じか、(4) 共通モデルはどこまで適用でき、どこで反例が出るか。",
+  "reasoning": "教材1.1が原本の4つの問いを番号付きで示している（G25-0011〜G25-0015）。",
+  "prerequisites": [
+   "教材1.1節の内容"
+  ],
+  "textbook_sections": [
+   "1.1"
+  ],
+  "original_location": "G25-0011（reports/general/25_ALL.md L18-18）；G25-0012（reports/general/25_ALL.md L19-19）；G25-0013（reports/general/25_ALL.md L20-20）；G25-0014（reports/general/25_ALL.md L21-21）；G25-0015（reports/general/25_ALL.md L22-22）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「どの企業が優れているか」を問いに含めてしまう。原本は順位付けをしないと定めている（G25-0031）。",
+  "conditions": "問いは比較の枠組みであり、答え（結論）は1.2・17.1で別に示される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q002",
+  "answer": "誤り。G25は正本台帳を直接再分析し、個別報告は索引としてだけ使った。食い違う箇所は台帳に従い注記した。",
+  "reasoning": "教材1.1・2.2：原本は24社の個別報告を「索引」としてだけ使い、正本台帳（資料・主張・指標・仮説・検証・反例）を直接に再分析した。報告と台帳が食い違う箇所は台帳に従った（G25-0016）。",
+  "prerequisites": [
+   "教材1.1節の内容"
+  ],
+  "textbook_sections": [
+   "1.1",
+   "2.2"
+  ],
+  "original_location": "G25-0016（reports/general/25_ALL.md L25-25）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "統合報告書という名前から、個別報告の要約だと思い込みやすい。",
+  "conditions": "同じ方針は14.4・15.7でも繰り返される（G25-0389）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q003",
+  "answer": "PWR（電力）4社、TRG（総合商社）5社、TRS（専門商社）2社、RED（不動産）3社、GCN（総合建設）5社、HVC（空調設備工事）3社、EIC（電気・通信工事）2社で計24社。非上場は5社（伊藤忠丸紅鉄鋼、三菱地所設計、東武不動産、竹中工務店、新菱冷熱工業）。",
+  "reasoning": "教材2.1の表（G25-0002〜G25-0009）と非上場5社の記述（G25-0010）による。",
+  "prerequisites": [
+   "教材2.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.1"
+  ],
+  "original_location": "G25-0002（reports/general/25_ALL.md L7-7）；G25-0003（reports/general/25_ALL.md L8-8）；G25-0004（reports/general/25_ALL.md L9-9）；G25-0005（reports/general/25_ALL.md L10-10）；G25-0006（reports/general/25_ALL.md L11-11）；G25-0007（reports/general/25_ALL.md L12-12）；G25-0008（reports/general/25_ALL.md L13-13）；G25-0009（reports/general/25_ALL.md L14-14）；G25-0010（reports/general/25_ALL.md L16-16）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "専門商社と総合商社、空調と電気・通信工事の社数を取り違えやすい。",
+  "conditions": "非上場5社は開示範囲が異なり、表の欠測や固定モデルの扱いに直結する（G25-0332, G25-0402）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q004",
+  "answer": "ウ",
+  "reasoning": "教材2.1：非上場5社は伊藤忠丸紅鉄鋼、三菱地所設計、東武不動産、竹中工務店、新菱冷熱工業である（G25-0010）。三機工業は空調のうち上場の企業で、表1でも自己資本比率などの値を持つ（G25-0096）。",
+  "prerequisites": [
+   "教材2.1節の内容"
+  ],
+  "textbook_sections": [
+   "2.1"
+  ],
+  "original_location": "G25-0010（reports/general/25_ALL.md L16-16）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "同じ空調の新菱（非上場）と三機（上場）を混同しやすい。",
+  "conditions": "非上場かどうかは表1の欠測の多さと対応する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q005",
+  "answer": "①企業×指標のマトリクス（最新年度と歴史を分けクラスタ中央値を出す）、②財務×人材×組織の順位相関（クラスタ内残差と経営者出自の層別置換検定を含む）、③検証判定の証拠の到達性・独立性・重みに対する感度、④還元反例の数値の再検定。",
+  "reasoning": "教材2.2のモデルランの表による（G25-0018）。",
+  "prerequisites": [
+   "教材2.2節の内容"
+  ],
+  "textbook_sections": [
+   "2.2"
+  ],
+  "original_location": "G25-0018（reports/general/25_ALL.md L27-31）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "③と④を入れ替えやすい。還元反例の再検定が④である。",
+  "conditions": "その後の修正版で訂正版ラン（RUN-ALL-GF-…、GF2-…、GF3-…）が作られた（2.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q006",
+  "answer": "住友商事FY2005・FY2006の総資産を入力に加えた（RUN-ALL-GF3-01）。C-ALL-GF3-001で分母膨張の件数を訂正した。出力の差は、住友商事FY2005→FY2006局面の分母膨張の有無だけである。",
+  "reasoning": "教材2.3の表と箇条、10.1（G25-0023）。方法は変えずに抽出の同義語と入力を補った。",
+  "prerequisites": [
+   "教材2.3節の内容"
+  ],
+  "textbook_sections": [
+   "2.3",
+   "10.1"
+  ],
+  "original_location": "G25-0021（reports/general/25_ALL.md L34-40）；G25-0023（reports/general/25_ALL.md L46-48）",
+  "evidence_ids": [
+   "S-KAJIMA-G-001",
+   "S-TAISEI-G-001",
+   "S-KEPCO-G-001",
+   "M-ALL-GF-001",
+   "C-ALL-GF-001",
+   "C-ALL-GF-010",
+   "V-ALL-GF-001",
+   "V-ALL-GF-009",
+   "M-SUMITOMO_CORP-GR-035",
+   "C-SUMITOMO_CORP-GR-003",
+   "C-ALL-GF3-001",
+   "C-ALL-GF2-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "方法そのものを変えた改訂だと誤解しやすい。",
+  "conditions": "分母膨張の局面の件数は6件→7件、回復は2件→3件になった（12.7、G25-0283）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q007",
+  "answer": "誤り。形成に使ったデータでの整合確認は「標本内」と明記し、検証の件数に数えない。",
+  "reasoning": "教材2.4・10.5（G25-0032）。旧版がsupportsとしたV-ALL-G-014・V-ALL-G-015は、この規則でinconclusiveに訂正された（G25-0272, G25-0273）。",
+  "prerequisites": [
+   "教材2.4節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "10.5"
+  ],
+  "original_location": "G25-0032（reports/general/25_ALL.md L61-61）；G25-0272（reports/general/25_ALL.md L427-427）；G25-0273（reports/general/25_ALL.md L428-428）",
+  "evidence_ids": [
+   "V-ALL-G-014",
+   "V-ALL-GF-007",
+   "V-ALL-G-015",
+   "V-ALL-GF-008"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-G-01",
+   "H-VAL-G-03"
+  ],
+  "common_errors": "整合したのだから支持だと考えやすい。形成に使ったデータでは整合するのが当然で、検証にならない。",
+  "conditions": "標本内の確認を記録すること自体は禁止されていない。件数に数えないことが要点である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q008",
+  "answer": "低下局面：前年比−1pt以上を含む自己資本比率の低下局面。予測年数：低下幅÷底から3年の平均上昇速度。比：実回復年数÷予測年数（H-KEPCO-GR-02の予測1の定義）。分母の膨張：局面内に総資産が前年比+10%以上の年があること。",
+  "reasoning": "教材3.1・10.2の定義（G25-0121）。",
+  "prerequisites": [
+   "教材3.1節の内容"
+  ],
+  "textbook_sections": [
+   "3.1",
+   "10.2"
+  ],
+  "original_location": "G25-0121（reports/general/25_ALL.md L186-186）",
+  "evidence_ids": [
+   "M-KEPCO-GF-001",
+   "M-KEPCO-GF-002",
+   "M-KEPCO-GF-003",
+   "C-ALL-GF-002",
+   "C-ALL-GF-003"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "予測年数の分母を「低下前の上昇速度」と取り違えやすい。原本は底から3年（回復期）の平均上昇速度を使う。",
+  "conditions": "この定義では回復期の実績速度で割るため、比は1に近づきやすい（7.3、G25-0140）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q009",
+  "answer": "本体人員シェアは提出会社人員÷連結人員（同じ年度の指標から計算）。長期弾性は本体人員の連結人員に対する長期の弾性で、連結が1%増えたとき本体が何%増えるかの目安。両者は同じ「労働の所在」を、断面（シェア）と時間（弾性）の両面から見たものである。",
+  "reasoning": "教材3.2（G25-0073, G25-0149）と6.4（G25-0072, G25-0149）。",
+  "prerequisites": [
+   "教材3.2節の内容"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "6.4"
+  ],
+  "original_location": "G25-0073（reports/general/25_ALL.md L125-125）；G25-0149（reports/general/25_ALL.md L225-225）；G25-0072（reports/general/25_ALL.md L120-120）",
+  "evidence_ids": [
+   "C-XG-004",
+   "C-XG-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "シェアと弾性を別々の現象と考えやすい。",
+  "conditions": "電力・三菱地所・エクシオのように境界変更を含む企業は、長期弾性の対象外である（14.1、G25-0331）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q010",
+  "answer": "①コスト・燃料・市況・需要の外乱、②価格改定・期ずれ・処分までの時間、③価値連鎖上の層と契約単位の固定価格の比率、④人員・資本、⑤制度・契約条項・係争、⑥連結の範囲・分社・M&A。",
+  "reasoning": "教材3.4・13.2の表（G25-0317〜G25-0323）。",
+  "prerequisites": [
+   "教材3.4節の内容"
+  ],
+  "textbook_sections": [
+   "3.4",
+   "13.2"
+  ],
+  "original_location": "G25-0317（reports/general/25_ALL.md L483-483）；G25-0318（reports/general/25_ALL.md L484-484）；G25-0319（reports/general/25_ALL.md L485-485）；G25-0320（reports/general/25_ALL.md L486-486）；G25-0321（reports/general/25_ALL.md L487-487）；G25-0322（reports/general/25_ALL.md L488-488）；G25-0323（reports/general/25_ALL.md L489-489）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "容量Cを「資本だけ」、境界Bを「業界の境界」と読みやすい。Cは人員と資本、Bは連結範囲・分社・M&Aである。",
+  "conditions": "回路の語彙を借りた整理で、回路の方程式を企業に当てはめてはいない（13.7）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q011",
+  "answer": "(1) 関電工61.4%。(2) 東京電力21.8%。(3) 持株会社の人員による（電力の本体人員シェアは2020年の送配電の法的分離による境界変更を含む）。",
+  "reasoning": "教材4.2の表1：KANDENKO 61.4（FY2025）が最大（G25-0100）。TEPCO 21.8（G25-0080）。4.1・4.3：東電の0.19は持株会社の人員による（G25-0103）。",
+  "prerequisites": [
+   "教材4.2節の内容"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "4.1"
+  ],
+  "original_location": "G25-0100（reports/general/25_ALL.md L155-155）；G25-0080（reports/general/25_ALL.md L135-135）；G25-0103（reports/general/25_ALL.md L159-159）",
+  "evidence_ids": [
+   "M-KANDENKO-G-029",
+   "M-KANDENKO-G-027",
+   "M-KANDENKO-G-067",
+   "M-KANDENKO-G-074",
+   "M-PWR-G-038",
+   "M-TEPCO-G-065",
+   "M-TEPCO-G-078",
+   "C-XG-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "旧年度値のエクシオ58.1（FY2020）や竹中56.4と比べて取り違えやすい。エクシオは旧年度で比較から除かれる。",
+  "conditions": "表の値は企業の優劣ではなく構造の違いを見る材料である（1.1、G25-0031）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q012",
+  "answer": "最新年度の下限をFY2023としたため。台帳の最新値がFY2022以前のもの（兼松FY2014、エクシオFY2020）は旧年度とし、比較から除いた。",
+  "reasoning": "教材4.3：最新年度の下限はFY2023で、それ以前の値は旧年度として除外した（G25-0074）。兼松・エクシオは台帳にFY2023以降の自己資本比率がない（G25-0102、14.3のG25-0407）。",
+  "prerequisites": [
+   "教材4.3節の内容"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "14.3"
+  ],
+  "original_location": "G25-0074（reports/general/25_ALL.md L126-126）；G25-0075（reports/general/25_ALL.md L127-127）；G25-0102（reports/general/25_ALL.md L158-158）；G25-0407（reports/general/25_ALL.md L641-641）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "古い値でも「最新の観測」なら比較に使ってよいと考えやすい。旧版はまさにFY2005〜FY2022の値を「最新」に混ぜる誤りをした（G25-0076）。",
+  "conditions": "旧年度の値は欠測（ゼロ）とも扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q013",
+  "answer": "同義語の取りこぼしでROE・給与・女性管理職比率の現行値を落とし、FY2005〜FY2022の値を「最新」に混ぜていた（AUD-ALL-GEN-02）。表1は同義語を補い、下限FY2023を設けてこれを訂正した。",
+  "reasoning": "教材4.3の「旧版の誤り」（G25-0076）と10.1（RUN-ALL-GF-01の同義語の補完・下限FY2023）。",
+  "prerequisites": [
+   "教材4.3節の内容"
+  ],
+  "textbook_sections": [
+   "4.3"
+  ],
+  "original_location": "G25-0076（reports/general/25_ALL.md L128-128）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "旧版の誤りを数値の計算ミスと考えやすい。原因は抽出の同義語と年度の扱いである。",
+  "conditions": "表2の旧版との差（総合商社のROEなど）もこの訂正による（4.4、G25-0115）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q014",
+  "answer": "誤り。55.3は三機1社の値で、中央値と呼べる被覆がない。",
+  "reasoning": "教材4.4：表2の括弧内は社数で、3社未満の群は中央値と呼べる被覆がない（G25-0107）。HVCの自己資本比率は（1）社（G25-0113）。TRS・RED・HVC・EICは1〜2社の値である（G25-0120）。",
+  "prerequisites": [
+   "教材4.4節の内容"
+  ],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "G25-0107（reports/general/25_ALL.md L165-165）；G25-0113（reports/general/25_ALL.md L174-174）；G25-0120（reports/general/25_ALL.md L183-183）；G25-0110（reports/general/25_ALL.md L171-171）；G25-0111（reports/general/25_ALL.md L172-172）；G25-0119（reports/general/25_ALL.md L182-182）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「中央値」という見出しだけを見て業界代表値として読みやすい。",
+  "conditions": "被覆の確認は比較の作法の一つ（15.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q015",
+  "answer": "約2.97倍（160.2÷54.0）。EICは2社の値で中央値と呼べる被覆がない。",
+  "reasoning": "教材4.4の表2：PWR 160.2（4社）、EIC 54.0（2社）百万円（G25-0108, G25-0114）。6.3：1人当たり売上は労働集約の工事会社ほど低い（G25-0118）。",
+  "prerequisites": [
+   "教材4.4節の内容"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "6.3"
+  ],
+  "original_location": "G25-0108（reports/general/25_ALL.md L169-169）；G25-0114（reports/general/25_ALL.md L175-175）；G25-0118（reports/general/25_ALL.md L181-181）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "社数（括弧内）を見落とし、2社の値を業界代表値とみなしやすい。",
+  "conditions": "1人当たり売上の差は労働集約の違いの表れとして読むもので、効率の優劣ではない。",
+  "check": {
+   "expr": "160.2/54.0",
+   "expected": "2.97",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q016",
+  "answer": "自己資本比率12社、売上21社、平均給与4社、女性管理職比率0社。歴史の比較は財務に偏り、人材変数はほぼ最新年度の断面しかないため、人材の記述は歴史的な因果ではなく断面の比較である。",
+  "reasoning": "教材5.1の表（G25-0038〜G25-0041）と本文（G25-0042, G25-0371）。14.2でも人材変数は単年度の断面で因果を識別できないとされる。",
+  "prerequisites": [
+   "教材5.1節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "14.2"
+  ],
+  "original_location": "G25-0037（reports/general/25_ALL.md L71-71）；G25-0038（reports/general/25_ALL.md L72-72）；G25-0039（reports/general/25_ALL.md L73-73）；G25-0040（reports/general/25_ALL.md L74-74）；G25-0041（reports/general/25_ALL.md L75-75）；G25-0042（reports/general/25_ALL.md L77-77）；G25-0371（reports/general/25_ALL.md L568-568）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "相関（5.10）の人材変数の結果を、歴史的な因果関係として読みやすい。",
+  "conditions": "人材の歴史系列がないことは統合全体の限界の第一に挙げられる（14.3、G25-0401）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q017",
+  "answer": "イ",
+  "reasoning": "教材5.2：住友商事FY2006→FY2007の比率回復の約91%は総資産の縮小による（G25-0047）。丸紅FY2016の持分増加の66.4%は永久劣後ローンの資本計上（G25-0048）、豊田通商の持分変動は主にOCI（G25-0049）、双日は優先株の割当と総資産の圧縮（G25-0046）である。ア・ウ・エはそれぞれ経路を取り違えている。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "7.3"
+  ],
+  "original_location": "G25-0046（reports/general/25_ALL.md L83-83）；G25-0047（reports/general/25_ALL.md L84-84）；G25-0048（reports/general/25_ALL.md L85-85）；G25-0049（reports/general/25_ALL.md L86-86）",
+  "evidence_ids": [
+   "C-SOJITZ-GR-001",
+   "C-SOJITZ-GR-002",
+   "C-SOJITZ-GR-003",
+   "C-SUMITOMO_CORP-GR-003",
+   "C-MARUBENI-GR-005",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-ALL-G-003",
+   "V-ALL-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "丸紅と双日（どちらも資本性調達を含む）を取り違えやすい。",
+  "conditions": "経路の分解には算出と解釈が含まれ、豊田通商・丸紅の項は証拠が「弱」である（5.2の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q018",
+  "answer": "約73.1%（2,672÷3,653×100）。約3,343億円は少数株主分を含む包括利益から求めた値で、親会社帰属の自己資本の増加と範囲が一致しないため（V-ALL-GF-001で訂正）。",
+  "reasoning": "教材5.2（G25-0049）と12.7の表（G25-0266）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "12.7"
+  ],
+  "original_location": "G25-0049（reports/general/25_ALL.md L86-86）；G25-0266（reports/general/25_ALL.md L421-421）；G25-0230（reports/general/25_ALL.md L361-361）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-ALL-G-003",
+   "V-ALL-GF-001",
+   "K-TOYOTA_TSUSHO-GR-01"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "3,343÷3,653（約91.5%）と計算してしまう。範囲（OCIの帰属）を揃える必要がある。",
+  "conditions": "訂正前の記録は訂正記録と併せてのみ引用する（2.4、14.4）。",
+  "check": {
+   "expr": "2672/3653*100",
+   "expected": "73.1",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q019",
+  "answer": "東電−0.60、関電−0.65、中部−0.56、電源開発+0.19。電源開発だけ符号が逆で、卸・海外炭の事業構成による。",
+  "reasoning": "教材5.3（G25-0054）、5.13・15.2（G25-0169, G25-0176）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "15.2"
+  ],
+  "original_location": "G25-0054（reports/general/25_ALL.md L92-92）；G25-0169（reports/general/25_ALL.md L259-261）；G25-0176（reports/general/25_ALL.md L279-279）",
+  "evidence_ids": [
+   "C-PWR-G-027",
+   "C-XG-015",
+   "C-TEPCO-G-017",
+   "C-ALL-GF-006",
+   "C-XG-008",
+   "C-KEPCO-GF-001",
+   "M-TEPCO-G-028",
+   "M-TEPCO-G-042"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "電源開発の値も負だと思い込みやすい。",
+  "conditions": "業界内のばらつきの例として、業界平均と企業の位置を分ける必要の根拠になる（7.5、G25-0179）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q020",
+  "answer": "災害特別損失9,138億円と原子力損害賠償費827億円の計上で、親会社株主に帰属する当期純損失△454,263百万円となったため。比率は25.1%から21.8%へ下がった（−3.3pt）。",
+  "reasoning": "教材5.4（G25-0065）。経常段階は黒字でも、特別損失で当期純損益が赤字になり、持分が減った。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "15.2"
+  ],
+  "original_location": "G25-0065（reports/general/25_ALL.md L106-106）",
+  "evidence_ids": [
+   "M-TEPCO-G-028",
+   "M-TEPCO-G-042",
+   "M-PWR-G-037",
+   "M-PWR-G-038",
+   "C-TEPCO-G-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "経常利益が黒字なら資本は減らないと考えやすい。",
+  "conditions": "この事例は「電力は一過性主導ではない」が経常段階に限られることを示す（12.6、14.1）。",
+  "check": {
+   "expr": "21.8-25.1",
+   "expected": "-3.3",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q021",
+  "answer": "逆の符号。中部はミライズ（小売）△103,839百万円に対しJERA 134,809百万円、東電はエナジーパートナー△708億円に対しフュエル&パワー1,328億円。",
+  "reasoning": "教材5.4の表（G25-0056, G25-0057）。6.1では卸市場価格の高騰でJERAと小売の符号が逆になる局面にあると考察される（G25-0069）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "6.1",
+   "15.2"
+  ],
+  "original_location": "G25-0056（reports/general/25_ALL.md L96-96）；G25-0057（reports/general/25_ALL.md L97-97）；G25-0069（reports/general/25_ALL.md L112-112）",
+  "evidence_ids": [
+   "C-TEPCO-GR-001",
+   "C-CHUBU-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-G-06"
+  ],
+  "common_errors": "符号の逆転を「法則」として読む誤り。説明する仮説H-VAL-G-06は登録のみで検証記録がない。",
+  "conditions": "H-VAL-G-06の判定は2027-05である（9.4、16.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q022",
+  "answer": "(1) 0.55〜1.95（すべて0.5〜2倍の範囲）。(2) 6件。旧版が載せていなかったのは東電の2局面とエクシオ。",
+  "reasoning": "教材5.5の考察（G25-0139, G25-0143）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G25-0139（reports/general/25_ALL.md L208-208）；G25-0143（reports/general/25_ALL.md L212-212）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "比の範囲を規則の証拠と読む誤り（7.3で判別力が低いとされる）。",
+  "conditions": "比の範囲は記述統計であり、回復の規則を示さない（G25-0140）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q023",
+  "answer": "(1) 伊藤忠 1÷1.38＝0.72、関電 9÷4.62＝1.95。(2) 11.4÷4.62≒2.47 pt/年。",
+  "reasoning": "教材3.1・5.5：比＝実回復年数÷予測年数、予測年数＝低下幅÷底から3年の平均上昇速度（G25-0121）。表3の値（G25-0122, G25-0125）。速度＝低下幅÷予測年数。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "3.1"
+  ],
+  "original_location": "G25-0121（reports/general/25_ALL.md L186-186）；G25-0122（reports/general/25_ALL.md L190-190）；G25-0125（reports/general/25_ALL.md L193-193）",
+  "evidence_ids": [
+   "M-KEPCO-GF-001",
+   "M-KEPCO-GF-002",
+   "M-KEPCO-GF-003",
+   "C-ALL-GF-002",
+   "C-ALL-GF-003",
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "比を予測年数÷実回復年数と逆にしやすい。",
+  "conditions": "関電の9年は低下幅の大きさと整合するが、電力に固有の時定数との区別はできない（7.3、G25-0159）。",
+  "check": {
+   "expr": "11.4/4.62",
+   "expected": "2.47",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q024",
+  "answer": "20.8%（約2割）。残差には測定誤差・案件構成・会計上の見積りが含まれ、経営判断だけを表すものではないため。また分解はn=75の記述統計で因果を示さない。",
+  "reasoning": "教材5.6（G25-0145）と7.1の限定（G25-0147）。",
+  "prerequisites": [
+   "教材5.6節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "7.1"
+  ],
+  "original_location": "G25-0145（reports/general/25_ALL.md L218-218）；G25-0147（reports/general/25_ALL.md L221-221）",
+  "evidence_ids": [
+   "C-GCN-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「企業固有＝経営の差」と短絡しやすい。",
+  "conditions": "異業種9社では全社共通の年次成分53.5%、クラスタ×年17.6%、企業残差28.9%である（G25-0146）。",
+  "check": {
+   "expr": "7.9+12.9",
+   "expected": "20.8",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q025",
+  "answer": "約0.033倍（0.015÷0.457）。人員の式 ΔlnP_本体 ≈ ε·ΔlnC_内部成長 + 0·ΔlnC_M&A の、M&Aの項の係数が0であることに対応する。",
+  "reasoning": "教材5.7：M&A年には業種を問わず本体人員がほぼ動かない（G25-0150）。13.5：M&Aの項の係数0はこの観測に対応する（G25-0327）。",
+  "prerequisites": [
+   "教材5.7節の内容"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "13.5"
+  ],
+  "original_location": "G25-0150（reports/general/25_ALL.md L226-226）；G25-0327（reports/general/25_ALL.md L494-494）",
+  "evidence_ids": [
+   "C-XG-004",
+   "C-XG-005",
+   "C-XG-013",
+   "C-ALL-GF2-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "この比を「長期弾性」と同一視しやすい。長期弾性（エクシオ0.07）は長期の推定で、M&A年1年の比とは別である。",
+  "conditions": "高砂FY2025（連結+0.218、本体+0.043）も同じ型の例である。",
+  "check": {
+   "expr": "0.015/0.457",
+   "expected": "0.033",
+   "tolerance": 0.0005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q026",
+  "answer": "総合商社 中央値0.16、エクシオ0.07、総合建設0.43〜0.74、空調0.56・0.58、関電工1.03、三菱地所1.16。分社では連結はほぼ変わらず本体が段差で減る（三菱地所FY2001は連結−0.5%、本体−33%）。",
+  "reasoning": "教材5.7（G25-0149, G25-0151）。",
+  "prerequisites": [
+   "教材5.7節の内容"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "7.2"
+  ],
+  "original_location": "G25-0149（reports/general/25_ALL.md L225-225）；G25-0151（reports/general/25_ALL.md L227-227）",
+  "evidence_ids": [
+   "C-XG-004",
+   "C-XG-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "三菱地所の1.16と分社の段差を同じ扱いにしやすい。分社を含む三菱地所は長期弾性の対象外とされる（14.1、G25-0331）。",
+  "conditions": "電力・三菱地所・エクシオは境界変更を含み、長期弾性の対象外（G25-0331）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q027",
+  "answer": "約−8.2%（(3,851−4,194)÷4,194×100）。売上減少年11件で本体人員を3%超削減した年はないという観測に対する例外で、両年度の書類に理由の記載はない。",
+  "reasoning": "教材5.8：売上減少年11件のうち本体人員を3%超削減した年はない（G25-0164）。例外はエクシオFY2022で理由の記載なし（G25-0165）。",
+  "prerequisites": [
+   "教材5.8節の内容"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "7.4"
+  ],
+  "original_location": "G25-0164（reports/general/25_ALL.md L251-251）；G25-0165（reports/general/25_ALL.md L252-252）",
+  "evidence_ids": [
+   "C-XG-013",
+   "C-EXEO-GR-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "例外の原因を推測で書きやすい。原本は理由が書類にないとしている。",
+  "conditions": "粘着性の観測は関電工・大成・エクシオ・空調2社のデータに基づく。",
+  "check": {
+   "expr": "(3851-4194)/4194*100",
+   "expected": "-8.2",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q028",
+  "answer": "約4.09倍（2.66÷0.65）。元請や施主と直接、固定価格で結ぶ契約が単体に集まっているとみられる、と考察する。台帳に契約形態の比率がないため、この説明は推論にとどまる。",
+  "reasoning": "教材5.9の表（G25-0185）と7.6（G25-0191）。",
+  "prerequisites": [
+   "教材5.9節の内容"
+  ],
+  "textbook_sections": [
+   "5.9",
+   "7.6"
+  ],
+  "original_location": "G25-0185（reports/general/25_ALL.md L294-294）；G25-0191（reports/general/25_ALL.md L301-301）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「単体に直接契約が集まる」を観測事実として書きやすい。",
+  "conditions": "この差は「専門工事は−1pt以内」という境界が範囲で崩れる例である（7.6、G25-0190）。",
+  "check": {
+   "expr": "2.66/0.65",
+   "expected": "4.09",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q029",
+  "answer": "元請の総合建設：−0.1〜−8.2pt。空調：三機+0.5pt、高砂（単体の粗利率）+4.1pt。電気通信工事：関電工+1.4pt、エクシオ−0.8pt。",
+  "reasoning": "教材5.9の表（G25-0180〜G25-0183）。",
+  "prerequisites": [
+   "教材5.9節の内容"
+  ],
+  "textbook_sections": [
+   "5.9",
+   "15.4"
+  ],
+  "original_location": "G25-0180（reports/general/25_ALL.md L288-288）；G25-0181（reports/general/25_ALL.md L289-289）；G25-0182（reports/general/25_ALL.md L290-290）；G25-0183（reports/general/25_ALL.md L291-291）；G25-0184（reports/general/25_ALL.md L293-293）",
+  "evidence_ids": [
+   "C-XG-002",
+   "C-ALL-G-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "高砂の+4.1ptが連結の経常利益率だと誤読しやすい（単体の粗利率）。",
+  "conditions": "指標と範囲が層ごとに揃っていない点に注意（7.6、15.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q030",
+  "answer": "(1) 全体−0.71（n=20、p=0.001、q=0.044）、クラスタ内−0.19（p=0.42）。(2) クラスタ内(a)の平均給与×最大下落率（+0.74、p=0.0005）。(3) 住友商事FY2015の給与などの旧年度値に依存しており、現行値では再現しない（クラスタ内(a)+0.20、p=0.39）。",
+  "reasoning": "教材5.10の表と箇条（G25-0196, G25-0198, G25-0200）。",
+  "prerequisites": [
+   "教材5.10節の内容"
+  ],
+  "textbook_sections": [
+   "5.10"
+  ],
+  "original_location": "G25-0195（reports/general/25_ALL.md L308-308）；G25-0196（reports/general/25_ALL.md L309-309）；G25-0198（reports/general/25_ALL.md L311-311）；G25-0199（reports/general/25_ALL.md L312-312）；G25-0200（reports/general/25_ALL.md L313-313）",
+  "evidence_ids": [
+   "M-CORE-004",
+   "M-SANKI-G-077",
+   "C-ALL-GF2-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FDR q<0.10の対とBonferroniを通る対を混同しやすい。",
+  "conditions": "n=12〜21、66対の探索で因果は示さない（7.7、G25-0205）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q031",
+  "answer": "クラスタ中央値を引いた残差では−0.19（p=0.42）に弱まるから。商社は本体人員シェアが小さく（0.06）女性管理職比率が高い（10.1）、総合建設は本体人員シェア0.51で女性管理職比率5.7と、業界の並び方そのものが全体の相関を作っている。",
+  "reasoning": "教材6.5・7.7（G25-0196, G25-0109, G25-0112, G25-0202）。",
+  "prerequisites": [
+   "教材6.5節の内容"
+  ],
+  "textbook_sections": [
+   "6.5",
+   "7.7"
+  ],
+  "original_location": "G25-0196（reports/general/25_ALL.md L309-309）；G25-0109（reports/general/25_ALL.md L170-170）；G25-0112（reports/general/25_ALL.md L173-173）；G25-0202（reports/general/25_ALL.md L316-316）；G25-0205（reports/general/25_ALL.md L319-319）",
+  "evidence_ids": [
+   "M-SANKI-G-077",
+   "C-ALL-GF2-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "業界内でも本体人員シェアが小さい企業ほど女性管理職比率が高いと読みやすい。",
+  "conditions": "人材変数は単年度の断面で、因果は識別できない（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q032",
+  "answer": "3社：豊田通商（会長はトヨタ自動車出身）、関電工（会長は東電出身）、エクシオ（社長はNTTグループ出身、FY2020時点の役員一覧）。旧版は7社としていた。",
+  "reasoning": "教材5.11（G25-0217）。旧版の東電・伊藤忠丸紅鉄鋼・三菱地所設計・東武不動産の4社は根拠が台帳にない。",
+  "prerequisites": [
+   "教材5.11節の内容"
+  ],
+  "textbook_sections": [
+   "5.11",
+   "17.3"
+  ],
+  "original_location": "G25-0217（reports/general/25_ALL.md L336-336）",
+  "evidence_ids": [
+   "C-ALL-GF-010",
+   "C-TOYOTA_TSUSHO-G-026",
+   "C-EXEO-G2-017",
+   "C-TEPCO-G-033",
+   "C-MISI-GR-008",
+   "C-RED-G-017",
+   "C-EIC-G-009",
+   "C-EIC-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "東電の会長（三菱ケミカルHD元社長）を親会社・取引先出身に数えやすい。",
+  "conditions": "関電工では会長がFY2004〜FY2025の各期とも東電出身で、社長は2012年以降に社内昇進者へ替わった。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q033",
+  "answer": "19社（事業部門の内部昇進11、横断部門6、外部・親会社2）。基準を社長に統一したため、旧版で会長CEOの経歴によりL1とした伊藤忠は未確認に移し、伊藤忠丸紅鉄鋼は現社長の経歴が未確認のため外した。",
+  "reasoning": "教材5.11（G25-0206）。",
+  "prerequisites": [
+   "教材5.11節の内容"
+  ],
+  "textbook_sections": [
+   "5.11"
+  ],
+  "original_location": "G25-0206（reports/general/25_ALL.md L322-322）",
+  "evidence_ids": [
+   "C-ITOCHU-G2-024",
+   "C-MISI-GR-008",
+   "C-SUMITOMO_CORP-G-027",
+   "C-TAKENAKA-G-008",
+   "C-SANKI-G-034",
+   "C-EXEO-G2-017",
+   "C-KANDENKO-G-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "会長の経歴で符号化してよいと考えやすい。",
+  "conditions": "符号化は統合タスクの判断で、第三者による再符号化はしていない（14.3、G25-0405）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q034",
+  "answer": "(1) 建設は回復局面の上端にある（FY2023→FY2025に9社すべてで利益率が上昇）。(2) 電力は卸市場価格の高騰でJERAと小売の符号が逆になる局面にある。(3) 資本では、自己資本比率を動かす事象が性格の違うまま並んでいる（東電の一過性の特別損失、関電の黒字年の外部資本、大成の資本政策と分母の膨張、鹿島・住友商事の分母の膨張）。",
+  "reasoning": "教材6.1（G25-0067〜G25-0070）と5.3（G25-0053）。",
+  "prerequisites": [
+   "教材6.1節の内容"
+  ],
+  "textbook_sections": [
+   "6.1"
+  ],
+  "original_location": "G25-0067（reports/general/25_ALL.md L110-110）；G25-0068（reports/general/25_ALL.md L111-111）；G25-0069（reports/general/25_ALL.md L112-112）；G25-0070（reports/general/25_ALL.md L113-116）；G25-0071（reports/general/25_ALL.md L118-118）",
+  "evidence_ids": [
+   "C-ALL-GF-006",
+   "C-KEPCO-GF-001",
+   "C-TAISEI-G-054",
+   "C-ALL-GF-003",
+   "C-ALL-G-002",
+   "C-ALL-GF-002",
+   "C-SUMITOMO_CORP-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-G-06"
+  ],
+  "common_errors": "電力の符号の逆転を検証済みの事実と書きやすい。H-VAL-G-06は登録のみである。",
+  "conditions": "ここから、歴史の回復局面の比を最新年度の回復予測の規則に使えないとされる（G25-0071）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q035",
+  "answer": "9.5ptのうち5.1ptは、ROEが4.6%で総資産が28.1%増えたFY2023に起きており、分母の膨張（非自発的とされる経路）による。自己株式取得で純資産が減ったのはFY2022とFY2024である。資本政策と分母の膨張が混在しており、時期が合わないため「自発的な低下」と割り切れない。",
+  "reasoning": "教材6.1（G25-0070）と12.6（G25-0263）。",
+  "prerequisites": [
+   "教材6.1節の内容"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "12.6"
+  ],
+  "original_location": "G25-0070（reports/general/25_ALL.md L113-116）；G25-0263（reports/general/25_ALL.md L413-413）",
+  "evidence_ids": [
+   "C-ALL-GF-006",
+   "C-KEPCO-GF-001",
+   "C-TAISEI-G-054",
+   "C-ALL-GF-003",
+   "C-ALL-G-002",
+   "C-ALL-GF-002",
+   "C-SUMITOMO_CORP-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "自己株式取得が毎期あることだけから「自発的」と判断しやすい。",
+  "conditions": "そのためH-ALL-G-01の検証では、局面内の自己株式取得の全額を純資産に戻した比率を併記する必要がある（G25-0263）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q036",
+  "answer": "労働の所在と成長経路への反応は歴史と最新年度で同じ向きで、ストックとしての組織は持続的である。これに対し資本の水準は、損益・分母・資本政策・外部資本に応じて動く。",
+  "reasoning": "教材6.2の表と本文（G25-0072）。",
+  "prerequisites": [
+   "教材6.2節の内容"
+  ],
+  "textbook_sections": [
+   "6.2"
+  ],
+  "original_location": "G25-0072（reports/general/25_ALL.md L120-120）",
+  "evidence_ids": [
+   "C-XG-004",
+   "C-XG-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "資本も組織と同じく持続的な構造と読みやすい。",
+  "conditions": "これは【考察】であり、因果を検証した結論ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q037",
+  "answer": "誤り。約0.5（0.51）が成り立つのは総合建設だけで、空調（高砂0.34・三機0.79）と電気工事（エクシオ0.21・関電工0.74）は社によって大きく分かれる二峰である。",
+  "reasoning": "教材6.3（G25-0117）。旧版の「施工業種で約0.5」は二峰の2社の中央値を含めた表現で、総合建設についてだけ成り立つ。HVCの0.56は0.34と0.79の中央値（G25-0113）。",
+  "prerequisites": [
+   "教材6.3節の内容"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "17.3"
+  ],
+  "original_location": "G25-0117（reports/general/25_ALL.md L180-180）；G25-0113（reports/general/25_ALL.md L174-174）",
+  "evidence_ids": [
+   "C-XG-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "表2のHVC 0.56・EIC 0.48を見て「約0.5」と読みやすい。",
+  "conditions": "2社が離れているときの中央値はどちらの企業の姿も表さない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q038",
+  "answer": "要点：本体人員の弾性は業種ではなく成長経路で決まる。現状：v1・登録済み・現行（維持する）。検証14件のうち supports 9・mixed 3・inconclusive 2。",
+  "reasoning": "教材7.2（G25-0153）と9.3・17.2（G25-0257）。",
+  "prerequisites": [
+   "教材7.2節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "9.3",
+   "17.2"
+  ],
+  "original_location": "G25-0153（reports/general/25_ALL.md L230-230）；G25-0257（reports/general/25_ALL.md L405-405）；G25-0154（reports/general/25_ALL.md L231-231）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "「規則」と呼ばれることから検証済みの法則と読みやすい。支持が多いが全件支持ではない。",
+  "conditions": "電力・三菱地所・エクシオのような境界変更を含む企業は弾性の対象外（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q039",
+  "answer": "予測年数の分母に回復期の実績速度（底から3年の平均上昇速度）を使うため、回復した事例では比が1に近づきやすい。構造のない系列（低下幅U(1,6)pt、年変化N(μ,σ²)）でも回復した事例の71〜93%が比0.5〜2に入り、7件すべてが入る確率は約0.09〜0.58ある。したがって7件中7件は判別力の低い結果で、規則の証拠にならない。",
+  "reasoning": "教材7.3の論理（G25-0140, G25-0158）と10.2。",
+  "prerequisites": [
+   "教材7.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "10.2"
+  ],
+  "original_location": "G25-0140（reports/general/25_ALL.md L209-209）；G25-0158（reports/general/25_ALL.md L239-239）",
+  "evidence_ids": [
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01",
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "「全件が範囲に入った＝規則が確認された」と読みやすい。",
+  "conditions": "帰無シミュレーションは単純なモデルで、規則の否定を証明するものでもない（10.2、14.2のG25-0374）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q040",
+  "answer": "関電はH-KEPCO-GR-02の作成に使われた適合事例で、伊藤忠3件はW6Vで検定済み、残る作成者外の3件も本稿の旧版がH-ALL-G-01の形成に使ったため、7件すべてがH-ALL-G-01の形成に使われたデータである。旧版の「作成者外で7件中7件（W6Vの4件＋本タスクの3件）」は、関電を含みJ-POWERを含まない別の集合で、集合が一致しない誤りだった。",
+  "reasoning": "教材7.3（G25-0141）と表3の「事例の使用歴」の列（10.5）。",
+  "prerequisites": [
+   "教材7.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "10.5"
+  ],
+  "original_location": "G25-0141（reports/general/25_ALL.md L210-210）",
+  "evidence_ids": [
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01",
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "どの仮説にとっての標本内かを区別しないで「作成者外」と数えやすい。",
+  "conditions": "V-VAL-G-001のJ-POWER FY2020は、年次の低下が1pt未満（28.8→28.5%）で本定義の局面に入らない（G25-0141）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q041",
+  "answer": "分母膨張を含む局面は7件で、回復は3件（伊藤忠FY2017・鹿島FY2023・住友商事FY2005）、未回復または未観測は4件（鹿島FY2021・住友商事FY2025・大成・エクシオ）。成功例だけを数え失敗例を範囲外にするのは非対称で、仮説に有利な扱いになるため、回復の有無にかかわらず範囲内として扱うよう改めた。",
+  "reasoning": "教材7.3（G25-0142）と14.1のH-ALL-G-01の範囲の整理（G25-0335）。",
+  "prerequisites": [
+   "教材7.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "14.1"
+  ],
+  "original_location": "G25-0142（reports/general/25_ALL.md L211-211）；G25-0335（reports/general/25_ALL.md L504-504）",
+  "evidence_ids": [
+   "C-ALL-GF3-001",
+   "C-SUMITOMO_CORP-GR-003",
+   "C-ALL-GF-001",
+   "C-ALL-GF-003"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "旧修正版の「6件・回復2件」を覚えている。住友商事FY2005の総資産の欠測を「なし」と扱った誤りで、訂正された。",
+  "conditions": "住友商事FY2005局面は分母の膨張と翌期の縮小の往復による回復である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q042",
+  "answer": "エ",
+  "reasoning": "教材7.3の表（G25-0160）：利益蓄積は伊藤忠・中部、OCIは豊田通商・伊藤忠丸紅鉄鋼FY2025、分母の縮小は住友商事FY2007・双日、資本性調達・外部資本は丸紅・双日・東電・関電FY2024。丸紅FY2016の持分増加は66.4%が永久劣後ローンの資本計上（資本性調達）であり、利益蓄積の例ではない（G25-0048）。",
+  "prerequisites": [
+   "教材7.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "15.3"
+  ],
+  "original_location": "G25-0156（reports/general/25_ALL.md L236-236）；G25-0160（reports/general/25_ALL.md L241-245）；G25-0161（reports/general/25_ALL.md L246-246）；G25-0048（reports/general/25_ALL.md L85-85）",
+  "evidence_ids": [
+   "C-ALL-GF-001",
+   "C-ALL-GF3-001",
+   "V-ALL-G-007",
+   "V-ALL-G-009",
+   "V-ALL-GF-001",
+   "C-XG-014",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-MISI-GF-001",
+   "C-SUMITOMO_CORP-GR-003",
+   "C-KEPCO-GF-001",
+   "C-MARUBENI-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "総合商社はどこも利益蓄積で回復したと思い込みやすい。同じ総合商社でも経路は利益・資本性調達・分母・OCIに分かれる（15.3）。",
+  "conditions": "経路の多様性は総合商社に限らず電力にも見られる（G25-0161）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q043",
+  "answer": "「量ではなく価格」という命題と、標本内の観察が合わない（量も動いた）。しかし登録された反証条件（2社とも売上/人が2年連続で+5%超、同時に利益率が横ばい以下）は、三機の利益率が上がっているため発動しない。したがってH-ALL-G-06は支持も棄却もされておらず、未検証のままである。",
+  "reasoning": "教材7.4の表（G25-0168）と9.2の形成時の不備・注意（G25-0255）。",
+  "prerequisites": [
+   "教材7.4節の内容"
+  ],
+  "textbook_sections": [
+   "7.4",
+   "9.2"
+  ],
+  "original_location": "G25-0168（reports/general/25_ALL.md L256-256）；G25-0255（reports/general/25_ALL.md L401-401）",
+  "evidence_ids": [
+   "C-SANKI-GR-008",
+   "C-ALL-GF2-001",
+   "C-ALL-GF-005",
+   "M-HVC-G-023",
+   "M-HVC-G-082"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-06"
+  ],
+  "common_errors": "「合わない」から直ちに「棄却された」と書きやすい。",
+  "conditions": "受注残が厚いという区分は本稿の定義（期首受注残/売上が自社の過去平均0.69を上回る）に依存する（G25-0168）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q044",
+  "answer": "観測：本体人員の増加率の標準偏差は売上増加率の0.15〜0.35倍で、売上減少年11件のうち本体人員を3%超削減した年はない（例外エクシオFY2022）。考察：人員は需要に追随しないストックで、需要の変動は売上/人と利益率で吸収される。受注残の厚い局面で量と価格のどちらが動くかは社と年で分かれる。",
+  "reasoning": "教材5.8・7.4（G25-0163, G25-0164, G25-0168）。",
+  "prerequisites": [
+   "教材7.4節の内容"
+  ],
+  "textbook_sections": [
+   "7.4",
+   "5.8"
+  ],
+  "original_location": "G25-0163（reports/general/25_ALL.md L250-250）；G25-0164（reports/general/25_ALL.md L251-251）；G25-0168（reports/general/25_ALL.md L256-256）",
+  "evidence_ids": [
+   "C-XG-013",
+   "C-SANKI-GR-008",
+   "C-ALL-GF2-001",
+   "C-ALL-GF-005",
+   "M-HVC-G-023",
+   "M-HVC-G-082"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「価格で吸収される」と一方に決めてしまう。原本は社と年で分かれるとする。",
+  "conditions": "この考察の単位は証拠が「弱（推論・推定・解釈）」である（7.4の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q045",
+  "answer": "総合建設：H-VAL-G-04（トラフの深さは未改定の固定価格残高とスライド条項の付帯率で決まる）。不動産：H-VAL-G-07（集計単位と人員定義が代理の可否を決める）、H-VAL-G-08（低変動は需要側ショックでの観察で、フローは子会社や海外が吸収する）。総合商社：H-VAL-G-03（損失年の主導経路は外乱の型と局面の段階で決まる）。いずれも登録済み・現行で、H-VAL-G-04・07・08は検証記録なし、H-VAL-G-03は独立の検証がまだない。",
+  "reasoning": "教材7.5（G25-0170, G25-0172, G25-0173）と9.4の表（付録の現状）。",
+  "prerequisites": [
+   "教材7.5節の内容"
+  ],
+  "textbook_sections": [
+   "7.5",
+   "9.4"
+  ],
+  "original_location": "G25-0170（reports/general/25_ALL.md L262-264）；G25-0172（reports/general/25_ALL.md L267-269）；G25-0173（reports/general/25_ALL.md L270-272）",
+  "evidence_ids": [
+   "C-ALL-G-006",
+   "C-SOJITZ-GF-004",
+   "C-SOJITZ-GR-009",
+   "V-ALL-GF-004",
+   "V-ALL-G-015",
+   "V-ALL-GF-008",
+   "C-RED-G-023",
+   "C-OBAYASHI-GR-001",
+   "C-SHIMIZU-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-G-03",
+   "H-VAL-G-04",
+   "H-VAL-G-07",
+   "H-VAL-G-08"
+  ],
+  "common_errors": "【仮説】の記述を観測事実として書きやすい。",
+  "conditions": "親仮説（H-GCN-G-009、H-RED-G-007、H-RED-G-011、H-TRG-G-03）は旧版で、現行の結論として使わない（9.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q046",
+  "answer": "業界の平均で語れる構造と、企業の位置で決まる構造を分ける必要がある、という結論。例：新日本空調は繰越工事高+14.7%の下で売上総利益率が16.7%から15.2%に下がった（受注残が厚くても粗利率が下がる）。電源開発は燃料価格に対する符号が他の3社と逆である。（竹中は回復期に引当金が過去最大、新菱は単体と連結で圧縮の深さが4倍違う、でもよい）",
+  "reasoning": "教材5.13のばらつきの箇条（G25-0175〜G25-0178）と7.5の結論（G25-0179）。",
+  "prerequisites": [
+   "教材5.13節の内容"
+  ],
+  "textbook_sections": [
+   "5.13",
+   "7.5"
+  ],
+  "original_location": "G25-0175（reports/general/25_ALL.md L278-278）；G25-0176（reports/general/25_ALL.md L279-279）；G25-0177（reports/general/25_ALL.md L280-280）；G25-0178（reports/general/25_ALL.md L281-281）；G25-0179（reports/general/25_ALL.md L283-283）",
+  "evidence_ids": [
+   "C-HVC-G-007",
+   "C-PWR-G-027",
+   "V-VAL-G-012",
+   "C-SHINRYO-GR-003",
+   "C-SHINRYO-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ばらつきを例外として捨て、業界平均だけで語りやすい。",
+  "conditions": "竹中・新菱は非上場で固定モデルの企業でもある（4.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q047",
+  "answer": "契約単位の固定価格の残余リスク。根拠：層の平均差は残るが、専門工事の圧縮が「1pt以内」という境界は範囲（単体か連結か）と指標で崩れる（新菱の単体の低下は連結の約4倍）。この考えはH-ALL-G-05（H-XG-01の改訂）として登録されたが、未検証の仮説である。",
+  "reasoning": "教材7.6（G25-0190〜G25-0193）。",
+  "prerequisites": [
+   "教材7.6節の内容"
+  ],
+  "textbook_sections": [
+   "7.6",
+   "12.4"
+  ],
+  "original_location": "G25-0190（reports/general/25_ALL.md L300-300）；G25-0191（reports/general/25_ALL.md L301-301）；G25-0192（reports/general/25_ALL.md L302-302）；G25-0193（reports/general/25_ALL.md L304-304）",
+  "evidence_ids": [
+   "C-TAISEI-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-05",
+   "H-XG-01"
+  ],
+  "common_errors": "H-ALL-G-05を支持された結論として書きやすい。",
+  "conditions": "大成のスライド条項の説明は発行体の説明で独立の確認がない（5.4、G25-0063）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q048",
+  "answer": "誤り。出自は自己資本比率・ROEなどの財務変数と関連しなかった（クラスタ内の層別置換でp=0.09〜1.0）が、出自に関する既存の仮説H-TRG-G-11とH-PWR-G-09はそれぞれ1件の検証で支持されている。財務の水準を分ける変数ではない、というのが考察である。",
+  "reasoning": "教材7.8（G25-0207, G25-0214, G25-0219）。",
+  "prerequisites": [
+   "教材7.8節の内容"
+  ],
+  "textbook_sections": [
+   "7.8"
+  ],
+  "original_location": "G25-0207（reports/general/25_ALL.md L324-324）；G25-0214（reports/general/25_ALL.md L332-332）；G25-0215（reports/general/25_ALL.md L333-333）；G25-0216（reports/general/25_ALL.md L334-334）；G25-0219（reports/general/25_ALL.md L339-339）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TRG-G-11",
+   "H-PWR-G-09"
+  ],
+  "common_errors": "「関連しない」を「出自の仮説が棄却」と広げやすい。H-TRG-G-11は社長の経歴、H-PWR-G-09は長期事業の継続を扱う別の命題である。",
+  "conditions": "支持はそれぞれ検証1件だけで、MC8は独立原典に到達する検証がない（7.8の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q049",
+  "answer": "H-EIC-G-010。検証2件がいずれも判定不能（inconclusive）で、未決着である。",
+  "reasoning": "教材6.6・7.8（G25-0220, G25-0221）。",
+  "prerequisites": [
+   "教材6.6節の内容"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "7.8"
+  ],
+  "original_location": "G25-0220（reports/general/25_ALL.md L340-340）；G25-0221（reports/general/25_ALL.md L341-341）",
+  "evidence_ids": [
+   "C-KANDENKO-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-G-010"
+  ],
+  "common_errors": "取引依存（東電向け約3割）と東電出身の会長の並びを、因果が確認された事実と読みやすい。",
+  "conditions": "関電工の東電グループ向け比率「約3割」は取引総額ベース（30.1%）と整合する（5.13、G25-0174）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q050",
+  "answer": "支持指数が+0.31で、ランの閾値|S|≥0.33に届かず「混合」に区分されるため。独立原典のみでも判定は変わらないが、判定そのものが混合である。",
+  "reasoning": "教材7.9（G25-0226）と11.2の表（G25-0344）、11.4の囲み。",
+  "prerequisites": [
+   "教材7.9節の内容"
+  ],
+  "textbook_sections": [
+   "7.9",
+   "11.4"
+  ],
+  "original_location": "G25-0226（reports/general/25_ALL.md L350-350）；G25-0344（reports/general/25_ALL.md L518-518）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XG-05"
+  ],
+  "common_errors": "独立原典に支えられる＝支持と読みやすい。独立性と判定の向きは別である。",
+  "conditions": "H-XG-05（処分の時期が事後対応で分岐するのは刑事確定を要件とする経路に限られる）は検証3件すべて支持で、結論群全体とは別に扱う（G25-0224）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q051",
+  "answer": "H-KEPCO-GR-02→H-ALL-G-01、H-XG-03→H-ALL-G-02、H-HVC-G-009→H-ALL-G-03、H-TRS-G-07→H-ALL-G-04、H-XG-01→H-ALL-G-05、H-HVC-G-002→H-ALL-G-06。",
+  "reasoning": "教材8.2の表（G25-0285〜G25-0291）と9.2の表5。",
+  "prerequisites": [
+   "教材8.2節の内容"
+  ],
+  "textbook_sections": [
+   "8.2",
+   "9.2"
+  ],
+  "original_location": "G25-0285（reports/general/25_ALL.md L443-443）；G25-0286（reports/general/25_ALL.md L444-444）；G25-0287（reports/general/25_ALL.md L445-445）；G25-0288（reports/general/25_ALL.md L446-446）；G25-0289（reports/general/25_ALL.md L447-447）；G25-0290（reports/general/25_ALL.md L448-448）；G25-0291（reports/general/25_ALL.md L449-449）",
+  "evidence_ids": [
+   "V-VAL-G-001",
+   "K-TOYOTA_TSUSHO-GR-01",
+   "K-SUMITOMO_CORP-GR-001",
+   "V-ALL-G-013",
+   "V-ALL-G-012",
+   "V-ALL-G-001",
+   "V-ALL-G-011",
+   "V-KRV-G-008",
+   "K-EXEO-GR-001",
+   "C-KRV-G-011",
+   "V-ALL-G-010",
+   "V-ALL-GF-005"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02",
+   "H-XG-03",
+   "H-HVC-G-009",
+   "H-TRS-G-07",
+   "H-XG-01",
+   "H-HVC-G-002",
+   "H-ALL-G-01",
+   "H-ALL-G-02",
+   "H-ALL-G-03",
+   "H-ALL-G-04",
+   "H-ALL-G-05",
+   "H-ALL-G-06"
+  ],
+  "common_errors": "H-XG-01とH-XG-03の後継を取り違えやすい。",
+  "conditions": "後継H-ALL-G-01〜06は登録のみで未検証（9.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q052",
+  "answer": "ア",
+  "reasoning": "教材8.3：定義の不一致によるのはH-XG-03（実行率の分子）、H-HVC-G-009（会社定義とCF基準）、H-XG-01（単体と連結、窓の長さ）の3件（G25-0368）。H-XG-04の改訂は変数の欠落（利益の符号と外部資本以外の経路）によるもので定義の不一致ではない（G25-0369）。兼松の反例（H-TRS-G-07）も予測2の比較で生じ、定義の不一致ではない（G25-0246）。",
+  "prerequisites": [
+   "教材8.3節の内容"
+  ],
+  "textbook_sections": [
+   "8.3"
+  ],
+  "original_location": "G25-0368（reports/general/25_ALL.md L559-562）；G25-0369（reports/general/25_ALL.md L564-564）；G25-0246（reports/general/25_ALL.md L384-387）",
+  "evidence_ids": [
+   "K-TAKASAGO-GR-001",
+   "K-TAKASAGO-GR-002",
+   "K-KANEMATSU-GR-002",
+   "K-SHINRYO-GR-001",
+   "C-ALL-GF-004",
+   "C-KANEMATSU-GF-003",
+   "C-SANKI-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-XG-03",
+   "H-HVC-G-009",
+   "H-XG-01",
+   "H-XG-04",
+   "H-TRS-G-07"
+  ],
+  "common_errors": "旧版はH-XG-04を4件目に、旧修正版は兼松を定義由来に数えていた。それを覚えていると誤る。",
+  "conditions": "H-HVC-G-002の改訂も定義の不一致には数えられていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q053",
+  "answer": "兼松で予測2（投資的支出<営業CFの50%）がFY2026上期に不成立だったため（上期の投資的支出は営業CFの65.4%）。後継H-ALL-G-04は「専門商社の余力は、大型取得の時点で離散的に投資へ変換される」とする。判定は兼松FY2026通期（2027-05〜06）。",
+  "reasoning": "教材8.2の表（G25-0289）、11.1の表4（G25-0228）、9.2の表5（G25-0250）。",
+  "prerequisites": [
+   "教材8.2節の内容"
+  ],
+  "textbook_sections": [
+   "8.2",
+   "12.3",
+   "9.2"
+  ],
+  "original_location": "G25-0289（reports/general/25_ALL.md L447-447）；G25-0228（reports/general/25_ALL.md L359-359）；G25-0250（reports/general/25_ALL.md L395-395）",
+  "evidence_ids": [
+   "V-ALL-G-001",
+   "K-KANEMATSU-GR-002",
+   "C-KANEMATSU-GR-008",
+   "C-KANEMATSU-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-TRS-G-07",
+   "H-ALL-G-04"
+  ],
+  "common_errors": "定義の不一致による改訂と誤解しやすい（8.3で定義由来ではないと訂正）。",
+  "conditions": "V-ALL-G-001（contradicts）はFY2026通期の確定前の暫定判定である（14.3、G25-0403）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q054",
+  "answer": "誤り。H-ALL-G-01〜06は統合の作成者による改訂で、採否は別担当の独立検証で決まる。旧版の作成者も修正版もこれらを検証しておらず、修正版の検証記録はすべて旧版の検証記録の訂正である。台帳上は検証記録なし（未検証）。",
+  "reasoning": "教材9.1（G25-0253, G25-0413）と14.4の独立性の記述。",
+  "prerequisites": [
+   "教材9.1節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "14.4"
+  ],
+  "original_location": "G25-0253（reports/general/25_ALL.md L399-399）；G25-0413（reports/general/25_ALL.md L649-649）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ALL-G-01",
+   "H-ALL-G-02",
+   "H-ALL-G-03",
+   "H-ALL-G-04",
+   "H-ALL-G-05",
+   "H-ALL-G-06"
+  ],
+  "common_errors": "修正版の検証記録（V-ALL-GF-…）をH-ALL-G-…の検証と取り違えやすい。",
+  "conditions": "作成者と採否の判断者を分けるのは研究の独立性の規則による（8.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q055",
+  "answer": "要点：ΔlnER＝ΔlnE−ΔlnA。非自発的ショック（損失・OCI・資産膨張）で外部資本がなく利益が黒字なら、回復年数は規則（低下幅÷底から3年の平均上昇速度）の0.5〜2倍。自己株式取得などの自発的な低下は対象外。判定時期：鹿島は2027-06（自己株式取得と交絡）、大成はFY2028末。形成時の不備：形成に使った7件はすべて標本内で、予測1の比は判別力が低い。",
+  "reasoning": "教材9.2の表5（G25-0247）と形成時の不備（G25-0254）、12.1（G25-0244）。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "12.1"
+  ],
+  "original_location": "G25-0247（reports/general/25_ALL.md L392-392）；G25-0254（reports/general/25_ALL.md L400-400）；G25-0244（reports/general/25_ALL.md L376-379）",
+  "evidence_ids": [
+   "C-ALL-GF-001",
+   "V-ALL-GF-002",
+   "V-VAL-G-001",
+   "C-ALL-GF-009"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "H-ALL-G-01を「回復の規則」として結論扱いしやすい。登録のみ・未検証である。",
+  "conditions": "資産の膨張を含む局面は、回復の有無にかかわらず範囲内として扱う必要がある（G25-0244）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q056",
+  "answer": "支持1、mixed 4、判定不能3、contradicts 1。W4〜W6の支持1・mixed 3・判定不能3に、本稿旧版のV-ALL-G-011（mixed）と独立再検証V-KRV-G-008（contradicts）が加わった。",
+  "reasoning": "教材9.3の表と箇条（G25-0256）。",
+  "prerequisites": [
+   "教材9.3節の内容"
+  ],
+  "textbook_sections": [
+   "9.3"
+  ],
+  "original_location": "G25-0256（reports/general/25_ALL.md L404-404）",
+  "evidence_ids": [
+   "V-ALL-G-011",
+   "V-KRV-G-008",
+   "C-KRV-G-011"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-ALL-G-05"
+  ],
+  "common_errors": "contradictsの1件をW4〜W6のものと考えやすい。V-KRV-G-008（エクシオ都市インフラ）である。",
+  "conditions": "H-XG-01は旧版で、後継H-ALL-G-05は未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q057",
+  "answer": "H-XG-02は支持9・mixed 3・判定不能2、H-XG-05は支持3で、ともに登録済み・現行。旧版のH-XG-01は後継H-ALL-G-05へ、H-XG-03は後継H-ALL-G-02へ、H-XG-04はH-KEPCO-GR-02を経てH-ALL-G-01へ改訂された（後継はいずれも未検証）。",
+  "reasoning": "教材9.3の表（G25-0256〜G25-0260）と17.2の早見表。",
+  "prerequisites": [
+   "教材9.3節の内容"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "17.2"
+  ],
+  "original_location": "G25-0256（reports/general/25_ALL.md L404-404）；G25-0257（reports/general/25_ALL.md L405-405）；G25-0258（reports/general/25_ALL.md L406-406）；G25-0259（reports/general/25_ALL.md L407-407）；G25-0260（reports/general/25_ALL.md L408-408）",
+  "evidence_ids": [
+   "V-ALL-G-011",
+   "V-KRV-G-008",
+   "C-KRV-G-011",
+   "V-ALL-G-013",
+   "V-ALL-GF-006",
+   "V-ALL-GF-002"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-XG-02",
+   "H-XG-03",
+   "H-XG-04",
+   "H-XG-05"
+  ],
+  "common_errors": "「維持する」を「法則として確立」と読みやすい。現行の仮説であり、全件支持でない場合もある。",
+  "conditions": "旧版の仮説の主張は現行の結論として使わない（9.5、G25-0406）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q058",
+  "answer": "現行の結論として使わず、後継（H-ALL-G-01、H-ALL-G-05など）とその現状（登録のみ・未検証）を併せて確認する。旧版の主張は「なぜ改訂されたか」を理解するためにだけ扱う。13本・24件の個別報告が旧版の仮説を後継と併記せずに引用しているため。",
+  "reasoning": "教材9.5（G25-0406）と15.7（G25-0316）。",
+  "prerequisites": [
+   "教材9.5節の内容"
+  ],
+  "textbook_sections": [
+   "9.5",
+   "15.7"
+  ],
+  "original_location": "G25-0406（reports/general/25_ALL.md L640-640）；G25-0316（reports/general/25_ALL.md L478-478）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02",
+   "H-XG-01",
+   "H-ALL-G-01",
+   "H-ALL-G-05"
+  ],
+  "common_errors": "個別報告に書かれていることを現行の結論とみなしやすい。",
+  "conditions": "依存の確認は別の独立タスク（W7S）が行い、結論に影響するとされた24_EXEOの1件は解消済みである（12.8）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q059",
+  "answer": "独立正規の年変化による単純なモデルで、自己相関や会計基準の切替えを含まない。そのため規則の否定を証明するものではない。原本は「比の集中は規則の証拠にならない」とまでしか言わず、「規則がない」とは言っていない。",
+  "reasoning": "教材10.2・14.2（G25-0374）と7.3（G25-0140）。",
+  "prerequisites": [
+   "教材10.2節の内容"
+  ],
+  "textbook_sections": [
+   "10.2",
+   "14.2"
+  ],
+  "original_location": "G25-0374（reports/general/25_ALL.md L571-571）；G25-0140（reports/general/25_ALL.md L209-209）",
+  "evidence_ids": [
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "シミュレーションで規則が否定されたと読みやすい。",
+  "conditions": "H-ALL-G-01は支持も棄却もされておらず未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q060",
+  "answer": "1社だけの群では、クラスタ中央値を引いた残差が0になるため。そうした社を含む(a)と、除いた(b)の感度を併記した。",
+  "reasoning": "教材10.3（G25-0194, G25-0372）と14.2の小標本の項。",
+  "prerequisites": [
+   "教材10.3節の内容"
+  ],
+  "textbook_sections": [
+   "10.3",
+   "14.2"
+  ],
+  "original_location": "G25-0194（reports/general/25_ALL.md L307-307）；G25-0372（reports/general/25_ALL.md L569-569）",
+  "evidence_ids": [
+   "C-ALL-GF-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "(b)を別の母集団の分析と考えやすい。目的は単社の群による歪みの感度確認である。",
+  "conditions": "利益率×株価CAGRは(a)+0.80（q=0.046）、(b)+0.79（q=0.12）と、計算方法で補正後の評価が変わる（5.10）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q061",
+  "answer": "重みは信頼性＋独立性＋直接性の平均で、原記録431件のうち417件が5〜8の範囲にあり、欠損は一律4.5で埋めていたため、ほぼ一定だったから。代替スキーム：W1（独立性を強調する重み (1+独立性)²）、W2（同じ原典系統を共有する検証の重みをその数で割る系統の減衰）、W3（重みのある検証だけ）、I1（個人運営の二次資料S-SOJITZ-G-006を独立原典から除く）。",
+  "reasoning": "教材10.4の本文と表（G25-0348〜G25-0352）。",
+  "prerequisites": [
+   "教材10.4節の内容"
+  ],
+  "textbook_sections": [
+   "10.4"
+  ],
+  "original_location": "G25-0348（reports/general/25_ALL.md L523-523）；G25-0349（reports/general/25_ALL.md L524-524）；G25-0350（reports/general/25_ALL.md L525-525）；G25-0351（reports/general/25_ALL.md L526-526）；G25-0352（reports/general/25_ALL.md L527-527）",
+  "evidence_ids": [
+   "C-ALL-GF2-002",
+   "C-ALL-GF-008",
+   "S-SOJITZ-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "重みに差があるのに判定が変わらない＝頑健、と読みやすい。",
+  "conditions": "訂正記録10件は原記録の判定の差し替えにだけ使い、二重に数えない（G25-0348）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q062",
+  "answer": "mixed 161、contradicts 86、判定不能85、支持74。支持+1、mixed 0、contradicts −1、判定不能は除外して平均する。閾値|S|≥0.33で支持・混合・反するに区分する。",
+  "reasoning": "教材10.4（G25-0337）と3.3・11.3（G25-0365）。",
+  "prerequisites": [
+   "教材10.4節の内容"
+  ],
+  "textbook_sections": [
+   "10.4",
+   "3.3"
+  ],
+  "original_location": "G25-0337（reports/general/25_ALL.md L508-508）；G25-0365（reports/general/25_ALL.md L544-544）",
+  "evidence_ids": [
+   "C-ALL-GF2-002",
+   "V-SOJITZ-GR-006",
+   "V-SOJITZ-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "判定不能を0点として平均に含めやすい。判定不能は除外する。",
+  "conditions": "支持指数の正負だけで「支持」と読まない（11.4の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q063",
+  "answer": "支持指数＝(5×1＋3×0＋2×(−1))÷(5＋3＋2)＝0.30。|S|<0.33なので「混合」。",
+  "reasoning": "教材10.4：支持+1、mixed 0、contradicts −1、判定不能は除外して平均する（G25-0337）。閾値|S|≥0.33（G25-0365）。",
+  "prerequisites": [
+   "教材10.4節の内容"
+  ],
+  "textbook_sections": [
+   "10.4",
+   "11.2"
+  ],
+  "original_location": "G25-0337（reports/general/25_ALL.md L508-508）；G25-0365（reports/general/25_ALL.md L544-544）",
+  "evidence_ids": [
+   "C-ALL-GF2-002",
+   "V-SOJITZ-GR-006",
+   "V-SOJITZ-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "inconclusive 4件を分母に入れて 3÷14≒0.21 としやすい。",
+  "conditions": "仮定値の計算であり、原本のどの結論群の値でもない。",
+  "check": {
+   "expr": "(5-2)/(5+3+2)",
+   "expected": "0.30",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "件数（supports 5・mixed 3・contradicts 2・inconclusive 4）は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G25-Q064",
+  "answer": "contradicts（不変）。H-XG-04（時定数は利益率と外部資本の注入で決まる）に対し、関電は黒字下でも回復に9年かかった（連続系列で確認）。V-ALL-GF-003は、旧版の補足「回復時間を決めるのは比」を撤回した。",
+  "reasoning": "教材11.1の表4（G25-0229）と12.7の表6（G25-0268）。",
+  "prerequisites": [
+   "教材11.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.1"
+  ],
+  "original_location": "G25-0229（reports/general/25_ALL.md L360-360）；G25-0268（reports/general/25_ALL.md L423-423）",
+  "evidence_ids": [
+   "K-KEPCO-GR-001",
+   "V-ALL-G-002",
+   "V-ALL-GF-003",
+   "C-KEPCO-GR-002",
+   "C-KEPCO-GR-007",
+   "C-ALL-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04",
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "訂正で判定が弱められたと考えやすい。この件は判定が変わらず、補足だけが撤回された。",
+  "conditions": "資本の仮説はH-XG-04→H-KEPCO-GR-02→H-ALL-G-01と2段階で改訂された（8.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q065",
+  "answer": "一過性の合計は△212億円（111＋101）。実態△202億円は明示的な一過性△111億円を上回るが、持分法を全額一過性とすると一過性△212億円が実態を上回り、どちらが主導したかが持分法の内訳次第で逆転する。旧版の不等式は向きが逆だったため、判定はinconclusiveに訂正された。",
+  "reasoning": "教材11.1の表4（G25-0233）、12.2（G25-0245）、12.7の表6（G25-0269）。",
+  "prerequisites": [
+   "教材11.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.2"
+  ],
+  "original_location": "G25-0233（reports/general/25_ALL.md L364-364）；G25-0245（reports/general/25_ALL.md L380-383）；G25-0269（reports/general/25_ALL.md L424-424）",
+  "evidence_ids": [
+   "K-SOJITZ-GR-01",
+   "V-ALL-G-006",
+   "V-ALL-GF-004",
+   "C-SOJITZ-GF-004",
+   "V-ALL-GF-009"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-03",
+   "H-VAL-G-03"
+  ],
+  "common_errors": "持分法を一過性に含めるか否かの条件を落とし、「実態主導」と断定しやすい。",
+  "conditions": "C-SOJITZ-GR-009の「実態主導」は条件付きと訂正されている（7.5）。",
+  "check": {
+   "expr": "111+101",
+   "expected": "212",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q066",
+  "answer": "V-ALL-G-004（mixed→inconclusive）、V-ALL-G-006（mixed→inconclusive）、V-ALL-G-014（supports→inconclusive）、V-ALL-G-015（supports→inconclusive）の4件はより弱い判定へ、V-ALL-G-013はcontradicts→mixedへ動いた。",
+  "reasoning": "教材11.1の表4とポイントの囲み（G25-0231, G25-0233, G25-0237, G25-0238, G25-0242）。",
+  "prerequisites": [
+   "教材11.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1"
+  ],
+  "original_location": "G25-0231（reports/general/25_ALL.md L362-362）；G25-0233（reports/general/25_ALL.md L364-364）；G25-0237（reports/general/25_ALL.md L368-368）；G25-0238（reports/general/25_ALL.md L369-369）；G25-0242（reports/general/25_ALL.md L373-373）",
+  "evidence_ids": [
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "C-ALL-GF-001",
+   "C-ALL-GF-009",
+   "K-SOJITZ-GR-01",
+   "V-ALL-G-006",
+   "V-ALL-GF-004",
+   "C-SOJITZ-GF-004",
+   "V-ALL-G-014",
+   "V-ALL-GF-007",
+   "V-ALL-G-015",
+   "V-ALL-GF-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "V-ALL-G-002・003・005・010も判定が動いたと誤りやすい。これらは内容を訂正したが判定は不変。",
+  "conditions": "改訂の向き（多くは弱める方向）を知ると、古い記録を強すぎる読み方で読むのを避けられる（2.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q067",
+  "answer": "支持：MC2 本体人員と成長経路（+0.60）、MC8 経営者の出自と配分（+1.00）、MC9 親子境界・顧客比率（+0.64）。反する：MC10 ストックの低変動（−0.67）。それ以外（MC1・MC3・MC4・MC5・MC6・MC7）は混合。",
+  "reasoning": "教材11.2の表8（G25-0338〜G25-0347）と閾値（11.3、G25-0365）。",
+  "prerequisites": [
+   "教材11.2節の内容"
+  ],
+  "textbook_sections": [
+   "11.2"
+  ],
+  "original_location": "G25-0338（reports/general/25_ALL.md L512-512）；G25-0339（reports/general/25_ALL.md L513-513）；G25-0340（reports/general/25_ALL.md L514-514）；G25-0341（reports/general/25_ALL.md L515-515）；G25-0342（reports/general/25_ALL.md L516-516）；G25-0343（reports/general/25_ALL.md L517-517）；G25-0344（reports/general/25_ALL.md L518-518）；G25-0345（reports/general/25_ALL.md L519-519）；G25-0346（reports/general/25_ALL.md L520-520）；G25-0347（reports/general/25_ALL.md L521-521）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "MC1・MC7の+0.31を支持に入れやすい。0.33に届かない。",
+  "conditions": "MC8は2件だけで、独立原典に到達する検証がない（7.8の注意）。件数の少なさにも注意する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q068",
+  "answer": "重みはもともとほぼ一定で、各主張の作成者が付けた値だから。重みを変えても判定が動かないのは、重みに判別力がないことの裏返しでもあり、「重みを変えても動かない」ことは示すが、「証拠の質に頑健」の強い証拠ではない。",
+  "reasoning": "教材11.3の考察1（G25-0365）と17.3。",
+  "prerequisites": [
+   "教材11.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "17.3"
+  ],
+  "original_location": "G25-0365（reports/general/25_ALL.md L544-544）",
+  "evidence_ids": [
+   "C-ALL-GF2-002",
+   "V-SOJITZ-GR-006",
+   "V-SOJITZ-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「どの重みでも同じ結果＝頑健」と短絡しやすい。",
+  "conditions": "旧修正版の「最大約0.13」はランの出力で裏付けがなく、約0.10に訂正された（G25-0365, G25-0282）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q069",
+  "answer": "MC1の独立原典に到達する3件は、すべてS-SOJITZ-G-006（個人運営の二次サイト）経由で、これを除くと独立原典のみの判定はできない。MC2の+1.00（1件）は、人員と直接関係しないデフレーター経由の到達で、意味のある独立の確認ではない。",
+  "reasoning": "教材11.3の表9（G25-0354, G25-0355）と考察2（G25-0366）。",
+  "prerequisites": [
+   "教材11.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3"
+  ],
+  "original_location": "G25-0354（reports/general/25_ALL.md L532-532）；G25-0355（reports/general/25_ALL.md L533-533）；G25-0366（reports/general/25_ALL.md L545-553）；G25-0363（reports/general/25_ALL.md L541-541）",
+  "evidence_ids": [
+   "S-XG-001",
+   "S-SOJITZ-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "MC2の+1.00を「独立原典で完全に支持」と読みやすい。",
+  "conditions": "資本・人員・投資の結論は発行体の開示に依存し、会計上の信頼性は高いが独立性は低い（G25-0366）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q070",
+  "answer": "電力は燃料価格の公的統計と制度記録を、総合建設は司法・行政の記録を持つ。総合商社・専門商社はほぼ発行体の開示だけで、統合前のショックの規模（双日）は個人運営の二次資料に拠る（旧版のランはこれを報道＝独立原典に分類していた）。不動産は採用ページ等の会社公表資料を含む。",
+  "reasoning": "教材11.3の考察3（G25-0367）と15.1の表。",
+  "prerequisites": [
+   "教材11.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "15.1"
+  ],
+  "original_location": "G25-0367（reports/general/25_ALL.md L554-558）",
+  "evidence_ids": [
+   "C-PWR-G-027",
+   "C-XG-008",
+   "C-RED-G-023",
+   "S-SOJITZ-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "個人運営の二次サイトを報道（独立原典）として数えやすい。旧版のランもこの誤りをしていた。",
+  "conditions": "独立原典に到達しないことは、数値が誤りだということを意味しない（G25-0366）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q071",
+  "answer": "contradicts 69件、支持24件。個別企業の仮説は、横断の規則よりも反証されやすい。",
+  "reasoning": "教材11.4・14.2（G25-0370）。",
+  "prerequisites": [
+   "教材11.4節の内容"
+  ],
+  "textbook_sections": [
+   "11.4",
+   "14.2"
+  ],
+  "original_location": "G25-0370（reports/general/25_ALL.md L567-567）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "個別企業の仮説ほど当てはまりやすいと考えやすい。",
+  "conditions": "件数の比較は検証の水準ごとの傾向であり、個々の仮説の真偽を決めるものではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q072",
+  "answer": "予測1（回復の比）：新たな作成者外の3件でも比0.5〜2に入ったが、判別力が低く、反証されないが支持の証拠にもならない。予測2（鹿島FY2021局面）：分母の膨張と2026年上期の自己株式取得と同時で、結果が出ても分離できない。予測3（注入年の上昇は前後平均の2倍超）：損失年の注入（東電FY2012・双日）で不成立、黒字年の注入（関電FY2024）では隣接年平均の約1.6倍・前3年後1年平均の約3.5倍で窓の定義により判定が逆になる。",
+  "reasoning": "教材12.1の表（G25-0244）。検証はV-ALL-G-004（mixed）からV-ALL-GF-002（inconclusive）に訂正（G25-0231）。",
+  "prerequisites": [
+   "教材12.1節の内容"
+  ],
+  "textbook_sections": [
+   "12.1"
+  ],
+  "original_location": "G25-0244（reports/general/25_ALL.md L376-379）；G25-0231（reports/general/25_ALL.md L362-362）",
+  "evidence_ids": [
+   "V-ALL-GF-002",
+   "V-VAL-G-001",
+   "C-ALL-GF-009",
+   "V-ALL-G-004",
+   "C-ALL-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "予測1を「支持された」と読みやすい。",
+  "conditions": "後継H-ALL-G-01は予測3を損失のある注入年に限り、範囲を非自発的ショックに限定した（G25-0244）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q073",
+  "answer": "約60.6%（4.0÷6.6×100）。下限（2.8pt）では約42%で、上昇の4〜6割は外部資本による。",
+  "reasoning": "教材5.2（G25-0045）。+6.6ptのうち約2.8〜4.0ptが外部資本。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "12.1"
+  ],
+  "original_location": "G25-0045（reports/general/25_ALL.md L81-82）",
+  "evidence_ids": [
+   "C-KEPCO-GR-002",
+   "C-KEPCO-GR-007",
+   "C-KEPCO-GF-001",
+   "C-KEPCO-GF-003",
+   "M-KEPCO-G-017",
+   "M-KEPCO-GF-001",
+   "M-KEPCO-G-016",
+   "M-KEPCO-GF-003",
+   "M-KEPCO-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "黒字年の上昇なので全額が利益蓄積だと考えやすい。",
+  "conditions": "関電FY2024は黒字年の注入で、H-KEPCO-GR-02の予測3の判定が窓の定義で逆転する例でもある（12.1）。分解には推定が含まれ証拠は「弱」。",
+  "check": {
+   "expr": "4.0/6.6*100",
+   "expected": "60.6",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q074",
+  "answer": "−1.84pt（6.63−8.47）。4年後もFY2021の水準に戻らず、専門工事層の約2年での価格改定による反発（k=2）が観察されない。独立再検証V-KRV-G-008（contradicts）は反例K-EXEO-GR-001を真とし、H-XG-01の電気通信工事への適用部分を反証したとした。後継H-ALL-G-05のk=2の部分はエクシオを例外とする必要がある。",
+  "reasoning": "教材12.4（G25-0290, G25-0334）と14.1の表。",
+  "prerequisites": [
+   "教材12.4節の内容"
+  ],
+  "textbook_sections": [
+   "12.4",
+   "14.1"
+  ],
+  "original_location": "G25-0290（reports/general/25_ALL.md L448-448）；G25-0334（reports/general/25_ALL.md L503-503）",
+  "evidence_ids": [
+   "V-ALL-G-011",
+   "V-KRV-G-008",
+   "K-EXEO-GR-001",
+   "C-KRV-G-011"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-ALL-G-05"
+  ],
+  "common_errors": "エクシオの連結の回復を見て反発があったと読みやすい。連結の回復は主に通信キャリア部門による。",
+  "conditions": "形成期間内のデータで、標本外の検定ではない（G25-0334）。",
+  "check": {
+   "expr": "6.63-8.47",
+   "expected": "-1.84",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q075",
+  "answer": "反例とも支持例ともしない（どちらにも数えない）。この局面の低下は総資産+18.5%の分母膨張と同時で、2026年上期には自己株式取得530億円があり、FY2026末の結果がどちらでも資本政策の影響と分離できないため。H-ALL-G-01は資本政策による低下を範囲外とする。比率そのものと、自己株式取得を純資産に戻した比率を観測として併記するにとどめる。",
+  "reasoning": "教材12.6（G25-0262）と16.1の1（G25-0377）。",
+  "prerequisites": [
+   "教材12.6節の内容"
+  ],
+  "textbook_sections": [
+   "12.6",
+   "16.1"
+  ],
+  "original_location": "G25-0262（reports/general/25_ALL.md L412-412）；G25-0377（reports/general/25_ALL.md L576-576）",
+  "evidence_ids": [
+   "C-ALL-GF-002",
+   "C-KAJIMA-GR-008",
+   "V-ALL-GF-002"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "2027年3月期末に40.5%へ戻ったかどうかで判定できると考えやすい。",
+  "conditions": "旧修正版は条件付きの規則を残し、「どちらにも数えない」と食い違っていた（AUD-ALL-GEN-R-04）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q076",
+  "answer": "230,056百万円（約2,301億円）。大成の低下は分母膨張（FY2023・FY2025）と毎期の自己株式取得が混在し、範囲内・範囲外のどちらにも割り切れないため、局面内の自己株式取得の全額を純資産に戻した比率を併記する必要がある。",
+  "reasoning": "教材12.6（G25-0263）と14.1の範囲の整理（G25-0335）。",
+  "prerequisites": [
+   "教材12.6節の内容"
+  ],
+  "textbook_sections": [
+   "12.6",
+   "14.1"
+  ],
+  "original_location": "G25-0263（reports/general/25_ALL.md L413-413）；G25-0335（reports/general/25_ALL.md L504-504）",
+  "evidence_ids": [
+   "C-ALL-GF-003",
+   "C-ALL-GF3-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "自己株式取得があるから範囲外、と割り切りやすい。",
+  "conditions": "大成の見通し（FY2028末までに戻らない）はH-ALL-G-01からの条件付きの予測である（16.1）。",
+  "check": {
+   "expr": "50007+20010+82071+77968",
+   "expected": "230056",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q077",
+  "answer": "C-XG-015は仮説ではなく主張のため反例記録は作らず、C-ALL-GF-006で記述の範囲を経常段階に限定した。電力の特別損益の年次系列は作成しておらず、「一過性主導ではない」は経常段階の記述に限られる。",
+  "reasoning": "教材12.6（G25-0264）と14.1（G25-0330）。",
+  "prerequisites": [
+   "教材12.6節の内容"
+  ],
+  "textbook_sections": [
+   "12.6",
+   "14.1"
+  ],
+  "original_location": "G25-0264（reports/general/25_ALL.md L414-414）；G25-0330（reports/general/25_ALL.md L499-499）",
+  "evidence_ids": [
+   "C-XG-015",
+   "C-ALL-GF-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「電力は一過性主導ではない」を当期純損益まで含めて読みやすい。",
+  "conditions": "本稿は新規の反例記録を作っていない（12.6、G25-0261）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q078",
+  "answer": "13本・24件。集約は後継版全体について63対（報告24本）を確認し、影響なし25・限定（読み替え）37・結論に影響1。結論に影響する1件（24_EXEO、H-XG-01→H-ALL-G-05、AUD-GEN-EXEO-S-01）は2026-12-06時点で修正と再確認を経て解消済み（resolved）。",
+  "reasoning": "教材12.8（G25-0284, G25-0316）と14.3の6（G25-0406）。",
+  "prerequisites": [
+   "教材12.8節の内容"
+  ],
+  "textbook_sections": [
+   "12.8",
+   "14.3"
+  ],
+  "original_location": "G25-0284（reports/general/25_ALL.md L441-441）；G25-0316（reports/general/25_ALL.md L478-478）；G25-0406（reports/general/25_ALL.md L640-640）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "統合報告書自身が各報告の判定を再確認したと読みやすい。確認は別の独立タスク（W7S）で、本稿はその結果を主張しない。",
+  "conditions": "統括にはこれらの報告を依存関係の更新対象（stale）として扱うよう依頼している。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q079",
+  "answer": "Δm：利益率の変化。c(t)：年次共通成分（総合建設で分散の約8割、異業種9社で約5割）。s·ΔP·u：位置sの企業が外乱ΔPのうち未改定の固定価格比率uの分だけ負う圧縮（uは契約単位で定義）。r·ΔP(t−τ)：価格改定による反発（専門工事でτ≈2年）。e：残差（測定誤差・案件構成・会計上の見積りを含む）。成立条件：建設サプライチェーン（元請・専門工事）の構造を持つ企業。エクシオの都市インフラでは反発の項が観察されず、電力はu・rの構造を持たない。",
+  "reasoning": "教材13.3（G25-0325, G25-0328, G25-0147）。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G25-0325（reports/general/25_ALL.md L492-492）；G25-0328（reports/general/25_ALL.md L497-497）；G25-0147（reports/general/25_ALL.md L221-221）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-XG-003",
+   "C-KRV-G-011",
+   "V-KRV-G-008",
+   "C-XG-015",
+   "C-PWR-G-027"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "式に係数の推定値があると思い込みやすい。原本は推定値を示しておらず、観測の整理である。",
+  "conditions": "このモデルは原本で【仮説】の見出しの下に置かれている（13節冒頭）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q080",
+  "answer": "Δm＝1.0−1×10×0.3＋0＋0＝−2.0pt。",
+  "reasoning": "教材13.3の式の各項に仮定値を代入する（G25-0325）。反発はτ年後に現れるため当年は0とした。",
+  "prerequisites": [
+   "教材13.3節の内容"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G25-0325（reports/general/25_ALL.md L492-492）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-XG-003",
+   "C-KRV-G-011",
+   "V-KRV-G-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "−s·ΔP·u の符号を正にしてしまう。",
+  "conditions": "原本の式には係数の推定値がなく、値はすべて仮定である。式の形を理解するための計算にとどまる。",
+  "check": {
+   "expr": "1.0-1*10*0.3",
+   "expected": "-2.0",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "c(t)・s・ΔP・u・r・eの値はすべて教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G25-Q081",
+  "answer": "約33.3%から約31.8%へ低下（105÷330×100≒31.8）。持分は+5%だが総資産が+10%で、ΔlnAの項（分母の膨張）が低下を主導した。",
+  "reasoning": "教材13.4：比率の対数変化は分子の対数変化から分母の対数変化を引いたものに等しい（G25-0326）。分母が分子より速く増えると比率は下がる。",
+  "prerequisites": [
+   "教材13.4節の内容"
+  ],
+  "textbook_sections": [
+   "13.4",
+   "3.1"
+  ],
+  "original_location": "G25-0326（reports/general/25_ALL.md L493-493）",
+  "evidence_ids": [
+   "C-ALL-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "持分が増えたので比率も上がると考えやすい。",
+  "conditions": "恒等式の部分と、回復年数に関する仮説（H-ALL-G-01）の部分を区別する。",
+  "check": {
+   "expr": "105/330*100",
+   "expected": "31.8",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": "持分・総資産の値は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G25-Q082",
+  "answer": "約+3%（0.6×5＋0×20）。M&Aによる連結の拡大は本体に反映されない。",
+  "reasoning": "教材13.5の式（G25-0327）。M&Aの項の係数が0。",
+  "prerequisites": [
+   "教材13.5節の内容"
+  ],
+  "textbook_sections": [
+   "13.5"
+  ],
+  "original_location": "G25-0327（reports/general/25_ALL.md L494-494）",
+  "evidence_ids": [
+   "C-XG-004",
+   "C-XG-005",
+   "C-XG-013",
+   "C-ALL-GF2-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結全体の+25%にεを掛けて+15%としやすい。",
+  "conditions": "境界Bの変更（分社）や境界変更を含む企業には適用しない（14.1、G25-0331）。",
+  "check": {
+   "expr": "0.6*5",
+   "expected": "3",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "ε・連結の拡大率は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G25-Q083",
+  "answer": "原本は記号の意味を言葉で定義しているだけで、容量×抵抗＝時定数のような回路の方程式を企業に当てはめてはいない。回路のように一つの時定数が回復を決めるという見方は、外部資本・自己株式取得・分母の往復といった不連続な経路を表せない。関電の9年も、低下幅と整合する一方、電力に固有の時定数との区別はできない。",
+  "reasoning": "教材13.7（G25-0317, G25-0159, G25-0160, G25-0263）。",
+  "prerequisites": [
+   "教材13.7節の内容"
+  ],
+  "textbook_sections": [
+   "13.7"
+  ],
+  "original_location": "G25-0317（reports/general/25_ALL.md L483-483）；G25-0159（reports/general/25_ALL.md L240-240）；G25-0160（reports/general/25_ALL.md L241-245）；G25-0263（reports/general/25_ALL.md L413-413）",
+  "evidence_ids": [
+   "V-ALL-G-007",
+   "V-ALL-G-009",
+   "V-ALL-GF-001",
+   "C-XG-014",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-MISI-GF-001",
+   "C-SUMITOMO_CORP-GR-003",
+   "C-KEPCO-GF-001",
+   "C-ALL-GF-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "回路の式で回復時間を計算できると考えやすい。",
+  "conditions": "類推は役割の整理のためのもので、法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q084",
+  "answer": "c(t)：n=75の記述統計で因果を示さない（修正なし）。s·ΔP·u：新菱の単体−2.66pt・エクシオ−1.20pt（K-SHINRYO-GR-001）→層から契約単位へ（H-XG-01→H-ALL-G-05）。反発：エクシオ都市インフラで反発なし（V-KRV-G-008）→エクシオを例外とする必要。回復の比：判別力が低く7件すべて標本内→H-KEPCO-GR-02→H-ALL-G-01（範囲を非自発的ショックに限定）。ε：H-XG-02は14件中9件支持、境界変更を含む企業は対象外。量と価格：三機は5年中2年で量も上昇し「量ではなく価格」と合わない→H-HVC-G-002→H-ALL-G-06（未検証）。",
+  "reasoning": "教材13.6の表（G25-0147, G25-0240, G25-0290, G25-0334, G25-0141, G25-0153, G25-0255）。",
+  "prerequisites": [
+   "教材13.6節の内容"
+  ],
+  "textbook_sections": [
+   "13.6"
+  ],
+  "original_location": "G25-0147（reports/general/25_ALL.md L221-221）；G25-0240（reports/general/25_ALL.md L371-371）；G25-0290（reports/general/25_ALL.md L448-448）；G25-0334（reports/general/25_ALL.md L503-503）；G25-0141（reports/general/25_ALL.md L210-210）；G25-0153（reports/general/25_ALL.md L230-230）；G25-0255（reports/general/25_ALL.md L401-401）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "K-SHINRYO-GR-001",
+   "V-ALL-G-011",
+   "V-KRV-G-008",
+   "K-EXEO-GR-001",
+   "C-KRV-G-011",
+   "V-VAL-G-001",
+   "C-ALL-GF2-001",
+   "C-ALL-GF-005"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-ALL-G-05",
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01",
+   "H-XG-02",
+   "H-HVC-G-002",
+   "H-ALL-G-06"
+  ],
+  "common_errors": "修正後の仮説（H-ALL-G-05、H-ALL-G-06など）を検証済みとして書きやすい。",
+  "conditions": "修正はいずれも登録のみで未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q085",
+  "answer": "ウ",
+  "reasoning": "教材14.1：電力・三菱地所・エクシオは境界変更を含み長期弾性の対象外（G25-0331）。アは誤り：電力はu・rの構造を持たない（G25-0328）。イは誤り：東電の資本は国の機構の出資で外部から決まり、H-ALL-G-01の対象外（G25-0329）。エは誤り：元請・直接の固定価格契約が多い単体（新菱）では元請と同じ圧縮が起きる（G25-0333）。",
+  "prerequisites": [
+   "教材14.1節の内容"
+  ],
+  "textbook_sections": [
+   "14.1"
+  ],
+  "original_location": "G25-0328（reports/general/25_ALL.md L497-497）；G25-0329（reports/general/25_ALL.md L498-498）；G25-0331（reports/general/25_ALL.md L500-500）；G25-0333（reports/general/25_ALL.md L502-502）",
+  "evidence_ids": [
+   "C-XG-015",
+   "C-PWR-G-027",
+   "C-XG-008",
+   "C-ALL-GF-006",
+   "C-XG-005",
+   "C-SHINRYO-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "専門工事＝圧縮が小さい、と層だけで判断しやすい。",
+  "conditions": "固定モデルの企業は変数の一部しか観測できない（G25-0332）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q086",
+  "answer": "範囲内で回復：伊藤忠FY2017・鹿島FY2023・住友商事FY2005（分母）。範囲内で未回復または未観測：住友商事FY2025・鹿島FY2021・エクシオFY2020（分母）。割り切れない：大成（分母の膨張FY2023・FY2025と毎期の自己株式取得、局面内の計約2,301億円）。",
+  "reasoning": "教材14.1の整理（G25-0335）。H-ALL-G-01は資産の膨張による低下を範囲に含め、資本政策による低下を範囲外とする。",
+  "prerequisites": [
+   "教材14.1節の内容"
+  ],
+  "textbook_sections": [
+   "14.1"
+  ],
+  "original_location": "G25-0335（reports/general/25_ALL.md L504-504）",
+  "evidence_ids": [
+   "C-ALL-GF3-001",
+   "C-ALL-GF-003"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "鹿島FY2021を範囲外と考えやすい。分母の膨張を含むので範囲内に整理されるが、予測2の判定には自己株式取得が交絡する（12.6）。",
+  "conditions": "範囲内に入れることは仮説が支持されることを意味しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q087",
+  "answer": "人材：人材の歴史系列がなく、女性管理職比率は全社で単年度。非上場5社と不動産2社は変数の欠測が多く、欠測をゼロとは扱っていない。未確定の判定：V-ALL-G-001（兼松）はFY2026通期の確定前の暫定判定。符号化：経営者の出自と結論群の符号化は統合タスクの判断で、第三者による再符号化は行っていない。",
+  "reasoning": "教材14.3の1・2・3・5（G25-0401, G25-0402, G25-0403, G25-0405）。",
+  "prerequisites": [
+   "教材14.3節の内容"
+  ],
+  "textbook_sections": [
+   "14.3"
+  ],
+  "original_location": "G25-0401（reports/general/25_ALL.md L635-635）；G25-0402（reports/general/25_ALL.md L636-636）；G25-0403（reports/general/25_ALL.md L637-637）；G25-0405（reports/general/25_ALL.md L639-639）",
+  "evidence_ids": [
+   "V-ALL-G-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "欠測をゼロや「なし」として扱いやすい。原本はその誤りを訂正してきた（7.3の住友商事FY2005）。",
+  "conditions": "改訂仮説の予測の多くは2027〜2029年に判定期日がある（G25-0404）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q088",
+  "answer": "単体（提出会社）の値。連結の配当性向は23.2%。本稿は61.1%を連結の値として用いていない。",
+  "reasoning": "教材14.4の記録の訂正の反映（G25-0398）と15.6の表。",
+  "prerequisites": [
+   "教材14.4節の内容"
+  ],
+  "textbook_sections": [
+   "14.4",
+   "15.6"
+  ],
+  "original_location": "G25-0398（reports/general/25_ALL.md L625-625）",
+  "evidence_ids": [
+   "M-CHUBU-G-038"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "61.1%を連結の値として他社と比べやすい。",
+  "conditions": "範囲（単体か連結か）を揃えることは比較の作法の一つ（15.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q089",
+  "answer": "東電は機構の出資（外部資本、国の制度）、関電は黒字年の公募増資、中部は利益で回復した。同じ電力でも経路が違うことから、経路の多様性は総合商社に限らず電力にも見られる、すなわち経路は業種より局面で分かれる、と考察した。",
+  "reasoning": "教材15.2・7.3（G25-0161, G25-0160）。",
+  "prerequisites": [
+   "教材15.2節の内容"
+  ],
+  "textbook_sections": [
+   "15.2",
+   "7.3"
+  ],
+  "original_location": "G25-0161（reports/general/25_ALL.md L246-246）；G25-0160（reports/general/25_ALL.md L241-245）",
+  "evidence_ids": [
+   "V-ALL-G-007",
+   "V-ALL-G-009",
+   "V-ALL-GF-001",
+   "C-XG-014",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-MISI-GF-001",
+   "C-SUMITOMO_CORP-GR-003",
+   "C-KEPCO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "規制業種の電力は一つの経路で回復すると考えやすい。",
+  "conditions": "東電FY2010→FY2011局面は外部資本を含み、比は参考値である（G25-0129）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q090",
+  "answer": "共通点：どちらも分母（総資産）の膨張を含む（FY2006は総資産+25.6%、FY2025は+17.3%）。違い：FY2005→FY2006は翌期FY2007の縮小で戻った（回復の約91%が総資産の縮小）が、FY2024→FY2025（−6.1pt）は未回復である。",
+  "reasoning": "教材15.3・5.5の表3（G25-0128, G25-0134）。",
+  "prerequisites": [
+   "教材15.3節の内容"
+  ],
+  "textbook_sections": [
+   "15.3",
+   "5.5"
+  ],
+  "original_location": "G25-0128（reports/general/25_ALL.md L196-196）；G25-0134（reports/general/25_ALL.md L202-202）",
+  "evidence_ids": [
+   "C-SUMITOMO_CORP-GR-003",
+   "M-SUMITOMO_CORP-GR-035",
+   "C-SUMITOMO_CORP-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "分母の膨張なら必ず翌期に戻ると考えやすい。",
+  "conditions": "同じ企業の中でも回復した局面と未回復の局面がある。分母膨張の事例は回復の有無にかかわらず範囲内として扱う（7.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q091",
+  "answer": "関電工は弾性1.03・本体人員シェア0.74・利益率+1.4pt、エクシオは弾性0.07・本体人員シェア0.21・利益率−0.8pt。人員の違いは成長経路（本体の内部成長か、子会社層・M&Aか）の違いとして読まれる。利益率の違いは、同じ層の中でも負担が違うことの例である。",
+  "reasoning": "教材15.4（G25-0149, G25-0117, G25-0183）と6.4。",
+  "prerequisites": [
+   "教材15.4節の内容"
+  ],
+  "textbook_sections": [
+   "15.4",
+   "6.4"
+  ],
+  "original_location": "G25-0149（reports/general/25_ALL.md L225-225）；G25-0117（reports/general/25_ALL.md L180-180）；G25-0183（reports/general/25_ALL.md L291-291）",
+  "evidence_ids": [
+   "C-XG-004",
+   "C-XG-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "同じ業種なら同じ構造と考えやすい。",
+  "conditions": "エクシオはM&Aによる境界変更を含み、長期弾性の対象外とされる点にも注意（14.1、G25-0331）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q092",
+  "answer": "親会社のセグメント指標で子会社を代理できるかは指標によって異なる（人員では大きな割合を占めるが、売上・簿価では小さい）ことが問題になる。集計単位と人員定義が代理の可否を決めるとする仮説H-VAL-G-07（登録済み・現行、検証記録なし）が置かれた。",
+  "reasoning": "教材15.5・7.5（G25-0172）。",
+  "prerequisites": [
+   "教材15.5節の内容"
+  ],
+  "textbook_sections": [
+   "15.5",
+   "7.5"
+  ],
+  "original_location": "G25-0172（reports/general/25_ALL.md L267-269）",
+  "evidence_ids": [
+   "C-RED-G-023"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-G-07"
+  ],
+  "common_errors": "人員シェアが高いので売上や資産も代理できると考えやすい。",
+  "conditions": "不動産は三菱地所以外の欠測が多く、中央値と呼べる被覆がない（G25-0120）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q093",
+  "answer": "例：(1) 業界構成の効果ではないか（クラスタ中央値を引いた残差で相関が残るか。女性管理職比率×本体人員シェアは全体−0.71がクラスタ内−0.19に弱まった）。(2) 年度が揃っているか（旧年度の値が混ざっていないか。旧版の給与×1人当たり売上のクラスタ内+0.75は住友商事FY2015の旧年度値に依存し再現しなかった）。(3) 被覆が足りるか（2〜3社の群は中央値と呼べない）。(4) 範囲（単体か連結か）・定義が揃っているか。(5) 多重比較の補正後も残るか。",
+  "reasoning": "教材15.6の表（G25-0386, G25-0120, G25-0196, G25-0106）と5.10・7.7（G25-0198）。",
+  "prerequisites": [
+   "教材15.6節の内容"
+  ],
+  "textbook_sections": [
+   "15.6",
+   "7.7"
+  ],
+  "original_location": "G25-0386（reports/general/25_ALL.md L589-589）；G25-0120（reports/general/25_ALL.md L183-183）；G25-0196（reports/general/25_ALL.md L309-309）；G25-0198（reports/general/25_ALL.md L311-311）；G25-0106（reports/general/25_ALL.md L162-162）",
+  "evidence_ids": [
+   "C-ALL-G-005",
+   "C-ALL-GF-004",
+   "M-SANKI-G-077",
+   "C-ALL-GF2-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "全体の相関を業界内の関係と読み替えやすい。",
+  "conditions": "設問の数値は架空の例であり、確かめる観点を問うものである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q094",
+  "answer": "投資的支出が営業CFを上回り、ネットDERが0.45倍を上回る場合、離散的な変換の仮説H-ALL-G-04が支持される。下回ればH-TRS-G-07の構造が再び有力になる。",
+  "reasoning": "教材16.1の3（G25-0379）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G25-0379（reports/general/25_ALL.md L578-578）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ALL-G-04",
+   "H-TRS-G-07"
+  ],
+  "common_errors": "条件の部分を落として「H-ALL-G-04が成り立つ」と書きやすい。",
+  "conditions": "見通しは未検証の仮説から導かれた条件付きの予測で、結論ではない（G25-0376）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q095",
+  "answer": "元請の中央値の圧縮が専門工事を上回り、専門工事の単体の圧縮は連結以上になる見通しである（H-ALL-G-05）。スライド条項の普及が事実であれば、元請の圧縮自体が小さくなり、層の差は縮む。",
+  "reasoning": "教材16.1の4（G25-0380）。大成のスライド条項の説明は発行体の説明で独立の確認はない（G25-0063）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "7.6"
+  ],
+  "original_location": "G25-0380（reports/general/25_ALL.md L579-579）；G25-0063（reports/general/25_ALL.md L103-103）",
+  "evidence_ids": [
+   "C-TAISEI-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-05"
+  ],
+  "common_errors": "スライド条項の普及を確認済みの事実として扱いやすい。",
+  "conditions": "H-ALL-G-05の判定時期は次のコスト急騰局面である（9.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q096",
+  "answer": "(1) 外乱ΔP（ここではコスト）を特定する。(2) 同業他社も同時に動いたか、年次共通成分を差し引いて考える。(3) 位置sと固定価格の残余リスクuを層ではなく契約単位で見る（単体の直接契約・スライド条項の有無）。(4) 反発の遅れτ（約2年）が現れるか、例外（エクシオ都市インフラ）のように戻らないかを確かめる。(5) 自己資本比率の低下をΔlnE−ΔlnAで分解し、M&Aによる総資産の膨張（分母）か、損失か、資本政策かを分ける（資本政策による低下はH-ALL-G-01の範囲外）。(6) 人員は成長経路で見る：M&Aでは本体はほぼ動かず、境界変更を含むと弾性の対象外。(7) 比較の定義（年度・範囲・分子分母・集合）を揃える。",
+  "reasoning": "教材16.2の手順1〜7（G25-0318, G25-0145, G25-0192, G25-0333, G25-0325, G25-0326, G25-0335, G25-0327, G25-0331）。",
+  "prerequisites": [
+   "教材16.2節の内容"
+  ],
+  "textbook_sections": [
+   "16.2"
+  ],
+  "original_location": "G25-0318（reports/general/25_ALL.md L484-484）；G25-0145（reports/general/25_ALL.md L218-218）；G25-0192（reports/general/25_ALL.md L302-302）；G25-0333（reports/general/25_ALL.md L502-502）；G25-0325（reports/general/25_ALL.md L492-492）；G25-0326（reports/general/25_ALL.md L493-493）；G25-0335（reports/general/25_ALL.md L504-504）；G25-0327（reports/general/25_ALL.md L494-494）；G25-0331（reports/general/25_ALL.md L500-500）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-TAISEI-GR-008",
+   "C-SHINRYO-GR-006",
+   "C-XG-003",
+   "C-KRV-G-011",
+   "V-KRV-G-008",
+   "C-ALL-GF-001",
+   "C-ALL-GF3-001",
+   "C-ALL-GF-003",
+   "C-XG-004",
+   "C-XG-005",
+   "C-XG-013"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "M&A年の人員増を本体の弾性として読む、資本の低下を一つの原因で説明する、などの誤り。",
+  "conditions": "手順は原本の内容を並べ直したもので、新しい結論を足すものではない。適用結果は仮説として扱う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q097",
+  "answer": "(1) 予測年数＝4÷2＝2年、比＝3÷2＝1.5。(2) ならない。予測年数の分母に回復期の実績速度を使うため、回復した事例の比は構造のない系列でも0.5〜2に入りやすい（71〜93%）。",
+  "reasoning": "教材16.3・3.1の定義（G25-0121）と7.3の判別力（G25-0140）。H-ALL-G-01を未検証にとどめる理由の一つ（G25-0254）。",
+  "prerequisites": [
+   "教材16.3節の内容"
+  ],
+  "textbook_sections": [
+   "16.3",
+   "7.3"
+  ],
+  "original_location": "G25-0121（reports/general/25_ALL.md L186-186）；G25-0140（reports/general/25_ALL.md L209-209）；G25-0254（reports/general/25_ALL.md L400-400）",
+  "evidence_ids": [
+   "M-KEPCO-GF-001",
+   "M-KEPCO-GF-002",
+   "M-KEPCO-GF-003",
+   "C-ALL-GF-002",
+   "C-ALL-GF-003",
+   "V-VAL-G-001",
+   "C-ALL-GF-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01"
+  ],
+  "common_errors": "比が1に近い＝予測が当たった＝規則がある、と読みやすい。",
+  "conditions": "仮定値による思考例で、実際の企業の値ではない。",
+  "check": {
+   "expr": "3/(4/2)",
+   "expected": "1.5",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "低下幅4pt・上昇速度年2pt・実回復3年は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G25-Q098",
+  "answer": "0.8の7乗≒0.210。構造がなくても約2割の確率で7件すべてが範囲に入るので、7件中7件は規則の存在を示す強い証拠にならない。",
+  "reasoning": "教材7.3：構造のない系列でも71〜93%が比0.5〜2に入り、7件すべてが入る確率は約0.09〜0.58（G25-0140）。仮定値0.8はその範囲内の一例。",
+  "prerequisites": [
+   "教材7.3節の内容"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "16.3"
+  ],
+  "original_location": "G25-0140（reports/general/25_ALL.md L209-209）",
+  "evidence_ids": [
+   "V-VAL-G-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "7件すべてが入る確率をごく小さいと直感しやすい。",
+  "conditions": "独立の仮定は単純化で、原本の帰無シミュレーションも自己相関を含まない（10.2）。",
+  "check": {
+   "expr": "0.8*0.8*0.8*0.8*0.8*0.8*0.8",
+   "expected": "0.210",
+   "tolerance": 0.0005
+  },
+  "assumed_values_note": "1件当たりの確率0.8と独立性は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G25-Q099",
+  "answer": "将来については条件付きの見通しだけを述べ、個別企業の推奨や優劣の順位付けはしない。見通しの判定期日と反証条件は各仮説に記録されている。",
+  "reasoning": "教材1.1（G25-0031）と16.1（G25-0376）。",
+  "prerequisites": [
+   "教材1.1節の内容"
+  ],
+  "textbook_sections": [
+   "1.1",
+   "16.1"
+  ],
+  "original_location": "G25-0031（reports/general/25_ALL.md L59-59）；G25-0376（reports/general/25_ALL.md L575-575）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "表の数値を企業の優劣の順位として読みやすい。",
+  "conditions": "見通しの条件の部分を落として読まない（16.1の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q100",
+  "answer": "(1) 採算の変動は業界をまたいで約5割、総合建設内部で約8割が年次共通成分で、企業間の差は水準より局面の位相（τ、u）に出る。(2) 労働の所在と人員の反応は業種より成長経路と対応する（本体人員シェアは総合建設0.51、商社0.03〜0.10、空調・電気工事は0.21〜0.79）。(3) 自己資本比率の低下と回復は複数の経路で生じ、経路は業種より局面で分かれる。回復の比0.55〜1.95は判別力が低く、回復の規則は確立していない。(4) 改訂を要した6件中3件は定義の不一致による。(5) 経営者の出自は財務の水準と関連せず、女性管理職比率・給与と本体人員シェアの強い相関は業界構成の効果である。(6) 独立原典だけで判定できる結論群は限られ、資本・人員・投資の結論は発行体の開示に依存する。",
+  "reasoning": "教材1.2・17.1（G25-0383〜G25-0388）。",
+  "prerequisites": [
+   "教材1.2節の内容"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "17.1"
+  ],
+  "original_location": "G25-0382（reports/general/25_ALL.md L584-584）；G25-0383（reports/general/25_ALL.md L586-586）；G25-0384（reports/general/25_ALL.md L587-587）；G25-0385（reports/general/25_ALL.md L588-588）；G25-0386（reports/general/25_ALL.md L589-589）；G25-0387（reports/general/25_ALL.md L590-590）；G25-0388（reports/general/25_ALL.md L591-591）",
+  "evidence_ids": [
+   "C-XG-003",
+   "C-GCN-G-006",
+   "C-XG-004",
+   "C-XG-005",
+   "C-XG-006",
+   "C-ALL-GF-001",
+   "C-ALL-GF3-001",
+   "C-ALL-GF-006",
+   "C-KEPCO-GF-001",
+   "C-ALL-GF-003",
+   "C-ALL-GF-002",
+   "C-ALL-G-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "H-ALL-G-01（回復の規則）やH-ALL-G-06（量ではなく価格）を結論に含めやすい。これらは登録のみの仮説である（1.2の注意）。",
+  "conditions": "結論は「台帳の証拠から言えること」に限られる（G25-0382）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q101",
+  "answer": "誤り。この観察は「量ではなく価格」と合わないが、登録された反証条件は三機の利益率が上がっているため発動せず、H-ALL-G-06は未検証のままである（棄却も支持もされていない）。",
+  "reasoning": "教材9.2の不備と注意（G25-0255）、12.5（G25-0239）、17.2の早見表。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "12.5",
+   "17.2"
+  ],
+  "original_location": "G25-0255（reports/general/25_ALL.md L401-401）；G25-0239（reports/general/25_ALL.md L370-370）",
+  "evidence_ids": [
+   "C-ALL-GF2-001",
+   "C-ALL-GF-005",
+   "K-SANKI-GR-001",
+   "V-ALL-G-010",
+   "V-ALL-GF-005",
+   "V-ALL-GF2-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-06"
+  ],
+  "common_errors": "「合わない」を「棄却」と同一視しやすい。",
+  "conditions": "H-ALL-G-06の判定時期はFY2026〜FY2027である（9.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q102",
+  "answer": "V-ALL-G-010→V-ALL-GF-005→V-ALL-GF2-001と2度訂正され、判定はmixedのまま。粘着性は支持され、受注残の厚い5年の売上/人はFY2023（+14.9%）・FY2024（+14.3%）に上昇、FY2021・FY2022・FY2025に低下で混在し、予測2は5年中2年で成立した。",
+  "reasoning": "教材12.5・11.1の表4（G25-0239）と12.7の表6（G25-0280）。",
+  "prerequisites": [
+   "教材12.5節の内容"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "11.1"
+  ],
+  "original_location": "G25-0239（reports/general/25_ALL.md L370-370）；G25-0280（reports/general/25_ALL.md L435-435）",
+  "evidence_ids": [
+   "K-SANKI-GR-001",
+   "V-ALL-G-010",
+   "V-ALL-GF-005",
+   "V-ALL-GF2-001",
+   "C-ALL-GF2-001"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-002",
+   "H-ALL-G-06"
+  ],
+  "common_errors": "旧修正版の「3局面中1つで成立」を覚えている。正しくは5年中2年。",
+  "conditions": "旧版はFY2023・FY2024を欠き、旧修正版はFY2024の受注残比を欠いていた。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q103",
+  "answer": "高砂0.86・兼松0.99と清水0.98・大林1.09で、受け皿の有無による差は現時点で観測されない（暫定）。三機は0.40で、会社定義でも低い。",
+  "reasoning": "教材11.1の表4（G25-0242）と12.3（G25-0246）。",
+  "prerequisites": [
+   "教材11.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.3"
+  ],
+  "original_location": "G25-0241（reports/general/25_ALL.md L372-372）；G25-0242（reports/general/25_ALL.md L373-373）；G25-0246（reports/general/25_ALL.md L384-387）；G25-0336（reports/general/25_ALL.md L505-505）",
+  "evidence_ids": [
+   "K-TAKASAGO-GR-001",
+   "V-ALL-G-012",
+   "C-TAKASAGO-GR-002",
+   "C-SANKI-GR-010",
+   "K-TAKASAGO-GR-002",
+   "V-ALL-G-013",
+   "V-ALL-GF-006",
+   "C-ALL-GF-004",
+   "K-KANEMATSU-GR-002",
+   "K-SHINRYO-GR-001",
+   "C-KANEMATSU-GF-003"
+  ],
+  "hypothesis_ids": [
+   "H-XG-03",
+   "H-ALL-G-02"
+  ],
+  "common_errors": "「定義を揃えると差がない」と書きやすい。会社定義は人的投資（高砂）・不動産開発（清水）・工事機械（大林）の算入範囲が異なり、揃っていない（C-ALL-G-003の訂正）。",
+  "conditions": "値は暫定で、高砂は期間経過75%、三機は初年度、兼松は期間外の取得の現金対価を控除前の総額で加えている（G25-0246）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q104",
+  "answer": "東電FY2025：持分の項（一過性の特別損失による純損失でEが減少）。関電FY2024：持分の項（黒字年の外部資本の調達でEが増加）。鹿島FY2022：総資産の項（総資産+18.5%が純資産+11.3%を上回った分母の膨張）。住友商事FY2025：総資産の項（低下の約96%が総資産の膨張）。",
+  "reasoning": "教材6.1（G25-0065, G25-0066, G25-0070）と13.4の式（G25-0326）。",
+  "prerequisites": [
+   "教材6.1節の内容"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "13.4"
+  ],
+  "original_location": "G25-0065（reports/general/25_ALL.md L106-106）；G25-0066（reports/general/25_ALL.md L107-107）；G25-0070（reports/general/25_ALL.md L113-116）；G25-0326（reports/general/25_ALL.md L493-493）",
+  "evidence_ids": [
+   "M-TEPCO-G-028",
+   "M-TEPCO-G-042",
+   "M-PWR-G-037",
+   "M-PWR-G-038",
+   "C-TEPCO-G-017",
+   "C-KEPCO-GF-001",
+   "C-ALL-GF-006",
+   "C-TAISEI-G-054",
+   "C-ALL-GF-003",
+   "C-ALL-G-002",
+   "C-ALL-GF-002",
+   "C-SUMITOMO_CORP-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "鹿島の低下を純資産の減少と考えやすい。純資産は増えたが総資産がより速く増えた。",
+  "conditions": "鹿島FY2022の総資産の増加の内訳は分解していない（14.2、G25-0373）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q105",
+  "answer": "商社とエクシオの非弾性は業種の特性ではなく、成長の大半が子会社層やM&Aで起きることの帰結である。M&A年には本体人員がほぼ動かないため、連結が増えても本体は増えず、本体人員シェアも小さくなる。原本はこの規則によって、業界の違いを「成長がどの層で起きるか」に置き換える。",
+  "reasoning": "教材7.2の考察（G25-0155）、5.7の観測（G25-0149, G25-0150）、6.4。",
+  "prerequisites": [
+   "教材7.2節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "6.4"
+  ],
+  "original_location": "G25-0155（reports/general/25_ALL.md L233-233）；G25-0149（reports/general/25_ALL.md L225-225）；G25-0150（reports/general/25_ALL.md L226-226）",
+  "evidence_ids": [
+   "C-XG-004"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "「商社は人を雇わない業種だから」と業種の性質で説明しやすい。",
+  "conditions": "背景の仮説H-XG-02は登録済み・現行で、14件中9件が支持（全件支持ではない）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q106",
+  "answer": "H-ALL-G-02：定義を揃えた実行率は受け皿の有無で分かれず、違いは構成（高砂・兼松は2027-05〜06）。H-ALL-G-03：空調2社に共通する低実行はM&A枠と有形資産に限られる（高砂2027-05、三機2028-06）。H-ALL-G-04：専門商社の余力は大型取得の時点で離散的に投資へ変換される（兼松FY2026通期、2027-05〜06）。H-ALL-G-05：負担の深さは契約単位の固定価格の残余リスクで決まり、層の平均差とk=2の反発は維持（次のコスト急騰局面）。H-ALL-G-06：人員は粘着的で、受注残の制約局面の調整は量ではなく価格で起きる（FY2026〜FY2027）。",
+  "reasoning": "教材9.2の表5（G25-0248〜G25-0252）。6件とも登録済み・現行で検証記録なし。",
+  "prerequisites": [
+   "教材9.2節の内容"
+  ],
+  "textbook_sections": [
+   "9.2"
+  ],
+  "original_location": "G25-0248（reports/general/25_ALL.md L393-393）；G25-0249（reports/general/25_ALL.md L394-394）；G25-0250（reports/general/25_ALL.md L395-395）；G25-0251（reports/general/25_ALL.md L396-396）；G25-0252（reports/general/25_ALL.md L397-397）",
+  "evidence_ids": [
+   "C-ALL-GF-005"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-02",
+   "H-ALL-G-03",
+   "H-ALL-G-04",
+   "H-ALL-G-05",
+   "H-ALL-G-06"
+  ],
+  "common_errors": "判定時期を「検証済みの日付」と読みやすい。判定時期はこれから来る期日である。",
+  "conditions": "いずれも未検証の仮説で、法則として扱わない（9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q107",
+  "answer": "丸紅FY2014→FY2015（比4.58、資本性調達）と関電FY2020→FY2021（比4.94、速度の窓にFY2024の外部資本があり比は参考値）。どちらも資本事象を含むため、資本事象のない回復7件には入らない。",
+  "reasoning": "教材5.5の表3（G25-0130, G25-0131）と考察（G25-0139）。東電FY2010→FY2011も外部資本を含み比は参考値（G25-0129）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G25-0130（reports/general/25_ALL.md L198-198）；G25-0131（reports/general/25_ALL.md L199-199）；G25-0129（reports/general/25_ALL.md L197-197）；G25-0139（reports/general/25_ALL.md L208-208）",
+  "evidence_ids": [
+   "C-MARUBENI-GR-005",
+   "C-KEPCO-GF-001",
+   "C-XG-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "比の範囲0.55〜1.95を全局面の範囲と取り違えやすい。",
+  "conditions": "資本事象を含む局面の比は、利益による回復の速さを表さない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q108",
+  "answer": "伊藤忠FY2014→FY2015：比0.55、分母なし。伊藤忠FY2017→FY2019：比1.84、分母あり（FY2018総資産+16.6%）。鹿島FY2023→FY2024：比1.18、分母あり（FY2024総資産+10.2%、純資産+4.4%）。伊藤忠丸紅鉄鋼FY2020→FY2021：比1.88、分母なし。",
+  "reasoning": "教材5.5の表3（G25-0123, G25-0124, G25-0126, G25-0127）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G25-0123（reports/general/25_ALL.md L191-191）；G25-0124（reports/general/25_ALL.md L192-192）；G25-0126（reports/general/25_ALL.md L194-194）；G25-0127（reports/general/25_ALL.md L195-195）",
+  "evidence_ids": [
+   "M-ITOCHU-G-070"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "鹿島FY2023とFY2021の局面を混同しやすい。FY2021→FY2022局面は未回復である（G25-0132）。",
+  "conditions": "資本事象のない回復7件のうち3件が分母膨張を含む（7.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q109",
+  "answer": "鹿島：−2.5pt、分母（FY2022総資産+18.5%、純資産+11.3%）、2026年上期に自己株式取得530億円。大成：−9.5pt、毎期の自己株式取得（局面内計約2,301億円）と分母（FY2023総資産+28.1%、FY2025 +11.8%）。東電FY2020→FY2022：−3.0pt、FY2024に25.1%（ピーク25.8%）で未回復、その後FY2025に一過性の特別損失。東電FY2024→FY2025：−3.3pt、一過性の特別損失による純損失。エクシオ：−1.8pt、分母（FY2020総資産+10.5%）、FY2021以降の比率が台帳になく未観測。",
+  "reasoning": "教材5.5の表3（G25-0132, G25-0133, G25-0135, G25-0136, G25-0137）。",
+  "prerequisites": [
+   "教材5.5節の内容"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G25-0132（reports/general/25_ALL.md L200-200）；G25-0133（reports/general/25_ALL.md L201-201）；G25-0135（reports/general/25_ALL.md L203-203）；G25-0136（reports/general/25_ALL.md L204-204）；G25-0137（reports/general/25_ALL.md L205-205）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-008",
+   "C-TEPCO-G-017",
+   "C-ALL-GF-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "エクシオを「未回復」と書きやすい。FY2021以降の比率が台帳にないため「未観測」である。",
+  "conditions": "未回復・未観測6件には住友商事FY2024→FY2025も含まれる（G25-0134）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q110",
+  "answer": "(1) 三機20.8%。(2) 竹中工務店56.4%。(3) 商社の売上高は収益認識の基準で大きく変わるため。",
+  "reasoning": "教材4.2の表1：ROEは三機20.8（G25-0096）が最大で、高砂19.2、大成18.7が続く。総合建設は竹中56.4（G25-0095）。4.3：商社の利益率は計算していない（G25-0104）。",
+  "prerequisites": [
+   "教材4.2節の内容"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "4.3"
+  ],
+  "original_location": "G25-0077（reports/general/25_ALL.md L132-132）；G25-0078（reports/general/25_ALL.md L133-133）；G25-0079（reports/general/25_ALL.md L134-134）；G25-0081（reports/general/25_ALL.md L136-136）；G25-0082（reports/general/25_ALL.md L137-137）；G25-0083（reports/general/25_ALL.md L138-138）；G25-0084（reports/general/25_ALL.md L139-139）；G25-0085（reports/general/25_ALL.md L140-140）；G25-0086（reports/general/25_ALL.md L141-141）；G25-0087（reports/general/25_ALL.md L142-142）；G25-0088（reports/general/25_ALL.md L143-143）；G25-0089（reports/general/25_ALL.md L144-144）；G25-0090（reports/general/25_ALL.md L145-145）；G25-0091（reports/general/25_ALL.md L146-146）；G25-0092（reports/general/25_ALL.md L147-147）；G25-0093（reports/general/25_ALL.md L148-148）；G25-0094（reports/general/25_ALL.md L149-149）；G25-0095（reports/general/25_ALL.md L150-150）；G25-0096（reports/general/25_ALL.md L151-151）；G25-0097（reports/general/25_ALL.md L152-152）；G25-0098（reports/general/25_ALL.md L153-153）；G25-0099（reports/general/25_ALL.md L154-154）；G25-0104（reports/general/25_ALL.md L160-160）",
+  "evidence_ids": [
+   "M-CHUBU-G-018",
+   "M-CHUBU-G-019",
+   "M-CHUBU-G-032",
+   "M-JPOWER-G-050",
+   "M-JPOWER-G-051",
+   "M-JPOWER-G-097",
+   "M-KEPCO-G-018",
+   "M-ALL-GF-001",
+   "M-KEPCO-G-075",
+   "M-ITOCHU-G-143",
+   "M-ITOCHU-G-132",
+   "M-ITOCHU-G2-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "兼松のROE 16.5はFY2024の値であることを見落としやすい（時点の混在）。",
+  "conditions": "表の値は企業の優劣ではなく構造を見る材料である。竹中は非上場で固定モデルの企業でもある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q111",
+  "answer": "MC4は9件・W0 +0.22で「混合」。旧修正版は10件・+0.10で、V-SOJITZ-GR-006（contradicts）をV-SOJITZ-GF-001（inconclusive）で訂正する対を新たに当てたことによる。MC3はW0 −0.05、MC10はW0 −0.65。",
+  "reasoning": "教材11.3の表9（G25-0356〜G25-0363）と考察1（G25-0365）。",
+  "prerequisites": [
+   "教材11.3節の内容"
+  ],
+  "textbook_sections": [
+   "11.3"
+  ],
+  "original_location": "G25-0357（reports/general/25_ALL.md L535-535）；G25-0365（reports/general/25_ALL.md L544-544）；G25-0356（reports/general/25_ALL.md L534-534）；G25-0358（reports/general/25_ALL.md L536-536）；G25-0359（reports/general/25_ALL.md L537-537）；G25-0360（reports/general/25_ALL.md L538-538）；G25-0361（reports/general/25_ALL.md L539-539）；G25-0362（reports/general/25_ALL.md L540-540）；G25-0363（reports/general/25_ALL.md L541-541）",
+  "evidence_ids": [
+   "C-ALL-GF2-002",
+   "V-SOJITZ-GR-006",
+   "V-SOJITZ-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "表8（正本の判定のまま）のMC4 +0.11と取り違えやすい。",
+  "conditions": "訂正の対は記録訂正の表と検証記録のmethodから自動抽出し、二重に数えない（10.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q112",
+  "answer": "処分の時期が企業の事後対応（係争か受入れか）で分岐するのは、刑事確定を要件とする経路に限られる。公取委の行政処分が先行する経路では、係争企業も2023年3月30日に他社と同日に命令を受け、係争は命令後の取消訴訟として始まる。H-XG-05はv1・登録済み・現行で、検証3件すべて支持。",
+  "reasoning": "教材5.12・7.9（G25-0222, G25-0224）。建設談合の措置の時間構造はH-VAL-G-05が統合した（G25-0225）。",
+  "prerequisites": [
+   "教材5.12節の内容"
+  ],
+  "textbook_sections": [
+   "5.12",
+   "7.9"
+  ],
+  "original_location": "G25-0222（reports/general/25_ALL.md L344-344）；G25-0224（reports/general/25_ALL.md L347-347）；G25-0225（reports/general/25_ALL.md L348-348）",
+  "evidence_ids": [
+   "C-XG-009",
+   "C-XG-010"
+  ],
+  "hypothesis_ids": [
+   "H-XG-05",
+   "H-VAL-G-05"
+  ],
+  "common_errors": "係争すれば処分が遅れると一般化しやすい。",
+  "conditions": "検証3件の支持であり、法則ではなく現行の仮説として扱う。MC7全体の支持指数は+0.31で混合。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q113",
+  "answer": "資料約655、レビュー約698、主張約2,073、指標約4,973、仮説222、検証約407、反例105（旧版作成時の概数）。反例105件は2026-12-06時点ですべて再検証済み（revalidated）。最後に再検証された2件（K-SANKI-GR-002、K-TAKENAKA-GR-001）は結論の根拠に使っていない。",
+  "reasoning": "教材2.2（G25-0017）。",
+  "prerequisites": [
+   "教材2.2節の内容"
+  ],
+  "textbook_sections": [
+   "2.2"
+  ],
+  "original_location": "G25-0017（reports/general/25_ALL.md L26-26）",
+  "evidence_ids": [
+   "K-XG-001",
+   "K-XG-002",
+   "K-XG-003",
+   "K-XG-004",
+   "K-XG-005",
+   "K-XG-006",
+   "K-XG-007",
+   "K-XG-008",
+   "K-XG-009",
+   "K-XG-010",
+   "K-XG-011",
+   "K-SANKI-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "再検証済みの反例をすべて結論の根拠に使ったと考えやすい。",
+  "conditions": "反例は発見元以外が独立に再検証する（10.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q114",
+  "answer": "東京電力、電源開発、竹中、新菱、伊藤忠丸紅鉄鋼、三菱地所設計・東武不動産、エクシオ、関電工。非上場や子会社であるため開示の系列が短く、共通モデルの変数の一部しか観測できない企業である。",
+  "reasoning": "教材4.1・3.3・14.1（G25-0332）。",
+  "prerequisites": [
+   "教材4.1節の内容"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "14.1"
+  ],
+  "original_location": "G25-0332（reports/general/25_ALL.md L501-501）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "固定モデル＝業績が固定的な企業、と読みやすい。観測できる変数が限られることを指す。",
+  "conditions": "共通モデルを当てはめる範囲の限界の一つ（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q115",
+  "answer": "大成：資本政策の変更を開示しない限り、比率はFY2028末までにFY2021水準へ戻らない（H-ALL-G-01の予測）。判定には局面内の自己株式取得の全額を純資産に戻した比率を併記する必要がある。電力：FY2026通期で卸市場価格が主経路のままなら、JERAと小売の逆符号と送配電の減益が両社で並ぶ（H-VAL-G-06、判定は2027-05）。",
+  "reasoning": "教材16.1の2・5（G25-0378, G25-0381）。",
+  "prerequisites": [
+   "教材16.1節の内容"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G25-0378（reports/general/25_ALL.md L577-577）；G25-0381（reports/general/25_ALL.md L580-580）",
+  "evidence_ids": [
+   "C-ALL-GF-003"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-01",
+   "H-VAL-G-06"
+  ],
+  "common_errors": "条件（資本政策の変更を開示しない限り、卸市場価格が主経路のままなら）を落として断定しやすい。",
+  "conditions": "どちらも登録のみ・未検証の仮説からの予測である（16.1の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q116",
+  "answer": "共通点：運転資本の膨張と縮小が負債を動かす。兼松は大型の公開買付けでネットDERが1.15倍に上がり、FY2025末には0.45倍に下がった。伊藤忠丸紅鉄鋼はFY2026上期にネットDER 0.68倍・自己資本比率37.7%。注意：伊藤忠丸紅鉄鋼のFY2025の持分増加（+527億円）の約72%はOCI（為替換算を含む）で、財務の改善は運転資本の縮小と内部留保だけによるものではない。",
+  "reasoning": "教材5.13・15.3（G25-0171, G25-0062）と5.2（G25-0050）。",
+  "prerequisites": [
+   "教材5.13節の内容"
+  ],
+  "textbook_sections": [
+   "5.13",
+   "15.3"
+  ],
+  "original_location": "G25-0171（reports/general/25_ALL.md L265-266）；G25-0062（reports/general/25_ALL.md L102-102）；G25-0050（reports/general/25_ALL.md L87-87）",
+  "evidence_ids": [
+   "C-TRS-G-012",
+   "C-MISI-G-023",
+   "C-TRS-G-011",
+   "C-TRS-G-013",
+   "C-MISI-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "財務の改善をすべて内部留保によると読みやすい。",
+  "conditions": "専門商社は2社で、中央値と呼べる被覆はない。証拠はほぼ発行体の開示だけである（11.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q117",
+  "answer": "空調+0.46、電気通信工事+0.43。関電工の「約3割」は取引総額ベース（30.1%）と整合する（訂正前の記録C-KANDENKO-G-015の読みは訂正済み）。",
+  "reasoning": "教材5.13・7.5（G25-0174）。14.4でも訂正後のC-KANDENKO-GR-006に従ったとされる（G25-0397）。",
+  "prerequisites": [
+   "教材5.13節の内容"
+  ],
+  "textbook_sections": [
+   "5.13",
+   "7.5"
+  ],
+  "original_location": "G25-0174（reports/general/25_ALL.md L273-275）",
+  "evidence_ids": [
+   "C-XG-003",
+   "C-KANDENKO-GR-006",
+   "C-KANDENKO-G-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "k=2の相関を因果の大きさと読みやすい。相関であり、エクシオ都市インフラのような例外もある。",
+  "conditions": "k=2の反発は採算の式の r·ΔP(t−τ) の項に入る（13.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q118",
+  "answer": "鹿島：2026年9月末の自己資本比率40.4%、上期に自己株式取得530億円と配当420億円。兼松：上期の投資的支出が営業CFの65.4%、10月に事業子会社がIDAJを取得（取得原価39,504百万円）。大林組：Multiplex社を取得（現金49,824百万円）。関電工：東京電力パワーグリッドが関電工株を売り出し持分は34.46%に低下、関電工は自己株式29,999百万円を取得。",
+  "reasoning": "教材5.4の表（G25-0058〜G25-0061）。",
+  "prerequisites": [
+   "教材5.4節の内容"
+  ],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "G25-0058（reports/general/25_ALL.md L98-98）；G25-0059（reports/general/25_ALL.md L99-99）；G25-0060（reports/general/25_ALL.md L100-100）；G25-0061（reports/general/25_ALL.md L101-101）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-008",
+   "C-KANEMATSU-GR-008",
+   "C-KANEMATSU-GR-009",
+   "C-OBAYASHI-GR-007",
+   "C-EIC-G-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "兼松の65.4%を通期の値と読みやすい。上期の値で、通期の判定は確定前である。",
+  "conditions": "鹿島の自己株式取得は、FY2021局面の判定を資本政策と分離できなくする（12.6）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q119",
+  "answer": "約+14.9%（83.5÷72.7×100−100）。経常利益率は3.27%→5.75%→9.11%と上がった。",
+  "reasoning": "教材5.8（G25-0167）。売上減少年FY2022に連結人員は+0.8%で削減はなかった（G25-0166）。",
+  "prerequisites": [
+   "教材5.8節の内容"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "7.4"
+  ],
+  "original_location": "G25-0167（reports/general/25_ALL.md L254-254）；G25-0166（reports/general/25_ALL.md L253-253）",
+  "evidence_ids": [
+   "C-ALL-GF-005",
+   "C-SANKI-GR-015",
+   "C-HVC-G-019"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-G-06"
+  ],
+  "common_errors": "量（売上/人）が動かず価格だけが動いたと読みやすい。三機FY2023・FY2024は両方が上がった。",
+  "conditions": "この観察はH-ALL-G-06の「量ではなく価格」と合わないが、反証条件は発動しない（9.2）。",
+  "check": {
+   "expr": "83.5/72.7*100-100",
+   "expected": "14.9",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q120",
+  "answer": "(1) +14.1%と+22.1%（公的統計S-XG-001に基づく独立原典の数値）。(2) FY2013→FY2016は5社すべて+5.0〜+7.2pt、FY2020→FY2023は−0.1〜−8.2pt。(3) 総合建設・空調設備・電気通信工事の9社すべて。",
+  "reasoning": "教材5.3（G25-0051, G25-0052, G25-0053）。",
+  "prerequisites": [
+   "教材5.3節の内容"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G25-0051（reports/general/25_ALL.md L89-89）；G25-0052（reports/general/25_ALL.md L90-90）；G25-0053（reports/general/25_ALL.md L91-91）",
+  "evidence_ids": [
+   "C-XG-001",
+   "S-XG-001",
+   "C-GCN-G-008",
+   "C-XG-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "デフレーターの値を発行体の開示と考えやすい。公的統計で独立原典である。",
+  "conditions": "9社すべての上昇は、建設が回復局面の上端にあるという考察の根拠になる（6.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q121",
+  "answer": "K-MARUBENI-GR-02：持分増加の66.4%が資本性調達（V-ALL-G-007、contradicts）。K-SOJITZ-GR-02：損失下で優先株と総資産−20.4%（V-ALL-G-008、contradicts）。K-SUMITOMO_CORP-GR-001：比率回復の約91%が分母の縮小（V-ALL-G-009、contradicts）。これらはH-VAL-G-01の経路(iv)資本性調達・(iii)分母の縮小として取り込まれた。ただし3件でH-VAL-G-01を確認したV-ALL-G-014は標本内のためsupportsからinconclusiveに訂正された。",
+  "reasoning": "教材11.1の表4（G25-0234〜G25-0237）と9.4。",
+  "prerequisites": [
+   "教材11.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "9.4"
+  ],
+  "original_location": "G25-0234（reports/general/25_ALL.md L365-365）；G25-0235（reports/general/25_ALL.md L366-366）；G25-0236（reports/general/25_ALL.md L367-367）；G25-0237（reports/general/25_ALL.md L368-368）",
+  "evidence_ids": [
+   "K-MARUBENI-GR-02",
+   "V-ALL-G-007",
+   "C-MARUBENI-GR-005",
+   "K-SOJITZ-GR-02",
+   "V-ALL-G-008",
+   "C-SOJITZ-GR-001",
+   "K-SUMITOMO_CORP-GR-001",
+   "V-ALL-G-009",
+   "C-SUMITOMO_CORP-GR-003",
+   "V-ALL-G-014",
+   "V-ALL-GF-007"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-04",
+   "H-VAL-G-01"
+  ],
+  "common_errors": "3件がH-VAL-G-01を支持したと数えやすい。形成に使ったデータで、検証件数に数えない。",
+  "conditions": "H-TRG-G-04は旧版で、現行の結論として使わない（9.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q122",
+  "answer": "経常的項目−672億円、一過性+913億円で、前年差では経常的な悪化が主導した。5社の−30%減益年は一過性主導5件・実態主導1件・条件付き1件（双日）。判定はV-ALL-G-005→V-ALL-GF-009でmixedのまま変わらない（双日を実態主導に数えた点を訂正）。",
+  "reasoning": "教材11.1の表4（G25-0232）と12.2（G25-0245）。",
+  "prerequisites": [
+   "教材11.1節の内容"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.2"
+  ],
+  "original_location": "G25-0232（reports/general/25_ALL.md L363-363）；G25-0245（reports/general/25_ALL.md L380-383）",
+  "evidence_ids": [
+   "K-MARUBENI-GR-01",
+   "V-ALL-G-005",
+   "V-ALL-GF-009",
+   "C-ALL-G-006",
+   "V-ALL-GF-004"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-03",
+   "H-VAL-G-03"
+  ],
+  "common_errors": "訂正で判定まで変わったと考えやすい。",
+  "conditions": "H-TRG-G-03の反証条件は発動せず、分岐はH-VAL-G-03が取り込み済みだが、H-VAL-G-03の独立の検証はまだない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q123",
+  "answer": "少数社の探索的な結果で、n=12〜21・66対の探索のため因果を示さず、株価の系列は2000年以降の月次で他の変数と年度が揃わないため。株価の長期上昇は業界をまたいで収益性（ROE）と連関し、業界内では利益率との連関が強い、とまとめる。",
+  "reasoning": "教材7.7（G25-0203, G25-0204, G25-0205）。",
+  "prerequisites": [
+   "教材7.7節の内容"
+  ],
+  "textbook_sections": [
+   "7.7"
+  ],
+  "original_location": "G25-0203（reports/general/25_ALL.md L317-317）；G25-0204（reports/general/25_ALL.md L318-318）；G25-0205（reports/general/25_ALL.md L319-319）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "補正後に残る対を因果関係と読みやすい。",
+  "conditions": "旧版が業界内の構造とした給与と労働生産性の正の関係は、現行値で確認できない（G25-0203）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G25-Q124",
+  "answer": "2011年3月期10.5%、第88期5.1%、第89期7.5%、第90期10.5%、2015年3月期14.6%。2012年に機構の1兆円出資による優先株を発行した。第89期の純資産増加は当期純損失の下で生じており、利益蓄積による回復はFY2013以降である。経路は外部資本（国の制度）。",
+  "reasoning": "教材5.2（G25-0043, G25-0044）。",
+  "prerequisites": [
+   "教材5.2節の内容"
+  ],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "G25-0043（reports/general/25_ALL.md L79-79）；G25-0044（reports/general/25_ALL.md L80-80）",
+  "evidence_ids": [
+   "C-XG-007",
+   "C-XG-008",
+   "C-XG-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "第89期の上昇を利益の回復によると読みやすい。",
+  "conditions": "経路の分解には算出と解釈が含まれ、東電の項は証拠が「弱」（5.2の注意）。東電の資本はH-ALL-G-01の対象外（14.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

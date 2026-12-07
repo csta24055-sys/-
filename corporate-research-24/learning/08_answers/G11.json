@@ -515,7 +515,7 @@
    "5.4",
    "7.2"
   ],
-  "original_location": "G11-0055（reports/general/11_MISI.md L90-90）；G11-0056（reports/general/11_MISI.md L92-92）；G11-0057（reports/general/11_MISI.md L93-93）；G11-0163（reports/general/11_MISI.md L341-341）",
+  "original_location": "G11-0055（reports/general/11_MISI.md L90-90）；G11-0056（reports/general/11_MISI.md L92-92）；G11-0057（reports/general/11_MISI.md L93-93）；G11-0163（reports/general/11_MISI.md L341-341）；G11-0242（reports/general/11_MISI.md L542-545）",
   "evidence_ids": [
    "C-MISI-G-021",
    "C-MISI-GR-004",
@@ -1070,8 +1070,10 @@
    "5.8",
    "6.3"
   ],
-  "original_location": "G11-0092（reports/general/11_MISI.md L169-169）；G11-0093（reports/general/11_MISI.md L170-170）；G11-0094（reports/general/11_MISI.md L172-172）；G11-0097（reports/general/11_MISI.md L180-184）",
+  "original_location": "G11-0091（reports/general/11_MISI.md L165-165）；G11-0092（reports/general/11_MISI.md L169-169）；G11-0093（reports/general/11_MISI.md L170-170）；G11-0094（reports/general/11_MISI.md L172-172）；G11-0097（reports/general/11_MISI.md L180-184）",
   "evidence_ids": [
+   "C-MISI-GF-001",
+   "C-MISI-GF-002",
    "M-MISI-GF-001",
    "M-MISI-GF-002",
    "M-MISI-GF-003",
@@ -1082,9 +1084,7 @@
    "M-MISI-GF-009",
    "M-MISI-GF-010",
    "M-MISI-GF-011",
-   "C-MISI-GF-001",
    "C-MISI-GF-003",
-   "C-MISI-GF-002",
    "V-TRS-G-005"
   ],
   "hypothesis_ids": [],
@@ -1887,14 +1887,14 @@
  },
  {
   "id": "G11-Q080",
-  "answer": "ａ：鋼材の価格・数量、期中平均レート、期末レート　ｂ：収益（取扱額）　ｃ：運転資本　ｄ：自己資本　ｅ：販管費（人件費の基底＋為替換算＋買収範囲）　ｆ：北米鋼管・北米建材・国内加工・販売・その他海外　ｇ：親会社2社による商権・人員・資本・承認",
+  "answer": "ａ：鋼材の価格・数量、期中平均レート、期末レート　ｂ：収益（取扱額）　ｃ：運転資本　ｄ：自己資本　ｈ：利幅　ｅ：販管費（人件費の基底＋為替換算＋買収範囲）　ｆ：北米鋼管・北米建材・国内加工・販売・その他海外　ｇ：親会社2社による商権・人員・資本・承認",
   "reasoning": "教材3.3・13.2の表7（G11-0209〜G11-0216）による。",
   "prerequisites": [],
   "textbook_sections": [
    "3.3",
    "13.2"
   ],
-  "original_location": "G11-0209（reports/general/11_MISI.md L459-459）；G11-0210（reports/general/11_MISI.md L460-460）；G11-0211（reports/general/11_MISI.md L461-461）；G11-0212（reports/general/11_MISI.md L462-462）；G11-0214（reports/general/11_MISI.md L464-464）；G11-0215（reports/general/11_MISI.md L465-465）；G11-0216（reports/general/11_MISI.md L466-466）",
+  "original_location": "G11-0209（reports/general/11_MISI.md L459-459）；G11-0210（reports/general/11_MISI.md L460-460）；G11-0211（reports/general/11_MISI.md L461-461）；G11-0212（reports/general/11_MISI.md L462-462）；G11-0213（reports/general/11_MISI.md L463-463）；G11-0214（reports/general/11_MISI.md L464-464）；G11-0215（reports/general/11_MISI.md L465-465）；G11-0216（reports/general/11_MISI.md L466-466）",
   "evidence_ids": [
    "C-TRS-G-019",
    "C-MISI-G-051",
@@ -1904,6 +1904,7 @@
    "C-MISI-GF-001",
    "C-MISI-GF-002",
    "C-MISI-GF-003",
+   "C-MISI-GR-001",
    "C-MISI-GR-002",
    "C-MISI-GR-007",
    "C-MISI-GR-009"
@@ -2681,6 +2682,82 @@
   "common_errors": "北米の建設需要などを会社の挙げる外部環境と混同しやすい。",
   "conditions": "外部環境の利益への寄与は独立した市況統計で裏付けられていない（G11-0160）。",
   "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G11-Q106",
+  "answer": "FY2022は13,388÷36,913≒0.363（FY2020は8,006÷16,300≒0.491）。k は一定ではなく、表7の範囲0.36〜0.49は FY2020の値を含めた幅で、H-TRS-G-04 の要旨の0.36〜0.40より広い。",
+  "reasoning": "教材5.5の表2（G11-0081, G11-0083）と派生値（G11-0088）、13.2の表7と k の注意（G11-0211）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5",
+   "13.2"
+  ],
+  "original_location": "G11-0081（reports/general/11_MISI.md L154-154）；G11-0083（reports/general/11_MISI.md L156-156）；G11-0088（reports/general/11_MISI.md L162-162）；G11-0211（reports/general/11_MISI.md L461-461）",
+  "evidence_ids": [
+   "C-TRS-G-017",
+   "M-MISI-G-001",
+   "M-MISI-G-003",
+   "M-TRS-G-138",
+   "M-TRS-G-139",
+   "M-MISI-G-031",
+   "M-MISI-G-037",
+   "M-MISI-G-007",
+   "M-MISI-G-009",
+   "M-MISI-G-020",
+   "M-TRS-G-141",
+   "M-MISI-G-033",
+   "M-MISI-G-039",
+   "C-TRS-G-018"
+  ],
+  "hypothesis_ids": [
+   "H-TRS-G-04"
+  ],
+  "common_errors": "k を固定の定数と思い込みやすい。",
+  "conditions": "C₁ ≈ k×F は近似で、k の変動自体も観測値として扱う。",
+  "check": {
+   "expr": "13388/36913",
+   "expected": "0.363",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G11-Q107",
+  "answer": "約−1.71%（原本の期首比−1.7%）。円安で収益が増えたのに、期末残高で測る運転資本は増えなかった。為替の測定時点の違い（期中平均は円安・期末は円高）によるとみられる。",
+  "reasoning": "教材5.5の表2（G11-0086, G11-0087）：(11,926−12,134)÷12,134×100≒−1.71。教材5.7（G11-0071）は期首比−1.7%、教材7.3（G11-0167）はこの観測を測定時点の違いによるとみる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.5",
+   "5.7",
+   "7.3"
+  ],
+  "original_location": "G11-0086（reports/general/11_MISI.md L159-159）；G11-0087（reports/general/11_MISI.md L160-160）；G11-0071（reports/general/11_MISI.md L128-132）；G11-0167（reports/general/11_MISI.md L347-347）",
+  "evidence_ids": [
+   "C-TRS-G-017",
+   "M-MISI-G-016",
+   "M-MISI-G-018",
+   "M-MISI-G-023",
+   "M-MISI-G-025",
+   "M-MISI-G-036",
+   "M-MISI-G-042",
+   "C-MISI-G-023",
+   "M-MISI-G-049",
+   "M-MISI-G-050",
+   "M-TRS-G-143",
+   "M-TRS-G-144",
+   "M-MISI-G-051",
+   "C-MISI-GR-005",
+   "C-TRS-G-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "収益が増えた期は運転資本も増えると思い込みやすい。",
+  "conditions": "FY2026上期は半期の値で、収益16,639億円は年度の値と直接比べられない。",
+  "check": {
+   "expr": "(11926-12134)/12134*100",
+   "expected": "-1.71",
+   "tolerance": 0.01
+  },
   "assumed_values_note": ""
  }
 ]

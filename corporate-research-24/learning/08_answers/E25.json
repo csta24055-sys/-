@@ -1,0 +1,2059 @@
+[
+ {
+  "id": "E25-Q001",
+  "answer": "①各社がその技術の価値連鎖のどこにいるか。②技術判断と知識がどの法人の名義に現れるか。③運用炭素と採算の変動がどの会計回路で決まるか。",
+  "reasoning": "1.1 は原本の問いを、価値連鎖上の位置・技術判断と知識の名義・運用炭素と採算の会計回路の3点として示す（原本 E25-0002）。17.1 の「対象と問い」も同じ3点でまとめる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.1"
+  ],
+  "original_location": "E25-0002（reports/equipment/25_ALL.md L7-7）",
+  "evidence_ids": [
+   "V-KRV2-E-001",
+   "V-KRV2-E-002",
+   "V-KRV2-E-003",
+   "V-KRV2-E-004",
+   "V-KRV2-E-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「24社の優劣を比べる」「投資判断を示す」を問いに含める誤り。原本は企業の優劣や投資判断を示さない（E25-0272）。",
+  "conditions": "原本は会社別報告24本の要約ではなく、正本台帳を再集計・再解析したものである（E25-0002）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q002",
+  "answer": "直接：本体が第三者に設備技術（設計・施工・運転・保守）を提供して収益を得る関係。間接：子会社・関連会社・資本関係を介する関係。潜在：資産・素材・取引はあるが設備技術の提供が観測されない関係。非関連：台帳の範囲で設備技術の事業が観測されない関係。未確認：判定に必要な記録がない関係。",
+  "reasoning": "3.1 の用語の定義による（原本 E25-0030）。直接の定義に「設計・施工」が含まれることが、7.1・11.5 で結論1の一致が独立の検定にならない理由として効いてくる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.1"
+  ],
+  "original_location": "E25-0030（reports/equipment/25_ALL.md L46-46）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「潜在」と「非関連」を混同する誤り。潜在は資産・素材・取引はあるが技術提供が観測されない場合、非関連は設備技術の事業自体が台帳の範囲で観測されない場合である。",
+  "conditions": "区分は建物の空調・熱源設備の領域で判定する。発電所・鋼材加工拠点・IT 機器・産業用冷凍は領域外である（E25-0030）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q003",
+  "answer": "O は役割はあるが建物空調・熱源の領域外であること、Q は本体の候補（方針の記載のみで実施は未確認）を表す。領域外を O とした結果、W7 版の「本体の役割が自社施設の運転・保守にとどまる4社」は該当0社となり撤回された。",
+  "reasoning": "3.1 が符号の意味を示す（原本 E25-0101）。2.4 は RUN-ALL-EF-02 がコードブック（領域外 O、本体候補 Q を追加）で再符号化したと説明する（E25-0027）。4.4 は、W7 版の「4社」が発電所・鋼材加工拠点・IT 設備の運営という領域外の符号と根拠の見当たらない東京電力HD の本体保守を含んでいたため、O とすると0社になり撤回されたと説明する（E25-0126）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.1",
+   "4.3",
+   "4.4"
+  ],
+  "original_location": "E25-0101（reports/equipment/25_ALL.md L145-145）；E25-0027（reports/equipment/25_ALL.md L41-41）；E25-0126（reports/equipment/25_ALL.md L174-174）",
+  "evidence_ids": [
+   "C-ALL-EF-001",
+   "C-ALL-E-006",
+   "C-EXEO-EF-001",
+   "C-EXEO-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Q を「本体が実施している」と読む誤り。Q は方針の記載のみで実施は未確認である。",
+  "conditions": "符号は単一の担当がコードブックに従って付けたもので、第二の符号化者との一致率は測っていない（E25-0168）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q004",
+  "answer": "FY≤2019 と FY≥2020 の暦区分を指す。投入物価（の指数）を測った区分ではない。",
+  "reasoning": "3.2 と 10.3 は「局面」を FY≤2019 と FY≥2020 の暦区分とし、投入物価を測った区分ではないと明記する（原本 E25-0030）。14.1 も限界として同じ点を挙げる（E25-0257）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "3.2",
+   "10.3"
+  ],
+  "original_location": "E25-0030（reports/equipment/25_ALL.md L46-46）；E25-0257（reports/equipment/25_ALL.md L383-383）",
+  "evidence_ids": [
+   "C-ALL-EF-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「局面」の語から、投入物価上昇期と平常期を物価指数で分けたと考える誤り。W7 版の「空調専業の遅れは投入物価上昇局面に限られる」はまさにこの誤りで、判定保留に改められた（E25-0182）。",
+  "conditions": "期間依存を改めて問うには、公的な投入物価指数で局面を事前に定義する必要がある（E25-0195, E25-0264）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q005",
+  "answer": "誤り。原本の「支持」は反証条件を生き延びたことを意味し、真であることの確定ではない。",
+  "reasoning": "1.2 の読み方の注意と 17.2 は、原本で「支持」は「反証条件を生き延びた」ことを意味し、真であることの確定ではないと説明する（原本 E25-0030）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "1.2",
+   "17.2"
+  ],
+  "original_location": "E25-0030（reports/equipment/25_ALL.md L46-46）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "日常語の「支持された＝正しいと分かった」と読む誤り。",
+  "conditions": "同様に「登録済み・現行」も、予測と反証条件が台帳に登録された現行仮説という意味で、正しいと確かめられたという意味ではない（9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q006",
+  "answer": "①直接→直接の11社 ②間接→直接の7社 ③0社（伊藤忠は未確認）。",
+  "reasoning": "4.4 の表は直接→直接11、間接→直接7、他の6つの組合せが各1社を示す（原本 E25-0126）。同じ節は、本体が設計または施工を担う11社は11社とも本体が直接接続し、担わない13社では本体の直接接続は0社（伊藤忠は未確認）とする（E25-0126）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "E25-0126（reports/equipment/25_ALL.md L174-174）",
+  "evidence_ids": [
+   "C-ALL-EF-001",
+   "C-ALL-E-006",
+   "C-EXEO-EF-001",
+   "C-EXEO-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "間接→直接の7社を「本体で直接接続する会社」に数える誤り。本体は間接で、直接になるのはグループの水準である。",
+  "conditions": "これは RUN-ALL-EF-02 の再符号化後の観測事実で、単一の担当による符号化である（E25-0168）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q007",
+  "answer": "イ",
+  "reasoning": "7.1 は、直接接続の定義（本体が第三者に設計・施工・運転・保守を提供して収益を得る）が設計・施工の役割を含むため、一致は半ば定義上当然で独立の検定ではないと説明する（原本 E25-0267, E25-0132）。アは誤り：第二の符号化者との一致率は測っていない（10.5、E25-0168）。ウは誤り：W7 版の「例外エクシオ」は符号の誤りで、再符号化後は例外でない（E25-0267）。エは誤り：業種規則の例外も0〜1社である（7.1、11.5）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.1",
+   "11.5"
+  ],
+  "original_location": "E25-0267（reports/equipment/25_ALL.md L397-397）；E25-0132（reports/equipment/25_ALL.md L185-185）",
+  "evidence_ids": [
+   "C-ALL-EF-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-07"
+  ],
+  "common_errors": "ウを選ぶ誤り。「例外はエクシオ」は W7 版の記述で、訂正された。",
+  "conditions": "役割による整理の優位は、登録仮説 H-ALL-E-07 の事前分類による検定で問うとされ、まだ示されていない（E25-0267, E25-0189）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q008",
+  "answer": "①再符号化（エクシオ直接、伊藤忠未確認）の版で、クラスタ規則の例外は三菱地所設計。②役割規則0、クラスタ規則2（伊藤忠、三菱地所設計）、業種規則1（伊藤忠）。③設計事務所（三菱地所設計）を不動産と同じ区分に置いたクラスタの粒度による。",
+  "reasoning": "11.5 の表の各行（原本 E25-0129, E25-0131）と、原本の読み方「クラスタ規則との差は、設計事務所を不動産と同じ区分に置いたクラスタの粒度による」（E25-0132）による。規則の定義は 3.1（E25-0128）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.5"
+  ],
+  "original_location": "E25-0128（reports/equipment/25_ALL.md L180-180）；E25-0129（reports/equipment/25_ALL.md L181-181）；E25-0130（reports/equipment/25_ALL.md L182-182）；E25-0131（reports/equipment/25_ALL.md L183-183）；E25-0132（reports/equipment/25_ALL.md L185-185）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "③を「業種で分けると構造が見えないから」と答える誤り。原本は業種規則と役割規則の例外数の差は最大1社で、符号化の幅の中にあるとしている。",
+  "conditions": "比較は標本内（RUN-ALL-EF-02）の観測事実である（E25-0127）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q009",
+  "answer": "役割規則と業種規則の例外数の差は、符号の版によって0〜1社で最大1社にとどまり、エクシオの最新期や伊藤忠の Q の扱いといった符号化の幅の中にある。クラスタ規則との差はクラスタの粒度によるものである。さらに直接接続の定義が設計・施工の役割を含むので、役割規則との一致は符号化の整合の確認にとどまる。したがって役割の方が少ない例外で整理できるとは言えない。",
+  "reasoning": "11.5 の原本の読み方1〜4（原本 E25-0132）と表の行（E25-0130, E25-0131）による。16.4 はこの言い換えを「原本は『とは言えない』と結論している」と誤りの例に挙げる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.5",
+   "15.1",
+   "16.4"
+  ],
+  "original_location": "E25-0132（reports/equipment/25_ALL.md L185-185）；E25-0130（reports/equipment/25_ALL.md L182-182）；E25-0131（reports/equipment/25_ALL.md L183-183）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ALL-E-07"
+  ],
+  "common_errors": "クラスタ規則の例外（最大2社）と役割規則（0〜1社）を比べて「役割が優れる」とする誤り。クラスタ規則の例外は設計事務所の区分の粒度による。",
+  "conditions": "役割の優位は H-ALL-E-07 の予測として扱い、事前分類による検定を待つ（E25-0189）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q010",
+  "answer": "①エクシオの本体の直接施工の記載（第62〜64期、FY2015〜17、C-EXEO-EF-001）を見落とした符号の誤りだったため。再符号化で本体は直接となり例外でなくなった。②最新期（第65期以降）の有報は本体・子会社の区分を示さないので、エクシオを未確認とすれば例外は1社に戻る。③施工の役割を持つ本体なのに空調文献が0件で、M1′ の反例候補とされる。",
+  "reasoning": "4.4 と 12.8 は「例外エクシオ」が本体の直接施工の記載の見落としによる符号の誤りで、最新期を未確認とすれば例外は1社に戻ると説明する（原本 E25-0126, E25-0125）。15.4 はエクシオを M1′ では空調文献0件の反例候補とする（E25-0147）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4",
+   "12.8",
+   "15.4"
+  ],
+  "original_location": "E25-0126（reports/equipment/25_ALL.md L174-174）；E25-0147（reports/equipment/25_ALL.md L210-210）；E25-0125（reports/equipment/25_ALL.md L172-172）",
+  "evidence_ids": [
+   "C-ALL-EF-001",
+   "C-ALL-E-006",
+   "C-EXEO-EF-001",
+   "C-EXEO-EF-002",
+   "C-XE-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「M6 で例外でなくなったので、どのモデルでも整合する」と考える誤り。M1′ では反例候補として残る。",
+  "conditions": "エクシオの最新期の本体・子会社の施工区分は未確認事項である（14.3、E25-0258）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q011",
+  "answer": "誤り。領域外を O とする再符号化で該当は0社となり、W7 版の「4社」は撤回された。このため H-ALL-E-07 の後段には検定の対象がない。",
+  "reasoning": "4.4 と 12.8 は「4社」が領域外の符号と根拠のない東京電力HD の本体保守を含んでいたため撤回されたとする（原本 E25-0126）。9.7 は H-ALL-E-07 の後段について、再符号化で該当社が0社となり検定の対象がないとする（E25-0189）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.4",
+   "9.7",
+   "12.8"
+  ],
+  "original_location": "E25-0126（reports/equipment/25_ALL.md L174-174）；E25-0189（reports/equipment/25_ALL.md L275-275）",
+  "evidence_ids": [
+   "C-ALL-EF-001",
+   "C-ALL-E-006",
+   "C-EXEO-EF-001",
+   "C-EXEO-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-07"
+  ],
+  "common_errors": "W7 版の記述を現行の観測と取り違える誤り。",
+  "conditions": "H-ALL-E-07 は登録済み・現行だが検証記録はない（9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q012",
+  "answer": "未確認→間接。本体の社内カンパニーが神宮外苑地区の熱供給プラントの設計・建設・運転を具体的対応に掲げるが（C-ITOCHU-EF-001）、実施主体と実績が未確認なので、本体は候補 Q とされ接続は未確認となった。",
+  "reasoning": "4.3 の表の伊藤忠の行（原本 E25-0110）、2.3 の AUD-EQU-ITOCHU-01 による再符号化（E25-0015）、4.5 の未確認の説明（E25-0137）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3",
+   "4.5"
+  ],
+  "original_location": "E25-0110（reports/equipment/25_ALL.md L157-157）；E25-0015（reports/equipment/25_ALL.md L27-27）；E25-0137（reports/equipment/25_ALL.md L192-192）",
+  "evidence_ids": [
+   "C-ITOCHU-EF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "伊藤忠を総合商社なので「間接→直接」と業種から推定する誤り。",
+  "conditions": "伊藤忠の Q を本体の実施とみなすと、業種規則の例外が1社（伊藤忠）になる（11.5、E25-0131）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q013",
+  "answer": "事実の食い違いではなく、定義や領域の差である。中部電力は個別報告が研究所の空調研究も「直接」に含めるが、原本の定義では研究は直接に入らない。兼松は個別報告が「直接（非施工型）」とするが、産業冷凍の JCM・工場診断は建物空調・熱源の領域外（O）と子会社（S）として扱われ、本体は潜在となる。伊藤忠丸紅鉄鋼は個別報告の「間接」がテナントとしての受益と算定支援の仲介で、統合の定義と異なり潜在となる。",
+  "reasoning": "4.3 の「個別報告との差」の列（原本 E25-0104 ほか）と、4.5 の「差は領域・定義が異なるための差で、事実の食い違いではない」（E25-0135）による。15.6 も同じ注意を挙げる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.3",
+   "4.5",
+   "15.6"
+  ],
+  "original_location": "E25-0104（reports/equipment/25_ALL.md L151-151）；E25-0135（reports/equipment/25_ALL.md L190-190）",
+  "evidence_ids": [
+   "C-CHUBU-ER-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "統合報告が個別報告の誤りを正したと読む誤り。定義が違うだけである。",
+  "conditions": "兼松・伊藤忠丸紅鉄鋼は読める一次資料の主張が少なく（伊藤忠丸紅鉄鋼は役割表で0件）、判定の確度が低い（E25-0137, E25-0149）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q014",
+  "answer": "グループでは空調会社（Ellis Air など）を保有し、グループの水準では設備技術を提供しているから。本体の有報上の不在とグループの直接接続は同時に成り立つので、本体とグループを分けて書かないと、本体の不在から「設備技術と無関係」と誤って結論してしまう。",
+  "reasoning": "6.5 は、双日の本体の有報上の不在とグループの直接接続が同時に成り立つことを示す（原本 E25-0136）。4.1 は、原本の第二の問いが技術判断と知識の名義であり、同じグループでも本体と子会社で答えが変わるため本体を分析単位にすると説明する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.5",
+   "4.1"
+  ],
+  "original_location": "E25-0136（reports/equipment/25_ALL.md L191-191）",
+  "evidence_ids": [
+   "C-JPOWER-E-043",
+   "C-SOJITZ-E-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本体の有報に語が出ないことから「非関連」とする誤り。",
+  "conditions": "双日の本体の役割は資金（P）で、設計・施工は子会社（S）である（4.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q015",
+  "answer": "①大成の−7.69ポイント ②三機の−0.09ポイント ③総合建設5社は−1.66〜−9.11ポイント、専門工事3社は−0.09〜+4.01ポイント。",
+  "reasoning": "5.1 の表（原本 E25-0031）と、清水を含めた幅のまとめ（E25-0174）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "E25-0031（reports/equipment/25_ALL.md L51-51）；E25-0174（reports/equipment/25_ALL.md L256-256）",
+  "evidence_ids": [
+   "C-ALL-E-005",
+   "C-ALL-EF-003",
+   "C-EXEO-ER-017",
+   "C-EXEO-ER-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "専門工事3社をすべて上昇と読む誤り。三機はわずかに低下している。",
+  "conditions": "利益率の定義は会社で異なるため変化幅のみを比較する（14.1、E25-0257）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q016",
+  "answer": "−9.11ポイント。総合建設5社の幅のうち、低下が最も大きい端（−9.11）にあたる。",
+  "reasoning": "−0.99−8.12＝−9.11。5.1 の清水の記述（原本 E25-0031）と、清水を含めた5社の幅−1.66〜−9.11ポイント（E25-0174）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.1",
+   "11.1"
+  ],
+  "original_location": "E25-0031（reports/equipment/25_ALL.md L51-51）；E25-0174（reports/equipment/25_ALL.md L256-256）",
+  "evidence_ids": [
+   "C-ALL-E-005",
+   "C-ALL-EF-003",
+   "C-EXEO-ER-017",
+   "C-EXEO-ER-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "8.12−0.99＝7.13 と、符号を見落とす誤り。",
+  "conditions": "清水は FY2024 に回復し、低下は投入物価上昇の本格化前の FY2020〜21 に始まった（V-SHIMIZU-ER-008）。",
+  "check": {
+   "expr": "-0.99-8.12",
+   "expected": "-9.11",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q017",
+  "answer": "最新年度（FY2022→2025）は利益率が清水を含め全社上昇する回復局面にあるため、分岐が見えない。また FY2025 には算定定義・基準・対象ガスの変更が4社で重なり、単年比較は算定の変更と実体の変化を混同しやすい。そこで原本は、構造の判定を原則として全期間（または局面別）の記録で行い、最新年度は局面の位置づけとして扱う。分岐の機構（元請の吸収か、受注時の低採算受注・受注選別か）は識別できていない。",
+  "reasoning": "6.1 の3点の考察（原本 E25-0041）と 7.4 の結論4（E25-0270）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.1",
+   "7.4"
+  ],
+  "original_location": "E25-0041（reports/equipment/25_ALL.md L65-65）；E25-0270（reports/equipment/25_ALL.md L400-400）",
+  "evidence_ids": [
+   "C-ALL-E-005",
+   "C-TAKASAGO-ER-007",
+   "C-TAKASAGO-ER-004",
+   "C-JPOWER-E-019",
+   "C-SUMITOMO_CORP-ER-002",
+   "C-TAKENAKA-ER-002",
+   "C-GCN-E-021",
+   "C-TOBU_REAL_ESTATE-ER-006",
+   "C-ALL-EF-003"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-02",
+   "H-ALL-EF-08"
+  ],
+  "common_errors": "最新年度で分岐が見えないことを「分岐はなかった」と読む誤り、または分岐の機構が「元請による吸収」と確定したと読む誤り。",
+  "conditions": "機構の候補は H-ALL-E-02（吸収）と競合仮説 H-ALL-EF-08（受注時の価格設定）で、どちらも登録済み・未検証である（9.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q018",
+  "answer": "イ",
+  "reasoning": "5.3 は FY2022→2025 に総合建設3社（鹿島・大成・大林）と専門工事3社が上昇し、清水も+3.02ポイントであったとする（原本 E25-0036）。7.4 も清水を含め全社上昇とする（E25-0270）。アは誤り：約5.8%は営業利益率で、利益の定義が違うため比較に含めていない（E25-0036）。ウは誤り：移された電力は主に IT 機器のもので、建物設備の実例とは言えない（E25-0039, E25-0152）。エは誤り：揚水動力用電力を全量 Scope2 に計上した算定定義の変更による（E25-0039）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "7.4",
+   "15.4"
+  ],
+  "original_location": "E25-0036（reports/equipment/25_ALL.md L58-58）；E25-0039（reports/equipment/25_ALL.md L61-61）；E25-0152（reports/equipment/25_ALL.md L215-215）；E25-0270（reports/equipment/25_ALL.md L400-400）",
+  "evidence_ids": [
+   "C-ALL-E-005",
+   "C-KANDENKO-ER-011",
+   "C-EXEO-ER-017",
+   "C-SHIMIZU-EF-001",
+   "C-SHIMIZU-ER-006",
+   "C-TAKENAKA-E-037",
+   "C-JPOWER-E-019",
+   "C-SUMITOMO_CORP-ER-002",
+   "C-SUMITOMO_CORP-EF-002",
+   "C-TAKENAKA-ER-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "アを選ぶ誤り。竹中の値は連結経常利益率ではない。",
+  "conditions": "FY2025 は算定定義・対象ガスの変更が集中しており、単年比較で構造を判断しない（E25-0270）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q019",
+  "answer": "約5.75%（約5.8%）。パネルの定義である連結経常利益率が設備層の台帳に無く、利益の定義が違うため。",
+  "reasoning": "929÷16,147×100≒5.75。5.3 は原本の計算で営業利益率は約5.8%に上がったが、利益の定義が違うため比較に含めていないとする（原本 E25-0036）。15.7 も同じ注意を挙げる。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "15.7"
+  ],
+  "original_location": "E25-0036（reports/equipment/25_ALL.md L58-58）",
+  "evidence_ids": [
+   "C-ALL-E-005",
+   "C-KANDENKO-ER-011",
+   "C-EXEO-ER-017",
+   "C-SHIMIZU-EF-001",
+   "C-SHIMIZU-ER-006",
+   "C-TAKENAKA-E-037"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業利益率と経常利益率を同じものとして他社の値と並べる誤り。",
+  "conditions": "竹中の FY2025 の連結経常利益率は未確認事項である（14.3）。",
+  "check": {
+   "expr": "929/16147*100",
+   "expected": "5.75",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q020",
+  "answer": "約12.5%。有報の注記の「中部電力グループ」は中部電力・パワーグリッド・ミライズの3社に限られ、中部電力100%子会社でエネルギー設備の設計・運転を行うシーエナジーの発注は一般民間に入るため、グループ全体への比率はこれ以上でありうる（下限値）。",
+  "reasoning": "2,466÷19,762×100≒12.48。5.3 の記述（原本 E25-0038）と、9.5 の「グループのエネルギーサービス子会社の発注を含む広義の比率は台帳から計算できない」（E25-0143）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "9.5"
+  ],
+  "original_location": "E25-0038（reports/equipment/25_ALL.md L60-60）；E25-0143（reports/equipment/25_ALL.md L204-204）",
+  "evidence_ids": [
+   "C-CHUBU-E-010",
+   "C-CHUBU-E-023",
+   "C-CHUBU-E-008",
+   "C-XE-001",
+   "C-XE-002"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-04"
+  ],
+  "common_errors": "12.5%をアンカー全体への依存度の確定値と読む誤り。",
+  "conditions": "トーエネックは2024年度に中部電力の連結子会社から持分法適用関連会社になった（E25-0038）。",
+  "check": {
+   "expr": "2466/19762*100",
+   "expected": "12.48",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q021",
+  "answer": "約7.64倍。揚水動力用電力を全量 Scope2 に計上するという算定定義の変更によるもので、実体（稼働）の変化ではないため。",
+  "reasoning": "107÷14≒7.64。5.3 は電源開発が揚水動力用電力を全量 Scope2 に計上したと記す（原本 E25-0039）。15.5 は同じ FY2025 の変化でも、電源開発は算定定義、東武は調達属性の寄与と読み分ける。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.3",
+   "15.5"
+  ],
+  "original_location": "E25-0039（reports/equipment/25_ALL.md L61-61）",
+  "evidence_ids": [
+   "C-JPOWER-E-019",
+   "C-SUMITOMO_CORP-ER-002",
+   "C-SUMITOMO_CORP-EF-002",
+   "C-TAKENAKA-ER-002",
+   "C-GCN-E-021",
+   "C-TOBU_REAL_ESTATE-ER-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Scope2 の急増を電力消費の急増と読む誤り。",
+  "conditions": "FY2025 は算定定義・基準・対象ガスの変更が4社で重なった年で、単年比較は算定の変更と実体の変化を混同しやすい（6.1）。",
+  "check": {
+   "expr": "107/14",
+   "expected": "7.64",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q022",
+  "answer": "①約38.08千t ②Scope2 の減少（単体の再エネ使用量822→63,084MWh）が最大の要素で、逆算した施工高は−4.7%（−12.1〜+3.4%）にとどまるので、この年度では「活動量比例の支配」は弱いと判断した。単体以外のグループ Scope1（33.2%）の要因は未確認である。",
+  "reasoning": "83.7×0.455≒38.08。11.2 の大林組の分解（原本 E25-0175、C-ALL-E-001）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2"
+  ],
+  "original_location": "E25-0175（reports/equipment/25_ALL.md L257-257）",
+  "evidence_ids": [
+   "C-ALL-E-001",
+   "C-ALL-EF-002",
+   "C-ALL-E-002",
+   "C-KAJIMA-EF-002",
+   "C-TAKENAKA-EF-007",
+   "C-KRV2-E-003"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "common_errors": "減少の全体を施工量の減少に帰す誤り。",
+  "conditions": "単体以外のグループ Scope1 の変化要因は事実として扱っていない（14.3）。",
+  "check": {
+   "expr": "83.7*0.455",
+   "expected": "38.08",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q023",
+  "answer": "現場燃料は Scope1 の算定入力（構成要素）なので、Scope1 が燃料と同じ向きに動くのはほぼ定義上の関係であり、何の証拠にもならないから。このため旧版 H-ALL-E-03 の予測1（Scope1 の年変化の8割以上が現場燃料と同符号）はほぼ恒真で反証力がなかった。",
+  "reasoning": "11.2 は、9件中8件の同符号（鹿島0.996、竹中0.964、大林0.553）が燃料が Scope1 の算定入力であることによるほぼ定義上の関係で、活動量の証拠ではないとする（原本 E25-0175）。9.4 と 16.1 は予測1がほぼ恒真で反証力がないため H-ALL-EF-03 に改訂されたとする（E25-0185）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.2",
+   "16.1"
+  ],
+  "original_location": "E25-0175（reports/equipment/25_ALL.md L257-257）；E25-0185（reports/equipment/25_ALL.md L271-271）",
+  "evidence_ids": [
+   "C-ALL-E-001",
+   "C-ALL-EF-002",
+   "C-ALL-E-002",
+   "C-KAJIMA-EF-002",
+   "C-TAKENAKA-EF-007",
+   "C-KRV2-E-003"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-03",
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "同符号の割合が高いことを、仮説の強い支持と読む誤り。",
+  "conditions": "活動量の代理（完成工事高・延べ床・売上）と同符号は5/9で、相関は0.18〜0.71、活動量の寄与は未検証である（C-ALL-EF-002）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q024",
+  "answer": "竹中では、グループ Scope1 と連結売上高で見ると5%超の4件（2021・2023・2024・2025年）すべてで原単位項が支配し、欠けている項は活動量ではなく施工の現場燃料原単位である。鹿島が真の反例として成り立つのは FY2022 に限られ、FY2023〜FY2025 は単体 Scope1 と完成工事高が逆符号である。どちらも「総合建設の Scope1 は活動量が支配する」という一般化を支持しない。",
+  "reasoning": "7.3 の結論3（原本 E25-0269）と 11.2 の改訂と反例の扱い（E25-0175、V-KRV2-E-002・V-KRV2-E-003）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.3",
+   "11.2"
+  ],
+  "original_location": "E25-0175（reports/equipment/25_ALL.md L257-257）；E25-0269（reports/equipment/25_ALL.md L399-399）",
+  "evidence_ids": [
+   "C-ALL-E-001",
+   "C-ALL-EF-002",
+   "C-ALL-E-002",
+   "C-KAJIMA-EF-002",
+   "C-TAKENAKA-EF-007",
+   "C-KRV2-E-003"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "common_errors": "「真の反例」とされたことを、反例の主張する原因（活動量）まで認められたと読む誤り。原本は「開示事象なしに5%超動く年がある」点で有効とし、原因の部分は限定付きで扱う。",
+  "conditions": "W7 後の再検証 V-KRV-E-009・V-KRV-E-012 は軽油・現場燃料との連動を活動量の根拠としていたが、独立再検証 W7K2 で訂正された（11.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q025",
+  "answer": "①−12%（E は200から176） ②活動量項＋20、原単位項−44で、原単位項が支配した（合計−24） ③同符号ではない（活動量は増加、E は減少）。",
+  "reasoning": "E は 100×2.0＝200 から 110×1.6＝176 へ、(176−200)/200×100＝−12%。活動量項 10×2.0＝20、原単位項 (−0.4)×110＝−44。分解の考え方は 10.4（一般的な定義）と、RUN-ALL-EF-03 が Scope1 の年変化を活動量項と原単位項に分けたこと（原本 E25-0028）、H-ALL-EF-03 が施工主体でどちらが支配するかを事前に定めた代理で判定すること（9.4、E25-0191）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "10.4",
+   "9.4"
+  ],
+  "original_location": "E25-0191（reports/equipment/25_ALL.md L278-278）；E25-0028（reports/equipment/25_ALL.md L42-42）",
+  "evidence_ids": [
+   "V-KRV2-E-004"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "E が減ったことから活動量が減ったと推定する誤り。",
+  "conditions": "仮定値による練習である。原本では活動量として施工高・延べ床・売上など算定入力と独立に測る量を使い、現場燃料は活動量に数えない（E25-0191）。",
+  "check": {
+   "expr": "(110*1.6-100*2.0)/(100*2.0)*100",
+   "expected": "-12",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "A・I の値（100→110、2.0→1.6）と分解の定め方は教材用の仮定値で、実在企業のデータではない。"
+ },
+ {
+  "id": "E25-Q026",
+  "answer": "①2026〜2028年度の総合建設3社の±5%超の変化で、事前定義の活動量代理と同符号のものが半数未満なら「施工主体で活動量項が支配」を棄却する。開示事象も活動量の変化も伴わない±5%超の変化が3割以上なら全体を棄却する。②会社ごとの活動量の代理（v3 は大林組を「施工高の逆算値または連結売上」としており一つに固定していない）と、「変化あり」の閾値。③v3 は竹中・鹿島の反例を見て作られた事後の改訂なので、同じデータでの一致は支持にならない。",
+  "reasoning": "9.4 の現行 H-ALL-EF-03 の反証条件・検定前に必要なこと（原本 E25-0191）による。在標本では代理の選び方で結果が変わり（竹中・鹿島の5%超6件で33〜50%または17〜33%）、独立再検証 V-KRV2-E-004 は未決とした（E25-0191）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.4"
+  ],
+  "original_location": "E25-0191（reports/equipment/25_ALL.md L278-278）",
+  "evidence_ids": [
+   "V-KRV2-E-004"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "H-ALL-EF-03 を「検証済みの法則」として扱う誤り。状態は登録済み・現行で、検証記録は未決1件のみである。",
+  "conditions": "16.3 の区別でいえば、在標本の一致は「事後修正」「標本内の整合」にあたり、「独立の検定」ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q027",
+  "answer": "①棄却される（同符号は3/8＝37.5%で半数未満） ②棄却されない（開示事象も活動量の変化も伴わない変化は2/8＝25%で3割未満）。",
+  "reasoning": "9.4 の反証条件（原本 E25-0191）：同符号が半数未満なら「施工主体で活動量項が支配」を棄却、開示事象も活動量の変化も伴わない変化が3割以上なら全体を棄却。3÷8×100＝37.5<50、2÷8×100＝25<30。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.4"
+  ],
+  "original_location": "E25-0191（reports/equipment/25_ALL.md L278-278）",
+  "evidence_ids": [
+   "V-KRV2-E-004"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "①と②を一つの条件として扱い、「一部棄却なら全体棄却」とする誤り。",
+  "conditions": "判定には代理と「変化あり」の閾値を会社ごとに事前に固定してあることが前提である（E25-0191）。数値は仮定値である。",
+  "check": {
+   "expr": "3/8*100",
+   "expected": "37.5",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "変化8件・同符号3件・事象なし2件はすべて教材用の仮定値で、実データではない。"
+ },
+ {
+  "id": "E25-Q028",
+  "answer": "M1：H-XE-01 知識の所在、M2：H-XE-02 採算の分担、M3：H-XE-03 運用炭素の会計回路、M4：H-XE-04 アンカー顧客の二重構造、M5：H-XE-05 運用価値の帰属。",
+  "reasoning": "8.1 の表（原本 E25-0138）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.1"
+  ],
+  "original_location": "E25-0138（reports/equipment/25_ALL.md L197-197）",
+  "evidence_ids": [
+   "V-ALL-EF-003",
+   "V-KRV-E-015"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-02",
+   "H-XE-03",
+   "H-XE-04",
+   "H-XE-05"
+  ],
+  "common_errors": "H-XE-01〜05 を現行の仮説と考える誤り。いずれも旧版で、後継は H-ALL-E-01・H-ALL-E-02・H-ALL-EF-03・H-ALL-EF-04・H-ALL-EF-05 である（9.1）。",
+  "conditions": "W7 の集計の支持比率（M1 0.92〜0.94 など）は、検証の大半が各社担当による自社への当てはめである点に注意（8.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q029",
+  "answer": "①全検証0.70（n=15）、独立原典のみ0.50（n=3）、S6 0.25（n=4）。②方向の判定閾値0.50に対し独立原典のみは境界上で、取り直し後は5件・0.40と閾値を下回り、S6 では0.25と反転するから。",
+  "reasoning": "11.6 の表（原本 E25-0251）と表の読み方（E25-0256）、11.7 の取り直し後の独立原典のみ5件・0.40（E25-0239）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.6",
+   "11.7"
+  ],
+  "original_location": "E25-0251（reports/equipment/25_ALL.md L374-374）；E25-0256（reports/equipment/25_ALL.md L380-380）；E25-0239（reports/equipment/25_ALL.md L345-345）",
+  "evidence_ids": [
+   "C-ALL-E-004",
+   "C-ALL-EF-003",
+   "C-ALL-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03"
+  ],
+  "common_errors": "全検証の0.70だけを見て「安定して支持」とする誤り。",
+  "conditions": "表の数値は本統合の検証（V-ALL-E-001〜009）を加える前の値である（E25-0256）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q030",
+  "answer": "どの資料を数えるかという重みづけを変えても、検証したのが同じ担当なら判定の癖は残るので、検証者を変えないと判定が人に依存していないかを確かめられないから。S6 では H-XE-01 が n=2・0.50、H-XE-03 が n=4・0.25、H-XE-04・H-XE-05 が n=1・0.50、H-XE-02 は n=0 となり、層横断モデルの高い支持比率が各社担当による自社への当てはめに依存していることが分かった。",
+  "reasoning": "10.2 の S6 の説明（原本 E25-0026）と囲み、11.7 の検証者の独立性の数値（E25-0240）、11.6 の読み方（E25-0256）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "10.2",
+   "11.7"
+  ],
+  "original_location": "E25-0240（reports/equipment/25_ALL.md L346-346）；E25-0026（reports/equipment/25_ALL.md L40-40）；E25-0256（reports/equipment/25_ALL.md L380-380）",
+  "evidence_ids": [
+   "C-ALL-E-004",
+   "C-ALL-EF-003",
+   "C-ALL-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "重みづけの4方式で方向が保たれたことを「頑健性が確認された」と読む誤り。",
+  "conditions": "S6 の n は1〜4と小さく、その値も記述にとどまる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q031",
+  "answer": "誤り。6方式のうち S1（標本外のみ）と S5（読めない資料のみを除外）は5仮説すべてで S0 と同一で、実質4方式である。また検証者の独立性を変える S6 では、H-XE-01・03・05 が0.50以下になる。",
+  "reasoning": "8.1 の注意1と 11.6 の読み方（原本 E25-0138, E25-0256）、12.8 の撤回表「6方式で反転なし→実質4方式、検証者を限ると0.50以下」による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.1",
+   "11.6",
+   "12.8"
+  ],
+  "original_location": "E25-0256（reports/equipment/25_ALL.md L380-380）；E25-0138（reports/equipment/25_ALL.md L197-197）",
+  "evidence_ids": [
+   "C-ALL-E-004",
+   "C-ALL-EF-003",
+   "C-ALL-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "方式の数を独立な確認の回数と考える誤り。",
+  "conditions": "S1 の「標本外」は is_out_of_sample=true を指すだけで、厳密な標本外の感度ではない（2.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q032",
+  "answer": "約0.583（7/12）。閾値0.50を上回り、支持の側である。ただし検証者や原典の独立性で絞ると変わりうる。",
+  "reasoning": "(5×1＋4×0.5＋3×0)/(5＋4＋3)＝7/12≒0.583。規則は 2.5 と 11.6（原本 E25-0256）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.5",
+   "11.6"
+  ],
+  "original_location": "E25-0256（reports/equipment/25_ALL.md L380-380）",
+  "evidence_ids": [
+   "C-ALL-E-004",
+   "C-ALL-EF-003",
+   "C-ALL-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "未決2件を分母に含めて7/14＝0.50 とする誤り。",
+  "conditions": "仮定値による計算である。原本では、高い支持比率も検証者を当該社以外に限ると0.50以下になる例がある（E25-0256）。",
+  "check": {
+   "expr": "(5*1+4*0.5)/(5+4+3)",
+   "expected": "0.583",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "判定の件数（支持5・混合4・反証3・未決2）は教材用の仮定値で、実データではない。"
+ },
+ {
+  "id": "E25-Q033",
+  "answer": "H-XE-01 の W7 時点の検証20件はすべて当該社の設備層担当による自社への当てはめで、取り直し後23件のうち当該社以外による3件はすべて混合である。当該社以外の検証に限ると H-XE-01・03・05 は0.50以下（H-XE-01 は n=2・0.50）になる。独立原典に限っても H-XE-03 は0.40〜0.50で境界以下である。支持比率は重みづけを変えても概ね保たれるが、それは主に同じ担当の自社当てはめに支えられており、独立の検証では確かめられていない。",
+  "reasoning": "7.5 の結論5（原本 E25-0271）、11.4 の V-ALL-E-006→V-ALL-EF-003（E25-0179）、11.7 の独立原典と検証者の独立性（E25-0239, E25-0240）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.5",
+   "11.4",
+   "11.7"
+  ],
+  "original_location": "E25-0271（reports/equipment/25_ALL.md L401-401）；E25-0179（reports/equipment/25_ALL.md L263-263）；E25-0239（reports/equipment/25_ALL.md L345-345）；E25-0240（reports/equipment/25_ALL.md L346-346）",
+  "evidence_ids": [
+   "V-ALL-E-006",
+   "V-ALL-EF-003",
+   "V-KRV-E-001",
+   "V-KRV-E-006"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-03"
+  ],
+  "common_errors": "「層横断モデルは高い支持比率で確かめられた」とまとめる誤り（16.4 の誤りの例）。",
+  "conditions": "本統合の検証自身も同じ公開資料の再計算で、独立性は計算と判定の再現にとどまる（11.7、E25-0241）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q034",
+  "answer": "W7 版は18件としたが誤りで、訂正後は W7 時点の検証20件のすべてが自社への当てはめである。",
+  "reasoning": "11.4 の V-ALL-E-006→V-ALL-EF-003 と 12.8 の撤回表（原本 E25-0179）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.4",
+   "12.8"
+  ],
+  "original_location": "E25-0179（reports/equipment/25_ALL.md L263-263）",
+  "evidence_ids": [
+   "V-ALL-E-006",
+   "V-ALL-EF-003",
+   "V-KRV-E-001",
+   "V-KRV-E-006"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01"
+  ],
+  "common_errors": "取り直し後の23件と W7 時点の20件を混同する誤り。",
+  "conditions": "取り直し後23件のうち当該社以外による3件（V-ALL-E-006、V-KRV-E-001、V-KRV-E-006）はすべて混合である（E25-0179）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q035",
+  "answer": "①H-ALL-E-02 は固定価格請負の元請による投入物価上昇の吸収で説明し、先行指標は繰越の構成と局面で決まるとする。H-ALL-EF-08 は受注時の価格設定（低採算受注・受注選別の遅れ）で主に決まり、投入物価の上昇開始前に始まりうるとする。②H-ALL-E-02 に従えば、元請の利益率低下が専門工事会社より先に大きく現れ、空調専業の繰越比が先行指標として働く。H-ALL-EF-08 に従えば、元請の低下は物価上昇の開始前に、受注時の採算の悪化とともに始まる。③局面を公的な投入物価指数で事前に定義して判定する。",
+  "reasoning": "9.3 の両仮説の主張（原本 E25-0184, E25-0194, E25-0141）と 14.5 の条件付きの見通し（E25-0264）による。二つの仮説は同じ条件の下で異なる時期の低下を予測するので、次の局面で区別できる（14.5 の囲み）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3",
+   "14.5"
+  ],
+  "original_location": "E25-0184（reports/equipment/25_ALL.md L270-270）；E25-0194（reports/equipment/25_ALL.md L281-281）；E25-0141（reports/equipment/25_ALL.md L202-202）；E25-0264（reports/equipment/25_ALL.md L392-392）",
+  "evidence_ids": [
+   "C-ALL-E-005",
+   "C-ALL-EF-003"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-02",
+   "H-ALL-EF-08"
+  ],
+  "common_errors": "どちらか一方が既に支持されたと考える誤り。二つはまだ識別できない（V-ALL-EF-001）。",
+  "conditions": "見通しは予測ではなく条件づけで、将来の結果を約束しない（E25-0280）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q036",
+  "answer": "反証条件：平常期のみで空調専業の繰越比相関が0.5以上、または元請と専門工事会社が同方向・変化幅比0.7〜1.4で2回以上動くこと。過去データでは、局面2022→2024と2022→2025が重なっており、同方向の局面が1つしかないので「2回以上」を満たさない。",
+  "reasoning": "9.3 の反証条件（原本 E25-0184）と 11.1 の「帯は事後設定で、局面2022→2024と2022→2025は重なる。同方向の局面が1つしかないので、反証条件（2回以上）は依然として成立しない」（E25-0174）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3",
+   "11.1"
+  ],
+  "original_location": "E25-0184（reports/equipment/25_ALL.md L270-270）；E25-0174（reports/equipment/25_ALL.md L256-256）",
+  "evidence_ids": [
+   "C-ALL-EF-003",
+   "C-EXEO-ER-017",
+   "C-EXEO-ER-012"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-02"
+  ],
+  "common_errors": "重なった二つの局面を独立の2回と数える誤り。",
+  "conditions": "「局面」は暦区分である（E25-0030）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q037",
+  "answer": "0.8で、同方向かつ帯（0.7〜1.4）の中に入る。ただし反証条件は「2回以上」なので、この1回だけでは成立しない。",
+  "reasoning": "2.4÷3.0＝0.8。反証条件は 9.3（原本 E25-0184）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.3"
+  ],
+  "original_location": "E25-0184（reports/equipment/25_ALL.md L270-270）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ALL-E-02"
+  ],
+  "common_errors": "帯に入った1回で反証が成立するとする誤り。",
+  "conditions": "仮定値による練習である。局面の区切りが重なる場合は独立の回数に数えない（11.1）。",
+  "check": {
+   "expr": "2.4/3.0",
+   "expected": "0.8",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "利益率の変化（+2.4・+3.0ポイント）は教材用の仮定値で、実データではない。"
+ },
+ {
+  "id": "E25-Q038",
+  "answer": "①清水の低下は投入物価上昇の本格化前の FY2020〜21 に始まった（V-SHIMIZU-ER-008）。②大成では特命比率の上昇という受注選別の競合機構が示唆される（V-TAISEI-ER-003）。③反証条件の判定に使った中央値比0.32は利益率の定義の混合によるもので、同一定義（連結経常）の関電工との比は0.54（清水を加え0.56）であり、RUN-ALL-E-02 のコード自身の帯（0.5〜2）では「同程度」に入る。",
+  "reasoning": "11.1 の V-ALL-E-001→V-ALL-EF-001（原本 E25-0174）と 8.4 の競合仮説が必要になった理由による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "8.4",
+   "12.8"
+  ],
+  "original_location": "E25-0174（reports/equipment/25_ALL.md L256-256）",
+  "evidence_ids": [
+   "C-ALL-EF-003",
+   "C-EXEO-ER-017",
+   "C-EXEO-ER-012"
+  ],
+  "hypothesis_ids": [
+   "H-XE-02",
+   "H-ALL-EF-08"
+  ],
+  "common_errors": "方向の分岐そのものが否定されたと読む誤り。分岐は観測されるが、機構への帰属ができない。",
+  "conditions": "判定は混合で、改訂 H-ALL-E-02 と競合仮説 H-ALL-EF-08 が登録された（未検証、E25-0169）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q039",
+  "answer": "p=0.25・0.23で、差は標本誤差と区別できないと読んだ。W7 版の記述は投入物価を測らずに暦区分を局面と呼んだもので、差も標本誤差と区別できないため、空調専業の遅れの有無も期間依存も過去データでは識別できない（判定保留）。",
+  "reasoning": "11.1（原本 E25-0174、C-ALL-EF-003）と 11.4 の V-ALL-E-009→V-ALL-EF-006（E25-0182）による。独立再検証 V-KRV2-E-001 も並べ替え検定 p=0.14〜0.27でこの読みに同意した。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.1",
+   "11.4"
+  ],
+  "original_location": "E25-0174（reports/equipment/25_ALL.md L256-256）；E25-0182（reports/equipment/25_ALL.md L266-266）",
+  "evidence_ids": [
+   "C-ALL-EF-003",
+   "C-EXEO-ER-017",
+   "C-EXEO-ER-012"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-007"
+  ],
+  "common_errors": "相関の値の差（負→正）の大きさだけで期間依存があると結論する誤り。点数が少なく、p 値が大きい。",
+  "conditions": "採算の部分期間は4〜8点で、相関は記述統計にとどまる（14.1、E25-0257）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q040",
+  "answer": "①空調専業の繰越比(t−1)との正の相関が FY2020 以降に限られ、FY2019 以前は−0.04・−0.34であることを、H-VAL-E-007 への反例として返却した。②V-ALL-EF-006 は発見元系列の訂正記録で独立の再検証ではないため、統括が差し戻した（AUD-ALL-EQU-R-02）。③真の反例ではないとした（判定は未決）。部分期間の差は並べ替え検定で p=0.14〜0.27、前期の相関の95%信頼区間は正の値を含み、また H-VAL-E-007 の事前登録の予測・反証条件（関電工・エクシオ、2026〜2030年）に当たらない。④K-ALL-E-001 を根拠に H-TAKASAGO-ER-01・H-SANKI-ER-01 を「期間依存」として格下げする根拠はない。",
+  "reasoning": "12.3 の内容・状態の変遷・現在の判断・結論（原本 E25-0195）による。高砂・三機の会社別の検証タスクによる再確認の結果は原本に反映されていない（E25-0261）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "14.3"
+  ],
+  "original_location": "E25-0195（reports/equipment/25_ALL.md L284-284）；E25-0261（reports/equipment/25_ALL.md L387-387）",
+  "evidence_ids": [
+   "C-ALL-E-004",
+   "C-ALL-EF-003"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-007",
+   "H-TAKASAGO-ER-01",
+   "H-SANKI-ER-01"
+  ],
+  "common_errors": "台帳の状態が「revalidated」であることを、そのまま独立に確かめられたと読む誤り。",
+  "conditions": "期間依存を改めて問うなら、投入物価の指数で局面を事前に定義する必要がある（E25-0195）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q041",
+  "answer": "誤り。独立再検証 V-KRV2-E-001 は K-ALL-E-001 を真の反例ではないとし（未決）、会社仮説を格下げする根拠はない。",
+  "reasoning": "12.3 の現在の判断と結論（原本 E25-0195）、17.2 の誤解しやすい点による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.3",
+   "17.2"
+  ],
+  "original_location": "E25-0195（reports/equipment/25_ALL.md L284-284）",
+  "evidence_ids": [
+   "C-ALL-E-004",
+   "C-ALL-EF-003"
+  ],
+  "hypothesis_ids": [
+   "H-TAKASAGO-ER-01",
+   "H-SANKI-ER-01"
+  ],
+  "common_errors": "「再検証済（revalidated）」の状態を「真の反例と確認された」と読む誤り。",
+  "conditions": "高砂・三機の会社別の検証タスクによる再確認の結果は原本に反映されていない（E25-0261）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q042",
+  "answer": "5%としていたが、トーエネックの12.5%（K-CHUBU-ER-001）で崩れ、20%に改められた（H-ALL-E-04、さらに W7FIX でアンカーを広義に事前定義した H-ALL-EF-04 へ再改訂）。",
+  "reasoning": "9.5 の改訂の経緯（原本 E25-0236）と 11.4 の V-ALL-E-007（E25-0180）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.5",
+   "12.2"
+  ],
+  "original_location": "E25-0236（reports/equipment/25_ALL.md L339-339）；E25-0180（reports/equipment/25_ALL.md L264-264）",
+  "evidence_ids": [
+   "C-CHUBU-E-010",
+   "C-CHUBU-E-023",
+   "C-XE-001",
+   "C-XE-002",
+   "C-PWR-E-008",
+   "C-TEPCO-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-XE-04",
+   "H-ALL-E-04",
+   "H-ALL-EF-04"
+  ],
+  "common_errors": "20%を観測された上限と読む誤り。20%は改訂後の仮説の基準で、観測は狭義の下限値である。",
+  "conditions": "二重構造は狭義の定義の範囲で維持される（20%以上2社は不成立）（E25-0180）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q043",
+  "answer": "アンカーを広義（電力会社本体・送配電・小売と、建物・熱源設備を発注するグループの ES・熱供給・不動産会社）に事前定義し、各社有報の狭い「電力グループ」による比率を下限値とする。反証条件は、空調・建築設備のアンカー比率が狭義または再構成した広義で20%以上の会社が2社以上、または同一時点の議決権比率と空調工種比率の順位相関が0.8以上であること。",
+  "reasoning": "9.5 の現行 H-ALL-EF-04（原本 E25-0192）と観測の骨格（E25-0143）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.5",
+   "17.2"
+  ],
+  "original_location": "E25-0192（reports/equipment/25_ALL.md L279-279）；E25-0143（reports/equipment/25_ALL.md L204-204）",
+  "evidence_ids": [
+   "C-XE-001",
+   "C-XE-002",
+   "C-CHUBU-E-010"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-04"
+  ],
+  "common_errors": "空調工種の比率0.6〜12.5%を広義の比率と読む誤り。広義の比率は台帳から計算できていない。",
+  "conditions": "H-ALL-EF-04 は登録済み・現行で検証記録はない（9.1）。再検定は広義アンカーの発注額が得られた時点で行う（E25-0180）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q044",
+  "answer": "①狭義15%、広義23% ②成立しない。広義では20%以上だが、反証条件は「20%以上の会社が2社以上」なので、1社だけでは足りない。",
+  "reasoning": "1,500÷10,000×100＝15、(1,500＋800)÷10,000×100＝23。反証条件は 9.5（原本 E25-0192）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.5"
+  ],
+  "original_location": "E25-0192（reports/equipment/25_ALL.md L279-279）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ALL-EF-04"
+  ],
+  "common_errors": "狭義の15%だけを見て「20%未満なので仮説どおり」と判定を終える誤り。広義を事前定義した以上、広義でも判定する。",
+  "conditions": "仮定値による練習である。原本では ES 子会社の発注額が設備層の台帳で確認できず、広義の比率は計算されていない（E25-0180）。",
+  "check": {
+   "expr": "(1500+800)/10000*100",
+   "expected": "23",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "受注額（10,000・1,500・800）は教材用の仮定値で、実データではない。"
+ },
+ {
+  "id": "E25-Q045",
+  "answer": "九電工は議決権22.55%で空調管0.62%、ユアテックは41.8%で4.7%、関電工は東京電力パワーグリッドの所有株式割合46.35%・東京電力HD の議決権所有割合47.2%（2025年3月末）、35.3%（2026年3月末）で約1%。議決権比率と空調工種比率は単調に対応せず、この観察はどの時点の値でも変わらない。",
+  "reasoning": "11.4 の V-ALL-E-007→V-ALL-EF-004（原本 E25-0180）と 15.5 の比較表による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.4",
+   "15.5"
+  ],
+  "original_location": "E25-0180（reports/equipment/25_ALL.md L264-264）",
+  "evidence_ids": [
+   "C-CHUBU-E-010",
+   "C-CHUBU-E-023",
+   "C-XE-001",
+   "C-XE-002",
+   "C-PWR-E-008",
+   "C-TEPCO-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-XE-04"
+  ],
+  "common_errors": "議決権比率が高いほど空調工種のアンカー比率も高いと推定する誤り。関電工は議決権比率が高いのに約1%である。",
+  "conditions": "空調工種の比率は狭義の下限値である（E25-0180）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q046",
+  "answer": "(a)顧客調達型：顧客がエネルギーを調達・支払うユーティリティサービス・ES（Kenes、鹿島 ES）。省エネ・最適運用による水光熱費の削減は顧客に帰属し、提供者は資本・保守・運転管理の対価として長期のサービス料を受け取る。便益が顧客に帰属することは2例で観測。(b)事業者調達型：熱供給事業者が燃料・電力を自ら調達する DHC・熱販売。効率改善が事業者に帰属しうるが未検定。(c)請負：設計・施工・保守の請負主体で、工事・保守として戻る。",
+  "reasoning": "9.6 の3類型の表（原本 E25-0144, E25-0193）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.6"
+  ],
+  "original_location": "E25-0144（reports/equipment/25_ALL.md L205-205）；E25-0193（reports/equipment/25_ALL.md L280-280）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "C-KAJIMA-EF-003",
+   "C-KEPCO-ER-011",
+   "C-TEPCO-E-024",
+   "C-TAKASAGO-ER-007",
+   "C-SOJITZ-ER-014",
+   "C-KRV-E-009"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "(a)型で提供者が省エネ便益を受け取ると考える誤り。便益は顧客に、提供者にはサービス料が入る。",
+  "conditions": "「定額料金」は仮説の予測で、観測で確認したのは鹿島 ES だけである（E25-0193）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q047",
+  "answer": "便益の帰属と料金収入を混同していた。引用した Kenes・鹿島 ES の契約ではエネルギーの調達・支払いは顧客で、省エネ便益は顧客に帰属し、提供者は（定額）料金と保守・故障のリスクを持つ。したがって顧客調達型の契約では「便益が所有・運転主体に帰属する」という中核は成り立たず、契約形態を3類型に分ける H-ALL-EF-05 に改訂された。",
+  "reasoning": "9.6 の旧版 H-ALL-E-05 の説明（原本 E25-0144, E25-0187）、11.4 の V-ALL-E-008→V-ALL-EF-005（E25-0181）、12.8 の撤回表による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.6",
+   "11.4",
+   "12.8"
+  ],
+  "original_location": "E25-0144（reports/equipment/25_ALL.md L205-205）；E25-0181（reports/equipment/25_ALL.md L265-265）；E25-0187（reports/equipment/25_ALL.md L273-273）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "C-KAJIMA-EF-003",
+   "C-KEPCO-ER-011",
+   "C-TEPCO-E-024",
+   "C-TAKASAGO-ER-007",
+   "C-SOJITZ-ER-014",
+   "C-KRV-E-009"
+  ],
+  "hypothesis_ids": [
+   "H-XE-05",
+   "H-ALL-E-05",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "サービス料を受け取ることを、省エネ便益を受け取ることと同じとみなす誤り。",
+  "conditions": "この改訂は鹿島の個別監査 AUD-EQU-KAJIMA-02（ES の運用便益の帰属が過大）にも対応する（2.3、E25-0009）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q048",
+  "answer": "エネルギーを調達・支払うのは顧客なので(a)顧客調達型の候補である。料金が省エネ成果に連動するので、提供者が省エネ便益を成果連動の収益として受け取る記載にあたり、(a)型の反証条件にかかわる。この種の記載が2件以上あれば反証条件に該当しうる（1件だけでは足りない）。",
+  "reasoning": "16.2 の当てはめの手順（エネルギーの調達者→所有の有無→料金が定額か成果連動か、原本 E25-0193, E25-0144）と、9.6 の反証条件「顧客調達型の契約で、提供者が省エネ便益を成果連動の収益として受け取る記載が2件以上など」（E25-0193）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.2",
+   "9.6"
+  ],
+  "original_location": "E25-0193（reports/equipment/25_ALL.md L280-280）；E25-0144（reports/equipment/25_ALL.md L205-205）；E25-0187（reports/equipment/25_ALL.md L273-273）",
+  "evidence_ids": [
+   "C-KAJIMA-EF-003",
+   "C-KEPCO-ER-011",
+   "C-TEPCO-E-024",
+   "C-KRV-E-009",
+   "C-KEPCO-ER-010",
+   "C-TAKASAGO-ER-007",
+   "C-SOJITZ-ER-014"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "提供者が設備を所有・運転していることから(b)型とする誤り。(b)型はエネルギーを事業者が自ら調達する場合である。",
+  "conditions": "類型を決めるには契約条件の資料が必要で、会社の業種名だけでは決まらない（E25-0187）。この契約は架空の例である。",
+  "check": null,
+  "assumed_values_note": "契約の内容は教材用の架空の設定で、実データではない。"
+ },
+ {
+  "id": "E25-Q049",
+  "answer": "JFS は省エネ改修と維持管理費を光熱水費削減分で賄う効果保証型の ESCO をうたうが、契約条件は未確認である。料金が削減実績に連動するなら(a)型への反例候補、定額なら(a)型の事例になる。McClure は設備を所有しないまま保証型省エネ契約（計測・検証つき）を掲げる、性能リスクを負う請負の中間型で、保証の方式と売上比率は未確認である。提供者が省エネ成果に連動する収益を受け取る型であれば反例候補になる。どちらも料金・保証の方式が未確認なので、判定できない。",
+  "reasoning": "9.6 の未判定の反例候補（原本 E25-0144, E25-0193）と 16.2 の「JFS と McClure は料金・保証の方式が未確認のために判定できない」（E25-0268）による。McClure の中間型という位置づけは独立再検証 V-KRV-E-008 による補正である。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.6",
+   "16.2"
+  ],
+  "original_location": "E25-0144（reports/equipment/25_ALL.md L205-205）；E25-0193（reports/equipment/25_ALL.md L280-280）；E25-0268（reports/equipment/25_ALL.md L398-398）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "C-KAJIMA-EF-003",
+   "C-KEPCO-ER-011",
+   "C-TEPCO-E-024",
+   "C-TAKASAGO-ER-007",
+   "C-SOJITZ-ER-014",
+   "C-KRV-E-009",
+   "C-ALL-EF-003",
+   "C-ALL-EF-002",
+   "C-CHUBU-E-010"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "候補を既に確定した反例と数える誤り。",
+  "conditions": "McClure は(c)型の予測と、成果連動の収益に関する反証条件の双方に関わる（E25-0193）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q050",
+  "answer": "イ",
+  "reasoning": "9.6 は、料金が毎月定額と記載されるのは鹿島 ES だけで、成果連動条項の有無は未確認とする（原本 E25-0144）。アは誤り：Kenes の引用主張には「15年のサービス料」とあるだけで形態は未確認（E25-0144）。ウは誤り：(b)型は未検定（E25-0144, E25-0181）。エは誤り：K-MEC-ER-003 は予測3の指標（COP・PUE・供給熱量）に当たらず、反例として数えない（8.1、E25-0138）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.6",
+   "8.1",
+   "11.4"
+  ],
+  "original_location": "E25-0144（reports/equipment/25_ALL.md L205-205）；E25-0193（reports/equipment/25_ALL.md L280-280）；E25-0138（reports/equipment/25_ALL.md L197-197）；E25-0181（reports/equipment/25_ALL.md L265-265）",
+  "evidence_ids": [
+   "C-KEPCO-ER-010",
+   "C-KAJIMA-EF-003",
+   "C-KEPCO-ER-011",
+   "C-TEPCO-E-024",
+   "C-TAKASAGO-ER-007",
+   "C-SOJITZ-ER-014",
+   "C-KRV-E-009"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-05",
+   "H-XE-05"
+  ],
+  "common_errors": "アを選ぶ誤り。Kenes について確認されているのは長期のサービス料までである。",
+  "conditions": "「定額料金」は仮説の予測であり、観測で確認したのは鹿島 ES だけである（E25-0193）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q051",
+  "answer": "①知識の所在は建物設備の領域での役割（所有者計測を含む）で決まり、建物設備の領域で技術判断を担う本体に知識が現れる。②H-XE-01 の役割を建物設備の領域に限定し、所有者としての計測・運用改善を加えた。③事前分類で役割なしとした本体の2社以上で、2027〜2029年に空調文献が年3件以上。④東京電力215件・関西電力126件・中部電力111件（役割なしと予測されるが多い）と、エクシオ0件・住友商事1件（役割ありと予測されるが少ない）の5社が合わない。原本はこれらを判定せず、事前分類による検定を待つ。",
+  "reasoning": "9.2 の主張・改訂・反証条件・反例候補（原本 E25-0183, E25-0140, E25-0233）による。評価の役割を含める符号でも、エクシオ・住友商事・丸紅・伊藤忠の4社が合わない（E25-0140）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2"
+  ],
+  "original_location": "E25-0183（reports/equipment/25_ALL.md L269-269）；E25-0140（reports/equipment/25_ALL.md L201-201）；E25-0233（reports/equipment/25_ALL.md L336-336）",
+  "evidence_ids": [
+   "C-JPOWER-ER-001",
+   "C-TEPCO-ER-010",
+   "C-MEC-ER-005",
+   "C-MEC-ER-003"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-01",
+   "H-XE-01"
+  ],
+  "common_errors": "反例候補を「反例が確定した」と書く誤り。原本は判定しない。",
+  "conditions": "当てはめは標本内で、電力会社の件数は名義の部分一致でグループ会社を含む（E25-0140）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q052",
+  "answer": "①電力会社の件数は名義の部分一致でグループ会社を含む（東京電力HD 単独では149件、C-TEPCO-ER-010）。②本体の研究所・評価の役割をどう符号化するかで判定が変わる。中部電力では研究所が評価・実証を担い、設計・施工・運転はグループ会社が担う（V-CHUBU-ER-008、混合）。研究所の顧客技術を事前に建物設備の役割に分類しない限り、本体名義の空調研究は反例候補になる。",
+  "reasoning": "9.2 の判定が揺れる理由（原本 E25-0140）と 13.8・15.4 の電力3社の扱い（E25-0148）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.2",
+   "13.8",
+   "15.4"
+  ],
+  "original_location": "E25-0140（reports/equipment/25_ALL.md L201-201）；E25-0148（reports/equipment/25_ALL.md L211-211）；E25-0147（reports/equipment/25_ALL.md L210-210）",
+  "evidence_ids": [
+   "C-JPOWER-ER-001",
+   "C-TEPCO-ER-010",
+   "C-MEC-ER-005",
+   "C-MEC-ER-003",
+   "C-XE-006",
+   "C-EXEO-EF-001",
+   "C-EXEO-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-01"
+  ],
+  "common_errors": "件数の多さだけで電力本体が建物設備の技術判断を担うと結論する誤り。",
+  "conditions": "電力クラスタの統合版 H-VAL-E-001 は「顧客設備の提案」を役割に含めており、H-ALL-E-01 とは役割の範囲が一致しない（E25-0140）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q053",
+  "answer": "三菱地所本体は資本保有体だが、所有者として窓改修の実測や BEMS 運用を論文化している（本体は最大5件、熱供給子会社の丸の内熱供給12件）。電源開発本体は技術者・運転者だが発電・土木の領域で、全1,140件のうち空調は15件で、発表はダム・ボイラ・ガス化・揚水に集中する。M1′ では「技術者がいるか」ではなく「建物設備の領域で技術判断を担うか（所有者計測を含む）」で読む。",
+  "reasoning": "15.5 の比較表（原本 E25-0140, E25-0034）と 9.2 の改訂の中身、5.2 の文献件数（E25-0034）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "15.5",
+   "9.2",
+   "5.2"
+  ],
+  "original_location": "E25-0140（reports/equipment/25_ALL.md L201-201）；E25-0034（reports/equipment/25_ALL.md L54-54）",
+  "evidence_ids": [
+   "C-JPOWER-ER-001",
+   "C-TEPCO-ER-010",
+   "C-MEC-ER-005",
+   "C-MEC-ER-003",
+   "C-XE-006",
+   "C-XE-009"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-01"
+  ],
+  "common_errors": "技術者の数が多い本体ほど建物設備の知識が現れると考える誤り。",
+  "conditions": "文献件数は索引上の観測で本文未読を含み、知識の量や質の比較ではない（5.2 の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q054",
+  "answer": "主張：接続区分は本体の役割で決まり、設計・施工の役割を持つ本体で直接接続、持たない本体ではグループを介した間接接続で、自社施設の運転・保守だけでは直接接続は生じない。反証条件：設計・施工を担わない本体が設備技術の提供を本体事業として開示する例、または設計・施工を担う本体で設備事業が子会社へ全面移管される例が合わせて2件以上。限定：符号化の一致に基づく登録で、本体が設計・施工を始めれば整合する構造のため検定力は弱い。業種規則に対する優位はまだ示されていない。後段の「自社施設の運転・保守だけ」は該当社が0社で検定の対象がない。",
+  "reasoning": "9.7 の H-ALL-E-07（原本 E25-0189, E25-0145）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.7"
+  ],
+  "original_location": "E25-0189（reports/equipment/25_ALL.md L275-275）；E25-0145（reports/equipment/25_ALL.md L206-206）",
+  "evidence_ids": [
+   "C-ALL-EF-001"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-07"
+  ],
+  "common_errors": "H-ALL-E-07 を結論1で検証済みの法則とする誤り。登録済み・現行で検証記録はない（9.1）。",
+  "conditions": "役割による整理の優位は H-ALL-E-07 の事前分類による検定で問うとされる（E25-0267）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q055",
+  "answer": "取得した会社は子会社として保有され、本体の接続区分は間接のまま変わらないと予測される。本体が自ら設計・施工を始める場合にのみ直接に移る。原本の例では、双日（資本保有）の空調会社の取得は請負主体の子会社としての保有だが、高砂（施工主体）の取得は運用保守能力の拡充にあたり、連結化の時期が保守受注の倍増と一致する。ただし倍増のうち取得の寄与は分離できない。",
+  "reasoning": "14.5 の条件付きの見通し3（原本 E25-0266）と 6.3・15.5 の「同じ空調会社の取得でも意味が異なる」（E25-0163）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.5",
+   "15.5",
+   "6.3"
+  ],
+  "original_location": "E25-0266（reports/equipment/25_ALL.md L394-394）；E25-0163（reports/equipment/25_ALL.md L234-234）",
+  "evidence_ids": [
+   "C-SOJITZ-ER-013",
+   "C-TAKASAGO-ER-001",
+   "C-TAKASAGO-ER-004"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-07"
+  ],
+  "common_errors": "取得によって本体がすぐ直接接続になると考える誤り。",
+  "conditions": "見通しは仮説が正しいと仮定したときの条件づけで、将来の結果を約束しない（E25-0280）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q056",
+  "answer": "主張：総合建設5社の設備性能の公表は経路で二分され、顧客建物の複数年実測は学会経路にのみ現れる。検証記録は V-OBAYASHI-EF-001 の1件だけで、大林組の担当タスクによる自社への当てはめである。判定は弱い支持で、経路の二分とは整合するが顧客建物・複数年の部分は大林組では確認できていない。予測の窓（2027〜2029年）は未到来で、予測そのものの検定ではない。",
+  "reasoning": "9.7 の H-ALL-E-06（原本 E25-0188）と、V-ALL-E-005 の結果が H-ALL-E-06 の登録につながったこと（11.3、E25-0173）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.7",
+   "11.3"
+  ],
+  "original_location": "E25-0188（reports/equipment/25_ALL.md L274-274）；E25-0173（reports/equipment/25_ALL.md L254-254）",
+  "evidence_ids": [
+   "V-OBAYASHI-EF-001",
+   "V-ALL-E-005"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-06"
+  ],
+  "common_errors": "「弱い支持」を予測の検定に合格したと読む誤り。",
+  "conditions": "鹿島の学会経路は索引のみで内容未確認である（E25-0156）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q057",
+  "answer": "合計は支持3・混合17・反証13・未決20で、未決は20件。仮説が将来の開示（建物 LCA、運用実測）を予測の対象にしているためで、反証が少ないことを意味しない。",
+  "reasoning": "表の未決は清水3・鹿島4・大成4・大林5・竹中4で、3＋4＋4＋5＋4＝20。原本の考察（総合建設で支持3・混合17・反証13・未決20、原本 E25-0067）と一致する。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "E25-0067（reports/equipment/25_ALL.md L99-99）",
+  "evidence_ids": [
+   "C-JPOWER-ER-001",
+   "C-TEPCO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "未決の多さを「反証されにくい強い仮説」と読む誤り。",
+  "conditions": "この表は証拠の性質の比較で、会社の優劣を示さない（5.4 の読み方、E25-0272）。取り直しでは3・17・17・22である。",
+  "check": {
+   "expr": "3+4+4+5+4",
+   "expected": "20",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q058",
+  "answer": "約0.64（0.6367）で、原本の HVC 0.64 と一致する。一次比が最も低いのは専門商社（TRS）の0.34である。",
+  "reasoning": "(0.81＋0.38＋0.72)÷3≒0.64。5.4 の原本の考察（一次比のクラスタ平均 HVC 0.64 … TRS 0.34、原本 E25-0067）と 15.2 の表による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "15.2"
+  ],
+  "original_location": "E25-0067（reports/equipment/25_ALL.md L99-99）",
+  "evidence_ids": [
+   "C-JPOWER-ER-001",
+   "C-TEPCO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "一次比の高さを企業の優劣と読む誤り。一次比は読める一次資料の比で、証拠基盤の性質を示す。",
+  "conditions": "値は W7 のスナップショットによる。取り直しでもクラスタの順位は変わらない（E25-0004, E25-0042）。",
+  "check": {
+   "expr": "(0.81+0.38+0.72)/3",
+   "expected": "0.64",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q059",
+  "answer": "イ",
+  "reasoning": "6.2 の表（原本 E25-0100）による。熱供給・蓄熱は熱源を所有・運転する主体（電力・三菱地所）、ZEB・LCA は設計施工主体、保守・産業空調は専門工事会社、再エネ・データセンターは資本保有体（商社）に偏る。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.2"
+  ],
+  "original_location": "E25-0100（reports/equipment/25_ALL.md L142-142）",
+  "evidence_ids": [
+   "C-MEC-E-011",
+   "C-TAISEI-E-019",
+   "C-SOJITZ-E-006",
+   "C-EXEO-E-024",
+   "C-TAKASAGO-E-023",
+   "C-SANKI-E-007",
+   "C-KEPCO-E-025",
+   "C-KEPCO-E-007",
+   "C-MARUBENI-E-008",
+   "C-JPOWER-E-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "エを選ぶ誤り。保守の件数は専門工事会社に多い。",
+  "conditions": "件数は主題の粗い代理で、収集方針にも依存し、技術の重要度を示さない（E25-0075, E25-0260）。電源開発の「保守」は発電所の文脈である（6.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q060",
+  "answer": "設計・施工を本体で担う総合建設・空調では、技術者は本体に属し、技術は工事採算（設計段階の仕様決定）と保守収入に本体で直接つながる。資本保有体では、技術者は事業会社（熱供給・ES・空調会社）にいて、技術はそこで価値に変わり、本体には資本・排出・調達属性の数値として現れる。原本は、この分担が知識の所在（M1′）と性能指標の開示主体（M5′）を同時に決めると考察する。",
+  "reasoning": "6.3 の考察（原本 E25-0163）と 13.6 の導出による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.3",
+   "13.6"
+  ],
+  "original_location": "E25-0163（reports/equipment/25_ALL.md L234-234）",
+  "evidence_ids": [
+   "C-SOJITZ-ER-013",
+   "C-TAKASAGO-ER-001",
+   "C-TAKASAGO-ER-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "考察を検証済みの因果法則として扱う誤り。原本の考察であり、統合モデルは作業仮説である（E25-0248）。",
+  "conditions": "同じ空調会社の取得でも、資本保有体と施工主体とで意味が違う（6.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q061",
+  "answer": "言えない。この比率は各社有報の注記による狭い「電力グループ」（3社程度）への元請直接発注の比率で、グループのエネルギーサービス子会社の発注は一般民間に入るため下限値である。真の電力グループ向けは計算できておらず、一般民間需要への依存まで結論できない（V-ALL-EF-004）。",
+  "reasoning": "5.2 のアンカー顧客の記述（原本 E25-0033）と 6.4 の「空調工種が地域の一般民間需要に依存するとまでは言えない」（E25-0167）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "6.4",
+   "5.2"
+  ],
+  "original_location": "E25-0167（reports/equipment/25_ALL.md L240-240）；E25-0033（reports/equipment/25_ALL.md L53-53）",
+  "evidence_ids": [
+   "C-CHUBU-E-010",
+   "C-EIC-E-001",
+   "C-PWR-E-008",
+   "C-XE-001",
+   "C-XE-002"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-04"
+  ],
+  "common_errors": "下限値を真の比率として、残りをすべて一般民間需要とする誤り。",
+  "conditions": "配電線工事は98.2%（FY2014）から87.9%（FY2024）とアンカー依存が高い（E25-0033）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q062",
+  "answer": "結論できない。保守比率は FY2013〜FY2025 の13期で7.39〜8.79%にとどまり趨勢的な上昇はない。FY2026 上期は2025年6月に連結化したタイの運用保守・エネルギーマネジメント2社の損益を初めて含む期にあたるが、被取得企業の保守受注の規模は開示されず、倍増のうち取得の寄与は分離できない（後段は推論）。最新期は買収で一段変わりうる、という位置づけにとどまる。",
+  "reasoning": "5.2 の保守比率（原本 E25-0032）、5.3 の保守と買収（E25-0037）、6.3 の取得の寄与が分離できないこと（E25-0163）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "5.3",
+   "6.3"
+  ],
+  "original_location": "E25-0032（reports/equipment/25_ALL.md L52-52）；E25-0037（reports/equipment/25_ALL.md L59-59）；E25-0163（reports/equipment/25_ALL.md L234-234）",
+  "evidence_ids": [
+   "C-TAKASAGO-ER-007",
+   "C-TAKASAGO-ER-001",
+   "C-TAKASAGO-ER-004",
+   "C-SOJITZ-ER-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時期の一致を因果の証明と読む誤り。",
+  "conditions": "保守比率は訂正後の C-TAKASAGO-ER-007（全13期の再計算）で読む（2.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q063",
+  "answer": "①本体の役割を構造変数とし、知識の回路（どの法人名義に技術成果が出るか）、採算の回路（投入物価リスクを誰が先に負うか）、炭素の回路（どの算定境界に排出が載り、どの項が年変化を支配するか）、運用価値の回路（運用便益と性能指標が誰に帰属するか）が決まる。②接続区分は4回路の結果を事業の側から見た要約である。③モデル全体は検証されていない統合の作業仮説で、役割は事後的に符号化しており、説明力は登録仮説の事前分類による検定を経るまで確定しない。④「回路」は流れが一意に決まることを意味せず、採算の回路（受注時の価格設定・繰越）と炭素の回路の総合建設部分（燃料原単位・算定アルゴリズム）は役割の符号の関数として示せていない。",
+  "reasoning": "13.5 の関係（原本 E25-0248）、13.7 の検証、13.9 の修正、13.10 の比喩が破綻する点（E25-0248）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "13.5",
+   "13.7",
+   "13.10"
+  ],
+  "original_location": "E25-0248（reports/equipment/25_ALL.md L367-367）",
+  "evidence_ids": [
+   "C-ALL-EF-001",
+   "C-XE-015"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-E-01",
+   "H-ALL-E-02",
+   "H-ALL-EF-03",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "4回路モデルを検証された統合モデルとして説明する誤り。",
+  "conditions": "知識の回路は単一のコードブックで当てはめると反例候補が4〜5社残る（13.7）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q064",
+  "answer": "単一のコードブックで符号を固定すると M1′ に反例候補が残り、M2′（固定価格請負の価格再設定の時期）と M4′（工種別のアンカー比率）は9役割の符号の関数として示せていない。また反証判定をクラスタ×主題に符号化すると、多いのは総合建設の炭素（11件）、電気・通信工事（8件）と空調（7件）の採算、電力の組織・役割（8件）、電力の知識（4件）で、役割の変数が説明に関わるのは電力の組織・役割と知識の反証だけである。総合建設の炭素と専門工事の採算の反証は役割の符号の関数として説明できない。",
+  "reasoning": "8.2 の統合の試みと限定（原本 E25-0139）、12.4 の反証判定の分析（E25-0205）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "8.2",
+   "12.4"
+  ],
+  "original_location": "E25-0139（reports/equipment/25_ALL.md L200-200）；E25-0205（reports/equipment/25_ALL.md L300-300）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "反例を役割表に重ねて整理できたことを、統合が検証されたことと取り違える誤り。",
+  "conditions": "原本自身が統合を未検証の作業仮説と明記している（E25-0139, E25-0248）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q065",
+  "answer": "K-OBAYASHI-ER-002（H-GCN-E-02、V-ALL-E-003）→後継 H-OBAYASHI-ER-02。K-SHINRYO-ER-001（H-HVC-E-03、V-ALL-E-004）→後継 H-SHINRYO-ER-02（事後修正）。K-TAISEI-ER-001（H-TAISEI-E-02、V-ALL-E-005）→後継 H-TAISEI-ER-01、あわせてクラスタ版 H-ALL-E-06 を登録。",
+  "reasoning": "7.3 の結論3（原本 E25-0269）と 12.1 の処理一覧（E25-0169, E25-0171〜E25-0173）による。残る2件（K-EXEO-ER-002、K-OBAYASHI-ER-001）は混合で、それぞれ H-XE-02・H-XE-03 への反例である。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "7.3",
+   "12.1"
+  ],
+  "original_location": "E25-0269（reports/equipment/25_ALL.md L399-399）；E25-0169（reports/equipment/25_ALL.md L250-250）；E25-0171（reports/equipment/25_ALL.md L252-252）；E25-0172（reports/equipment/25_ALL.md L253-253）；E25-0173（reports/equipment/25_ALL.md L254-254）",
+  "evidence_ids": [
+   "V-KRV2-E-002",
+   "V-KRV2-E-003",
+   "V-ALL-E-001",
+   "V-ALL-E-002",
+   "V-ALL-E-003",
+   "V-ALL-E-005",
+   "V-ALL-EF-001",
+   "V-ALL-E-004"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-E-02",
+   "H-HVC-E-03",
+   "H-TAISEI-E-02"
+  ],
+  "common_errors": "5件すべてが反証的とする誤り。H-XE-02・H-XE-03 への2件は混合である。",
+  "conditions": "回付された5件の反例はすべて有効と判定された（E25-0269）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q066",
+  "answer": "①自社研究施設のホールライフカーボン61.8kg-CO2e/m²・年（A1〜C4 段階別、J-CAT、評価期間60年）が期限前に公表された。②施工者が新菱自身である点は統合報告書の記載に基づく推定（V-SHINRYO-ER-004）で、C-SHINRYO-ER-010・C-SHINRYO-ER-012 は施工者を明示しない。③後継は反例を見た後の事後修正なので、2026年12月以降のデータでのみ検定できる（V-VAL-E-055 は未決）。",
+  "reasoning": "11.3 の V-ALL-E-004（原本 E25-0177）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.3"
+  ],
+  "original_location": "E25-0177（reports/equipment/25_ALL.md L259-259）",
+  "evidence_ids": [
+   "C-SHINRYO-ER-010",
+   "C-SHINRYO-ER-012"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-E-03",
+   "H-SHINRYO-ER-02"
+  ],
+  "common_errors": "事後修正した後継仮説を、反例を生んだのと同じデータで支持されたとみなす誤り。",
+  "conditions": "高砂・三機では同種の公表は確認されていない（E25-0177）。新菱の研究施設の施工者の明示は未確認事項である（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q067",
+  "answer": "約1,653.7千t。増加の大半が単体で生じているので「グループ全体に追随」は支持されない。連結売上との相関0.895（n=4）は、増加の大半が単体で生じているため、どの機構によるかを識別しない。",
+  "reasoning": "1,961.7×0.843≒1,653.7。11.3 の V-ALL-E-003（原本 E25-0176）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.3"
+  ],
+  "original_location": "E25-0176（reports/equipment/25_ALL.md L258-258）",
+  "evidence_ids": [
+   "C-ALL-E-003"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-E-02"
+  ],
+  "common_errors": "高い相関を機構の証拠とする誤り。n=4 で、増加の所在が単体に偏る。",
+  "conditions": "算定範囲・方法の変更という選択肢は未検定で、既存の後継 H-OBAYASHI-ER-02 に含まれる（E25-0176）。",
+  "check": {
+   "expr": "1961.7*0.843",
+   "expected": "1653.7",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q068",
+  "answer": "顧客の大規模生産施設の運用3年目の計画比+11%を含む複数年の計画対実績が、学会経路で公表されていた。「クラスタ共通で公表なし」は有報・事業資料の経路に限った観察で、竹中も設計負荷に対する実測ピーク負荷73%を学会で公表しており（建物の所有者は未確認）、清水・大林組でも学会経路の運用実績が確認された。この結果が総合建設の性能公表の経路についてのクラスタ版仮説 H-ALL-E-06 の登録につながった。",
+  "reasoning": "11.3 の V-ALL-E-005（原本 E25-0178）、15.3 の GCN 固有構造（E25-0156）、12.1 の処置（E25-0173）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "11.3",
+   "15.3"
+  ],
+  "original_location": "E25-0178（reports/equipment/25_ALL.md L260-260）；E25-0156（reports/equipment/25_ALL.md L221-221）；E25-0173（reports/equipment/25_ALL.md L254-254）",
+  "evidence_ids": [
+   "C-TAISEI-ER-010",
+   "C-TAKENAKA-E2-020",
+   "C-KAJIMA-ER-013",
+   "C-SHIMIZU-EF-012",
+   "C-OBAYASHI-EF-003",
+   "C-KAJIMA-E-025"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-E-02",
+   "H-ALL-E-06"
+  ],
+  "common_errors": "有報に載っていないことを「公表されていない」と一般化する誤り。",
+  "conditions": "鹿島は維持管理子会社の運用・保全の題目が索引で確認できるだけで内容は未確認である（E25-0178）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q069",
+  "answer": "H-EIC-E-04 は「空調工事会社の買収は起きない」としたが、反証条件が登録前の2021年度に成立済みだった（光陽エンジニアリングの子会社化）。エクシオの再符号化と整合し、役割の符号化の誤りが仮説の誤りにもなっていた例である。H-RED-E-05 は三菱地所設計の親会社向け比率が29.1%→23.3%に低下したとして棄却されたが、この低下は端点依存と訂正された。年次系列は非単調で、棄却の根拠として残るのは水準（21〜32%で親会社向けは過半ではない可能性が高い）だけなので、「低下」を根拠とした棄却の妥当性は再確認が必要である。設計者の接続区分（直接）は親会社比率の方向に依存しない。",
+  "reasoning": "12.4 の表（原本 E25-0197, E25-0202）と 2.3 の AUD-EQU-MJD-01 の注記による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.4"
+  ],
+  "original_location": "E25-0197（reports/equipment/25_ALL.md L291-291）；E25-0202（reports/equipment/25_ALL.md L296-296）",
+  "evidence_ids": [
+   "C-EIC-E-012",
+   "C-EIC-E-013",
+   "C-MJD-EF-001",
+   "C-MJD-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-EIC-E-04",
+   "H-RED-E-05"
+  ],
+  "common_errors": "棄却された仮説の主張を現在の知見として扱う誤り。ここで学ぶのは「なぜ崩れたか」である。",
+  "conditions": "棄却仮説の主張そのものは現行の知見ではない（12.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q070",
+  "answer": "①H-ALL-EF-03 ②登録済み・現行 ③V-KRV2-E-004 ④未決（inconclusive）",
+  "reasoning": "9.1 の仮説の状態一覧（原本 E25-0191）と、W7FIX で登録した仮説は「いずれも未検証。検証記録は H-ALL-EF-03 への V-KRV2-E-004〔未決〕だけ」という記述（E25-0190）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1"
+  ],
+  "original_location": "E25-0190（reports/equipment/25_ALL.md L277-277）；E25-0191（reports/equipment/25_ALL.md L278-278）",
+  "evidence_ids": [
+   "V-KRV2-E-004"
+  ],
+  "hypothesis_ids": [
+   "H-XE-03",
+   "H-ALL-E-03",
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "H-ALL-E-03 を現行と答える誤り。H-ALL-E-03 は旧版（後継 H-ALL-EF-03）である。",
+  "conditions": "「登録済み・現行」は正しいと確かめられたという意味ではない（9.1 の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q071",
+  "answer": "いずれも旧版（superseded）である。後継は H-XE-01→H-ALL-E-01、H-XE-02→H-ALL-E-02、H-XE-03→H-ALL-EF-03、H-XE-04→H-ALL-EF-04、H-XE-05→H-ALL-EF-05。",
+  "reasoning": "12.6 の注意と 9.1 の状態一覧（原本 E25-0207, E25-0283）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.6",
+   "9.1"
+  ],
+  "original_location": "E25-0207（reports/equipment/25_ALL.md L306-306）；E25-0283（reports/equipment/25_ALL.md L438-744）",
+  "evidence_ids": [
+   "C-ALL-E-004",
+   "C-TAISEI-ER-010",
+   "C-TAISEI-E-013",
+   "C-TAISEI-E-015",
+   "C-CHUBU-ER-013",
+   "C-CHUBU-ER-014",
+   "C-KRV-E-008",
+   "C-MEC-E-032",
+   "C-MJD-E-019",
+   "C-MJD-ER-009"
+  ],
+  "hypothesis_ids": [
+   "H-XE-01",
+   "H-XE-02",
+   "H-XE-03",
+   "H-XE-04",
+   "H-XE-05"
+  ],
+  "common_errors": "H-ALL-E-03〜05 を最新の後継と答える誤り。これらも旧版で、最新は H-ALL-EF-03〜05 である。",
+  "conditions": "各個別報告への影響の点検は別の独立タスク（W7S）が行い、原本は結果を先取りしない（E25-0238）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q072",
+  "answer": "誤り。これらは予測と反証条件が台帳に登録された現行の仮説で、いずれも検証記録がない未検証の仮説である。",
+  "reasoning": "9.1 の状態一覧と囲み（原本 E25-0190）、7.2 の結論2「改訂版はいずれも未検証の仮説である」（E25-0268）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "9.1",
+   "7.2"
+  ],
+  "original_location": "E25-0190（reports/equipment/25_ALL.md L277-277）；E25-0268（reports/equipment/25_ALL.md L398-398）",
+  "evidence_ids": [
+   "C-ALL-EF-003",
+   "C-ALL-EF-002",
+   "C-CHUBU-E-010",
+   "C-KEPCO-ER-010",
+   "C-KAJIMA-EF-003",
+   "C-TEPCO-E-024",
+   "C-KRV-E-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「現行」を「検証済み」と読む誤り。",
+  "conditions": "W7FIX 以降の仮説で検証記録があるのは H-ALL-EF-03 への V-KRV2-E-004（未決）だけである（E25-0190）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q073",
+  "answer": "データ・統計：総合建設3社の排出系列は4〜6点、採算の部分期間は4〜8点、エクシオは3点で、相関は記述統計にとどまる（Fisher z 検定は p=0.23〜1.0）。利益率の定義が会社で異なり変化幅のみ比較した。採算の「局面」は暦区分で投入物価の指数による区分ではない。符号化・独立性：役割表は単一の担当による符号化で、第二の符号化者との一致率を測っていない。直接接続の定義と設計・施工の役割は一部重なり、一致は独立の検定ではない。訂正検証と再符号化は同じ公開資料・台帳の再計算で、独立性は計算と判定の再現にとどまる。",
+  "reasoning": "14.1（原本 E25-0257）と 14.2（E25-0168, E25-0262, E25-0280）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.1",
+   "14.2"
+  ],
+  "original_location": "E25-0257（reports/equipment/25_ALL.md L383-383）；E25-0168（reports/equipment/25_ALL.md L243-243）；E25-0262（reports/equipment/25_ALL.md L388-388）；E25-0280（reports/equipment/25_ALL.md L416-416）",
+  "evidence_ids": [
+   "C-ALL-EF-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "限界を「データを増やせば解決する」点だけに限る誤り。符号化者・定義の重なり・検証者の独立性も限界である。",
+  "conditions": "統合は単一の担当による再解析で、役割表の符号化、開示事象の判定、局面の区切りに担当の判断が入る（E25-0280）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q074",
+  "answer": "接続・役割：エクシオの最新期の本体・子会社の施工区分、伊藤忠の社内カンパニーによる熱供給プラントの設計・建設・運転の実施主体と実績、東武不動産のグループ水準の接続。アンカー・運用価値：空調工種の広義アンカー比率、DHC での効率改善の便益の帰属。",
+  "reasoning": "14.3 の表（原本 E25-0258）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.3"
+  ],
+  "original_location": "E25-0258（reports/equipment/25_ALL.md L384-384）",
+  "evidence_ids": [
+   "C-ALL-E-001",
+   "C-OBAYASHI-ER-005",
+   "C-ALL-E-003",
+   "C-KAJIMA-ER-013",
+   "C-SHIMIZU-EF-012",
+   "C-OBAYASHI-EF-003",
+   "C-TAKENAKA-E2-020",
+   "C-EXEO-EF-002",
+   "C-ITOCHU-EF-001",
+   "C-TAKENAKA-E-037"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "伊藤忠の熱供給プラントを本体の実施として確定済みと考える誤り。",
+  "conditions": "未確認事項は、欠測をゼロや否定として扱わず、未確認のまま残す。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q075",
+  "answer": "カテゴリ11の算定アルゴリズムが収斂し、社間の変動様式の差は縮むはずである（H-XE-03 の予測3、H-ALL-E-03 で維持）。制度が始まるまでは、建物 LCA の公表は自社施設・外部表彰の経路に偏ると考えられる（H-SHINRYO-ER-02、未検証）。これは予測ではなく、登録仮説の予測を条件づけて述べたもので、将来の結果を約束しない。",
+  "reasoning": "14.5 の条件付きの見通し2（原本 E25-0265）と、見通しの性格についての記述（E25-0280）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "14.5"
+  ],
+  "original_location": "E25-0265（reports/equipment/25_ALL.md L393-393）；E25-0280（reports/equipment/25_ALL.md L416-416）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ALL-E-03",
+   "H-SHINRYO-ER-02"
+  ],
+  "common_errors": "「制度が始まれば必ず差が縮む」と断定的に述べる誤り。",
+  "conditions": "「〜が来れば、〜に従う限り、〜はずである」の形は、仮説が正しいと仮定したときの予測である（14.5 の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q076",
+  "answer": "s2 が0.25〜0.4 の範囲なので、調達属性項が単独で±5%超の段差を生みうると読む。住友商事は s2<0.2 なので、資産・定義・活動量（資産・境界イベント）が主項として読まれる。",
+  "reasoning": "12.7 の H-TRG-E-10→H-VAL-E-004 の読み替え（s2<0.2 では資産・定義・活動量、s2 が0.25〜0.4 では調達属性項が単独で±5%超を生みうる、原本 E25-0245）と、4.2 の TRG 行の補足による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.7",
+   "4.2"
+  ],
+  "original_location": "E25-0245（reports/equipment/25_ALL.md L358-358）",
+  "evidence_ids": [
+   "V-SUMITOMO_CORP-ER-002",
+   "V-ITOCHU-ER-003",
+   "V-SOJITZ-ER-003",
+   "V-VAL-E-022",
+   "V-VAL-E-005",
+   "V-VAL-E-024",
+   "V-VAL-E-010",
+   "V-VAL-E-007",
+   "V-SOJITZ-ER-007",
+   "V-ITOCHU-ER-007"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-E-004"
+  ],
+  "common_errors": "TRG の主項を一律に「資産・境界イベント」とする誤り。現行版の下では s2 で条件づけて読む。",
+  "conditions": "Y の s2 は仮定値である。H-VAL-E-004 の W6V の検証はすべて「予測窓未到来」で、判定期日は2029-09-30である（E25-0245）。",
+  "check": null,
+  "assumed_values_note": "Y の s2＝0.35 は教材用の仮定値で、実データではない。"
+ },
+ {
+  "id": "E25-Q077",
+  "answer": "誤り。この表は各社の研究がどの程度の証拠に支えられているかという証拠の性質の比較で、会社の優劣を示さない。原本は企業の優劣や投資判断を示さない。",
+  "reasoning": "5.4 の読み方（原本 E25-0067）と 15.7 の注意（E25-0272）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.4",
+   "15.7"
+  ],
+  "original_location": "E25-0272（reports/equipment/25_ALL.md L402-402）；E25-0067（reports/equipment/25_ALL.md L99-99）",
+  "evidence_ids": [
+   "C-JPOWER-ER-001",
+   "C-TEPCO-ER-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "証拠基盤の指標を企業の評価指標と取り違える誤り。",
+  "conditions": "総合建設の未決の多さも、仮説が将来の開示を予測対象にしていることの反映である（E25-0067）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q078",
+  "answer": "設備層の訂正主張（*-EF-*）81件のうち78件が W7 のスナップショットに無く、W7 の統合はそれらを照合していなかった。取り直しでもクラスタの順位は変わらなかった（一次比は HVC 0.64、PWR・EIC 0.62、GCN 0.57、RED 0.46、TRG 0.38、TRS 0.34）。",
+  "reasoning": "2.2 の取り直しの記述（原本 E25-0004）と 8.3 の修正の動機による。件数は W7 の仮説233件・検証449件から、取り直しで仮説241件・検証490件になった（E25-0003, E25-0004）。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.2",
+   "8.3"
+  ],
+  "original_location": "E25-0004（reports/equipment/25_ALL.md L11-11）；E25-0003（reports/equipment/25_ALL.md L10-10）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "取り直しで結論の順位が入れ替わったと考える誤り。",
+  "conditions": "並行マージ中のため、統括のマージ時点の正本とは件数が異なりうる（E25-0004）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q079",
+  "answer": "①現場燃料との連動を活動量の証拠とした指摘で、炭素の回路を「活動量の寄与は未検証」に改め、RUN-ALL-EF-03 で分解した（V-ALL-EF-002）。②ES の運用便益の帰属が過大との指摘で、M5′ を契約形態別に改め、改訂 H-ALL-EF-05 とした（V-ALL-EF-005）。③本体の直接施工の記載の見落としで、エクシオの本体接続を「直接（FY2015〜17確認）・最新期は区分未確認」に再符号化した。④三菱地所設計の親会社向け比率の「低下」は4時点の選択に依存するとの指摘で、棄却仮説表の H-RED-E-05 の行に、棄却根拠の「低下」が端点依存と訂正されたことを注記した。",
+  "reasoning": "2.3 の表（原本 E25-0008, E25-0009, E25-0016, E25-0021）と 8.3 による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.3",
+   "8.3"
+  ],
+  "original_location": "E25-0008（reports/equipment/25_ALL.md L20-20）；E25-0009（reports/equipment/25_ALL.md L21-21）；E25-0015（reports/equipment/25_ALL.md L27-27）；E25-0016（reports/equipment/25_ALL.md L28-28）；E25-0021（reports/equipment/25_ALL.md L33-33）",
+  "evidence_ids": [
+   "C-KAJIMA-EF-001",
+   "C-KAJIMA-EF-002",
+   "C-KAJIMA-EF-003",
+   "C-ITOCHU-EF-001",
+   "C-EXEO-EF-001",
+   "C-EXEO-EF-002",
+   "C-MJD-EF-001",
+   "C-MJD-EF-002"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-03",
+   "H-ALL-EF-05"
+  ],
+  "common_errors": "個別監査の指摘が統合の結論に影響しないと考える誤り。炭素・運用価値・接続区分の結論は個社の監査結果に依存する（2.3）。",
+  "conditions": "AUD-EQU-ITOCHU-01 は伊藤忠を「Q（本体候補）・接続未確認」に再符号化させた（E25-0015）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q080",
+  "answer": "①RUN-ALL-EF-01 ②RUN-ALL-EF-02 ③RUN-ALL-EF-03 ④RUN-ALL-EF-04",
+  "reasoning": "2.4 の計算の一覧（原本 E25-0026〜E25-0029）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "2.4"
+  ],
+  "original_location": "E25-0026（reports/equipment/25_ALL.md L40-40）；E25-0027（reports/equipment/25_ALL.md L41-41）；E25-0028（reports/equipment/25_ALL.md L42-42）；E25-0029（reports/equipment/25_ALL.md L43-43）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "RUN-ALL-E-0x（W7 の計算）と RUN-ALL-EF-0x（W7FIX の計算）を取り違える誤り。",
+  "conditions": "各フォルダにはコード・入力・出力・README と抽出スクリプトが置かれている（E25-0278）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q081",
+  "answer": "PWR は発電の稼働・定義変更（燃焼資産の保有主体）、RED は調達属性・在館需要（建物所有主体）、HVC は調達属性である。GCN は Scope1（現場燃料はその構成要素）だが、年変化の主項が活動量か原単位かは未検証で、役割の関数としては示せていない。",
+  "reasoning": "4.2 と 15.2 のクラスタ×構造の表（原本 E25-0068, E25-0071, E25-0072, E25-0073）、9.4 の共通の考え方（E25-0142）、6.4 の排出の所在（E25-0166）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.2",
+   "15.2",
+   "6.4"
+  ],
+  "original_location": "E25-0068（reports/equipment/25_ALL.md L104-104）；E25-0071（reports/equipment/25_ALL.md L107-107）；E25-0072（reports/equipment/25_ALL.md L108-108）；E25-0073（reports/equipment/25_ALL.md L109-109）；E25-0142（reports/equipment/25_ALL.md L203-203）；E25-0166（reports/equipment/25_ALL.md L239-239）",
+  "evidence_ids": [
+   "C-JPOWER-E-019",
+   "C-TOBU_REAL_ESTATE-ER-006",
+   "C-ALL-EF-002",
+   "C-ALL-E-003",
+   "C-XE-012"
+  ],
+  "hypothesis_ids": [
+   "H-ALL-EF-03"
+  ],
+  "common_errors": "総合建設の主項を「活動量（工事量）」と断定する誤り（16.4 の誤りの例）。",
+  "conditions": "FY2025 のように算定定義・対象ガスが変わる年は分けて読む（13.4、6.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q082",
+  "answer": "ア",
+  "reasoning": "4.5 は兼松・伊藤忠丸紅鉄鋼を潜在（建物空調・熱源の領域では素材・資産はあるが設備技術の提供は観測されない）とする（原本 E25-0135）。双日は間接（E25-0134）、三菱地所設計と関電工は直接（E25-0133）である。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "4.5"
+  ],
+  "original_location": "E25-0133（reports/equipment/25_ALL.md L188-188）；E25-0134（reports/equipment/25_ALL.md L189-189）；E25-0135（reports/equipment/25_ALL.md L190-190）",
+  "evidence_ids": [
+   "C-KAJIMA-E-025",
+   "C-TAKASAGO-E-023",
+   "C-EXEO-EF-001",
+   "C-EIC-E-012",
+   "C-EIC-E-013",
+   "C-KEPCO-E-007",
+   "C-MEC-E-011",
+   "C-SOJITZ-ER-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ウを選ぶ誤り。三菱地所設計は不動産・設計のクラスタだが、本体が設計を担い直接→直接である。",
+  "conditions": "兼松の個別報告の区分（「直接（非施工型）」）との差は、領域・定義の差である（E25-0135）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q083",
+  "answer": "PWR：熱源・蓄熱の知識が本体・子会社・設備工事会社に分かれ、所有・運転は子会社（関西電力の Kenes）。中部電力はトーエネックの持分法化で設備工事会社が連結の外へ移った。RED：三菱地所は熱供給を子会社に置きつつ本体が所有者として計測し、三菱地所設計は熱源資産を持たない設計者。HVC：保守を子会社に置き、保守比率は買収なしでは10%未満。EIC：関電工は本体で屋内線・環境設備工事を持ち、エクシオは本体等の直接施工（FY2015〜17）に、2021年以降の管工事会社の子会社化と相互保有先で空調能力を補完した。",
+  "reasoning": "15.3 のクラスタごとの固有構造（原本 E25-0153, E25-0155, E25-0157, E25-0158）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "15.3"
+  ],
+  "original_location": "E25-0153（reports/equipment/25_ALL.md L218-218）；E25-0155（reports/equipment/25_ALL.md L220-220）；E25-0157（reports/equipment/25_ALL.md L222-222）；E25-0158（reports/equipment/25_ALL.md L223-223）",
+  "evidence_ids": [
+   "C-KEPCO-E-007",
+   "C-CHUBU-E-008",
+   "C-MEC-E-011",
+   "C-MEC-ER-005",
+   "C-TAKASAGO-E-023",
+   "C-TAKASAGO-ER-007",
+   "C-PWR-E-008",
+   "C-EXEO-EF-001",
+   "C-EIC-E-012",
+   "C-EIC-E-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "同じクラスタなら構造も同じと考える誤り（15.1）。",
+  "conditions": "個社の内容は統合報告に書かれた範囲でだけ扱う（15 節冒頭）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q084",
+  "answer": "2019年は CO2、2025年は GHG の数値で、対象ガスが異なる。また竹中は FY2025 に合計の算定基準をロケーション基準からマーケット基準に切り替えており、−17.9%はロケーション基準にそろえた訂正後の記録（C-TAKENAKA-ER-002）で読んだ値である。算定基準・対象ガスの変更と実体の変化を混同しないよう、同じ基準にそろえた比較であることを確かめる必要がある。",
+  "reasoning": "5.2（原本 E25-0035）、2.2 の記録訂正の約束（E25-0005）、5.3 の FY2025 の算定定義の変更（E25-0039）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "5.2",
+   "2.2",
+   "5.3"
+  ],
+  "original_location": "E25-0035（reports/equipment/25_ALL.md L55-55）；E25-0005（reports/equipment/25_ALL.md L12-12）；E25-0039（reports/equipment/25_ALL.md L61-61）",
+  "evidence_ids": [
+   "C-TAKENAKA-ER-002",
+   "C-GCN-E-021",
+   "C-ALL-E-003",
+   "C-HVC-E-023",
+   "C-TAKASAGO-ER-007",
+   "C-XE-011",
+   "C-TOBU_REAL_ESTATE-ER-006",
+   "C-JPOWER-E-019",
+   "C-SUMITOMO_CORP-ER-002",
+   "C-SUMITOMO_CORP-EF-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "−17.9%を同じ対象ガス・同じ基準の純粋な削減と読む誤り。",
+  "conditions": "FY2025 は算定定義・基準・対象ガスの変更が4社で重なった（6.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q085",
+  "answer": "統合監査の要約によれば、エクシオの連結営業利益率は FY2022 に7.12%→5.19%（−1.94pt）と低下し、会社は資材価格の高騰と不採算案件を要因に挙げている。これは「専門工事層は逼迫期に採算を落とさない」が、通信キャリアが単価・発注量を決める専門工事会社には当てはまらない可能性を示す。原本は、これが設備層の反例 K-EXEO-ER-002 と同じ方向で、H-ALL-E-02 の「専門工事会社」の適用範囲を受注時に価格を決め直せる工種に限ることを支持すると考察する。ただし層の独立のため一般層の記録の本文は読まず（ID の存在のみ確認）、照合は統合監査の要約の範囲にとどめた。",
+  "reasoning": "12.5 の一般層の正本反例との照合（原本 E25-0206）と 9.3 の適用範囲の考察による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "12.5",
+   "9.3"
+  ],
+  "original_location": "E25-0206（reports/equipment/25_ALL.md L303-303）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-ALL-E-02"
+  ],
+  "common_errors": "一般層の記録の本文を原本が検証したと考える誤り。",
+  "conditions": "第一層（一般層）の記録は層の独立性を保つため読んでいない（2.2、E25-0005）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "E25-Q086",
+  "answer": "原本の証拠は4段目（自社当てはめ）までにとどまり、独立の検定は登録仮説の予測窓（2026〜2029年など）を待つ段階である。訂正検証 V-ALL-EF-001〜006 はすべて標本内（過去データでの整合の確認）で、本統合の検証も元の仮説の形成や会社別検証と同じ公開資料の再計算であり、独立性は計算と判定の再現にとどまる。独立の検定には、事前に定めた予測を、作成者以外が、未使用のデータで確かめることが必要である。",
+  "reasoning": "16.3 の表と結び（原本 E25-0241, E25-0177, E25-0179）、11.7 の統合自身の独立性（E25-0241）による。",
+  "prerequisites": [],
+  "textbook_sections": [
+   "16.3",
+   "11.7"
+  ],
+  "original_location": "E25-0241（reports/equipment/25_ALL.md L347-347）；E25-0177（reports/equipment/25_ALL.md L259-259）；E25-0179（reports/equipment/25_ALL.md L263-263）",
+  "evidence_ids": [
+   "C-SHINRYO-ER-010",
+   "C-SHINRYO-ER-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "標本内の整合や自社当てはめを独立の検定と同一視する誤り。",
+  "conditions": "標本外として扱ったのは V-ALL-E-002・V-ALL-E-004・V-ALL-E-005 のみである（E25-0241）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

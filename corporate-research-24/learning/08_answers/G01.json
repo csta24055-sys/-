@@ -1,0 +1,2657 @@
+[
+ {
+  "id": "G01-Q001",
+  "answer": "FY2015以前は垂直統合の東京電力株式会社、FY2016以降は持株会社（2016年4月1日に商号変更しホールディングカンパニー制へ移行）。JERAは持分法適用関連会社で連結の外にあり、その持分がF&Pセグメントの損益として一行で取り込まれる。",
+  "reasoning": "教材4.1・2.2節（G01-0002、G01-0003）。連結範囲は2016年の事業分割と、JERAへの段階的移管（2015年10月、2016年7月、2019年4月）で変わった。持分法では関連会社の売上や人員は連結に入らない。",
+  "prerequisites": [
+   "連結と持分法の違い"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "2.2"
+  ],
+  "original_location": "G01-0002（reports/general/01_TEPCO.md L7-7）；G01-0003（reports/general/01_TEPCO.md L8-8）",
+  "evidence_ids": [
+   "C-TEPCO-G-001",
+   "C-TEPCO-G-009",
+   "C-TEPCO-G-010",
+   "C-TEPCO-G-050"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "JERAを連結子会社と取り違え、火力の売上や人員が連結に入っていると考える誤り。",
+  "conditions": "G01-0003の証拠の強さは「弱（推論・推定・解釈）」で、第三者資料による支持はない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q002",
+  "answer": "イ",
+  "reasoning": "教材2.4・4.1節（G01-0005）。機構は2012年7月31日のA種・B種優先株式の引受けで総議決権の2分の1超を保有し、2026年3月末の議決権割合は50.08%である。54.75%は株式数割合であり議決権割合ではない。",
+  "prerequisites": [
+   "議決権割合と株式数割合の区別"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "4.1"
+  ],
+  "original_location": "G01-0005（reports/general/01_TEPCO.md L10-10）",
+  "evidence_ids": [
+   "C-TEPCO-G-003",
+   "C-XG-008",
+   "C-TEPCO-G-006",
+   "M-TEPCO-G-084",
+   "M-TEPCO-G-085"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "株式数割合54.75%を議決権割合と取り違える誤り。",
+  "conditions": "支配関係の法的区分は、原本が読んだ有報の範囲では未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q003",
+  "answer": "HD（ホールディングス）は経営サポート・共通サービス・原子力発電等、F&P（フュエル＆パワー）はJERA持分、PG（パワーグリッド）は送配電、EP（エナジーパートナー）は小売、RP（リニューアブルパワー）は再エネ（2019年10月設立・2020年4月承継）を担う。原子力（柏崎刈羽）と福島第一の廃炉はHDの所管である。",
+  "reasoning": "教材3.2・4.2節（G01-0004、G01-0061）。燃料の調達と火力発電はJERA（持分法）が担い、F&Pの損益として連結に入る。PGの託送収益はFY2026上期に8,117億円。",
+  "prerequisites": [
+   "価値連鎖（燃料・発電・送配電・小売）"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "4.2"
+  ],
+  "original_location": "G01-0004（reports/general/01_TEPCO.md L9-9）；G01-0061（reports/general/01_TEPCO.md L109-109）",
+  "evidence_ids": [
+   "C-TEPCO-G-011",
+   "C-TEPCO-G-047",
+   "C-TEPCO-G-010",
+   "C-TEPCO-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "F&Pを火力発電所を自ら持つ連結子会社と考える誤り。F&PはJERA持分である。",
+  "conditions": "RPは2019年10月設立・2020年4月承継で、それ以前の期間には存在しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q004",
+  "answer": "(1) 2012年5月認定、機構から1兆円の出資。(2) 新・総特は2014年1月、新々・総特は2017年5月、五次総特は2026年1月に国が認定。(3) 四次総特の認定年月は原本では原典で確認していない（限界として明記）。",
+  "reasoning": "教材2.4・5.1節（G01-0013、G01-0014、G01-0016、G01-0146）。5.1の時期区分と2.4の前提知識、14.1の資料の限界による。",
+  "prerequisites": [
+   "総特と機構の関係"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "5.1"
+  ],
+  "original_location": "G01-0013（reports/general/01_TEPCO.md L25-25）；G01-0014（reports/general/01_TEPCO.md L26-26）；G01-0016（reports/general/01_TEPCO.md L28-28）；G01-0146（reports/general/01_TEPCO.md L274-274）",
+  "evidence_ids": [
+   "C-XG-007",
+   "C-TEPCO-G-005",
+   "C-TEPCO-G-004",
+   "C-XG-008",
+   "C-TEPCO-G-002",
+   "C-TEPCO-G-012",
+   "C-TEPCO-GR-020",
+   "C-PWR-G-005",
+   "M-XG-015",
+   "M-XG-016",
+   "M-XG-017",
+   "M-XG-010",
+   "M-XG-011",
+   "M-TEPCO-G-015",
+   "M-TEPCO-G-018",
+   "C-TEPCO-G-009",
+   "C-TEPCO-G-010",
+   "C-TEPCO-G-029",
+   "C-TEPCO-GR-004",
+   "C-TEPCO-G-048",
+   "C-TEPCO-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "四次総特の認定年月を推測で補ってしまう誤り。原本は未確認としている。",
+  "conditions": "四次総特の年月の欠落は、総特の年度を窓とする検証（10.2）の窓の数え方に関わりうるが、原本はその影響を論じていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q005",
+  "answer": "A：廃止、B：持株会社、C：火力、D：リニューアブルパワー（RP）、E：全数譲渡、F：吸収分割",
+  "reasoning": "教材5.1節（G01-0013、G01-0014、G01-0015、G01-0016）。5.1の時期区分の表と各期の箇条による。",
+  "prerequisites": [
+   "5期区分の考え方"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G01-0013（reports/general/01_TEPCO.md L25-25）；G01-0014（reports/general/01_TEPCO.md L26-26）；G01-0015（reports/general/01_TEPCO.md L27-27）；G01-0016（reports/general/01_TEPCO.md L28-28）",
+  "evidence_ids": [
+   "C-XG-007",
+   "C-TEPCO-G-005",
+   "C-TEPCO-G-004",
+   "C-XG-008",
+   "C-TEPCO-G-002",
+   "C-TEPCO-G-012",
+   "C-TEPCO-GR-020",
+   "C-PWR-G-005",
+   "M-XG-015",
+   "M-XG-016",
+   "M-XG-017",
+   "M-XG-010",
+   "M-XG-011",
+   "M-TEPCO-G-015",
+   "M-TEPCO-G-018",
+   "C-TEPCO-G-009",
+   "C-TEPCO-G-010",
+   "C-TEPCO-G-011",
+   "C-TEPCO-G-030",
+   "C-TEPCO-G-031",
+   "C-TEPCO-G-013",
+   "C-TEPCO-G-029",
+   "C-TEPCO-GR-004",
+   "C-TEPCO-G-048"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "Eを「一部売却」、Fを「事業譲渡」と書く誤り。原本の用語は全数譲渡・吸収分割である。",
+  "conditions": "沿革に載るのは主要な事項だけで、小規模な売却や組織変更は漏れている可能性がある（6.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q006",
+  "answer": "2025年12月に新潟県が6・7号機の再稼働を了解し、6号機は2026年1月に原子炉を起動、2月に送電を再開、4月に営業運転を開始した。",
+  "reasoning": "教材5.1節（G01-0016）。5.1の「5. 再稼働・五次総特期」の記述による。",
+  "prerequisites": [
+   "5期区分"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G01-0016（reports/general/01_TEPCO.md L28-28）",
+  "evidence_ids": [
+   "C-TEPCO-G-029",
+   "C-TEPCO-GR-004",
+   "C-TEPCO-G-048",
+   "C-TEPCO-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "了解を受けた号機（6・7号機）と営業運転を開始した号機（6号機）を混同する誤り。",
+  "conditions": "営業運転開始（2026年4月）はFY2026上期に含まれ、同期の経常は減益であった（7.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q007",
+  "answer": "経常利益4,173億円、当期純損失4,542億円。主因は燃料デブリの大規模取り出しの準備作業に要する費用などの災害特別損失9,138億円（ほかに原子力損害賠償費827億円）。",
+  "reasoning": "教材5.3・3.1節（G01-0024）。5.3の観測事実による。特別利益として関係会社株式売却益1,030億円と機構からの資金交付金818億円もある。",
+  "prerequisites": [
+   "経常損益と当期純損益の違い"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "3.1"
+  ],
+  "original_location": "G01-0024（reports/general/01_TEPCO.md L46-46）",
+  "evidence_ids": [
+   "C-TEPCO-G-016",
+   "C-TEPCO-G-017",
+   "M-TEPCO-G-087",
+   "M-TEPCO-G-088",
+   "M-TEPCO-G-089",
+   "M-TEPCO-G-090"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "純損失を経常損失と取り違える誤り。経常は黒字である。",
+  "conditions": "連結売上高は6兆3,285億円。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q008",
+  "answer": "純損失は特別損失（廃炉費用の非連続な認識、災害特別損失9,138億円など）によるもので、経常は4,173億円の黒字だから、収益力の低下とは読めない。一方、FY2026上期の時点でPGとEPが同時に赤字になっており（燃料・市場価格ショックの再来）、経常は906億円まで縮んでいるため、FY2025の経常を将来に延ばすこともできない。",
+  "reasoning": "教材6.2・16.3節（G01-0041、G01-0024）。6.2は最新時点の特徴を2つ（純損益が特別損益で決まったこと、価格ショックの再来）挙げ、そこから2つの「読んではいけないこと」を導いている。",
+  "prerequisites": [
+   "経常損益・特別損益・純損益の関係"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "16.3"
+  ],
+  "original_location": "G01-0041（reports/general/01_TEPCO.md L71-71）；G01-0024（reports/general/01_TEPCO.md L46-46）",
+  "evidence_ids": [
+   "C-TEPCO-G-017",
+   "C-TEPCO-GR-005",
+   "C-TEPCO-GR-001",
+   "M-TEPCO-G-016",
+   "M-TEPCO-G-017",
+   "M-TEPCO-G-018",
+   "M-TEPCO-G-019",
+   "M-TEPCO-G-020",
+   "M-TEPCO-G-021",
+   "M-TEPCO-G-022",
+   "M-TEPCO-G-023",
+   "M-TEPCO-G-024",
+   "M-TEPCO-G-025",
+   "M-TEPCO-G-026",
+   "M-TEPCO-G-027",
+   "M-TEPCO-G-028",
+   "C-TEPCO-G-016",
+   "M-TEPCO-G-087",
+   "M-TEPCO-G-088",
+   "M-TEPCO-G-089",
+   "M-TEPCO-G-090"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "片方だけを答え、「黒字だから安心」または「赤字だから悪化」と一方向に読む誤り。",
+  "conditions": "経常の推移は年次の外部価格に支配される（7.2）ため、単年度の値は将来の水準を保証しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q009",
+  "answer": "FCF＝5,603＋(−6,636)＝−1,033億円（約△1,033億円）。原本はこれを2つの数値記録（M-TEPCO-G-099、M-TEPCO-G-100）からの算術であると明記している。",
+  "reasoning": "教材3.1・5.3・13.3節（G01-0027）。第四式 FCF＝営業CF＋投資CF に代入する。",
+  "prerequisites": [
+   "FCFの定義"
+  ],
+  "textbook_sections": [
+   "3.1",
+   "5.3",
+   "13.3"
+  ],
+  "original_location": "G01-0027（reports/general/01_TEPCO.md L49-49）",
+  "evidence_ids": [
+   "C-TEPCO-G-019",
+   "M-TEPCO-G-099",
+   "M-TEPCO-G-100",
+   "M-TEPCO-G-059"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "投資CFの符号（支出は負）を落として5,603＋6,636と足す誤り。",
+  "conditions": "五次総特は2028年度以降のFCF黒字を客観的指標としている（5.3）。",
+  "check": {
+   "expr": "5603+(-6636)",
+   "expected": "-1033",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q010",
+  "answer": "4,173−9,138−827＋1,030＋818＝−3,944億円。実際の当期純損失は4,542億円で、差の約598億円は教材に示された項目では説明されない（税金などの加減は教材・原本の該当箇所に内訳がない）。この計算は符号と主因（特別損失が純損益を支配すること）の確認に使い、純損益の再現とは扱わない。",
+  "reasoning": "教材13.3・5.3節（G01-0024、G01-0123）。第二式は経常がプラスでも特別損失が大きければ純損益が赤字になることを示す。主因が災害特別損失であることは数値の大小から確認できる。",
+  "prerequisites": [
+   "純損益の式",
+   "特別損益"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "5.3"
+  ],
+  "original_location": "G01-0024（reports/general/01_TEPCO.md L46-46）；G01-0123（reports/general/01_TEPCO.md L232-238）",
+  "evidence_ids": [
+   "C-TEPCO-G-016",
+   "C-TEPCO-G-017",
+   "M-TEPCO-G-087",
+   "M-TEPCO-G-088",
+   "M-TEPCO-G-089",
+   "M-TEPCO-G-090",
+   "C-PWR-G-027",
+   "C-XG-008",
+   "V-TEPCO-GR-010",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "計算結果−3,944億円を原本の純損失と一致させようとして、教材にない内訳を作り出す誤り。",
+  "conditions": "当期純損益は経常損益に特別損益と税金などを加減した最終の損益（一般的な定義）。原本の式は役割と向きの記述であり、全項目の会計式ではない。",
+  "check": {
+   "expr": "4173-9138-827+1030+818",
+   "expected": "-3944",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q011",
+  "answer": "誤",
+  "reasoning": "教材5.4・2.2・13.5節（G01-0032、G01-0025、G01-0125）。有報の説明ではHDの増益は基幹事業会社からの受取配当金の増加によるもので、受取配当は連結では消去される内部の流れである。外部から入るお金ではないため、HDの数値を「グループの稼ぐ力」と読んではいけない。",
+  "prerequisites": [
+   "セグメント経常損益（消去前）",
+   "連結消去"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "2.2",
+   "13.5"
+  ],
+  "original_location": "G01-0032（reports/general/01_TEPCO.md L59-59）；G01-0025（reports/general/01_TEPCO.md L47-47）；G01-0125（reports/general/01_TEPCO.md L240-240）",
+  "evidence_ids": [
+   "C-TEPCO-G-018",
+   "C-TEPCO-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "消去前のセグメント値を合算・比較して外部収益力と読む誤り。",
+  "conditions": "原本は構造モデルでも、受取配当（HD）を外部の熱流と区別すべき点として挙げている（13.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q012",
+  "answer": "(1) PG（939億円→△245億円、需給調整に係る費用の増加）とEP（1,078億円→△708億円、販売電力量の減少と調達単価の増加）。(2) F&P（727億円→1,328億円）はJERAの国内火力・ガス事業利益、燃料事業利益の増加。",
+  "reasoning": "教材5.4節（G01-0031、G01-0033、G01-0034、G01-0035）。表の値と有報の説明の列を読む。原本は検証にF&P＋602億円、EP−1,787億円、PG−1,185億円の変化を使う。",
+  "prerequisites": [
+   "セグメントの役割"
+  ],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "G01-0031（reports/general/01_TEPCO.md L55-55）；G01-0033（reports/general/01_TEPCO.md L60-60）；G01-0034（reports/general/01_TEPCO.md L61-61）；G01-0035（reports/general/01_TEPCO.md L62-62）",
+  "evidence_ids": [
+   "C-TEPCO-GR-001",
+   "M-TEPCO-GR-001",
+   "M-TEPCO-GR-002",
+   "M-TEPCO-GR-003",
+   "M-TEPCO-GR-004",
+   "M-TEPCO-GR-005",
+   "M-TEPCO-GR-006",
+   "M-TEPCO-GR-007",
+   "M-TEPCO-GR-008",
+   "M-TEPCO-GR-009",
+   "M-TEPCO-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "RPやHDを赤字転落と読み違える誤り。RPは433→583億円、HDは1,423→2,980億円で増益。",
+  "conditions": "同期間の連結経常は906億円で前年同期比67.9%減であった。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q013",
+  "answer": "602÷1,787×100≒33.69%（原本の表現では約34%を相殺）。V-TEPCO-GR-003ではFY2022の同時損失を再現した一方、FY2026上期はF&Pが逆符号で約34%を相殺したため、判定は混合（送配電の部分は反証、JERAの部分は条件付き）となった。",
+  "reasoning": "教材11.1・6.5・5.4節（G01-0098、G01-0063、G01-0103）。上流（JERA持分）が下流（小売）のショックを部分的に相殺した。ただし同じ期にPGは−1,185億円の減益で、「送配電が変動を吸収する」部分は成り立たなかった。",
+  "prerequisites": [
+   "セグメント損益の符号",
+   "持分法"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "6.5",
+   "5.4"
+  ],
+  "original_location": "G01-0098（reports/general/01_TEPCO.md L188-188）；G01-0063（reports/general/01_TEPCO.md L113-113）；G01-0103（reports/general/01_TEPCO.md L195-195）",
+  "evidence_ids": [
+   "V-TEPCO-GR-003",
+   "K-PWR-G-005",
+   "C-TEPCO-GR-006",
+   "C-PWR-G-004",
+   "V-TEPCO-GR-008",
+   "K-TEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-CHUBU-G-02"
+  ],
+  "common_errors": "相殺率をEPの減益に対するF&Pの水準（1,328億円）で計算する誤り。変化どうしを比べる。",
+  "conditions": "表の値から差を取ると1,328−727＝601億円となるが、原本は＋602億円と記載しており、億円未満の端数処理の差と考えられる。ここでは原本の変化額を使う。",
+  "check": {
+   "expr": "602/1787*100",
+   "expected": "33.69",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q014",
+  "answer": "客観的指標：賠償・廃炉のために当社グループ全体で年間約5,000億円程度の資金を確保すること、2028年度以降のFCFを黒字とすること。方針：「経営合理化や資産売却等を通じた財務状況の改善」と「アライアンス」の追求。",
+  "reasoning": "教材2.4・5.3節（G01-0028）。5.3の観測事実による。",
+  "prerequisites": [
+   "総特"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "5.3"
+  ],
+  "original_location": "G01-0028（reports/general/01_TEPCO.md L50-50）",
+  "evidence_ids": [
+   "C-TEPCO-GR-007",
+   "M-TEPCO-GR-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「経常利益3,000億円」を五次総特の指標と取り違える誤り。それは2021年時点の総特の目標である（6.3）。",
+  "conditions": "FY2025のFCFは約△1,033億円で、指標の達成は2028年度以降の観測による。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q015",
+  "answer": "単体の自己資本比率は14.2%。普通株式とA種・B種優先株式のいずれにも、FY2021〜FY2025の5年間、配当はない。",
+  "reasoning": "教材5.3節（G01-0029）。5.3の観測事実による。",
+  "prerequisites": [
+   "連結と単体の区別"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G01-0029（reports/general/01_TEPCO.md L51-51）",
+  "evidence_ids": [
+   "C-TEPCO-GR-013",
+   "M-TEPCO-GR-030",
+   "M-TEPCO-GR-032"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結の自己資本比率21.8%と単体の14.2%を混同する誤り。",
+  "conditions": "株主総利回りは配当を含む指標だが、普通株式は5年間無配である（5.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q016",
+  "answer": "(1) △3,270億円。(2) FY2022の△2,854億円。(3) FY2021は422億円、FY2023は4,255億円、FY2024は2,544億円。",
+  "reasoning": "教材5.2・6.2節（G01-0018、G01-0013、G01-0041）。FY2013〜FY2020は1,014億〜3,259億円の黒字で、全期間で見るとFY2013以降の赤字はFY2022の1回だけである。",
+  "prerequisites": [
+   "連結経常損益"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.2"
+  ],
+  "original_location": "G01-0018（reports/general/01_TEPCO.md L32-32）；G01-0013（reports/general/01_TEPCO.md L25-25）；G01-0041（reports/general/01_TEPCO.md L71-71）",
+  "evidence_ids": [
+   "C-TEPCO-G-015",
+   "M-TEPCO-G-020",
+   "M-TEPCO-G-021",
+   "M-TEPCO-G-022",
+   "M-TEPCO-G-023",
+   "M-TEPCO-G-024",
+   "M-TEPCO-G-025",
+   "M-TEPCO-G-026",
+   "M-TEPCO-G-027",
+   "M-TEPCO-G-028",
+   "C-XG-007",
+   "C-TEPCO-G-005",
+   "C-TEPCO-G-004",
+   "C-XG-008",
+   "C-TEPCO-G-002",
+   "C-TEPCO-G-012",
+   "C-TEPCO-GR-020",
+   "C-PWR-G-005",
+   "M-XG-015",
+   "M-XG-016",
+   "M-XG-017",
+   "M-XG-010",
+   "M-XG-011",
+   "M-TEPCO-G-015",
+   "M-TEPCO-G-018",
+   "C-TEPCO-G-017",
+   "C-TEPCO-GR-005",
+   "C-TEPCO-GR-001",
+   "M-TEPCO-G-016",
+   "M-TEPCO-G-017",
+   "M-TEPCO-G-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2012の赤字をFY2013以降に含めて数える誤り。",
+  "conditions": "FY2026上期は906億円（前年同期比67.9%減）で半期の値であり、年度の値と直接比べない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q017",
+  "answer": "(38,341−52,970)÷52,970×100≒−27.62%（原本の表現では約28%減少）。要因別に分けているのは2019年のJERA承継による連結の段差（−7.8%）だけで、それ以外の境界の変更と採用の抑制の寄与は分けていない。",
+  "reasoning": "教材5.2・6.6節（G01-0020、G01-0074、G01-0066）。増減率＝(後−前)÷前×100。",
+  "prerequisites": [
+   "増減率の計算"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.6"
+  ],
+  "original_location": "G01-0020（reports/general/01_TEPCO.md L34-34）；G01-0074（reports/general/01_TEPCO.md L132-132）；G01-0066（reports/general/01_TEPCO.md L120-120）",
+  "evidence_ids": [
+   "M-XG-018",
+   "M-TEPCO-G-043",
+   "M-TEPCO-G-049",
+   "M-TEPCO-GR-021",
+   "M-TEPCO-G-054",
+   "C-TEPCO-GR-010",
+   "C-TEPCO-GR-011",
+   "M-PWR-G-082"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減少の全部を境界の変更（JERA移管）によるものと読む誤り。",
+  "conditions": "人員の分解は限界として14.2に挙げられている。",
+  "check": {
+   "expr": "(38341-52970)/52970*100",
+   "expected": "-27.62",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q018",
+  "answer": "21.8−25.1＝−3.3ポイント。V-TEPCO-GR-012の判定は判定不能で、低下に対する回復期限（FY2028）がまだ来ていないためである。",
+  "reasoning": "教材5.2・11.2・12.3節（G01-0019、G01-0107、G01-0119）。後継版のもとでは、FY2025の低下は災害特別損失を主因とする純損失による非自発的ショックとされる。",
+  "prerequisites": [
+   "自己資本比率"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "11.2",
+   "12.3"
+  ],
+  "original_location": "G01-0019（reports/general/01_TEPCO.md L33-33）；G01-0107（reports/general/01_TEPCO.md L199-199）；G01-0119（reports/general/01_TEPCO.md L222-222）",
+  "evidence_ids": [
+   "C-PWR-G-002",
+   "M-PWR-G-025",
+   "M-PWR-G-026",
+   "M-PWR-G-027",
+   "M-PWR-G-028",
+   "M-PWR-G-029",
+   "M-PWR-G-030",
+   "M-PWR-G-031",
+   "M-PWR-G-032",
+   "M-PWR-G-033",
+   "M-PWR-G-034",
+   "M-PWR-G-035",
+   "M-PWR-G-036",
+   "M-PWR-G-037",
+   "M-PWR-G-038",
+   "V-TEPCO-GR-012",
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04"
+  ],
+  "common_errors": "「回復しなかったので反証」と判定してしまう誤り。期限前なので判定できない。",
+  "conditions": "回復期限（FY2028）は旧版v1の「3年以内」に由来し、後継版（H-KEPCO-GR-02→H-ALL-G-01）には固定の期限がない。後継版では増資・資本性調達がなく回復期の当期利益が黒字である場合に限って判定する。",
+  "check": {
+   "expr": "21.8-25.1",
+   "expected": "-3.3",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q019",
+  "answer": "FY2012は7.5%、FY2020は25.8%、FY2022は22.8%、FY2025は21.8%（FY2024は25.1%）。",
+  "reasoning": "教材5.2・3.1節（G01-0019）。5.2の系列による。",
+  "prerequisites": [
+   "自己資本比率"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "3.1"
+  ],
+  "original_location": "G01-0019（reports/general/01_TEPCO.md L33-33）",
+  "evidence_ids": [
+   "C-PWR-G-002",
+   "M-PWR-G-025",
+   "M-PWR-G-026",
+   "M-PWR-G-027",
+   "M-PWR-G-028",
+   "M-PWR-G-029",
+   "M-PWR-G-030",
+   "M-PWR-G-031",
+   "M-PWR-G-032",
+   "M-PWR-G-033",
+   "M-PWR-G-034",
+   "M-PWR-G-035",
+   "M-PWR-G-036",
+   "M-PWR-G-037",
+   "M-PWR-G-038"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2011の5.1%（事故後の低下）とFY2012の7.5%を取り違える誤り。",
+  "conditions": "自己資本比率は同業も恒常的に低いため、外部化などを説明する変数としては判別力がない（15.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q020",
+  "answer": "11兆6,827億円。「福島への責任」という発信は、この賠償の累計支払と廃炉関連の特別損失の計上という行動と一致していると評価している。",
+  "reasoning": "教材5.2・6.3節（G01-0021）。6.3の公式発信と実際の行動の突き合わせによる。",
+  "prerequisites": [
+   "公式発信と行動の比較"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.3"
+  ],
+  "original_location": "G01-0021（reports/general/01_TEPCO.md L35-35）",
+  "evidence_ids": [
+   "C-TEPCO-G-023",
+   "M-TEPCO-G-091"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "累計額を単年度の支払額と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q021",
+  "answer": "ウ",
+  "reasoning": "教材6.1・13.1節（G01-0022、G01-0122）。3つの不連続は、2011〜2012年の資本の毀損と公的資本の注入、2015〜2019年の事業境界の変更（JERA・分社）、2020年代の外部価格ショックの反復（FY2022・FY2026上期）である。前の2つは一度きり、3つ目が繰り返し現れる外乱である。この区別が構造モデルで境界Bと外乱ΔPを別の変数にする理由である。",
+  "prerequisites": [
+   "構造モデルの変数"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "13.1"
+  ],
+  "original_location": "G01-0022（reports/general/01_TEPCO.md L38-38）；G01-0122（reports/general/01_TEPCO.md L231-231）",
+  "evidence_ids": [
+   "C-TEPCO-G-050",
+   "C-TEPCO-GR-005",
+   "C-TEPCO-G-010",
+   "C-TEPCO-G-029",
+   "C-TEPCO-G-030",
+   "C-PWR-G-001",
+   "M-PWR-G-038",
+   "M-TEPCO-GR-018",
+   "M-TEPCO-G-059",
+   "M-TEPCO-G-084",
+   "M-TEPCO-G-054",
+   "M-TEPCO-G-065"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "事業境界の変更を、何度も起きたから外乱と考える誤り。原本は一度きりの境界条件の変更とする。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q022",
+  "answer": "2011年以前と以後とでは、資本の出し手、連結の範囲、事業構成が異なるため。また垂直統合期（1951〜2010年）の財務・人事の系列、歴代社長の判断、事故前の自己資本比率（2010年3月期以前）を収集しておらず未確認なので、事故前後の比較は株価の年末値とFY2010〜FY2011の数値に限定している。",
+  "reasoning": "教材4.1・6.1・14.2節（G01-0022、G01-0023）。4.1の注意と6.1の限界の記述による。",
+  "prerequisites": [
+   "連結範囲の不連続"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "6.1",
+   "14.2"
+  ],
+  "original_location": "G01-0022（reports/general/01_TEPCO.md L38-38）；G01-0023（reports/general/01_TEPCO.md L41-41）",
+  "evidence_ids": [
+   "C-TEPCO-G-050",
+   "C-XG-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2010の自己資本比率10.5%を「事故前の水準」として長期の比較に使う誤り。",
+  "conditions": "沿革に載るのは主要な事項だけで、小規模な売却や組織変更は漏れている可能性がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q023",
+  "answer": "小売販売電力量は1,719億kWhで8.1%減、総販売電力量は2,132億kWhで6.7%減。主な要因は特別高圧・高圧分野の厳しい競争。FY2026上期の電気料収入には、国の負担軽減支援事業の補助金が別建てで受け入れられている。",
+  "reasoning": "教材5.3・5.7節（G01-0026、G01-0081）。5.3と5.7（外部環境）の観測事実による。",
+  "prerequisites": [
+   "小売競争"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "5.7"
+  ],
+  "original_location": "G01-0026（reports/general/01_TEPCO.md L48-48）；G01-0081（reports/general/01_TEPCO.md L149-149）",
+  "evidence_ids": [
+   "C-TEPCO-G-028",
+   "C-TEPCO-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "総販売電力量の減少率（6.7%）と小売の減少率（8.1%）を取り違える誤り。",
+  "conditions": "販売量の減少をEP減益の主変数とする H-TEPCO-G-02 は反証されている（11.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q024",
+  "answer": "連結経常利益906億円、前年同期比67.9%減、中間純利益527億円、自己資本比率22.2%（純資産3兆4,775億円）。",
+  "reasoning": "教材5.4節（G01-0030）。5.4の観測事実による。",
+  "prerequisites": [
+   "半期の数値"
+  ],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "G01-0030（reports/general/01_TEPCO.md L54-54）",
+  "evidence_ids": [
+   "C-TEPCO-G-027",
+   "M-TEPCO-G-103",
+   "M-TEPCO-G-104",
+   "M-TEPCO-G-105"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "中間純利益527億円を経常利益と取り違える誤り。",
+  "conditions": "半期（4〜9月）の値であり、年度の値と直接比べない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q025",
+  "answer": "有利子負債は6兆8,097億円で総資産の44%。営業CFは863億円の支出、投資CFは4,276億円の支出であった。",
+  "reasoning": "教材5.4・3.1節（G01-0037）。5.4の観測事実による。小売販売電力量は743.8億kWhで前年同期比85.3%。",
+  "prerequisites": [
+   "CFの符号"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "3.1"
+  ],
+  "original_location": "G01-0037（reports/general/01_TEPCO.md L65-65）",
+  "evidence_ids": [
+   "C-TEPCO-GR-002",
+   "C-TEPCO-GR-003",
+   "M-TEPCO-GR-011",
+   "M-TEPCO-GR-013",
+   "M-TEPCO-GR-014",
+   "M-TEPCO-GR-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業CFを収入と読み違える誤り。上期は支出である。",
+  "conditions": "知見1は、資金ギャップを埋める手段の一つとして借入（有利子負債）を挙げる（7.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q026",
+  "answer": "LNGが＋83.6%、豪州炭が＋42.7%、Brentが＋51.9%。注意点：この値は計算を含み証拠の強さは「弱」である。推定の多くは年次で10〜15時点、上期では1時点にとどまる。IMFの燃料指標は日本の輸入価格とずれがある。",
+  "reasoning": "教材5.4・14.1・13.5節（G01-0038、G01-0128）。5.4と14.1の限界の記述による。",
+  "prerequisites": [
+   "証拠の強さと重要度の区別"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "14.1",
+   "13.5"
+  ],
+  "original_location": "G01-0038（reports/general/01_TEPCO.md L66-66）；G01-0128（reports/general/01_TEPCO.md L245-245）",
+  "evidence_ids": [
+   "C-TEPCO-GR-005",
+   "M-TEPCO-GR-016",
+   "M-TEPCO-GR-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "上期1時点の観測を、年次の関係が確定した証拠のように扱う誤り。",
+  "conditions": "ΔPは価格の変化率（%）で観測される（13.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q027",
+  "answer": "202.2−173.1＝29.1ポイント（東電が下回る）。普通株式は5年間無配である。",
+  "reasoning": "教材5.5節（G01-0043）。5.5の観測事実による。",
+  "prerequisites": [
+   "TSRの定義"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G01-0043（reports/general/01_TEPCO.md L77-77）",
+  "evidence_ids": [
+   "C-TEPCO-GR-013",
+   "M-TEPCO-GR-031",
+   "M-TEPCO-GR-032"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "株価の年率変化（△6.27%）とTSRを混同する誤り。",
+  "conditions": "原本は株価を予測しない（16.1）。",
+  "check": {
+   "expr": "202.2-173.1",
+   "expected": "29.1",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q028",
+  "answer": "2017年3月末54.69%、2026年3月末54.75%で、ほとんど動いていない。議決権割合を3分の2以上に増やす場合などには、機構と当社が共同で特別事業計画の変更手続を取るという取決めがある。",
+  "reasoning": "教材5.5・2.4節（G01-0044）。5.5と2.4の記述による。",
+  "prerequisites": [
+   "議決権と株式数"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "2.4"
+  ],
+  "original_location": "G01-0044（reports/general/01_TEPCO.md L78-78）",
+  "evidence_ids": [
+   "C-TEPCO-G-008",
+   "M-TEPCO-G-086",
+   "M-TEPCO-G-085"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "株式数割合と議決権割合（50.08%）を混同する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q029",
+  "answer": "(9,048−5,686)÷5,686×100≒59.13%（原本の表現では約59%増）。増加額3,362億円の約78%はPGが占める。PGの比率はFY2016の38.1%からFY2020に46.6%、FY2023に48.5%、FY2025に53.0%と上昇した。",
+  "reasoning": "教材5.6節（G01-0045）。増加率＝(後−前)÷前×100。",
+  "prerequisites": [
+   "増加率の計算"
+  ],
+  "textbook_sections": [
+   "5.6"
+  ],
+  "original_location": "G01-0045（reports/general/01_TEPCO.md L81-81）",
+  "evidence_ids": [
+   "C-TEPCO-G-021",
+   "C-PWR-G-003",
+   "C-TEPCO-GR-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加額3,362億円を増加率と取り違える誤り。",
+  "conditions": "名目値である。送配電投資の内訳（更新・需要対応・制度）は未確認（14.2）。",
+  "check": {
+   "expr": "(9048-5686)/5686*100",
+   "expected": "59.13",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q030",
+  "answer": "外部化は、関係会社株式の売却、JV承継、吸収分割によって事業や資産をグループの外へ出すこと。FY2022・FY2023・FY2024（各1件の全数譲渡）とFY2025（吸収分割）の4年度連続。FY2022には海外企業の取得（子会社化）も同時に行っている。",
+  "reasoning": "教材3.3・5.6・7.1節（G01-0046、G01-0084）。外部化の記録はFY2007に2件、FY2012に3件、FY2015に売却1件とJERA承継、FY2016とFY2019にJERA承継、FY2022〜FY2024に各1件の全数譲渡、FY2025に吸収分割である。",
+  "prerequisites": [
+   "外部化の定義"
+  ],
+  "textbook_sections": [
+   "3.3",
+   "5.6",
+   "7.1"
+  ],
+  "original_location": "G01-0046（reports/general/01_TEPCO.md L82-82）；G01-0084（reports/general/01_TEPCO.md L158-158）",
+  "evidence_ids": [
+   "C-PWR-G-001",
+   "C-TEPCO-GR-004",
+   "C-TEPCO-GR-007",
+   "M-TEPCO-G-084",
+   "M-TEPCO-GR-018",
+   "M-TEPCO-G-099",
+   "M-TEPCO-G-100",
+   "M-TEPCO-GR-013",
+   "M-TEPCO-GR-015",
+   "V-PWR-G-001",
+   "V-TEPCO-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2022の海外企業取得を見落とし、外部化だけが起きたと読む誤り。",
+  "conditions": "沿革に載るのは主要な事項だけで、小規模な売却は漏れている可能性がある（6.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q031",
+  "answer": "誤",
+  "reasoning": "教材6.3・14.2節（G01-0048）。増加の大半は送配電投資であり、FY2026上期の半期報告書は「近年は減価償却費を上回る設備投資額」と記述して字面の不一致を事実上認めている。原本は、「行動の逸脱」と断定するには送配電投資の内訳（更新・需要対応・制度）が必要で、それが未確認であるとしており、断定していない。",
+  "prerequisites": [
+   "公式発信と行動の比較"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "14.2"
+  ],
+  "original_location": "G01-0048（reports/general/01_TEPCO.md L86-86）",
+  "evidence_ids": [
+   "C-TEPCO-G-020",
+   "C-TEPCO-G-021",
+   "C-TEPCO-G-022",
+   "C-PWR-G-003",
+   "C-TEPCO-GR-003",
+   "C-TEPCO-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "字面の不一致をそのまま逸脱の証拠とする誤り。",
+  "conditions": "送配電投資の内訳は、原本が次に確認すべき事項の一つでもある（16.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q032",
+  "answer": "FY2021は422億円、FY2022は△2,854億円、FY2023は4,255億円、FY2024は2,544億円、FY2025は4,173億円で、3,000億円を超えたのはFY2023とFY2025の2年度。考察：目標は外部の価格ショックと特別損失に繰り返し上書きされ、計画の改定が外部ショックに追従する調整変数として働いている可能性がある。この可能性は未検定である。",
+  "reasoning": "教材6.3・7.4・5.2節（G01-0049、G01-0087、G01-0018）。期限は到来していないが、FY2026上期の水準（906億円）から見て持続的な達成は確認されていない。",
+  "prerequisites": [
+   "目標と実績の比較"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "7.4",
+   "5.2"
+  ],
+  "original_location": "G01-0049（reports/general/01_TEPCO.md L87-87）；G01-0087（reports/general/01_TEPCO.md L167-167）；G01-0018（reports/general/01_TEPCO.md L32-32）",
+  "evidence_ids": [
+   "C-TEPCO-GR-008",
+   "C-TEPCO-GR-009",
+   "M-TEPCO-GR-019",
+   "M-TEPCO-GR-020",
+   "C-TEPCO-G-020",
+   "C-TEPCO-GR-004",
+   "C-TEPCO-G-015",
+   "M-TEPCO-G-020",
+   "M-TEPCO-G-021",
+   "M-TEPCO-G-022",
+   "M-TEPCO-G-023",
+   "M-TEPCO-G-024",
+   "M-TEPCO-G-025",
+   "M-TEPCO-G-026",
+   "M-TEPCO-G-027",
+   "M-TEPCO-G-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「可能性」を検証済みの結論として扱う誤り。",
+  "conditions": "公式の発信は「必要最低限の設備投資」から「投資・費用計画の一からの再検証」へ移っている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q033",
+  "answer": "社内の営業系トップ（支店長・法人営業の経歴を持つ社長）が執行と原子力改革（2012年9月以降、社長が原子力改革特別タスクフォース長を兼務）を、社外の大手製造業出身の会長が取締役会を担う分業として読める。ただしn=2・3であり一般化はしない。機構の人事経路は原子力・廃炉部門の執行と指名委員会につながっているが、機構が実際に議決権をどう行使し、経営判断にどの程度関与しているかは公開資料では未確認である。",
+  "reasoning": "教材6.4・14.2節（G01-0058、G01-0059）。6.4の考察と14.2の限界の表による。",
+  "prerequisites": [
+   "指名委員会等設置会社"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "14.2"
+  ],
+  "original_location": "G01-0058（reports/general/01_TEPCO.md L104-104）；G01-0059（reports/general/01_TEPCO.md L105-105）",
+  "evidence_ids": [
+   "C-TEPCO-GR-019",
+   "C-TEPCO-GR-017",
+   "C-TEPCO-G-051"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "少数事例の読みを、東電の統治の法則として述べる誤り。",
+  "conditions": "2012年より前の社長・会長の経歴と2012年6月〜2014年3月の会長は未確認（14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q034",
+  "answer": "成立しなかった。営業系の社長の下で柏崎刈羽の再稼働が実現しているためである（V-PWR-G-020、X-PWR-G-018）。",
+  "reasoning": "教材6.4・15.2節（G01-0060）。6.4と15.2の表による。",
+  "prerequisites": [
+   "転用（X）と検証（V）"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "15.2"
+  ],
+  "original_location": "G01-0060（reports/general/01_TEPCO.md L106-106）",
+  "evidence_ids": [
+   "C-TEPCO-G-029",
+   "V-PWR-G-020",
+   "X-PWR-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業系社長だから原子力への関与が弱いと推定する誤り。",
+  "conditions": "確認できた社長は2代に限られる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q035",
+  "answer": "誤",
+  "reasoning": "教材4.2・16.3節（G01-0062）。増加には投資事業有限責任組合や特定目的会社が含まれ、原本は会社数の増加をそのまま事業の拡大と読むことはできないと書いている。",
+  "prerequisites": [
+   "連結・関連会社の範囲"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "16.3"
+  ],
+  "original_location": "G01-0062（reports/general/01_TEPCO.md L110-110）",
+  "evidence_ids": [
+   "C-TEPCO-G-046",
+   "V-PWR-G-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "会社数を事業規模の代理変数とみなす誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q036",
+  "answer": "連結の損益は、上流の利益を持分法（F&P）で受け取りつつ、下流の小売（EP）で調達価格を負担する形になる。FY2022には両者が同時に損失となり、FY2026上期にはF&Pが＋602億円、EPが−1,787億円と逆方向に動いて部分的に相殺した。したがって境界をまたぐヘッジ効果はショックの種類によって変わり、構造として固定されていない（「常に相殺する」も「常に相殺しない」も成り立たない）。これが改訂仮説 H-TEPCO-GR-02 になった。",
+  "reasoning": "教材4.2・6.5・9.3節（G01-0063、G01-0061、G01-0111）。2つの期の観測を並べる「観測→考察」の典型である。",
+  "prerequisites": [
+   "持分法",
+   "価値連鎖"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "6.5",
+   "9.3"
+  ],
+  "original_location": "G01-0063（reports/general/01_TEPCO.md L113-113）；G01-0061（reports/general/01_TEPCO.md L109-109）；G01-0111（reports/general/01_TEPCO.md L205-205）",
+  "evidence_ids": [
+   "C-TEPCO-GR-006",
+   "C-PWR-G-004",
+   "C-TEPCO-G-010",
+   "C-TEPCO-GR-002",
+   "C-TEPCO-G-047",
+   "X-TEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-02"
+  ],
+  "common_errors": "FY2026上期の1期だけからJERA持分がヘッジとして常に働くと結論する誤り。",
+  "conditions": "H-TEPCO-GR-02は本文時点で未検証で、FY2026通期と中部電力で検定される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q037",
+  "answer": "20,469÷38,341×100≒53.39%（過半）。PGが過半を占め、5年間の配置はほぼ安定しており、RPの増加（1,348→1,668人）とPGの微減（20,916→20,469人）が見られる。",
+  "reasoning": "教材4.4・7.5節（G01-0064、G01-0089）。知見5の連関1は、投資と人員の重心がどちらも規制事業の送配電にあるとする。",
+  "prerequisites": [
+   "構成比の計算"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "7.5"
+  ],
+  "original_location": "G01-0064（reports/general/01_TEPCO.md L118-118）；G01-0089（reports/general/01_TEPCO.md L171-171）",
+  "evidence_ids": [
+   "C-TEPCO-G-038",
+   "C-TEPCO-GR-012",
+   "M-TEPCO-G-073",
+   "M-TEPCO-G-074",
+   "M-TEPCO-G-075",
+   "M-TEPCO-G-076",
+   "M-TEPCO-G-077",
+   "M-TEPCO-GR-025",
+   "M-TEPCO-GR-026",
+   "M-TEPCO-GR-027",
+   "M-TEPCO-GR-028",
+   "C-PWR-G-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "提出会社（持株会社）7,157人を分母に使う誤り。",
+  "conditions": "臨時従業員の年間平均1,622人は外数である。",
+  "check": {
+   "expr": "20469/38341*100",
+   "expected": "53.39",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q038",
+  "answer": "(8,828,772−8,192,027)÷8,192,027×100≒7.77%（原本の表現では約7.8%）。平均年齢は45.3歳→45.1歳、平均勤続は22.4年→22.1年で、ほぼ変わらない。",
+  "reasoning": "教材4.4節（G01-0065）。上昇率＝(後−前)÷前×100。",
+  "prerequisites": [
+   "上昇率の計算"
+  ],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "G01-0065（reports/general/01_TEPCO.md L119-119）",
+  "evidence_ids": [
+   "C-TEPCO-G-040",
+   "M-TEPCO-G-065",
+   "M-TEPCO-G-066",
+   "M-TEPCO-G-067",
+   "M-TEPCO-G-068",
+   "M-TEPCO-G-069",
+   "M-TEPCO-G-070",
+   "M-TEPCO-G-071",
+   "M-TEPCO-G-072",
+   "M-TEPCO-GR-029"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "PG（8,239,033円）の値と取り違える誤り。",
+  "conditions": "提出会社の平均値であり、構成変化の影響を受けうる。",
+  "check": {
+   "expr": "(8828772-8192027)/8192027*100",
+   "expected": "7.77",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q039",
+  "answer": "2019年のJERA承継はグループ外への移管で、連結人員が−7.8%と段差状に減った。2020年のRP承継はグループ内の分社で、連結は±0.0%と保存され、提出会社が−13.4%と段差状に減った。この対照は H-XG-02（分社で連結保存・本体段差、V-TEPCO-GR-011で支持）と H-PWR-G-10（境界の内外で人員の挙動が異なる、V-TEPCO-GR-014で支持）を支持した。",
+  "reasoning": "教材6.6・7.3・11.2節（G01-0066、G01-0086、G01-0106、G01-0108）。知見3と11.2の表による。",
+  "prerequisites": [
+   "グループ内・グループ外の境界変更"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "7.3",
+   "11.2"
+  ],
+  "original_location": "G01-0066（reports/general/01_TEPCO.md L120-120）；G01-0086（reports/general/01_TEPCO.md L164-164）；G01-0106（reports/general/01_TEPCO.md L198-198）；G01-0108（reports/general/01_TEPCO.md L200-200）",
+  "evidence_ids": [
+   "C-TEPCO-GR-010",
+   "C-TEPCO-GR-011",
+   "M-PWR-G-082",
+   "C-TEPCO-GR-022",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-014",
+   "V-TEPCO-GR-009",
+   "V-TEPCO-GR-013",
+   "V-TEPCO-GR-015"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02",
+   "H-PWR-G-10"
+  ],
+  "common_errors": "RP承継で提出会社の人員が減ったことを人員削減と読む誤り。連結では保存されている。",
+  "conditions": "人員全体の減少（約28%）のうち境界の変更と採用抑制の寄与は、2019年の段差を除いて分けていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q040",
+  "answer": "(7,743−32,440)÷32,440×100≒−76.13%。持株会社化は事業を基幹事業会社へ分ける境界の変更で、提出会社（単体）の人員が子会社へ移ったものであり、連結の人員減少を意味しない。",
+  "reasoning": "教材6.6・2.2節（G01-0066、G01-0065）。提出会社は有報を出す会社そのもので、東電では持株会社である。",
+  "prerequisites": [
+   "提出会社と連結"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "2.2"
+  ],
+  "original_location": "G01-0066（reports/general/01_TEPCO.md L120-120）；G01-0065（reports/general/01_TEPCO.md L119-119）",
+  "evidence_ids": [
+   "C-TEPCO-GR-010",
+   "C-TEPCO-GR-011",
+   "M-PWR-G-082",
+   "C-TEPCO-G-040",
+   "M-TEPCO-G-065",
+   "M-TEPCO-G-066",
+   "M-TEPCO-G-067",
+   "M-TEPCO-G-068",
+   "M-TEPCO-G-069",
+   "M-TEPCO-G-070",
+   "M-TEPCO-G-071",
+   "M-TEPCO-G-072",
+   "M-TEPCO-GR-029"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体の人員減を企業集団の人員削減と読む誤り。",
+  "conditions": "グループ内の分社では連結人員が保存されるという関係は、2020年のRP承継で検証されている（V-TEPCO-GR-011）。",
+  "check": {
+   "expr": "(7743-32440)/32440*100",
+   "expected": "-76.13",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q041",
+  "answer": "(1) 年齢・職種・職位の分布、新卒と中途の内訳、配属先の比率、育成制度の運用実績、転籍の人数、若手の配属と初期業務。(2) 媒体の情報は自己申告の広告で代表性を仮定できず、証拠の強さも弱い。媒体の従業員数27,158名は有報の連結と合わず掲載の範囲も不明。(3) 原本は採用・配属・職務を組織の構造として記述しており、特定の個人や応募者に向けた評価・助言は含まず、非役員の社員の個人情報は記録していない。",
+  "reasoning": "教材4.4・14.2節（G01-0075、G01-0071）。4.4の注意と14.2の表による。",
+  "prerequisites": [
+   "証拠の強さ"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "14.2"
+  ],
+  "original_location": "G01-0075（reports/general/01_TEPCO.md L135-135）；G01-0071（reports/general/01_TEPCO.md L129-129）",
+  "evidence_ids": [
+   "C-TEPCO-G-040",
+   "C-TEPCO-G-044"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "媒体の採用実績や離職率を企業全体の代表値として扱う誤り。",
+  "conditions": "公式の採用ページと求人票は取得できなかった。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q042",
+  "answer": "研究開発費は年間約200億円（FY2025は208.4億円）、災害特別損失は9,138億円。廃炉技術の不確実性は、研究開発費の規模を大きく超える特別損失の認識として現れ、純資産を非連続に動かす（技術の節目が資本の節目になる）。これは他の電力会社と異なる固有の構造とされる。",
+  "reasoning": "教材5.7・6.7・7.5節（G01-0077、G01-0083、G01-0091）。5.7の技術、6.7、知見5の連関3による。",
+  "prerequisites": [
+   "特別損失"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "6.7",
+   "7.5"
+  ],
+  "original_location": "G01-0077（reports/general/01_TEPCO.md L141-141）；G01-0083（reports/general/01_TEPCO.md L153-153）；G01-0091（reports/general/01_TEPCO.md L173-173）",
+  "evidence_ids": [
+   "C-TEPCO-G-017",
+   "C-TEPCO-G-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "技術の影響を研究開発費の大小だけで測る誤り。",
+  "conditions": "知見5の連関はいずれも仮説の段階である（7.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q043",
+  "answer": "警告決議は「組織的な管理機能の低下や安全文化の劣化」を指摘した（経済産業大臣は適切に対処すると答えた）。事案の後に同じ型の事案が再発したかどうかは未確認である。文化と規律の証拠は国会の評価と自社の記述にほぼ限られる。",
+  "reasoning": "教材5.7・6.7節（G01-0078、G01-0083）。5.7と6.7の記述による。FY2025の有報は原子力改革を「一過性のものとしないよう」改善を積み重ねていると記述する。",
+  "prerequisites": [
+   "核物質防護事案"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "6.7"
+  ],
+  "original_location": "G01-0078（reports/general/01_TEPCO.md L144-144）；G01-0083（reports/general/01_TEPCO.md L153-153）",
+  "evidence_ids": [
+   "C-TEPCO-G-030",
+   "C-TEPCO-G-031"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "自社の記述をもって再発がないと確認されたと読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q044",
+  "answer": "4,043.7÷659.9≒6.13倍。",
+  "reasoning": "教材5.7節（G01-0080）。倍率＝後÷前。FY2022は連結経常損益が△2,854億円となった唯一の赤字年度（FY2013以降）である。",
+  "prerequisites": [
+   "倍率の計算"
+  ],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "G01-0080（reports/general/01_TEPCO.md L148-148）",
+  "evidence_ids": [
+   "C-TEPCO-GR-005",
+   "M-PWR-G-103",
+   "M-PWR-G-104",
+   "M-PWR-G-105"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加率（約513%）と倍率を混同する誤り。",
+  "conditions": "IMFの指標は日本の輸入価格とずれがある（14.1）。",
+  "check": {
+   "expr": "4043.7/659.9",
+   "expected": "6.13",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q045",
+  "answer": "誤",
+  "reasoning": "教材5.7・15.2・11.1節（G01-0082、G01-0100）。顧客情報の不適切閲覧は7社とされ東電は含まれないが、再エネ業務管理システムで自社グループの小売にアカウントを提供していたのは全ての一般送配電事業者であり、東電PGもここに含まれる。この観測は関電固有の閉鎖性で説明する H-KEPCO-G-02 への反例（K-PWR-G-008、V-TEPCO-GR-005で反証）となった。",
+  "prerequisites": [
+   "業界の規律事案"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "15.2",
+   "11.1"
+  ],
+  "original_location": "G01-0082（reports/general/01_TEPCO.md L150-150）；G01-0100（reports/general/01_TEPCO.md L190-190）",
+  "evidence_ids": [
+   "C-PWR-G-024",
+   "V-TEPCO-GR-005",
+   "K-PWR-G-008"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-02"
+  ],
+  "common_errors": "一方の事案に含まれないことから、他方にも含まれないと推論する誤り。",
+  "conditions": "後継仮説（H-KEPCO-GR-01）の識別では、東電のアカウント共用事案は「情報系統単位」の違反に当たる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q046",
+  "answer": "(1) 機構の優先株による権限の層（議決権50.08%）、賠償・廃炉の資金需要の層（年間約5,000億円）、事業キャッシュの層（営業CF5,603億円）。(2) 外部化（売却・承継・吸収分割）、借入（有利子負債6兆8,097億円）、アライアンス。(3) 改訂仮説 H-TEPCO-GR-01（第3版）で、原本執筆時点では未検証。",
+  "reasoning": "教材7.1・9.2・1.2節（G01-0084、G01-0110、G01-0138）。FY2025のFCFは赤字、FY2026上期の営業CFも支出で、FY2022〜FY2025は4年度続けて外部化が起きた。結論の「企業固有の構造」はこの仮説に依存し、原本は結論の中で未検証と明記する。",
+  "prerequisites": [
+   "FCF",
+   "機構"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "9.2",
+   "1.2"
+  ],
+  "original_location": "G01-0084（reports/general/01_TEPCO.md L158-158）；G01-0110（reports/general/01_TEPCO.md L204-204）；G01-0138（reports/general/01_TEPCO.md L260-260）",
+  "evidence_ids": [
+   "C-TEPCO-GR-004",
+   "C-TEPCO-GR-007",
+   "C-PWR-G-001",
+   "M-TEPCO-G-084",
+   "M-TEPCO-GR-018",
+   "M-TEPCO-G-099",
+   "M-TEPCO-G-100",
+   "M-TEPCO-GR-013",
+   "M-TEPCO-GR-015",
+   "V-PWR-G-001",
+   "V-TEPCO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-01"
+  ],
+  "common_errors": "三層構造を「検証済みの企業固有の構造」と述べる誤り。",
+  "conditions": "外部化の時期を自己資本比率や総特の年度で説明する2つの仮説は不成立だった（V-PWR-G-001、V-TEPCO-GR-007）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q047",
+  "answer": "観測：円建ての燃料価格の変化と連結経常損益の変化の順位相関が−0.60であったこと、FY2026上期に柏崎刈羽6号機の営業運転があったにもかかわらず経常が67.9%減ったこと。考察：年次の損益は外部価格に支配され、原子力は損益の水準を決める変数にとどまる。JERA持分が小売のショックを相殺するかはショックの経路で変わる。注意点：証拠の強さは「弱（推論・推定・解釈）」で、「原子力は水準変数」（H-PWR-G-03）は東電では判定不能（方向は整合するが原子力感応度を確認できず寄与を分解できない）。推定の多くは年次で10〜15時点、上期は1時点にとどまる。",
+  "reasoning": "教材7.2・13.1節（G01-0085、G01-0105、G01-0128）。7.2の観測・考察・注意の記述による。",
+  "prerequisites": [
+   "順位相関（一般的な定義）"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "13.1"
+  ],
+  "original_location": "G01-0085（reports/general/01_TEPCO.md L161-161）；G01-0105（reports/general/01_TEPCO.md L197-197）；G01-0128（reports/general/01_TEPCO.md L245-245）",
+  "evidence_ids": [
+   "C-PWR-G-027",
+   "C-TEPCO-G-027",
+   "C-TEPCO-G-029",
+   "V-TEPCO-GR-004",
+   "V-TEPCO-GR-010",
+   "V-TEPCO-GR-003",
+   "V-TEPCO-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-03"
+  ],
+  "common_errors": "相関−0.60を因果の証明と読む誤り。",
+  "conditions": "年次損益を外部価格が支配すること自体は V-PWR-G-002、V-TEPCO-GR-013 で支持されている（11.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q048",
+  "answer": "JERA承継の前後で比率が上がった点は境界効果と整合するが、FY2020以降の上昇は境界の変更なしに起きており、境界だけでは説明しきれない。さらにFY2016のPG比率は38.1%で、「HD化以降、過半近傍を維持」という予測は不成立だった。整合する部分と不成立の部分があるため混合（V-TEPCO-GR-009）である。",
+  "reasoning": "教材7.3・11.2節（G01-0086、G01-0104）。11.2の表と知見3の記述による。",
+  "prerequisites": [
+   "検証の判定（混合）"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "11.2"
+  ],
+  "original_location": "G01-0086（reports/general/01_TEPCO.md L164-164）；G01-0104（reports/general/01_TEPCO.md L196-196）",
+  "evidence_ids": [
+   "C-TEPCO-GR-011",
+   "C-TEPCO-GR-022",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-014",
+   "V-TEPCO-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-07"
+  ],
+  "common_errors": "混合を支持と読む誤り。",
+  "conditions": "その後H-PWR-G-07は後継版H-CHUBU-GR-03に置換され、比率は境界の段差と送配電投資絶対額の増加の二成分に分解された（12.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q049",
+  "answer": "イ",
+  "reasoning": "教材7.5節（G01-0088、G01-0089、G01-0092、G01-0093）。連関1では、競争にさらされる小売（EP約3,200人）は人員が小さいのに損益の振れが最も大きく、人員の規模と損益の変動の大きさが一致しない。アは誤り：5つの連関はいずれも仮説の段階である。ウは誤り：規律事案の遅延の金額効果は分解できていない（V-TEPCO-GR-010）。エは誤り：譲渡ごとの人数が未確認のため、事業の外部化が人員の移籍を伴うかは検定できない。",
+  "prerequisites": [
+   "知見5"
+  ],
+  "textbook_sections": [
+   "7.5"
+  ],
+  "original_location": "G01-0088（reports/general/01_TEPCO.md L170-170）；G01-0089（reports/general/01_TEPCO.md L171-171）；G01-0092（reports/general/01_TEPCO.md L174-174）；G01-0093（reports/general/01_TEPCO.md L175-175）",
+  "evidence_ids": [
+   "C-PWR-G-003",
+   "M-TEPCO-G-074",
+   "M-TEPCO-G-075",
+   "C-TEPCO-G-029",
+   "C-TEPCO-G-030",
+   "V-TEPCO-GR-010",
+   "C-TEPCO-G-041",
+   "M-TEPCO-G-067",
+   "M-TEPCO-G-071"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連関を検証済みの因果と読む誤り。",
+  "conditions": "検証の状態は各IDに従う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q050",
+  "answer": "資本の出し手（機構）と執行の人材経路がつながっている点で、公的資本の入っていない同業には見られない東電固有の組織特性とされる。観測：原子力・廃炉の幹部の一部が機構との間を往復しており、機構の連絡調整の責任者が取締役（指名委員会委員）を兼ねている。未確認：判断への影響の程度（機構の議決権行使と経営判断への関与の度合い）。",
+  "reasoning": "教材7.5・15.1・4.3節（G01-0090、G01-0059）。7.5と6.4・15.1の記述による。",
+  "prerequisites": [
+   "機構"
+  ],
+  "textbook_sections": [
+   "7.5",
+   "15.1",
+   "4.3"
+  ],
+  "original_location": "G01-0090（reports/general/01_TEPCO.md L172-172）；G01-0059（reports/general/01_TEPCO.md L105-105）",
+  "evidence_ids": [
+   "C-TEPCO-GR-015",
+   "C-TEPCO-GR-017",
+   "C-TEPCO-G-051"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "人事の往来があることから、機構が経営判断を主導していると断定する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q051",
+  "answer": "5つの連関が資金・権限・技術・時間遅れを通じて損益と人員を結んでいるため、単一分野の指標では企業の挙動を説明できず、相次いで不成立になった（V-PWR-G-001、V-TEPCO-GR-002）と解釈している。これは原本の解釈であり、検証された命題ではない。",
+  "reasoning": "教材7.5節（G01-0094、G01-0096、G01-0097）。7.5末尾の記述による。",
+  "prerequisites": [
+   "知見5"
+  ],
+  "textbook_sections": [
+   "7.5"
+  ],
+  "original_location": "G01-0094（reports/general/01_TEPCO.md L177-177）；G01-0096（reports/general/01_TEPCO.md L186-186）；G01-0097（reports/general/01_TEPCO.md L187-187）",
+  "evidence_ids": [
+   "V-PWR-G-001",
+   "V-TEPCO-GR-002",
+   "V-TEPCO-GR-001",
+   "K-PWR-G-003",
+   "K-PWR-G-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "この解釈を検証済みの法則として述べる誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q052",
+  "answer": "W1：独立初期考察（凍結済みのsnapshot_v1）。W2：電力クラスタの横断検証（XFER-general-PWR-W2）、W4：異業種横断検証（XFER-general-CROSS-W4）。W5（本タスク）の3つの作業：(1) 東電に影響する反例6件について元の仮説を東電の証拠で再検証（V-TEPCO-GR-001〜006）、(2) 未検証の登録仮説を作成者が使っていないデータで検証（V-TEPCO-GR-007〜015）、(3) EDINETから有報・半期報告書の未読部分を追加で精読。",
+  "reasoning": "教材8.1・2.5・10.1節（G01-0008）。8.1と10.1の記述による。",
+  "prerequisites": [
+   "研究の段階"
+  ],
+  "textbook_sections": [
+   "8.1",
+   "2.5",
+   "10.1"
+  ],
+  "original_location": "G01-0008（reports/general/01_TEPCO.md L15-15）",
+  "evidence_ids": [
+   "V-TEPCO-GR-001",
+   "V-TEPCO-GR-002",
+   "V-TEPCO-GR-003",
+   "V-TEPCO-GR-004",
+   "V-TEPCO-GR-005",
+   "V-TEPCO-GR-006",
+   "V-TEPCO-GR-007",
+   "V-TEPCO-GR-008",
+   "V-TEPCO-GR-009",
+   "V-TEPCO-GR-010",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-012",
+   "V-TEPCO-GR-013",
+   "V-TEPCO-GR-014",
+   "V-TEPCO-GR-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "W5が新しい仮説を作って自ら検証したと考える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q053",
+  "answer": "誤",
+  "reasoning": "教材10.1・9.1節（G01-0112）。自分で作成した仮説は自分で検証しないという規則に従い、改訂仮説2件は未検証のまま登録された。",
+  "prerequisites": [
+   "独立性の規則"
+  ],
+  "textbook_sections": [
+   "10.1",
+   "9.1"
+  ],
+  "original_location": "G01-0112（reports/general/01_TEPCO.md L206-206）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-01",
+   "H-TEPCO-GR-02"
+  ],
+  "common_errors": "付録の本文執筆後の検証記録を、本文時点の判定と混同する誤り。",
+  "conditions": "分解済み原本の付録では、原本執筆後に H-TEPCO-GR-01 に inconclusive の検証が1件、H-TEPCO-GR-02 に supports の検証が1件記録されているが、本文はいずれも未検証として登録している。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q054",
+  "answer": "(1) 自社作成の法定開示。(2) 国会会議録、IMF・FRBの市場統計、二次集約の株価データ。(3) 自社サイトと大学掲載の求人票。",
+  "reasoning": "教材10.4・14.1節（G01-0010）。10.4と14.1の記述による。",
+  "prerequisites": [
+   "証拠の独立性"
+  ],
+  "textbook_sections": [
+   "10.4",
+   "14.1"
+  ],
+  "original_location": "G01-0010（reports/general/01_TEPCO.md L17-17）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「強」の証拠を第三者に裏付けられた証拠と同一視する誤り。多くの単位に「第三者資料による支持なし」の注意が付く。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q055",
+  "answer": "(1) 8÷14≒0.57。(2) 3÷8≒0.38（0.375）。(3) 窓の内側の割合0.38は基準率0.57を下回り、窓の外にも外部化があったため反証条件を満たす。判定は反証（V-TEPCO-GR-007）で、反例K-TEPCO-GR-002が登録された。",
+  "reasoning": "教材10.2・11.2節（G01-0102）。窓が期間の半分以上を占めるなら、偶然に起きても半分以上は窓に入る。「集中」と言うには窓の内側の割合が基準率を上回る必要がある。",
+  "prerequisites": [
+   "窓と基準率"
+  ],
+  "textbook_sections": [
+   "10.2",
+   "11.2"
+  ],
+  "original_location": "G01-0102（reports/general/01_TEPCO.md L194-194）",
+  "evidence_ids": [
+   "C-TEPCO-GR-021",
+   "V-TEPCO-GR-007",
+   "K-TEPCO-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-01"
+  ],
+  "common_errors": "窓の内側の件数3だけを見て「総特と関係がある」と読む誤り。",
+  "conditions": "四次総特の認定年月は原典で未確認で、窓の数え方に関わりうるが、原本はその影響を論じていない。",
+  "check": {
+   "expr": "8/14",
+   "expected": "0.57",
+   "tolerance": 0.005
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q056",
+  "answer": "(1) 基準率は6÷20＝0.30、窓の内側の割合は6÷10＝0.60。(2) 窓の内側の割合が基準率を上回るので、偶然では説明しにくい集中の方向を示す（この比較だけでの評価）。(3) 窓の外にも4年度の外部化があるため、その反証条件は満たされ、仮説は不成立と判定される。基準率との比較と、あらかじめ決めた反証条件の両方を確かめる必要がある。",
+  "reasoning": "教材10.2・16.2節（G01-0102）。10.2の窓と基準率の手順、16.2の検証の手順（あらかじめ決めた反証条件に照らす）を当てはめる。",
+  "prerequisites": [
+   "窓と基準率",
+   "反証条件"
+  ],
+  "textbook_sections": [
+   "10.2",
+   "16.2"
+  ],
+  "original_location": "G01-0102（reports/general/01_TEPCO.md L194-194）",
+  "evidence_ids": [
+   "C-TEPCO-GR-021",
+   "V-TEPCO-GR-007",
+   "K-TEPCO-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-01"
+  ],
+  "common_errors": "基準率との比較だけで仮説を支持と結論し、反証条件を確かめない誤り。",
+  "conditions": "数値はすべて教材用の仮定値であり、東電の実データと混ぜない。東電では内側の割合0.38が基準率0.57を下回った。",
+  "check": {
+   "expr": "6/10",
+   "expected": "0.6",
+   "tolerance": 0
+  },
+  "assumed_values_note": "対象20年度・窓6年度・外部化10年度・窓の内側6年度は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G01-Q057",
+  "answer": "(1) 原子力の発電電力量が「−」であった停止期にも、連結経常損益がFY2012の△3,270億円からFY2015の3,259億円へ回復した。(2) 再稼働期のFY2026上期に、6号機の営業運転があったにもかかわらず経常が67.9%減った。停止期の回復と再稼働期の減益という2つの向きで高感応の予測に反し、判定は反証（V-TEPCO-GR-004）。",
+  "reasoning": "教材11.1・5.1・8.2節（G01-0099、G01-0013、G01-0085、G01-0095）。反例の再検証では、反例が東電の証拠で再現するかと、元の仮説のどの部分が崩れるかを確かめる（10.3）。",
+  "prerequisites": [
+   "反例",
+   "5期区分"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "5.1",
+   "8.2"
+  ],
+  "original_location": "G01-0099（reports/general/01_TEPCO.md L189-189）；G01-0013（reports/general/01_TEPCO.md L25-25）；G01-0085（reports/general/01_TEPCO.md L161-161）；G01-0095（reports/general/01_TEPCO.md L182-182）",
+  "evidence_ids": [
+   "V-TEPCO-GR-004",
+   "K-PWR-G-001",
+   "C-XG-007",
+   "C-TEPCO-G-005",
+   "C-TEPCO-G-004",
+   "C-XG-008",
+   "C-TEPCO-G-002",
+   "C-TEPCO-G-012",
+   "C-TEPCO-GR-020",
+   "C-PWR-G-005",
+   "M-XG-015",
+   "M-XG-016",
+   "M-XG-017",
+   "M-XG-010",
+   "M-XG-011",
+   "M-TEPCO-G-015",
+   "M-TEPCO-G-018",
+   "C-PWR-G-027",
+   "C-TEPCO-G-027",
+   "C-TEPCO-G-029",
+   "V-TEPCO-GR-010",
+   "V-TEPCO-GR-003",
+   "V-TEPCO-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-01"
+  ],
+  "common_errors": "片方の向きだけを挙げる誤り。",
+  "conditions": "後継の H-PWR-G-03（原子力は水準変数）は東電では判定不能である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q058",
+  "answer": "FY2023の逆行（仮説の予測に反する動き）を再現した。FY2026上期は販売量−14.7%と燃料＋83.6%が重なり、どちらの効果か判別できない。判定は反証で、仮説は H-PWR-G-02（燃料上昇年度に小売が減益）で吸収済みとされた。",
+  "reasoning": "教材11.1・9.4・12.2節（G01-0097）。11.1の表と12.2の系譜による。",
+  "prerequisites": [
+   "反例",
+   "交絡（2つの要因の重なり）"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "9.4",
+   "12.2"
+  ],
+  "original_location": "G01-0097（reports/general/01_TEPCO.md L187-187）",
+  "evidence_ids": [
+   "V-TEPCO-GR-002",
+   "K-PWR-G-004"
+  ],
+  "hypothesis_ids": [
+   "H-TEPCO-G-02",
+   "H-PWR-G-02"
+  ],
+  "common_errors": "FY2026上期のEP減益を販売量減少の効果だと断定する誤り。",
+  "conditions": "H-PWR-G-02は上期の先行確認として支持（V-TEPCO-GR-013）されたが、通期の確認ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q059",
+  "answer": "判定は混合。送配電の部分は反証（FY2026上期にPGは減益）、JERAの部分は条件付き（FY2022は同時損失、FY2026上期はF&Pが逆符号で約34%を相殺）。台帳上は棄却記録 H-PWR-G-11 によって棄却されている。判定は東電の証拠での一回の検証結果で、状態は台帳上の仮説の扱いであり、別のものである。",
+  "reasoning": "教材11.1・9.1・12.3節（G01-0098、G01-0115）。9.1の注意と12.3の表による。「JERAの部分は条件付き」はH-PWR-G-06・H-TEPCO-GR-02の系統（統合版H-VAL-G-06）で扱われ、結論は変わらない（影響なし）。",
+  "prerequisites": [
+   "検証の判定と台帳の状態"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "9.1",
+   "12.3"
+  ],
+  "original_location": "G01-0098（reports/general/01_TEPCO.md L188-188）；G01-0115（reports/general/01_TEPCO.md L218-218）",
+  "evidence_ids": [
+   "V-TEPCO-GR-003",
+   "K-PWR-G-005",
+   "V-PWR-G-008"
+  ],
+  "hypothesis_ids": [
+   "H-CHUBU-G-02",
+   "H-PWR-G-11"
+  ],
+  "common_errors": "「混合」なので仮説は現行で一部支持されていると読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q060",
+  "answer": "比率25%未満の年度に売却の空白がある点を再現した（判定は反証）。一方、後半（成長投資は提携・売却へ）は五次総特の方針と整合するとした。崩れた部分と残る部分を分け、第3版 H-TEPCO-GR-01 へ改訂された。",
+  "reasoning": "教材11.1・10.3・12.2節（G01-0096）。10.3の「仮説を丸ごと捨てるのではなく、崩れた部分と残る部分を分ける」考え方の例である。",
+  "prerequisites": [
+   "反例の再検証"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "10.3",
+   "12.2"
+  ],
+  "original_location": "G01-0096（reports/general/01_TEPCO.md L186-186）",
+  "evidence_ids": [
+   "V-TEPCO-GR-001",
+   "K-PWR-G-003"
+  ],
+  "hypothesis_ids": [
+   "H-TEPCO-G-01",
+   "H-TEPCO-GR-01"
+  ],
+  "common_errors": "反証された仮説はすべて捨てられると考える誤り。",
+  "conditions": "改訂版 H-TEPCO-GR-01 は未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q061",
+  "answer": "反例K-PWR-G-008、V-TEPCO-GR-005で反証。東電は不正閲覧7社に含まれないが、システムのアカウント共用（全送配電事業者）には含まれるため、一社固有の閉鎖性では説明できない。東電の固有の類型は核物質防護とされた。",
+  "reasoning": "教材11.1・12.2・15.2節（G01-0100）。11.1の表による。",
+  "prerequisites": [
+   "反例"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.2",
+   "15.2"
+  ],
+  "original_location": "G01-0100（reports/general/01_TEPCO.md L190-190）",
+  "evidence_ids": [
+   "V-TEPCO-GR-005",
+   "K-PWR-G-008"
+  ],
+  "hypothesis_ids": [
+   "H-KEPCO-G-02"
+  ],
+  "common_errors": "東電が不正閲覧に含まれないことだけを見て、仮説が東電で成立したと読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q062",
+  "answer": "東電の事案は「共通システム型」で、案件単位の共同行為とは別の型とされ、層別して判定する必要がある（本文時点では改訂せず登録を維持）。後継版 H-KEPCO-GR-01 では、識別指標が「複数社同時性・3社以上」から「違反の内容単位（旧供給区域・グループ内情報系統か、個別案件か）」へ置き換えられ、東電のアカウント共用事案は「情報系統単位」の違反に当たる。影響は「限定」。",
+  "reasoning": "教材11.1・12.2・12.3節（G01-0101、G01-0116）。11.1の表と12.3の影響確認の表による。後継版の最新検証V-VAL-G-024はinconclusive。",
+  "prerequisites": [
+   "層別"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.2",
+   "12.3"
+  ],
+  "original_location": "G01-0101（reports/general/01_TEPCO.md L191-191）；G01-0116（reports/general/01_TEPCO.md L219-219）",
+  "evidence_ids": [
+   "V-TEPCO-GR-006",
+   "K-XG-011",
+   "V-VAL-G-024"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-04",
+   "H-KEPCO-GR-01"
+  ],
+  "common_errors": "複数社で同時に発覚したことだけで制度遺産と判定する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q063",
+  "answer": "予測1（同符号）は、FY2026上期にF&Pが＋602億円、EPが−1,787億円と逆符号になり不成立。予測3（急騰年度に送配電が減益）は、PGが−1,185億円で成立。全体の判定は混合で、反例K-TEPCO-GR-001が中部の検証タスクへ還元された。",
+  "reasoning": "教材11.2・8.3節（G01-0103）。11.2の表と8.3の記述による。",
+  "prerequisites": [
+   "予測ごとの判定"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "8.3"
+  ],
+  "original_location": "G01-0103（reports/general/01_TEPCO.md L195-195）",
+  "evidence_ids": [
+   "C-TEPCO-GR-006",
+   "V-TEPCO-GR-008",
+   "K-TEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-06",
+   "H-TEPCO-GR-02"
+  ],
+  "common_errors": "予測1が外れたことから全体を反証と判定する誤り。",
+  "conditions": "この外れ方から、符号はショックの経路で決まるとする H-TEPCO-GR-02（第2版）が作られた。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q064",
+  "answer": "イ",
+  "reasoning": "教材11.2・9.4節（G01-0106）。V-TEPCO-GR-011でH-XG-02（分社で連結保存・本体段差）が支持された。アのH-PWR-G-07は混合、ウのH-PWR-G-03は判定不能、エのH-PWR-G-01は反証である。",
+  "prerequisites": [
+   "検証の判定"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "9.4"
+  ],
+  "original_location": "G01-0106（reports/general/01_TEPCO.md L198-198）",
+  "evidence_ids": [
+   "C-TEPCO-GR-011",
+   "V-TEPCO-GR-011"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "同じ境界の論点を扱うH-PWR-G-07と混同する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q065",
+  "answer": "誤",
+  "reasoning": "教材11.2・16.3・9.4節（G01-0105）。H-PWR-G-03の東電での判定は判定不能（V-TEPCO-GR-010）である。方向は整合するが、東電の原子力感応度を確認できず、寄与を分解できないためである。営業運転下の減益は「原子力が効かない」証拠とは読めない。",
+  "prerequisites": [
+   "水準変数",
+   "判定不能"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "16.3",
+   "9.4"
+  ],
+  "original_location": "G01-0105（reports/general/01_TEPCO.md L197-197）",
+  "evidence_ids": [
+   "V-TEPCO-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-03"
+  ],
+  "common_errors": "減益を原子力の無効の証拠と読む誤り。",
+  "conditions": "原本の第一式では、原子力の水準項が加わっても価格の項のほうが大きければ経常は減る。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q066",
+  "answer": "(1) 支持（V-TEPCO-GR-013）。ただし上期の先行確認であり、通期の確認ではない。(2) 支持（V-TEPCO-GR-014）。(3) 判定不能（V-TEPCO-GR-015）。原子力改革の体制は2012年から維持されているが、FY2026下期の結果待ちである。",
+  "reasoning": "教材11.2・9.4・14.3節（G01-0108）。11.2の表と補足による。H-TEPCO-G-03の台帳上の状態は候補・現行。",
+  "prerequisites": [
+   "検証の判定"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "9.4",
+   "14.3"
+  ],
+  "original_location": "G01-0108（reports/general/01_TEPCO.md L200-200）",
+  "evidence_ids": [
+   "V-TEPCO-GR-013",
+   "V-TEPCO-GR-014",
+   "V-TEPCO-GR-015"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-02",
+   "H-PWR-G-10",
+   "H-TEPCO-G-03"
+  ],
+  "common_errors": "上期の先行確認を通期の支持と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q067",
+  "answer": "予測は「是正後3年間に同型の重大事案が再発しない」で、検定には規制当局の是正完了の日付とその後の事案の記録が必要だが、本タスクでは未取得。後継版 H-CHUBU-GR-02 には東電の核物質防護に関する予測は引き継がれていない（影響は限定）。後継版で東電に関係するのは予測3（他の旧一電の原子力外の規制提出業務での、把握済みの誤りが是正されない型の事案と、その原因説明における牽制不全）である。",
+  "reasoning": "教材11.2・12.3・16.1節（G01-0109、G01-0117）。11.2の補足と12.3の影響確認による。「牽制不全の共通構造」は「牽制容量の不足と正当化規範による、規制提出業務全般の逸脱の長期残存」と読み替える。",
+  "prerequisites": [
+   "後継版の読み替え"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "12.3",
+   "16.1"
+  ],
+  "original_location": "G01-0109（reports/general/01_TEPCO.md L201-201）；G01-0117（reports/general/01_TEPCO.md L220-220）",
+  "evidence_ids": [
+   "V-VAL-G-025"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-05",
+   "H-CHUBU-GR-02"
+  ],
+  "common_errors": "将来像の経路5の予測を、後継版でも有効な東電の予測として扱う誤り。",
+  "conditions": "後継版の最新検証V-VAL-G-025はinconclusive。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q068",
+  "answer": "(1) H-PWR-G-01（総特の年度に外部化が集中）。(2) 外部化は総特の年度に集中する離散的なイベントではなく、賠償・廃炉の資金確保とFCFの赤字という資金制約の下で続くポートフォリオの整理である。(3) FCFが赤字のFY2026〜FY2028には毎年度少なくとも1件の外部化が起き、機構が過半を持つ間は単独の大型取得は起きない。(4) FCFが赤字の年度に外部化がないこと、または取得額が売却額を上回ること。(5) 未検証。自分で作成した仮説は自分で検証しないという規則による。",
+  "reasoning": "教材9.2・14.3節（G01-0110、G01-0112）。9.2の記述による。",
+  "prerequisites": [
+   "反証条件"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "14.3"
+  ],
+  "original_location": "G01-0110（reports/general/01_TEPCO.md L204-204）；G01-0112（reports/general/01_TEPCO.md L206-206）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-01",
+   "H-PWR-G-01"
+  ],
+  "common_errors": "反証条件を「FCFが黒字の年度に外部化があること」と取り違える誤り。",
+  "conditions": "原本の結論の「企業固有の構造」はこの仮説に依存し、原本は結論の中で未検証と明記する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q069",
+  "answer": "FY2026：FCF赤字で外部化あり、取得額（300）＜売却額（900）なので反証条件を満たさない。FY2027：FCF赤字の年度に外部化がないので反証条件を満たす。FY2028：外部化はあるが取得額（1,500）が売却額（600）を上回るので反証条件を満たす。反証条件を満たす年度があるため、この仮定のもとでは H-TEPCO-GR-01 は不成立と判定される。",
+  "reasoning": "教材9.2・16.2・14.3節（G01-0110）。16.2の手順7（あらかじめ決めた反証条件に照らす）を当てはめる。反証条件は「FCFが赤字の年度に外部化がないこと、または取得額が売却額を上回ること」。",
+  "prerequisites": [
+   "反証条件"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "16.2",
+   "14.3"
+  ],
+  "original_location": "G01-0110（reports/general/01_TEPCO.md L204-204）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-01"
+  ],
+  "common_errors": "外部化の合計件数（3件）が年度数と等しいことから支持と判定し、年度ごとの判定を怠る誤り。",
+  "conditions": "数値はすべて教材用の仮定値。実際のH-TEPCO-GR-01は原本執筆時点で未検証であり、この問題は判定手順の練習である。",
+  "check": null,
+  "assumed_values_note": "FY2026〜FY2028のFCF・外部化件数・取得額・売却額はすべて教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G01-Q070",
+  "answer": "期ずれ主導では、JERA系（F&P）と小売（EP）が同時に悪化する（FY2022型）。卸電力市場価格主導では両者が逆符号となり、部分的なヘッジが働く（FY2026上期型）。送配電（PG）はどちらの経路でも減益となる。H-TEPCO-GR-02は本文時点で未検証（登録済み・現行）で、FY2026の通期と中部電力（X-TEPCO-GR-001）で検定される。",
+  "reasoning": "教材9.3・16.2・2.3節（G01-0111）。9.3の要旨と16.2の手順6による。",
+  "prerequisites": [
+   "燃料費調整の期ずれ",
+   "卸電力市場"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "16.2",
+   "2.3"
+  ],
+  "original_location": "G01-0111（reports/general/01_TEPCO.md L205-205）",
+  "evidence_ids": [
+   "X-TEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-02",
+   "H-VAL-G-06"
+  ],
+  "common_errors": "ショックの経路を区別せず、JERA持分は常にヘッジになると答える誤り。",
+  "conditions": "本文執筆後、この系統は中部の H-CHUBU-GR-01 とともに統合版 H-VAL-G-06 へまとめられた。仮説として扱い、法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q071",
+  "answer": "中部の H-CHUBU-GR-01 とともに統合版 H-VAL-G-06 へまとめられた。付録では、本文執筆後に H-TEPCO-GR-01 に inconclusive の検証が1件、H-TEPCO-GR-02 に supports の検証が1件記録されている。これは本文執筆後の台帳の状態であり、本文自体は2件を未検証として登録している。",
+  "reasoning": "教材9.1・9.3節（G01-0115、G01-0112）。9.1の注意と9.3の記述による。",
+  "prerequisites": [
+   "仮説の版と状態"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.3"
+  ],
+  "original_location": "G01-0115（reports/general/01_TEPCO.md L218-218）；G01-0112（reports/general/01_TEPCO.md L206-206）",
+  "evidence_ids": [
+   "V-PWR-G-008",
+   "V-TEPCO-GR-003",
+   "K-PWR-G-005"
+  ],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-02",
+   "H-TEPCO-GR-01",
+   "H-VAL-G-06"
+  ],
+  "common_errors": "本文時点の判定と、本文執筆後の台帳の記録を混同する誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q072",
+  "answer": "誤",
+  "reasoning": "教材12.1・1.2節（G01-0113）。原本は成立しなかった版を自ら列挙し（自己資本比率を説明変数とする版、販売量を主変数とする版、総特の年度に集中するとする版、JERA系と小売が常に同符号とする版、JERAと送配電が変動を吸収するとする版）、東電について最初に立てた仮説（W1）のうち、そのまま残ったものはないと書いている。",
+  "prerequisites": [
+   "仮説の改訂"
+  ],
+  "textbook_sections": [
+   "12.1",
+   "1.2"
+  ],
+  "original_location": "G01-0113（reports/general/01_TEPCO.md L209-209）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "後に支持された H-XG-02 や H-PWR-G-10 をW1の東電の仮説と取り違える誤り。それらは他段階・他系統の仮説である。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q073",
+  "answer": "影響なし：H-CHUBU-G-02、H-PWR-G-07（2件）。限定：H-PWR-G-04、H-PWR-G-05、H-XG-04（3件）。結論に影響0件。確認は作成者でない担当が台帳と本文に基づいて行ったもので、仮説の再検証はしておらず、本文そのものは変更されていない。",
+  "reasoning": "教材12.3・10.1節（G01-0120、G01-0115、G01-0116、G01-0117、G01-0118、G01-0119）。12.3の表と要約による。",
+  "prerequisites": [
+   "仮説の版"
+  ],
+  "textbook_sections": [
+   "12.3",
+   "10.1"
+  ],
+  "original_location": "G01-0120（reports/general/01_TEPCO.md L224-224）；G01-0115（reports/general/01_TEPCO.md L218-218）；G01-0116（reports/general/01_TEPCO.md L219-219）；G01-0117（reports/general/01_TEPCO.md L220-220）；G01-0118（reports/general/01_TEPCO.md L221-221）；G01-0119（reports/general/01_TEPCO.md L222-222）",
+  "evidence_ids": [
+   "V-PWR-G-008",
+   "V-TEPCO-GR-003",
+   "K-PWR-G-005",
+   "V-VAL-G-024",
+   "V-TEPCO-GR-006",
+   "K-XG-011",
+   "V-VAL-G-025",
+   "V-VAL-G-020",
+   "V-TEPCO-GR-009",
+   "V-KRV-G-002",
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "V-TEPCO-GR-012",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-CHUBU-G-02",
+   "H-PWR-G-04",
+   "H-PWR-G-05",
+   "H-PWR-G-07",
+   "H-XG-04"
+  ],
+  "common_errors": "「限定」を「結論に影響あり」と読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q074",
+  "answer": "(a) 境界の段差と、(b) 送配電投資絶対額の増加の二成分。東電の観察（FY2020以降の上昇は境界の変更なし）は第2成分（b）と整合する。V-KRV-G-002は、H-PWR-G-07を棄却扱いにしないこと、「中部の現水準は主に絶対額による」という重みづけが分解法に依存することを指摘しているが、本文はその重みづけを述べていない。",
+  "reasoning": "教材12.3・13.4節（G01-0118、G01-0127）。12.3の表と補足、13.4の反例と修正による。後継版の最新検証V-VAL-G-020はsupports。",
+  "prerequisites": [
+   "比率の分解"
+  ],
+  "textbook_sections": [
+   "12.3",
+   "13.4"
+  ],
+  "original_location": "G01-0118（reports/general/01_TEPCO.md L221-221）；G01-0127（reports/general/01_TEPCO.md L244-244）",
+  "evidence_ids": [
+   "V-VAL-G-020",
+   "V-TEPCO-GR-009",
+   "V-KRV-G-002",
+   "V-PWR-G-018"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-07",
+   "H-CHUBU-GR-03"
+  ],
+  "common_errors": "後継版の成立をもって旧版 H-PWR-G-07 が棄却されたと読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q075",
+  "answer": "FY2025の低下は、災害特別損失を主因とする純損失による非自発的ショックと位置づけられる。増資・資本性調達がなく、回復期の当期利益が黒字である場合に限り、回復が予測年数の0.5〜2倍に入るかで判定する。V-ALL-GF-002は、予測1の比0.5〜2が構造のない系列でも高率で満たされ、支持の証拠になりにくいと指摘している。",
+  "reasoning": "教材12.3・14.3節（G01-0119）。12.3の補足による。見出しの「時定数は利益の符号で決まる」はv1の命題で、後継版では採られていない。",
+  "prerequisites": [
+   "自己資本比率",
+   "後継版"
+  ],
+  "textbook_sections": [
+   "12.3",
+   "14.3"
+  ],
+  "original_location": "G01-0119（reports/general/01_TEPCO.md L222-222）",
+  "evidence_ids": [
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "V-TEPCO-GR-012",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04",
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "v1の「3年以内」の期限を後継版でも有効と考える誤り。",
+  "conditions": "東電の「判定不能」は維持されている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q076",
+  "answer": "K-TEPCO-GR-001（H-PWR-G-06の予測1への反例）はV-KRV-G-001でmixed、真の反例と認められた。K-TEPCO-GR-002（H-PWR-G-01への反例）はV-KRV-G-005でcontradicts、真の反例と認められた。本文の反例の扱いが発見者の判定に基づく場合は、この独立判定とあわせて読むよう注記している。",
+  "reasoning": "教材12.4節（G01-0147）。12.4の記述による。",
+  "prerequisites": [
+   "反例の再検証"
+  ],
+  "textbook_sections": [
+   "12.4"
+  ],
+  "original_location": "G01-0147（reports/general/01_TEPCO.md L276-286）",
+  "evidence_ids": [
+   "V-ALL-G-003",
+   "V-ALL-GF-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "V-ALL-G-002",
+   "V-ALL-GF-003",
+   "V-KRV-G-001",
+   "V-KRV-G-002",
+   "V-KRV-G-003",
+   "V-KRV-G-005",
+   "K-PWR-G-001",
+   "K-PWR-G-003",
+   "K-PWR-G-004",
+   "K-PWR-G-005",
+   "K-PWR-G-008",
+   "K-XG-011",
+   "K-TOYOTA_TSUSHO-GR-01",
+   "K-KEPCO-GR-001",
+   "K-CHUBU-GR-001",
+   "K-CHUBU-GR-002",
+   "K-CHUBU-GR-003",
+   "K-TEPCO-GR-001",
+   "K-TEPCO-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-06",
+   "H-PWR-G-01"
+  ],
+  "common_errors": "mixedを「反例ではない」と読む誤り。真の反例と認められている。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q077",
+  "answer": "熱回路の類比を記述の補助として使い、企業の変数（外乱・遅れ・境界・容量・資金需要・権限など）の役割を整理したモデルである。物理法則を企業に当てはめるものではない。モデルは「仮説の段階。検証の状態は変数ごとに異なる」と位置づけられている。",
+  "reasoning": "教材13.2・3.3・13.5節（G01-0121）。13節冒頭と13.2の仮定による。関係式の係数（kなど）の値は示されていない。",
+  "prerequisites": [
+   "構造モデル"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "3.3",
+   "13.5"
+  ],
+  "original_location": "G01-0121（reports/general/01_TEPCO.md L230-230）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "類比を物理法則として扱い、熱の保存則が企業に成り立つと考える誤り。",
+  "conditions": "類比が破綻する点を原本自身が挙げている（13.5）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q078",
+  "answer": "A：ΔP、B：τ、C：月単位〜1年、D：B、E：E、F：D、G：A、H：τ_reg、I：S、J：P",
+  "reasoning": "教材13.2・2.3節（G01-0122、G01-0124）。13.2の変数の表による。東電での例：ΔPはFY2026上期のLNG＋83.6%、Eは自己資本比率21.8%、Dは賠償・廃炉年間約5,000億円と設備投資9,048億円、Aは機構50.08%、τ_regは約5年。",
+  "prerequisites": [
+   "構造モデルの変数"
+  ],
+  "textbook_sections": [
+   "13.2",
+   "2.3"
+  ],
+  "original_location": "G01-0122（reports/general/01_TEPCO.md L231-231）；G01-0124（reports/general/01_TEPCO.md L239-239）",
+  "evidence_ids": [
+   "C-TEPCO-GR-005",
+   "C-TEPCO-G-010",
+   "C-TEPCO-G-029",
+   "C-TEPCO-G-030",
+   "C-PWR-G-001",
+   "M-PWR-G-038",
+   "M-TEPCO-GR-018",
+   "M-TEPCO-G-059",
+   "M-TEPCO-G-084",
+   "M-TEPCO-G-054",
+   "M-TEPCO-G-065"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "記号Dを債務（Debt）と取り違える誤り。原本では資金需要である。",
+  "conditions": "Bは連続量ではなく離散的に変わる区切り、Aは保存量ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q079",
+  "answer": "(1) 3,000−20×80＋500＋0＝1,900億円。(2) 価格の項（−k·ΔP＝−1,600億円）の絶対値が原子力の水準項（＋500億円）より大きいため、経常は基準水準を下回る。原子力の営業運転下での減益（FY2026上期）と形・方向が整合する読み方である。(3) 原本は係数kの値と単位を示しておらず、原子力の水準項の大きさは東電では分解できていない（H-PWR-G-03は判定不能）。式は変数の役割と向きの記述として読み、実データの経常を再現するものとして使わない。",
+  "reasoning": "教材13.3・13.2節（G01-0123、G01-0105）。13.3の導出1を、仮定値で数値化したもの。",
+  "prerequisites": [
+   "構造モデルの第一式"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "13.2"
+  ],
+  "original_location": "G01-0123（reports/general/01_TEPCO.md L232-238）；G01-0105（reports/general/01_TEPCO.md L197-197）",
+  "evidence_ids": [
+   "C-PWR-G-027",
+   "C-TEPCO-G-017",
+   "C-XG-008",
+   "V-TEPCO-GR-010",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-014"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-03"
+  ],
+  "common_errors": "kの値を原本の値と思い込む誤り。kは原本に示されていない。",
+  "conditions": "数値はすべて教材用の仮定値。τで反転（期ずれが解けると効果が逆向きに戻る）する点は、この計算では扱っていない。",
+  "check": {
+   "expr": "3000-20*80+500",
+   "expected": "1900",
+   "tolerance": 0
+  },
+  "assumed_values_note": "基準水準3,000億円、k＝20億円/%、ΔP＝＋80%、原子力の水準項500億円、制度ステップ0億円は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G01-Q080",
+  "answer": "(1) 2,000−5,000＋600＝−2,400億円。(2) 30,000＋(−2,400)＝27,600億円。(3) 経路4「廃炉費用の追加認識」（燃料デブリ取り出し工程の見直しを契機に、FY2025と同じ型の特別損失で純損益とEが非連続に落ち、交付金・機構支援への依存が再び強まる）と対応する。",
+  "reasoning": "教材13.3・16.1節（G01-0123、G01-0133）。第二式で、OPが黒字でも特別損失が大きければ純損益は赤字になり、第三式でEが押し下げられる。",
+  "prerequisites": [
+   "構造モデルの第二式・第三式"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "16.1"
+  ],
+  "original_location": "G01-0123（reports/general/01_TEPCO.md L232-238）；G01-0133（reports/general/01_TEPCO.md L253-253）",
+  "evidence_ids": [
+   "C-PWR-G-027",
+   "C-TEPCO-G-017",
+   "C-XG-008",
+   "V-TEPCO-GR-010",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "特別損失をOP（経常）から引いてしまい、経常が赤字になると考える誤り。",
+  "conditions": "数値はすべて教材用の仮定値。原本は特別損失が流れではなく見積りの認識で、熱の保存則に対応しないと注意している（13.5）。外部資本（機構）による変化はこの計算に含めていない。",
+  "check": {
+   "expr": "2000-5000+600",
+   "expected": "-2400",
+   "tolerance": 0
+  },
+  "assumed_values_note": "OP 2,000億円、特別損失5,000億円、交付金600億円、E(t) 30,000億円は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G01-Q081",
+  "answer": "ウ",
+  "reasoning": "教材13.4・11.3節（G01-0136、G01-0123、G01-0112）。Bの変更と連結Pの保存・段差は V-TEPCO-GR-011、V-TEPCO-GR-014で支持されている。アの「FCF＜0で外部化・借入・提携が働く」は未検証（H-TEPCO-GR-01）、イの「Aが大型の単独取得を抑える」は未検定、エの「原子力の水準項」は判定不能（V-TEPCO-GR-010）である。",
+  "prerequisites": [
+   "構造モデルの検証の状態"
+  ],
+  "textbook_sections": [
+   "13.4",
+   "11.3"
+  ],
+  "original_location": "G01-0136（reports/general/01_TEPCO.md L258-258）；G01-0123（reports/general/01_TEPCO.md L232-238）；G01-0112（reports/general/01_TEPCO.md L206-206）",
+  "evidence_ids": [
+   "V-PWR-G-002",
+   "V-TEPCO-GR-013",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-014",
+   "C-PWR-G-027",
+   "C-TEPCO-G-017",
+   "C-XG-008",
+   "V-TEPCO-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-01"
+  ],
+  "common_errors": "モデル全体を一括して「支持」と読む誤り。状態は関係ごとに異なる。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q082",
+  "answer": "(1) 特別損失は流れではなく見積りの認識であり、熱の保存則に対応しない。(2) 権限Aは保存量ではない。(3) 外部化と提携は、政治・行政の判断（総特の認定）に左右される。(4) セグメント間の受取配当（HD）は連結では消去される内部の流れで、外部の熱流と区別しなければならない。",
+  "reasoning": "教材13.5節（G01-0125）。13.5の類比が破綻する点による。",
+  "prerequisites": [
+   "等価構造モデル"
+  ],
+  "textbook_sections": [
+   "13.5"
+  ],
+  "original_location": "G01-0125（reports/general/01_TEPCO.md L240-240）",
+  "evidence_ids": [
+   "C-TEPCO-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "類比の破綻点を「モデルの誤り」と読み、モデルを捨てる誤り。原本は記述の補助として範囲を限って使う。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q083",
+  "answer": "共通モデルは東電にも当てはまる（V-PWR-G-002、V-PWR-G-019）。東電固有の点は、(1) 純損益を特別損失が支配すること、(2) 資金制約が機構と総特という制度の中にあること、(3) 上流（JERA）の持分の符号が条件付きであること、の3つ。",
+  "reasoning": "教材13.5・15.1節（G01-0126）。13.5と15.1の記述による。",
+  "prerequisites": [
+   "共通モデル"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "15.1"
+  ],
+  "original_location": "G01-0126（reports/general/01_TEPCO.md L243-243）",
+  "evidence_ids": [
+   "C-TEPCO-GR-006",
+   "V-PWR-G-002",
+   "V-PWR-G-019"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "東電が共通モデルの例外であると読む誤り。共通モデルは当てはまり、その上に固有の点がある。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q084",
+  "answer": "同業も恒常的に自己資本比率が低いため、比率で企業を見分けられない（V-PWR-G-018）。外部化を自己資本比率で説明する仮説（H-TEPCO-G-01、V-PWR-G-001）は反証されており、外部化の時期は資金制約（FCF）を条件とする版へ修正された。",
+  "reasoning": "教材15.1・13.4・14.2節（G01-0127、G01-0137）。15.1と13.4の記述による。",
+  "prerequisites": [
+   "判別力"
+  ],
+  "textbook_sections": [
+   "15.1",
+   "13.4",
+   "14.2"
+  ],
+  "original_location": "G01-0127（reports/general/01_TEPCO.md L244-244）；G01-0137（reports/general/01_TEPCO.md L259-259）",
+  "evidence_ids": [
+   "V-PWR-G-018",
+   "V-TEPCO-GR-009",
+   "V-PWR-G-001",
+   "V-TEPCO-GR-007",
+   "V-TEPCO-GR-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "東電の比率が低いことを東電固有の特徴として扱う誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q085",
+  "answer": "期ずれが反転して増益となり、2021年時点の目標水準（3,000億円超）に戻る経路がある。ただし年次の改善の大部分は、原子力ではなく価格によるものと予測される（H-PWR-G-03）。注意：H-PWR-G-03自体は東電では判定不能であり、この予測は判定不能の仮説に依拠している。",
+  "reasoning": "教材16.1・13.3節（G01-0131、G01-0105）。16.1の表と読むときの注意による。第一式の「τで反転」に当たる。",
+  "prerequisites": [
+   "期ずれ",
+   "水準変数"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "13.3"
+  ],
+  "original_location": "G01-0131（reports/general/01_TEPCO.md L251-251）；G01-0105（reports/general/01_TEPCO.md L197-197）",
+  "evidence_ids": [
+   "M-TEPCO-GR-019",
+   "V-TEPCO-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "再稼働が増益の主因と断定する誤り。",
+  "conditions": "将来像は株価を予測するものではなく、条件が観測されたときの構造上の変化を示す。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q086",
+  "answer": "契機：FY2026下期も円建てLNG指標が前年度比＋50%以上。変化：EPとPGの減益が通期で続き、FY2026の経常はFY2025を下回る可能性が高い。自己資本比率の回復は遅れ、借入と外部化への依存が強まる（H-TEPCO-GR-01）。観測指標：通期のセグメント損益、有利子負債、FY2026〜FY2027の沿革の外部化件数。注意：「回復の遅れ」は旧版v1の命題に依っており、後継版には固定の期限がなく、回復の判定は後継版の条件（増資・資本性調達なし、回復期の黒字）の下で行う。",
+  "reasoning": "教材16.1節（G01-0130、G01-0119、G01-0129）。16.1の表と注意による。各経路は単独で起こるとは限らず、組み合わさって現れうるので、どの経路が実現したかは複数の観測指標を併せて判定する。",
+  "prerequisites": [
+   "条件付き将来像"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G01-0130（reports/general/01_TEPCO.md L250-250）；G01-0119（reports/general/01_TEPCO.md L222-222）；G01-0129（reports/general/01_TEPCO.md L248-248）",
+  "evidence_ids": [
+   "C-TEPCO-GR-001",
+   "V-VAL-G-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "V-TEPCO-GR-012",
+   "K-KEPCO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04",
+   "H-TEPCO-GR-01"
+  ],
+  "common_errors": "将来像を株価や業績の予測として読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q087",
+  "answer": "経路3：契機は資本提携・事業承継の公表。事業境界Bが変わり、グループ外への移管なら連結人員と設備投資の構成が段差状に変わる（H-PWR-G-10、支持された仮説）。機構の議決権が過半を下回る局面が来れば資本配分の制約変数が変わるが、その仮説（H-TEPCO-G-01の予測3）は未検定。経路5：契機は規制当局の新たな是正命令。営業運転が止まって損益の水準項が失われ、規制の遅延τ_regが年単位で再び生じる。依拠するH-PWR-G-05は未検証で、後継版に置換され、東電の核物質防護に関する予測は後継版に引き継がれていない。",
+  "reasoning": "教材16.1節（G01-0132、G01-0134、G01-0117）。16.1の表と注意による。",
+  "prerequisites": [
+   "条件付き将来像"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G01-0132（reports/general/01_TEPCO.md L252-252）；G01-0134（reports/general/01_TEPCO.md L254-254）；G01-0117（reports/general/01_TEPCO.md L220-220）",
+  "evidence_ids": [
+   "C-TEPCO-G-030",
+   "V-VAL-G-025"
+  ],
+  "hypothesis_ids": [
+   "H-PWR-G-10",
+   "H-TEPCO-G-01",
+   "H-PWR-G-05"
+  ],
+  "common_errors": "経路5の予測を支持された仮説に基づくものと読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q088",
+  "answer": "現象：どのセグメントの損益がどちらの符号で動いたか、経常と純損益のどちらが動いたかを確かめる。問題：動きが年次の外乱によるものか、境界の変更によるものか、非連続な認識（特別損失）によるものかを問う。変数：ΔP（円建て燃料指標の変化）、τ（期ずれ）、B（境界の変更の有無）、D（資金需要）などを特定する。関係：第一式で経常への効き方（価格の項）を、第二式で純損益への効き方（特別損失）を分けて読む。適用範囲：結論は2012年以降の持株会社グループに限られ、標本は年次で10〜15時点にとどまることを忘れない。",
+  "reasoning": "教材16.2・13.3節（G01-0041、G01-0022、G01-0122、G01-0123、G01-0140、G01-0128）。16.2の手順1〜5と10による。",
+  "prerequisites": [
+   "構造モデル"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "13.3"
+  ],
+  "original_location": "G01-0041（reports/general/01_TEPCO.md L71-71）；G01-0022（reports/general/01_TEPCO.md L38-38）；G01-0122（reports/general/01_TEPCO.md L231-231）；G01-0123（reports/general/01_TEPCO.md L232-238）；G01-0140（reports/general/01_TEPCO.md L262-262）；G01-0128（reports/general/01_TEPCO.md L245-245）",
+  "evidence_ids": [
+   "C-TEPCO-G-017",
+   "C-TEPCO-GR-005",
+   "C-TEPCO-GR-001",
+   "M-TEPCO-G-016",
+   "M-TEPCO-G-017",
+   "M-TEPCO-G-018",
+   "M-TEPCO-G-019",
+   "M-TEPCO-G-020",
+   "M-TEPCO-G-021",
+   "M-TEPCO-G-022",
+   "M-TEPCO-G-023",
+   "M-TEPCO-G-024",
+   "M-TEPCO-G-025",
+   "M-TEPCO-G-026",
+   "M-TEPCO-G-027",
+   "M-TEPCO-G-028",
+   "C-TEPCO-G-050",
+   "C-TEPCO-G-010",
+   "C-TEPCO-G-029",
+   "C-TEPCO-G-030",
+   "C-PWR-G-001",
+   "M-PWR-G-038",
+   "M-TEPCO-GR-018",
+   "M-TEPCO-G-059",
+   "M-TEPCO-G-084",
+   "M-TEPCO-G-054",
+   "M-TEPCO-G-065",
+   "C-PWR-G-027",
+   "C-XG-008",
+   "V-TEPCO-GR-010",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-014"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "特別損失による純損益の悪化を、価格ショックによる経常の悪化と同じ項で説明する誤り。",
+  "conditions": "類比は記述の補助であり、係数は示されていない（手順3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q089",
+  "answer": "支持：年次損益を外部価格が支配すること（V-PWR-G-002、V-TEPCO-GR-013）、境界の内外で人員の挙動が異なること（V-TEPCO-GR-011、V-TEPCO-GR-014）。反証：外部化を自己資本比率や総特の年度で説明すること（V-PWR-G-001、V-TEPCO-GR-007）、JERA持分と小売が常に同符号で動くこと（V-TEPCO-GR-008）。",
+  "reasoning": "教材1.2・11.3・17.1節（G01-0136、G01-0137）。1.2の結論の見取り図と11.3のまとめによる。",
+  "prerequisites": [
+   "検証の判定"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "11.3",
+   "17.1"
+  ],
+  "original_location": "G01-0136（reports/general/01_TEPCO.md L258-258）；G01-0137（reports/general/01_TEPCO.md L259-259）",
+  "evidence_ids": [
+   "V-PWR-G-002",
+   "V-TEPCO-GR-013",
+   "V-TEPCO-GR-011",
+   "V-TEPCO-GR-014",
+   "V-PWR-G-001",
+   "V-TEPCO-GR-007",
+   "V-TEPCO-GR-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "V-TEPCO-GR-008の判定（混合）を全体の支持と取り違える誤り。この検証で反証されたのは「常に同符号」の部分（予測1）である。",
+  "conditions": "支持された構造は2つだけで、企業固有の構造（3層の資金ギャップ）は未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q090",
+  "answer": "誤",
+  "reasoning": "教材1.2・17.1・9.2節（G01-0138、G01-0112）。原本は企業固有の構造として3層の資金ギャップを挙げるが、これを定式化した仮説 H-TEPCO-GR-01 は未検証であると結論の中で明記している。",
+  "prerequisites": [
+   "仮説の状態"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "17.1",
+   "9.2"
+  ],
+  "original_location": "G01-0138（reports/general/01_TEPCO.md L260-260）；G01-0112（reports/general/01_TEPCO.md L206-206）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TEPCO-GR-01"
+  ],
+  "common_errors": "結論に書かれていることを検証済みと読む誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q091",
+  "answer": "(1) 結論は自社開示に強く依存し、若手の実務、機構の関与の度合い、2012年以前の経営者、送配電投資の内訳は未確認。(2) 2012年以降の持株会社グループ（連結）の構造に適用でき、それ以前の垂直統合期や公的資本の入っていない他の電力会社にはそのまま移さない。(3) 転用できるのは年次損益を外部価格が支配する構造と、境界の内外で人員の挙動が異なる構造の2つ。機構を介した資金制約と人事の経路は東電固有。(4) FY2026通期のセグメント損益、FY2026〜FY2028の外部化と取得の金額、送配電投資の内訳。",
+  "reasoning": "教材1.2・15.3・16.1・14.1節（G01-0139、G01-0140、G01-0146）。1.2の結論、15.3、16.1の注意と14.1の資料の限界による。FY2026は上期のみで、株価は配当非調整の二次データである。",
+  "prerequisites": [
+   "適用範囲"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "15.3",
+   "16.1",
+   "14.1"
+  ],
+  "original_location": "G01-0139（reports/general/01_TEPCO.md L261-261）；G01-0140（reports/general/01_TEPCO.md L262-262）；G01-0146（reports/general/01_TEPCO.md L274-274）",
+  "evidence_ids": [
+   "C-TEPCO-GR-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "東電の結論を他の電力会社にそのまま当てはめる誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q092",
+  "answer": "公的資本の注入（2012年）、事業境界の再編（2015〜2020年）、価格ショックの反復（FY2022・FY2026上期）。",
+  "reasoning": "教材1.2・17.1節（G01-0135）。1.2の結論の見取り図による。FY2025は経常4,173億円の黒字と純損失4,542億円が併存し、FY2026上期は経常906億円まで縮んだ。",
+  "prerequisites": [
+   "5期区分"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "17.1"
+  ],
+  "original_location": "G01-0135（reports/general/01_TEPCO.md L257-257）",
+  "evidence_ids": [
+   "C-TEPCO-G-016",
+   "C-TEPCO-G-027"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "価格ショックをFY2022の1回だけと答える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G01-Q093",
+  "answer": "監査AUDIT-general-B3-W7の判定はpass_with_minor（修正担当は起動せず）。未解決の指摘はminor open 7件。層の最終独立監査FINAL-general-W7の判定はneeds_fixだが、本報告への指摘はない。",
+  "reasoning": "教材14.4・1.3節（G01-0147）。14.4の記述による。minorのみの指摘は資源規則により修正担当を起動していない場合があり、該当箇所は監査記録の指摘とあわせて読む必要がある。",
+  "prerequisites": [
+   "監査の状態"
+  ],
+  "textbook_sections": [
+   "14.4",
+   "1.3"
+  ],
+  "original_location": "G01-0147（reports/general/01_TEPCO.md L276-286）",
+  "evidence_ids": [
+   "V-ALL-G-003",
+   "V-ALL-GF-001",
+   "V-ALL-G-004",
+   "V-ALL-GF-002",
+   "V-ALL-G-002",
+   "V-ALL-GF-003",
+   "V-KRV-G-001",
+   "V-KRV-G-002",
+   "V-KRV-G-003",
+   "V-KRV-G-005",
+   "K-PWR-G-001",
+   "K-PWR-G-003",
+   "K-PWR-G-004",
+   "K-PWR-G-005",
+   "K-PWR-G-008",
+   "K-XG-011",
+   "K-TOYOTA_TSUSHO-GR-01",
+   "K-KEPCO-GR-001",
+   "K-CHUBU-GR-001",
+   "K-CHUBU-GR-002",
+   "K-CHUBU-GR-003",
+   "K-TEPCO-GR-001",
+   "K-TEPCO-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "層の判定needs_fixを本報告への指摘と取り違える誤り。",
+  "conditions": "",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

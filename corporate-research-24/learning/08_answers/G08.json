@@ -1,0 +1,2280 @@
+[
+ {
+  "id": "G08-Q001",
+  "answer": "1948年7月に日新通商として設立された（1956年に豐田通商へ商号変更）。1936〜1948年（トヨタ金融→豊田産業）は前身として扱い、1948年以降を現法人とする。",
+  "reasoning": "教材4.1（G08-0002, G08-0011）：現法人は1948年7月に日新通商として設立され、1956年に商号を変更した。系譜は1936年10月発足のトヨタ金融までさかのぼるが、原本は法人格の連続性を基準に1948年以降を現法人、1936〜1948年を前身とした。",
+  "prerequisites": [
+   "法人格と企業の系譜の区別（教材4.1）"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G08-0002（reports/general/08_TOYOTA_TSUSHO.md L7-7）；G08-0011（reports/general/08_TOYOTA_TSUSHO.md L22-22）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-001",
+   "S-TOYOTA_TSUSHO-G-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "系譜の起点（1936年のトヨタ金融）を現法人の設立年と取り違える。",
+  "conditions": "創業年を1936年とするか1948年とするかは解釈の選択であり、原本は一方を事実として断定していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q002",
+  "answer": "ウ",
+  "reasoning": "教材4.3・17.3（G08-0004）：トヨタ自動車は筆頭株主（21.69%）で有報上は「その他の関係会社」であり、親会社・連結子会社の関係にはない。同時にトヨタグループ向け収益は連結収益の20.0%を占める。アは「親会社」が誤り、イは株主であることを否定している点が誤り、エは取引関係を否定している点が誤り。",
+  "prerequisites": [
+   "親会社・子会社と「その他の関係会社」の違い（教材3.1）"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "17.3"
+  ],
+  "original_location": "G08-0004（reports/general/08_TOYOTA_TSUSHO.md L9-9）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-010",
+   "C-TOYOTA_TSUSHO-G-012",
+   "M-TOYOTA_TSUSHO-G-048"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "筆頭株主であることから「親会社」と書いてしまう（教材17.3の間違えやすい点）。",
+  "conditions": "比率21.69%・20.0%はいずれもFY2025の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q003",
+  "answer": "単体2,466人、連結74,927人。分析単位は①提出会社（単体）と②豊田通商グループ連結（FY2014まで日本基準、FY2015以降IFRS）の二つ。",
+  "reasoning": "教材4.2・2.2（G08-0003）：原本は分析単位を提出会社（単体）とグループ連結に分け、混同しない。FY2025の単体従業員は2,466人、連結は74,927人である。",
+  "prerequisites": [
+   "単体と連結の区別（教材2.2）"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "2.2"
+  ],
+  "original_location": "G08-0003（reports/general/08_TOYOTA_TSUSHO.md L8-8）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-019",
+   "M-TOYOTA_TSUSHO-G-022",
+   "M-TOYOTA_TSUSHO-G-030"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "採用媒体の3,292名（出向者を含む）を単体の人数と取り違える。",
+  "conditions": "有報の単体従業員は社外出向者を除く就業人員である（教材10.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q004",
+  "answer": "約3.29%（原本の表記では約3.3%）",
+  "reasoning": "教材4.2（G08-0003）：単体2,466人÷連結74,927人×100＝3.291…%。原本はこれを「約3.3%」と表記し、本体が小さな結節点であること（知見4、教材7.4）の根拠の一つにしている。",
+  "prerequisites": [
+   "割合の計算"
+  ],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "G08-0003（reports/general/08_TOYOTA_TSUSHO.md L8-8）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-019",
+   "M-TOYOTA_TSUSHO-G-022",
+   "M-TOYOTA_TSUSHO-G-030"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分子と分母を逆にする、または採用媒体の3,292名を分子に使う。",
+  "conditions": "単体は社外出向者を除く就業人員であり、出向者を含めると割合は変わる。",
+  "check": {
+   "expr": "2466/74927*100",
+   "expected": "3.29",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q005",
+  "answer": "①日本基準の売上高（FY2014まで）とIFRSの収益（FY2015以降）は連続しない。②トヨタグループ向け比率は、FY2014が単体売上高に対する12社比率、FY2022以降が連結収益比率で定義が異なる。③単体従業員は社外出向者を除く就業人員で表示されている。",
+  "reasoning": "教材10.2（G08-0009）：原本は検証の前に比べてよい数値かを確かめるため、この三つの不連続を管理している。",
+  "prerequisites": [
+   "会計基準の切替（教材2.2）"
+  ],
+  "textbook_sections": [
+   "10.2",
+   "2.2"
+  ],
+  "original_location": "G08-0009（reports/general/08_TOYOTA_TSUSHO.md L16-16）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-007",
+   "C-TOYOTA_TSUSHO-G-011",
+   "C-TRG-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "③を挙げ忘れる、または採用媒体と有報の人数差（これは別の定義不一致の例）を三つの中に数える。",
+  "conditions": "三つの不連続をまたぐ比較（例：FY2014の売上高とFY2015の収益）は同じ系列として扱えない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q006",
+  "answer": "誤り。FY2014は日本基準の売上高、FY2015はIFRSの収益で、両者は連続しないため、同じ系列として増減率を出せない。",
+  "reasoning": "教材5.3・10.2（G08-0009, G08-0032, G08-0034）：原本は日本基準の売上高とIFRSの収益は連続しないと明示している。差は会計基準の切り替えを含むので、取引規模の縮小とは読めない。",
+  "prerequisites": [
+   "会計基準の切替（教材2.2）"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "10.2"
+  ],
+  "original_location": "G08-0009（reports/general/08_TOYOTA_TSUSHO.md L16-16）；G08-0032（reports/general/08_TOYOTA_TSUSHO.md L60-60）；G08-0034（reports/general/08_TOYOTA_TSUSHO.md L62-62）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-007",
+   "C-TOYOTA_TSUSHO-G-011",
+   "C-TRG-G-016",
+   "M-TOYOTA_TSUSHO-G-025",
+   "M-TOYOTA_TSUSHO-G-026",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-G-027"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "表の数値を同じ列に並んでいるという理由でそのまま比べてしまう。",
+  "conditions": "長期比較は会計基準の切り替わりをまたがない範囲で行う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q007",
+  "answer": "自社の法定開示（有価証券報告書・決算短信）に偏っている。独立性の高い資料は国会会議録4件と報道2件に限られ、株価は二次集約データである。",
+  "reasoning": "教材4.6・1.3（G08-0010）：ほとんどの単位に「第三者資料による支持なし（企業自身の開示のみ）」の注意が付いている。",
+  "prerequisites": [
+   "証拠の強さと重要度の区別（教材1.3）"
+  ],
+  "textbook_sections": [
+   "4.6",
+   "1.3"
+  ],
+  "original_location": "G08-0010（reports/general/08_TOYOTA_TSUSHO.md L17-17）",
+  "evidence_ids": [
+   "S-CORE-008",
+   "S-TOYOTA_TSUSHO-G-008",
+   "S-TOYOTA_TSUSHO-GR-003",
+   "S-TRG-G-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "証拠が自社開示中心であることを「誤り」と同一視する。",
+  "conditions": "自社開示の偏りは結論の強さを読むときの限界であり、数値の誤りを意味しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q008",
+  "answer": "加商（2000年4月合併）→トーメン（2006年4月合併、2000年11月に子会社の鉄鋼部門等を譲受）→CFAO（2012年12月株式取得、2016年12月完全子会社化）の順。",
+  "reasoning": "教材5.1・6.1（G08-0013, G08-0014, G08-0020）：長期史は、取扱い領域の拡大を加商→トーメン→CFAOの三段階の統合で進めた系譜として読める。",
+  "prerequisites": [
+   "時期区分の表（教材5.1）"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "6.1"
+  ],
+  "original_location": "G08-0013（reports/general/08_TOYOTA_TSUSHO.md L24-24）；G08-0014（reports/general/08_TOYOTA_TSUSHO.md L25-25）；G08-0020（reports/general/08_TOYOTA_TSUSHO.md L35-35）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-003",
+   "C-TOYOTA_TSUSHO-G-042",
+   "C-TOYOTA_TSUSHO-G-043",
+   "C-TOYOTA_TSUSHO-G-004",
+   "C-TOYOTA_TSUSHO-G-046",
+   "C-TRG-G-016",
+   "V-TOYOTA_TSUSHO-GR-002",
+   "V-TRG-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "CFAOを合併と書く、またはトーメン合併の条件（1株に0.069株）を確認済みの事実として書く。",
+  "conditions": "トーメン合併の条件は二次整理ページの検索要約にしか根拠がなく未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q009",
+  "answer": "有報は2012年12月取得（2016年12月完全子会社化）、マイナビの沿革は「2012年6月資本参画」。どちらが正しいかは未確認としている。",
+  "reasoning": "教材5.1（G08-0014）：時期の表記が食い違っており、原本は判定していない。",
+  "prerequisites": [
+   "資料の独立性と一致の確認（教材4.6）"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G08-0014（reports/general/08_TOYOTA_TSUSHO.md L25-25）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-004",
+   "C-TOYOTA_TSUSHO-G-046",
+   "C-TRG-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "有報が一次資料だから正しいと原本が判定した、と書き加える。",
+  "conditions": "未確認事項として14.3の「沿革」の行にも挙がっている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q010",
+  "answer": "イ",
+  "reasoning": "教材5.1・6.1（G08-0016）：2017年以降は「IFRS・資産保有型への傾斜」で、ユーラスエナジーHDの完全子会社化（2022年）、Radius Recycling全株取得（2025年7月）などが続いた。アは2000〜2006年、ウは2015〜2016年、エは1948〜1999年の特徴である。",
+  "prerequisites": [
+   "時期区分の表（教材5.1）"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "6.1"
+  ],
+  "original_location": "G08-0016（reports/general/08_TOYOTA_TSUSHO.md L27-27）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-005",
+   "C-TOYOTA_TSUSHO-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "CFAO取得（2012年）を2017年以降の資産保有型の取得と混同する。",
+  "conditions": "資産保有型の取得の連続は事実だが、取得のたびに下落局面が来るという仮説は棄却されている（教材12.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q011",
+  "answer": "誤り。唯一なのは本研究が連結損益を取得した観測範囲（FY2010〜FY2025）の中での話で、FY2009以前は取得しておらず全期間で唯一かは未確認である。",
+  "reasoning": "教材5.1・17.3・14.3（G08-0015, G08-0126, G08-0131）：独立監査の minor 指摘を受けて「唯一の連結赤字」は観測範囲に限定された。",
+  "prerequisites": [
+   "観測範囲の意味（教材3.2）"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "17.3",
+   "14.3"
+  ],
+  "original_location": "G08-0015（reports/general/08_TOYOTA_TSUSHO.md L26-26）；G08-0126（reports/general/08_TOYOTA_TSUSHO.md L295-295）；G08-0131（reports/general/08_TOYOTA_TSUSHO.md L314-322）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-007",
+   "C-TOYOTA_TSUSHO-GR-001",
+   "C-TOYOTA_TSUSHO-G-042",
+   "S-TOYOTA_TSUSHO-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「唯一」という表現を範囲の限定なしに読む。",
+  "conditions": "未取得の期間を「赤字なし」と扱わない（未確認はゼロや否定と同じではない）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q012",
+  "answer": "①71,993　②77,552　③76,769　④機械・エネルギー・プラントプロジェクト",
+  "reasoning": "教材5.2（G08-0017）：FY2015（2016年3月期、IFRS組替値）の損失の内訳。税引前では黒字だったが、税金費用がそれを上回って最終赤字になった。",
+  "prerequisites": [
+   "減損損失・繰延税金資産の一般的な定義（教材2.3、3.1）"
+  ],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "G08-0017（reports/general/08_TOYOTA_TSUSHO.md L30-30）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-001",
+   "M-TOYOTA_TSUSHO-GR-001",
+   "M-TOYOTA_TSUSHO-GR-002",
+   "M-TOYOTA_TSUSHO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減損を自動車本部（CFAOを含む）で生じたと誤る。",
+  "conditions": "減損対象資産の個別名称・地域・取得時期は未確認である（G08-0019）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q013",
+  "answer": "約417億円減った。黒字に戻ったFY2016のほうが粗利は小さく、損失年FY2015の粗利は大きかったので、赤字は粗利の崩落によるものではないことを示す。",
+  "reasoning": "教材5.2・6.2（G08-0018, G08-0021）：612,539−570,872＝41,667百万円≒417億円。FY2016の回復は、粗利が減る中で減損損失の減少（その他の収益・費用+652億円）と税金費用の正常化によって生じた。",
+  "prerequisites": [
+   "百万円と億円の換算"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.2"
+  ],
+  "original_location": "G08-0018（reports/general/08_TOYOTA_TSUSHO.md L31-31）；G08-0021（reports/general/08_TOYOTA_TSUSHO.md L36-36）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-002",
+   "M-TOYOTA_TSUSHO-GR-008",
+   "C-TRG-G-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "差の符号を逆にし「FY2016は粗利が増えて回復した」と読む。",
+  "conditions": "「本業が崩れたのではない」という解釈の証拠の強さは「弱（推論）」である。観測値そのものは強い。",
+  "check": {
+   "expr": "(612539-570872)/100",
+   "expected": "416.67",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q014",
+  "answer": "①損失年の粗利（612,539百万円）が翌期の黒字年（570,872百万円）より大きかった。②損失は固定資産減損損失と法人所得税費用（繰延税金資産の回収可能性の見直しを含む）という資産評価・税効果の勘定で生じた。したがって赤字は資産保有側から生じたと読める。証拠の強さは「弱（推論・推定・解釈）」で、観測値は強いが解釈は推論である。",
+  "reasoning": "教材6.2・5.2（G08-0017, G08-0018, G08-0021）：仲介の利益は粗利に、資産価値の低下は減損に現れる（教材2.1）という区別を使って、観測をつなげた考察である。",
+  "prerequisites": [
+   "仲介（粗利）と資産保有（評価）の区別（教材2.1）"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "5.2",
+   "2.1"
+  ],
+  "original_location": "G08-0017（reports/general/08_TOYOTA_TSUSHO.md L30-30）；G08-0018（reports/general/08_TOYOTA_TSUSHO.md L31-31）；G08-0021（reports/general/08_TOYOTA_TSUSHO.md L36-36）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-001",
+   "M-TOYOTA_TSUSHO-GR-001",
+   "M-TOYOTA_TSUSHO-GR-002",
+   "M-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-002",
+   "M-TOYOTA_TSUSHO-GR-008",
+   "C-TRG-G-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "考察を観測と同じ強さで「証明された」と書く。",
+  "conditions": "FY2015という一年に限った観察で、時期は資源価格下落期の5社の損失集中と重なる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q015",
+  "answer": "特定されていない。本タスクが読んだ資料には記載がなく、資産の特定は未確認で、日本基準での当初発表値も未取得である。",
+  "reasoning": "教材5.2・14.3（G08-0019）：財務の未確認事項として減損対象資産が挙がっている。",
+  "prerequisites": [
+   "未確認の意味（教材3.2）"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "14.3"
+  ],
+  "original_location": "G08-0019（reports/general/08_TOYOTA_TSUSHO.md L32-32）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "減損が本部（機械・エネルギー・プラントプロジェクト）まで分かっていることから、資産も特定されたと考える。",
+  "conditions": "本部単位の金額と個別資産の特定は別の事柄である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q016",
+  "answer": "収益11兆5,619億円、親会社帰属当期利益3,705億円、ROE12.82%、持分比率37.04%。",
+  "reasoning": "教材5.5（G08-0023）：最新年度の主要数値。ROEはFY2022の15.57%から3期連続で低下し、「13%以上」の目線を下回った。",
+  "prerequisites": [
+   "ROE・持分比率の定義（教材3.1）"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G08-0023（reports/general/08_TOYOTA_TSUSHO.md L43-43）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-009",
+   "M-TOYOTA_TSUSHO-G-013",
+   "M-TOYOTA_TSUSHO-G-014",
+   "M-TOYOTA_TSUSHO-G-015",
+   "M-TOYOTA_TSUSHO-G-016",
+   "M-TOYOTA_TSUSHO-G-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ROEを目線（13%以上）を達成していると読む。",
+  "conditions": "最新年度FY2025は2025年4月〜2026年3月を指す。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q017",
+  "answer": "2.75ポイント低下。資産規模の拡大（資産合計+20.8%）に利益の伸び（+2.2%）が追いついていない、という利益と資産の不均衡。",
+  "reasoning": "教材5.5・6.4（G08-0023, G08-0040）：15.57−12.82＝2.75。利益は2016年以降黒字基調で拡大したが、FY2025は資産の伸びが利益の伸びを大きく上回った。",
+  "prerequisites": [
+   "ポイント差と変化率の違い"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "6.4"
+  ],
+  "original_location": "G08-0023（reports/general/08_TOYOTA_TSUSHO.md L43-43）；G08-0040（reports/general/08_TOYOTA_TSUSHO.md L81-81）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-009",
+   "M-TOYOTA_TSUSHO-G-013",
+   "M-TOYOTA_TSUSHO-G-014",
+   "M-TOYOTA_TSUSHO-G-015",
+   "M-TOYOTA_TSUSHO-G-016",
+   "M-TOYOTA_TSUSHO-G-017",
+   "M-TOYOTA_TSUSHO-G-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ポイント差（2.75pt）と変化率（約18%）を混同する。",
+  "conditions": "ROEの分母は資本であり、資産合計の伸びとの対応は背景の説明として読む。",
+  "check": {
+   "expr": "15.57-12.82",
+   "expected": "2.75",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q018",
+  "answer": "(1) アフリカ（940億円）。(2) 減損124億円を計上したため（前期366億円→179億円）。(3) 940÷3,714×100≒25.31%。",
+  "reasoning": "教材5.5（G08-0024）：8本部の合計は940+640+528+448+432+340+207+179＝3,714億円。アフリカの割合は約25.31%。教材6.3（G08-0031）は、利益の最大の柱がアフリカであることと、資産保有型の本部（グリーンインフラ）に減損が出たことを最新年度の特徴に挙げている。",
+  "prerequisites": [
+   "表の読み取りと割合の計算"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "6.3"
+  ],
+  "original_location": "G08-0024（reports/general/08_TOYOTA_TSUSHO.md L44-44）；G08-0031（reports/general/08_TOYOTA_TSUSHO.md L53-53）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-017",
+   "M-TOYOTA_TSUSHO-G-053",
+   "M-TOYOTA_TSUSHO-G-061",
+   "M-TOYOTA_TSUSHO-G-062",
+   "C-TOYOTA_TSUSHO-G-029",
+   "C-TOYOTA_TSUSHO-G-036"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に連結の3,705億円を使う、またはグリーンインフラの減損額（124億円）を利益と取り違える。",
+  "conditions": "本部別利益の合計と連結利益の差の内訳は教材に書かれていないので、割合は「8本部合計に対する割合」として読む。",
+  "check": {
+   "expr": "940/(940+640+528+448+432+340+207+179)*100",
+   "expected": "25.31",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q019",
+  "answer": "(1) 4時点で3期連続の上昇。(2) FY2014の比率は単体売上高に対する12社比率で、FY2022以降の連結収益比率と定義が異なるから（FY2021以前の連結収益比率は未取得）。",
+  "reasoning": "教材5.5・10.2・14.4（G08-0026, G08-0009, G08-0132）：独立監査の minor 指摘で「4期連続」が「3期連続（4時点）」に改められた。",
+  "prerequisites": [
+   "時点の数と期間の数の違い"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "10.2",
+   "14.4"
+  ],
+  "original_location": "G08-0026（reports/general/08_TOYOTA_TSUSHO.md L46-46）；G08-0009（reports/general/08_TOYOTA_TSUSHO.md L16-16）；G08-0132（reports/general/08_TOYOTA_TSUSHO.md L323-327）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-010",
+   "C-TOYOTA_TSUSHO-G-011",
+   "M-TOYOTA_TSUSHO-G-043",
+   "C-TOYOTA_TSUSHO-G-007",
+   "C-TRG-G-016",
+   "C-TOYOTA_TSUSHO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "4つの値があることから「4期連続」と数える。",
+  "conditions": "比率の系列はFY2022〜FY2025の4時点のみで、標本は短い（教材14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q020",
+  "answer": "RA/RBは0.6倍（基本方針はRA÷RB<1.0）、ネット有利子負債倍率は0.3倍（目標1.0倍以内）。投資審議のKPIはROIC。",
+  "reasoning": "教材4.5・5.5（G08-0050, G08-0028）：財務の基本方針はリスク資産をリスクの備えの範囲に収めることである。",
+  "prerequisites": [
+   "RA/RB・ROICの意味（教材3.1）"
+  ],
+  "textbook_sections": [
+   "4.5",
+   "5.5"
+  ],
+  "original_location": "G08-0050（reports/general/08_TOYOTA_TSUSHO.md L107-107）；G08-0028（reports/general/08_TOYOTA_TSUSHO.md L48-48）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-030",
+   "M-TOYOTA_TSUSHO-G-068",
+   "M-TOYOTA_TSUSHO-G-069"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "RA/RBの上限を目標値と取り違える。",
+  "conditions": "RA/RBの時系列は未取得で、H-TOYOTA_TSUSHO-G-02 の第3予測は未検証のままである（教材11.4）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q021",
+  "answer": "営業CF4,612億円、投資CF△281億円、財務CF△333億円、設備投資2,249億円（主に風力発電関連）。投資CFが小さいのは売却等の流入による相殺と推測されるが、内訳は未確認である。",
+  "reasoning": "教材5.5（G08-0025）：Radius取得の支払対価の公正価値は1,358億円だが、投資CFは△281億円にとどまる。理由は推測にとどまる。",
+  "prerequisites": [
+   "キャッシュフロー計算書の区分（一般的な知識）"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G08-0025（reports/general/08_TOYOTA_TSUSHO.md L45-45）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-031",
+   "C-TOYOTA_TSUSHO-G-032",
+   "M-TOYOTA_TSUSHO-G-051",
+   "M-TOYOTA_TSUSHO-G-064"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "推測を確認済みの事実として書く。",
+  "conditions": "内訳が未確認なので、売却額などを推定して書き足さない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q022",
+  "answer": "豊田自動織機が保有する当社株118,095千株を対象に、1株5,620円で公開買付けを決議した。決済後の株主構成は未確認である。",
+  "reasoning": "教材5.5（G08-0027）：豊田通商は豊田自動織機株を同社への公開買付けに応募して売却し、逆に豊田自動織機が持つ当社株を自己株TOBで取得する決議をした。教材14.1は、この決議を意思決定による不連続の例として扱う。",
+  "prerequisites": [
+   "自己株式取得の一般的な意味"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "14.1"
+  ],
+  "original_location": "G08-0027（reports/general/08_TOYOTA_TSUSHO.md L47-47）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-013",
+   "C-TOYOTA_TSUSHO-G-014",
+   "M-TOYOTA_TSUSHO-G-065"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "決済後の株主構成を推測で書く。",
+  "conditions": "シナリオ5（教材16.2）のトリガーは、この決済後の大株主構成（未確認）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q023",
+  "answer": "+2.2%の989万2,822台。トヨタは2026年3月から中東向け車両の生産を止めており、2026年度は中東向け輸出の半分弱が影響を受ける前提を示した。豊田通商への影響は未確認。",
+  "reasoning": "教材5.5（G08-0030）：これは台数連動の検証とシナリオ1の前提に使われる外部事象である。",
+  "prerequisites": [
+   "独立報道の位置づけ（教材4.6）"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G08-0030（reports/general/08_TOYOTA_TSUSHO.md L50-50）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-004",
+   "C-TOYOTA_TSUSHO-GR-007",
+   "M-TOYOTA_TSUSHO-GR-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "中東向けの影響が豊田通商の業績に及んだと断定する。",
+  "conditions": "生産実績は独立報道による値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q024",
+  "answer": "約2.33倍。株価上昇にはPERの上昇が大きく寄与し、PBR重視の中計や株主構成の変化と時期が重なるが、因果は未確認であり、株価の見通しは述べない。",
+  "reasoning": "教材5.6・6.5（G08-0039, G08-0042）：16.95÷7.26＝2.334…。時期の重なりは因果の証明にならない。",
+  "prerequisites": [
+   "倍率の計算"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "6.5"
+  ],
+  "original_location": "G08-0039（reports/general/08_TOYOTA_TSUSHO.md L74-78）；G08-0042（reports/general/08_TOYOTA_TSUSHO.md L83-83）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-034",
+   "C-TRG-G-023",
+   "M-CORE-029",
+   "M-CORE-030",
+   "M-CORE-031",
+   "M-CORE-032",
+   "S-CORE-008",
+   "C-TOYOTA_TSUSHO-G-013",
+   "C-TOYOTA_TSUSHO-G-029"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時期が重なることを因果と読む（教材17.3）。",
+  "conditions": "株価は二次集約データ（配当を含まない分割調整後終値）で、証拠の強さは「弱」である。",
+  "check": {
+   "expr": "16.95/7.26",
+   "expected": "2.33",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q025",
+  "answer": "誤り。2005→2008年の−70%は総合商社5社共通の下落（−45〜−79%）の範囲内であり、当社固有の下落とはいえない。",
+  "reasoning": "教材5.6・15.1（G08-0039）と12.2（G08-0076）：株価下落が5社共通であることは、「取得→下落局面」仮説の棄却理由の一つである。CFAOの株式取得は2012年12月で、2005→2008年より後である（教材5.1）。",
+  "prerequisites": [
+   "総合商社クラスタ（教材2.4）"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "15.1",
+   "12.2"
+  ],
+  "original_location": "G08-0039（reports/general/08_TOYOTA_TSUSHO.md L74-78）；G08-0076（reports/general/08_TOYOTA_TSUSHO.md L174-174）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-034",
+   "C-TRG-G-023",
+   "M-CORE-029",
+   "M-CORE-030",
+   "M-CORE-031",
+   "M-CORE-032",
+   "S-CORE-008",
+   "K-TRG-G-10",
+   "V-TOYOTA_TSUSHO-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "大きな下落を当社の個別事情で説明しようとする。",
+  "conditions": "株価は二次集約データである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q026",
+  "answer": "日本基準期：①24.44%（FY2010）→21.16%（FY2012）に下がり、FY2014に24.83%と3期後にFY2010水準を上回った。②回復では親会社帰属OCI（約2,672億円）が自己資本増加の約73%を占めた。IFRS期：①移行日25.06%→FY2015 23.35%（−1.71pt）、FY2016に24.94%。②持分2,035億円減のうち当期損失は193億円で、低下の主因はOCI（親会社帰属包括利益△1,816億円）。資産合計の11.7%縮小が低下を和らげた。",
+  "reasoning": "教材5.4・6.4（G08-0038, G08-0041, G08-0033）：どちらのショックでも、比率は利益だけでなくOCIと分母（資産）で動いた。",
+  "prerequisites": [
+   "持分比率の分子と分母（教材2.3）"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "6.4"
+  ],
+  "original_location": "G08-0038（reports/general/08_TOYOTA_TSUSHO.md L67-73）；G08-0041（reports/general/08_TOYOTA_TSUSHO.md L82-82）；G08-0033（reports/general/08_TOYOTA_TSUSHO.md L61-61）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GF-001",
+   "M-TOYOTA_TSUSHO-GF-002",
+   "M-TOYOTA_TSUSHO-GF-003",
+   "M-TOYOTA_TSUSHO-GF-004",
+   "M-TOYOTA_TSUSHO-GF-005",
+   "M-TOYOTA_TSUSHO-GF-006",
+   "M-TOYOTA_TSUSHO-GF-007",
+   "M-TOYOTA_TSUSHO-GR-004",
+   "S-TOYOTA_TSUSHO-G-006",
+   "M-TOYOTA_TSUSHO-GR-005",
+   "M-TOYOTA_TSUSHO-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "IFRS期の低下を当期損失（△193億円）が主因と読む。",
+  "conditions": "G08-0038 は算出を含み、証拠の強さは「弱」である。FY2016の比率は戻ったが、持分額（1兆506億円）は移行日の水準を下回ったままだった。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q027",
+  "answer": "約73.13%（OCIは約2,672億円）",
+  "reasoning": "教材5.4・7.3（G08-0038, G08-0071）：OCI＝(232,127+175,660)−(73,034+67,571)＝407,787−140,605＝267,182百万円（約2,672億円）。267,182÷365,336×100≒73.13%。原本の「約73%」と一致する。",
+  "prerequisites": [
+   "包括利益＝当期純利益＋OCI（一般的な定義）"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "7.3"
+  ],
+  "original_location": "G08-0038（reports/general/08_TOYOTA_TSUSHO.md L67-73）；G08-0071（reports/general/08_TOYOTA_TSUSHO.md L162-162）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GF-001",
+   "M-TOYOTA_TSUSHO-GF-002",
+   "M-TOYOTA_TSUSHO-GF-003",
+   "M-TOYOTA_TSUSHO-GF-004",
+   "M-TOYOTA_TSUSHO-GF-005",
+   "M-TOYOTA_TSUSHO-GF-006",
+   "M-TOYOTA_TSUSHO-GF-007",
+   "M-TOYOTA_TSUSHO-GR-004",
+   "S-TOYOTA_TSUSHO-G-006",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-TOYOTA_TSUSHO-GR-004",
+   "V-VAL-G-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "少数株主分を含む包括利益合計（266,387＋208,555）を使ってしまう。",
+  "conditions": "親会社帰属の包括利益から親会社帰属の当期純利益を引き、範囲をそろえることが条件である。",
+  "check": {
+   "expr": "((232127+175660)-(73034+67571))/365336*100",
+   "expected": "73.13",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q028",
+  "answer": "約3,343.37億円（334,337百万円）。包括利益の合計は少数株主に係る包括利益（約672億円）を含む総額で、そこから親会社帰属の当期純利益を引くと範囲が一致しないため、独立監査の major 指摘（AUD-GEN-TOYOTA_TSUSHO-01）を受けて親会社帰属の約2,672億円に訂正された。",
+  "reasoning": "教材5.4・12.7・14.4（G08-0038, G08-0132, G08-0096）：(266,387+208,555)−(73,034+67,571)＝474,942−140,605＝334,337百万円。訂正後も「回復の大半がOCI」という方向は変わらない。",
+  "prerequisites": [
+   "連結の範囲（親会社帰属と少数株主）"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "12.7",
+   "14.4"
+  ],
+  "original_location": "G08-0038（reports/general/08_TOYOTA_TSUSHO.md L67-73）；G08-0132（reports/general/08_TOYOTA_TSUSHO.md L323-327）；G08-0096（reports/general/08_TOYOTA_TSUSHO.md L211-211）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GF-001",
+   "M-TOYOTA_TSUSHO-GF-002",
+   "M-TOYOTA_TSUSHO-GF-003",
+   "M-TOYOTA_TSUSHO-GF-004",
+   "M-TOYOTA_TSUSHO-GF-005",
+   "M-TOYOTA_TSUSHO-GF-006",
+   "M-TOYOTA_TSUSHO-GF-007",
+   "M-TOYOTA_TSUSHO-GR-004",
+   "S-TOYOTA_TSUSHO-G-006",
+   "C-TOYOTA_TSUSHO-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "方向が変わらないなら訂正は不要だと考える。",
+  "conditions": "数値を読むときは範囲（親会社帰属か、少数株主を含むか）をそろえる。",
+  "check": {
+   "expr": "((266387+208555)-(73034+67571))/100",
+   "expected": "3343.37",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q029",
+  "answer": "約2.53倍（配当控除後の利益蓄積は約1,055億円）",
+  "reasoning": "教材6.4・5.4（G08-0041, G08-0038）：1,406−351＝1,055億円。2,672÷1,055≒2.53。原本は「配当控除後の利益蓄積（約1,055億円）の2倍を超えた」と述べる。",
+  "prerequisites": [
+   "配当控除後の利益蓄積の意味"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "5.4"
+  ],
+  "original_location": "G08-0041（reports/general/08_TOYOTA_TSUSHO.md L82-82）；G08-0038（reports/general/08_TOYOTA_TSUSHO.md L67-73）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GF-001",
+   "M-TOYOTA_TSUSHO-GF-002",
+   "M-TOYOTA_TSUSHO-GF-003",
+   "M-TOYOTA_TSUSHO-GF-004",
+   "M-TOYOTA_TSUSHO-GF-005",
+   "M-TOYOTA_TSUSHO-GF-006",
+   "M-TOYOTA_TSUSHO-GF-007",
+   "M-TOYOTA_TSUSHO-GR-004",
+   "S-TOYOTA_TSUSHO-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "配当を引かずに当期純利益1,406億円と比べる。",
+  "conditions": "円安・株高局面の寄与と解釈できるが、為替・株価の外部系列との対応は本報告では未確認である。",
+  "check": {
+   "expr": "2672/(1406-351)",
+   "expected": "2.53",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q030",
+  "answer": "(1) 約20.63%。(2) 実際の23.35%のほうが高い。資産（分母）の縮小が比率の低下を和らげたことが、数値でも確かめられる。",
+  "reasoning": "教材5.4・13.6（G08-0038, G08-0033, G08-0107）：移行日の資産＝11,502÷0.2506≒45,898億円。FY2015の持分＝11,502−2,035＝9,467億円。資産不変なら9,467÷45,898≒20.63%。資産が11.7%縮小した場合は9,467÷(45,898×0.883)≒23.36%で、報告値23.35%とほぼ一致する（差は丸めによる）。ER＝E／資産(x) の分母の経路である。",
+  "prerequisites": [
+   "持分比率＝持分÷資産（教材2.3）"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "13.6"
+  ],
+  "original_location": "G08-0038（reports/general/08_TOYOTA_TSUSHO.md L67-73）；G08-0033（reports/general/08_TOYOTA_TSUSHO.md L61-61）；G08-0107（reports/general/08_TOYOTA_TSUSHO.md L247-251）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GF-001",
+   "M-TOYOTA_TSUSHO-GF-002",
+   "M-TOYOTA_TSUSHO-GF-003",
+   "M-TOYOTA_TSUSHO-GF-004",
+   "M-TOYOTA_TSUSHO-GF-005",
+   "M-TOYOTA_TSUSHO-GF-006",
+   "M-TOYOTA_TSUSHO-GF-007",
+   "M-TOYOTA_TSUSHO-GR-004",
+   "S-TOYOTA_TSUSHO-G-006",
+   "M-TOYOTA_TSUSHO-GR-005",
+   "M-TOYOTA_TSUSHO-GR-007",
+   "C-TOYOTA_TSUSHO-GR-001",
+   "C-TOYOTA_TSUSHO-GR-005",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-TOYOTA_TSUSHO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "比率の低下をすべて持分の減少で説明し、分母の変化を無視する。",
+  "conditions": "逆算した資産合計は比率の丸めを含む近似値であり、原本の資産合計そのものではない。",
+  "check": {
+   "expr": "(11502-2035)/(11502/0.2506)*100",
+   "expected": "20.63",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q031",
+  "answer": "約9.48%。主因はOCI（親会社帰属包括利益は△1,816億円）だった。",
+  "reasoning": "教材5.4・6.4（G08-0038, G08-0041）：193÷2,035×100≒9.48%。当期損失は減少の1割に満たず、FY2015の低下はOCIが主導し、資産の縮小で緩和された。",
+  "prerequisites": [
+   "割合の計算"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "6.4"
+  ],
+  "original_location": "G08-0038（reports/general/08_TOYOTA_TSUSHO.md L67-73）；G08-0041（reports/general/08_TOYOTA_TSUSHO.md L82-82）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GF-001",
+   "M-TOYOTA_TSUSHO-GF-002",
+   "M-TOYOTA_TSUSHO-GF-003",
+   "M-TOYOTA_TSUSHO-GF-004",
+   "M-TOYOTA_TSUSHO-GF-005",
+   "M-TOYOTA_TSUSHO-GF-006",
+   "M-TOYOTA_TSUSHO-GF-007",
+   "M-TOYOTA_TSUSHO-GR-004",
+   "S-TOYOTA_TSUSHO-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "唯一の連結赤字の年なので、損失が持分減少の主因だったと考える。",
+  "conditions": "G08-0038 は算出を含み、証拠の強さは「弱」である。",
+  "check": {
+   "expr": "193/2035*100",
+   "expected": "9.48",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q032",
+  "answer": "約23.91%。OCIで持分（分子）が増えても、為替で資産（分母）がそれ以上に膨らむと比率は下がる。為替は分子と分母を同時に動かすので、比率への純効果の符号は一定しない、という原本の指摘を例示している。",
+  "reasoning": "教材6.4・14.1・13.5（G08-0110, G08-0107, G08-0041）：110÷460×100≒23.91%で、期首25%より低い。ER＝E／資産(x) で x（為替）が E と資産の両方に効くため、OCIがプラスでも比率は上がるとは限らない。",
+  "prerequisites": [
+   "ER＝E／資産(x)（教材13.5）"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "14.1",
+   "13.5"
+  ],
+  "original_location": "G08-0110（reports/general/08_TOYOTA_TSUSHO.md L259-259）；G08-0107（reports/general/08_TOYOTA_TSUSHO.md L247-251）；G08-0041（reports/general/08_TOYOTA_TSUSHO.md L82-82）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-005",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "OCIがプラスなら比率は必ず上がると考える。",
+  "conditions": "数値は教材用の仮定値で、豊田通商の実データではない。分母の伸び率が分子の伸び率より小さければ比率は上がる。",
+  "check": {
+   "expr": "110/460*100",
+   "expected": "23.91",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "期首持分100・資産400、OCI+10、資産+15%は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G08-Q033",
+  "answer": "誤り。日本基準期の回復では、親会社帰属OCI（約2,672億円）が自己資本増加（約3,653億円）の約73%を占めた。",
+  "reasoning": "教材7.3・17.3（G08-0071, G08-0038）：「主に利益の積み上げで戻る」という共通仮説（旧版 H-TRG-G-04）の機構は、当社では成立しなかった（V-TOYOTA_TSUSHO-GR-004）。",
+  "prerequisites": [
+   "三つの回復経路（教材3.2）"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "17.3"
+  ],
+  "original_location": "G08-0071（reports/general/08_TOYOTA_TSUSHO.md L162-162）；G08-0038（reports/general/08_TOYOTA_TSUSHO.md L67-73）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-TOYOTA_TSUSHO-GR-004",
+   "V-VAL-G-005",
+   "M-TOYOTA_TSUSHO-GF-001",
+   "M-TOYOTA_TSUSHO-GF-002",
+   "M-TOYOTA_TSUSHO-GF-003",
+   "M-TOYOTA_TSUSHO-GF-004",
+   "M-TOYOTA_TSUSHO-GF-005",
+   "M-TOYOTA_TSUSHO-GF-006",
+   "M-TOYOTA_TSUSHO-GF-007",
+   "M-TOYOTA_TSUSHO-GR-004",
+   "S-TOYOTA_TSUSHO-G-006"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-04"
+  ],
+  "common_errors": "回復期に黒字だったことから、回復の主因も利益だと考える。",
+  "conditions": "OCI主導の回復は当社の日本基準期の観測であり、一般法則ではない（V-VAL-G-005、mixed）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q034",
+  "answer": "トヨタが筆頭株主（21.69%）であり、同時に収益の20.0%を占める最大の取引先群でもあるという当社の構造。原本は系列アンカー（トヨタ）を他の総合商社4社にない固有の変数とみる。",
+  "reasoning": "教材3.2・7.1・13.9（G08-0069, G08-0118, G08-0004）：知見1は「観測→考察」で、証拠の強さは「弱」である。",
+  "prerequisites": [
+   "トヨタとの二重の関係（教材4.3）"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "7.1",
+   "13.9"
+  ],
+  "original_location": "G08-0069（reports/general/08_TOYOTA_TSUSHO.md L160-160）；G08-0118（reports/general/08_TOYOTA_TSUSHO.md L269-269）；G08-0004（reports/general/08_TOYOTA_TSUSHO.md L9-9）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-010",
+   "C-TOYOTA_TSUSHO-G-012",
+   "C-TOYOTA_TSUSHO-GR-005",
+   "V-TOYOTA_TSUSHO-GR-006",
+   "M-TOYOTA_TSUSHO-G-048"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「二重」を株主・親会社の二つと取り違える。",
+  "conditions": "持分経路と取引経路は分離できない（V-XG-017）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q035",
+  "answer": "約9.36倍（原本の表記では約9倍）。FY2025は符号が一致したが、伸びの大きさが台数の約9倍で、台数連動の機構は不支持（contradicts）と判定された。",
+  "reasoning": "教材7.1・11.1・12.1（G08-0069, G08-0075）：20.6÷2.2≒9.36。符号の一致だけでは連動の機構を支持しない。",
+  "prerequisites": [
+   "変化率の比較"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "11.1",
+   "12.1"
+  ],
+  "original_location": "G08-0069（reports/general/08_TOYOTA_TSUSHO.md L160-160）；G08-0075（reports/general/08_TOYOTA_TSUSHO.md L173-173）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-010",
+   "C-TOYOTA_TSUSHO-G-012",
+   "C-TOYOTA_TSUSHO-GR-005",
+   "V-TOYOTA_TSUSHO-GR-006",
+   "K-TRG-G-02",
+   "V-TOYOTA_TSUSHO-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-G-01",
+   "H-TRG-G-08"
+  ],
+  "common_errors": "符号が一致したことをもって台数連動が支持されたと読む。",
+  "conditions": "+20.6%は「約」付きの値である。",
+  "check": {
+   "expr": "20.6/2.2",
+   "expected": "9.36",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q036",
+  "answer": "K-TRG-G-02：FY2024はトヨタの生産−2.9%に対しグループ向け収益+8.2%で、符号が逆だった。これは「トヨタ向け比率の上昇はトヨタグループ生産量などで説明される」という旧版 H-TOYOTA_TSUSHO-G-01（v1）の台数連動の予測を崩した。V-TOYOTA_TSUSHO-GR-001（contradicts）を経て、台数非連動（価格・取引範囲・連結範囲の変化が主因）とする H-TRG-G-08（v2、登録済み）で足りるとされた。",
+  "reasoning": "教材12.1・8.1・9.1（G08-0093, G08-0075, G08-0069）：FY2024は符号が逆、FY2025は符号一致だが大きさが約9倍で、どちらの年も台数比例では説明できない。",
+  "prerequisites": [
+   "仮説の版と状態（教材2.4）"
+  ],
+  "textbook_sections": [
+   "12.1",
+   "8.1",
+   "9.1"
+  ],
+  "original_location": "G08-0093（reports/general/08_TOYOTA_TSUSHO.md L206-206）；G08-0075（reports/general/08_TOYOTA_TSUSHO.md L173-173）；G08-0069（reports/general/08_TOYOTA_TSUSHO.md L160-160）",
+  "evidence_ids": [
+   "K-TRG-G-02",
+   "V-TOYOTA_TSUSHO-GR-001",
+   "C-TOYOTA_TSUSHO-G-010",
+   "C-TOYOTA_TSUSHO-G-012",
+   "C-TOYOTA_TSUSHO-GR-005",
+   "V-TOYOTA_TSUSHO-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-G-01",
+   "H-TRG-G-08"
+  ],
+  "common_errors": "旧版 H-TOYOTA_TSUSHO-G-01 の主張を現行の見方として書く。",
+  "conditions": "H-TOYOTA_TSUSHO-G-01 は旧版であり、その主張そのものを法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q037",
+  "answer": "(1) V-TOYOTA_TSUSHO-GR-006 で supports（弱）。(2) 判定が弱い支持で、FY2026・FY2027の比率と生産の符号という前向き予測が未到来だから。(3) 比率と生産の符号がFY2026・FY2027の両年で一致し、範囲・価格要因の開示がない場合。",
+  "reasoning": "教材9.5・7.1・16.2・11.4（G08-0080, G08-0099, G08-0120）：シナリオ1の「反対方向の条件」として原本が明示している。",
+  "prerequisites": [
+   "前向き予測（教材3.2）"
+  ],
+  "textbook_sections": [
+   "9.5",
+   "7.1",
+   "16.2",
+   "11.4"
+  ],
+  "original_location": "G08-0080（reports/general/08_TOYOTA_TSUSHO.md L178-178）；G08-0099（reports/general/08_TOYOTA_TSUSHO.md L216-216）；G08-0120（reports/general/08_TOYOTA_TSUSHO.md L275-278）",
+  "evidence_ids": [
+   "V-TOYOTA_TSUSHO-GR-006",
+   "C-TOYOTA_TSUSHO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-08"
+  ],
+  "common_errors": "supports（弱）の「弱」を落として「支持された」とだけ書く。",
+  "conditions": "H-TRG-G-08 は登録済み・現行の仮説であり、法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q038",
+  "answer": "エ",
+  "reasoning": "教材4.3・6.6・14.1（G08-0054, G08-0111）：二つの経路は原本の資料では識別できず（V-XG-017）、トヨタ出身の会長がどちらを反映するかも識別できない。これは類推が破綻する点の一つに挙げられている。ア〜ウはいずれも識別できたことを前提にしている。",
+  "prerequisites": [
+   "トヨタとの二重の関係（教材4.3）"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "6.6",
+   "14.1"
+  ],
+  "original_location": "G08-0054（reports/general/08_TOYOTA_TSUSHO.md L113-113）；G08-0111（reports/general/08_TOYOTA_TSUSHO.md L260-260）",
+  "evidence_ids": [
+   "V-XG-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "会長がトヨタ出身であることを持分経路の証拠と読む。",
+  "conditions": "識別できないことは、どちらの経路も無いという意味ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q039",
+  "answer": "FY2016の回復（増益）は、売上総利益が417億円減る中で、減損損失の減少と税金費用の正常化という一過性の項目によって生じた。つまり損失直後の反動増益年も一過性主導であり、「増益年は実態が主導する」という後半は反動増益年には当てはまらないから。",
+  "reasoning": "教材12.5・11.1・5.2（G08-0079, G08-0117, G08-0018）：クラスタのモデルC（非対称な一過性）は損失年には成立するが、反動増益年も一過性主導となる点を追加する。",
+  "prerequisites": [
+   "実態利益 u と一過性 o（教材3.2）"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "11.1",
+   "5.2"
+  ],
+  "original_location": "G08-0079（reports/general/08_TOYOTA_TSUSHO.md L177-177）；G08-0117（reports/general/08_TOYOTA_TSUSHO.md L268-268）；G08-0018（reports/general/08_TOYOTA_TSUSHO.md L31-31）",
+  "evidence_ids": [
+   "K-XG-005",
+   "V-TOYOTA_TSUSHO-GR-005",
+   "C-TOYOTA_TSUSHO-GR-002",
+   "M-TOYOTA_TSUSHO-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-03"
+  ],
+  "common_errors": "supports を無条件の支持と読み、条件を落とす。",
+  "conditions": "H-TRG-G-03 は現在旧版で、統合版 H-VAL-G-03（v4）では保有形態が主変数から修飾変数へ格下げされている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q040",
+  "answer": "保有形態が主変数から修飾変数へ格下げされた。自動車販売等を連結子会社で持ちながら資源下落期の損失は減損主導だったことが根拠。W6Vは当社FY2015の損失データを作成者外のデータとして使い、V-VAL-G-009〜011で判定した。",
+  "reasoning": "教材9.4・12.5・15.2（G08-0090）：H-VAL-G-03 は登録済み・現行（統合版）である。",
+  "prerequisites": [
+   "仮説の版と状態（教材2.4）"
+  ],
+  "textbook_sections": [
+   "9.4",
+   "12.5",
+   "15.2"
+  ],
+  "original_location": "G08-0090（reports/general/08_TOYOTA_TSUSHO.md L201-201）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-001",
+   "S-TOYOTA_TSUSHO-GR-001",
+   "V-VAL-G-009"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-03",
+   "H-VAL-G-03"
+  ],
+  "common_errors": "格下げを「保有形態は無関係と判明した」と強めて読む。",
+  "conditions": "修飾変数への格下げは、主変数ではないという意味であり、影響がゼロという意味ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q041",
+  "answer": "時定数（2〜3期、g>0）は当社で支持されたが、「主に利益蓄積」という機構はOCI主導・資産縮小の例で不支持だった。仮説の一部が支持され一部が支持されない分かれた判定なので mixed である。",
+  "reasoning": "教材11.1・12.3（G08-0078, G08-0071）：これを受けて改訂版 H-TOYOTA_TSUSHO-GR-01 が登録された。",
+  "prerequisites": [
+   "判定の語彙（教材2.4・10.5）"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.3"
+  ],
+  "original_location": "G08-0078（reports/general/08_TOYOTA_TSUSHO.md L176-176）；G08-0071（reports/general/08_TOYOTA_TSUSHO.md L162-162）",
+  "evidence_ids": [
+   "K-XG-004",
+   "V-TOYOTA_TSUSHO-GR-004",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-VAL-G-005"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-04",
+   "H-TOYOTA_TSUSHO-GR-01"
+  ],
+  "common_errors": "時定数の部分だけを取り出して「支持」と書く。",
+  "conditions": "H-TRG-G-04 は旧版であり、その主張を現行の見方として書かない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q042",
+  "answer": "主張：持分比率は回復期の当期利益が正（g>0）である限り1〜3年で回復し、経路は利益蓄積・OCI・資産縮小の三つに分解され、円安・株高局面ではOCIが利益蓄積を上回りうる。反証条件：g>0の回復期に4年以上戻らない例が出る場合、または円安局面の回復の過半でOCIの寄与が30%未満の場合。訂正後もOCIは自己資本増加の約73%で、30%を大きく上回るため反証条件に当たらない。",
+  "reasoning": "教材9.2・12.7（G08-0084）：訂正後の値でも「大半がOCI」の方向は維持される。",
+  "prerequisites": [
+   "反証条件の読み方（教材9.2）"
+  ],
+  "textbook_sections": [
+   "9.2",
+   "12.7"
+  ],
+  "original_location": "G08-0084（reports/general/08_TOYOTA_TSUSHO.md L184-189）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-VAL-G-005"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-GR-01"
+  ],
+  "common_errors": "訂正で数値が下がったことから仮説が崩れたと読む。",
+  "conditions": "GR-01 は登録済み・現行だが、資本回復の一般形としては統合版 H-VAL-G-01 を参照する。法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q043",
+  "answer": "予測1（g>0なら3年以内に回復）は伊藤忠の3件のショックで支持され、予測2は不成立だったが、OCIの寄与は約40%で、反証条件（円安局面の回復の過半でOCIの寄与が30%未満）には当たらなかったから。支持と不成立が混在するので mixed となる。",
+  "reasoning": "教材11.3・12.3（G08-0084）：その後の統合版 H-VAL-G-01 では、OCIの寄与は「大きい（ただし利益蓄積を上回るとは限らない）」に弱められた。",
+  "prerequisites": [
+   "反証条件と予測の区別"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "12.3"
+  ],
+  "original_location": "G08-0084（reports/general/08_TOYOTA_TSUSHO.md L184-189）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-VAL-G-005"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-GR-01",
+   "H-VAL-G-01"
+  ],
+  "common_errors": "予測が一つ外れたことを、そのまま反証条件の成立と混同する。",
+  "conditions": "予測の不成立と反証条件の成立は別の判定基準である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q044",
+  "answer": "残ったもの：g>0の下での回復の時定数（1〜3年）。変わったもの：回復の機構（利益蓄積だけ→利益蓄積・OCI・資産縮小の三経路）。弱まったもの：「円安局面ではOCIが利益蓄積を上回りうる」→「OCIの寄与は大きいが、上回るとは限らない」。",
+  "reasoning": "教材12.3・9.4（G08-0078, G08-0084, G08-0127）：W6V は GR-01 を丸紅・住友商事・双日の並行改訂と経路の分岐として両立すると判定し、H-VAL-G-01（v4、registered）にまとめた。",
+  "prerequisites": [
+   "仮説の改訂の流れ（教材12.3）"
+  ],
+  "textbook_sections": [
+   "12.3",
+   "9.4"
+  ],
+  "original_location": "G08-0078（reports/general/08_TOYOTA_TSUSHO.md L176-176）；G08-0084（reports/general/08_TOYOTA_TSUSHO.md L184-189）；G08-0127（reports/general/08_TOYOTA_TSUSHO.md L296-301）",
+  "evidence_ids": [
+   "K-XG-004",
+   "V-TOYOTA_TSUSHO-GR-004",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-VAL-G-005",
+   "V-VAL-G-002"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-04",
+   "H-TOYOTA_TSUSHO-GR-01",
+   "H-VAL-G-01"
+  ],
+  "common_errors": "統合版でOCI優位が強められたと逆に読む。",
+  "conditions": "H-VAL-G-01 の前向き予測（FY2026以降）は未到来である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q045",
+  "answer": "三つの回復経路：持分比率の回復を、利益蓄積・OCI（為替換算・有価証券評価）・資産の縮小の三つに分ける見方。時定数：ショックから回復までにかかる期間の目安で、熱回路の語彙として借りたもの（当社では1〜3年、検証では2〜3期、g>0）。",
+  "reasoning": "教材3.2・7.3（G08-0071, G08-0078, G08-0105）。",
+  "prerequisites": [
+   "持分比率の分子と分母（教材2.3）"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "7.3"
+  ],
+  "original_location": "G08-0071（reports/general/08_TOYOTA_TSUSHO.md L162-162）；G08-0078（reports/general/08_TOYOTA_TSUSHO.md L176-176）；G08-0105（reports/general/08_TOYOTA_TSUSHO.md L235-235）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-TOYOTA_TSUSHO-GR-004",
+   "V-VAL-G-005",
+   "K-XG-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "時定数を物理法則のような確定値と考える。",
+  "conditions": "熱回路の語彙は整理の道具であり、物理法則は持ち込まない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q046",
+  "answer": "+0.09。境界変更年（連結人員が前年比+10%以上の年）を除いた年次の本体人員の変化を、連結人員の変化に回帰した傾き。",
+  "reasoning": "教材3.2・7.4（G08-0072, G08-0085）：本体人員は連結の3.3%で、M&Aにも内部成長にもほぼ反応しない。",
+  "prerequisites": [
+   "回帰の傾きの意味（一般的な定義）"
+  ],
+  "textbook_sections": [
+   "3.2",
+   "7.4"
+  ],
+  "original_location": "G08-0072（reports/general/08_TOYOTA_TSUSHO.md L163-163）；G08-0085（reports/general/08_TOYOTA_TSUSHO.md L190-194）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-022",
+   "V-TOYOTA_TSUSHO-GR-003",
+   "V-TOYOTA_TSUSHO-GR-007",
+   "V-VAL-G-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "長期差分（FY2010→FY2025の変化の比）を年次傾きと取り違える。",
+  "conditions": "推定法によって値が変わりうるため、GR-02 は推定法を固定した。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q047",
+  "answer": "(1) 約−10.16%。(2) 長期差分は人事方針のドリフト（採用・出向定義・再雇用など、連結規模と無関係に本体人員を動かす要因）を含むため。",
+  "reasoning": "教材5.8・10.3・9.3（G08-0055, G08-0085）：(2,466−2,745)÷2,745×100≒−10.16%。連結は同期間に2倍超に増えたが、長期差分には d が混ざるので、GR-02 は境界変更年の本体反応と年次回帰傾きの二つで判定する。",
+  "prerequisites": [
+   "変化率の計算"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "10.3",
+   "9.3"
+  ],
+  "original_location": "G08-0055（reports/general/08_TOYOTA_TSUSHO.md L118-118）；G08-0085（reports/general/08_TOYOTA_TSUSHO.md L190-194）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-019",
+   "V-TOYOTA_TSUSHO-GR-003",
+   "V-VAL-G-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結の増加と本体の減少を並べて「負の弾性」と結論する。",
+  "conditions": "単体は社外出向者を除く就業人員で、出向者数の時系列は未取得である。",
+  "check": {
+   "expr": "(2466-2745)/2745*100",
+   "expected": "-10.16",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q048",
+  "answer": "推定法：①境界変更年（連結+10%以上）の本体反応、②境界変更年を除く年次回帰傾き（長期差分は判定に使わない）。反証条件：境界変更年に本体±5%超の例が2件以上出る場合、または年次傾きが0.2以上の社が出る場合。改訂理由：旧版は「弾性値<0.2」としていたが推定法を固定しておらず、V-TOYOTA_TSUSHO-GR-003（mixed）で当社はどちらの推定法でも<0.2だったものの、クラスタの反証条件が推定法に依存したため。",
+  "reasoning": "教材9.3・10.3・12.4（G08-0085, G08-0077）。",
+  "prerequisites": [
+   "境界変更年の定義（教材3.2）"
+  ],
+  "textbook_sections": [
+   "9.3",
+   "10.3",
+   "12.4"
+  ],
+  "original_location": "G08-0085（reports/general/08_TOYOTA_TSUSHO.md L190-194）；G08-0077（reports/general/08_TOYOTA_TSUSHO.md L175-175）",
+  "evidence_ids": [
+   "V-VAL-G-002",
+   "K-XG-003",
+   "V-TOYOTA_TSUSHO-GR-003"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-GR-02",
+   "H-TRG-G-10"
+  ],
+  "common_errors": "GR-003 が mixed になったのを当社で非弾性が崩れたからと読む。",
+  "conditions": "GR-02 は登録済み・現行で、統合版 H-VAL-G-02（v3）にまとめられた。法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q049",
+  "answer": "年次傾きは0.2未満で、境界変更年に本体±5%超の例もないので、反証条件はどちらも成立せず、判定は supports。長期差分は人事方針のドリフトを含むため判定に使わない規則なので、−0.36は判定に影響しない。",
+  "reasoning": "教材11.3・9.3・15.2（G08-0085）：前向き予測（FY2026〜FY2028）は未到来で、判定期日は2029年6月である。",
+  "prerequisites": [
+   "GR-02 の反証条件（教材9.3）"
+  ],
+  "textbook_sections": [
+   "11.3",
+   "9.3",
+   "15.2"
+  ],
+  "original_location": "G08-0085（reports/general/08_TOYOTA_TSUSHO.md L190-194）",
+  "evidence_ids": [
+   "V-VAL-G-002"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-GR-02",
+   "H-VAL-G-02"
+  ],
+  "common_errors": "長期差分−0.36を大きな負の弾性とみて反証と読む。",
+  "conditions": "統合版 H-VAL-G-02 は人員を有報の「提出会社の従業員数」に固定し、境界変更年と人員定義・再編の開示年の両方を除外する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q050",
+  "answer": "β（本体人員の連結人員に対する年次弾性）は約0.09と小さく、連結の変化もほぼゼロなので、β·Δln N の項では段差を説明できない。P の動きは主に d（人事方針ドリフト：採用・出向定義・再雇用など）によると読む。",
+  "reasoning": "教材13.6・5.8・13.5（G08-0055, G08-0107, G08-0106）：非M&A年にも本体に段差があり、連結と連動していないことは、β が小さく d が P を動かすという関係式と整合する。",
+  "prerequisites": [
+   "構造モデルの変数（教材13.4）"
+  ],
+  "textbook_sections": [
+   "13.6",
+   "5.8",
+   "13.5"
+  ],
+  "original_location": "G08-0055（reports/general/08_TOYOTA_TSUSHO.md L118-118）；G08-0107（reports/general/08_TOYOTA_TSUSHO.md L247-251）；G08-0106（reports/general/08_TOYOTA_TSUSHO.md L237-246）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-019",
+   "V-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-005",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "M-TOYOTA_TSUSHO-G-017",
+   "M-TOYOTA_TSUSHO-G-046",
+   "M-TOYOTA_TSUSHO-G-068",
+   "M-TOYOTA_TSUSHO-GR-001",
+   "M-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本体の段差をM&Aや連結規模の変化で説明しようとする。",
+  "conditions": "d の中身（出向者数など）の時系列は未取得で、段差の具体的な原因は確認されていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q051",
+  "answer": "有報の単体従業員は社外出向者を除く就業人員なので、出向者が増えれば本体の実態が変わらなくても人数は減って見える。出向者数の時系列が未取得のため、減少がどちらによるか判別できない（V-TRG-G-010）。",
+  "reasoning": "教材6.7・10.2（G08-0063, G08-0058, G08-0009）：採用媒体の3,292名は出向者を含み、有報の2,466人とは定義が異なる。",
+  "prerequisites": [
+   "単体従業員の定義（教材10.2）"
+  ],
+  "textbook_sections": [
+   "6.7",
+   "10.2"
+  ],
+  "original_location": "G08-0063（reports/general/08_TOYOTA_TSUSHO.md L134-134）；G08-0058（reports/general/08_TOYOTA_TSUSHO.md L127-127）；G08-0009（reports/general/08_TOYOTA_TSUSHO.md L16-16）",
+  "evidence_ids": [
+   "V-TRG-G-010",
+   "C-TOYOTA_TSUSHO-G-023",
+   "C-TOYOTA_TSUSHO-G-007",
+   "C-TOYOTA_TSUSHO-G-011",
+   "C-TRG-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "有報の人数減少をそのまま実際の縮小と断定する。",
+  "conditions": "採用媒体と有報の人数を同じ系列として並べない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q052",
+  "answer": "supports（標本内・弱）。M&A年の本体反応は±1%未満で、内部成長年も本体は減少した。",
+  "reasoning": "教材11.1・10.5（G08-0081）：限定「標本内・弱」は、当社の観測期間内の判定で強さが弱いことを示す。",
+  "prerequisites": [
+   "判定の限定（教材10.5）"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "10.5"
+  ],
+  "original_location": "G08-0081（reports/general/08_TOYOTA_TSUSHO.md L179-179）",
+  "evidence_ids": [
+   "V-TOYOTA_TSUSHO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "限定を落として単に「支持」と書く。",
+  "conditions": "H-XG-02 は登録済み・現行の仮説で、法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q053",
+  "answer": "アフリカ20,879人（約28%）。知見5：アフリカは利益（940億円）・人員（28%）の両面で最大の本部であり、CFAOの取得は株価・利益の面で「取得後の下落局面」を伴っていない。",
+  "reasoning": "教材5.8・7.5（G08-0060, G08-0073）：知見5は観測で、証拠の強さは「弱」である。",
+  "prerequisites": [
+   "本部構成（教材4.4）"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "7.5"
+  ],
+  "original_location": "G08-0060（reports/general/08_TOYOTA_TSUSHO.md L129-129）；G08-0073（reports/general/08_TOYOTA_TSUSHO.md L164-164）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-018",
+   "C-TOYOTA_TSUSHO-G-047",
+   "C-TRG-G-023",
+   "V-TOYOTA_TSUSHO-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体の本部別人員（一部しか抽出されていない）と連結の値を混同する。",
+  "conditions": "単体の本部別人員はメタル＋222人、サーキュラーエコノミー353人など一部しか抽出できていない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q054",
+  "answer": "エ",
+  "reasoning": "教材12.2（G08-0092, G08-0076）：棄却の理由は、①連結の増加は連結範囲の機械的な帰結である、②株価下落は5社共通である、③ビジョン更新の時期は任意に解釈できる、の三つ。エは事実にも反する。V-TOYOTA_TSUSHO-GR-002 は、FY2015の損失は機械・エネルギー本部で生じ、CFAOを含む自動車本部は黒字だったことを確かめている。",
+  "prerequisites": [
+   "棄却された仮説の扱い（教材2.4）"
+  ],
+  "textbook_sections": [
+   "12.2",
+   "11.1"
+  ],
+  "original_location": "G08-0092（reports/general/08_TOYOTA_TSUSHO.md L205-205）；G08-0076（reports/general/08_TOYOTA_TSUSHO.md L174-174）",
+  "evidence_ids": [
+   "K-TRG-G-10",
+   "V-TOYOTA_TSUSHO-GR-002"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-G-04",
+   "H-TRG-G-09"
+  ],
+  "common_errors": "棄却された仮説の主張を、現行の説明として読んでしまう。",
+  "conditions": "仮説の主張そのものは棄却済みで、学ぶべきは棄却の理由である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q055",
+  "answer": "取得が下落局面を招くなら、当社固有の株価下落や、CFAOを含む事業での損失が見えるはずである。実際には株価下落は5社共通で、FY2015の損失は機械・エネルギー本部で生じ、CFAOを含む自動車本部は黒字だった。GR-002 は contradicts で、棄却（H-TRG-G-09）を維持した。",
+  "reasoning": "教材11.1・12.2・7.5（G08-0076, G08-0073, G08-0092）：CFAOの取得は株価の面でも利益の面でも取得後の下落局面を伴っていない。",
+  "prerequisites": [
+   "総合商社クラスタとの比較（教材15.1）"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "12.2",
+   "7.5"
+  ],
+  "original_location": "G08-0076（reports/general/08_TOYOTA_TSUSHO.md L174-174）；G08-0073（reports/general/08_TOYOTA_TSUSHO.md L164-164）；G08-0092（reports/general/08_TOYOTA_TSUSHO.md L205-205）",
+  "evidence_ids": [
+   "K-TRG-G-10",
+   "V-TOYOTA_TSUSHO-GR-002",
+   "C-TOYOTA_TSUSHO-G-018",
+   "C-TRG-G-023"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-G-04",
+   "H-TRG-G-09"
+  ],
+  "common_errors": "CFAO取得年に自己資本比率が下がった（22.57%→21.16%）ことを下落局面の証拠とみる（翌期に23.88%へ戻っている）。",
+  "conditions": "H-TOYOTA_TSUSHO-G-04 は旧版、H-TRG-G-09 は棄却であり、主張を法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q056",
+  "answer": "(1) V-TOYOTA_TSUSHO-GR-008 で、H-XG-04（資本の回復時定数は利益率と外部資本の注入で決まる）の予測に反する例はなかったが、変数にOCIと分母の経路が欠けていることがわかり、当社の資本の回復・ショックがOCIと分母で動いた事例として作成元へ返却された。(2) W6Vが有効と判定し統合報告へ還元（returned）。V-ALL-G-003（mixed）の誤りは統合修正が訂正し、現在の独立判定は V-ALL-GF-001（H-XG-04、mixed）と V-ALL-GF-002（後継版 H-KEPCO-GR-02、inconclusive）。台帳の状態は revalidated。(3) 「H-XG-04 の変数不足」としては独立に確認されたが、後継版の回復年数規則を支持する証拠にはなっていない。",
+  "reasoning": "教材12.6・11.1（G08-0082, G08-0096）：V-ALL-GF-001 は「利益の符号と外部資本だけでは機構を記述できない（変数不足）」との判定を維持し、V-ALL-GF-002 は回復年数の比の予測は判別力が低いとした。",
+  "prerequisites": [
+   "反例の返却（教材2.4）"
+  ],
+  "textbook_sections": [
+   "12.6",
+   "11.1"
+  ],
+  "original_location": "G08-0082（reports/general/08_TOYOTA_TSUSHO.md L180-180）；G08-0096（reports/general/08_TOYOTA_TSUSHO.md L211-211）",
+  "evidence_ids": [
+   "V-TOYOTA_TSUSHO-GR-008",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04",
+   "H-KEPCO-GR-02"
+  ],
+  "common_errors": "反例が確認されたことを後継版の支持と読む。",
+  "conditions": "この単位の証拠の強さは「弱」である。数値（OCI額）は訂正済みである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q057",
+  "answer": "H-XG-04 の後継版（H-KEPCO-GR-02 → H-ALL-G-01）は、増資のない黒字の回復期に限り、回復年数を「低下幅÷底から3年の平均上昇速度」の0.5〜2倍とする規則で、損失が続く局面は対象外である。したがってこの文は「回復年数は低下幅と回復期の上昇速度の比でおおむね決まる。損失が続く局面は後継版の規則の対象外」と読み替える。なお後継版の予測1は V-ALL-GF-002（inconclusive）で判別力が低いとされたので、回復年数の見積りに使うにはその注記が要る。",
+  "reasoning": "教材12.8・16.2（G08-0103, G08-0121, G08-0102）：確認の要約は「影響なし0件・限定1件・結論に影響0件」で、この限定1件がH-XG-04の後継版に関するものである。本文そのものは変更していない。",
+  "prerequisites": [
+   "仮説の版と後継版（教材2.4）"
+  ],
+  "textbook_sections": [
+   "12.8",
+   "16.2"
+  ],
+  "original_location": "G08-0103（reports/general/08_TOYOTA_TSUSHO.md L227-227）；G08-0121（reports/general/08_TOYOTA_TSUSHO.md L279-281）；G08-0102（reports/general/08_TOYOTA_TSUSHO.md L223-223）",
+  "evidence_ids": [
+   "K-TOYOTA_TSUSHO-GR-01",
+   "V-ALL-GF-002",
+   "V-TOYOTA_TSUSHO-GR-008",
+   "V-VAL-G-001",
+   "V-VAL-G-005"
+  ],
+  "hypothesis_ids": [
+   "H-XG-04",
+   "H-KEPCO-GR-02",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "読み替えを本文の訂正や結論の変更と捉える。",
+  "conditions": "後継版の仮説そのものは再検証していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q058",
+  "answer": "三系統：トヨタ出身の会長（2015年・2026年とも）、自社入社の社長・副会長、旧トーメン系のCFO・監査役（2015年は副社長の一人が旧トーメンの経営企画部長出身、2026年は副社長CFOが1985年トーメン入社）。2時点で整合するが、形成に使った資料と同じ資料で確かめただけで前向きの検証ができていないため、V-TRG-G-011 は inconclusive（標本内）である。",
+  "reasoning": "教材5.7・6.6・11.2（G08-0043, G08-0044, G08-0053, G08-0087）：前向き予測は次の社長交代を待つ必要がある（G08-0098）。",
+  "prerequisites": [
+   "作成者外のデータと前向き予測（教材10.4）"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "6.6",
+   "11.2"
+  ],
+  "original_location": "G08-0043（reports/general/08_TOYOTA_TSUSHO.md L88-93）；G08-0044（reports/general/08_TOYOTA_TSUSHO.md L94-97）；G08-0053（reports/general/08_TOYOTA_TSUSHO.md L112-112）；G08-0087（reports/general/08_TOYOTA_TSUSHO.md L198-198）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-026",
+   "C-TOYOTA_TSUSHO-G-027",
+   "V-TRG-G-011"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-G-03"
+  ],
+  "common_errors": "2時点で整合したことを支持と書く。",
+  "conditions": "H-TOYOTA_TSUSHO-G-03 は候補・現行の仮説で、法則ではない。役員の公開経歴だけを扱う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q059",
+  "answer": "V-XG-022 で supports（他業種）。社長はCFAO副社長、トヨタ自動車への出向、CDTO等の全社横断の経路を経て就任した。前向き予測は未検証で、次の社長交代を待つ必要がある。",
+  "reasoning": "教材11.2・6.6・11.4（G08-0088, G08-0053, G08-0098）。",
+  "prerequisites": [
+   "判定の限定（教材10.5）"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "6.6",
+   "11.4"
+  ],
+  "original_location": "G08-0088（reports/general/08_TOYOTA_TSUSHO.md L199-199）；G08-0053（reports/general/08_TOYOTA_TSUSHO.md L112-112）；G08-0098（reports/general/08_TOYOTA_TSUSHO.md L215-215）",
+  "evidence_ids": [
+   "V-TRG-G-011"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-11"
+  ],
+  "common_errors": "「他業種」という限定を落とす。",
+  "conditions": "H-TRG-G-11 は登録済み・現行の仮説で、法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q060",
+  "answer": "V-TRG-G-010：mixed。取得年の単体+5%という反証条件は成立しなかった。V-TOYOTA_TSUSHO-GR-009：mixed。資産集約本部の減損による振れ（FY2015約642億円、FY2025半減）は確認したが、食料・生活産業でも振れがあり、資産集約本部への集中は部分的にしか成り立たない。第3予測（RA/RBは取得の翌期に上昇する）は、RA/RBの系列が未取得のため未検証。",
+  "reasoning": "教材11.1・11.2・11.4（G08-0083, G08-0086, G08-0100）。",
+  "prerequisites": [
+   "判定の語彙（教材2.4）"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "11.2",
+   "11.4"
+  ],
+  "original_location": "G08-0083（reports/general/08_TOYOTA_TSUSHO.md L181-181）；G08-0086（reports/general/08_TOYOTA_TSUSHO.md L197-197）；G08-0100（reports/general/08_TOYOTA_TSUSHO.md L217-217）",
+  "evidence_ids": [
+   "V-TOYOTA_TSUSHO-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-G-02"
+  ],
+  "common_errors": "減損の振れが確認されたことだけを取り出して supports と書く。",
+  "conditions": "H-TOYOTA_TSUSHO-G-02 は候補・現行の仮説で、法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q061",
+  "answer": "mixed。当社FY2015の損失は資源価格下落期の5社の損失集中と同期した。構造モデルでは、取得から減損までの遅れは市況サイクルと交絡しており独立の変数ではない、と扱う。",
+  "reasoning": "教材11.2・13.7・15.1（G08-0089, G08-0108）。",
+  "prerequisites": [
+   "総合商社クラスタ（教材2.4）"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "13.7",
+   "15.1"
+  ],
+  "original_location": "G08-0089（reports/general/08_TOYOTA_TSUSHO.md L200-200）；G08-0108（reports/general/08_TOYOTA_TSUSHO.md L252-255）",
+  "evidence_ids": [
+   "C-TRG-G-021"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-05"
+  ],
+  "common_errors": "同期が見られたことを supports と強める。",
+  "conditions": "H-TRG-G-05 は登録済み・現行の仮説で、法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q062",
+  "answer": "自分では検証していない。作成者外の W6V が、作成者外のデータ（伊藤忠・住友商事）で検証した。統合版 H-VAL-G-01・H-VAL-G-02 の前向き予測（FY2026以降）は未到来で、作成者（XFER-general-W6V）以外の検証者による判定を待つ。",
+  "reasoning": "教材8.3・10.4（G08-0074, G08-0101, G08-0084, G08-0085）：仮説を作った本人がそのデータで検証すると当てはまるのは当然になりやすいため、これを避ける仕組みである。",
+  "prerequisites": [
+   "作成者外のデータ（教材3.2）"
+  ],
+  "textbook_sections": [
+   "8.3",
+   "10.4"
+  ],
+  "original_location": "G08-0074（reports/general/08_TOYOTA_TSUSHO.md L168-168）；G08-0101（reports/general/08_TOYOTA_TSUSHO.md L218-218）；G08-0084（reports/general/08_TOYOTA_TSUSHO.md L184-189）；G08-0085（reports/general/08_TOYOTA_TSUSHO.md L190-194）",
+  "evidence_ids": [
+   "V-TOYOTA_TSUSHO-GR-001",
+   "V-VAL-G-002",
+   "V-VAL-G-005",
+   "C-TOYOTA_TSUSHO-GF-001",
+   "C-TOYOTA_TSUSHO-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-GR-01",
+   "H-TOYOTA_TSUSHO-GR-02",
+   "H-VAL-G-01",
+   "H-VAL-G-02"
+  ],
+  "common_errors": "W5 が自らの仮説を検証して支持したと書く。",
+  "conditions": "前向き予測が未到来の段階で、統合版が確定したと書かない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q063",
+  "answer": "NI は当期利益、u は実態利益（売上総利益から販管費を引いたものに近い）、o は一過性（減損・税効果）、E は持分（容量）、OCI(x) は外乱 x（為替・株価・市況）に依存するその他の包括利益、ER は持分比率。FY2015は粗利（u に近い側）が大きかったのに NI が負だったので o が支配したと読む。また OCI(x) が大きく負で NI の負より大きく、E を主に減らした。同じ x が分母の資産も縮めたので、ER の低下は和らいだ。",
+  "reasoning": "教材13.5・13.6・13.4（G08-0107, G08-0106, G08-0070）：損失年は o が支配し、平常年は u が支配する。為替 x は E と資産の両方に効く。",
+  "prerequisites": [
+   "構造モデルの変数（教材13.4）"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "13.6",
+   "13.4"
+  ],
+  "original_location": "G08-0107（reports/general/08_TOYOTA_TSUSHO.md L247-251）；G08-0106（reports/general/08_TOYOTA_TSUSHO.md L237-246）；G08-0070（reports/general/08_TOYOTA_TSUSHO.md L161-161）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-005",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-G-017",
+   "M-TOYOTA_TSUSHO-G-046",
+   "M-TOYOTA_TSUSHO-G-068",
+   "M-TOYOTA_TSUSHO-GR-001",
+   "M-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GR-007",
+   "V-TOYOTA_TSUSHO-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "ΔE の式を厳密な恒等式と考える（原本は「≈」で、範囲の変動などの行は一対一に対応しない）。",
+  "conditions": "G08-0107 の証拠の強さは「弱」である。u の定義は「近い」とされ厳密ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q064",
+  "answer": "イ",
+  "reasoning": "教材13.4・3.2（G08-0106）：A はアンカー取引（トヨタグループ向け収益）、B は非アンカー取引（アフリカ、メタル、サーキュラーなど）、o は一過性（減損・税効果）、d は人事方針ドリフト、P と N は本体人員と連結人員。アは A と B が逆、ウは o の意味が誤り（実態利益は u）、エは d の意味が誤り。",
+  "prerequisites": [
+   "構造モデルの変数（教材13.4）"
+  ],
+  "textbook_sections": [
+   "13.4",
+   "3.2"
+  ],
+  "original_location": "G08-0106（reports/general/08_TOYOTA_TSUSHO.md L237-246）",
+  "evidence_ids": [
+   "M-TOYOTA_TSUSHO-G-017",
+   "M-TOYOTA_TSUSHO-G-046",
+   "M-TOYOTA_TSUSHO-G-068",
+   "M-TOYOTA_TSUSHO-GR-001",
+   "M-TOYOTA_TSUSHO-GR-003",
+   "M-TOYOTA_TSUSHO-GR-007"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "A を「アフリカ」の頭文字と取り違える。",
+  "conditions": "変数の観測値には未取得のもの（RA/RB の系列、出向者数の時系列など）がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q065",
+  "answer": "誤り。熱回路の語彙（駆動差・流れ・抵抗・容量・時定数）は整理の道具として借りるだけで、物理法則は持ち込まない。OCI には保存則がなく、為替が動けば外から何も入らなくても増減する。",
+  "reasoning": "教材13.3・14.1（G08-0105, G08-0110）：E を「容量」、RA/RB の上限を「許容流量の上限」と呼ぶのは役割の名前にすぎない。",
+  "prerequisites": [
+   "類推の使い方（教材13.3）"
+  ],
+  "textbook_sections": [
+   "13.3",
+   "14.1"
+  ],
+  "original_location": "G08-0105（reports/general/08_TOYOTA_TSUSHO.md L235-235）；G08-0110（reports/general/08_TOYOTA_TSUSHO.md L259-259）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "用語が物理と同じなので法則も同じだと考える。",
+  "conditions": "類推は整理の道具にとどめるというのがモデルの前提である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q066",
+  "answer": "①意思決定による不連続：取得・撤退・自己株TOBなどの意思決定は係数そのものを不連続に変え、受動的な伝導ではない。②OCIに保存則がない：為替は分子と分母を同時に動かすため、比率への純効果の符号は一定しない。③トヨタの二つの経路：持分経路と取引経路は分離できない（V-XG-017）。④収益と利益の対応：本人取引か代理取引かの区別がわからないため、収益と利益を直接結べない。",
+  "reasoning": "教材14.1・13.10（G08-0109, G08-0110, G08-0111, G08-0112）：これらの局面では関係式をそのまま使えない。",
+  "prerequisites": [
+   "構造モデルの関係式（教材13.5）"
+  ],
+  "textbook_sections": [
+   "14.1",
+   "13.10"
+  ],
+  "original_location": "G08-0109（reports/general/08_TOYOTA_TSUSHO.md L258-258）；G08-0110（reports/general/08_TOYOTA_TSUSHO.md L259-259）；G08-0111（reports/general/08_TOYOTA_TSUSHO.md L260-260）；G08-0112（reports/general/08_TOYOTA_TSUSHO.md L261-261）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-013",
+   "V-XG-017"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "④を挙げ忘れる、または「標本が小さい」（これは一般化の限界、教材14.2）を類推の破綻に数える。",
+  "conditions": "2026年4月の自己株式の公開買付け決議は①の例として原本が挙げる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q067",
+  "answer": "標本は小さく、損失年1件（観測範囲FY2010〜FY2025）、資本ショック2件にもとづく。トヨタ向け連結収益比率も4時点のみ。OCI主導の回復は当社の日本基準期の観測で、作成者外の住友商事では「円安局面でOCIが利益蓄積を上回る」が成立しなかった（V-VAL-G-005）ため一般化せず、一般形は H-VAL-G-01 の経路分岐として扱う。四つの変数は適用条件と反例を付けた候補である。",
+  "reasoning": "教材14.2・13.10・1.2（G08-0113, G08-0114, G08-0131, G08-0129）。",
+  "prerequisites": [
+   "観測範囲（教材3.2）"
+  ],
+  "textbook_sections": [
+   "14.2",
+   "13.10",
+   "1.2"
+  ],
+  "original_location": "G08-0113（reports/general/08_TOYOTA_TSUSHO.md L262-262）；G08-0114（reports/general/08_TOYOTA_TSUSHO.md L263-263）；G08-0131（reports/general/08_TOYOTA_TSUSHO.md L314-322）；G08-0129（reports/general/08_TOYOTA_TSUSHO.md L303-303）",
+  "evidence_ids": [
+   "V-VAL-G-005",
+   "C-TOYOTA_TSUSHO-G-042",
+   "S-TOYOTA_TSUSHO-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "当社で観測されたOCI主導の回復を一般法則として書く。",
+  "conditions": "候補の変数を法則として扱わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q068",
+  "answer": "モデルA：当社で最も明瞭に成立する（本体シェアは5社中最小の3%）。モデルB：回復機構を利益蓄積としていたが、当社ではOCIと分母の経路を加えないと説明できない（K-TOYOTA_TSUSHO-GR-01、数値は訂正済み）。W6Vはこれを他社の改訂と両立する経路の分岐として統合した（H-VAL-G-01）。モデルC：損失年については成立するが、反動増益年も一過性主導となる点を追加する。固有の変数は系列アンカー（トヨタ）。",
+  "reasoning": "教材13.9・15.1（G08-0115, G08-0116, G08-0117, G08-0118）。",
+  "prerequisites": [
+   "総合商社クラスタ（教材2.4）"
+  ],
+  "textbook_sections": [
+   "13.9",
+   "15.1"
+  ],
+  "original_location": "G08-0115（reports/general/08_TOYOTA_TSUSHO.md L266-266）；G08-0116（reports/general/08_TOYOTA_TSUSHO.md L267-267）；G08-0117（reports/general/08_TOYOTA_TSUSHO.md L268-268）；G08-0118（reports/general/08_TOYOTA_TSUSHO.md L269-269）",
+  "evidence_ids": [
+   "K-TOYOTA_TSUSHO-GR-01"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "モデルAとBの内容を取り違える。",
+  "conditions": "修正は当社の観測にもとづく。モデルの適用範囲は2件の資本ショック・1件の損失年である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q069",
+  "answer": "(1) 1〜2期（IFRS期）。(2) 3期。(3) 未計測。",
+  "reasoning": "教材13.7（G08-0108）：取得から減損までの遅れは市況サイクルと交絡しており独立の変数ではない（H-TRG-G-05）。",
+  "prerequisites": [
+   "時定数（教材3.2）"
+  ],
+  "textbook_sections": [
+   "13.7"
+  ],
+  "original_location": "G08-0108（reports/general/08_TOYOTA_TSUSHO.md L252-255）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "人材育成の遅れに数値があると考える。",
+  "conditions": "標本はショック2件と小さい。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q070",
+  "answer": "「アンカー取引の範囲」「資産保有の一過性」「為替を通じた資本の伸縮」「本体の非弾性」の四つ。いずれも適用条件と反例を付けた候補で、法則ではない。",
+  "reasoning": "教材1.2・13.2・17.1（G08-0129, G08-0125）。",
+  "prerequisites": [
+   "構造モデルの問題設定（教材13.2）"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "13.2",
+   "17.1"
+  ],
+  "original_location": "G08-0129（reports/general/08_TOYOTA_TSUSHO.md L303-303）；G08-0125（reports/general/08_TOYOTA_TSUSHO.md L294-294）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「候補」を落として法則のように書く。",
+  "conditions": "標本が小さく、類推が破綻する局面がある（教材14.1・14.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q071",
+  "answer": "(1) 当たる。比率が20%を上回り、かつトヨタ世界生産が前年度を下回っている。(2) H-TRG-G-08 の「台数非連動」がさらに支持され、依存は価格・範囲の側で深まる。(3) 完了しない。前向き予測はFY2026・FY2027の比率と生産の符号で判定されるので、FY2027の結果も必要である（生産連動説が復活する条件も両年の符号一致で定義されている）。",
+  "reasoning": "教材16.2・9.5・16.1（G08-0120, G08-0099, G08-0119）：将来像はトリガーが観測されたときに想定される構造的な帰結で、株価や業績の予測ではない。",
+  "prerequisites": [
+   "条件付き将来像の読み方（教材16.1）"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "9.5",
+   "16.1"
+  ],
+  "original_location": "G08-0120（reports/general/08_TOYOTA_TSUSHO.md L275-278）；G08-0099（reports/general/08_TOYOTA_TSUSHO.md L216-216）；G08-0119（reports/general/08_TOYOTA_TSUSHO.md L273-273）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GR-007"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-08"
+  ],
+  "common_errors": "トリガーに当たることをもって仮説が確定したと書く。",
+  "conditions": "21.0%・−1.0%は教材用の仮定値で実データではない。中東向けの影響の前提は C-TOYOTA_TSUSHO-GR-007 による。",
+  "check": null,
+  "assumed_values_note": "FY2026の比率21.0%、トヨタ世界生産−1.0%は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G08-Q072",
+  "answer": "OCI(x) が負になり E が減るので持分比率は下がるが、同じ x が資産も縮めるので、ER の低下は E の減少率ほど大きくならない（FY2015と同じ型）。当期利益が正で、総資産の伸びが持分の伸びを上回らなければ1〜3年で戻る（統合版 H-VAL-G-01）。ただしこの判定は前向き予測として未到来である。回復局面でOCIが利益蓄積を上回るかは局面次第で一般には成り立たない（V-VAL-G-005）。損失が続く局面や自己株TOBのような意思決定が入る局面は関係式の前提から外れる。回復年数の見積りに後継版 H-ALL-G-01 の規則を使う場合は、判別力が低い（V-ALL-GF-002、inconclusive）という注記が必要である。",
+  "reasoning": "教材16.3・16.2・13.5（G08-0121, G08-0107, G08-0103, G08-0101, G08-0109）：原本の手順（現象→問題→仮定→変数→関係→導出→検証→反例→修正→適用範囲）に沿う。",
+  "prerequisites": [
+   "ER＝E／資産(x)（教材13.5）"
+  ],
+  "textbook_sections": [
+   "16.3",
+   "16.2",
+   "13.5"
+  ],
+  "original_location": "G08-0121（reports/general/08_TOYOTA_TSUSHO.md L279-281）；G08-0107（reports/general/08_TOYOTA_TSUSHO.md L247-251）；G08-0103（reports/general/08_TOYOTA_TSUSHO.md L227-227）；G08-0101（reports/general/08_TOYOTA_TSUSHO.md L218-218）；G08-0109（reports/general/08_TOYOTA_TSUSHO.md L258-258）",
+  "evidence_ids": [
+   "V-VAL-G-005",
+   "C-TOYOTA_TSUSHO-GR-001",
+   "C-TOYOTA_TSUSHO-GR-003",
+   "C-TOYOTA_TSUSHO-GR-005",
+   "C-TOYOTA_TSUSHO-GR-006",
+   "V-TOYOTA_TSUSHO-GR-003",
+   "K-TOYOTA_TSUSHO-GR-01",
+   "V-ALL-GF-002",
+   "V-TOYOTA_TSUSHO-GR-008",
+   "V-VAL-G-001",
+   "V-VAL-G-002",
+   "C-TOYOTA_TSUSHO-G-013"
+  ],
+  "hypothesis_ids": [
+   "H-VAL-G-01",
+   "H-ALL-G-01"
+  ],
+  "common_errors": "円高で比率が下がると単純に断定し、分母の縮小による緩和を落とす。または「1〜3年で必ず戻る」と予測として書く。",
+  "conditions": "将来像は予測ではなく、トリガー観測時に想定される構造的な帰結である。適用範囲は当期利益が正で、総資産の伸びが持分の伸びを上回らない回復期に限る。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q073",
+  "answer": "FY2015型の一過性主導の損失・大幅減益が生じうる。H-TRG-G-05 の判定点は、その損失・減損が他社と同じ年に起きるか（複数社で同期するか）である。",
+  "reasoning": "教材16.2・11.2（G08-0122, G08-0089, G08-0070）：当社FY2015の損失は資源価格下落期の5社集中と同期した（V-XG-013、mixed）。",
+  "prerequisites": [
+   "損失の非対称（教材7.2）"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "11.2"
+  ],
+  "original_location": "G08-0122（reports/general/08_TOYOTA_TSUSHO.md L282-284）；G08-0089（reports/general/08_TOYOTA_TSUSHO.md L200-200）；G08-0070（reports/general/08_TOYOTA_TSUSHO.md L161-161）",
+  "evidence_ids": [
+   "C-TRG-G-021",
+   "C-TOYOTA_TSUSHO-GR-001",
+   "V-TOYOTA_TSUSHO-GR-005"
+  ],
+  "hypothesis_ids": [
+   "H-TRG-G-05"
+  ],
+  "common_errors": "「損失が生じる」と予測として断定する（原本は「生じうる」）。",
+  "conditions": "減損の振れの資産集約本部への集中は部分的にしか成り立たない（V-TOYOTA_TSUSHO-GR-009）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q074",
+  "answer": "将来像は、トリガーが観測されたときに想定される構造的な帰結で、予測ではない。シナリオ4：西アフリカの自動車販売・為替・規制の悪化がトリガーで、利益・人員とも最大の本部が直接影響を受け、利益の集中度が低下要因に変わる。シナリオ5：自己株TOB決済後の大株主構成（未確認）と次の社長・会長の交代がトリガーで、会長のトヨタ出身・社長の全社横断経路という二つの規則性（H-TOYOTA_TSUSHO-G-03、H-TRG-G-11）が前向きに検証される。",
+  "reasoning": "教材16.1・16.2（G08-0119, G08-0123, G08-0124）：条件付きの形のまま読み、トリガーが観測されていない段階で帰結が起きると書かない。",
+  "prerequisites": [
+   "条件付き将来像の読み方（教材16.1）"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "16.2"
+  ],
+  "original_location": "G08-0119（reports/general/08_TOYOTA_TSUSHO.md L273-273）；G08-0123（reports/general/08_TOYOTA_TSUSHO.md L285-287）；G08-0124（reports/general/08_TOYOTA_TSUSHO.md L288-290）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TOYOTA_TSUSHO-G-03",
+   "H-TRG-G-11"
+  ],
+  "common_errors": "シナリオを起きる見込みの予測として読む。",
+  "conditions": "シナリオ5の大株主構成は未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q075",
+  "answer": "ウ",
+  "reasoning": "教材4.4・2.1（G08-0047）：商流は自動車部品・素材の調達物流とアフリカの車両販売網、資産保有は風力発電設備（ユーラス）、金属スクラップ回収・電炉（Radius）、リチウム原料の採掘と加工、港湾開発（ナミベ港）である。ア・イ・エは商流の例である。",
+  "prerequisites": [
+   "仲介と資産保有の区別（教材2.1）"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "2.1"
+  ],
+  "original_location": "G08-0047（reports/general/08_TOYOTA_TSUSHO.md L102-102）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-038",
+   "C-TOYOTA_TSUSHO-G-039"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "アフリカでの事業をすべて資産保有と考える。",
+  "conditions": "この区別は「証拠の強さ：中」の単位にもとづく整理である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q076",
+  "answer": "FY2014は7本部、FY2025は8本部。地域名を冠した本部はアフリカ本部。",
+  "reasoning": "教材4.4（G08-0046）：FY2025はメタル＋、サーキュラーエコノミー、サプライチェーン、モビリティ、グリーンインフラ、デジタルソリューション、ライフスタイル、アフリカの8本部である。",
+  "prerequisites": [
+   "本部構成の表（教材4.4）"
+  ],
+  "textbook_sections": [
+   "4.4"
+  ],
+  "original_location": "G08-0046（reports/general/08_TOYOTA_TSUSHO.md L101-101）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-015",
+   "C-TOYOTA_TSUSHO-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "海外地域の極CEOと本部を混同する。",
+  "conditions": "本部の改編により、本部別の値はFY2014とFY2025で直接比べにくい。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q077",
+  "answer": "本社は賃借オフィス（名古屋本社1,090人、東京本社889人）で本体の設備は小さく、設備は子会社に集中する。海外収益比率は70%以上、連結子会社815社、持分法適用会社227社。",
+  "reasoning": "教材4.2（G08-0048, G08-0049）。",
+  "prerequisites": [
+   "単体と連結の区別（教材2.2）"
+  ],
+  "textbook_sections": [
+   "4.2"
+  ],
+  "original_location": "G08-0048（reports/general/08_TOYOTA_TSUSHO.md L103-103）；G08-0049（reports/general/08_TOYOTA_TSUSHO.md L104-104）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-048",
+   "C-TOYOTA_TSUSHO-G-045"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本体が発電設備などを直接保有していると考える。",
+  "conditions": "本体が小さな結節点であるという知見4（教材7.4）の背景である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q078",
+  "answer": "設備の開発者ではなく、所有者・事業者・調達者として関わる（資産を持つ者としての関与）。設備投資の主対象はFY2014の太陽光からFY2025の風力発電関連（使用権資産含む）へ移った。",
+  "reasoning": "教材5.9・6.8（G08-0064, G08-0067）：技術の性能・運用が直接利益に効く経路は発電（風力）とリサイクル（Radius）に限られ、その収益性は減損（グリーンインフラ124億円）を含めて不安定である。",
+  "prerequisites": [
+   "価値連鎖（教材4.4）"
+  ],
+  "textbook_sections": [
+   "5.9",
+   "6.8"
+  ],
+  "original_location": "G08-0064（reports/general/08_TOYOTA_TSUSHO.md L139-142）；G08-0067（reports/general/08_TOYOTA_TSUSHO.md L153-153）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-032",
+   "C-TOYOTA_TSUSHO-G-038",
+   "C-TOYOTA_TSUSHO-G-041"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "豊田通商を技術の開発企業とみる。",
+  "conditions": "研究開発費、特許、共同研究の量的情報は未取得である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q079",
+  "answer": "一致：①化石燃料からの撤退の発信と、フィリピンの石炭火力発電会社への投資の売却。②アフリカ・サーキュラーへの投資の発信と、実際の配分。逆向き：分散化の発信と、トヨタ向け比率の上昇。",
+  "reasoning": "教材6.3・5.9（G08-0068, G08-0031, G08-0065）。",
+  "prerequisites": [
+   "最新年度の三つの特徴（教材6.3）"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "5.9"
+  ],
+  "original_location": "G08-0068（reports/general/08_TOYOTA_TSUSHO.md L154-156）；G08-0031（reports/general/08_TOYOTA_TSUSHO.md L53-53）；G08-0065（reports/general/08_TOYOTA_TSUSHO.md L143-143）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-010",
+   "C-TOYOTA_TSUSHO-G-036",
+   "C-TOYOTA_TSUSHO-G-029",
+   "C-TOYOTA_TSUSHO-G-035",
+   "C-TOYOTA_TSUSHO-G-037"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "トヨタ向け比率の上昇を発信と一致する例に入れる。",
+  "conditions": "G08-0031 の証拠の強さは「弱」である。MVV制定の経緯は未確認である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q080",
+  "answer": "平均年齢40.8歳→43.0歳、平均勤続15.4年→16.7年、平均年間給与9,945,812円→14,213,845円。年齢と給与が上がる一方、人数は減っている。",
+  "reasoning": "教材5.8・6.7（G08-0056, G08-0063）：中央値、年次分布、職種別の値は未取得である。",
+  "prerequisites": [
+   "単体従業員の定義（教材10.2）"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "6.7"
+  ],
+  "original_location": "G08-0056（reports/general/08_TOYOTA_TSUSHO.md L119-119）；G08-0063（reports/general/08_TOYOTA_TSUSHO.md L134-134）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-020",
+   "M-TOYOTA_TSUSHO-G-033",
+   "V-TRG-G-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "平均値の上昇を全員の給与上昇と読む。",
+  "conditions": "人数の減少が見かけか実態かは判別できない（V-TRG-G-010）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q081",
+  "answer": "女性マネジメント職比率9.5%（目標は2031年3月期20%超）、男女賃金差は全労働者61.9%。採用媒体の8.4%とは定義の同一性が未確認なので、同じ系列として比べない。",
+  "reasoning": "教材5.8・10.2（G08-0059）：賃金差の主因は管理職とグローバル職での女性比率の低さと説明されている。",
+  "prerequisites": [
+   "定義の同一性の確認（教材10.2）"
+  ],
+  "textbook_sections": [
+   "5.8",
+   "10.2"
+  ],
+  "original_location": "G08-0059（reports/general/08_TOYOTA_TSUSHO.md L128-128）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-021",
+   "C-TOYOTA_TSUSHO-G-024",
+   "M-TOYOTA_TSUSHO-G-040"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "9.5%と8.4%の差を経年変化と読む。",
+  "conditions": "定義が確かめられない数値の組は同じ系列として並べない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q082",
+  "answer": "トヨタの生産と取引範囲、為替、西アフリカの自動車需要、資源価格、政策金融（JOGMEC・JBIC）。",
+  "reasoning": "教材5.9（G08-0066）：為替についてはFY2016に円高で売上総利益が417億円減った。資源価格については5社の損失年が資源価格下落期に集中した。",
+  "prerequisites": [
+   "外部環境の表（教材5.9）"
+  ],
+  "textbook_sections": [
+   "5.9"
+  ],
+  "original_location": "G08-0066（reports/general/08_TOYOTA_TSUSHO.md L144-150）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-018",
+   "C-TOYOTA_TSUSHO-G-038",
+   "C-TOYOTA_TSUSHO-G-039",
+   "C-TOYOTA_TSUSHO-G-044",
+   "C-TOYOTA_TSUSHO-GR-002",
+   "C-TOYOTA_TSUSHO-GR-004",
+   "C-TRG-G-017",
+   "C-TRG-G-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "有報のリスク記載（特定販売先依存など）を外部変数そのものと混同する。",
+  "conditions": "この単位の証拠の強さは「弱」である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q083",
+  "answer": "判定は needs_fix（critical 0／major 1／minor 2）。major（AUD-GEN-TOYOTA_TSUSHO-01）：日本基準期のOCIを親会社帰属で約2,672億円に訂正し、自己資本増加の内訳を範囲をそろえて再記述。minor（-02）：「唯一の連結赤字」を観測範囲（FY2010〜FY2025）に限定。minor（-03）：「4期連続」を「3期連続（4時点）」に改めた。",
+  "reasoning": "教材14.4・12.7（G08-0132）：3件の指摘はいずれも強すぎる・範囲が広すぎる表現を正すものだった。修正の独立再検証は pass である。",
+  "prerequisites": [
+   "範囲・期間・数え方の確認"
+  ],
+  "textbook_sections": [
+   "14.4",
+   "12.7"
+  ],
+  "original_location": "G08-0132（reports/general/08_TOYOTA_TSUSHO.md L323-327）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-GF-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "訂正で結論の方向が変わったと読む。",
+  "conditions": "原典を再取得した11件のうち、FY2025の主要指標、FY2015の赤字の内訳、IFRS移行日の持分、トヨタ向け比率の算術は一致した。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q084",
+  "answer": "誤り。未確認は資料で確かめられなかったという意味で、ゼロや否定と同じではない。",
+  "reasoning": "教材14.3・3.2（G08-0128, G08-0131）：原本の限界として、職務実態、権限配分、減損対象資産、合併条件、CFAOの取得時期、TOB決済後の株主構成、FY2009以前の連結損益、出向者の時系列などが未確認・未取得として挙がっている。",
+  "prerequisites": [
+   "未確認の意味（教材3.2）"
+  ],
+  "textbook_sections": [
+   "14.3",
+   "3.2"
+  ],
+  "original_location": "G08-0128（reports/general/08_TOYOTA_TSUSHO.md L302-302）；G08-0131（reports/general/08_TOYOTA_TSUSHO.md L314-322）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-042",
+   "S-TOYOTA_TSUSHO-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "欠測をゼロとして扱う。",
+  "conditions": "未確認の事柄について推測で値を補わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q085",
+  "answer": "本人取引か代理取引かの区別がわからないため、収益と利益を直接結べないから。",
+  "reasoning": "教材14.1（G08-0112）：類推が破綻する点の一つ「収益と利益の対応」である。",
+  "prerequisites": [
+   "収益と利益の違い（一般的な定義）"
+  ],
+  "textbook_sections": [
+   "14.1"
+  ],
+  "original_location": "G08-0112（reports/general/08_TOYOTA_TSUSHO.md L261-261）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "収益比率の上昇をそのまま利益への貢献の上昇と読む。",
+  "conditions": "A の分析は収益の比率についてのものである。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q086",
+  "answer": "(1) FY2019は1,356億円、FY2021は2,222億円、FY2025は3,705億円。(2) 約2.73倍。(3) 原本の表にその年の持分比率の値が示されていないということで、比率がゼロや不明な変化を意味するものではない。",
+  "reasoning": "教材5.3（G08-0035, G08-0036, G08-0037, G08-0040）：3,705÷1,356≒2.732。利益は2016年以降黒字基調で拡大した（FY2016 1,079億円→FY2025 3,705億円）。いずれもIFRS期の値なので同じ系列として比べられる。",
+  "prerequisites": [
+   "表の読み取りと倍率の計算"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G08-0035（reports/general/08_TOYOTA_TSUSHO.md L63-63）；G08-0036（reports/general/08_TOYOTA_TSUSHO.md L64-64）；G08-0037（reports/general/08_TOYOTA_TSUSHO.md L65-65）；G08-0040（reports/general/08_TOYOTA_TSUSHO.md L81-81）",
+  "evidence_ids": [
+   "M-TOYOTA_TSUSHO-G-028",
+   "M-TOYOTA_TSUSHO-G-029",
+   "M-TOYOTA_TSUSHO-G-001",
+   "M-TOYOTA_TSUSHO-G-002",
+   "M-TOYOTA_TSUSHO-G-013",
+   "M-TOYOTA_TSUSHO-G-014",
+   "M-TOYOTA_TSUSHO-G-017",
+   "M-TOYOTA_TSUSHO-G-012",
+   "M-TOYOTA_TSUSHO-G-015"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "日本基準期のFY2014（676億円）と並べて会計基準をまたいだ倍率を出す、または「—」を0と読む。",
+  "conditions": "収益（売上規模）はFY2014の日本基準の売上高とは連続しない。",
+  "check": {
+   "expr": "3705/1356",
+   "expected": "2.73",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G08-Q087",
+  "answer": "1961年に名証、1977年に東証へ上場した。1985年に東京本社を置いて二本社制をとり、現在も登記上の本店は名古屋である。",
+  "reasoning": "教材4.1・5.1（G08-0012）：1948〜1999年の時期区分（トヨタ系商社と海外拠点網）の出来事で、1960年にはToyota Tsusho Americaを設立している。",
+  "prerequisites": [
+   "時期区分の表（教材5.1）"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "5.1"
+  ],
+  "original_location": "G08-0012（reports/general/08_TOYOTA_TSUSHO.md L23-23）",
+  "evidence_ids": [
+   "C-TOYOTA_TSUSHO-G-002",
+   "C-TOYOTA_TSUSHO-G-048"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "二本社制を本店の移転と取り違える。",
+  "conditions": "名古屋本社・東京本社の人員（1,090人・889人）はFY2025の値である（教材4.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

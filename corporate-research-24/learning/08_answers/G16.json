@@ -1,0 +1,2266 @@
+[
+ {
+  "id": "G16-Q001",
+  "answer": "1947年12月に鹿島建設株式会社へ改称して以降の同一法人を「当社」とし、それ以前（1840年の個人事業「大岩」、1880年の「鹿島組」、1930年設立の株式会社鹿島組）は前身として扱う。",
+  "reasoning": "教材4.1は法人の系譜（1840年「大岩」→1880年「鹿島組」→1930年3月株式会社鹿島組→1947年12月鹿島建設株式会社へ改称）を示し、原本は1947年以降の同一法人を「当社」、それ以前を前身とすると述べる（G16-0003）。（教材の節：4.1／原本単位：G16-0003）",
+  "prerequisites": [
+   "企業境界（法人の範囲）の考え方"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G16-0003（reports/general/16_KAJIMA.md L9-9）",
+  "evidence_ids": [
+   "C-KAJIMA-G-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "創業年の1840年や株式会社設立の1930年を「当社」の起点と取り違えやすい。",
+  "conditions": "企業境界の定義は原本の約束事で、連結範囲（子会社・関連会社）とは別の話である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q002",
+  "answer": "ア",
+  "reasoning": "教材2.2は、5セグメントのうち土木・建築・開発事業等の3つが提出会社（単体）の事業で、国内関係会社・海外関係会社は子会社群であると示す（G16-0004）。イ・エは国内関係会社（子会社群）、ウは海外関係会社（子会社群）を含むので誤り。（教材の節：2.2・4.1／原本単位：G16-0004）",
+  "prerequisites": [
+   "単体と連結の区別"
+  ],
+  "textbook_sections": [
+   "2.2",
+   "4.1"
+  ],
+  "original_location": "G16-0004（reports/general/16_KAJIMA.md L10-10）",
+  "evidence_ids": [
+   "C-KAJIMA-G-012",
+   "C-KAJIMA-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「建築」セグメントに子会社の専門工事も含まれると誤解し、国内関係会社を単体側に入れやすい。",
+  "conditions": "子会社の専門工事は「国内関係会社」セグメントに入る（2.2の学習上の注意）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q003",
+  "answer": "誤り。原本は従業員・給与・年齢は提出会社（単体）、売上・利益は連結を原則とし、両者を混同しない。",
+  "reasoning": "教材2.2（G16-0005）は「従業員・給与・年齢は提出会社、売上・利益は連結を原則とし、両者を混同しない」とする。問題文は単体と連結が逆になっている。（教材の節：2.2／原本単位：G16-0005）",
+  "prerequisites": [
+   "単体と連結の区別"
+  ],
+  "textbook_sections": [
+   "2.2"
+  ],
+  "original_location": "G16-0005（reports/general/16_KAJIMA.md L11-11）",
+  "evidence_ids": [
+   "C-KAJIMA-G-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "人員の数値に連結従業員（21,170人など）もあるため、すべて連結だと思い込みやすい。",
+  "conditions": "連結従業員の推移も4.4に別に示されているが、平均年齢・給与などは提出会社の値である。境界の変化（鹿島道路の完全子会社化など）は時系列比較で注記される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q004",
+  "answer": "① 219　② 106　③ 専門工事",
+  "reasoning": "教材4.1（G16-0004）による。（教材の節：4.1／原本単位：G16-0004）",
+  "prerequisites": [
+   "連結グループの構成"
+  ],
+  "textbook_sections": [
+   "4.1"
+  ],
+  "original_location": "G16-0004（reports/general/16_KAJIMA.md L10-10）",
+  "evidence_ids": [
+   "C-KAJIMA-G-012",
+   "C-KAJIMA-G-013"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "子会社数と関連会社数を入れ替えやすい。",
+  "conditions": "FY2025時点の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q005",
+  "answer": "S＝資料、C＝主張、M＝数値、H＝仮説、V＝検証、X＝転用、K＝反例。",
+  "reasoning": "教材1.3は、原本の各記述の末尾の括弧内が証拠ID（S-資料、C-主張、M-数値、H-仮説、V-検証、X-転用、K-反例）であると説明する（G16-0002）。（教材の節：1.3／原本単位：G16-0002）",
+  "prerequisites": [
+   "証拠IDの読み方"
+  ],
+  "textbook_sections": [
+   "1.3"
+  ],
+  "original_location": "G16-0002（reports/general/16_KAJIMA.md L4-4）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "X（転用）とK（反例）、C（主張）とM（数値）を取り違えやすい。",
+  "conditions": "証拠IDは台帳上の記録の種類を示すもので、証拠の強さ（強・中・弱）とは別である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q006",
+  "answer": "建築受注のうち特命（指名）でない部分の比率で、原本は「100−特命比率」と定義する。鹿島のFY2019〜21は約55%で、5社で最も低かった。",
+  "reasoning": "教材3.2・7.2（G16-0076）による。（教材の節：3.2／原本単位：G16-0076）",
+  "prerequisites": [
+   "特命受注と競争受注の区別"
+  ],
+  "textbook_sections": [
+   "3.2"
+  ],
+  "original_location": "G16-0076（reports/general/16_KAJIMA.md L154-154）",
+  "evidence_ids": [
+   "C-GCN-G-026",
+   "C-GCN-G-006",
+   "V-KAJIMA-GR-004",
+   "C-KAJIMA-GR-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "特命比率そのもの（FY2025は52.7%）と競争受注比率を混同しやすい。",
+  "conditions": "値は建築についてのもので、FY2019〜21の期間の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q007",
+  "answer": "反例が見つかった仮説について、反例が発見された元の会社（原点）のデータで改めて確かめること。W5では反例5件の原点再検証が行われた（あわせて未検証だった登録仮説6件を検証した）。",
+  "reasoning": "教材3.3は原点再検証を定義し（G16-0008, G16-0083）、10.1は本タスクの規模を反例5件の原点再検証と未検証登録仮説6件の検証とする（G16-0139）。（教材の節：3.3・10.1／原本単位：G16-0008, G16-0083, G16-0139）",
+  "prerequisites": [
+   "反例・仮説の検証の流れ"
+  ],
+  "textbook_sections": [
+   "3.3",
+   "10.1"
+  ],
+  "original_location": "G16-0008（reports/general/16_KAJIMA.md L16-16）; G16-0083（reports/general/16_KAJIMA.md L169-169）; G16-0139（reports/general/16_KAJIMA.md L282-282）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-001",
+   "K-GCN-G-005",
+   "M-GCN-G-020",
+   "K-KAJIMA-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "反例5件と登録仮説6件の数を入れ替えやすい。",
+  "conditions": "原点再検証は他社・横断で見つかった反例を鹿島のデータで確かめ直すもので、新しい仮説を作者自身が検証することとは別である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q008",
+  "answer": "年次共通成分79.2%、企業固定成分7.9%、残差12.9%。",
+  "reasoning": "教材7.1・10.2（G16-0074、C-GCN-G-006）による。（教材の節：7.1・10.2／原本単位：G16-0074）",
+  "prerequisites": [
+   "分散分解の考え方"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "10.2"
+  ],
+  "original_location": "G16-0074（reports/general/16_KAJIMA.md L150-150）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-GCN-G-008",
+   "V-XG-006"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-004"
+  ],
+  "common_errors": "層をまたぐ9社の共通成分53.5%と混同しやすい。",
+  "conditions": "出典単位の証拠の強さは「弱（推論・推定・解釈）」とされている。5社内の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q009",
+  "answer": "79.2−53.5＝25.7ポイント。層（元請と専門工事など）をまたいで比べると、全社に共通して動く部分の比重が下がり、層ごとの違いの比重が増すことを示す。",
+  "reasoning": "教材7.1・13.5・15.2は年次共通成分を5社内79.2%、層をまたぐ9社53.5%とする（G16-0074, G16-0114）。差は25.7ポイント。層をまたぐと共通成分が下がる点は、15.2の元請と専門工事の比較の前提となる。（教材の節：7.1・13.5・15.2／原本単位：G16-0074, G16-0114）",
+  "prerequisites": [
+   "百分率とポイントの区別"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "13.5",
+   "15.2"
+  ],
+  "original_location": "G16-0074（reports/general/16_KAJIMA.md L150-150）; G16-0114（reports/general/16_KAJIMA.md L234-234）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-GCN-G-008",
+   "V-XG-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "差を「%」の比率（25.7/79.2など）で答えたり、9社の値を5社の値と取り違えたりしやすい。",
+  "conditions": "分散分解は記述であり、各層の採算の動きの理由（層構造）は別の仮説に依存する。",
+  "check": {
+   "expr": "79.2-53.5",
+   "expected": "25.7",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q010",
+  "answer": "(1) 同時期（FY2013→FY2016）に他の4社も+5.0〜+6.4ptと同時に上昇しており、鹿島の+7.2ptは業界共通の局面の一部である。(2) 起点のFY2014が損失計上年（単体経常利益率0.15%）で、その反動を含む。この二つを除くと鹿島固有の改善として取り出せる部分がはっきりしない。",
+  "reasoning": "教材7.1の観測事実（G16-0074）と考察（G16-0075）、11.1の原点再検証V-KAJIMA-GR-001（G16-0083）による。原点再検証は、損失年の反動と同業の同幅上昇から、鹿島固有の機構としては支持されない（contradicts）とした。（教材の節：7.1・11.1／原本単位：G16-0074, G16-0075, G16-0083）",
+  "prerequisites": [
+   "業界共通の局面と企業固有成分の区別"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "11.1"
+  ],
+  "original_location": "G16-0074（reports/general/16_KAJIMA.md L150-150）; G16-0075（reports/general/16_KAJIMA.md L151-151）; G16-0083（reports/general/16_KAJIMA.md L169-169）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-GCN-G-008",
+   "V-XG-006",
+   "V-KAJIMA-GR-001",
+   "K-GCN-G-005",
+   "M-GCN-G-020"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-G-01",
+   "H-GCN-G-004"
+  ],
+  "common_errors": "鹿島の上昇幅が5社で最大であることを、固有の改善の証拠と読みやすい。",
+  "conditions": "「識別できない」は「改善が無かった」という意味ではない（17.3）。知見1の出典単位は証拠の強さが弱とされる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q011",
+  "answer": "誤り。原本は「鹿島固有の採算改善とは識別できない」と述べているだけで、固有の改善が無かったとは結論していない。",
+  "reasoning": "教材7.1の考察（G16-0075）と17.3は、「識別できない」は「改善が無かった」という意味でもないと注意している。（教材の節：7.1・17.3／原本単位：G16-0075）",
+  "prerequisites": [
+   "識別できないことと存在しないことの区別"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "17.3"
+  ],
+  "original_location": "G16-0075（reports/general/16_KAJIMA.md L151-151）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-KAJIMA-G-01"
+  ],
+  "common_errors": "「識別できない」を「否定された」と強めて読みやすい。",
+  "conditions": "原本の研究結果を強めない。データの範囲での判断である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q012",
+  "answer": "1,634÷214≒7.64倍。この対比から H-KAJIMA-G-01（FY2014→16の利益急増は受注採算の構造的改善）が生まれたが、W2で mixed（V-GCN-G-005）、原点再検証で contradicts（V-KAJIMA-GR-001）となった。",
+  "reasoning": "教材5.3の値（G16-0021）から1634/214≒7.64。8.1は H-KAJIMA-G-01 がこの観測から生まれたと示し、11.1は原点再検証の結果を contradicts とする（G16-0083）。（教材の節：5.3・8.1・11.1／原本単位：G16-0021, G16-0083）",
+  "prerequisites": [
+   "倍率の計算"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "8.1",
+   "11.1"
+  ],
+  "original_location": "G16-0021（reports/general/16_KAJIMA.md L41-41）; G16-0083（reports/general/16_KAJIMA.md L169-169）",
+  "evidence_ids": [
+   "C-GCN-G-007",
+   "C-KAJIMA-G-021",
+   "V-KAJIMA-GR-001",
+   "K-GCN-G-005",
+   "M-GCN-G-020"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-G-01"
+  ],
+  "common_errors": "増加額（1,420億円）や増加率（約664%）と倍率を取り違えやすい。仮説の判定を W2 の mixed だけで答えやすい。",
+  "conditions": "倍率が大きいのは起点が損失計上年（FY2014）で低いためでもある。",
+  "check": {
+   "expr": "1634/214",
+   "expected": "7.64",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q013",
+  "answer": "9.8−5.5＝4.3ポイントで、7.2の鹿島の低下幅4.3pt（FY2024）と一致する。",
+  "reasoning": "教材5.3（G16-0019）のFY2017 9.8%、FY2024 5.5%から4.3pt。7.2（G16-0076）は鹿島のFY2016〜19のピークからFY2020〜25のトラフへの低下幅を4.3pt（FY2024）とする。（教材の節：5.3・7.2／原本単位：G16-0019, G16-0076）",
+  "prerequisites": [
+   "ポイント差の計算"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "7.2"
+  ],
+  "original_location": "G16-0019（reports/general/16_KAJIMA.md L39-39）; G16-0076（reports/general/16_KAJIMA.md L154-154）",
+  "evidence_ids": [
+   "M-GCN-G-001",
+   "M-GCN-G-003",
+   "M-GCN-G-005",
+   "C-GCN-G-002",
+   "C-GCN-G-026",
+   "C-GCN-G-006",
+   "V-KAJIMA-GR-004",
+   "C-KAJIMA-GR-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "表にないFY2016・FY2018・FY2019を読み落として、FY2017がピークだと断定しやすい。",
+  "conditions": "5.3の表はFY2016・FY2018・FY2019を載せていないので、表だけからFY2017がピークだとは言えない。利益率は算出値で、出典単位の証拠の強さは弱とされる。",
+  "check": {
+   "expr": "9.8-5.5",
+   "expected": "4.3",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q014",
+  "answer": "最も小さいのは鹿島（4.3pt）、最も大きいのは大成（9.5pt）。差は5.2ポイント。",
+  "reasoning": "教材7.2（G16-0076）の低下幅は鹿島4.3pt、大林5.4pt、竹中6.0pt、清水9.4pt、大成9.5pt。9.5−4.3＝5.2。（教材の節：7.2・15.1／原本単位：G16-0076）",
+  "prerequisites": [
+   "ポイント差の計算"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "15.1"
+  ],
+  "original_location": "G16-0076（reports/general/16_KAJIMA.md L154-154）",
+  "evidence_ids": [
+   "C-GCN-G-026",
+   "C-GCN-G-006",
+   "V-KAJIMA-GR-004",
+   "C-KAJIMA-GR-012"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "清水（9.4pt）と大成（9.5pt）を取り違えやすい。",
+  "conditions": "低下幅はFY2016〜19のピークからFY2020〜25のトラフまでで、各社のトラフの年は同じではない。出典単位の証拠の強さは弱とされる。",
+  "check": {
+   "expr": "9.5-4.3",
+   "expected": "5.2",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q015",
+  "answer": "H-GCN-G-009「固定価格の手持ち工事が厚いほどトラフが深い」に対する反例。鹿島は建築の手持ち工事がFY2020末に建築売上の約1.61年分と厚いのに、トラフは5社で最も浅く（4.3pt）、同一グループ内で国内関係会社の採算は上がった。そこで残高の厚さを主変数から外し、契約上の位置と価格改定を条件に加えた改訂版 H-KAJIMA-GR-01（v2、registered、未検証）が登録された。",
+  "reasoning": "教材12.1・8.3（G16-0087）と7.2の観測（G16-0076）による。検証 V-KAJIMA-GR-004 の判定は mixed。（教材の節：7.2・8.3・12.1／原本単位：G16-0076, G16-0087）",
+  "prerequisites": [
+   "仮説の予測と反例の関係"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "8.3",
+   "12.1"
+  ],
+  "original_location": "G16-0076（reports/general/16_KAJIMA.md L154-154）; G16-0087（reports/general/16_KAJIMA.md L175-175）",
+  "evidence_ids": [
+   "C-GCN-G-026",
+   "C-GCN-G-006",
+   "V-KAJIMA-GR-004",
+   "C-KAJIMA-GR-012",
+   "K-XG-001"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-009",
+   "H-KAJIMA-GR-01"
+  ],
+  "common_errors": "改訂版 H-KAJIMA-GR-01 が支持・検証済みだと思い込みやすい。",
+  "conditions": "改訂版は原本本文の時点で未検証であり、作成者は自ら検証しない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q016",
+  "answer": "ア",
+  "reasoning": "教材12.1（G16-0087）：5社で競争受注比率とトラフの深さの順位相関は連結ρ=+0.6・単体ρ=+0.3と正だがn=5で弱く、手持ち工事の厚さという主変数は鹿島の例に合わない。だから支持でも否定でもなく mixed。イは相関の符号が逆、ウは H-GCN-G-012 の inconclusive の理由、エは改訂版を検証しない理由で、いずれも誤り。（教材の節：12.1・10.2／原本単位：G16-0087）",
+  "prerequisites": [
+   "順位相関の読み方"
+  ],
+  "textbook_sections": [
+   "12.1",
+   "10.2"
+  ],
+  "original_location": "G16-0087（reports/general/16_KAJIMA.md L175-175）",
+  "evidence_ids": [
+   "K-XG-001"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-009"
+  ],
+  "common_errors": "正の相関を見て supports と考えやすい。",
+  "conditions": "n=5の順位相関は統計的な力が弱い。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q017",
+  "answer": "建築は−2.6ポイント、国内関係会社は+2.1ポイント。差は2.1−(−2.6)＝4.7ポイントで、両者は逆方向に動いた。",
+  "reasoning": "教材7.2・15.2（G16-0077）の値から計算する。（教材の節：7.2・15.2／原本単位：G16-0077）",
+  "prerequisites": [
+   "ポイント差の計算"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "15.2"
+  ],
+  "original_location": "G16-0077（reports/general/16_KAJIMA.md L155-155）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "符号を落として2.1−2.6＝−0.5としやすい。",
+  "conditions": "国内関係会社には親会社からの受注が含まれ、グループ内の価格設定で利益が移った可能性を排除できない（7.2・13.6）。",
+  "check": {
+   "expr": "(6.6-4.5)-(4.8-7.4)",
+   "expected": "4.7",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q018",
+  "answer": "国内関係会社の売上の一部は親会社からの受注である（FY2020は売上3,780億円のうち1,441億円がセグメント間の内部売上）。グループ内取引の価格設定は保存則のような制約に従わないため、親会社から子会社への利益移転と層構造とを区別できない。したがって逆方向の動きは層構造と整合するが、価格設定による利益移転の可能性を排除できない。",
+  "reasoning": "教材4.2（G16-0052）、7.2の考察（G16-0078）、13.6（G16-0118）、14.2による。（教材の節：4.2・7.2・13.6・14.2／原本単位：G16-0052, G16-0078, G16-0118）",
+  "prerequisites": [
+   "グループ内取引と内部売上"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "7.2",
+   "13.6",
+   "14.2"
+  ],
+  "original_location": "G16-0052（reports/general/16_KAJIMA.md L104-104）; G16-0078（reports/general/16_KAJIMA.md L156-156）; G16-0118（reports/general/16_KAJIMA.md L240-240）",
+  "evidence_ids": [
+   "C-KAJIMA-G-013",
+   "C-KAJIMA-GR-010"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "common_errors": "逆方向の動きを層構造の決定的な証拠と読みやすい。",
+  "conditions": "H-XG-01 の supports（V-KAJIMA-GR-009）は後ろ向き・グループ内の確認で、H-XG-01 は旧版（後継 H-ALL-G-05）である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q019",
+  "answer": "1,441÷3,780×100≒38.12%。",
+  "reasoning": "教材3.1・4.2（G16-0052）の値から計算する。（教材の節：4.2・3.1／原本単位：G16-0052）",
+  "prerequisites": [
+   "割合の計算"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "3.1"
+  ],
+  "original_location": "G16-0052（reports/general/16_KAJIMA.md L104-104）",
+  "evidence_ids": [
+   "C-KAJIMA-G-013",
+   "C-KAJIMA-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "外部売上の割合（約61.88%）と取り違えやすい。",
+  "conditions": "FY2020の値であり、他年度の割合は原本に示されていない。",
+  "check": {
+   "expr": "1441/3780*100",
+   "expected": "38.12",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q020",
+  "answer": "267÷2,408×100≒11.09%で、教材の「利益寄与は約11%」と一致する。",
+  "reasoning": "教材4.2・7.3（G16-0026）の値から計算する。（教材の節：4.2・7.3／原本単位：G16-0026）",
+  "prerequisites": [
+   "割合の計算"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "7.3"
+  ],
+  "original_location": "G16-0026（reports/general/16_KAJIMA.md L52-52）",
+  "evidence_ids": [
+   "C-KAJIMA-G-014",
+   "C-KAJIMA-G-015",
+   "C-KAJIMA-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "5セグメント利益の合計（2,401億円）と連結営業利益（2,408億円）を混同しやすい。どちらで割っても約11%である。",
+  "conditions": "出典単位は構成比などの算出を含むため証拠の強さが弱とされる。",
+  "check": {
+   "expr": "267/2408*100",
+   "expected": "11.09",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q021",
+  "answer": "外部売上の合計は4,308＋11,809＋927＋2,711＋10,918＝30,673億円（FY2025の売上高3兆673億円と一致）。10,918÷30,673×100≒35.59%で、教材の売上構成比35.6%と一致する。",
+  "reasoning": "教材4.2（G16-0026）の外部売上と5.3の売上高（G16-0020）から計算する。（教材の節：4.2・5.3／原本単位：G16-0026, G16-0020）",
+  "prerequisites": [
+   "割合の計算"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "5.3"
+  ],
+  "original_location": "G16-0026（reports/general/16_KAJIMA.md L52-52）; G16-0020（reports/general/16_KAJIMA.md L40-40）",
+  "evidence_ids": [
+   "C-KAJIMA-G-014",
+   "C-KAJIMA-G-015",
+   "C-KAJIMA-G-016",
+   "M-KAJIMA-G-001",
+   "M-KAJIMA-G-053",
+   "M-KAJIMA-G-002",
+   "M-KAJIMA-G-054",
+   "C-KAJIMA-G-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "セグメント利益の列で計算したり、セグメント間取引を含む売上で割ったりしやすい。",
+  "conditions": "構成比は外部売上で計算した値と読める。",
+  "check": {
+   "expr": "10918/(4308+11809+927+2711+10918)*100",
+   "expected": "35.59",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q022",
+  "answer": "誤り。売上構成比が35.6%で、利益寄与が約11%である（売上の器は大きいが利益寄与は小さい）。",
+  "reasoning": "教材4.2・7.3・17.3（G16-0026）による。（教材の節：4.2・17.3／原本単位：G16-0026）",
+  "prerequisites": [
+   "売上構成比と利益寄与の区別"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "17.3"
+  ],
+  "original_location": "G16-0026（reports/general/16_KAJIMA.md L52-52）",
+  "evidence_ids": [
+   "C-KAJIMA-G-014",
+   "C-KAJIMA-G-015",
+   "C-KAJIMA-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "二つの数値を入れ替えやすい（17.3の間違えやすい点）。",
+  "conditions": "FY2025の値。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q023",
+  "answer": "観測事実：海外セグメントの利益率は平均2.2%（0.4〜4.2%）で、利益の前年比の絶対値の中央値は42%と大きく振れる。FY2026上期も3.2%で、開発の売却増と建設の減益が同時に起きた。会社は金利上昇を理由に海外開発物件の売却件数を減らす見通しとし、ミャンマーの開発事業からの撤退を開示した。FY2025の売上構成比35.6%に対し利益寄与は約11%。考察：開発の「投資→売却・譲渡による回収」の循環は観察されるが、回収の時期は金融環境に左右される。",
+  "reasoning": "教材7.3（G16-0079, G16-0080, G16-0026）による。（教材の節：7.3・5.5／原本単位：G16-0079, G16-0080, G16-0026）",
+  "prerequisites": [
+   "開発事業の回収の仕組み"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "5.5"
+  ],
+  "original_location": "G16-0079（reports/general/16_KAJIMA.md L159-159）; G16-0080（reports/general/16_KAJIMA.md L160-160）; G16-0026（reports/general/16_KAJIMA.md L52-52）",
+  "evidence_ids": [
+   "C-GCN-G-017",
+   "C-KAJIMA-GR-005",
+   "C-KAJIMA-GR-006",
+   "C-KAJIMA-GR-009",
+   "C-KAJIMA-G-014",
+   "C-KAJIMA-G-015",
+   "C-KAJIMA-G-016"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-005"
+  ],
+  "common_errors": "海外の利益の振れを開発売却だけで説明しやすい（建設採算も要因）。",
+  "conditions": "考察は観測事実より一段弱い主張である。FY2026は上期実績と会社予想のみ。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q024",
+  "answer": "暫定的に supports。FY2026上期の海外利益率が3.2%で、要因説明に開発売却と建設採算の双方が現れた。通期FY2026〜28で最終判定する。",
+  "reasoning": "教材11.2・14.3（G16-0089）による。（教材の節：11.2・14.3／原本単位：G16-0089）",
+  "prerequisites": [
+   "検証の判定区分"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "14.3"
+  ],
+  "original_location": "G16-0089（reports/general/16_KAJIMA.md L179-179）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-GCN-G-005"
+  ],
+  "common_errors": "「暫定的」を落として確定した支持と答えやすい。",
+  "conditions": "上期だけの観察で、通期の実績で判定し直される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q025",
+  "answer": "引き金：米国・欧州の金利が高止まりし、開発物件の売却計画の変更が続くこと。帰結：海外セグメントの利益率は4.5%未満にとどまり（H-GCN-G-005）、投資計画の縮小（中計策定時から400億円減の前例）や事業からの撤退（ミャンマーの前例）が続く。反対に金利が低下し売却が進めば、海外利益は一時的に大きく振れる。",
+  "reasoning": "教材16.1（G16-0125, G16-0126）と5.5のミャンマー開発事業からの撤退（G16-0033）による。（教材の節：16.1・5.5／原本単位：G16-0125, G16-0126, G16-0033）",
+  "prerequisites": [
+   "条件付き将来像の読み方"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "5.5"
+  ],
+  "original_location": "G16-0125（reports/general/16_KAJIMA.md L256-256）; G16-0126（reports/general/16_KAJIMA.md L257-257）; G16-0033（reports/general/16_KAJIMA.md L61-61）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-006",
+   "C-KAJIMA-G-025",
+   "C-KAJIMA-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-005"
+  ],
+  "common_errors": "シナリオを予測と読みやすい。",
+  "conditions": "将来像は予測ではなく、引き金が起きた場合の条件付きの帰結である（G16-0122）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q026",
+  "answer": "民間の土木工事業の営業停止120日（2026-11-07〜2027-03-06）。国交省関東地方整備局が2026年10月23日に命じた。",
+  "reasoning": "教材5.7の表・3.2（G16-0036）による。（教材の節：5.7・3.2／原本単位：G16-0036）",
+  "prerequisites": [
+   "監督処分（営業停止）の意味"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "3.2"
+  ],
+  "original_location": "G16-0036（reports/general/16_KAJIMA.md L68-68）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-007",
+   "C-KAJIMA-G-043"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "公共の土木工事や全業種の停止と誤解しやすい。",
+  "conditions": "営業停止の受注・業績への影響額は開示されておらず未確認である（G16-0037）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q027",
+  "answer": "① 2020年12月22日　② 2億5,000万円　③ 無罪（「競争が存在しない状況」だったとして）",
+  "reasoning": "教材5.7の時系列表（G16-0071, G16-0036）による。（教材の節：5.7／原本単位：G16-0071, G16-0036）",
+  "prerequisites": [
+   "事件の時系列"
+  ],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "G16-0071（reports/general/16_KAJIMA.md L141-141）; G16-0036（reports/general/16_KAJIMA.md L68-68）",
+  "evidence_ids": [
+   "C-KAJIMA-G-042",
+   "C-KAJIMA-G-044",
+   "C-KAJIMA-G-045",
+   "C-KAJIMA-GR-007",
+   "C-KAJIMA-G-043"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "排除措置命令の日付を刑の確定日と混同しやすい。",
+  "conditions": "G16-0071は国会での質問者の主張（事実認定ではない）を含み、証拠の強さは弱とされる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q028",
+  "answer": "11月7日〜30日が24日、12月31日、1月31日、2月28日（2027年はうるう年でない）、3月1日〜6日が6日で、24＋31＋31＋28＋6＝120日。",
+  "reasoning": "教材5.7（G16-0036）の期間による。月の日数は一般的な暦による。（教材の節：5.7／原本単位：G16-0036）",
+  "prerequisites": [
+   "暦日の数え方"
+  ],
+  "textbook_sections": [
+   "5.7"
+  ],
+  "original_location": "G16-0036（reports/general/16_KAJIMA.md L68-68）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-007",
+   "C-KAJIMA-G-043"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "初日を数えずに119日としやすい。",
+  "conditions": "期間はFY2026上期（4〜9月）より後であり、上期実績には影響が現れない。",
+  "check": {
+   "expr": "24+31+31+28+6",
+   "expected": "120",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q029",
+  "answer": "時間遅れが事後対応（係争）だけで決まるなら、係争した鹿島は公取委の命令でも遅れるはずだが、公取委の命令は4社同日（2020-12-22）で遅れなかった。分岐は刑事確定を要件とする営業停止でのみ生じた（受入れ企業2019年、係争企業2026年）。判定は mixed で、法的経路の条件を明記した改訂版 H-KAJIMA-GR-02（v3、registered、未検証）が登録された。時間遅れの説明は「刑事確定を要件とする処分経路」と「係争という選択」の組み合わせへ移った。",
+  "reasoning": "教材8.3・12.2（G16-0088）と7.4の考察（G16-0082）による。（教材の節：8.3・12.2／原本単位：G16-0088, G16-0082）",
+  "prerequisites": [
+   "処分の法的経路の違い"
+  ],
+  "textbook_sections": [
+   "8.3",
+   "12.2"
+  ],
+  "original_location": "G16-0088（reports/general/16_KAJIMA.md L176-176）; G16-0082（reports/general/16_KAJIMA.md L164-164）",
+  "evidence_ids": [
+   "K-XG-007",
+   "C-KAJIMA-G-042",
+   "C-OBAYASHI-G2-020",
+   "C-TAISEI-G2-020"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-006",
+   "H-KAJIMA-GR-02"
+  ],
+  "common_errors": "公取委の命令も鹿島だけ遅れたと誤解しやすい。",
+  "conditions": "H-KAJIMA-GR-02 はリニア事件という一つの事件と刑事確定要件の経路という条件の下で述べられ、未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q030",
+  "answer": "イ",
+  "reasoning": "教材7.4（G16-0082）は、時間遅れは事件の性質ではなく「刑事確定を要件とする処分経路」と「係争という選択」の組み合わせで生じたとする。アは原本が否定した見方、ウは公取委の命令が4社同日（G16-0081）なので誤り、エは原本に記述がない。（教材の節：7.4・12.2／原本単位：G16-0081, G16-0082）",
+  "prerequisites": [
+   "処分の法的経路の違い"
+  ],
+  "textbook_sections": [
+   "7.4",
+   "12.2"
+  ],
+  "original_location": "G16-0081（reports/general/16_KAJIMA.md L163-163）; G16-0082（reports/general/16_KAJIMA.md L164-164）",
+  "evidence_ids": [
+   "C-GCN-G-020",
+   "V-KAJIMA-GR-005",
+   "C-KAJIMA-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-02"
+  ],
+  "common_errors": "旧版 H-KAJIMA-G-03 の「事件に内在する時間遅れ」を選びやすい。",
+  "conditions": "考察であり、同一事件内の観察にもとづく。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q031",
+  "answer": "誤り。営業停止の期間（2026-11-07〜2027-03-06）は上期より後で、FY2026は上期実績と会社予想しかなく、影響額も開示されていない。営業停止後に会社が営業利益予想を上方修正したという観察はあるが、業績影響は「未観測」であり、通期実績で検証される。",
+  "reasoning": "教材7.4（G16-0081, G16-0082）の注意、5.5の限界（G16-0037）、14.2（G16-0148）による。（教材の節：7.4・5.5・14.2／原本単位：G16-0081, G16-0082, G16-0037, G16-0148）",
+  "prerequisites": [
+   "観測の時点と範囲"
+  ],
+  "textbook_sections": [
+   "7.4",
+   "5.5",
+   "14.2"
+  ],
+  "original_location": "G16-0081（reports/general/16_KAJIMA.md L163-163）; G16-0082（reports/general/16_KAJIMA.md L164-164）; G16-0037（reports/general/16_KAJIMA.md L71-71）; G16-0148（reports/general/16_KAJIMA.md L297-297）",
+  "evidence_ids": [
+   "C-GCN-G-020",
+   "V-KAJIMA-GR-005",
+   "C-KAJIMA-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「未観測」を「影響が無い」と読みかえやすい（17.3）。",
+  "conditions": "シナリオCで通期の土木セグメント利益を見て判定する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q032",
+  "answer": "(1) FY2026の数値は上期実績と会社予想で、通期実績ではない。(2) 半期報告書は期中レビューで、監査ではない。(3) 営業停止の受注・業績への影響額は開示されておらず未確認である（半期報告書は重要な後発事象を「該当事項なし」とした）。",
+  "reasoning": "教材5.5の限界（G16-0037）と5.7（G16-0036）による。（教材の節：5.5・7.4／原本単位：G16-0037, G16-0036）",
+  "prerequisites": [
+   "監査とレビューの違い"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "7.4"
+  ],
+  "original_location": "G16-0037（reports/general/16_KAJIMA.md L71-71）; G16-0036（reports/general/16_KAJIMA.md L68-68）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-007",
+   "C-KAJIMA-G-043"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "会社予想を実績と同じ確かさで扱いやすい。",
+  "conditions": "通期実績の公表後に改めて確かめる必要がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q033",
+  "answer": "inconclusive。(1) 予測期間（2027〜2030）が未到来である。(2) 鹿島の事案は大型土木だが発注者は民間の鉄道会社で、処分も「民間の土木工事業」に対して行われたため、「準公共」に当たるかを事前に固定しないと判定できない。",
+  "reasoning": "教材11.2・10.3（G16-0090）による。（教材の節：11.2・10.3／原本単位：G16-0090）",
+  "prerequisites": [
+   "検証の判定区分"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "10.3"
+  ],
+  "original_location": "G16-0090（reports/general/16_KAJIMA.md L180-180）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-GCN-G-012"
+  ],
+  "common_errors": "大型土木なので supports と考えやすい。",
+  "conditions": "「準公共」の定義を事前に固定する必要がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q034",
+  "answer": "監査等委員会設置会社への移行と、執行役員からも社長を選べる定款変更（賛成率95.76%）。",
+  "reasoning": "教材5.6（G16-0035）による。（教材の節：5.6・3.2／原本単位：G16-0035）",
+  "prerequisites": [
+   "監査等委員会設置会社の意味"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "3.2"
+  ],
+  "original_location": "G16-0035（reports/general/16_KAJIMA.md L65-65）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "指名委員会等設置会社と混同しやすい。",
+  "conditions": "制度変更が実際の権限配分を変えるかは今後の開示で確認する必要がある（G16-0053）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q035",
+  "answer": "経緯：代表取締役社長が2026年1月23日に逝去し、1月27日に代表取締役会長が会長兼社長に就いた。2月12日の取締役会で常務執行役員・横浜支店長を4月1日付で副社長、総会後に社長とすることが決まった。評価：計画的な交代ではなく外生的な出来事から始まり、後任は既存の昇進経路（支店長経験者）から選ばれ、選定の範囲は従来型にとどまる。同時に定款変更と監査等委員会設置会社への移行で、制度面では監督と執行の分離が進められた。未解明：制度変更が実際の権限配分を変えるかは今後の開示で確認する必要がある。",
+  "reasoning": "教材5.6（G16-0034）、6.3（G16-0053）、17.1（G16-0138）による。（教材の節：5.6・6.3・17.1／原本単位：G16-0034, G16-0053, G16-0138）",
+  "prerequisites": [
+   "経営陣の交代と統治制度"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "6.3",
+   "17.1"
+  ],
+  "original_location": "G16-0034（reports/general/16_KAJIMA.md L64-64）; G16-0053（reports/general/16_KAJIMA.md L107-107）; G16-0138（reports/general/16_KAJIMA.md L279-279）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-001",
+   "C-KAJIMA-GR-002",
+   "C-KAJIMA-G-035",
+   "C-KAJIMA-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "制度変更をもって実際の統治が変わったと結論しやすい。",
+  "conditions": "原本は制度変更の効果を評価していない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q036",
+  "answer": "建築管理本部長・関西支店長を経て社長となった、支店長（建築）経験型。同業4社と共通する。",
+  "reasoning": "教材4.3・15.1（G16-0047）による。（教材の節：4.3・15.1／原本単位：G16-0047）",
+  "prerequisites": [
+   "経営者の経歴の型"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "15.1"
+  ],
+  "original_location": "G16-0047（reports/general/16_KAJIMA.md L95-95）",
+  "evidence_ids": [
+   "C-KAJIMA-G-036",
+   "C-KAJIMA-GR-001",
+   "C-GCN-G-027",
+   "X-GCN-G-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "鹿島固有の経歴の型と誤解しやすい。",
+  "conditions": "トップの経歴という変数は企業差を説明しない、という見方がシナリオDで使われる（G16-0130）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q037",
+  "answer": "純利益1,773億円（過去最高、前期1,258億円）、ROE13.3%、期末PER15.6倍。",
+  "reasoning": "教材5.4（G16-0025）と1.2・17.1の結論1（G16-0133）による。（教材の節：5.4／原本単位：G16-0025, G16-0133）",
+  "prerequisites": [
+   "ROE・PERの意味"
+  ],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "G16-0025（reports/general/16_KAJIMA.md L51-51）; G16-0133（reports/general/16_KAJIMA.md L274-274）",
+  "evidence_ids": [
+   "C-KAJIMA-G-028",
+   "M-KAJIMA-G-063",
+   "M-KAJIMA-G-064",
+   "C-KAJIMA-G-001",
+   "C-KAJIMA-G-049",
+   "C-KAJIMA-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2026の純利益予想1,700億円と混同しやすい。",
+  "conditions": "FY2025（2025-04〜2026-03）の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q038",
+  "answer": "(1,773−1,258)÷1,258×100≒40.94%。",
+  "reasoning": "教材5.4（G16-0025）の値から計算する。（教材の節：5.4／原本単位：G16-0025）",
+  "prerequisites": [
+   "増加率の計算"
+  ],
+  "textbook_sections": [
+   "5.4"
+  ],
+  "original_location": "G16-0025（reports/general/16_KAJIMA.md L51-51）",
+  "evidence_ids": [
+   "C-KAJIMA-G-028",
+   "M-KAJIMA-G-063",
+   "M-KAJIMA-G-064"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母を当期の1,773億円にしやすい（その場合約29.05%）。",
+  "conditions": "原本自体はこの増加率を示していない。教材の値からの計算である。",
+  "check": {
+   "expr": "(1773-1258)/1258*100",
+   "expected": "40.94",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q039",
+  "answer": "30,673÷14,850≒2.07倍で、「約2.1倍」と整合する。",
+  "reasoning": "教材5.3（G16-0020）の値から計算する。（教材の節：5.3／原本単位：G16-0020）",
+  "prerequisites": [
+   "倍率の計算"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G16-0020（reports/general/16_KAJIMA.md L40-40）",
+  "evidence_ids": [
+   "M-KAJIMA-G-001",
+   "M-KAJIMA-G-053",
+   "M-KAJIMA-G-002",
+   "M-KAJIMA-G-054",
+   "C-KAJIMA-G-022"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加率（約107%）と倍率を混同しやすい。",
+  "conditions": "連結範囲の変化や収益認識基準の変更は調整していない（G16-0117）。",
+  "check": {
+   "expr": "30673/14850",
+   "expected": "2.07",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q040",
+  "answer": "最大はFY2023の1,237億円、最小はFY2022の−291億円で、差は1,528億円。原本は、工事の入金時期と開発資産の積み上げ・売却時期が利益とずれるためと考えるが、運転資本と開発支出の内訳は未精査で、推論の段階にとどまる。",
+  "reasoning": "教材5.3の表（G16-0044）と6.2・14.2（G16-0045）による。（教材の節：5.3・6.2・14.2／原本単位：G16-0044, G16-0045）",
+  "prerequisites": [
+   "営業CFと利益の違い"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "6.2",
+   "14.2"
+  ],
+  "original_location": "G16-0044（reports/general/16_KAJIMA.md L86-86）; G16-0045（reports/general/16_KAJIMA.md L89-89）",
+  "evidence_ids": [
+   "C-KAJIMA-G-030",
+   "C-KAJIMA-G-031"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "負の値を読み落として差を946億円（1,237−291）としやすい。",
+  "conditions": "営業CFの振れの原因は推論で、確かめられていない。",
+  "check": {
+   "expr": "1237-(-291)",
+   "expected": "1528",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q041",
+  "answer": "鹿島では、政策保有株式の売却が小規模のまま配当性向が引き上げられた。FY2025の売却額210億円に対し、配当540億円・自己株式取得200億円で、還元は売却額を大きく上回る。したがって還元の拡大は売却を原資とする再配分ではない（K-GCN-G-014、X-GCN-G-013）。",
+  "reasoning": "教材6.2（G16-0046, G16-0028）と12.4（G16-0097）による。（教材の節：6.2・12.4・15.1／原本単位：G16-0046, G16-0028, G16-0097）",
+  "prerequisites": [
+   "株主還元と資産売却の関係"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "12.4",
+   "15.1"
+  ],
+  "original_location": "G16-0046（reports/general/16_KAJIMA.md L90-90）; G16-0028（reports/general/16_KAJIMA.md L54-54）; G16-0097（reports/general/16_KAJIMA.md L189-189）",
+  "evidence_ids": [
+   "K-GCN-G-014",
+   "X-GCN-G-013",
+   "C-KAJIMA-G-027"
+  ],
+  "hypothesis_ids": [
+   "H-SHIMIZU-G-03"
+  ],
+  "common_errors": "政策保有株式の売却目標（3年で約900億円）があることから、売却が原資だと考えやすい。",
+  "conditions": "後継版 H-SHIMIZU-GR-02 は清水に限定されており、「鹿島に当てはまらない」はそのまま成り立つ（12.5、影響なし）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q042",
+  "answer": "(540＋200)÷210≒3.52倍。",
+  "reasoning": "教材5.4・6.2（G16-0028）の値から計算する。（教材の節：5.4・6.2／原本単位：G16-0028）",
+  "prerequisites": [
+   "倍率の計算"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "6.2"
+  ],
+  "original_location": "G16-0028（reports/general/16_KAJIMA.md L54-54）",
+  "evidence_ids": [
+   "C-KAJIMA-G-027"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "配当だけ（約2.57倍）で計算しやすい。",
+  "conditions": "原本自体はこの倍率を示していない。還元が売却原資でないという考察（G16-0046）の数値的な裏づけとして使う。",
+  "check": {
+   "expr": "(540+200)/210",
+   "expected": "3.52",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q043",
+  "answer": "配当性向40%目安、ROE13.3%（株主資本コスト約8%）、D/Eレシオ0.7倍程度、政策保有株式は2027年3月期末までに連結純資産の20%未満（3年で約900億円の売却）。",
+  "reasoning": "教材5.9・3.1（G16-0041）による。（教材の節：5.9・3.1／原本単位：G16-0041）",
+  "prerequisites": [
+   "配当性向・D/Eレシオの意味"
+  ],
+  "textbook_sections": [
+   "5.9",
+   "3.1"
+  ],
+  "original_location": "G16-0041（reports/general/16_KAJIMA.md L81-81）",
+  "evidence_ids": [
+   "C-KAJIMA-G-023",
+   "C-GCN-G-025",
+   "M-KAJIMA-G-066",
+   "C-KAJIMA-G-026"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2025の実績配当性向46.5%を方針値と取り違えやすい。",
+  "conditions": "方針・目標であり、実現は今後の開示で確かめる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q044",
+  "answer": "(2,800＋6,100)÷11,600×100≒76.72%。R&Dは600億円（約5%）にとどまり、投資の大半は開発事業である。この構造は同業4社にも共通する（クラスタ仮説 H-GCN-G-007）。",
+  "reasoning": "教材5.9の投資表（G16-0042）と5.10・9.4（G16-0067）による。（教材の節：5.9・5.10／原本単位：G16-0042, G16-0067）",
+  "prerequisites": [
+   "投資配分の読み方"
+  ],
+  "textbook_sections": [
+   "5.9",
+   "5.10"
+  ],
+  "original_location": "G16-0042（reports/general/16_KAJIMA.md L82-82）; G16-0067（reports/general/16_KAJIMA.md L133-133）",
+  "evidence_ids": [
+   "C-KAJIMA-G-025",
+   "C-KAJIMA-G-024",
+   "C-KAJIMA-G-061",
+   "C-GCN-G-023",
+   "V-GCN-G-008"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-007"
+  ],
+  "common_errors": "回収額（1,300億円・5,400億円）を足してしまいやすい。",
+  "conditions": "投資総額は策定時から400億円減っている。",
+  "check": {
+   "expr": "(2800+6100)/11600*100",
+   "expected": "76.72",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q045",
+  "answer": "600÷11,600×100≒5.17%（原本の「約5%」）。",
+  "reasoning": "教材5.10（G16-0067）・5.9（G16-0042）の値から計算する。（教材の節：5.10／原本単位：G16-0067, G16-0042）",
+  "prerequisites": [
+   "割合の計算"
+  ],
+  "textbook_sections": [
+   "5.10"
+  ],
+  "original_location": "G16-0067（reports/general/16_KAJIMA.md L133-133）; G16-0042（reports/general/16_KAJIMA.md L82-82）",
+  "evidence_ids": [
+   "C-KAJIMA-G-061",
+   "C-GCN-G-023",
+   "V-GCN-G-008",
+   "C-KAJIMA-G-025",
+   "C-KAJIMA-G-024"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "研究開発費の売上高比（約0.79%）と混同しやすい。",
+  "conditions": "研究開発費/売上高と投資計画に占めるR&Dの比率は別の指標である。",
+  "check": {
+   "expr": "600/11600*100",
+   "expected": "5.17",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q046",
+  "answer": "ア",
+  "reasoning": "教材9.2・17.2（G16-0087, G16-0100）：H-KAJIMA-GR-01 は登録済み（registered）で、原本本文の時点では未検証。作成者は自ら検証しない。イ・エのような判定は本文の時点で付いていない。ウの棄却は誤り。（教材の節：9.1・9.2・17.2／原本単位：G16-0087, G16-0100）",
+  "prerequisites": [
+   "仮説の状態の区分"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.2",
+   "17.2"
+  ],
+  "original_location": "G16-0087（reports/general/16_KAJIMA.md L175-175）; G16-0100（reports/general/16_KAJIMA.md L194-194）",
+  "evidence_ids": [
+   "K-XG-001"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-01"
+  ],
+  "common_errors": "改訂版を「反例を受けて改良された＝支持された」と考えやすい。付録の台帳上の後日の inconclusive の記録と本文の時点を混同しやすい。",
+  "conditions": "付録の台帳上の現状では、その後 inconclusive の検証が1件記録されているが、原本本文の時点では未検証である（9.1）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q047",
+  "answer": "原本には「自らが作成した仮説は自ら検証しない」という独立性の規則があり、二つの改訂版は本タスク（W5）で作成されたため、作成者は検証しない。FY2026〜FY2028の実績と次のコスト局面で検証される。",
+  "reasoning": "教材10.1（G16-0008, G16-0100）、14.3（G16-0100）、17.1（G16-0139）による。（教材の節：10.1・14.3・17.1／原本単位：G16-0008, G16-0100, G16-0139）",
+  "prerequisites": [
+   "検証の独立性"
+  ],
+  "textbook_sections": [
+   "10.1",
+   "14.3",
+   "17.1"
+  ],
+  "original_location": "G16-0008（reports/general/16_KAJIMA.md L16-16）; G16-0100（reports/general/16_KAJIMA.md L194-194）; G16-0139（reports/general/16_KAJIMA.md L282-282）",
+  "evidence_ids": [
+   "K-KAJIMA-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-01",
+   "H-KAJIMA-GR-02"
+  ],
+  "common_errors": "データ不足だけが理由だと答えやすい。",
+  "conditions": "検証は作成者以外が、仮説登録後のデータで行う必要がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q048",
+  "answer": "H-KAJIMA-GR-01、H-KAJIMA-GR-02（本タスクで作成したため自ら検証しない）、H-GCN-G-012（予測期間が未到来）、H-GCN-G-004・H-GCN-G-006・H-GCN-G-016 の未来期間の予測（FY2026〜FY2028）。",
+  "reasoning": "教材14.3（G16-0100）による。（教材の節：14.3・9.1／原本単位：G16-0100）",
+  "prerequisites": [
+   "仮説の状態の区分"
+  ],
+  "textbook_sections": [
+   "14.3",
+   "9.1"
+  ],
+  "original_location": "G16-0100（reports/general/16_KAJIMA.md L194-194）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-01",
+   "H-KAJIMA-GR-02",
+   "H-GCN-G-012",
+   "H-GCN-G-004",
+   "H-GCN-G-006",
+   "H-GCN-G-016"
+  ],
+  "common_errors": "H-GCN-G-012 は inconclusive の判定が付いているので未検証から外しやすい。",
+  "conditions": "未来期間の予測は、FY2026〜FY2028の実績が出るまで検証できない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q049",
+  "answer": "反例5件の原点再検証、未検証だった登録仮説6件の検証、改訂版2件（H-KAJIMA-GR-01、H-KAJIMA-GR-02）、反例候補1件（K-KAJIMA-GR-001）。",
+  "reasoning": "教材1.2・17.1（G16-0139）による。（教材の節：1.2・17.1／原本単位：G16-0139）",
+  "prerequisites": [
+   "研究の段階"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "17.1"
+  ],
+  "original_location": "G16-0139（reports/general/16_KAJIMA.md L282-282）",
+  "evidence_ids": [
+   "K-KAJIMA-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "反例5件と登録仮説6件を入れ替えやすい。",
+  "conditions": "改訂版は未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q050",
+  "answer": "① H-GCN-G-004　② H-GCN-G-005　③ H-GCN-G-006　④ H-GCN-G-007",
+  "reasoning": "教材8.2・9.1（G16-0083〜G16-0086）による。（教材の節：8.2・9.1／原本単位：G16-0083, G16-0084, G16-0085, G16-0086）",
+  "prerequisites": [
+   "仮説の版と系譜"
+  ],
+  "textbook_sections": [
+   "8.2",
+   "9.1"
+  ],
+  "original_location": "G16-0083（reports/general/16_KAJIMA.md L169-169）; G16-0084（reports/general/16_KAJIMA.md L170-170）; G16-0085（reports/general/16_KAJIMA.md L171-171）; G16-0086（reports/general/16_KAJIMA.md L172-172）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-001",
+   "K-GCN-G-005",
+   "M-GCN-G-020",
+   "V-KAJIMA-GR-002",
+   "K-GCN-G-009",
+   "V-KAJIMA-GR-003",
+   "K-GCN-G-006",
+   "V-XG-019",
+   "X-XG-036"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-G-01",
+   "H-KAJIMA-G-02",
+   "H-KAJIMA-G-03",
+   "H-KAJIMA-G-04",
+   "H-GCN-G-004",
+   "H-GCN-G-005",
+   "H-GCN-G-006",
+   "H-GCN-G-007"
+  ],
+  "common_errors": "番号の対応を一つずらしやすい。",
+  "conditions": "4つの初期仮説はいずれも旧版である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q051",
+  "answer": "ア",
+  "reasoning": "教材11.3の表：K-GCN-G-005／H-KAJIMA-G-01（V-KAJIMA-GR-001）は contradicts（G16-0083）。イ（G16-0084）、ウ（G16-0085）、エ（G16-0087）はいずれも mixed。（教材の節：11.1・11.3／原本単位：G16-0083, G16-0084, G16-0085, G16-0087）",
+  "prerequisites": [
+   "検証の判定区分"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "11.3"
+  ],
+  "original_location": "G16-0083（reports/general/16_KAJIMA.md L169-169）; G16-0084（reports/general/16_KAJIMA.md L170-170）; G16-0085（reports/general/16_KAJIMA.md L171-171）; G16-0087（reports/general/16_KAJIMA.md L175-175）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-001",
+   "K-GCN-G-005",
+   "M-GCN-G-020",
+   "V-KAJIMA-GR-002",
+   "K-GCN-G-009",
+   "V-KAJIMA-GR-003",
+   "K-GCN-G-006",
+   "K-XG-001"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-G-01"
+  ],
+  "common_errors": "W2の判定（H-KAJIMA-G-01 は mixed）と原点再検証の判定を混同しやすい。",
+  "conditions": "contradicts は「鹿島固有の機構としては支持されない」という意味である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q052",
+  "answer": "「足りる」は、FY2014→16の急増の説明についてで、共通局面と損失年（FY2014）の反動の合成として H-GCN-G-004 で説明でき、追加改訂は不要という意味。「説明されない」は、FY2021〜23の鹿島の正の残差（共通成分より+1.8〜+2.3pt）についてで、これは損失年に限らない企業固有成分であり、H-GCN-G-004 の機構（企業固有成分は損失計上が集中する年に限られる）では説明できない。後者は知見2と、共通モデルとの差の(1)につながる。",
+  "reasoning": "教材11.1の「ここが重要」（G16-0083）、7.2（G16-0076）、13.5（G16-0121）による。（教材の節：11.1・7.2・13.5／原本単位：G16-0083, G16-0076, G16-0121）",
+  "prerequisites": [
+   "共通局面と企業固有成分"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "7.2",
+   "13.5"
+  ],
+  "original_location": "G16-0083（reports/general/16_KAJIMA.md L169-169）; G16-0076（reports/general/16_KAJIMA.md L154-154）; G16-0121（reports/general/16_KAJIMA.md L245-245）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-001",
+   "K-GCN-G-005",
+   "M-GCN-G-020",
+   "C-GCN-G-026",
+   "C-GCN-G-006",
+   "V-KAJIMA-GR-004",
+   "C-KAJIMA-GR-012"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-004",
+   "H-KAJIMA-G-01",
+   "H-KAJIMA-GR-01"
+  ],
+  "common_errors": "二つの記述を矛盾と読みやすい。",
+  "conditions": "FY2021〜23の正の残差を κ・P で説明しようとするのは未検証の H-KAJIMA-GR-01 である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q053",
+  "answer": "H-KAJIMA-G-02（V-KAJIMA-GR-002）：予測1（海外利益は売上比率ほど増えない）の不成立は変わらないが、金融環境悪化時に回収時期が後ろ倒しになる予測3は、FY2026の売却計画変更とミャンマー撤退と整合した。H-KAJIMA-G-03（V-KAJIMA-GR-003）：時間遅れが事件に内在するという部分は不成立で、業績ではなく受注制約として現れるという部分は暫定的に整合した。",
+  "reasoning": "教材11.1・11.3（G16-0084, G16-0085）による。（教材の節：11.1・11.3／原本単位：G16-0084, G16-0085）",
+  "prerequisites": [
+   "mixed の意味"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "11.3"
+  ],
+  "original_location": "G16-0084（reports/general/16_KAJIMA.md L170-170）; G16-0085（reports/general/16_KAJIMA.md L171-171）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-002",
+   "K-GCN-G-009",
+   "V-KAJIMA-GR-003",
+   "K-GCN-G-006"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-G-02",
+   "H-KAJIMA-G-03"
+  ],
+  "common_errors": "どちらの予測が成り立ったかを取り違えやすい。",
+  "conditions": "いずれも旧版の仮説で、後継版（H-GCN-G-005、H-GCN-G-006→H-KAJIMA-GR-02 など）がある。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q054",
+  "answer": "総合建設と空調設備に共通する帯で、電気通信工事には当てはまらない（V-XG-019、X-XG-036）。研究開発費/売上高は5社で0.63〜1.12%に収まり、投資の大半は開発事業という構造が同業4社にも共通する。",
+  "reasoning": "教材11.1・15.2（G16-0086）と9.4（G16-0067）による。（教材の節：11.1・9.4・15.2／原本単位：G16-0086, G16-0067）",
+  "prerequisites": [
+   "クラスタ仮説の適用範囲"
+  ],
+  "textbook_sections": [
+   "11.1",
+   "9.4",
+   "15.2"
+  ],
+  "original_location": "G16-0086（reports/general/16_KAJIMA.md L172-172）; G16-0067（reports/general/16_KAJIMA.md L133-133）",
+  "evidence_ids": [
+   "V-XG-019",
+   "X-XG-036",
+   "C-KAJIMA-G-061",
+   "C-GCN-G-023",
+   "V-GCN-G-008"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-007",
+   "H-KAJIMA-G-04"
+  ],
+  "common_errors": "総合建設の結果を他業種にもそのまま広げやすい。",
+  "conditions": "H-KAJIMA-G-04 は V-GCN-G-008 で supports となった後にクラスタ仮説へ改訂された。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q055",
+  "answer": "鹿島では年次効果を除いた特命比率の変化が翌期の利益率変化と r=+0.69（FY2014除外で+0.54）で、反証条件の閾値0.4を超えた。しかし他4社は翌期で逆符号、プールでは−0.11で、5社×3通りのずれの15通りの比較のうち1つが偶然超えた可能性が高い。そのため反例候補 K-KAJIMA-GR-001（open）として登録し、反証条件の定義（プールか企業別か、多重比較の扱い）を発見元に返した。また、H-TAKENAKA-G-01（特命比率の先行性）はプールで無関係として棄却されていたが、K-KAJIMA-GR-001 はその棄却の判断が企業別の読みに対して頑健でないことを示すとされた。",
+  "reasoning": "教材12.3・11.2・10.2（G16-0091, G16-0096）による。（教材の節：12.3・11.2・10.2／原本単位：G16-0091, G16-0096）",
+  "prerequisites": [
+   "多重比較",
+   "相関の閾値"
+  ],
+  "textbook_sections": [
+   "12.3",
+   "11.2",
+   "10.2"
+  ],
+  "original_location": "G16-0091（reports/general/16_KAJIMA.md L181-181）; G16-0096（reports/general/16_KAJIMA.md L188-188）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-014",
+   "X-GCN-G-002",
+   "V-GCN-G-015"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-016",
+   "H-TAKENAKA-G-01"
+  ],
+  "common_errors": "r=+0.69 という値だけを見て反例確定と読みやすい。",
+  "conditions": "本文では open だが、監査台帳から自動生成された状況欄では独立再検証 V-KRV-G-006 が mixed（真の反例）とされ、記述の時点が異なる（12.3）。判定は反証条件の定義に依存する（14.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q056",
+  "answer": "15×0.05＝0.75個。比較の数が多いと、関係がなくても1つ程度は偶然閾値を超えることが珍しくない。原本は5社×3通りのずれで15通りの比較を行い、そのうち1つ（鹿島の翌期）だけが閾値を超え、他4社は逆符号・プールでは−0.11だったため、偶然超えた可能性が高いと判断した。",
+  "reasoning": "仮定値による期待値は 15×0.05＝0.75。考え方は教材10.2の「多重比較とは」と12.3（G16-0091）、13.6の小標本・多重比較の限界（G16-0120）による。（教材の節：10.2・12.3／原本単位：G16-0091, G16-0120）",
+  "prerequisites": [
+   "期待値",
+   "多重比較"
+  ],
+  "textbook_sections": [
+   "10.2",
+   "12.3"
+  ],
+  "original_location": "G16-0091（reports/general/16_KAJIMA.md L181-181）; G16-0120（reports/general/16_KAJIMA.md L242-242）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-014",
+   "V-KAJIMA-GR-008"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-016"
+  ],
+  "common_errors": "1つでも閾値を超えれば反例が確定すると考えやすい。",
+  "conditions": "5%と独立性は教材用の仮定値であり、原本はこの確率を示していない。原本の判断は他社の逆符号とプールの結果もあわせたものである。",
+  "check": {
+   "expr": "15*0.05",
+   "expected": "0.75",
+   "tolerance": 0
+  },
+  "assumed_values_note": "比較1回あたりの偶然の超過確率5%と、比較の独立性は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G16-Q057",
+  "answer": "supports。弾性はFY2016→FY2025で0.64、前半（FY2016→FY2021）0.37、後半（FY2021→FY2025）1.11で、4〜5年の窓でも予測の0.3以上を維持した。",
+  "reasoning": "教材6.4（G16-0064）・11.2（G16-0093）による。（教材の節：6.4・11.2／原本単位：G16-0064, G16-0093）",
+  "prerequisites": [
+   "弾性の意味"
+  ],
+  "textbook_sections": [
+   "6.4",
+   "11.2"
+  ],
+  "original_location": "G16-0064（reports/general/16_KAJIMA.md L126-126）; G16-0093（reports/general/16_KAJIMA.md L183-183）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-010",
+   "C-KAJIMA-G-046"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "後半の1.11を全期間の値と取り違えやすい。",
+  "conditions": "内部成長型の構造や時間外労働の上限規制への対応と矛盾しないが、因果は未検証である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q058",
+  "answer": "弾性＝5÷10＝0.5で、0.3以上を満たす。",
+  "reasoning": "教材3.3の定義（連結人員の変化率に対する本体人員の変化率の比）を仮定値に当てはめる。基準0.3以上は11.2（G16-0093）による。（教材の節：3.3・6.4・11.2／原本単位：G16-0064, G16-0093）",
+  "prerequisites": [
+   "弾性の計算"
+  ],
+  "textbook_sections": [
+   "3.3",
+   "6.4",
+   "11.2"
+  ],
+  "original_location": "G16-0064（reports/general/16_KAJIMA.md L126-126）; G16-0093（reports/general/16_KAJIMA.md L183-183）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-010",
+   "C-KAJIMA-G-046"
+  ],
+  "hypothesis_ids": [
+   "H-XG-02"
+  ],
+  "common_errors": "分子と分母を逆にして2.0としやすい。",
+  "conditions": "10%・5%は教材用の仮定値。原本の鹿島の値（0.64など）の算出方法の細部は教材に示されていないので、この簡単な比とは一致しない場合がある。",
+  "check": {
+   "expr": "5/10",
+   "expected": "0.5",
+   "tolerance": 0
+  },
+  "assumed_values_note": "連結人員+10%、本体人員+5%は教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G16-Q059",
+  "answer": "後ろ向きの確認は、仮説を作るときに見たデータで仮説を確かめる面があり、仮説登録後の新しいデータで予測を当てた検証ではない。そのため supports でも、新しいデータでの予測の検証より弱い。",
+  "reasoning": "教材10.3（G16-0092, G16-0094）と16.2の手順7による。（教材の節：10.3・16.2／原本単位：G16-0092, G16-0094）",
+  "prerequisites": [
+   "予測の固定と後ろ向きの確認"
+  ],
+  "textbook_sections": [
+   "10.3",
+   "16.2"
+  ],
+  "original_location": "G16-0092（reports/general/16_KAJIMA.md L182-182）; G16-0094（reports/general/16_KAJIMA.md L184-184）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-XG-05"
+  ],
+  "common_errors": "supports を確立した法則と読みやすい。",
+  "conditions": "原本は反例候補 K-KAJIMA-GR-001 について、局面前に予測を固定して再検証するとしている（G16-0132）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q060",
+  "answer": "誤り。V-KAJIMA-GR-011 はリニア事件という同一事件内の後ろ向き確認による supports で、H-XG-05 は登録済みの仮説にとどまる。関連する改訂版 H-KAJIMA-GR-02 も、一つの事件と刑事確定要件の経路という条件の下で述べられている。",
+  "reasoning": "教材11.2・10.3（G16-0094）と14.3（G16-0088）による。（教材の節：11.2・10.3・14.3／原本単位：G16-0094, G16-0088）",
+  "prerequisites": [
+   "仮説と法則の区別"
+  ],
+  "textbook_sections": [
+   "11.2",
+   "10.3",
+   "14.3"
+  ],
+  "original_location": "G16-0094（reports/general/16_KAJIMA.md L184-184）; G16-0088（reports/general/16_KAJIMA.md L176-176）",
+  "evidence_ids": [
+   "K-XG-007",
+   "C-KAJIMA-G-042",
+   "C-OBAYASHI-G2-020",
+   "C-TAISEI-G2-020"
+  ],
+  "hypothesis_ids": [
+   "H-XG-05",
+   "H-KAJIMA-GR-02"
+  ],
+  "common_errors": "supports を一般法則の確立と読みかえやすい。",
+  "conditions": "原本の研究結果を強めない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q061",
+  "answer": "ア",
+  "reasoning": "教材12.5・10.1（G16-0101）：作成者でない担当が、本文が引用する旧版と後継版の差分が本文の記述に与える影響を台帳と本文にもとづいて確認した。仮説の再検証は行っておらず、本文そのものは変更していない。要約は影響なし1件・限定1件・結論に影響0件（G16-0104）。イ・ウ・エはいずれも教材の記述に反する。（教材の節：12.5・10.1／原本単位：G16-0101, G16-0104）",
+  "prerequisites": [
+   "検証と影響確認の違い"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "10.1"
+  ],
+  "original_location": "G16-0101（reports/general/16_KAJIMA.md L199-199）; G16-0104（reports/general/16_KAJIMA.md L206-206）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "影響確認を仮説の再検証と混同しやすい。",
+  "conditions": "後継版の登録は本文執筆後である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q062",
+  "answer": "旧版にもとづくシナリオAでは「親会社建築の利益率が下がっても国内関係会社は下がらない」「逆の動きなら仮説は反証される」とされたが、これは後継版の予測・反証条件ではない。後継版 H-ALL-G-05（v2、registered、未検証）は、圧縮の深さを契約単位で固定価格の残余リスクを負う比率（直接の固定価格契約、スライド条項のない手持ち工事）で説明し、専門工事層でも最初の2年で1pt超低下しうる（約2年で反発、k=2）とする。そのため国内関係会社も最初の2年は低下しうるため、判定は総合建設5社と専門工事5社の2年累計低下の中央値の比較で行い、グループ内の逆方向の動きの有無は反証条件にならない。知見2の考察（残高の厚さより受注方法と契約上の位置・価格改定の可否が効く）は後継版の主変数と同方向で、そのまま成り立つ（影響は限定）。",
+  "reasoning": "教材12.5の行2（G16-0103）、9.2の注意、16.1のシナリオA（G16-0124）による。（教材の節：12.5・9.2・16.1／原本単位：G16-0103, G16-0124）",
+  "prerequisites": [
+   "仮説の版の管理"
+  ],
+  "textbook_sections": [
+   "12.5",
+   "9.2",
+   "16.1"
+  ],
+  "original_location": "G16-0103（reports/general/16_KAJIMA.md L204-204）; G16-0124（reports/general/16_KAJIMA.md L253-253）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01",
+   "H-ALL-G-05",
+   "H-KAJIMA-GR-01"
+  ],
+  "common_errors": "旧版の反証条件をそのまま使い続けやすい。",
+  "conditions": "後継版は未検証。旧版 H-XG-01 には電気通信工事の部分について V-KRV-G-008 の contradicts が記録されている。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q063",
+  "answer": "鹿島の受注+21〜27%の4事例で、利益率の3pt以上の低下がなかった（K-GCN-G-004、X-GCN-G-006）ことが反例となり、棄却された（H-GCN-G-008、V-GCN-G-009）。これは、受注量そのものではなく手持ち工事の採算と共通局面が利益率を決めるという H-GCN-G-011 の見方と同じ方向である。",
+  "reasoning": "教材12.4（G16-0095）と9.4・16.1（G16-0132）による。（教材の節：12.4・8.2／原本単位：G16-0095, G16-0132）",
+  "prerequisites": [
+   "反例による棄却"
+  ],
+  "textbook_sections": [
+   "12.4",
+   "8.2"
+  ],
+  "original_location": "G16-0095（reports/general/16_KAJIMA.md L187-187）; G16-0132（reports/general/16_KAJIMA.md L269-269）",
+  "evidence_ids": [
+   "K-GCN-G-004",
+   "X-GCN-G-006",
+   "V-GCN-G-009",
+   "K-KAJIMA-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-TAISEI-G-01",
+   "H-GCN-G-008",
+   "H-GCN-G-011"
+  ],
+  "common_errors": "棄却された仮説の主張そのものを正しいものとして覚えやすい。",
+  "conditions": "棄却された主張そのものは学習対象ではなく、棄却の理由を理解する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q064",
+  "answer": "c(t)：業界共通の需給・コスト局面（駆動差、温度差に相当）。B：固定価格の在庫＝手持ち工事残高（容量）。κ：競争受注比率、P：契約上の位置・価格改定の可否（いずれも伝達の抵抗）。D：開発資産の投資→賃貸→売却（並列経路、駆動は金利 r）。τL：法的遅延（遅れ。刑事確定要件の経路では係争により約8年、行政処分先行の経路ではゼロ）。",
+  "reasoning": "教材13.3の変数表（G16-0105〜G16-0110）による。（教材の節：13.3／原本単位：G16-0105, G16-0106, G16-0107, G16-0108, G16-0110）",
+  "prerequisites": [
+   "熱回路の類推（温度差・容量・抵抗）"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G16-0105（reports/general/16_KAJIMA.md L212-212）; G16-0106（reports/general/16_KAJIMA.md L213-213）; G16-0107（reports/general/16_KAJIMA.md L214-214）; G16-0108（reports/general/16_KAJIMA.md L215-215）; G16-0110（reports/general/16_KAJIMA.md L217-217）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-KAJIMA-GR-012",
+   "V-KAJIMA-GR-004",
+   "C-KAJIMA-GR-004",
+   "V-KAJIMA-GR-009",
+   "C-GCN-G-017",
+   "C-KAJIMA-GR-006"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-01"
+  ],
+  "common_errors": "B（容量）と κ・P（抵抗）の役割を入れ替えやすい。",
+  "conditions": "熱回路の語彙は変数の役割を整理するためにだけ使われる。κ・P の役割は未検証の H-KAJIMA-GR-01 に依存する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q065",
+  "answer": "① 年次共通　② 損失計上年　③ 価格改定　④ 仮説（H-GCN-G-004、H-KAJIMA-GR-01、未検証を含む）",
+  "reasoning": "教材13.4・13.5（G16-0113）による。（教材の節：13.4・13.5／原本単位：G16-0113）",
+  "prerequisites": [
+   "加法的な分解"
+  ],
+  "textbook_sections": [
+   "13.4",
+   "13.5"
+  ],
+  "original_location": "G16-0113（reports/general/16_KAJIMA.md L231-231）",
+  "evidence_ids": [
+   "C-GCN-G-006"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-004",
+   "H-KAJIMA-GR-01"
+  ],
+  "common_errors": "式全体を検証済みと考えやすい。",
+  "conditions": "このモデルは利益率を予測する推定式ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q066",
+  "answer": "e＝7.0−5.0−0.3＝1.7ポイント。ただし e の正の部分を競争受注比率の低さと価格改定で説明するのは未検証の仮説（H-KAJIMA-GR-01）の役割であり、式の計算だけでそう言うことはできない。",
+  "reasoning": "最小式（教材13.4、G16-0113）に仮定値を代入する。e の機構が仮説であることは13.4・13.5・16.2の手順6による。（教材の節：13.4・16.2／原本単位：G16-0113）",
+  "prerequisites": [
+   "加法的な分解"
+  ],
+  "textbook_sections": [
+   "13.4",
+   "16.2"
+  ],
+  "original_location": "G16-0113（reports/general/16_KAJIMA.md L231-231）",
+  "evidence_ids": [
+   "C-GCN-G-006"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-01"
+  ],
+  "common_errors": "残差の値が出れば原因まで分かったと考えやすい。",
+  "conditions": "7.0%・5.0%・0.3ポイントは教材用の仮定値。モデルは予測式ではなく、代理指標（経常利益率）は粗い。",
+  "check": {
+   "expr": "7.0-5.0-0.3",
+   "expected": "1.7",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "m=7.0%、c=5.0%、a=0.3ポイントは教材用の仮定値（実データではない）。"
+ },
+ {
+  "id": "G16-Q067",
+  "answer": "(1) c(t)（コスト・需給）→ B（固定価格の手持ち工事）→ 遅れ1〜3年、抵抗 κ・P → 建築・土木の利益率 m(t)。B のところでは元請が負担し、専門工事子会社の利益率は逆位相で動く。(2) 金利 r → D（開発資産）→ 売却・譲渡（時期は r に依存）→ 開発・海外利益（低率・高変動）。",
+  "reasoning": "教材13.4（G16-0112）による。（教材の節：13.4／原本単位：G16-0112）",
+  "prerequisites": [
+   "時間遅れのある伝達"
+  ],
+  "textbook_sections": [
+   "13.4"
+  ],
+  "original_location": "G16-0112（reports/general/16_KAJIMA.md L221-230）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "common_errors": "開発経路を建設経路の一部と混同しやすい。",
+  "conditions": "「専門工事子会社の利益率は逆位相」は旧版 H-XG-01 の見方で、後継版 H-ALL-G-05 では専門工事層も最初の2年は低下しうる。人員 N から受注の上限への経路は未検証。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q068",
+  "answer": "(1) 損失年でない時期の正の残差（FY2021〜23）、(2) 売上の約1/3を占める海外セグメントの低利益率・高変動、(3) 係争による法的遅延の当事者であること。",
+  "reasoning": "教材13.5（G16-0121）による。（教材の節：13.5・16.2／原本単位：G16-0121）",
+  "prerequisites": [
+   "共通モデルと企業固有成分"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "16.2"
+  ],
+  "original_location": "G16-0121（reports/general/16_KAJIMA.md L245-245）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "FY2014の損失年を固有性に含めやすい（それは共通モデルの「企業固有の損失ショック」で説明される）。",
+  "conditions": "(1) の理由づけは未検証の H-KAJIMA-GR-01 に依存する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q069",
+  "answer": "(1) 経常利益率・セグメント営業利益率は採算の粗い代理で、FY2021からの収益認識基準の変更や連結範囲の変化を調整していない。(2) グループ内取引の価格設定は保存則のような制約に従わず、親会社から子会社への利益移転を層構造と区別できない（熱量は保存されるが、利益は付け替えられうる）。(3) 事件の処分、社長の逝去、制度変更などの法的・人的要因は連続的な流れではなく不連続な段差として作用し、熱回路の類推は当てはまらない。このほか、5社×15年の小標本で企業別の相関は多重比較の影響を強く受ける。",
+  "reasoning": "教材13.6（G16-0117, G16-0118, G16-0119, G16-0120）による。（教材の節：13.6・2.3／原本単位：G16-0117, G16-0118, G16-0119, G16-0120）",
+  "prerequisites": [
+   "類推の適用範囲"
+  ],
+  "textbook_sections": [
+   "13.6",
+   "2.3"
+  ],
+  "original_location": "G16-0117（reports/general/16_KAJIMA.md L239-239）; G16-0118（reports/general/16_KAJIMA.md L240-240）; G16-0119（reports/general/16_KAJIMA.md L241-241）; G16-0120（reports/general/16_KAJIMA.md L242-242）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "類推を物理法則のように扱いやすい。",
+  "conditions": "モデルは整理のための枠組みで、予測の推定式ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q070",
+  "answer": "2018年3月23日から2026年10月23日までは8年7か月（8×12＋7＝103か月）で、約8年7か月と整合する。",
+  "reasoning": "教材5.7の日付（G16-0071, G16-0036）と13.5のパラメータ（G16-0115）による。（教材の節：13.5・5.7／原本単位：G16-0115, G16-0071, G16-0036）",
+  "prerequisites": [
+   "期間の計算"
+  ],
+  "textbook_sections": [
+   "13.5",
+   "5.7"
+  ],
+  "original_location": "G16-0115（reports/general/16_KAJIMA.md L235-235）; G16-0071（reports/general/16_KAJIMA.md L141-141）; G16-0036（reports/general/16_KAJIMA.md L68-68）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-012",
+   "C-GCN-G-020",
+   "C-KAJIMA-G-042",
+   "C-KAJIMA-G-044",
+   "C-KAJIMA-G-045",
+   "C-KAJIMA-GR-007",
+   "C-KAJIMA-G-043"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "刑の確定日（2026年9月19日）や営業停止の開始日を終点にしやすい。",
+  "conditions": "原本は起点を起訴とするが、終点の日付は明示していない。ここでは営業停止の命令日を終点とした場合に整合することを確かめた。",
+  "check": {
+   "expr": "8*12+7",
+   "expected": "103",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q071",
+  "answer": "誤り。原本の将来像は予測ではなく、観測可能な引き金と、その場合に既存の仮説から導かれる帰結を示したものである。デフレーターの2年連続+5%以上はシナリオAの引き金で、それが起きると予測しているわけではない（会社はFY2026上期時点でコスト上昇を「期首に見込んだ範囲内」としている）。",
+  "reasoning": "教材16.1（G16-0122, G16-0123）による。（教材の節：16.1／原本単位：G16-0122, G16-0123）",
+  "prerequisites": [
+   "条件付き将来像"
+  ],
+  "textbook_sections": [
+   "16.1"
+  ],
+  "original_location": "G16-0122（reports/general/16_KAJIMA.md L249-249）; G16-0123（reports/general/16_KAJIMA.md L252-252）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "シナリオを予測と読みかえやすい。",
+  "conditions": "原本は株価の予想も行わない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q072",
+  "answer": "旧版にもとづくシナリオAの記述（G16-0124）では、親会社建築が下がっても国内関係会社は下がらないとされ、逆の動きなら仮説は反証されるので、国内関係会社も下がったことは反証の材料になりうる。しかし後継版 H-ALL-G-05 のもとでは、国内関係会社も固定価格の直接契約の比率に応じて最初の2年は低下しうるため、グループ内の逆方向の動きの有無は反証条件にならない。判定は総合建設5社と専門工事5社の2年累計低下の中央値の比較で行うので、この観測だけでは反証とは言えない。",
+  "reasoning": "教材16.1のシナリオA（G16-0124）と12.5の行2・9.2の注意（G16-0103）による。（教材の節：16.1・12.5・9.2／原本単位：G16-0124, G16-0103）",
+  "prerequisites": [
+   "仮説の版と反証条件"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "12.5",
+   "9.2"
+  ],
+  "original_location": "G16-0124（reports/general/16_KAJIMA.md L253-253）; G16-0103（reports/general/16_KAJIMA.md L204-204）",
+  "evidence_ids": [
+   "V-KAJIMA-GR-009"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-01",
+   "H-XG-01",
+   "H-ALL-G-05"
+  ],
+  "common_errors": "旧版の反証条件をそのまま当てはめて「反証された」と答えやすい。",
+  "conditions": "後継版も未検証である。国内関係会社には親会社からの受注が含まれ、グループ内の価格設定の影響を区別できない。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q073",
+  "answer": "(560−767)÷767×100≒−26.99%。前年比−20%以上の減少で、会社が主因を営業停止としているので、シナリオCの基準では H-KAJIMA-GR-02（業績影響なし）は反証される。ただし「業績影響なし」という要約がどの版の要旨から来たかは原本本文で明示されておらず（旧版 H-GCN-G-006 の要旨に「民間土木の営業停止は連結利益率に可視の影響を残さない」がある）、改訂の説明は処分の経路の条件を中心にしている。また地方自治体等による指名停止の有無・期間は未確認で、公共土木の受注に影響する経路は別途確認が必要である。",
+  "reasoning": "変化率は仮定値と教材4.2の実データ（G16-0026）から計算する。判定基準は16.1のシナリオC（G16-0127, G16-0128）、表記上の注意は9.3による。（教材の節：16.1・9.3・4.2／原本単位：G16-0026, G16-0127, G16-0128）",
+  "prerequisites": [
+   "変化率の計算",
+   "反証条件の適用"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "9.3",
+   "4.2"
+  ],
+  "original_location": "G16-0026（reports/general/16_KAJIMA.md L52-52）; G16-0127（reports/general/16_KAJIMA.md L260-260）; G16-0128（reports/general/16_KAJIMA.md L261-261）",
+  "evidence_ids": [
+   "C-KAJIMA-G-014",
+   "C-KAJIMA-G-015",
+   "C-KAJIMA-G-016"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-02",
+   "H-GCN-G-006"
+  ],
+  "common_errors": "−20%の基準だけを見て、会社の説明（主因）の条件を落としやすい。",
+  "conditions": "560億円と会社説明は教材用の仮定値。シナリオは予測ではない。H-KAJIMA-GR-02 は原本本文の時点で未検証。",
+  "check": {
+   "expr": "(560-767)/767*100",
+   "expected": "-26.99",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": "FY2026通期の土木セグメント利益560億円と、会社が主因を営業停止と説明するという設定は教材用の仮定値（実データではない）。767億円は教材4.2の実データ。"
+ },
+ {
+  "id": "G16-Q074",
+  "answer": "引き金：5社平均の建築特命比率が45%を下回る、または単体建築受注が前年比−20%超減少する。H-GCN-G-011 が正しければ同期の利益率は下がらず、H-GCN-G-016 が正しければ特命比率の低下は利益率の低下と同期する。二つの仮説が異なる帰結を示すので、同期の利益率が下がるかどうかで区別できる。K-KAJIMA-GR-001（鹿島で特命比率の変化が翌期の利益率に先行するか）は、局面前に予測を固定して再検証する。",
+  "reasoning": "教材16.1のシナリオE（G16-0131, G16-0132）と10.3による。（教材の節：16.1・9.4・10.3／原本単位：G16-0131, G16-0132）",
+  "prerequisites": [
+   "競合する仮説の識別"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "9.4",
+   "10.3"
+  ],
+  "original_location": "G16-0131（reports/general/16_KAJIMA.md L268-268）; G16-0132（reports/general/16_KAJIMA.md L269-269）",
+  "evidence_ids": [
+   "K-KAJIMA-GR-001"
+  ],
+  "hypothesis_ids": [
+   "H-GCN-G-011",
+   "H-GCN-G-016"
+  ],
+  "common_errors": "二つの仮説の予測を入れ替えやすい。",
+  "conditions": "引き金が起きると予測しているわけではない。後ろ向きの確認を避けるため予測を事前に固定する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q075",
+  "answer": "1984年の鹿島リース設立、1985年の鹿島建物総合管理設立、2010年3月の鹿島道路の株式交換による完全子会社化、2022年8月のイートンリアルエステート設立。",
+  "reasoning": "教材4.1・5.2（G16-0016）による。（教材の節：4.1・5.2／原本単位：G16-0016）",
+  "prerequisites": [
+   "企業境界の変化"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "5.2"
+  ],
+  "original_location": "G16-0016（reports/general/16_KAJIMA.md L34-34）",
+  "evidence_ids": [
+   "C-KAJIMA-G-011"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "鹿島道路の完全子会社化を設立と取り違えやすい。",
+  "conditions": "境界の変化は時系列比較の際に注記される（G16-0005）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q076",
+  "answer": "2005年に執行役員制度を導入し、同年に東京支店を土木・建築・海外に分割した。2017年に海外土木支店を廃止して本社直轄の海外土木事業部とした。",
+  "reasoning": "教材4.3・5.2（G16-0017）による。（教材の節：4.3・5.2／原本単位：G16-0017）",
+  "prerequisites": [
+   "執行役員制度"
+  ],
+  "textbook_sections": [
+   "4.3",
+   "5.2"
+  ],
+  "original_location": "G16-0017（reports/general/16_KAJIMA.md L35-35）",
+  "evidence_ids": [
+   "C-KAJIMA-G-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "監査等委員会設置会社への移行（2026年）と混同しやすい。",
+  "conditions": "原本は(c)の転換点を「執行と監督の分離」と整理するが、自己叙述が主で選択バイアスがある（G16-0023）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q077",
+  "answer": "(1) 転換点(a)〜(c)（土木中心から総合建設への拡張、技術・協業・海外の制度化、2005年の執行役員制と支店分割）は会社の自己叙述が主で、失敗・危機の記述が少ないという選択バイアスがある。(2) 利益率の長期推移は鹿島固有の要因より業界共通の局面で大半が説明され、歴史記述で「当社の改革の成果」とされやすい時期の利益率改善は、同業他社と同時に生じている。",
+  "reasoning": "教材6.1（G16-0023, G16-0024）と14.2による。（教材の節：6.1・14.2／原本単位：G16-0023, G16-0024）",
+  "prerequisites": [
+   "選択バイアス"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "14.2"
+  ],
+  "original_location": "G16-0023（reports/general/16_KAJIMA.md L45-45）; G16-0024（reports/general/16_KAJIMA.md L46-46）",
+  "evidence_ids": [
+   "C-GCN-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "会社の年表の記述をそのまま因果の説明と読みやすい。",
+  "conditions": "1990年代以降の不採算期と2000年代の談合決別の経緯は未確認である（G16-0018）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q078",
+  "answer": "土木23.5%、建築13.1%（前年同期11.3%）。建築の改善には変更契約の締結による損益改善が含まれる。",
+  "reasoning": "教材5.5・3.1（G16-0029）による。（教材の節：5.5・3.1／原本単位：G16-0029）",
+  "prerequisites": [
+   "売上総利益率",
+   "変更契約"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "3.1"
+  ],
+  "original_location": "G16-0029（reports/general/16_KAJIMA.md L57-57）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-004",
+   "M-KAJIMA-GR-004",
+   "M-KAJIMA-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "当初のFY2026予想（土木20.4%・建築12.0%）と混同しやすい。",
+  "conditions": "上期の値で、半期報告書は監査ではなく期中レビューである。変更契約は構造モデルの P（価格改定の可否）が観察される例とされる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q079",
+  "answer": "2,340÷1.17＝2,000億円。",
+  "reasoning": "教材5.5（G16-0031）の値から逆算する。（教材の節：5.5／原本単位：G16-0031）",
+  "prerequisites": [
+   "増加率からの逆算"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G16-0031（reports/general/16_KAJIMA.md L59-59）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-006",
+   "M-KAJIMA-GR-010"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "2,340×0.83≒1,942としやすい。",
+  "conditions": "前回の予想額は教材の値からの計算で、原本は直接示していない。純利益は1,700億円で据え置かれ、海外では開発物件の売却件数が減る見通しとされた。",
+  "check": {
+   "expr": "2340/1.17",
+   "expected": "2000",
+   "tolerance": 0.5
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q080",
+  "answer": "国内関係会社は道路・内装系の粗利減で営業利益106億円（−18.5%）。海外関係会社は米国の流通倉庫売却の増加と大洋州・欧州の建設減が重なり151億円（−10.2%）。",
+  "reasoning": "教材5.5（G16-0030）による。（教材の節：5.5／原本単位：G16-0030）",
+  "prerequisites": [
+   "セグメント別の業績"
+  ],
+  "textbook_sections": [
+   "5.5"
+  ],
+  "original_location": "G16-0030（reports/general/16_KAJIMA.md L58-58）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-005"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "海外の減益を売却減によるものと取り違えやすい（売却は増加）。",
+  "conditions": "上期の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q081",
+  "answer": "ミャンマーの開発事業を統括する特定子会社と傘下2社（資本金はいずれも約1.7億米ドル）の全株式を譲渡し、2027年4月まで（当局承認次第で2028年4月まで延期の可能性）に連結から外す予定。シナリオB（金利高止まりと不動産市場の停滞）での事業からの撤退の前例とされる。",
+  "reasoning": "教材5.5（G16-0033）と16.1（G16-0126）による。（教材の節：5.5・16.1／原本単位：G16-0033, G16-0126）",
+  "prerequisites": [
+   "特定子会社の異動"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "16.1"
+  ],
+  "original_location": "G16-0033（reports/general/16_KAJIMA.md L61-61）; G16-0126（reports/general/16_KAJIMA.md L257-257）",
+  "evidence_ids": [
+   "C-KAJIMA-GR-009",
+   "C-KAJIMA-G-025"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "撤退がすでに完了したと誤解しやすい。",
+  "conditions": "予定であり、連結除外の時期は当局承認に左右される。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q082",
+  "answer": "建築受注高1兆5,557億円、建築特命比率52.7%。",
+  "reasoning": "教材5.4・3.2（G16-0027）による。（教材の節：5.4・3.2／原本単位：G16-0027）",
+  "prerequisites": [
+   "特命比率"
+  ],
+  "textbook_sections": [
+   "5.4",
+   "3.2"
+  ],
+  "original_location": "G16-0027（reports/general/16_KAJIMA.md L53-53）",
+  "evidence_ids": [
+   "M-GCN-G-066",
+   "M-GCN-G-065"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "競争受注比率（100−特命）と混同しやすい。",
+  "conditions": "単体の値である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q083",
+  "answer": "受注（営業・設計段階関与）→施工（土木・建築本部と支店）→引渡しという建設の流れと、用地・物件取得→開発→賃貸→売却という開発の流れ。",
+  "reasoning": "教材2.1・4.2（G16-0051）による。（教材の節：2.1・4.2／原本単位：G16-0051）",
+  "prerequisites": [
+   "総合建設会社の収益の仕組み"
+  ],
+  "textbook_sections": [
+   "2.1",
+   "4.2"
+  ],
+  "original_location": "G16-0051（reports/general/16_KAJIMA.md L103-103）",
+  "evidence_ids": [
+   "C-KAJIMA-G-017",
+   "C-KAJIMA-G-018",
+   "C-KAJIMA-G-019",
+   "C-KAJIMA-G-020"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "開発の流れを建設の付随業務と考えやすい。",
+  "conditions": "章の論点の多くは、建設の採算と開発の回収の性質の違いから生まれる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q084",
+  "answer": "人員は8,959−8,080＝879人増、平均年齢は2.9歳低下。直近の採用増による若返りと整合する（推論）が、年齢別分布と中途採用数は未取得で、若返りの内訳（新卒か中途か）は未確認である。",
+  "reasoning": "教材4.4の表（G16-0055）と6.4（G16-0061）による。（教材の節：4.4・6.4／原本単位：G16-0055, G16-0061）",
+  "prerequisites": [
+   "単体の人員統計"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "6.4"
+  ],
+  "original_location": "G16-0055（reports/general/16_KAJIMA.md L113-113）; G16-0061（reports/general/16_KAJIMA.md L123-123）",
+  "evidence_ids": [
+   "C-KAJIMA-G-048",
+   "C-KAJIMA-GR-011",
+   "C-KAJIMA-G-050"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結従業員の数値で計算しやすい。",
+  "conditions": "提出会社（単体）の値である。若返りの解釈は推論にとどまる。",
+  "check": {
+   "expr": "8959-8080",
+   "expected": "879",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q085",
+  "answer": "増加額は582−356＝226億円、増加率は226÷356×100≒63.48%。FY2014は損失計上年で、FY2014→16の利益急増にはその反動が含まれるため、急増を鹿島固有の構造的改善とする H-KAJIMA-G-01 が原点再検証で支持されない（contradicts）根拠の一つになった。",
+  "reasoning": "教材5.3・3.1（G16-0021）と11.1（G16-0083）による。（教材の節：5.3・3.1・11.1／原本単位：G16-0021, G16-0083）",
+  "prerequisites": [
+   "引当金",
+   "増加率の計算"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "3.1",
+   "11.1"
+  ],
+  "original_location": "G16-0021（reports/general/16_KAJIMA.md L41-41）; G16-0083（reports/general/16_KAJIMA.md L169-169）",
+  "evidence_ids": [
+   "C-GCN-G-007",
+   "C-KAJIMA-G-021",
+   "V-KAJIMA-GR-001",
+   "K-GCN-G-005",
+   "M-GCN-G-020"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-G-01"
+  ],
+  "common_errors": "増加率の分母を582にしやすい。",
+  "conditions": "原本自体は増加率を示していない。",
+  "check": {
+   "expr": "(582-356)/356*100",
+   "expected": "63.48",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q086",
+  "answer": "10,919÷1,650≒6.62倍。売上は大きく増えたが、営業利益は14億円から266億円の間を大きく上下した。この観測から「海外・開発の資本循環で、利益は売却時期に支配される」という H-KAJIMA-G-02 が生まれた。",
+  "reasoning": "教材5.3（G16-0022）と8.1（G16-0084）による。（教材の節：5.3・8.1／原本単位：G16-0022, G16-0084）",
+  "prerequisites": [
+   "倍率の計算"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "8.1"
+  ],
+  "original_location": "G16-0022（reports/general/16_KAJIMA.md L42-42）; G16-0084（reports/general/16_KAJIMA.md L170-170）",
+  "evidence_ids": [
+   "M-GCN-G-345",
+   "M-GCN-G-359",
+   "C-GCN-G-017",
+   "V-KAJIMA-GR-002",
+   "K-GCN-G-009"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-G-02"
+  ],
+  "common_errors": "4.2の外部売上（1兆918億円）と5.3のセグメント売上高（1兆919億円）の違いに戸惑いやすい。",
+  "conditions": "H-KAJIMA-G-02 は旧版（後継 H-GCN-G-005）で、原点再検証は mixed。",
+  "check": {
+   "expr": "10919/1650",
+   "expected": "6.62",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q087",
+  "answer": "資料の大半が会社の自己開示で、独立資料は法令違反事件の領域に偏る。社史は書誌のみで本文未読、公取委の2020年報道発表は取得できておらず、社史本文・公取委の報道発表・国交省ネガティブ情報の網羅的検索は未実施である。利益率は粗い代理指標で、会計基準変更・為替・連結範囲の変化を調整しておらず、5社比較はn=5で統計的な力が弱い。",
+  "reasoning": "教材14.1（G16-0009, G16-0144, G16-0147）による。（教材の節：14.1／原本単位：G16-0009, G16-0144, G16-0147）",
+  "prerequisites": [
+   "資料の独立性"
+  ],
+  "textbook_sections": [
+   "14.1"
+  ],
+  "original_location": "G16-0009（reports/general/16_KAJIMA.md L19-19）; G16-0144（reports/general/16_KAJIMA.md L293-293）; G16-0147（reports/general/16_KAJIMA.md L296-296）",
+  "evidence_ids": [
+   "C-KAJIMA-G-064",
+   "C-KAJIMA-G-065"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "会社の開示が多いことを証拠の強さと取り違えやすい。",
+  "conditions": "書誌のみ・取得不能・検索結果のみの資料は、事実の根拠として単独では用いていない（G16-0142）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q088",
+  "answer": "矛盾しない。知見1は5社の利益率の分散の79.2%が年次共通成分 c(t) で説明されるという全体の比重の話で、利益率の大きな上下は主に c(t) による。知見2は、その中で鹿島がFY2021〜23に共通成分より+1.8〜+2.3pt高かった、つまり残差 e(i,t) が正だったという話で、分散の残り（企業固定7.9%、残差12.9%）の部分に当たる。この正の残差の理由を競争受注比率の低さ・価格改定で説明するのは未検証の H-KAJIMA-GR-01 である。",
+  "reasoning": "教材7.1（G16-0074）、7.2（G16-0076）、13.4の導出の考え方（G16-0113）による。（教材の節：7.1・7.2・13.4／原本単位：G16-0074, G16-0076, G16-0113）",
+  "prerequisites": [
+   "分散分解と残差"
+  ],
+  "textbook_sections": [
+   "7.1",
+   "7.2",
+   "13.4"
+  ],
+  "original_location": "G16-0074（reports/general/16_KAJIMA.md L150-150）; G16-0076（reports/general/16_KAJIMA.md L154-154）; G16-0113（reports/general/16_KAJIMA.md L231-231）",
+  "evidence_ids": [
+   "C-GCN-G-006",
+   "C-GCN-G-008",
+   "V-XG-006",
+   "C-GCN-G-026",
+   "V-KAJIMA-GR-004",
+   "C-KAJIMA-GR-012"
+  ],
+  "hypothesis_ids": [
+   "H-KAJIMA-GR-01",
+   "H-GCN-G-004"
+  ],
+  "common_errors": "「共通局面で決まる」を「企業差がまったくない」と読みやすい。",
+  "conditions": "知見1・2の出典単位の証拠の強さは弱とされる。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G16-Q089",
+  "answer": "(1) 鹿島は1840年創業の請負業から連結2万人超の総合建設・開発企業へ拡大し、FY2025は純利益1,773億円で過去最高、FY2026も営業利益2,340億円の予想。(2) 利益率の長期推移の大半は業界共通の局面で説明され、FY2014→FY2016の急増は鹿島固有の改革の成果とは識別できない。(3) 2021〜2024年のコスト急騰期に鹿島の採算低下は同業より浅く、同じ時期にグループ内の専門工事側の採算は上がった。(4) 海外・開発は売上の約1/3を占めるが利益寄与は小さく、利益は開発売却と建設採算の双方で振れ、回収時期は金融環境に依存する。(5) リニア事件は2026年に刑確定・訴訟終結・営業停止に至り、処分時期の遅れは刑事確定を要件とする経路と係争という選択の組み合わせで生じた。業績への影響は未観測。(6) 2026年は社長の逝去から始まる経営陣の交代と、監査等委員会設置会社への移行が重なった。",
+  "reasoning": "教材1.2・17.1（G16-0133〜G16-0138）による。（教材の節：1.2・17.1／原本単位：G16-0133, G16-0134, G16-0135, G16-0136, G16-0137, G16-0138）",
+  "prerequisites": [
+   "章の全体像"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "17.1"
+  ],
+  "original_location": "G16-0133（reports/general/16_KAJIMA.md L274-274）; G16-0134（reports/general/16_KAJIMA.md L275-275）; G16-0135（reports/general/16_KAJIMA.md L276-276）; G16-0136（reports/general/16_KAJIMA.md L277-277）; G16-0137（reports/general/16_KAJIMA.md L278-278）; G16-0138（reports/general/16_KAJIMA.md L279-279）",
+  "evidence_ids": [
+   "C-KAJIMA-G-001",
+   "C-KAJIMA-G-049",
+   "C-KAJIMA-G-028",
+   "C-KAJIMA-GR-006",
+   "C-GCN-G-006",
+   "V-KAJIMA-GR-001",
+   "C-GCN-G-026",
+   "C-KAJIMA-GR-010",
+   "C-GCN-G-017",
+   "C-KAJIMA-GR-005",
+   "C-KAJIMA-GR-007",
+   "V-KAJIMA-GR-005",
+   "C-KAJIMA-GR-001",
+   "C-KAJIMA-GR-002",
+   "C-KAJIMA-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "結論3の理由（受注方法・契約上の位置）まで観測事実として書きやすい。",
+  "conditions": "結論2・3の出典単位は証拠の強さが弱とされる。結論3の理由づけは未検証の H-KAJIMA-GR-01 にとどまる。いずれも法則ではない。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]

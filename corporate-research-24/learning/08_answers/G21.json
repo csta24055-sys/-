@@ -1,0 +1,1740 @@
+[
+ {
+  "id": "G21-Q001",
+  "answer": "1956年2月23日設立、9月決算。FY2025は2024年10月1日〜2025年9月30日。",
+  "reasoning": "教材4.1は設立を1956年2月23日（資本金500万円で創業、現在35億円）とし、2.3は決算期を9月末、FY2025を2024年10月1日〜2025年9月30日とする。原本の「FY」はすべて9月決算年度で表す（G21-0002）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "4.1",
+   "2.3"
+  ],
+  "original_location": "G21-0002（reports/general/21_SHINRYO.md L7-7）",
+  "evidence_ids": [
+   "C-SHINRYO-G-001",
+   "C-SHINRYO-G-029",
+   "C-SHINRYO-G-027",
+   "M-SHINRYO-G-090"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "3月決算の同業と同じく「FY2025＝2025年4月〜2026年3月」と読んでしまう。新菱は9月決算で、同業とは半年ずれる。",
+  "conditions": "同業比較では9月決算と3月決算のずれを近似で整列している（G21-0174）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q002",
+  "answer": "得られないもの：有価証券報告書、株価・時価総額（PBR等の市場評価を含む）、株主構成（注記・CF計算書・セグメント・受注高・受注残も非開示）。公開範囲：自社サイト掲載の連結・単体の貸借対照表と損益計算書（各1頁）で、第65期（FY2020）〜第70期（FY2025）。",
+  "reasoning": "教材2.4は、上場が確認できず有価証券報告書も見つからないこと、株価・時価総額は構造的な欠測であること（G21-0003）、開示は連結・単体のBS・PL各1頁で第65期〜第70期に限られ、注記・キャッシュフロー計算書・セグメント情報・受注高・受注残は非開示であること（G21-0004）を示す。5.4は株主構成も確認できないとする（G21-0036）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "5.4"
+  ],
+  "original_location": "G21-0003（reports/general/21_SHINRYO.md L8-8）；G21-0004（reports/general/21_SHINRYO.md L9-9）；G21-0036（reports/general/21_SHINRYO.md L89-89）",
+  "evidence_ids": [
+   "C-SHINRYO-G-028",
+   "C-SHINRYO-G-027",
+   "C-SHINRYO-GR-005",
+   "C-SHINRYO-G-050"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "受注残や株価を「同業並み」と推定して補ってしまう。原本は欠測を欠測のまま扱う。",
+  "conditions": "第64期（FY2019）はリンクはあるが取得できず、年次は6点しかない（G21-0004, G21-0174）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q003",
+  "answer": "誤り。非上場のため株価・時価総額は存在せず、欠測はゼロではなく「該当なし」として扱う。",
+  "reasoning": "教材5.4と2.4の注意は、株価・時価総額・PBRは非上場のため存在せず、欠測はゼロではなく「該当なし」であるとする（G21-0036, G21-0003）。ゼロとして計算に入れると誤った結論になる。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "2.4",
+   "5.4"
+  ],
+  "original_location": "G21-0036（reports/general/21_SHINRYO.md L89-89）；G21-0003（reports/general/21_SHINRYO.md L8-8）",
+  "evidence_ids": [
+   "C-SHINRYO-G-028",
+   "C-SHINRYO-G-050"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「値が無い」ことと「値がゼロ」であることを混同する。",
+  "conditions": "株主構成も確認できない（G21-0036）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q004",
+  "answer": "イ",
+  "reasoning": "教材4.2によれば、新菱ホールディングスは新本社ビルの施主であり、新菱冷熱との株式保有関係は公開資料では未確認である（G21-0006）。アは株式関係が未確認なので誤り。ウは経産省計画の原典が403で取得できず内容は未確認なので誤り。エは三菱系との資本関係は確認できず、三菱地所はアドバイザーとして関与しただけなので誤り。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "4.2",
+   "6.3"
+  ],
+  "original_location": "G21-0006（reports/general/21_SHINRYO.md L11-11）；G21-0056（reports/general/21_SHINRYO.md L127-127）",
+  "evidence_ids": [
+   "C-SHINRYO-G-012",
+   "C-SHINRYO-G-048",
+   "C-HVC-G-022",
+   "C-SHINRYO-G-049",
+   "C-SHINRYO-GR-005",
+   "C-SHINRYO-G-050",
+   "C-SHINRYO-GR-001"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "新菱ホールディングスという名前から、親会社であることが確認済みだと思い込む。",
+  "conditions": "6.3では、施主である事実は移転の向きと整合する独立の原典として数えるが、株式関係は確認されていない（G21-0056）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q005",
+  "answer": "連結：粗利率23.6%、営業利益率14.0%。前期比は売上+10.7%、営業利益+83.5%。単体：粗利率25.3%、営業利益率15.8%。",
+  "reasoning": "教材5.1の連結損益表（G21-0024）、前期比（G21-0025）、単体の値（G21-0026）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.1"
+  ],
+  "original_location": "G21-0024（reports/general/21_SHINRYO.md L56-61）；G21-0025（reports/general/21_SHINRYO.md L62-62）；G21-0026（reports/general/21_SHINRYO.md L63-63）",
+  "evidence_ids": [
+   "C-SHINRYO-G-015",
+   "C-SHINRYO-G-019",
+   "M-SHINRYO-G-046",
+   "M-SHINRYO-G-047",
+   "M-SHINRYO-G-048",
+   "M-SHINRYO-G-049",
+   "M-SHINRYO-G-060",
+   "M-SHINRYO-G-051"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結と単体の値を取り違える。単体の方が粗利率・営業利益率とも高い。",
+  "conditions": "数値には必ず連結か単体かを付けて読む（4.1の囲み、G21-0159）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q006",
+  "answer": "営業利益＝80,627−32,747＝47,880百万円で表と一致。営業利益率＝47,880÷341,475×100≒14.02%（表の14.0%と一致）。",
+  "reasoning": "教材2.2の関係式「営業利益＝粗利−販管費」を5.1の値（G21-0024）に当てはめる。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "2.2"
+  ],
+  "original_location": "G21-0024（reports/general/21_SHINRYO.md L56-61）",
+  "evidence_ids": [
+   "C-SHINRYO-G-015",
+   "C-SHINRYO-G-019",
+   "M-SHINRYO-G-046",
+   "M-SHINRYO-G-047",
+   "M-SHINRYO-G-048",
+   "M-SHINRYO-G-049",
+   "M-SHINRYO-G-060",
+   "M-SHINRYO-G-051"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "粗利から販管費を引かずに、売上から販管費を引いてしまう。",
+  "conditions": "式の関係は一般的な定義である（2.2）。",
+  "check": {
+   "expr": "(80627-32747)/341475*100",
+   "expected": "14.02",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q007",
+  "answer": "(341,475−228,884)÷228,884×100≒49.19%。原本は「約49%増」と要約し、減収の年は無いとする。",
+  "reasoning": "5.2の表の連結売上FY2020 228,884百万円（G21-0037）とFY2025 341,475百万円（G21-0042）を使う。観測の要約は「FY2020比で約49%増、一度も減収の年はない」（G21-0048）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.2"
+  ],
+  "original_location": "G21-0037（reports/general/21_SHINRYO.md L94-94）；G21-0042（reports/general/21_SHINRYO.md L99-99）；G21-0048（reports/general/21_SHINRYO.md L107-107）",
+  "evidence_ids": [
+   "C-SHINRYO-G-016",
+   "C-SHINRYO-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "増加額を分母にFY2025の値を使ってしまう（基準年はFY2020）。",
+  "conditions": "FY2021に収益認識基準の変更をまたぐ比較である（G21-0058）。",
+  "check": {
+   "expr": "(341475-228884)/228884*100",
+   "expected": "49.19",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q008",
+  "answer": "(341,475−308,476)÷308,476×100≒10.70%。売上の伸び（約+10.7%）より営業利益の伸び（+83.5%）がずっと大きく、利益率が跳ね上がったことを示す。",
+  "reasoning": "教材5.1は、営業利益が前期比+83.5%、売上が+10.7%で、売上の伸びより営業利益の伸びが大きいことが「利益率の跳ね上がり」の出発点だとする（G21-0025）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "5.2"
+  ],
+  "original_location": "G21-0025（reports/general/21_SHINRYO.md L62-62）；G21-0041（reports/general/21_SHINRYO.md L98-98）；G21-0042（reports/general/21_SHINRYO.md L99-99）",
+  "evidence_ids": [
+   "C-SHINRYO-G-018"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "営業利益の伸びを売上の伸びで説明できると考える。伸び率の差は利益率の変化を意味する。",
+  "conditions": "連結の値で計算する。",
+  "check": {
+   "expr": "(341475-308476)/308476*100",
+   "expected": "10.70",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q009",
+  "answer": "連結販管費率は9.0〜9.9%（幅0.9pt）、連結粗利率は15.7〜23.6%（幅7.9pt）。営業利益率＝粗利率−販管費率で、販管費率がほぼ一定なので、営業利益率の上昇はほぼ全額が粗利率の上昇で説明される。",
+  "reasoning": "表5.2（G21-0037〜G21-0042）から範囲を読む。販管費率は13.6のパラメータでも0.087〜0.099（単体を含む）とされる（G21-0152）。6.2と7.1は、販管費率が帯の中にとどまり、営業利益率の変動のほぼ全部が粗利率から来ていると述べる（G21-0055, G21-0104）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "6.2",
+   "7.1"
+  ],
+  "original_location": "G21-0104（reports/general/21_SHINRYO.md L254-254）；G21-0055（reports/general/21_SHINRYO.md L126-126）；G21-0037（reports/general/21_SHINRYO.md L94-94）；G21-0038（reports/general/21_SHINRYO.md L95-95）",
+  "evidence_ids": [
+   "C-SHINRYO-G-019",
+   "C-SHINRYO-GR-003",
+   "C-SHINRYO-GR-004"
+  ],
+  "hypothesis_ids": [
+   "H-SHINRYO-G-01"
+  ],
+  "common_errors": "「利益率が上がった＝経費削減」と考える。販管費率はむしろFY2025に9.6%と前年より高い。",
+  "conditions": "この性質は高砂・三機でも同じである（V-HVC-G-013、G21-0104）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q010",
+  "answer": "上昇が単体と単体以外（連結と単体の差）の両方で起きているから。差の部分は売上の23.0〜26.2%を占め、その粗利率は10.5%から18.9%へ上がった。本体だけ、あるいは子会社だけの事情では説明しにくい。",
+  "reasoning": "教材6.2は、上昇は単体と単体以外の両方で起きており一部門の特殊要因だけでは説明しにくいとし（G21-0055）、5.2・6.2は差の部分の売上比率23.0〜26.2%、粗利率10.5%→18.9%を示す（G21-0048）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "6.2",
+   "2.2",
+   "5.2"
+  ],
+  "original_location": "G21-0055（reports/general/21_SHINRYO.md L126-126）；G21-0048（reports/general/21_SHINRYO.md L107-107）",
+  "evidence_ids": [
+   "C-SHINRYO-G-019",
+   "C-SHINRYO-GR-003",
+   "C-SHINRYO-GR-004",
+   "C-SHINRYO-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "単体の粗利率上昇だけを根拠に挙げる。両方で起きていることが要点である。",
+  "conditions": "差の部分の内訳（子会社・海外のどれか）は開示されていない（セグメント情報なし、G21-0004）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q011",
+  "answer": "(341,475−252,065)÷341,475×100≒26.18%。原本の「26.2%」と一致する。",
+  "reasoning": "差の部分の売上＝連結売上−単体売上（2.2の考え方）。FY2025の値は表5.2（G21-0042）、原本の範囲23.0〜26.2%は5.2の観測（G21-0048）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "2.2"
+  ],
+  "original_location": "G21-0042（reports/general/21_SHINRYO.md L99-99）；G21-0048（reports/general/21_SHINRYO.md L107-107）",
+  "evidence_ids": [
+   "C-SHINRYO-G-016",
+   "C-SHINRYO-GR-004"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "分母に単体売上を使ってしまう。",
+  "conditions": "連結と単体の差は単純な差し引きで、連結消去の影響は区別していない。",
+  "check": {
+   "expr": "(341475-252065)/341475*100",
+   "expected": "26.18",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q012",
+  "answer": "単体の売上総利益≒252,065×0.253≒63,772百万円。差の部分の粗利率≒(80,627−63,772)÷(341,475−252,065)×100≒18.85%で、原本の18.9%とほぼ一致する。",
+  "reasoning": "単体粗利率25.3%（G21-0026）から単体粗利を概算し、連結粗利（G21-0024）から引いて差の部分の粗利を求める。原本の値は10.5%→18.9%（G21-0048）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "5.2",
+   "2.2"
+  ],
+  "original_location": "G21-0024（reports/general/21_SHINRYO.md L56-61）；G21-0026（reports/general/21_SHINRYO.md L63-63）；G21-0048（reports/general/21_SHINRYO.md L107-107）",
+  "evidence_ids": [
+   "C-SHINRYO-G-015",
+   "C-SHINRYO-G-019",
+   "M-SHINRYO-G-046",
+   "M-SHINRYO-G-047",
+   "M-SHINRYO-G-048",
+   "M-SHINRYO-G-049",
+   "M-SHINRYO-G-060",
+   "M-SHINRYO-G-051"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "差の部分の粗利率を、連結粗利率と単体粗利率の差（23.6−25.3）と考えてしまう。比率は差し引きできない。",
+  "conditions": "単体粗利率が丸められているため、結果は概算である。",
+  "check": {
+   "expr": "(80627-252065*0.253)/(341475-252065)*100",
+   "expected": "18.85",
+   "tolerance": 0.05
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q013",
+  "answer": "FY2023→FY2025は23.6−16.3＝+7.3pt（高砂単体+8.2pt・三機+6.4ptと同じ桁）。FY2025単年は23.6−17.5＝+6.1pt（高砂連結・三機の同期の+3pt台より大きい）。",
+  "reasoning": "表5.2のFY2023 16.3%、FY2024 17.5%、FY2025 23.6%（G21-0040〜G21-0042）。比較は知見2（G21-0105）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "5.2"
+  ],
+  "original_location": "G21-0105（reports/general/21_SHINRYO.md L255-255）；G21-0040（reports/general/21_SHINRYO.md L97-97）；G21-0041（reports/general/21_SHINRYO.md L98-98）；G21-0042（reports/general/21_SHINRYO.md L99-99）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "二期間の比較相手を取り違える。+7.3ptは「同じ桁」、+6.1ptは「同業より大きい」の根拠である。",
+  "conditions": "9月決算と同業の3月決算のずれは近似で整列されている（G21-0174）。",
+  "check": {
+   "expr": "23.6-16.3",
+   "expected": "7.3",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q014",
+  "answer": "時期：専門工事層の同業と共通（FY2023→FY2025の+7.3ptは高砂・三機と同じ桁）。幅：FY2025単年の+6.1ptは同業の+3pt台より大きく、新菱固有の部分（固有項）が残る。固有項の中身（案件構成か選別か）は、受注残が非開示のため判定できない。",
+  "reasoning": "教材7.2の囲みと本文による（G21-0105）。6.9は新菱の粗利率が専門工事層の位相に遅れて従ったとする（G21-0103）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "15.1"
+  ],
+  "original_location": "G21-0105（reports/general/21_SHINRYO.md L255-255）；G21-0103（reports/general/21_SHINRYO.md L250-250）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「時期が同じだから新菱の上昇は全部局面で説明できる」と考え、固有項を見落とす。",
+  "conditions": "知見2は【考察】であり、観測事実そのものではない（G21-0105）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q015",
+  "answer": "イ",
+  "reasoning": "教材11.2は、上昇の時期が専門工事層に共通であることは部分成立（V-SHINRYO-GR-004、V-SHINRYO-GR-008）で、建設業全体では不成立（総合建設はトラフ、K-XG-002）とする（G21-0119, G21-0127）。アは建設業全体では不成立なので誤り。ウは高砂・三機も同じ桁で上昇しているので誤り（G21-0105）。エは受注残が非開示で、K-HVC-G-001が受注残の厚さは十分条件でないことを示すので誤り。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "7.2",
+   "11.2",
+   "17.3"
+  ],
+  "original_location": "G21-0105（reports/general/21_SHINRYO.md L255-255）；G21-0127（reports/general/21_SHINRYO.md L285-285）；G21-0119（reports/general/21_SHINRYO.md L275-275）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-HVC-G-008",
+   "H-SHINRYO-GR-01"
+  ],
+  "common_errors": "「部分成立」を「支持」と読み替えてしまう。",
+  "conditions": "判定は連結の粗利率による（H-SHINRYO-GR-01、G21-0120）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q016",
+  "answer": "15.4−18.1＝−2.7pt。連結の圧縮は−0.7ptとまとめられている。",
+  "reasoning": "単体粗利率はFY2020 18.1%（G21-0037）、FY2022 15.4%（G21-0039）。原本は急騰期の圧縮を「単体−2.7pt、連結−0.7pt」とまとめる（G21-0154, G21-0106）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.2",
+   "7.3",
+   "11.3"
+  ],
+  "original_location": "G21-0037（reports/general/21_SHINRYO.md L94-94）；G21-0039（reports/general/21_SHINRYO.md L96-96）；G21-0106（reports/general/21_SHINRYO.md L256-256）；G21-0154（reports/general/21_SHINRYO.md L344-344）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結の値で計算して「ほとんど下がっていない」と結論し、単体の圧縮を見落とす。",
+  "conditions": "単体と連結で値が違うため、範囲を明示して述べる（G21-0159）。",
+  "check": {
+   "expr": "15.4-18.1",
+   "expected": "-2.7",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q017",
+  "answer": "横断仮説 H-XG-01（層構造のリスク配分）の「専門工事層は圧縮を負担しない」に対する反例。新菱単体ではコスト急騰期に粗利率が−2.7pt下がったが、連結では−0.7ptにとどまり、利益率を単体と連結のどちらで測るかという定義によって成立・不成立が変わるから。",
+  "reasoning": "教材7.3・12.1は、単体の−2.7ptがH-XG-01の「専門工事層は圧縮を負担しない」に対する定義依存の反例（K-SHINRYO-GR-001）であるとする（G21-0106, G21-0129）。3.3は定義依存の反例を、利益率の範囲を変えると成立・不成立が変わる反例と定義する。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "12.1",
+   "13.7"
+  ],
+  "original_location": "G21-0106（reports/general/21_SHINRYO.md L256-256）；G21-0129（reports/general/21_SHINRYO.md L287-287）；G21-0122（reports/general/21_SHINRYO.md L278-278）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-003"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "common_errors": "H-XG-01全体が棄却されたと読む。新菱での判定はmixedで、遅れの型は成立している（G21-0122）。",
+  "conditions": "K-SHINRYO-GR-001は独立再検証V-ALL-G-011でmixedだった（12.6）。高砂・三機・関電工へ還元された。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q018",
+  "answer": "国内で設備を元請として受注する工事が多ければ、本体（単体）は元請と同じリスク（手持ち固定価格工事の圧縮）を持つ可能性がある。しかし元請受注と下請受注の比率（元請比率）・外注比率が未確認なので、可能性にとどまる。",
+  "reasoning": "教材7.3は元請受注の多さを理由の候補として挙げ、元請比率は未確認とする（G21-0106）。13.5の導出3も、これは導出の候補であって確認された機構ではないとする（G21-0151）。4.4は元請比率・外注比率が未確認であるため利益が連鎖のどこで生まれるか特定できないとする（G21-0071）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "7.3",
+   "13.5",
+   "4.4"
+  ],
+  "original_location": "G21-0106（reports/general/21_SHINRYO.md L256-256）；G21-0151（reports/general/21_SHINRYO.md L330-339）；G21-0071（reports/general/21_SHINRYO.md L175-175）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-003",
+   "C-SHINRYO-G-068"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "common_errors": "単体の低下を「新菱は元請である」と断定してしまう。",
+  "conditions": "元請比率の未確認は、後継版H-ALL-G-05の主変数の測定課題として残る（G21-0143）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q019",
+  "answer": "①利益率の範囲を明示し、連結の粗利率で判定すること（単体では同年の圧縮が大きく、層の位置が変わる可能性がある）。②局面の共通性を「専門工事層」に限ること（建設業全体には当てはまらない）。",
+  "reasoning": "教材14.2は、損益の系の結論は連結の粗利率で判定したときの記述であり（G21-0120, G21-0159）、局面の共通性は専門工事層に限られる（G21-0119, G21-0127）とする。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "14.2",
+   "13.8",
+   "9.4"
+  ],
+  "original_location": "G21-0159（reports/general/21_SHINRYO.md L351-351）；G21-0120（reports/general/21_SHINRYO.md L276-276）；G21-0127（reports/general/21_SHINRYO.md L285-285）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-01"
+  ],
+  "common_errors": "単体の数字でも同じ結論が成り立つと考える。",
+  "conditions": "H-SHINRYO-GR-01は登録済みだが未検証で、判定は新菱FY2026・同業通期を待つ（G21-0120）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q020",
+  "answer": "①FY2024〜FY2025の粗利率の跳ね上がり（損益）、②FY2025の剰余金・有形固定資産の同時減少（資本）。損益の動きは同業と共有される局面の構造、資本の動きは同族・非上場の所有構造の下での新菱固有の構造として、別の系で説明されるため、同時性だけで因果を読まない。",
+  "reasoning": "教材6.1（G21-0054）と1.2の結論（G21-0171）による。結論は「専門工事層の局面に遅れて従う粗利の流れ」と「不規則な分配と持株会社側への資産移転」の二つの系で記述するのが現時点の証拠で最も簡潔とする。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "6.1",
+   "1.2"
+  ],
+  "original_location": "G21-0054（reports/general/21_SHINRYO.md L125-125）；G21-0171（reports/general/21_SHINRYO.md L372-372）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "利益が増えたから資産を移した、のように同時に起きた二つを因果で結んでしまう。",
+  "conditions": "結論は「現時点の証拠で最も簡潔」な記述であり、確定した法則ではない（1.2の囲み）。「同族」は親族関係が未確認であることを前提に読む（G21-0059）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q021",
+  "answer": "31,744−2,886＝28,858百万円の減少。同年の単体特別利益は304百万円にとどまる。",
+  "reasoning": "5.1の貸借対照表側の変化（G21-0027）と知見4（G21-0107）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.1",
+   "7.4"
+  ],
+  "original_location": "G21-0027（reports/general/21_SHINRYO.md L64-64）；G21-0107（reports/general/21_SHINRYO.md L257-257）",
+  "evidence_ids": [
+   "C-SHINRYO-G-023",
+   "C-SHINRYO-G-025",
+   "C-SHINRYO-GR-001",
+   "M-SHINRYO-G-072",
+   "M-SHINRYO-G-073",
+   "M-SHINRYO-GR-025",
+   "M-SHINRYO-GR-026",
+   "M-SHINRYO-GR-028"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "連結の値（36,536→9,307百万円）と取り違える。",
+  "conditions": "減少の方法（現物分配・会社分割等）は未確認である（G21-0056）。",
+  "check": {
+   "expr": "31744-2886",
+   "expected": "28858",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q022",
+  "answer": "連結は36,536−9,307＝27,229百万円、単体は28,858百万円で、単体の減少の方が大きい。このため資産は子会社ではなく本体（単体）から外れたと推論している。",
+  "reasoning": "教材6.3の推論1は「有形固定資産の減少が連結より単体で大きいことから、資産は子会社ではなく本体から外れた」とする（G21-0056）。数値は5.1（G21-0027）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "16.4",
+   "5.1"
+  ],
+  "original_location": "G21-0056（reports/general/21_SHINRYO.md L127-127）；G21-0027（reports/general/21_SHINRYO.md L64-64）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-001",
+   "C-SHINRYO-G-048",
+   "C-SHINRYO-G-023",
+   "C-SHINRYO-G-025",
+   "M-SHINRYO-G-072",
+   "M-SHINRYO-G-073",
+   "M-SHINRYO-GR-025",
+   "M-SHINRYO-GR-026"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "減少率で比べて連結と単体のどちらも「ほぼ全額」として区別しない。",
+  "conditions": "推論は「整合する」までの強さで、移転の方法と持株会社との株式関係は未確認である（G21-0056, G21-0006）。",
+  "check": {
+   "expr": "36536-9307",
+   "expected": "27229",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q023",
+  "answer": "売却益に当たる特別利益が計上されていないので、時価売却よりも簿価での移転（現物分配・会社分割等）と整合する、と推論している。ただし方法は未確認で、「整合する」までの強さである。",
+  "reasoning": "教材6.3の推論2による（G21-0056）。数値は5.1（G21-0027）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "5.1"
+  ],
+  "original_location": "G21-0056（reports/general/21_SHINRYO.md L127-127）；G21-0027（reports/general/21_SHINRYO.md L64-64）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-001",
+   "C-SHINRYO-G-048",
+   "C-SHINRYO-G-023",
+   "C-SHINRYO-G-025",
+   "M-SHINRYO-G-072",
+   "M-SHINRYO-G-073",
+   "M-SHINRYO-GR-025",
+   "M-SHINRYO-GR-026"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「簿価で移転された」と確定事項として述べてしまう。",
+  "conditions": "株主資本等変動計算書・キャッシュフロー計算書は非開示で、移転の内訳は推算にとどまる（G21-0058）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q024",
+  "answer": "エ",
+  "reasoning": "教材6.3は、根拠として単体の有形固定資産の減少が連結より大きいこと（ア）、売却益に当たる特別利益が無いこと（イ）、新本社の施主が新菱ホールディングスであること（ウ、独立の原典）を挙げ、経産省計画の索引情報は未確認情報で根拠に数えないとする（G21-0056）。原典は403で取得できない（G21-0006）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "6.3",
+   "4.2"
+  ],
+  "original_location": "G21-0056（reports/general/21_SHINRYO.md L127-127）；G21-0006（reports/general/21_SHINRYO.md L11-11）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-001",
+   "C-SHINRYO-G-048",
+   "C-SHINRYO-G-012",
+   "C-HVC-G-022",
+   "C-SHINRYO-G-049",
+   "C-SHINRYO-GR-005",
+   "C-SHINRYO-G-050"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "経産省の認定という公的な響きから、根拠として数えてしまう。",
+  "conditions": "数えるものと数えないものを区別する点が原本の推論の作法である（6.3の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q025",
+  "answer": "誤り。売却益は計上されておらず、簿価での移転（現物分配・会社分割等）と整合するが、方法は未確認である。",
+  "reasoning": "教材17.3のよくある誤解と6.3の推論2による（G21-0056）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "17.3",
+   "6.3"
+  ],
+  "original_location": "G21-0056（reports/general/21_SHINRYO.md L127-127）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-001",
+   "C-SHINRYO-G-048"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "有形固定資産が減った＝売却された、と短絡する。",
+  "conditions": "持株会社との株式関係も未確認である（G21-0006）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q026",
+  "answer": "「整合する」「とみられる」という強さで成り立つ。持株会社（新菱ホールディングス）との株式関係と、移転の方法（およびMETI計画の内容）が未確認のまま、決算の数値と新本社の施主という根拠にもとづく。",
+  "reasoning": "教材14.2は、資本の系の結論は株式関係と移転の方法が未確認のまま「整合する」という強さで成り立つとする（G21-0056, G21-0107）。7.4は株式関係とMETI計画の内容を未確認とする。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "14.2",
+   "7.4",
+   "6.3"
+  ],
+  "original_location": "G21-0107（reports/general/21_SHINRYO.md L257-257）；G21-0056（reports/general/21_SHINRYO.md L127-127）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-001",
+   "C-SHINRYO-G-048"
+  ],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-02"
+  ],
+  "common_errors": "持株会社化が確認済みの事実だと書く。",
+  "conditions": "条件Dでは、単体有形固定資産が20,000百万円超へ戻ればH-SHINRYO-GR-02は棄却される（G21-0165）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q027",
+  "answer": "100%超：FY2022（135%）とFY2025（181%）。0%：FY2023（−1百万円）。分配は年次で不規則で、ゼロの年と純利益を超える年が交互に現れ、「配当性向」という定常的な方針では記述できない。",
+  "reasoning": "表5.3（G21-0050）と6.4の考察（G21-0057）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.3",
+   "6.4"
+  ],
+  "original_location": "G21-0050（reports/general/21_SHINRYO.md L114-119）；G21-0057（reports/general/21_SHINRYO.md L128-128）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-002",
+   "M-SHINRYO-GR-034",
+   "M-SHINRYO-GR-035",
+   "M-SHINRYO-GR-036",
+   "M-SHINRYO-GR-037",
+   "M-SHINRYO-GR-038"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2023の−1百万円を「マイナスの分配（増資）」と読み込みすぎる。原本は0%として扱う。",
+  "conditions": "表の値は利益剰余金の増減から逆算した推算で、配当額そのものではない（G21-0058）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q028",
+  "answer": "1,625＋17,402＋(−1)＋5,899＝24,925百万円。4年累計の純利益比は47%（単体では50%）。",
+  "reasoning": "表5.3（G21-0050）の値を合計する。累計比は5.3の本文（G21-0051）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G21-0050（reports/general/21_SHINRYO.md L114-119）；G21-0051（reports/general/21_SHINRYO.md L120-120）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-002",
+   "M-SHINRYO-GR-034",
+   "M-SHINRYO-GR-035",
+   "M-SHINRYO-GR-036",
+   "M-SHINRYO-GR-037",
+   "M-SHINRYO-GR-038",
+   "C-HVC-G-021"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2023の−1を足し忘れる、またはFY2025を含めてしまう（通常年はFY2021〜FY2024）。",
+  "conditions": "推算値である（G21-0058）。",
+  "check": {
+   "expr": "1625+17402-1+5899",
+   "expected": "24925",
+   "tolerance": 0
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q029",
+  "answer": "0年（28%、135%、0%、27%のいずれも帯の外）。V-SHINRYO-GR-006はmixed（機構は支持、単年帯の予測は4回とも外れる設計）と判定し、改訂版H-SHINRYO-GR-02は単年ではなく累計で予測する形にした。",
+  "reasoning": "教材11.4の囲みは、FY2021〜FY2024の値がどれも30〜70%に入らず、単年で約半分を予測すると毎年外れるため、改訂版は累計で予測する形にしたと説明する（G21-0113, G21-0125, G21-0050）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "11.4",
+   "5.3",
+   "9.3"
+  ],
+  "original_location": "G21-0113（reports/general/21_SHINRYO.md L269-269）；G21-0050（reports/general/21_SHINRYO.md L114-119）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-002",
+   "M-SHINRYO-GR-034",
+   "M-SHINRYO-GR-035",
+   "M-SHINRYO-GR-036",
+   "M-SHINRYO-GR-037",
+   "M-SHINRYO-GR-038"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-003",
+   "H-SHINRYO-GR-02"
+  ],
+  "common_errors": "平均が約半分なので単年予測も当たると考える。",
+  "conditions": "H-SHINRYO-GR-02は登録済みだが未検証である（G21-0114）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q030",
+  "answer": "年次に分解すると0〜135%の不規則な分配だった。H-SHINRYO-G-02の「利益の大半を分配」はV-SHINRYO-GR-002でcontradicts（反証）として棄却され、改訂版H-SHINRYO-GR-02（v3・登録済み・未検証）は「分配は不規則で累計約半分、FY2025は本体からの不動産移転と同時」とし、累計で予測する。",
+  "reasoning": "教材12.1（G21-0125）、9.3と11.4（G21-0112, G21-0114）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "12.1",
+   "9.3",
+   "11.4"
+  ],
+  "original_location": "G21-0125（reports/general/21_SHINRYO.md L283-283）；G21-0112（reports/general/21_SHINRYO.md L268-268）；G21-0114（reports/general/21_SHINRYO.md L270-270）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-G-02",
+   "H-SHINRYO-GR-02"
+  ],
+  "common_errors": "「約47%」を根拠に「大半（過半）を分配」が支持されたと読む。",
+  "conditions": "H-SHINRYO-GR-02の判定はFY2026・FY2027決算を待つ（G21-0114）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q031",
+  "answer": "新菱：通常年の推算分配率は0〜135%と不規則で、方針連動ではない。FY2025には持株会社側への資産移転という別経路がある。高砂など上場同業：「配当性向目標」型（高砂は40%目途）。",
+  "reasoning": "教材7.5（G21-0108）と15.3（G21-0160）による。共通モデルとの違いの一つが、配当性向・成長投資枠型ではない持株会社への資産移転という別経路である。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "7.5",
+   "15.1",
+   "15.3"
+  ],
+  "original_location": "G21-0108（reports/general/21_SHINRYO.md L258-258）；G21-0160（reports/general/21_SHINRYO.md L352-352）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-002",
+   "C-HVC-G-016"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "新菱にも配当性向の目標があると思い込む。",
+  "conditions": "新菱の分配率は推算である（G21-0058）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q032",
+  "answer": "誤り。株主資本等変動計算書や配当の内訳が開示されていないため、利益剰余金の増減から逆算した推算であり、配当額そのものではない。",
+  "reasoning": "教材5.3の囲み「推算であることに注意」と14.1の財務の限界による（G21-0050, G21-0058）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G21-0050（reports/general/21_SHINRYO.md L114-119）；G21-0058（reports/general/21_SHINRYO.md L131-131）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-002",
+   "M-SHINRYO-GR-034",
+   "M-SHINRYO-GR-035",
+   "M-SHINRYO-GR-036",
+   "M-SHINRYO-GR-037",
+   "M-SHINRYO-GR-038"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "表の見出しを配当と読み替えてしまう。",
+  "conditions": "分配と移転の内訳は推算にとどまる（G21-0058）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q033",
+  "answer": "153,848÷259,715×100≒59.24%（表の59.2%と一致）。FY2024末62.1%、FY2025末54.0%。",
+  "reasoning": "表5.3（G21-0049）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.3"
+  ],
+  "original_location": "G21-0049（reports/general/21_SHINRYO.md L110-113）；G21-0052（reports/general/21_SHINRYO.md L121-121）",
+  "evidence_ids": [
+   "C-SHINRYO-G-023",
+   "M-SHINRYO-G-007",
+   "M-SHINRYO-G-008",
+   "M-SHINRYO-G-043",
+   "M-SHINRYO-G-044",
+   "M-SHINRYO-GR-021",
+   "M-SHINRYO-GR-022",
+   "M-SHINRYO-GR-023"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "純資産を負債で割ってしまう。",
+  "conditions": "FY2025末の低下は剰余金の減少（資本の系）と同じ年に起きている（G21-0027）。",
+  "check": {
+   "expr": "153848/259715*100",
+   "expected": "59.24",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q034",
+  "answer": "①candidate（候補）、②supports（支持）、③inconclusive（判定不能）、④FY2026決算",
+  "reasoning": "教材9.1・9.2（G21-0111）と11.1（G21-0170）による。一つの文に機構と持続予測の二つの主張が含まれている。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "9.2",
+   "11.1"
+  ],
+  "original_location": "G21-0111（reports/general/21_SHINRYO.md L267-267）；G21-0170（reports/general/21_SHINRYO.md L366-371）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-G-01"
+  ],
+  "common_errors": "仮説全体が支持されたと読む。持続の部分は未決である。",
+  "conditions": "FY2026決算は2026-12-06時点で未公表（G21-0004）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q035",
+  "answer": "局面：建設コストの上昇と施工能力の逼迫が重なり、専門工事層が価格を改定できる時期。固有項：局面で説明できる共通部分を除いたあとに残る、新菱だけの上昇幅（選別・案件構成・子会社/海外など）。",
+  "reasoning": "教材3.3の用語定義による（G21-0103, G21-0105）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "3.3",
+   "6.9",
+   "7.2"
+  ],
+  "original_location": "G21-0103（reports/general/21_SHINRYO.md L250-250）；G21-0105（reports/general/21_SHINRYO.md L255-255）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "固有項を「新菱の経営努力」と断定的に説明する。中身は受注残非開示のため判定できない。",
+  "conditions": "局面の範囲は専門工事層に限られる（G21-0127）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q036",
+  "answer": "v2・登録済み（registered）・未検証。主張は「局面は専門工事層に限定し、元請からの再配分を含む」。判定は連結の粗利率で行い、新菱FY2026と同業通期の決算で判定する。",
+  "reasoning": "教材9.4・9.1（G21-0120）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "9.4",
+   "9.1"
+  ],
+  "original_location": "G21-0120（reports/general/21_SHINRYO.md L276-276）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-01"
+  ],
+  "common_errors": "登録済み＝検証済みと誤解する。作成したタスクは検証していない（G21-0139）。",
+  "conditions": "予測（条件A）と反証条件（条件B）は16.2を参照（G21-0162, G21-0163）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q037",
+  "answer": "①範囲：「業界共通の需給逼迫局面」を「専門工事層」に限定し、元請からの再配分を含むとした（K-XG-002：総合建設はFY2023にトラフ）。②判定に使う利益率の範囲を連結と明示した。きっかけはK-XG-002、V-XG-007 mixed、V-SHINRYO-GR-004 mixed。",
+  "reasoning": "教材9.4と12.2の系譜表による（G21-0119, G21-0120, G21-0127）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "9.4",
+   "12.2",
+   "12.1"
+  ],
+  "original_location": "G21-0119（reports/general/21_SHINRYO.md L275-275）；G21-0120（reports/general/21_SHINRYO.md L276-276）；G21-0127（reports/general/21_SHINRYO.md L285-285）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-HVC-G-008",
+   "H-SHINRYO-GR-01"
+  ],
+  "common_errors": "「業界共通」の主張が支持されたまま残っていると考える。",
+  "conditions": "H-SHINRYO-GR-01は未検証（G21-0156）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q038",
+  "answer": "ア",
+  "reasoning": "教材9.1・17.2によれば、H-SHINRYO-GR-02はv3登録済みで未検証（G21-0114）。イはH-HVC-G-004がuntestable（検証不能）で未検証のままなので誤り（G21-0116）。ウはH-SHINRYO-G-02が旧版で「大半を分配」は反証されているので誤り（G21-0112）。エはH-XG-01の新菱での判定がV-SHINRYO-GR-008でmixedなので誤り（G21-0122）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "9.1",
+   "17.2"
+  ],
+  "original_location": "G21-0114（reports/general/21_SHINRYO.md L270-270）；G21-0116（reports/general/21_SHINRYO.md L272-272）；G21-0112（reports/general/21_SHINRYO.md L268-268）；G21-0122（reports/general/21_SHINRYO.md L278-278）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-02",
+   "H-HVC-G-004",
+   "H-SHINRYO-G-02",
+   "H-XG-01"
+  ],
+  "common_errors": "登録済み（registered）を検証済みと同じ意味に取る。",
+  "conditions": "仮説は法則ではなく、状態と判定をあわせて扱う。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q039",
+  "answer": "誤り。作成者と検証者を分ける規則があり、本タスクは自ら作成した2仮説を検証していない。2仮説は未検証で、判定はFY2026以降の決算を待つ。",
+  "reasoning": "教材10.1は、W5で新規登録の2仮説は本タスクが作成したもので本タスクは検証していないとし（G21-0139）、11.10・13.6は改訂仮説を未検証とする（G21-0156）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "10.1",
+   "11.10"
+  ],
+  "original_location": "G21-0139（reports/general/21_SHINRYO.md L301-301）；G21-0156（reports/general/21_SHINRYO.md L346-346）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-01",
+   "H-SHINRYO-GR-02"
+  ],
+  "common_errors": "新しい仮説が作られた＝検証されたと考える。",
+  "conditions": "多くの予測は判定時期の前にある（G21-0139）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q040",
+  "answer": "①反例を起点に戻して再検証した（V-SHINRYO-GR-001〜005）。②保留中の仮説を作成者以外として検証した（V-SHINRYO-GR-006〜008）。③未使用だった単体FY2021〜FY2023の財務を追加した（計算はRUN-SHINRYO-GR-01に保存）。",
+  "reasoning": "教材2.5と8.4による（G21-0007）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "2.5",
+   "8.4",
+   "10.3"
+  ],
+  "original_location": "G21-0007（reports/general/21_SHINRYO.md L14-17）",
+  "evidence_ids": [
+   "M-SHINRYO-GR-001",
+   "M-SHINRYO-GR-002",
+   "M-SHINRYO-GR-003",
+   "M-SHINRYO-GR-004",
+   "M-SHINRYO-GR-005",
+   "M-SHINRYO-GR-006",
+   "M-SHINRYO-GR-007",
+   "M-SHINRYO-GR-008"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "W1（独立初期考察の凍結）やW2（クラスタ検証）の作業と混同する。",
+  "conditions": "W1B追補は存在せず、単体データは凍結時の考察の一部を修正する（G21-0009）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q041",
+  "answer": "連結で同年 r=−0.39（負）、2年遅れ r=+0.27（正）、n=5。n=5の記述統計であり、統計的に確かな関係ではなく、「弱く整合」「部分成立」（V-SHINRYO-GR-008）の強さで扱われる。",
+  "reasoning": "教材10.4（G21-0100, G21-0153）と13.3（k=2は弱く整合、G21-0149）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "10.4",
+   "5.6",
+   "6.9"
+  ],
+  "original_location": "G21-0100（reports/general/21_SHINRYO.md L245-245）；G21-0153（reports/general/21_SHINRYO.md L343-343）；G21-0098（reports/general/21_SHINRYO.md L240-243）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-006",
+   "M-XG-004",
+   "M-XG-006",
+   "M-XG-007",
+   "M-XG-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "符号が予想どおりなので、遅れが統計的に確認されたと読む。",
+  "conditions": "年次は6点しかなく、変化をとるとn=5になる（G21-0174）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q042",
+  "answer": "誤り。n=5の記述統計で、価格改定の遅れk=2は「弱く整合」、コスト局面への反応は「部分成立」にとどまる。",
+  "reasoning": "教材17.3のよくある誤解と10.4の方法の限界、13.3の記号表による（G21-0100, G21-0149, G21-0153）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "17.3",
+   "10.4",
+   "13.3"
+  ],
+  "original_location": "G21-0100（reports/general/21_SHINRYO.md L245-245）；G21-0149（reports/general/21_SHINRYO.md L326-326）；G21-0153（reports/general/21_SHINRYO.md L343-343）",
+  "evidence_ids": [
+   "C-SHINRYO-GR-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "「整合」を「証明」に強めてしまう。",
+  "conditions": "受注・受注残が欠測しているため、時間遅れを直接推定できない（G21-0158）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q043",
+  "answer": "FY2020→FY2023：(114.1−100)÷100×100＝+14.1%。FY2023→FY2025：(122.1−114.1)÷114.1×100≒+7.01%。",
+  "reasoning": "教材5.6の値による（G21-0098）。FY2020は基準年なので100。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.6"
+  ],
+  "original_location": "G21-0098（reports/general/21_SHINRYO.md L240-243）",
+  "evidence_ids": [
+   "M-XG-004",
+   "M-XG-006",
+   "M-XG-007",
+   "M-XG-009"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "FY2023→FY2025の上昇を指数の差（8.0）のまま%と書いてしまう。",
+  "conditions": "FY2025の値は暫定である（G21-0098）。",
+  "check": {
+   "expr": "(122.1-114.1)/114.1*100",
+   "expected": "7.01",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q044",
+  "answer": "総合建設5社は利益率が−0.1〜−8.2pt低下し、空調設備の高砂・三機は上昇した。この観測が、元請が圧縮を負担し専門工事は約2年遅れで改定するという層構造の横断仮説 H-XG-01 の背景になった。",
+  "reasoning": "教材5.6と8.3（G21-0099, G21-0122）による。15.2は新菱の連結粗利率が上がったFY2023→FY2025に総合建設はトラフにあったとする（G21-0105）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.6",
+   "8.3",
+   "15.2"
+  ],
+  "original_location": "G21-0099（reports/general/21_SHINRYO.md L244-244）；G21-0105（reports/general/21_SHINRYO.md L255-255）",
+  "evidence_ids": [
+   "C-XG-002",
+   "C-XG-003"
+  ],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "common_errors": "総合建設と空調設備がともに利益率を上げたと読む。",
+  "conditions": "H-XG-01は本文執筆後に後継版H-ALL-G-05へ置き換わった（G21-0143）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q045",
+  "answer": "受注残の厚さも需給逼迫も、粗利率上昇の十分条件ではないことを示した。新菱については受注残による説明を採らず、上昇を局面と固有項に分解して扱う。構造モデルでは受注残を原因ではなく緩衝（熱容量）として置く。",
+  "reasoning": "教材12.1（G21-0124）と13.7（G21-0147）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "12.1",
+   "13.7",
+   "11.8"
+  ],
+  "original_location": "G21-0124（reports/general/21_SHINRYO.md L282-282）；G21-0147（reports/general/21_SHINRYO.md L324-324）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-TAKASAGO-G-01"
+  ],
+  "common_errors": "受注残が厚い＝粗利率が上がる、と因果を逆にとる。",
+  "conditions": "新菱は受注残非開示で、転用H-TAKASAGO-G-01はV-SHINRYO-GR-001でinconclusive（G21-0123）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q046",
+  "answer": "固有性の主張を縮小し、育成が説明しうるのは執行役員層だけで、最上位の人事とは分けて扱うことにした。H-HVC-G-004はuntestable（検証不能）で、役員経歴が非公開で経歴データがないため未検証のまま（V-SHINRYO-GR-003はinconclusive）。",
+  "reasoning": "教材12.1・9.5（G21-0126）と11.5（G21-0115, G21-0116）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "12.1",
+   "9.5",
+   "11.5"
+  ],
+  "original_location": "G21-0126（reports/general/21_SHINRYO.md L284-284）；G21-0115（reports/general/21_SHINRYO.md L271-271）；G21-0116（reports/general/21_SHINRYO.md L272-272）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-G-03",
+   "H-HVC-G-004"
+  ],
+  "common_errors": "「育成が幹部を生んでいることが確かめられた」と読む（17.3の誤解）。",
+  "conditions": "2026-12-06の探索でも役員経歴の公開一次資料は見つからなかった（G21-0060）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q047",
+  "answer": "要約は「影響なし2件・限定1件・結論に影響0件」。H-ALL-G-05は圧縮の深さを契約単位で固定価格の残余リスクを負う比率で説明する形に改め、新菱単体の−2.7ptはK-SHINRYO-GR-001を通じて後継に取り込まれた（元請・直接受注の多い単体は初期に1pt超低下しうるとし、単体の低下は連結以上という予測を追加）。結論は変わらない。",
+  "reasoning": "教材12.5の表と囲み（G21-0140, G21-0143, G21-0144）による。独立確認者は本文を変更しておらず、仮説の再検証も行っていない。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "12.5"
+  ],
+  "original_location": "G21-0140（reports/general/21_SHINRYO.md L306-306）；G21-0143（reports/general/21_SHINRYO.md L312-312）；G21-0144（reports/general/21_SHINRYO.md L314-314）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-XG-01"
+  ],
+  "common_errors": "後継版が出たことで原本の結論が変わったと考える。",
+  "conditions": "H-ALL-G-05は登録済みで検証記録はない（G21-0143）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q048",
+  "answer": "X-HVC-G-008／009はsupported（粗利主導は同業でも成立）。X-HVC-G-011はnot_applicable。持株会社への不動産移転が三機に当てはまらないことは、資本の系が新菱固有の構造であるという結論と整合する。",
+  "reasoning": "教材11.9の表と本文（G21-0130, G21-0132, G21-0171）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "11.9",
+   "11.1"
+  ],
+  "original_location": "G21-0130（reports/general/21_SHINRYO.md L290-290）；G21-0132（reports/general/21_SHINRYO.md L292-292）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "not_applicable を refuted（反証）と同じ意味に取る。",
+  "conditions": "転用の判定は相手企業での当てはまりであり、新菱での仮説の判定とは別である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q049",
+  "answer": "①建設コスト上昇と施工能力逼迫の局面（専門工事層の価格改定余地）、②工事の流れ（受注→施工→売上）と粗利、③受注残（時間的な緩衝）と人材ストック、④施工管理者・協力会社の処理能力と時間外の上限（チャレンジ30）、⑤利益→分配（不規則）／内部留保／持株会社への資産移転",
+  "reasoning": "教材13.3の表6による（G21-0145, G21-0146, G21-0147, G21-0148, G21-0150）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "13.3"
+  ],
+  "original_location": "G21-0145（reports/general/21_SHINRYO.md L322-322）；G21-0146（reports/general/21_SHINRYO.md L323-323）；G21-0147（reports/general/21_SHINRYO.md L324-324）；G21-0148（reports/general/21_SHINRYO.md L325-325）",
+  "evidence_ids": [
+   "M-XG-004",
+   "M-XG-005",
+   "M-XG-006",
+   "M-XG-007",
+   "M-XG-008",
+   "M-XG-009",
+   "C-SHINRYO-G-061",
+   "C-SHINRYO-GR-002"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "受注残を駆動差（原因）に置いてしまう。受注残は緩衝である。",
+  "conditions": "類推は役割の整理の道具で、物理法則として当てはめない（G21-0157）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q050",
+  "answer": "①価格設定・受注選別・分配・再編は意思決定で、受動的な伝導ではない→分配率などは局面から導けず、モデルの外から与えられる。②保存則がない（再編で資産が境界の外へ移る）→単体・連結の観測範囲から資産が消えうる。③受注・受注残・中間期が欠測→「容量」と「時間遅れ」を直接推定できず、モデルの多くはFY2020〜FY2025の6点にもとづく。",
+  "reasoning": "教材13.8（G21-0157, G21-0158）と13.5の導出5による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "13.8",
+   "13.2"
+  ],
+  "original_location": "G21-0157（reports/general/21_SHINRYO.md L349-349）；G21-0158（reports/general/21_SHINRYO.md L350-350）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "熱回路の式で新菱の利益を計算できると考える。",
+  "conditions": "結論は利益率の範囲を明示したときにだけ成り立つ（G21-0159）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q051",
+  "answer": "人員は粘着的なストックで急に増やせないため、抵抗（時間外上限）が下がる方向に変わると、同じ人員で処理できる工事量が下がる。関係5（人員ストック→抵抗→処理可能工事量→売上/人）による。",
+  "reasoning": "教材6.7は時間外の上限目標を下げれば同じ人員で処理できる工事量は下がり、これはモデルの「抵抗」に当たるとする（G21-0088）。13.4関係5と13.5導出4（G21-0151）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "6.7",
+   "13.4",
+   "13.5"
+  ],
+  "original_location": "G21-0088（reports/general/21_SHINRYO.md L212-212）；G21-0151（reports/general/21_SHINRYO.md L330-339）",
+  "evidence_ids": [
+   "C-SHINRYO-G-062"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "制度変更を人員増加の要因と取り違える。",
+  "conditions": "制度の利用実績は未確認で、熱抵抗は目標値しか観測できない（G21-0088, G21-0148）。人員は1時点しかない（G21-0086）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q052",
+  "answer": "営業利益率＝20.0−9.5＝10.5%。販管費率が安定しているので、営業利益率の変化はほぼ粗利率の変化で決まる。",
+  "reasoning": "関係6（営業利益＝粗利−販管費、G21-0151）を比率で書くと営業利益率＝粗利率−販管費率（2.2）。導出1と知見1（G21-0104）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "13.4",
+   "13.5",
+   "2.2"
+  ],
+  "original_location": "G21-0151（reports/general/21_SHINRYO.md L330-339）；G21-0104（reports/general/21_SHINRYO.md L254-254）",
+  "evidence_ids": [
+   "C-SHINRYO-G-019",
+   "C-SHINRYO-GR-003"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "販管費率を粗利率に足してしまう。",
+  "conditions": "仮定値は計算練習用で、新菱の実績や予測ではない。",
+  "check": {
+   "expr": "20.0-9.5",
+   "expected": "10.5",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "粗利率20.0%・販管費率9.5%は教材用の仮定値（実データではない）"
+ },
+ {
+  "id": "G21-Q053",
+  "answer": "252,065÷2,292≒109.98百万円で、原本の「約110百万円」と一致。人員が1時点しかなく時系列がないため、判定できない（V-SHINRYO-GR-005 inconclusive）。",
+  "reasoning": "教材5.7（G21-0086）、4.1（G21-0028）、11.7（G21-0121）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.7",
+   "11.7"
+  ],
+  "original_location": "G21-0086（reports/general/21_SHINRYO.md L210-210）；G21-0028（reports/general/21_SHINRYO.md L65-65）；G21-0121（reports/general/21_SHINRYO.md L277-277）",
+  "evidence_ids": [
+   "C-SHINRYO-G-069",
+   "M-SHINRYO-G-075",
+   "M-SHINRYO-G-076",
+   "M-SHINRYO-G-077"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-002"
+  ],
+  "common_errors": "グループ人員6,037名で単体売上を割ってしまう（連結の1人当たりは約57百万円）。",
+  "conditions": "将来の単体人員の変化は、境界変更を除いて判定する（K-XG-010）。",
+  "check": {
+   "expr": "252065/2292",
+   "expected": "109.98",
+   "tolerance": 0.01
+  },
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q054",
+  "answer": "固有ではない部分：集合研修→配属→資格という型（三機にもある）。固有と言える2点：約1年の全寮制と、4年目全員の海外短期トレーニー。",
+  "reasoning": "教材7.6と15.1（G21-0087, G21-0109）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "7.6",
+   "15.1"
+  ],
+  "original_location": "G21-0087（reports/general/21_SHINRYO.md L211-211）；G21-0109（reports/general/21_SHINRYO.md L259-259）",
+  "evidence_ids": [
+   "C-HVC-G-025",
+   "C-SHINRYO-G-063",
+   "C-SHINRYO-G-064",
+   "C-SHINRYO-G-065",
+   "C-SHINRYO-G-066",
+   "C-SHINRYO-G-062"
+  ],
+  "hypothesis_ids": [
+   "H-HVC-G-004"
+  ],
+  "common_errors": "全寮制以外の研修制度も新菱固有と考える。",
+  "conditions": "この育成と幹部選抜の関係は公開データでは検証できない（H-HVC-G-004）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q055",
+  "answer": "誤り。創業家と同姓の非業務執行取締役が1名いるが、親族関係も「同族経営」も公開の一次資料では未確認で、Wikipediaの無出典記述があるだけである。",
+  "reasoning": "教材4.5と17.3のよくある誤解による（G21-0059）。2.5は、Wikipediaの無出典記述（「同族経営」の部分）を本文で事実として用いない主張に挙げる（G21-0010）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "4.5",
+   "17.3"
+  ],
+  "original_location": "G21-0059（reports/general/21_SHINRYO.md L136-136）",
+  "evidence_ids": [
+   "C-SHINRYO-G-046",
+   "C-SHINRYO-G-044"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "同姓の役員がいることから親族関係を推定してしまう。",
+  "conditions": "結論の「同族」という言葉は、この未確認を前提に読む（1.2の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q056",
+  "answer": "役員経歴（歴代社長の一覧・任期・出身部門を含む）、取締役会の意思決定の記録、株主構成が非開示で、2026-12-06の探索でも役員の経歴を示す公開の一次資料が見つからなかったため。",
+  "reasoning": "教材4.5と14.1（G21-0060, G21-0073）による。原本は判断の意図を推定しない（G21-0061）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "4.5",
+   "14.1"
+  ],
+  "original_location": "G21-0060（reports/general/21_SHINRYO.md L137-137）；G21-0073（reports/general/21_SHINRYO.md L179-179）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "社長メッセージから経営判断の意図を推定してよいと考える。",
+  "conditions": "このため育成と幹部選抜の関係（H-HVC-G-004）も検証できない（G21-0116）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q057",
+  "answer": "言っていない。資料から因果は確認できず、時系列を並べただけであり、原本は「規律面の文化を考える材料」と位置づけるにとどめる。",
+  "reasoning": "教材6.6（G21-0022, G21-0096）による。自社の年表には危機や失敗の記述がなく、失敗史は国会記録で外から補うほかない（G21-0022）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "6.6",
+   "4.3"
+  ],
+  "original_location": "G21-0022（reports/general/21_SHINRYO.md L48-48）",
+  "evidence_ids": [
+   "C-SHINRYO-G-051"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "前後関係を因果関係と取り違える。",
+  "conditions": "2006年の事件は、大気社・新菱冷熱・三機工業の役員または社員の略式起訴と指名停止である（4.3）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q058",
+  "answer": "「現場改革・DX」という発信と、粗利率の上昇や新本社での施工DXの実践が同じ方向にあるという意味で、因果は未検証である。資本配分（分配・再編）については公式の説明がなく、方針と実績を照合できない。",
+  "reasoning": "教材7.7（G21-0110）、4.5（G21-0062）による。6.8は技術の蓄積が既存工事の採算に寄与したかは識別できないとする（G21-0102）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "7.7",
+   "6.8",
+   "4.5"
+  ],
+  "original_location": "G21-0062（reports/general/21_SHINRYO.md L147-147）；G21-0110（reports/general/21_SHINRYO.md L260-260）；G21-0102（reports/general/21_SHINRYO.md L249-249）",
+  "evidence_ids": [
+   "C-SHINRYO-G-037",
+   "C-SHINRYO-G-072"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "DXが粗利率を上げたと因果で読む。",
+  "conditions": "知見7は【考察】である。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q059",
+  "answer": "元請受注と下請受注の比率、外注比率が未確認（非開示）だから。",
+  "reasoning": "教材4.4と6.5（G21-0071）による。価値連鎖は受注→設計・施工管理（本体）→協力会社による施工→引渡し→保守・エネルギー運用と整理されるが、比率が分からない。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "4.4",
+   "6.5"
+  ],
+  "original_location": "G21-0071（reports/general/21_SHINRYO.md L175-175）",
+  "evidence_ids": [
+   "C-SHINRYO-G-068"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "本体が施工管理を担うことから、利益は本体で生まれると断定する。",
+  "conditions": "この限界が、単体と連結の違い（7.3）や固有項の識別（7.2）に留保が付く理由である（4.4の囲み）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q060",
+  "answer": "検証結果：利益率上昇が粗利主導は支持、上昇の時期が専門工事層に共通は部分成立、「利益の大半を分配」は反証、育成と幹部選抜の関係は検証できない、新事業の効果は識別できない。結論：「専門工事層の局面に遅れて従う粗利の流れ」（同業と共有）と「同族・非上場の所有構造の下での不規則な分配と持株会社側への資産移転」（固有）の二つの系で記述するのが、現時点の証拠で最も簡潔。確定した法則ではない。",
+  "reasoning": "教材1.2（G21-0169, G21-0170, G21-0171）と11.10による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "11.10"
+  ],
+  "original_location": "G21-0169（reports/general/21_SHINRYO.md L365-365）；G21-0170（reports/general/21_SHINRYO.md L366-371）；G21-0171（reports/general/21_SHINRYO.md L372-372）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "「部分成立」を「支持」と書く、または結論を法則として述べる。",
+  "conditions": "改訂仮説2件は未検証で、「同族」は親族関係未確認を前提に読む（G21-0156, G21-0059）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q061",
+  "answer": "FY2026決算、受注・受注残、役員経歴、株主構成、経産省計画の原典（ほかに改訂仮説2件は未検証）。",
+  "reasoning": "教材1.2と14.3（G21-0172）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "1.2",
+   "14.3"
+  ],
+  "original_location": "G21-0172（reports/general/21_SHINRYO.md L373-373）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "受注残を「開示はあるが未分析」と誤解する。非開示である。",
+  "conditions": "各未確認事項が影響する論点は14.3の表を参照。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q062",
+  "answer": "ウ",
+  "reasoning": "教材2.5は、経産省計画の内容、CiNii書誌だけに依拠する論文群・60年史の内容、Wikipediaの無出典記述を本文で事実として用いない主張に挙げる（G21-0010）。ア・イ・エは1.3で独立性の高い資料として挙げられたもの（国会会議録、国交省の建設工事費デフレーター、同業の法定開示）であり、事実として使われている（G21-0008）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "14.1",
+   "2.5",
+   "1.3"
+  ],
+  "original_location": "G21-0174（reports/general/21_SHINRYO.md L386-392）；G21-0008（reports/general/21_SHINRYO.md L18-21）；G21-0010（reports/general/21_SHINRYO.md L23-26）",
+  "evidence_ids": [
+   "C-HVC-G-022",
+   "C-SHINRYO-G-049",
+   "C-SHINRYO-G-042",
+   "C-SHINRYO-G-013",
+   "C-SHINRYO-G-046"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "公的機関が関わる経産省計画を独立性の高い確認済み資料と取り違える。原典は403で取得できなかった。",
+  "conditions": "資料の大半は自社公表で独立性が低い（G21-0174）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q063",
+  "answer": "新菱のFY2025連結粗利率23.6%は同業と同じ水準帯にある。ただし同業は2026年4〜9月期、新菱はFY2025（2024年10月〜2025年9月）で期間が違う。また新菱のFY2026は未公表で、2026年の自社発表は事象の公表で業績への影響は不明である。",
+  "reasoning": "教材5.5の本文と限界の囲み（G21-0034, G21-0035）、2.3（G21-0002）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "5.5",
+   "15.1"
+  ],
+  "original_location": "G21-0034（reports/general/21_SHINRYO.md L77-81）；G21-0035（reports/general/21_SHINRYO.md L84-84）",
+  "evidence_ids": [
+   "C-HVC-G-006"
+  ],
+  "hypothesis_ids": [],
+  "common_errors": "期間の違いを無視して「新菱は大気社より低い」などと順位づけする。",
+  "conditions": "大気社は個別（単体）の値で、他社は連結である点にも注意する。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q064",
+  "answer": "株価や業績の予測ではなく、観測される引き金に応じた条件付きの構造変化を示すもの。どの条件が観測されたらどの仮説がどう判定されるかの対応表なので、特定の将来値を予言したものとして読んではいけない。",
+  "reasoning": "教材16.1（G21-0161）による。条件A・Bは粗利率の水準によって判定が分かれることを示す（G21-0162, G21-0163）。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "16.1",
+   "16.2"
+  ],
+  "original_location": "G21-0161（reports/general/21_SHINRYO.md L355-355）；G21-0162（reports/general/21_SHINRYO.md L356-356）；G21-0163（reports/general/21_SHINRYO.md L357-357）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "条件Aを原本の予測値と誤解する。",
+  "conditions": "条件AとBの間の場合は原本の条件だけでは判定が決まらない（16.2）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q065",
+  "answer": "条件A（局面持続）に当たる。21.0%は20%以上で、高砂との差2.5pt・三機との差1.0ptはいずれも±4pt以内。利益構造は専門工事層の局面に従い、固有項は水準差にとどまる（H-SHINRYO-GR-01の予測どおり）。「戦略的受注」は局面の中での選別として読む。",
+  "reasoning": "条件Aの引き金はFY2026の連結粗利率が20%以上で、高砂・三機との差が±4pt以内（G21-0162）。差は23.5−21.0＝2.5、22.0−21.0＝1.0。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "16.3",
+   "9.4"
+  ],
+  "original_location": "G21-0162（reports/general/21_SHINRYO.md L356-356）；G21-0120（reports/general/21_SHINRYO.md L276-276）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-01"
+  ],
+  "common_errors": "単体の粗利率で判定してしまう。H-SHINRYO-GR-01は連結で判定する（G21-0120）。",
+  "conditions": "仮定値による判定練習であり、実際のFY2026決算は未公表である。予測どおりでも仮説が「証明」されるわけではない。",
+  "check": {
+   "expr": "23.5-21.0",
+   "expected": "2.5",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "FY2026連結粗利率21.0%、高砂23.5%、三機22.0%は教材用の仮定値（実データではない）"
+ },
+ {
+  "id": "G21-Q066",
+  "answer": "条件B（固有の一時要因）に当たる（18%未満に戻り、同業が22%以上を維持）。FY2025の跳ね上がりは特定案件の完成や見積変更による一時効果と読まれ、H-SHINRYO-G-01の持続仮説とH-SHINRYO-GR-01が棄却される。",
+  "reasoning": "教材16.2の条件B（G21-0163）と9.4の反証条件による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "9.2",
+   "9.4"
+  ],
+  "original_location": "G21-0163（reports/general/21_SHINRYO.md L357-357）；G21-0111（reports/general/21_SHINRYO.md L267-267）；G21-0120（reports/general/21_SHINRYO.md L276-276）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-G-01",
+   "H-SHINRYO-GR-01"
+  ],
+  "common_errors": "H-SHINRYO-G-01の「粗利率主導」の部分まで棄却されると考える。棄却されるのは持続の部分である。",
+  "conditions": "仮定値による判定練習で、実データではない。",
+  "check": null,
+  "assumed_values_note": "FY2026連結粗利率17.0%、同業22.5%・23.0%は教材用の仮定値（実データではない）"
+ },
+ {
+  "id": "G21-Q067",
+  "answer": "条件Aは20%以上が必要なので当たらず、条件Bは18%未満が必要なので当たらない。原本は18%以上20%未満の場合を条件として書いておらず、原本の条件だけでは判定が決まらない。",
+  "reasoning": "教材16.2の注記（G21-0162, G21-0163）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "16.3"
+  ],
+  "original_location": "G21-0162（reports/general/21_SHINRYO.md L356-356）；G21-0163（reports/general/21_SHINRYO.md L357-357）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-01"
+  ],
+  "common_errors": "同業との差が±4pt以内（3.0pt）であることだけを見て条件Aと判定する。",
+  "conditions": "原本の条件に無い判定基準を自分で作らない。",
+  "check": null,
+  "assumed_values_note": "FY2026連結粗利率19.0%、同業22.0%は教材用の仮定値（実データではない）"
+ },
+ {
+  "id": "G21-Q068",
+  "answer": "(a) 5,000百万円未満のままで賃借関係が公表されたので、「事業会社＝資産軽量、不動産＝持株会社」の構造が固定したと読む。(b) 20,000百万円超へ戻ったので、移転仮説H-SHINRYO-GR-02は棄却される。",
+  "reasoning": "教材16.2の条件D（G21-0165）と9.3の反証条件による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "9.3"
+  ],
+  "original_location": "G21-0165（reports/general/21_SHINRYO.md L359-359）；G21-0114（reports/general/21_SHINRYO.md L270-270）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-02"
+  ],
+  "common_errors": "(a)で賃借関係の公表という条件を落とす。有形固定資産の値だけでは条件Dを満たさない。",
+  "conditions": "条件Dの前提「持株会社への集約計画は2027年9月まで」は未確認情報である（G21-0165）。",
+  "check": null,
+  "assumed_values_note": "単体有形固定資産4,000百万円・21,500百万円は教材用の仮定値（実データではない）"
+ },
+ {
+  "id": "G21-Q069",
+  "answer": "(131.5−125.0)÷125.0×100＝5.20%で、年+5%以上なので条件Cの引き金に当たる。単体では元請型の圧縮（同年に1〜3pt低下）、連結ではほぼ横ばい、2年後に回復という型が再現するかを確かめる。再現しなければK-SHINRYO-GR-001は偶発とみなされる。",
+  "reasoning": "教材16.2の条件C（G21-0164）と7.3・12.1の反例K-SHINRYO-GR-001（G21-0129）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "16.2",
+   "7.3"
+  ],
+  "original_location": "G21-0164（reports/general/21_SHINRYO.md L358-358）；G21-0129（reports/general/21_SHINRYO.md L287-287）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "上昇幅6.5ポイントをそのまま%と書く。",
+  "conditions": "仮定値による練習で、実データではない。",
+  "check": {
+   "expr": "(131.5-125.0)/125.0*100",
+   "expected": "5.20",
+   "tolerance": 0.001
+  },
+  "assumed_values_note": "デフレーター125.0→131.5は教材用の仮定値（実データではない）"
+ },
+ {
+  "id": "G21-Q070",
+  "answer": "①数値の性質：株主資本等変動計算書・配当内訳が非開示のため、利益剰余金の増減から逆算した推算にもとづく。②予測の単位：単年ではなく累計で成り立つ（通常年の累計比約0.47〜0.50、単年は0〜1.35）。",
+  "reasoning": "教材14.2（G21-0125, G21-0058）と13.6のパラメータ（G21-0155）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "14.2",
+   "11.4",
+   "13.6"
+  ],
+  "original_location": "G21-0125（reports/general/21_SHINRYO.md L283-283）；G21-0155（reports/general/21_SHINRYO.md L345-345）；G21-0058（reports/general/21_SHINRYO.md L131-131）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-SHINRYO-GR-02"
+  ],
+  "common_errors": "単年でも約半分が分配されると読む。",
+  "conditions": "H-SHINRYO-GR-02は未検証で、V-SHINRYO-GR-006（前版の検証）はmixed（G21-0155）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q071",
+  "answer": "①上場同業の「配当性向・成長投資枠」型の資本配分ではなく、持株会社への資産移転という別経路がある（general_cross_industryでも固有モデル維持の対象）。②9月決算のため、同業より半年早く局面を観測する。",
+  "reasoning": "教材15.3と13.8（G21-0160）による。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "15.3",
+   "13.8",
+   "2.3"
+  ],
+  "original_location": "G21-0160（reports/general/21_SHINRYO.md L352-352）",
+  "evidence_ids": [],
+  "hypothesis_ids": [],
+  "common_errors": "9月決算を「比較の欠点」だけとして扱い、早期観測の利点を見落とす。",
+  "conditions": "一方で9月決算と3月決算のずれは近似で整列した限界でもある（G21-0174）。",
+  "check": null,
+  "assumed_values_note": ""
+ },
+ {
+  "id": "G21-Q072",
+  "answer": "主張：新事業は2027年9月期に売上1%未満の長期オプション（V-HVC-G-007で4主張を分離してできた）。V-SHINRYO-GR-007はinconclusive（発表件数は「年数件」と整合）。主な反証条件は、2027年9月期に新規事業売上の比率が開示され3%以上になること（開示がなければ未検証のまま）。",
+  "reasoning": "教材9.6と11.6（G21-0117, G21-0118）、16.2の条件Gによる。",
+  "prerequisites": [
+   "教材の該当節の内容"
+  ],
+  "textbook_sections": [
+   "9.6",
+   "11.6"
+  ],
+  "original_location": "G21-0118（reports/general/21_SHINRYO.md L274-274）；G21-0117（reports/general/21_SHINRYO.md L273-273）",
+  "evidence_ids": [],
+  "hypothesis_ids": [
+   "H-HVC-G-005",
+   "H-SHINRYO-G-04"
+  ],
+  "common_errors": "旧版H-SHINRYO-G-04の「新事業と既存採算を同時に生む」が支持されたと読む。",
+  "conditions": "技術の蓄積が既存工事の採算に寄与したかは識別できない（G21-0102）。",
+  "check": null,
+  "assumed_values_note": ""
+ }
+]
