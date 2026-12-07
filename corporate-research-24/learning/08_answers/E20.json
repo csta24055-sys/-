@@ -874,8 +874,8 @@
  },
  {
   "id": "E20-Q038",
-  "answer": "約7.86%",
-  "reasoning": "33299÷423923×100≒7.855。原本は約7.9%と記す（E20-0095）。連結売上高は E20-0033。",
+  "answer": "約7.85%",
+  "reasoning": "33299÷423923×100≒7.8550（7.85496…）で、小数第2位までに丸めると7.85。原本は約7.9%と記す（E20-0095）。連結売上高は E20-0033。",
   "prerequisites": [],
   "textbook_sections": [
    "5.8",
@@ -890,7 +890,7 @@
   "conditions": "",
   "check": {
    "expr": "33299/423923*100",
-   "expected": "7.86",
+   "expected": "7.85",
    "tolerance": 0.01
   },
   "assumed_values_note": ""
@@ -1693,19 +1693,19 @@
  },
  {
   "id": "E20-Q071",
-  "answer": "未開示事項：区分別の粗利、案件別の採算、協力会社への外注比率、顧客が成層空調などで得る運用費削減の実額。長期系列：FY2010以前の区分別系列が EDINET で取得できず、2000年代の産業設備の局面は検定していない。このため、技術の差別化（SWIT 等）が採算に効いているかは利益率データから識別できず、仮説の判定の多くは FY2026〜FY2028 の通期有報と統合報告書を待つ。",
-  "reasoning": "14.1（E20-0114、E20-0115、E20-0030、E20-0181）、主な限界のまとめ（E20-0212）、7.3（E20-0113）。",
+  "answer": "未開示事項：区分別の粗利、案件別の採算、協力会社への外注比率、顧客が成層空調などで得る運用費削減の実額。長期系列：FY2010以前の区分別系列が EDINET で取得できず、2000年代の産業設備の局面は検定していない（このほか名目値で資材価格を補正していない、FY2021の期首繰越に組替がある）。①技術の差別化が採算に効いているかどうかは、利益率データからは識別できない。根拠は同業同期の反例 K-HVC-E-007 である。②判定の多くは FY2026〜FY2028 の通期有報と統合報告書を待つ。",
+  "reasoning": "14.1（E20-0114、E20-0115、E20-0030、E20-0031、E20-0032、E20-0181）、主な限界のまとめ（E20-0212）、7.3（E20-0113）。原本は①の根拠を同業同期の反例 K-HVC-E-007 とし、未開示事項を直接の理由としては挙げていない。",
   "prerequisites": [],
   "textbook_sections": [
    "14.1",
    "7.3"
   ],
-  "original_location": "E20-0114（reports/equipment/20_TAKASAGO.md L294-294）；E20-0115（reports/equipment/20_TAKASAGO.md L295-295）；E20-0030（reports/equipment/20_TAKASAGO.md L101-101）；E20-0181（reports/equipment/20_TAKASAGO.md L444-444）；E20-0212（reports/equipment/20_TAKASAGO.md L556-566）；E20-0113（reports/equipment/20_TAKASAGO.md L291-291）",
+  "original_location": "E20-0114（reports/equipment/20_TAKASAGO.md L294-294）；E20-0115（reports/equipment/20_TAKASAGO.md L295-295）；E20-0030（reports/equipment/20_TAKASAGO.md L101-101）；E20-0181（reports/equipment/20_TAKASAGO.md L444-444）；E20-0212（reports/equipment/20_TAKASAGO.md L556-566）；E20-0113（reports/equipment/20_TAKASAGO.md L291-291）；E20-0031（reports/equipment/20_TAKASAGO.md L102-102）；E20-0032（reports/equipment/20_TAKASAGO.md L103-103）",
   "evidence_ids": [
    "K-HVC-E-007"
   ],
   "hypothesis_ids": [],
-  "common_errors": "未開示であることを、差が無いことの証拠と取り違える誤り。",
+  "common_errors": "未開示であることを、差が無いことの証拠と取り違える誤り。①の理由を未開示事項に求める誤り（原本の根拠は同業同期の反例）。",
   "conditions": "",
   "check": null,
   "assumed_values_note": ""
