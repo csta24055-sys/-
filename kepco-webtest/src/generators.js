@@ -151,7 +151,7 @@ P.arithmetic.fraction = (r, d) => {
   }
   need(ans[0] > 0);
   const tong = x => `${x[0] * L / x[1]}/${L}`;
-  exp = form === 2 ? `掛け算を先に計算：${T(fs[0])} × ${T(fs[1])} = ${frs(fmul(fs[0], fs[1]))}\n通分（分母${lcm(fmul(fs[0], fs[1])[1], fs[2][1])}）して足す。`
+  exp = form === 2 ? `掛け算を先に計算：${T(fs[0])} × ${T(fs[1])} = ${frs(fmul(fs[0], fs[1]))}\n通分（分母${lcm(fmul(fs[0], fs[1])[1], fs[2][1])}）：${(() => { const p = fmul(fs[0], fs[1]), M = lcm(p[1], fs[2][1]); return `${p[0] * M / p[1]}/${M} + ${fs[2][0] * M / fs[2][1]}/${M} = ${p[0] * M / p[1] + fs[2][0] * M / fs[2][1]}/${M}（約分する）`; })()}`
     : `分母${dens.join('・')}の最小公倍数${L}で通分：${fs.slice(0, n).map(tong).join(form === 1 ? [' + ', ' − '][0] : ' + ')}…\n計算して約分する。`;
   if (form === 1) exp = `分母${dens.join('・')}の最小公倍数${L}で通分：${tong(fs[0])} + ${tong(fs[1])} − ${tong(fs[2])}\n= ${fs[0][0] * L / fs[0][1] + fs[1][0] * L / fs[1][1] - fs[2][0] * L / fs[2][1]}/${L}（約分する）`;
   if (form === 0) exp = `分母の最小公倍数${L}で通分：${tong(fs[0])} + ${tong(fs[1])} = ${fs[0][0] * L / fs[0][1] + fs[1][0] * L / fs[1][1]}/${L}（約分する）`;
@@ -394,7 +394,7 @@ P.probability.dice_sum = (r, d) => {
   o.wrongs.push(fr(cnt, n === 2 ? 21 : 56));
   return Object.assign(o, {
     q: `サイコロを${n}個同時に振る。出た目の和が${op === 'eq' ? k + 'になる' : k + w + 'になる'}確率を求めよ。`,
-    exp: `目の出方は全部で 6^${n} = ${all.length}通り。\n和が${k}${op === 'eq' ? '' : w}になるのは ${cnt}通り。\n確率 = ${cnt}/${all.length} = ${frs(o.ans)}` + ans_(frs(o.ans)), params: { dice: n, op, k }
+    exp: `目の出方は全部で 6^${n} = ${all.length}通り。\n和が${k}${op === 'eq' ? '' : w}になるのは ${cnt}通り。\n確率 = ${cnt}/${all.length}${frs(fr(cnt, all.length)) === cnt + '/' + all.length ? '' : ' = ' + frs(o.ans)}` + ans_(frs(o.ans)), params: { dice: n, op, k }
   });
 };
 P.probability.dice_product = (r, d) => {
@@ -405,7 +405,7 @@ P.probability.dice_product = (r, d) => {
   const o = fracOpts(cnt, 36);
   return Object.assign(o, {
     q: `サイコロを2個同時に振る。出た目の積が${op === 'mult' ? k + 'の倍数' : k + '以上'}になる確率を求めよ。`,
-    exp: `目の出方は全部で36通り。\n積が${k}${op === 'mult' ? 'の倍数' : '以上'}になるのは ${cnt}通り。\n確率 = ${cnt}/36 = ${frs(o.ans)}` + ans_(frs(o.ans)), params: { op, k }
+    exp: `目の出方は全部で36通り。\n積が${k}${op === 'mult' ? 'の倍数' : '以上'}になるのは ${cnt}通り。\n確率 = ${cnt}/36${frs(fr(cnt, 36)) === cnt + '/36' ? '' : ' = ' + frs(o.ans)}` + ans_(frs(o.ans)), params: { op, k }
   });
 };
 P.probability.balls = (r, d) => {
@@ -543,7 +543,7 @@ const ordTxt = o => o.join(' → ');
 function infOrder(r, d, ask) {
   const n = [4, 5, 5][d] + (d === 2 && r.f() < 0.5 ? 1 : 0), { names, hid, conds } = genOrder(r, n, [4, 5, 6][d], d === 0);
   need(conds.length >= 2);
-  const head = `A〜${names[n - 1]}の${n}人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n` + conds.map((c, i) => `(${i + 1}) ${cText(c)}`).join('\n') + '\n';
+  const head = `A〜${names[n - 1]}の${n}人が競走し、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n` + conds.map((c, i) => `(${i + 1}) ${cText(c)}`).join('\n') + '\n';
   const exp0 = `条件を満たすゴール順は1通りに決まる：${ordTxt(hid)}（左が1番目）\n`;
   if (ask === 'pos') {
     const who = r.pick(names), p = hid.indexOf(who) + 1;
@@ -587,7 +587,7 @@ function infCertain(r, d, mode) {
     return `・${cText(c)}：${mode === 'true' ? `成り立たない並びがある（例：${ce(c, false)}）` : `成り立つ並びがある（例：${ce(c, true)}）`}。`;
   });
   return {
-    q: `A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n` + conds.map((c, i) => `(${i + 1}) ${cText(c)}`).join('\n') + `\nこのとき、${mode === 'true' ? '確実に言える' : '確実に誤りであると言える'}ものはどれか。`,
+    q: `A〜Eの5人が競走し、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n` + conds.map((c, i) => `(${i + 1}) ${cText(c)}`).join('\n') + `\nこのとき、${mode === 'true' ? '確実に言える' : '確実に誤りであると言える'}ものはどれか。`,
     texts: stmts.map(cText), correct, av: correct, exp: `条件を満たす並びは${cur.length}通りある。\n` + lines.join('\n') + ans_(cText(t)), params: { names, conds, stmts, mode }
   };
 }
@@ -657,9 +657,9 @@ P.table_graph.argmax = (r, d) => {
   const mx = Math.max(...sc); need(sc.filter(x => Math.abs(x - mx) < 1e-9).length === 1);
   const w = sc.findIndex(x => x === mx), others = r.shuf(t.rows.map((_, i) => i).filter(i => i !== w)).slice(0, 4);
   const texts = r.shuf([w, ...others]).map(i => t.rows[i]);
-  const calc = t.rows.map((n, i) => `${n}：${kind === 'rate' ? `(${t.values[i][j]}−${t.values[i][j - 1]})÷${t.values[i][j - 1]}×100 = ${num(sc[i] * 100)}%` : `${t.values[i][j]}−${t.values[i][j - 1]} = ${t.values[i][j] - t.values[i][j - 1]}`}`).join('\n');
+  const calc = t.rows.map((n, i) => `${n}：${kind === 'rate' ? `(${t.values[i][j]}−${t.values[i][j - 1]})÷${t.values[i][j - 1]}×100 = ${num(sc[i] * 100)}%` : `${t.values[i][j]}−${t.values[i][j - 1]} = ${String(t.values[i][j] - t.values[i][j - 1]).replace('-', '−')}`}`).join('\n');
   return {
-    q: `次の表は「${t.th.title}」である。${t.cols[j]}について、前年度（${t.cols[j - 1]}）からの${kind === 'rate' ? '増加率（減少の場合はマイナス）が最も大きい' : '増減量（増加が最大）が最も大きい'}区分はどれか。`, table: t.mkT(),
+    q: `次の表は「${t.th.title}」である。${t.cols[j]}について、前年度（${t.cols[j - 1]}）からの${kind === 'rate' ? '増加率（減少の場合はマイナス）が最も大きい' : '増加量（減少の場合はマイナス）が最も大きい'}区分はどれか。`, table: t.mkT(),
     texts, correct: texts.indexOf(t.rows[w]), av: w, exp: calc + `\n最大は${t.rows[w]}` + ans_(t.rows[w]),
     params: { rows: t.rows, cols: t.cols, values: t.values, col: j, kind }
   };
@@ -712,7 +712,7 @@ P.sets.two_neither = (r, d) => {
 };
 P.sets.two_only = (r, d) => {
   const { x, y, z, w } = R2(r, d), N = x + y + z + w, a = x + z, b = y + z, s = r.pick(SETSTORY);
-  return { q: `ある部署の社員${N}人にアンケートをとった。「${s[0]}」と答えた人は${a}人、「${s[1]}」と答えた人は${b}人、どちらにも当てはまらない人は${w}人であった。「${s[0]}」だけに当てはまる人は何人か。`, ans: x, fmt: sfx('人'), exp: `少なくとも一方 = ${N} − ${w} = ${N - w}人\n両方 = ${a} + ${b} − ${N - w} = ${z}人\n${s[0]}のみ = ${a} − ${z} = ${x}人` + ans_(x + '人'), wrongs: [a, y, a - b, N - w - b + z, x + z + 1], params: { N, a, b, w }, step: 1 };
+  return { q: `ある部署の社員${N}人にアンケートをとった。「${s[0]}」と答えた人は${a}人、「${s[1]}」と答えた人は${b}人、どちらにも当てはまらない人は${w}人であった。「${s[0]}」だけに当てはまる人は何人か。`, ans: x, fmt: sfx('人'), exp: `少なくとも一方 = ${N} − ${w} = ${N - w}人\n両方 = ${a} + ${b} − ${N - w} = ${z}人\n「${s[0]}」だけ = ${a} − ${z} = ${x}人` + ans_(x + '人'), wrongs: [a, y, a - b, N - w - b + z, x + z + 1], params: { N, a, b, w }, step: 1 };
 };
 const R3 = (r, d) => { const k = d + 1, g = () => r.ri(2, 7 * k); return { a: g(), b: g(), c: g(), ab: g(), bc: g(), ca: g(), abc: r.ri(1, 6 * k), w: r.ri(2, 8 * k) }; };
 const three = (r, d, kind) => {

@@ -14,6 +14,19 @@ const DNAME = { easy: '易', normal: '標準', hard: '難' };
 const MARK = ['①', '②', '③', '④', '⑤'];
 const hasVerbal = DATA.verbal.length > 0;
 
+// ---------- ページ内ダイアログ（alert/confirm はサンドボックスiframeで無効のため使わない） ----------
+function ask(msg, onOk, okLabel, noLabel) {
+  const old = document.getElementById('modal'); if (old) old.remove();
+  const m = document.createElement('div'); m.id = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
+  m.innerHTML = `<div class="mbox"><p>${esc(msg)}</p><div class="mbtn">${noLabel === null ? '' : `<button class="btn" id="modal-no">${esc(noLabel || 'キャンセル')}</button>`}<button class="btn pri" id="modal-ok">${esc(okLabel || 'OK')}</button></div></div>`;
+  document.body.appendChild(m);
+  const close = () => m.remove();
+  document.getElementById('modal-ok').onclick = () => { close(); if (onOk) onOk(); };
+  const no = document.getElementById('modal-no'); if (no) no.onclick = close;
+  document.getElementById('modal-ok').focus();
+}
+const notice = msg => ask(msg, null, 'OK', null);
+
 // ---------- 保存 ----------
 let persistent = true;
 try { localStorage.setItem(KEY + '_t', '1'); localStorage.removeItem(KEY + '_t'); } catch (e) { persistent = false; }
@@ -152,7 +165,7 @@ function practiceStart() {
   const counts = cats.map(() => 0); for (let i = 0; i < n; i++) counts[i % cats.length]++;
   const units = []; cats.forEach((c, k) => units.push(...drawUnits(c, counts[k], mixFn, used, useGen)));
   let qs = flat(units);
-  if (!qs.length) return alert('該当する問題がありません。');
+  if (!qs.length) return notice('該当する問題がありません。');
   startQuiz({ kind: 'practice', title: '分野別練習', secs: [{ id: 'p', name: '練習', qs, limit: 0, perQ: false }], immediate: imm });
 }
 function reviewSetup() {
@@ -214,7 +227,7 @@ function goto(i) { leave(); Q.qi = i; drawQuiz(); }
 function next(auto) {
   const s = Q.secs[Q.si];
   if (Q.qi < s.qs.length - 1) return goto(Q.qi + 1);
-  if (s.perQ || auto || Q.kind !== 'exam') endSection(auto); else if (confirm('最後の問題です。この科目を終了しますか？')) endSection(false);
+  if (s.perQ || auto || Q.kind !== 'exam') endSection(auto); else ask('最後の問題です。この科目を終了しますか？', () => endSection(false), '終了する');
 }
 function endSection(auto) {
   leave();
@@ -278,8 +291,8 @@ ${rows.map(({ c, s }) => { const a = s ? pct(s.ok, s.n) : null; return `<tr><td>
 function dataPage(msg) {
   view(`<h1>履歴・データ管理</h1>${msg ? `<div class="warn" id="msg">${esc(msg)}</div>` : ''}${persistent ? '' : '<div class="warn">localStorageが使えないため、履歴はメモリ上のみです。ページを閉じる前にエクスポートしてください。</div>'}
 <section class="card"><h2>エクスポート</h2><div class="mut">回答 ${DB.answers.length}件／セッション ${DB.sessions.length}回／復習 ${Object.keys(DB.wrong).length}問</div>
-<button class="btn pri" data-act="export">JSONをダウンロード</button><button class="btn" data-act="exportShow">テキストで表示</button><textarea id="exp" rows="4" style="display:none" readonly></textarea></section>
-<section class="card"><h2>インポート（統合）</h2><input type="file" id="impfile" accept=".json,application/json"><textarea id="imptxt" rows="3" placeholder="またはJSONを貼り付け"></textarea>
+<button class="btn pri" data-act="copy">JSONをコピー</button><button class="btn" data-act="export">ダウンロード</button><button class="btn" data-act="exportShow">テキストで表示</button><div class="mut" id="msg2" role="status"></div><textarea id="exp" rows="4" style="display:none" readonly></textarea></section>
+<section class="card"><h2>インポート（統合）</h2><input type="file" id="impfile" accept=".json,application/json"><textarea id="imptxt" rows="3" placeholder="またはJSONをここに貼り付け"></textarea>
 <button class="btn" data-act="import">取り込む</button></section>
 <section class="card"><h2>リセット</h2><button class="btn" data-act="reset">履歴をすべて削除</button></section><button class="btn" data-act="home">戻る</button>`);
 }
@@ -300,12 +313,17 @@ const A = {
   examReset: t => { const m = MODES.find(x => x.id === t.dataset.id); delete DB.settings['exam_' + m.id]; save(); examSetup(m.id); },
   toggleCalc: t => { DB.settings.noCalc = t.checked; save(); },
   pick: t => pick(+t.dataset.i), jump: t => goto(+t.dataset.i), prev: () => goto(Q.qi - 1), next: () => next(false),
-  endSec: () => { if (confirm('この科目を終了しますか？')) endSection(false); },
-  nextSec: () => beginSection(Q.si + 1), quit: () => { if (confirm('中止してホームに戻りますか？（この回の結果は保存されません）')) home(); },
-  export: () => { const b = new Blob([JSON.stringify(DB, null, 1)], { type: 'application/json' }), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'kepco-webtest-history.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); },
+  endSec: () => ask('この科目を終了しますか？', () => endSection(false), '終了する'),
+  nextSec: () => beginSection(Q.si + 1), quit: () => ask('中止してホームに戻りますか？（この回の結果は保存されません）', home, '中止する'),
+  export: () => { try { const b = new Blob([JSON.stringify(DB, null, 1)], { type: 'application/json' }), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'kepco-webtest-history.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); } catch (e) { A.exportShow(); const g = $('msg2'); if (g) g.textContent = 'ダウンロードできない環境です。「JSONをコピー」または下のテキストを使ってください。'; } },
+  copy: () => {
+    const txt = JSON.stringify(DB), show = m => { const e = $('exp'); e.style.display = 'block'; e.value = txt; e.select(); const g = $('msg2'); if (g) g.textContent = m; };
+    const fail = () => show('コピーできませんでした。下のテキストを選択してコピーしてください。');
+    try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => { const g = $('msg2'); if (g) g.textContent = 'コピーしました。メモ等に貼り付けて保管してください。'; }, fail); else fail(); } catch (e) { fail(); }
+  },
   exportShow: () => { const e = $('exp'); e.style.display = 'block'; e.value = JSON.stringify(DB); e.select(); },
   import: () => { const f = $('impfile').files[0]; if (f) { const fr = new FileReader(); fr.onload = () => doImport(fr.result); fr.readAsText(f); } else if ($('imptxt').value.trim()) doImport($('imptxt').value); else dataPage('ファイルまたはJSONを指定してください。'); },
-  reset: () => { if (confirm('履歴・復習リスト・設定をすべて削除します。よろしいですか？')) { DB = blank(); save(); dataPage('削除しました。'); } }
+  reset: () => ask('履歴・復習リスト・設定をすべて削除します。よろしいですか？', () => { DB = blank(); save(); dataPage('削除しました。'); }, '削除する')
 };
 document.addEventListener('click', e => { const t = e.target.closest('[data-act]'); if (t && A[t.dataset.act] && t.tagName !== 'INPUT') A[t.dataset.act](t); });
 document.addEventListener('change', e => { const t = e.target; if (t.dataset && t.dataset.act === 'toggleCalc') A.toggleCalc(t); });

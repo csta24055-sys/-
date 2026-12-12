@@ -11,7 +11,7 @@ async function newPage(browser, vp, pre) {
   const page = await ctx.newPage(), errs = [];
   page.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
   page.on('pageerror', e => errs.push(String(e)));
-  page.on('dialog', d => d.accept());
+  page.on('dialog', d => { errs.push('native dialog ' + d.type()); d.dismiss(); });
   page.on('request', r => { if (!r.url().startsWith('file:') && !r.url().startsWith('data:')) errs.push('external request ' + r.url()); });
   if (pre) await pre(page);
   await page.goto(URL);
@@ -39,12 +39,12 @@ async function run(browser, vp, tag) {
   ok(await page.locator('.choice').count() === 5, `${tag} 試験開始・5択表示`);
   await noOverflow('quiz'); await shot(page, tag + '-3quiz');
   await answer(page, 3);
-  await click(page, '#btn-end');
+  await click(page, '#btn-end'); await click(page, '#modal-ok');
   ok(await page.locator('#btn-nextsec').count() === 1, `${tag} 科目切替画面`);
   await click(page, '#btn-nextsec');
   await answer(page, 3);
   await shot(page, tag + '-4quiz-nv');
-  await click(page, '#btn-end');
+  await click(page, '#btn-end'); await click(page, '#modal-ok');
   ok(/\d+ \/ \d+/.test(await page.locator('#score').innerText()), `${tag} 採点結果表示: ` + await page.locator('#score').innerText());
   await noOverflow('result'); await shot(page, tag + '-5result');
   const wrongBefore = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('kepco_webtest_v1')).wrong).length);
@@ -78,13 +78,21 @@ async function run(browser, vp, tag) {
   ok(wn > 0, `${tag} 復習リストに誤答が入る(${wn})`);
   await click(page, '[data-act=reviewStart]');
   ok(await page.locator('.choice').count() >= 4, `${tag} 復習出題`);
-  await click(page, '[data-act=quit]');
+  await click(page, '[data-act=quit]'); ok(await page.locator('#modal').count() === 1, `${tag} 中止はページ内モーダルで確認`); await click(page, '#modal-ok');
   await click(page, '[data-act=dataPage]');
   const [dl] = await Promise.all([page.waitForEvent('download'), click(page, '[data-act=export]')]);
   ok(/history\.json$/.test(dl.suggestedFilename()), `${tag} エクスポート`);
+  await ctx.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {});
+  await click(page, '[data-act=copy]'); await page.waitForTimeout(200);
+  const clip = await page.evaluate(() => navigator.clipboard.readText()).catch(() => null);
+  ok(clip !== null && JSON.parse(clip).answers.length > 0, `${tag} JSONをコピー（クリップボードに履歴JSON）`);
   await page.fill('#imptxt', '{"v":1,"sessions":[],"answers":[],"wrong":{}}'); await click(page, '[data-act=import]');
   ok(/取り込みました/.test(await page.locator('#msg').innerText()), `${tag} インポート`);
   await click(page, '[data-act=reset]');
+  ok(await page.locator('#modal').count() === 1, `${tag} リセットはページ内モーダルで確認`);
+  await click(page, '#modal-no');
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('kepco_webtest_v1')).answers.length > 0), `${tag} キャンセルで履歴保持`);
+  await click(page, '[data-act=reset]'); await click(page, '#modal-ok');
   ok(await page.evaluate(() => JSON.parse(localStorage.getItem('kepco_webtest_v1')).answers.length === 0), `${tag} リセット`);
   ok(errs.length === 0, `${tag} コンソールエラーなし ${errs.join(' | ')}`);
   await ctx.close();
@@ -95,8 +103,8 @@ async function timers(browser) {
   await click(page, '[data-act=examSetup][data-id=alt_spi_webtesting]'); await click(page, '[data-act=examStart]');
   ok(await page.locator('#btn-prev').count() === 0, 'SPI型：前の問題に戻れない');
   const t0 = await page.locator('.bar .badge').nth(1).innerText();
-  await page.clock.fastForward(35000);
-  const t1 = await page.locator('.bar .badge').nth(1).innerText();
+  let t1 = t0;
+  for (let i = 0; i < 16 && t1.startsWith('1 /'); i++) { await page.clock.fastForward(5000); t1 = await page.locator('.bar .badge').nth(1).innerText(); }
   ok(t0.startsWith('1 /') && t1.startsWith('2 /'), `SPI型：1問ごとの時間切れで次へ(${t0}→${t1})`);
   await shot(page, 'spi-quiz');
   await page.clock.fastForward(14 * 60 * 1000);
@@ -116,6 +124,9 @@ async function memory(browser) {
   await page.locator('.choice').first().click(); await click(page, '#btn-next');
   ok(await page.locator('#score').count() === 1, 'メモリフォールバックでも動作');
   ok(errs.length === 0, 'memory コンソールエラーなし ' + errs.join('|'));
+  await click(page, '[data-act=home]'); await click(page, '[data-act=dataPage]');
+  await click(page, '[data-act=copy]'); await page.waitForTimeout(300);
+  ok(await page.locator('#exp').isVisible() || /コピー/.test(await page.locator('#msg2').innerText()), 'クリップボード不可でもコピー操作が完結（textarea表示 or 成功）');
   await shot(page, 'mem-result'); await ctx.close();
 }
 

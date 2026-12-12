@@ -248,6 +248,38 @@ def nums_in(v, out):
                 nums_in(x, out)
 
 
+# 正当な畳語（反復検査の対象外）。言語問題の語彙問題に現れるもの
+REPEAT_OK = ('一つ一つ', 'とげとげ', 'よそよそ', 'たまたま', 'しばしば', 'もともと', 'ますます', 'それぞれ', 'いろいろ', 'ときどき', 'ばらばら')
+BAD_TOKENS = ('undefined', 'NaN', 'null', '[object')
+REPEAT = re.compile(r'([^\W\d_A-Za-z]{2,6}?)\1')  # 日本語2〜6文字の連続反復（例：であるである）
+
+
+def check_text(q):
+    """文言の機械検査：連続反復・未定義値の混入・空の選択肢/解説。"""
+    r = []
+    parts = [('問題文', q.get('question')), ('解説', q.get('explanation')), ('長文', q.get('passage'))] + [(f'選択肢{i + 1}', c) for i, c in enumerate(q.get('choices') or [])]
+    for name, t in parts:
+        if t is None:
+            continue
+        if not isinstance(t, str):
+            r.append(f'文言:{name}が文字列でない')
+            continue
+        if name.startswith('選択肢') and not t.strip():
+            r.append(f'文言:{name}が空')
+        for b in BAD_TOKENS:
+            if b in t:
+                r.append(f'文言:{name}に{b}')
+        tt = t
+        for w in REPEAT_OK:
+            tt = tt.replace(w, '')
+        m = REPEAT.search(tt)
+        if m:
+            r.append(f'文言:{name}に連続反復「{m.group(0)}」')
+    if not str(q.get('explanation') or '').strip():
+        r.append('文言:解説が空')
+    return r
+
+
 def check_struct(q):
     r = []
     for k in REQ:
@@ -274,7 +306,7 @@ def check_struct(q):
         r.append('passage/passage_id不整合')
     if q['category'] == 'reading_comprehension' and not q.get('passage'):
         r.append('長文本文なし')
-    return r
+    return r + check_text(q)
 
 
 def check_program(q):
