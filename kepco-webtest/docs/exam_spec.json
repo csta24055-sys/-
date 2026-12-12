@@ -1,0 +1,203 @@
+{
+  "spec_version": "1.0",
+  "created": "2026-12-12",
+  "target": "関西電力 2028年卒 技術系総合職（建築系）Webテスト",
+  "weight_definition": "sections[].categories[].weight は当該セクション内の出題数（問）。合計は question_count と一致する。",
+  "modes": [
+    {
+      "id": "main",
+      "name": "本番想定（企業独自形式・自宅Web受検）",
+      "basis": "25〜27卒の複数証言『企業独自形式・自宅受検・言語／非言語／性格・合計約1時間』（research_raw 出典1,2,3,4,9）。『非言語約40分・性格約20分』（出典1,4）から能力検査は合計約40分と解釈。科目別の問数・時間配分は証拠がなく推定。",
+      "confidence": "複数証言あり",
+      "confidence_detail": "形式（独自・言語/非言語・合計約1時間）は複数証言あり。問数（各20問）・科目別時間（言語15分/非言語25分）・カテゴリ構成は推定。",
+      "total_time_sec": 2400,
+      "sections": [
+        {
+          "id": "verbal",
+          "name": "言語",
+          "time_limit_sec": 900,
+          "question_count": 20,
+          "per_question_timer": false,
+          "answer_format": "択一（4〜5択）",
+          "categories": [
+            {"id": "word_meaning", "weight": 4, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "word_relation", "weight": 4, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "fill_blank", "weight": 3, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "sentence_order", "weight": 3, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "reading_comprehension", "weight": 6, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}}
+          ]
+        },
+        {
+          "id": "nonverbal",
+          "name": "非言語",
+          "time_limit_sec": 1500,
+          "question_count": 20,
+          "per_question_timer": false,
+          "answer_format": "択一（4〜5択）",
+          "categories": [
+            {"id": "table_graph", "weight": 3, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "inference", "weight": 3, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "ratio_percentage", "weight": 2, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "speed_distance_time", "weight": 2, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "profit_loss", "weight": 2, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "probability", "weight": 2, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "combinations", "weight": 2, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "sets", "weight": 1, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "work_rate", "weight": 1, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "concentration", "weight": 1, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}},
+            {"id": "arithmetic", "weight": 1, "difficulty_mix": {"easy": 0.2, "normal": 0.5, "hard": 0.3}}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alt_spi_webtesting",
+      "name": "代替想定（SPI Webテスティング相当）",
+      "basis": "27卒技術系の単独証言『国語と数学』『SPI青本で対策』（出典6）、検索スニペット上の22卒インターン『形式SPI・30〜40分』（就活会議、本文未読）。標準形式に差し替わった場合の保険として用意。時間・問数はSPI Webテスティングの一般仕様（約35分、1問ごとの制限時間、非言語は数値入力が中心）を参考にした推定。",
+      "confidence": "単独証言",
+      "confidence_detail": "関西電力で現行年度にSPIが使われる証拠は単独証言のみ。問数・時間はSPI一般仕様からの推定（実際のWebテスティングは受検者の正答状況で問数が変動する）。",
+      "total_time_sec": 2100,
+      "sections": [
+        {
+          "id": "verbal",
+          "name": "言語",
+          "time_limit_sec": 780,
+          "question_count": 18,
+          "per_question_timer": true,
+          "per_question_time_sec_hint": {"word_meaning": 30, "word_relation": 30, "fill_blank": 40, "sentence_order": 60, "reading_comprehension": 70},
+          "answer_format": "択一",
+          "categories": [
+            {"id": "word_relation", "weight": 5, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "word_meaning", "weight": 4, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "fill_blank", "weight": 3, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "sentence_order", "weight": 3, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "reading_comprehension", "weight": 3, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}}
+          ]
+        },
+        {
+          "id": "nonverbal",
+          "name": "非言語",
+          "time_limit_sec": 1320,
+          "question_count": 18,
+          "per_question_timer": true,
+          "per_question_time_sec_hint": {"default": 70, "inference": 90, "table_graph": 90},
+          "answer_format": "数値入力中心（推論・表読み取りは択一可）",
+          "categories": [
+            {"id": "probability", "weight": 3, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "combinations", "weight": 3, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "inference", "weight": 3, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "ratio_percentage", "weight": 2, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "speed_distance_time", "weight": 2, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "profit_loss", "weight": 2, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "sets", "weight": 1, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "table_graph", "weight": 1, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}},
+            {"id": "work_rate", "weight": 1, "difficulty_mix": {"easy": 0.3, "normal": 0.5, "hard": 0.2}}
+          ]
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "word_meaning", "name": "語句の意味", "section": "verbal", "generation": "handwritten", "target_count": 25,
+      "description": "①提示した語句（二字〜四字熟語・慣用句・カタカナ語）の意味に最も近い説明を5択から選ぶ、または②説明文に合う語を5択から選ぶ。2形式を半々。誤答肢は字面が似た語・意味が一部重なる語で作る。難易度：easy=日常語（例：『看過』）、normal=ビジネス文書で使う語、hard=四字熟語・慣用句の誤用しやすいもの（『役不足』『気が置けない』型）。1問1語、解説に正答の意味と誤答肢それぞれの意味を書く。",
+      "evidence": "25卒建築・26卒事務系の『言語』複数証言、27卒技術系『国語』単独証言。具体的な出題カテゴリは未確認で、SPI・一般的独自形式の定番からの推定（確度：推定）。"
+    },
+    {
+      "id": "word_relation", "name": "二語の関係", "section": "verbal", "generation": "handwritten", "target_count": 20,
+      "description": "『A：B』の二語と同じ関係の組を選ぶ。関係の型は 包含（犬：動物）、原料（小麦：パン）、用途（鍵：施錠）、対義（拡大：縮小）、同義（永遠：永久）、役目（医師：診療）、一対（箸：二本でなく“ペン：インク”等の付属）の7種。各問5択で、選択肢は3〜4組の語ペアを列挙し『同じ関係のものを全て選べ』（ア・イ・ウの組合せ5択）形式を半数含める。建築関連語（柱：建物、設計：建築士など）を2割程度混ぜてよい。",
+      "evidence": "SPI定番カテゴリ。独自形式での出題は未確認。代替モード（SPI相当）では主要カテゴリ。確度：推定（主モード）／一般仕様（代替モード）。"
+    },
+    {
+      "id": "fill_blank", "name": "空欄補充", "section": "verbal", "generation": "handwritten", "target_count": 10,
+      "description": "60〜120字の短文に空欄1〜2箇所を設け、文脈に合う語（接続詞・副詞・名詞）を5択から選ぶ。空欄2箇所の場合は組合せ5択。接続詞（しかし・したがって・むしろ等）の論理関係を問う問題を半数とする。",
+      "evidence": "SPI・独自形式で一般的。関西電力での出題は未確認。確度：推定。"
+    },
+    {
+      "id": "sentence_order", "name": "文の並べ替え", "section": "verbal", "generation": "handwritten", "target_count": 15,
+      "description": "5つの文または文節（ア〜オ）を意味が通るよう並べ替え、『3番目に来るもの』等を5択で問う。100〜200字程度の説明文（インフラ・環境・都市・科学など中立的話題）を作り、指示語・接続詞を手がかりに一意に決まるよう作る。解説に正しい順序と決め手を書く。",
+      "evidence": "SPI・独自形式で一般的。関西電力の言語が『独特』（25卒建築・単独）とされるため、論理構造を問う問題として採用。確度：推定。"
+    },
+    {
+      "id": "reading_comprehension", "name": "長文読解", "section": "verbal", "generation": "handwritten", "target_count": 30,
+      "description": "オリジナルの説明文・論説文（600〜900字、テーマ例：エネルギー需給、建築と気候、都市計画、技術倫理、働き方）を10本作成し、1本につき3問（計30問）。設問は①内容一致（本文の記述と合致するものを選ぶ）②筆者の主張（趣旨判断：本文の趣旨に最も近いもの）③空欄・指示語・理由の把握、の3種を各本文に1問ずつ。選択肢は5択、誤答肢は『言い過ぎ』『本文にない』『因果の逆転』のいずれかに分類し解説に明記。既存の試験・書籍の文章の転載・言い換えは禁止。",
+      "evidence": "言語科目の複数証言と『少し変わった形式』の証言から、内容把握型の読解は高確率で必要と推定。設問形式・文章長は未確認。確度：推定。"
+    },
+    {
+      "id": "arithmetic", "name": "四則演算・逆算", "section": "nonverbal", "generation": "program", "target_count": 15,
+      "description": "整数・小数・分数を含む計算、および『□に入る数』（例：(□+3.5)×4=26）の逆算。整数2〜3桁、小数第2位まで、分数の分母は2〜12に限定し答えが有限小数または既約分数になるよう生成。5択の誤答は符号ミス・演算順序ミス・桁ずれで生成。",
+      "evidence": "非言語の基礎として一般的。電卓有無の影響が最も大きいカテゴリのため配点は小さくする。確度：推定。"
+    },
+    {
+      "id": "ratio_percentage", "name": "割合・比", "section": "nonverbal", "generation": "program", "target_count": 25,
+      "description": "①全体×割合（A組の30%が…）②比の分配（3:5で分ける）③増減率（前年比+12%の後−5%）④割合の割合（男子の40%のうち25%）の4型をランダム生成。数値は答えが整数か小数第1位で割り切れるよう調整。建築系題材（延床面積・容積率・資材費）を一部テンプレートに含める。",
+      "evidence": "非言語の最頻出分野（一般論）。関西電力固有の出題は未確認。確度：推定。"
+    },
+    {
+      "id": "speed_distance_time", "name": "速さ・時間・距離", "section": "nonverbal", "generation": "program", "target_count": 20,
+      "description": "①基本（距離=速さ×時間、単位換算 km/h⇔m/分）②出会い算・追いかけ算 ③往復の平均速度 ④列車の通過（鉄橋・すれ違い）の4型。速さは整数、時間は分単位で割り切れる値を生成。誤答は平均速度を算術平均で出したもの等の典型ミスから生成。",
+      "evidence": "SPI・独自形式で頻出（一般論）。確度：推定。"
+    },
+    {
+      "id": "profit_loss", "name": "損益算", "section": "nonverbal", "generation": "program", "target_count": 20,
+      "description": "原価・定価（原価のx割増）・売価（定価のy割引）・利益の関係を問う。①売価・利益を求める ②利益から原価を逆算 ③複数個販売で一部値引きした場合の総利益 の3型。原価は100円単位、x,yは1〜5割で整数解になるよう生成。",
+      "evidence": "非言語の定番（一般論）。確度：推定。"
+    },
+    {
+      "id": "probability", "name": "確率", "section": "nonverbal", "generation": "program", "target_count": 20,
+      "description": "①サイコロ2〜3個の和・積 ②袋から玉を取り出す（戻す／戻さない）③少なくとも1回（余事象）④くじ引きの順番 の4型。答えは既約分数で、選択肢は分母違い・余事象の取り違え・戻す/戻さないの混同で作る。",
+      "evidence": "非言語の定番（一般論）。確度：推定。"
+    },
+    {
+      "id": "combinations", "name": "場合の数", "section": "nonverbal", "generation": "program", "target_count": 20,
+      "description": "①順列（n人からr人を並べる）②組合せ（委員の選出、男女指定あり）③円順列・同じものを含む順列 ④条件付き（隣り合う／隣り合わない、特定の人を含む）の4型。n≦8、答えは全探索で機械検証する。",
+      "evidence": "非言語の定番（一般論）。確度：推定。"
+    },
+    {
+      "id": "inference", "name": "推論", "section": "nonverbal", "generation": "program", "target_count": 20,
+      "description": "①順位・順序推論（4〜6人の到着順や身長順を3〜4個の条件から決定）②発言の真偽・確実に言えること（『必ず正しいもの』『正しいとは限らないもの』を選ぶ）の2型。プログラムで全順列を列挙し条件を満たす解集合を計算、選択肢の各命題を『常に真／ありうる／常に偽』に自動判定して正答を決める。条件文はテンプレート（『AはBより先に着いた』『CとDの間に1人いる』等）から生成。",
+      "evidence": "SPI・独自形式とも頻出で、『特殊』と評される独自形式で思考力を問う部分に相当すると推定（就活会議28卒見出しの『思考…』も示唆、本文未読）。確度：推定。"
+    },
+    {
+      "id": "table_graph", "name": "表・グラフの読み取り", "section": "nonverbal", "generation": "program", "target_count": 25,
+      "description": "4〜6行×3〜5列の表（地域別電力使用量、用途別延床面積、年度別工事件数など架空データ）をランダム生成し、①構成比 ②増加率・前年比 ③条件に合う項目の特定 ④表から読み取れることとして正しいもの、を問う。1つの表に1〜2問。グラフ表示が必要な場合は表データから棒/折れ線を描画する仕様とする。数値は電卓なしでも概算で選べるよう選択肢の差を10%以上空ける。",
+      "evidence": "独自形式・玉手箱系で頻出、技術職との関連も高い（一般論）。関西電力での出題は未確認。確度：推定。"
+    },
+    {
+      "id": "sets", "name": "集合", "section": "nonverbal", "generation": "program", "target_count": 15,
+      "description": "アンケート結果（2〜3項目の該当人数）からベン図で『両方』『どちらでもない』『Aのみ』を求める。2集合を中心に3集合を3割。人数は整合性を自動検証して生成。",
+      "evidence": "非言語の定番（一般論）。確度：推定。"
+    },
+    {
+      "id": "work_rate", "name": "仕事算", "section": "nonverbal", "generation": "program", "target_count": 10,
+      "description": "①A単独x日・B単独y日で共同作業の日数 ②途中交代 ③水槽の注水・排水（給水管と排水管）の3型。全体量をxとyの最小公倍数で置く解法で整数日になる値を生成（端数は『何日目に終わるか』で問う）。",
+      "evidence": "非言語の定番（一般論）。工程計画の考え方として建築職と親和性あり。確度：推定。"
+    },
+    {
+      "id": "concentration", "name": "濃度", "section": "nonverbal", "generation": "program", "target_count": 10,
+      "description": "食塩水の①混合後の濃度 ②水を加える／蒸発させる ③目標濃度にするための必要量、の3型。濃度は整数%、重さは10g単位で答えが整数または小数第1位になるよう生成。",
+      "evidence": "非言語の定番（一般論）。確度：推定。出題頻度は低めと見て配点1。"
+    }
+  ],
+  "category_totals": {
+    "handwritten": 100,
+    "program": 200,
+    "all": 300
+  },
+  "calculator_assumption": "主モード：電卓（手元の物理電卓・PCの電卓）使用可と仮定（推定：自宅Web受検の一般的傾向。関西電力での可否は証言なし）。ただし問題は暗算・筆算でも時間内に解ける数値設計とし、アプリでは『電卓なし練習』トグルを設けて両方で練習できるようにする。カメラ監視型（27卒技術系・単独証言）の場合は電卓・メモ用紙の使用が制限される可能性があるため、受検案内の指示を最優先する。代替モード（SPI Webテスティング相当）：電卓使用可（SPIの自宅受検型の一般仕様）。",
+  "passing_guideline": "ボーダーは不明（公式・証言ともなし）。大手の一般論『約7割』（推定）を基準に、模擬では正答率70%以上を合格目安、80%以上を安全圏として表示する。独自形式は無対策で正答率5割程度との単独証言があるため、主モード50〜60%は『要対策』、60〜70%は『ボーダー付近』と表示する。",
+  "notes": [
+    "公式に確認できた項目は0件。本仕様の問数・科目別時間・カテゴリ構成はすべて推定であり、実際の受検案内（メール・受検画面の説明）の記載が常に優先する。",
+    "主モードの能力検査40分は『合計約1時間』『性格約20分』の証言からの差し引き。『非言語約40分』証言は言語＋非言語の合算を指すと解釈した（言語・非言語を別々に40分とする解釈は合計1時間と矛盾するため不採用）。",
+    "言語15分/非言語25分・各20問は推定。アプリでは問数・時間をモード設定で可変にし、短縮版（各10問・半分の時間）も選べるようにすること。",
+    "非言語が『音声・映像の指示に従って解く』形式（26卒総合職・単独証言、27卒技術系『動画視聴型』の検索スニペット）や『リスニング形式』の可能性がある。本DBでは再現しないが、本番では指示が一度しか流れない可能性を想定し、メモを取りながら聞く練習を別途推奨する。",
+    "性格検査（約20分・複数証言）は模擬対象外。対策上の注意：①回答に一貫性を持たせる（似た質問に矛盾した回答をしない）②『電力・インフラの安定供給』『チームでの協働』『安全意識』と自分の志望動機・ES内容が整合するよう素直に答える③極端な回答の連続や時間切れの未回答を避ける④能力検査で集中力を使い切らないよう続けて受ける場合は時間配分に注意。",
+    "受検環境：自宅受検（複数証言）、カメラ付き監視型（27卒技術系・単独証言）。監視型の場合は離席・他画面の閲覧・第三者の同席が不正扱いになる可能性があるため、静かな環境・安定した回線・Webカメラを事前に準備する。",
+    "ESと同時期に受検し結果連絡は数日以内（複数証言）。インターンと本選考の結果使い回しの有無は不明。",
+    "代替モード（SPI Webテスティング相当）は、27卒技術系の『SPI青本で対策』や過去年度のSPI証言に備える保険。実際のSPIは正答状況で問数が変動するため、本モードの問数は練習用の固定値。",
+    "年齢算・n進法・図形などは出題証拠がなく配点外とした。追加する場合は program で実装可能。",
+    "27卒Meister（プロフェッショナル職）の『玉手箱』見出し（未読）は、建築系総合職とはコースが異なるためモード化しない。玉手箱形式に遭遇した場合は表の読み取り（table_graph）と逆算（arithmetic）の速解練習が最も転用しやすい。",
+    "追加調査：2026-12-12に検索1回（スニペットで『27卒技術系：言語・非言語・動画視聴型』『22卒インターン：SPI・30〜40分』を確認、いずれも本文未読）。ページ取得1回はFirecrawlの無料枠上限で失敗。問数・電卓・ボーダーは依然不明。",
+    "問題作成は既存の試験問題・市販問題集の転載・改変を禁止し、すべてオリジナルで作成する。"
+  ]
+}
