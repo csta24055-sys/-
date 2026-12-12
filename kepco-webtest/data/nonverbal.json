@@ -1,0 +1,8482 @@
+[
+ {
+  "id": "arithmetic-001",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 45,
+  "question": "次の計算をせよ。\n34 + 4 × 4 − 9",
+  "choices": [
+   "51",
+   "59",
+   "33",
+   "31",
+   "41"
+  ],
+  "answer": 4,
+  "explanation": "掛け算を先に計算する。4 × 4 = 16\n34 + 16 = 50\n50 − 9 = 41\n答え：41",
+  "basis": "exam_spec「四則演算・逆算」calc_mixed型（program生成・推定）",
+  "params": {
+   "pattern": "calc_mixed",
+   "form": 0,
+   "a": 34,
+   "b": 4,
+   "c": 4,
+   "e": 9
+  },
+  "answer_value": 41
+ },
+ {
+  "id": "arithmetic-002",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 45,
+  "question": "次の計算をせよ。\n(6.4 + 8.7) × 3",
+  "choices": [
+   "453",
+   "60.4",
+   "27.9",
+   "45.3",
+   "4.53"
+  ],
+  "answer": 3,
+  "explanation": "6.4 + 8.7 = 15.1\n15.1 × 3 = 45.3\n答え：45.3",
+  "basis": "exam_spec「四則演算・逆算」decimal型（program生成・推定）",
+  "params": {
+   "pattern": "decimal",
+   "form": 0,
+   "A": 6.4,
+   "B": 8.7,
+   "C": 3
+  },
+  "answer_value": 45.3
+ },
+ {
+  "id": "arithmetic-003",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 45,
+  "question": "次の計算をせよ。答えは既約分数（整数になる場合は整数）で答えること。\n1/3 + 1/2",
+  "choices": [
+   "5/6",
+   "2/3",
+   "5/7",
+   "1",
+   "2/5"
+  ],
+  "answer": 0,
+  "explanation": "分母の最小公倍数6で通分：2/6 + 3/6 = 5/6（約分する）\n答え：5/6",
+  "basis": "exam_spec「四則演算・逆算」fraction型（program生成・推定）",
+  "params": {
+   "pattern": "fraction",
+   "form": 0,
+   "f": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  "answer_value": 0.8333333333333334
+ },
+ {
+  "id": "arithmetic-004",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 60,
+  "question": "次の式の□に入る数を求めよ。\n(□ + 3) × 5 = 45",
+  "choices": [
+   "9",
+   "6",
+   "8",
+   "11",
+   "222"
+  ],
+  "answer": 1,
+  "explanation": "両辺を5で割る：□ + 3 = 45 ÷ 5 = 9\n□ = 9 − 3 = 6\n答え：6",
+  "basis": "exam_spec「四則演算・逆算」inverse_a型（program生成・推定）",
+  "params": {
+   "pattern": "inverse_a",
+   "a": 3,
+   "b": 5,
+   "c": 45
+  },
+  "answer_value": 6
+ },
+ {
+  "id": "arithmetic-005",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 60,
+  "question": "次の式の□に入る数を求めよ。\n□ ÷ 7 − 6 = 6",
+  "choices": [
+   "12",
+   "2",
+   "36",
+   "84",
+   "91"
+  ],
+  "answer": 3,
+  "explanation": "−6を右辺へ移す：□ ÷ 7 = 6 + 6 = 12\n□ = 12 × 7 = 84\n答え：84",
+  "basis": "exam_spec「四則演算・逆算」inverse_b型（program生成・推定）",
+  "params": {
+   "pattern": "inverse_b",
+   "a": 7,
+   "b": 6,
+   "c": 6
+  },
+  "answer_value": 84
+ },
+ {
+  "id": "arithmetic-006",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 60,
+  "question": "次の式の□に入る数を求めよ。\n(□ − 15) ÷ 9 + 13 = 16",
+  "choices": [
+   "42",
+   "15",
+   "276",
+   "51",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "13を右辺へ：(□ − 15) ÷ 9 = 16 − 13 = 3\n□ − 15 = 3 × 9 = 27\n□ = 27 + 15 = 42\n答え：42",
+  "basis": "exam_spec「四則演算・逆算」inverse_c型（program生成・推定）",
+  "params": {
+   "pattern": "inverse_c",
+   "a": 15,
+   "b": 9,
+   "c": 13,
+   "e": 16
+  },
+  "answer_value": 42
+ },
+ {
+  "id": "arithmetic-007",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 60,
+  "question": "次の計算をせよ。\n(79 − 8) × 7 + 67",
+  "choices": [
+   "5,254",
+   "564",
+   "574",
+   "430",
+   "90"
+  ],
+  "answer": 1,
+  "explanation": "かっこの中を先に計算する。79 − 8 = 71\n71 × 7 = 497\n497 + 67 = 564\n答え：564",
+  "basis": "exam_spec「四則演算・逆算」calc_mixed型（program生成・推定）",
+  "params": {
+   "pattern": "calc_mixed",
+   "form": 2,
+   "a": 79,
+   "b": 8,
+   "c": 7,
+   "e": 67
+  },
+  "answer_value": 564
+ },
+ {
+  "id": "arithmetic-008",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 60,
+  "question": "次の計算をせよ。\n11.5 × 1.6 + 41",
+  "choices": [
+   "225",
+   "42.84",
+   "54.1",
+   "60.4",
+   "59.4"
+  ],
+  "answer": 4,
+  "explanation": "11.5 × 1.6 = 18.4（小数点以下は合わせて2桁）\n18.4 + 41 = 59.4\n答え：59.4",
+  "basis": "exam_spec「四則演算・逆算」decimal型（program生成・推定）",
+  "params": {
+   "pattern": "decimal",
+   "form": 1,
+   "A": 11.5,
+   "B": 1.6,
+   "C": 41
+  },
+  "answer_value": 59.4
+ },
+ {
+  "id": "arithmetic-009",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 60,
+  "question": "次の計算をせよ。答えは既約分数（整数になる場合は整数）で答えること。\n1/3 + 1/2 − 3/7",
+  "choices": [
+   "17/43",
+   "53/42",
+   "3/7",
+   "17/42",
+   "8/21"
+  ],
+  "answer": 3,
+  "explanation": "分母3・2・7の最小公倍数42で通分：14/42 + 21/42 − 18/42\n= 17/42（約分する）\n答え：17/42",
+  "basis": "exam_spec「四則演算・逆算」fraction型（program生成・推定）",
+  "params": {
+   "pattern": "fraction",
+   "form": 1,
+   "f": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     7
+    ]
+   ]
+  },
+  "answer_value": 0.40476190476190477
+ },
+ {
+  "id": "arithmetic-010",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 60,
+  "question": "次の式の□に入る数を求めよ。\n(□ + 12) × 5 = 210",
+  "choices": [
+   "1,038",
+   "30",
+   "54",
+   "42",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "両辺を5で割る：□ + 12 = 210 ÷ 5 = 42\n□ = 42 − 12 = 30\n答え：30",
+  "basis": "exam_spec「四則演算・逆算」inverse_a型（program生成・推定）",
+  "params": {
+   "pattern": "inverse_a",
+   "a": 12,
+   "b": 5,
+   "c": 210
+  },
+  "answer_value": 30
+ },
+ {
+  "id": "arithmetic-011",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 60,
+  "question": "次の式の□に入る数を求めよ。\n□ ÷ 4 − 21 = 13",
+  "choices": [
+   "9",
+   "34",
+   "140",
+   "31",
+   "136"
+  ],
+  "answer": 4,
+  "explanation": "−21を右辺へ移す：□ ÷ 4 = 13 + 21 = 34\n□ = 34 × 4 = 136\n答え：136",
+  "basis": "exam_spec「四則演算・逆算」inverse_b型（program生成・推定）",
+  "params": {
+   "pattern": "inverse_b",
+   "a": 4,
+   "b": 21,
+   "c": 13
+  },
+  "answer_value": 136
+ },
+ {
+  "id": "arithmetic-012",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 75,
+  "question": "次の式の□に入る数を求めよ。\n(□ − 16) ÷ 10 + 16 = 28",
+  "choices": [
+   "17",
+   "136",
+   "104",
+   "456",
+   "146"
+  ],
+  "answer": 1,
+  "explanation": "16を右辺へ：(□ − 16) ÷ 10 = 28 − 16 = 12\n□ − 16 = 12 × 10 = 120\n□ = 120 + 16 = 136\n答え：136",
+  "basis": "exam_spec「四則演算・逆算」inverse_c型（program生成・推定）",
+  "params": {
+   "pattern": "inverse_c",
+   "a": 16,
+   "b": 10,
+   "c": 16,
+   "e": 28
+  },
+  "answer_value": 136
+ },
+ {
+  "id": "arithmetic-013",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 75,
+  "question": "次の計算をせよ。\n60 × 22 − 11 × 9",
+  "choices": [
+   "1,231",
+   "11,781",
+   "1,321",
+   "1,419",
+   "1,221"
+  ],
+  "answer": 4,
+  "explanation": "60 × 22 = 1320、11 × 9 = 99\n1320 − 99 = 1221\n答え：1,221",
+  "basis": "exam_spec「四則演算・逆算」calc_mixed型（program生成・推定）",
+  "params": {
+   "pattern": "calc_mixed",
+   "form": 1,
+   "a": 60,
+   "b": 22,
+   "c": 11,
+   "e": 9
+  },
+  "answer_value": 1221
+ },
+ {
+  "id": "arithmetic-014",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 75,
+  "question": "次の計算をせよ。\n14.8 × 5.6 + 33",
+  "choices": [
+   "53.4",
+   "861.8",
+   "115.88",
+   "116.88",
+   "41.29"
+  ],
+  "answer": 2,
+  "explanation": "14.8 × 5.6 = 82.88（小数点以下は合わせて2桁）\n82.88 + 33 = 115.88\n答え：115.88",
+  "basis": "exam_spec「四則演算・逆算」decimal型（program生成・推定）",
+  "params": {
+   "pattern": "decimal",
+   "form": 1,
+   "A": 14.8,
+   "B": 5.6,
+   "C": 33
+  },
+  "answer_value": 115.88
+ },
+ {
+  "id": "arithmetic-015",
+  "category": "arithmetic",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 75,
+  "question": "次の計算をせよ。答えは既約分数（整数になる場合は整数）で答えること。\n1/10 × 7/10 + 5/7",
+  "choices": [
+   "549/700",
+   "11/14",
+   "549/701",
+   "4/7",
+   "53/35"
+  ],
+  "answer": 0,
+  "explanation": "掛け算を先に計算：1/10 × 7/10 = 7/100\n通分（分母700）して足す。\n答え：549/700",
+  "basis": "exam_spec「四則演算・逆算」fraction型（program生成・推定）",
+  "params": {
+   "pattern": "fraction",
+   "form": 2,
+   "f": [
+    [
+     1,
+     10
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  "answer_value": 0.7842857142857143
+ },
+ {
+  "id": "ratio_percentage-001",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 60,
+  "question": "ある建物の延床面積は1,560m²で、そのうち50%が事務所として使われている。事務所部分の面積は何m²か。",
+  "choices": [
+   "1,560m²",
+   "7,800m²",
+   "78m²",
+   "31m²",
+   "780m²"
+  ],
+  "answer": 4,
+  "explanation": "1,560 × 50/100 = 780\n答え：780m²",
+  "basis": "exam_spec「割合・比」part_of_whole型（program生成・推定）",
+  "params": {
+   "pattern": "part_of_whole",
+   "N": 1560,
+   "p": 50
+  },
+  "answer_value": 780
+ },
+ {
+  "id": "ratio_percentage-002",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 60,
+  "question": "300万円の予算を、設計・施工に 3 : 2 の比で配分する。設計に配分される額は何万円か。",
+  "choices": [
+   "60万円",
+   "180万円",
+   "120万円",
+   "450万円",
+   "240万円"
+  ],
+  "answer": 1,
+  "explanation": "比の合計は5。1あたり 300 ÷ 5 = 60万円\n設計は 60 × 3 = 180万円\n答え：180万円",
+  "basis": "exam_spec「割合・比」ratio_split型（program生成・推定）",
+  "params": {
+   "pattern": "ratio_split",
+   "T": 300,
+   "parts": [
+    3,
+    2
+   ],
+   "idx": 0
+  },
+  "answer_value": 180
+ },
+ {
+  "id": "ratio_percentage-003",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 60,
+  "question": "ある建材の価格は1年目に4,000円であった。2年目に30%値上がりし、3年目にその30%値下がりした。3年目の価格は何円か。",
+  "choices": [
+   "3,740円",
+   "3,640円",
+   "5,200円",
+   "2,800円",
+   "4,000円"
+  ],
+  "answer": 1,
+  "explanation": "2年目：4,000 × 1.3 = 5,200円\n3年目：5,200 × 0.7 = 3,640円\n答え：3,640円",
+  "basis": "exam_spec「割合・比」change_rate型（program生成・推定）",
+  "params": {
+   "pattern": "change_rate",
+   "N": 4000,
+   "x": 30,
+   "y": 30
+  },
+  "answer_value": 3640
+ },
+ {
+  "id": "ratio_percentage-004",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 60,
+  "question": "ある資材の価格は、昨年から30%値上がりし、さらに今年は10%値下がりして3,861円になった。昨年（値上がり前）の価格は何円か。",
+  "choices": [
+   "3,861円",
+   "3,089円",
+   "3,300円",
+   "2,703円",
+   "2,973円"
+  ],
+  "answer": 2,
+  "explanation": "値上がり前の価格を□とすると □ × 1.3 × 0.9 = 3,861\n□ = 3,861 ÷ 1.17 = 3,300\n答え：3,300円",
+  "basis": "exam_spec「割合・比」change_reverse型（program生成・推定）",
+  "params": {
+   "pattern": "change_reverse",
+   "V": 3861,
+   "x": 30,
+   "y": 10
+  },
+  "answer_value": 3300
+ },
+ {
+  "id": "ratio_percentage-005",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 60,
+  "question": "ある会社の社員900人のうち60%が技術系で、技術系社員のうち80%が建築系である。建築系社員は何人か。",
+  "choices": [
+   "1,260人",
+   "432人",
+   "43人",
+   "540人",
+   "4,320人"
+  ],
+  "answer": 1,
+  "explanation": "技術系：900 × 60/100 = 540人\n建築系：540 × 80/100 = 432人\n答え：432人",
+  "basis": "exam_spec「割合・比」ratio_of_ratio型（program生成・推定）",
+  "params": {
+   "pattern": "ratio_of_ratio",
+   "N": 900,
+   "p": 60,
+   "q": 80
+  },
+  "answer_value": 432
+ },
+ {
+  "id": "ratio_percentage-006",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "今年の受注件数は62件で、これは基準年の受注件数250件の何%にあたるか。",
+  "choices": [
+   "75.2%",
+   "24.8%",
+   "19.87%",
+   "2.48%",
+   "403.23%"
+  ],
+  "answer": 1,
+  "explanation": "62 ÷ 250 × 100 = 24.8\n答え：24.8%",
+  "basis": "exam_spec「割合・比」percent_of型（program生成・推定）",
+  "params": {
+   "pattern": "percent_of",
+   "a": 62,
+   "b": 250
+  },
+  "answer_value": 24.8
+ },
+ {
+  "id": "ratio_percentage-007",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある建物の延床面積は1,360m²で、そのうち95%が事務所として使われている。事務所部分の面積は何m²か。",
+  "choices": [
+   "68m²",
+   "2,584m²",
+   "1,292m²",
+   "129m²",
+   "12,920m²"
+  ],
+  "answer": 2,
+  "explanation": "1,360 × 95/100 = 1,292\n答え：1,292m²",
+  "basis": "exam_spec「割合・比」part_of_whole型（program生成・推定）",
+  "params": {
+   "pattern": "part_of_whole",
+   "N": 1360,
+   "p": 95
+  },
+  "answer_value": 1292
+ },
+ {
+  "id": "ratio_percentage-008",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "1,920万円の予算を、設計・施工・予備に 3 : 5 : 4 の比で配分する。施工に配分される額は何万円か。",
+  "choices": [
+   "1,371万円",
+   "160万円",
+   "480万円",
+   "800万円",
+   "640万円"
+  ],
+  "answer": 3,
+  "explanation": "比の合計は12。1あたり 1,920 ÷ 12 = 160万円\n施工は 160 × 5 = 800万円\n答え：800万円",
+  "basis": "exam_spec「割合・比」ratio_split型（program生成・推定）",
+  "params": {
+   "pattern": "ratio_split",
+   "T": 1920,
+   "parts": [
+    3,
+    5,
+    4
+   ],
+   "idx": 1
+  },
+  "answer_value": 800
+ },
+ {
+  "id": "ratio_percentage-009",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある建材の価格は1年目に4,000円であった。2年目に30%値上がりし、3年目にその5%値下がりした。3年目の価格は何円か。",
+  "choices": [
+   "5,200円",
+   "3,800円",
+   "4,000円",
+   "4,940円",
+   "2,940円"
+  ],
+  "answer": 3,
+  "explanation": "2年目：4,000 × 1.3 = 5,200円\n3年目：5,200 × 0.95 = 4,940円\n答え：4,940円",
+  "basis": "exam_spec「割合・比」change_rate型（program生成・推定）",
+  "params": {
+   "pattern": "change_rate",
+   "N": 4000,
+   "x": 30,
+   "y": 5
+  },
+  "answer_value": 4940
+ },
+ {
+  "id": "ratio_percentage-010",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある資材の価格は、昨年から10%値上がりし、さらに今年は10%値下がりして7,623円になった。昨年（値上がり前）の価格は何円か。",
+  "choices": [
+   "7,623円",
+   "6,861円",
+   "8,385円",
+   "7,547円",
+   "7,700円"
+  ],
+  "answer": 4,
+  "explanation": "値上がり前の価格を□とすると □ × 1.1 × 0.9 = 7,623\n□ = 7,623 ÷ 0.99 = 7,700\n答え：7,700円",
+  "basis": "exam_spec「割合・比」change_reverse型（program生成・推定）",
+  "params": {
+   "pattern": "change_reverse",
+   "V": 7623,
+   "x": 10,
+   "y": 10
+  },
+  "answer_value": 7700
+ },
+ {
+  "id": "ratio_percentage-011",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある会社の社員200人のうち45%が技術系で、技術系社員のうち30%が建築系である。建築系社員は何人か。",
+  "choices": [
+   "60人",
+   "27人",
+   "90人",
+   "3人",
+   "270人"
+  ],
+  "answer": 1,
+  "explanation": "技術系：200 × 45/100 = 90人\n建築系：90 × 30/100 = 27人\n答え：27人",
+  "basis": "exam_spec「割合・比」ratio_of_ratio型（program生成・推定）",
+  "params": {
+   "pattern": "ratio_of_ratio",
+   "N": 200,
+   "p": 45,
+   "q": 30
+  },
+  "answer_value": 27
+ },
+ {
+  "id": "ratio_percentage-012",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "今年の受注件数は883件で、これは基準年の受注件数500件の何%にあたるか。",
+  "choices": [
+   "56.63%",
+   "76.6%",
+   "176.6%",
+   "17.66%",
+   "63.85%"
+  ],
+  "answer": 2,
+  "explanation": "883 ÷ 500 × 100 = 176.6\n答え：176.6%",
+  "basis": "exam_spec「割合・比」percent_of型（program生成・推定）",
+  "params": {
+   "pattern": "percent_of",
+   "a": 883,
+   "b": 500
+  },
+  "answer_value": 176.6
+ },
+ {
+  "id": "ratio_percentage-013",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある建物の延床面積は1,520m²で、そのうち75%が事務所として使われている。事務所部分の面積は何m²か。",
+  "choices": [
+   "2,280m²",
+   "1,140m²",
+   "114m²",
+   "380m²",
+   "11,400m²"
+  ],
+  "answer": 1,
+  "explanation": "1,520 × 75/100 = 1,140\n答え：1,140m²",
+  "basis": "exam_spec「割合・比」part_of_whole型（program生成・推定）",
+  "params": {
+   "pattern": "part_of_whole",
+   "N": 1520,
+   "p": 75
+  },
+  "answer_value": 1140
+ },
+ {
+  "id": "ratio_percentage-014",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "2,950万円の予算を、設計・施工に 2 : 3 の比で配分する。設計に配分される額は何万円か。",
+  "choices": [
+   "1,274万円",
+   "1,770万円",
+   "1,967万円",
+   "590万円",
+   "1,180万円"
+  ],
+  "answer": 4,
+  "explanation": "比の合計は5。1あたり 2,950 ÷ 5 = 590万円\n設計は 590 × 2 = 1,180万円\n答え：1,180万円",
+  "basis": "exam_spec「割合・比」ratio_split型（program生成・推定）",
+  "params": {
+   "pattern": "ratio_split",
+   "T": 2950,
+   "parts": [
+    2,
+    3
+   ],
+   "idx": 0
+  },
+  "answer_value": 1180
+ },
+ {
+  "id": "ratio_percentage-015",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある建材の価格は1年目に6,200円であった。2年目に30%値上がりし、3年目にその20%値下がりした。3年目の価格は何円か。",
+  "choices": [
+   "5,208円",
+   "6,448円",
+   "6,820円",
+   "8,060円",
+   "4,960円"
+  ],
+  "answer": 1,
+  "explanation": "2年目：6,200 × 1.3 = 8,060円\n3年目：8,060 × 0.8 = 6,448円\n答え：6,448円",
+  "basis": "exam_spec「割合・比」change_rate型（program生成・推定）",
+  "params": {
+   "pattern": "change_rate",
+   "N": 6200,
+   "x": 30,
+   "y": 20
+  },
+  "answer_value": 6448
+ },
+ {
+  "id": "ratio_percentage-016",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある資材の価格は、昨年から30%値上がりし、さらに今年は30%値下がりして5,278円になった。昨年（値上がり前）の価格は何円か。",
+  "choices": [
+   "5,278円",
+   "6,861円",
+   "4,803円",
+   "5,800円",
+   "3,695円"
+  ],
+  "answer": 3,
+  "explanation": "値上がり前の価格を□とすると □ × 1.3 × 0.7 = 5,278\n□ = 5,278 ÷ 0.91 = 5,800\n答え：5,800円",
+  "basis": "exam_spec「割合・比」change_reverse型（program生成・推定）",
+  "params": {
+   "pattern": "change_reverse",
+   "V": 5278,
+   "x": 30,
+   "y": 30
+  },
+  "answer_value": 5800
+ },
+ {
+  "id": "ratio_percentage-017",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある会社の社員2,200人のうち75%が技術系で、技術系社員のうち30%が建築系である。建築系社員は何人か。",
+  "choices": [
+   "4,950人",
+   "50人",
+   "2,310人",
+   "1,650人",
+   "495人"
+  ],
+  "answer": 4,
+  "explanation": "技術系：2,200 × 75/100 = 1,650人\n建築系：1,650 × 30/100 = 495人\n答え：495人",
+  "basis": "exam_spec「割合・比」ratio_of_ratio型（program生成・推定）",
+  "params": {
+   "pattern": "ratio_of_ratio",
+   "N": 2200,
+   "p": 75,
+   "q": 30
+  },
+  "answer_value": 495
+ },
+ {
+  "id": "ratio_percentage-018",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "今年の受注件数は195件で、これは基準年の受注件数125件の何%にあたるか。",
+  "choices": [
+   "156%",
+   "64%",
+   "61%",
+   "56%",
+   "16%"
+  ],
+  "answer": 0,
+  "explanation": "195 ÷ 125 × 100 = 156\n答え：156%",
+  "basis": "exam_spec「割合・比」percent_of型（program生成・推定）",
+  "params": {
+   "pattern": "percent_of",
+   "a": 195,
+   "b": 125
+  },
+  "answer_value": 156
+ },
+ {
+  "id": "ratio_percentage-019",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "工事の請負額は6,840万円で、その87.5%が材料費である。材料費は何万円か。",
+  "choices": [
+   "59,850万円",
+   "78万円",
+   "5,985万円",
+   "599万円",
+   "11,970万円"
+  ],
+  "answer": 2,
+  "explanation": "6,840 × 87.5/100 = 5,985\n答え：5,985万円",
+  "basis": "exam_spec「割合・比」part_of_whole型（program生成・推定）",
+  "params": {
+   "pattern": "part_of_whole",
+   "N": 6840,
+   "p": 87.5
+  },
+  "answer_value": 5985
+ },
+ {
+  "id": "ratio_percentage-020",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "9,230万円の予算を、設計・施工・予備に 6 : 5 : 2 の比で配分する。予備に配分される額は何万円か。",
+  "choices": [
+   "710万円",
+   "1,420万円",
+   "3,550万円",
+   "4,260万円",
+   "1,678万円"
+  ],
+  "answer": 1,
+  "explanation": "比の合計は13。1あたり 9,230 ÷ 13 = 710万円\n予備は 710 × 2 = 1,420万円\n答え：1,420万円",
+  "basis": "exam_spec「割合・比」ratio_split型（program生成・推定）",
+  "params": {
+   "pattern": "ratio_split",
+   "T": 9230,
+   "parts": [
+    6,
+    5,
+    2
+   ],
+   "idx": 2
+  },
+  "answer_value": 1420
+ },
+ {
+  "id": "ratio_percentage-021",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "ある建材の価格は1年目に13,400円であった。2年目に10%値上がりし、3年目にその25%値下がりした。3年目の価格は何円か。",
+  "choices": [
+   "10,050円",
+   "15,075円",
+   "14,740円",
+   "11,055円",
+   "13,400円"
+  ],
+  "answer": 3,
+  "explanation": "2年目：13,400 × 1.1 = 14,740円\n3年目：14,740 × 0.75 = 11,055円\n答え：11,055円",
+  "basis": "exam_spec「割合・比」change_rate型（program生成・推定）",
+  "params": {
+   "pattern": "change_rate",
+   "N": 13400,
+   "x": 10,
+   "y": 25
+  },
+  "answer_value": 11055
+ },
+ {
+  "id": "ratio_percentage-022",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "ある資材の価格は、昨年から30%値上がりし、さらに今年は30%値下がりして2,912円になった。昨年（値上がり前）の価格は何円か。",
+  "choices": [
+   "2,912円",
+   "2,650円",
+   "3,200円",
+   "2,038円",
+   "3,786円"
+  ],
+  "answer": 2,
+  "explanation": "値上がり前の価格を□とすると □ × 1.3 × 0.7 = 2,912\n□ = 2,912 ÷ 0.91 = 3,200\n答え：3,200円",
+  "basis": "exam_spec「割合・比」change_reverse型（program生成・推定）",
+  "params": {
+   "pattern": "change_reverse",
+   "V": 2912,
+   "x": 30,
+   "y": 30
+  },
+  "answer_value": 3200
+ },
+ {
+  "id": "ratio_percentage-023",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "ある会社の社員1,600人のうち65%が技術系で、技術系社員のうち20%が建築系である。建築系社員は何人か。",
+  "choices": [
+   "208人",
+   "320人",
+   "1,040人",
+   "1,360人",
+   "21人"
+  ],
+  "answer": 0,
+  "explanation": "技術系：1,600 × 65/100 = 1,040人\n建築系：1,040 × 20/100 = 208人\n答え：208人",
+  "basis": "exam_spec「割合・比」ratio_of_ratio型（program生成・推定）",
+  "params": {
+   "pattern": "ratio_of_ratio",
+   "N": 1600,
+   "p": 65,
+   "q": 20
+  },
+  "answer_value": 208
+ },
+ {
+  "id": "ratio_percentage-024",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "今年の受注件数は9件で、これは基準年の受注件数40件の何%にあたるか。",
+  "choices": [
+   "77.5%",
+   "18.37%",
+   "2.25%",
+   "22.5%",
+   "444.44%"
+  ],
+  "answer": 3,
+  "explanation": "9 ÷ 40 × 100 = 22.5\n答え：22.5%",
+  "basis": "exam_spec「割合・比」percent_of型（program生成・推定）",
+  "params": {
+   "pattern": "percent_of",
+   "a": 9,
+   "b": 40
+  },
+  "answer_value": 22.5
+ },
+ {
+  "id": "ratio_percentage-025",
+  "category": "ratio_percentage",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "工事の請負額は6,280万円で、その18%が材料費である。材料費は何万円か。",
+  "choices": [
+   "5,149.6万円",
+   "2,260.8万円",
+   "1,130.4万円",
+   "348.89万円",
+   "11,304万円"
+  ],
+  "answer": 2,
+  "explanation": "6,280 × 18/100 = 1,130.4\n答え：1,130.4万円",
+  "basis": "exam_spec「割合・比」part_of_whole型（program生成・推定）",
+  "params": {
+   "pattern": "part_of_whole",
+   "N": 6280,
+   "p": 18
+  },
+  "answer_value": 1130.4
+ },
+ {
+  "id": "speed_distance_time-001",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "時速60kmの一定の速さで28分間走った。進んだ距離は何kmか。",
+  "choices": [
+   "28km",
+   "1,680km",
+   "56km",
+   "129km",
+   "280km"
+  ],
+  "answer": 0,
+  "explanation": "28分 = 28/60時間\n60 × 28/60 = 28km\n答え：28km",
+  "basis": "exam_spec「速さ・時間・距離」distance型（program生成・推定）",
+  "params": {
+   "pattern": "distance",
+   "v": 60,
+   "t": 28
+  },
+  "answer_value": 28
+ },
+ {
+  "id": "speed_distance_time-002",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "時速30kmは、分速何mか。",
+  "choices": [
+   "83m/分",
+   "8m/分",
+   "50m/分",
+   "30,000m/分",
+   "500m/分"
+  ],
+  "answer": 4,
+  "explanation": "30km/時 = 30,000m/60分\n30,000 ÷ 60 = 500m/分\n答え：500m/分",
+  "basis": "exam_spec「速さ・時間・距離」unit_conv型（program生成・推定）",
+  "params": {
+   "pattern": "unit_conv",
+   "kind": 1,
+   "v": 30
+  },
+  "answer_value": 500
+ },
+ {
+  "id": "speed_distance_time-003",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "720m離れた2地点から、AさんとBさんが同時に向かい合って歩き出した。Aさんは分速40m、Bさんは分速80mである。2人が出会うのは出発の何分後か。",
+  "choices": [
+   "6分後",
+   "18分後",
+   "9分後",
+   "120分後",
+   "12分後"
+  ],
+  "answer": 0,
+  "explanation": "1分間に近づく距離は 40 + 80 = 120m\n720 ÷ 120 = 6分\n答え：6分後",
+  "basis": "exam_spec「速さ・時間・距離」meet型（program生成・推定）",
+  "params": {
+   "pattern": "meet",
+   "D": 720,
+   "a": 40,
+   "b": 80
+  },
+  "answer_value": 6
+ },
+ {
+  "id": "speed_distance_time-004",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "Aさんは分速80mで歩いている。Aさんの320m後方から、Bさんが分速120mで同じ向きに追いかけた。BさんがAさんに追いつくのは何分後か。",
+  "choices": [
+   "13分後",
+   "2分後",
+   "8分後",
+   "3分後",
+   "16分後"
+  ],
+  "answer": 2,
+  "explanation": "1分間に縮まる距離は 120 − 80 = 40m\n320 ÷ 40 = 8分\n答え：8分後",
+  "basis": "exam_spec「速さ・時間・距離」chase型（program生成・推定）",
+  "params": {
+   "pattern": "chase",
+   "kind": 0,
+   "a": 80,
+   "b": 120,
+   "D": 320
+  },
+  "answer_value": 8
+ },
+ {
+  "id": "speed_distance_time-005",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "A地点とB地点の間を往復した。行きは時速72km、帰りは時速90kmで走った。往復全体の平均時速は何kmか。",
+  "choices": [
+   "40km/時",
+   "78km/時",
+   "18km/時",
+   "82km/時",
+   "80km/時"
+  ],
+  "answer": 4,
+  "explanation": "片道をDkmとすると、往復の距離は2D、所要時間は D/72 + D/90\n平均時速 = 2 ÷ (1/72 + 1/90) = 80km/時\n（単純な平均 81 ではない）\n答え：80km/時",
+  "basis": "exam_spec「速さ・時間・距離」round_trip型（program生成・推定）",
+  "params": {
+   "pattern": "round_trip",
+   "v1": 72,
+   "v2": 90
+  },
+  "answer_value": 80
+ },
+ {
+  "id": "speed_distance_time-006",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "長さ250mの列車が、時速72kmで長さ250mの鉄橋を渡る。列車の先頭が鉄橋に差しかかってから、最後尾が渡り終えるまでに何秒かかるか。",
+  "choices": [
+   "27秒",
+   "7秒",
+   "1,000秒",
+   "25秒",
+   "13秒"
+  ],
+  "answer": 3,
+  "explanation": "時速72km = 秒速20m\n進む距離は 列車の長さ + 橋の長さ = 250 + 250 = 500m\n500 ÷ 20 = 25秒\n答え：25秒",
+  "basis": "exam_spec「速さ・時間・距離」train_bridge型（program生成・推定）",
+  "params": {
+   "pattern": "train_bridge",
+   "L": 250,
+   "B": 250,
+   "v": 72
+  },
+  "answer_value": 25
+ },
+ {
+  "id": "speed_distance_time-007",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "長さ160mで秒速21mの列車Aと、長さ160mで秒速19mの列車Bが、反対向きに走ってすれ違う。先頭が出会ってから、最後尾どうしが離れるまでに何秒かかるか。",
+  "choices": [
+   "8秒",
+   "4秒",
+   "15秒",
+   "16秒",
+   "160秒"
+  ],
+  "answer": 0,
+  "explanation": "進む距離（相対的）は 160 + 160 = 320m\n反対向きなので速さの和 = 40m/秒\n320 ÷ 40 = 8秒\n答え：8秒",
+  "basis": "exam_spec「速さ・時間・距離」train_pass型（program生成・推定）",
+  "params": {
+   "pattern": "train_pass",
+   "kind": 0,
+   "L1": 160,
+   "L2": 160,
+   "s1": 21,
+   "s2": 19
+  },
+  "answer_value": 8
+ },
+ {
+  "id": "speed_distance_time-008",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "時速64kmの一定の速さで48分間走った。進んだ距離は何kmか。",
+  "choices": [
+   "80km",
+   "51.2km",
+   "30.72km",
+   "512km",
+   "102.4km"
+  ],
+  "answer": 1,
+  "explanation": "48分 = 48/60時間\n64 × 48/60 = 51.2km\n答え：51.2km",
+  "basis": "exam_spec「速さ・時間・距離」distance型（program生成・推定）",
+  "params": {
+   "pattern": "distance",
+   "v": 64,
+   "t": 48
+  },
+  "answer_value": 51.2
+ },
+ {
+  "id": "speed_distance_time-009",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "時速21kmは、分速何mか。",
+  "choices": [
+   "58m/分",
+   "6m/分",
+   "21,000m/分",
+   "350m/分",
+   "35m/分"
+  ],
+  "answer": 3,
+  "explanation": "21km/時 = 21,000m/60分\n21,000 ÷ 60 = 350m/分\n答え：350m/分",
+  "basis": "exam_spec「速さ・時間・距離」unit_conv型（program生成・推定）",
+  "params": {
+   "pattern": "unit_conv",
+   "kind": 1,
+   "v": 21
+  },
+  "answer_value": 350
+ },
+ {
+  "id": "speed_distance_time-010",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "600m離れた2地点から、AさんとBさんが同時に向かい合って歩き出した。Aさんは分速60m、Bさんは分速90mである。2人が出会うのは出発の何分後か。",
+  "choices": [
+   "150分後",
+   "8分後",
+   "7分後",
+   "4分後",
+   "10分後"
+  ],
+  "answer": 3,
+  "explanation": "1分間に近づく距離は 60 + 90 = 150m\n600 ÷ 150 = 4分\n答え：4分後",
+  "basis": "exam_spec「速さ・時間・距離」meet型（program生成・推定）",
+  "params": {
+   "pattern": "meet",
+   "D": 600,
+   "a": 60,
+   "b": 90
+  },
+  "answer_value": 4
+ },
+ {
+  "id": "speed_distance_time-011",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "Aさんは分速50mで歩いている。Aさんの870m後方から、Bさんが分速80mで同じ向きに追いかけた。BさんがAさんに追いつくのは何分後か。",
+  "choices": [
+   "11分後",
+   "7分後",
+   "29分後",
+   "58分後",
+   "17分後"
+  ],
+  "answer": 2,
+  "explanation": "1分間に縮まる距離は 80 − 50 = 30m\n870 ÷ 30 = 29分\n答え：29分後",
+  "basis": "exam_spec「速さ・時間・距離」chase型（program生成・推定）",
+  "params": {
+   "pattern": "chase",
+   "kind": 0,
+   "a": 50,
+   "b": 80,
+   "D": 870
+  },
+  "answer_value": 29
+ },
+ {
+  "id": "speed_distance_time-012",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "A地点とB地点の間を往復した。行きは時速55km、帰りは時速66kmで走った。往復全体の平均時速は何kmか。",
+  "choices": [
+   "58km/時",
+   "61km/時",
+   "60km/時",
+   "11km/時",
+   "30km/時"
+  ],
+  "answer": 2,
+  "explanation": "片道をDkmとすると、往復の距離は2D、所要時間は D/55 + D/66\n平均時速 = 2 ÷ (1/55 + 1/66) = 60km/時\n（単純な平均 60.5 ではない）\n答え：60km/時",
+  "basis": "exam_spec「速さ・時間・距離」round_trip型（program生成・推定）",
+  "params": {
+   "pattern": "round_trip",
+   "v1": 55,
+   "v2": 66
+  },
+  "answer_value": 60
+ },
+ {
+  "id": "speed_distance_time-013",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "長さ220mの列車が、時速72kmで長さ300mの鉄橋を渡る。列車の先頭が鉄橋に差しかかってから、最後尾が渡り終えるまでに何秒かかるか。",
+  "choices": [
+   "13秒",
+   "15秒",
+   "26秒",
+   "7秒",
+   "11秒"
+  ],
+  "answer": 2,
+  "explanation": "時速72km = 秒速20m\n進む距離は 列車の長さ + 橋の長さ = 220 + 300 = 520m\n520 ÷ 20 = 26秒\n答え：26秒",
+  "basis": "exam_spec「速さ・時間・距離」train_bridge型（program生成・推定）",
+  "params": {
+   "pattern": "train_bridge",
+   "L": 220,
+   "B": 300,
+   "v": 72
+  },
+  "answer_value": 26
+ },
+ {
+  "id": "speed_distance_time-014",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "長さ120mで秒速14mの列車Aが、同じ向きに秒速9mで走る長さ200mの列車Bを後方から追い越す。Aの先頭がBの最後尾に並んでから、Aの最後尾がBの先頭を抜くまでに何秒かかるか。",
+  "choices": [
+   "14秒",
+   "64秒",
+   "40秒",
+   "24秒",
+   "23秒"
+  ],
+  "answer": 1,
+  "explanation": "進む距離（相対的）は 120 + 200 = 320m\n同じ向きなので速さの差 = 5m/秒\n320 ÷ 5 = 64秒\n答え：64秒",
+  "basis": "exam_spec「速さ・時間・距離」train_pass型（program生成・推定）",
+  "params": {
+   "pattern": "train_pass",
+   "kind": 1,
+   "L1": 120,
+   "L2": 200,
+   "s1": 14,
+   "s2": 9
+  },
+  "answer_value": 64
+ },
+ {
+  "id": "speed_distance_time-015",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "時速54kmの一定の速さで84分間走った。進んだ距離は何kmか。",
+  "choices": [
+   "75.6km",
+   "4,536km",
+   "38.57km",
+   "151.2km",
+   "756km"
+  ],
+  "answer": 0,
+  "explanation": "84分 = 84/60時間\n54 × 84/60 = 75.6km\n答え：75.6km",
+  "basis": "exam_spec「速さ・時間・距離」distance型（program生成・推定）",
+  "params": {
+   "pattern": "distance",
+   "v": 54,
+   "t": 84
+  },
+  "answer_value": 75.6
+ },
+ {
+  "id": "speed_distance_time-016",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "時速81kmは、分速何mか。",
+  "choices": [
+   "1,350m/分",
+   "81,000m/分",
+   "225m/分",
+   "5m/分",
+   "23m/分"
+  ],
+  "answer": 0,
+  "explanation": "81km/時 = 81,000m/60分\n81,000 ÷ 60 = 1,350m/分\n答え：1,350m/分",
+  "basis": "exam_spec「速さ・時間・距離」unit_conv型（program生成・推定）",
+  "params": {
+   "pattern": "unit_conv",
+   "kind": 1,
+   "v": 81
+  },
+  "answer_value": 1350
+ },
+ {
+  "id": "speed_distance_time-017",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "6,210m離れた2地点から、AさんとBさんが同時に向かい合って歩き出した。Aさんは分速110m、Bさんは分速120mである。2人が出会うのは出発の何分後か。",
+  "choices": [
+   "56分後",
+   "27分後",
+   "52分後",
+   "230分後",
+   "54分後"
+  ],
+  "answer": 1,
+  "explanation": "1分間に近づく距離は 110 + 120 = 230m\n6,210 ÷ 230 = 27分\n答え：27分後",
+  "basis": "exam_spec「速さ・時間・距離」meet型（program生成・推定）",
+  "params": {
+   "pattern": "meet",
+   "D": 6210,
+   "a": 110,
+   "b": 120
+  },
+  "answer_value": 27
+ },
+ {
+  "id": "speed_distance_time-018",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "Aさんが分速30mで家を出発した。2分後に、Bさんが同じ道を分速60mで追いかけ始めた。BさんがAさんに追いつくのは、Bさんが出発してから何分後か。",
+  "choices": [
+   "5分後",
+   "2分後",
+   "1分後",
+   "4分後",
+   "3分後"
+  ],
+  "answer": 1,
+  "explanation": "Bさん出発時のAさんとの差：30 × 2 = 60m\n1分間に縮まる距離 60 − 30 = 30m\n60 ÷ 30 = 2分\n答え：2分後",
+  "basis": "exam_spec「速さ・時間・距離」chase型（program生成・推定）",
+  "params": {
+   "pattern": "chase",
+   "kind": 1,
+   "a": 30,
+   "b": 60,
+   "t0": 2
+  },
+  "answer_value": 2
+ },
+ {
+  "id": "speed_distance_time-019",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "A地点とB地点の間を往復した。行きは時速117km、帰りは時速52kmで走った。往復全体の平均時速は何kmか。",
+  "choices": [
+   "36km/時",
+   "72km/時",
+   "65km/時",
+   "85km/時",
+   "74km/時"
+  ],
+  "answer": 1,
+  "explanation": "片道をDkmとすると、往復の距離は2D、所要時間は D/117 + D/52\n平均時速 = 2 ÷ (1/117 + 1/52) = 72km/時\n（単純な平均 84.5 ではない）\n答え：72km/時",
+  "basis": "exam_spec「速さ・時間・距離」round_trip型（program生成・推定）",
+  "params": {
+   "pattern": "round_trip",
+   "v1": 117,
+   "v2": 52
+  },
+  "answer_value": 72
+ },
+ {
+  "id": "speed_distance_time-020",
+  "category": "speed_distance_time",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "長さ120mの列車が、時速36kmで長さ850mの鉄橋を渡る。列車の先頭が鉄橋に差しかかってから、最後尾が渡り終えるまでに何秒かかるか。",
+  "choices": [
+   "85秒",
+   "970秒",
+   "12秒",
+   "49秒",
+   "97秒"
+  ],
+  "answer": 4,
+  "explanation": "時速36km = 秒速10m\n進む距離は 列車の長さ + 橋の長さ = 120 + 850 = 970m\n970 ÷ 10 = 97秒\n答え：97秒",
+  "basis": "exam_spec「速さ・時間・距離」train_bridge型（program生成・推定）",
+  "params": {
+   "pattern": "train_bridge",
+   "L": 120,
+   "B": 850,
+   "v": 36
+  },
+  "answer_value": 97
+ },
+ {
+  "id": "profit_loss-001",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "原価600円の商品に1割の利益を見込んで定価をつけ、その定価の1割引で売った。売価は何円か。",
+  "choices": [
+   "660円",
+   "594円",
+   "654円",
+   "540円",
+   "600円"
+  ],
+  "answer": 1,
+  "explanation": "定価 = 600 × 1.1 = 660円\n売価 = 660 × 0.9 = 594円\n答え：594円",
+  "basis": "exam_spec「損益算」selling_price型（program生成・推定）",
+  "params": {
+   "pattern": "selling_price",
+   "C": 600,
+   "x": 1,
+   "y": 1
+  },
+  "answer_value": 594
+ },
+ {
+  "id": "profit_loss-002",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "原価3,100円の商品に3割の利益を見込んで定価をつけたが、売れ残ったので定価の1割引で売った。1個あたりの利益は何円か。",
+  "choices": [
+   "930円",
+   "527円",
+   "620円",
+   "837円",
+   "3,627円"
+  ],
+  "answer": 1,
+  "explanation": "定価 = 3,100 × 1.3 = 4,030円\n売価 = 4,030 × 0.9 = 3,627円\n利益 = 3,627 − 3,100 = 527円\n答え：527円",
+  "basis": "exam_spec「損益算」profit_amount型（program生成・推定）",
+  "params": {
+   "pattern": "profit_amount",
+   "C": 3100,
+   "x": 3,
+   "y": 1
+  },
+  "answer_value": 527
+ },
+ {
+  "id": "profit_loss-003",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "ある商品に原価の5割増しの定価をつけ、定価の2割引で売ったところ、1個あたり620円の利益が出た。この商品の原価は何円か。",
+  "choices": [
+   "3,100円",
+   "517円",
+   "2,067円",
+   "1,240円",
+   "6,200円"
+  ],
+  "answer": 0,
+  "explanation": "原価を□円とすると、売価 = □ × 1.5 × 0.8 = □ × 1.2\n利益 = □ × 0.2 = 620\n□ = 620 ÷ 0.2 = 3,100\n答え：3,100円",
+  "basis": "exam_spec「損益算」find_cost型（program生成・推定）",
+  "params": {
+   "pattern": "find_cost",
+   "P": 620,
+   "x": 5,
+   "y": 2
+  },
+  "answer_value": 3100
+ },
+ {
+  "id": "profit_loss-004",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "原価1,800円の商品を10個仕入れ、原価の3割増しの定価をつけた。7個は定価で売れ、残りは定価の1割引で売った。全部売れたときの利益の合計は何円か。",
+  "choices": [
+   "3,780円",
+   "5,400円",
+   "6,498円",
+   "4,158円",
+   "4,698円"
+  ],
+  "answer": 4,
+  "explanation": "定価 = 2,340円、値引き後の売価 = 2,106円\n売上 = 2,340 × 7 + 2,106 × 3 = 22,698円\n仕入れ = 1,800 × 10 = 18,000円\n利益 = 22,698 − 18,000 = 4,698円\n答え：4,698円",
+  "basis": "exam_spec「損益算」multi_sale型（program生成・推定）",
+  "params": {
+   "pattern": "multi_sale",
+   "C": 1800,
+   "n": 10,
+   "x": 3,
+   "m": 7,
+   "y": 1
+  },
+  "answer_value": 4698
+ },
+ {
+  "id": "profit_loss-005",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "原価4,100円の商品に2割の利益を見込んで定価をつけたが、割引して3,936円で売った。定価の何割引で売ったか。",
+  "choices": [
+   "2割引",
+   "1割引",
+   "4割引",
+   "8割引",
+   "3割引"
+  ],
+  "answer": 0,
+  "explanation": "定価 = 4,100 × 1.2 = 4,920円\n売価 ÷ 定価 = 3,936 ÷ 4,920 = 0.8\nよって 8割で売ったので、2割引\n答え：2割引",
+  "basis": "exam_spec「損益算」find_discount型（program生成・推定）",
+  "params": {
+   "pattern": "find_discount",
+   "C": 4100,
+   "x": 2,
+   "S": 3936
+  },
+  "answer_value": 2
+ },
+ {
+  "id": "profit_loss-006",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "原価2,000円の商品に1割の利益を見込んで定価をつけ、その定価の3割引で売った。売価は何円か。",
+  "choices": [
+   "2,200円",
+   "1,600円",
+   "1,540円",
+   "2,340円",
+   "1,740円"
+  ],
+  "answer": 2,
+  "explanation": "定価 = 2,000 × 1.1 = 2,200円\n売価 = 2,200 × 0.7 = 1,540円\n答え：1,540円",
+  "basis": "exam_spec「損益算」selling_price型（program生成・推定）",
+  "params": {
+   "pattern": "selling_price",
+   "C": 2000,
+   "x": 1,
+   "y": 3
+  },
+  "answer_value": 1540
+ },
+ {
+  "id": "profit_loss-007",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "原価5,100円の商品に3割の利益を見込んで定価をつけたが、売れ残ったので定価の2割引で売った。1個あたりの利益は何円か。",
+  "choices": [
+   "714円",
+   "1,530円",
+   "204円",
+   "5,304円",
+   "510円"
+  ],
+  "answer": 2,
+  "explanation": "定価 = 5,100 × 1.3 = 6,630円\n売価 = 6,630 × 0.8 = 5,304円\n利益 = 5,304 − 5,100 = 204円\n答え：204円",
+  "basis": "exam_spec「損益算」profit_amount型（program生成・推定）",
+  "params": {
+   "pattern": "profit_amount",
+   "C": 5100,
+   "x": 3,
+   "y": 2
+  },
+  "answer_value": 204
+ },
+ {
+  "id": "profit_loss-008",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "ある商品に原価の3割増しの定価をつけ、定価の2割引で売ったところ、1個あたり80円の利益が出た。この商品の原価は何円か。",
+  "choices": [
+   "2,000円",
+   "800円",
+   "267円",
+   "77円",
+   "2,160円"
+  ],
+  "answer": 0,
+  "explanation": "原価を□円とすると、売価 = □ × 1.3 × 0.8 = □ × 1.04\n利益 = □ × 0.04 = 80\n□ = 80 ÷ 0.04 = 2,000\n答え：2,000円",
+  "basis": "exam_spec「損益算」find_cost型（program生成・推定）",
+  "params": {
+   "pattern": "find_cost",
+   "P": 80,
+   "x": 3,
+   "y": 2
+  },
+  "answer_value": 2000
+ },
+ {
+  "id": "profit_loss-009",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "原価300円の商品を19個仕入れ、原価の2割増しの定価をつけた。11個は定価で売れ、残りは定価の3割引で売った。全部売れたときの利益の合計は何円か。",
+  "choices": [
+   "660円",
+   "36円",
+   "1,140円",
+   "846円",
+   "276円"
+  ],
+  "answer": 4,
+  "explanation": "定価 = 360円、値引き後の売価 = 252円\n売上 = 360 × 11 + 252 × 8 = 5,976円\n仕入れ = 300 × 19 = 5,700円\n利益 = 5,976 − 5,700 = 276円\n答え：276円",
+  "basis": "exam_spec「損益算」multi_sale型（program生成・推定）",
+  "params": {
+   "pattern": "multi_sale",
+   "C": 300,
+   "n": 19,
+   "x": 2,
+   "m": 11,
+   "y": 3
+  },
+  "answer_value": 276
+ },
+ {
+  "id": "profit_loss-010",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "原価4,200円の商品に5割の利益を見込んで定価をつけたが、割引して4,410円で売った。定価の何割引で売ったか。",
+  "choices": [
+   "3割引",
+   "7割引",
+   "5割引",
+   "4割引",
+   "2割引"
+  ],
+  "answer": 0,
+  "explanation": "定価 = 4,200 × 1.5 = 6,300円\n売価 ÷ 定価 = 4,410 ÷ 6,300 = 0.7\nよって 7割で売ったので、3割引\n答え：3割引",
+  "basis": "exam_spec「損益算」find_discount型（program生成・推定）",
+  "params": {
+   "pattern": "find_discount",
+   "C": 4200,
+   "x": 5,
+   "S": 4410
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "profit_loss-011",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "原価6,000円の商品に1割の利益を見込んで定価をつけ、その定価の1割引で売った。売価は何円か。",
+  "choices": [
+   "6,540円",
+   "5,400円",
+   "6,600円",
+   "6,000円",
+   "5,940円"
+  ],
+  "answer": 4,
+  "explanation": "定価 = 6,000 × 1.1 = 6,600円\n売価 = 6,600 × 0.9 = 5,940円\n答え：5,940円",
+  "basis": "exam_spec「損益算」selling_price型（program生成・推定）",
+  "params": {
+   "pattern": "selling_price",
+   "C": 6000,
+   "x": 1,
+   "y": 1
+  },
+  "answer_value": 5940
+ },
+ {
+  "id": "profit_loss-012",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "原価5,600円の商品に3割の利益を見込んで定価をつけたが、売れ残ったので定価の2割引で売った。1個あたりの利益は何円か。",
+  "choices": [
+   "560円",
+   "1,680円",
+   "224円",
+   "5,824円",
+   "784円"
+  ],
+  "answer": 2,
+  "explanation": "定価 = 5,600 × 1.3 = 7,280円\n売価 = 7,280 × 0.8 = 5,824円\n利益 = 5,824 − 5,600 = 224円\n答え：224円",
+  "basis": "exam_spec「損益算」profit_amount型（program生成・推定）",
+  "params": {
+   "pattern": "profit_amount",
+   "C": 5600,
+   "x": 3,
+   "y": 2
+  },
+  "answer_value": 224
+ },
+ {
+  "id": "profit_loss-013",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "ある商品に原価の5割増しの定価をつけ、定価の3割引で売ったところ、1個あたり300円の利益が出た。この商品の原価は何円か。",
+  "choices": [
+   "1,500円",
+   "6,000円",
+   "600円",
+   "286円",
+   "3,000円"
+  ],
+  "answer": 1,
+  "explanation": "原価を□円とすると、売価 = □ × 1.5 × 0.7 = □ × 1.05\n利益 = □ × 0.05 = 300\n□ = 300 ÷ 0.05 = 6,000\n答え：6,000円",
+  "basis": "exam_spec「損益算」find_cost型（program生成・推定）",
+  "params": {
+   "pattern": "find_cost",
+   "P": 300,
+   "x": 5,
+   "y": 3
+  },
+  "answer_value": 6000
+ },
+ {
+  "id": "profit_loss-014",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "原価3,300円の商品を14個仕入れ、原価の3割増しの定価をつけた。13個は定価で売れ、残りは定価の2割引で売った。全部売れたときの利益の合計は何円か。",
+  "choices": [
+   "13,002円",
+   "17,622円",
+   "12,870円",
+   "13,860円",
+   "13,662円"
+  ],
+  "answer": 0,
+  "explanation": "定価 = 4,290円、値引き後の売価 = 3,432円\n売上 = 4,290 × 13 + 3,432 × 1 = 59,202円\n仕入れ = 3,300 × 14 = 46,200円\n利益 = 59,202 − 46,200 = 13,002円\n答え：13,002円",
+  "basis": "exam_spec「損益算」multi_sale型（program生成・推定）",
+  "params": {
+   "pattern": "multi_sale",
+   "C": 3300,
+   "n": 14,
+   "x": 3,
+   "m": 13,
+   "y": 2
+  },
+  "answer_value": 13002
+ },
+ {
+  "id": "profit_loss-015",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "原価6,300円の商品に3割の利益を見込んで定価をつけたが、割引して6,552円で売った。定価の何割引で売ったか。",
+  "choices": [
+   "1割引",
+   "3割引",
+   "8割引",
+   "2割引",
+   "4割引"
+  ],
+  "answer": 3,
+  "explanation": "定価 = 6,300 × 1.3 = 8,190円\n売価 ÷ 定価 = 6,552 ÷ 8,190 = 0.8\nよって 8割で売ったので、2割引\n答え：2割引",
+  "basis": "exam_spec「損益算」find_discount型（program生成・推定）",
+  "params": {
+   "pattern": "find_discount",
+   "C": 6300,
+   "x": 3,
+   "S": 6552
+  },
+  "answer_value": 2
+ },
+ {
+  "id": "profit_loss-016",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "原価5,600円の商品に4割の利益を見込んで定価をつけ、その定価の4割引で売った。売価は何円か。",
+  "choices": [
+   "5,264円",
+   "3,360円",
+   "4,704円",
+   "5,600円",
+   "7,840円"
+  ],
+  "answer": 2,
+  "explanation": "定価 = 5,600 × 1.4 = 7,840円\n売価 = 7,840 × 0.6 = 4,704円\n答え：4,704円",
+  "basis": "exam_spec「損益算」selling_price型（program生成・推定）",
+  "params": {
+   "pattern": "selling_price",
+   "C": 5600,
+   "x": 4,
+   "y": 4
+  },
+  "answer_value": 4704
+ },
+ {
+  "id": "profit_loss-017",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "原価3,400円の商品に5割の利益を見込んで定価をつけたが、売れ残ったので定価の1割引で売った。1個あたりの利益は何円か。",
+  "choices": [
+   "1,360円",
+   "1,530円",
+   "1,190円",
+   "1,700円",
+   "4,590円"
+  ],
+  "answer": 2,
+  "explanation": "定価 = 3,400 × 1.5 = 5,100円\n売価 = 5,100 × 0.9 = 4,590円\n利益 = 4,590 − 3,400 = 1,190円\n答え：1,190円",
+  "basis": "exam_spec「損益算」profit_amount型（program生成・推定）",
+  "params": {
+   "pattern": "profit_amount",
+   "C": 3400,
+   "x": 5,
+   "y": 1
+  },
+  "answer_value": 1190
+ },
+ {
+  "id": "profit_loss-018",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "ある商品に原価の3割増しの定価をつけ、定価の1割引で売ったところ、1個あたり2,023円の利益が出た。この商品の原価は何円か。",
+  "choices": [
+   "6,743円",
+   "10,115円",
+   "1,729円",
+   "11,900円",
+   "20,230円"
+  ],
+  "answer": 3,
+  "explanation": "原価を□円とすると、売価 = □ × 1.3 × 0.9 = □ × 1.17\n利益 = □ × 0.17 = 2,023\n□ = 2,023 ÷ 0.17 = 11,900\n答え：11,900円",
+  "basis": "exam_spec「損益算」find_cost型（program生成・推定）",
+  "params": {
+   "pattern": "find_cost",
+   "P": 2023,
+   "x": 3,
+   "y": 1
+  },
+  "answer_value": 11900
+ },
+ {
+  "id": "profit_loss-019",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "原価5,500円の商品を14個仕入れ、原価の4割増しの定価をつけた。10個は定価で売れ、残りは定価の1割引で売った。全部売れたときの利益の合計は何円か。",
+  "choices": [
+   "30,800円",
+   "22,000円",
+   "29,920円",
+   "35,420円",
+   "27,720円"
+  ],
+  "answer": 4,
+  "explanation": "定価 = 7,700円、値引き後の売価 = 6,930円\n売上 = 7,700 × 10 + 6,930 × 4 = 104,720円\n仕入れ = 5,500 × 14 = 77,000円\n利益 = 104,720 − 77,000 = 27,720円\n答え：27,720円",
+  "basis": "exam_spec「損益算」multi_sale型（program生成・推定）",
+  "params": {
+   "pattern": "multi_sale",
+   "C": 5500,
+   "n": 14,
+   "x": 4,
+   "m": 10,
+   "y": 1
+  },
+  "answer_value": 27720
+ },
+ {
+  "id": "profit_loss-020",
+  "category": "profit_loss",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "原価8,600円の商品に4割の利益を見込んで定価をつけたが、割引して8,428円で売った。定価の何割引で売ったか。",
+  "choices": [
+   "3割引",
+   "2割引",
+   "7割引",
+   "4割引",
+   "1割引"
+  ],
+  "answer": 0,
+  "explanation": "定価 = 8,600 × 1.4 = 12,040円\n売価 ÷ 定価 = 8,428 ÷ 12,040 = 0.7\nよって 7割で売ったので、3割引\n答え：3割引",
+  "basis": "exam_spec「損益算」find_discount型（program生成・推定）",
+  "params": {
+   "pattern": "find_discount",
+   "C": 8600,
+   "x": 4,
+   "S": 8428
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "probability-001",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "サイコロを2個同時に振る。出た目の和が7になる確率を求めよ。",
+  "choices": [
+   "5/6",
+   "1/6",
+   "2/7",
+   "7/36",
+   "1/3"
+  ],
+  "answer": 1,
+  "explanation": "目の出方は全部で 6^2 = 36通り。\n和が7になるのは 6通り。\n確率 = 6/36 = 1/6\n答え：1/6",
+  "basis": "exam_spec「確率」dice_sum型（program生成・推定）",
+  "params": {
+   "pattern": "dice_sum",
+   "dice": 2,
+   "op": "eq",
+   "k": 7
+  },
+  "answer_value": 0.16666666666666666
+ },
+ {
+  "id": "probability-002",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "サイコロを2個同時に振る。出た目の積が3の倍数になる確率を求めよ。",
+  "choices": [
+   "7/12",
+   "19/36",
+   "4/9",
+   "5/9",
+   "10/21"
+  ],
+  "answer": 3,
+  "explanation": "目の出方は全部で36通り。\n積が3の倍数になるのは 20通り。\n確率 = 20/36 = 5/9\n答え：5/9",
+  "basis": "exam_spec「確率」dice_product型（program生成・推定）",
+  "params": {
+   "pattern": "dice_product",
+   "op": "mult",
+   "k": 3
+  },
+  "answer_value": 0.5555555555555556
+ },
+ {
+  "id": "probability-003",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "袋の中に赤玉2個、白玉1個が入っている。この袋から玉を1個ずつ、取り出すたびに袋へ戻しながら2個取り出す。2個の色が異なるである確率を求めよ。",
+  "choices": [
+   "5/9",
+   "4/9",
+   "1/3",
+   "2/3",
+   "2/5"
+  ],
+  "answer": 1,
+  "explanation": "全体の取り出し方（順序を区別）は 3^2 通り。\n条件に合う取り出し方を数えて割ると 4/9。\n戻す場合なので、毎回の条件が同じことに注意。\n答え：4/9",
+  "basis": "exam_spec「確率」balls型（program生成・推定）",
+  "params": {
+   "pattern": "balls",
+   "red": 2,
+   "white": 1,
+   "blue": 0,
+   "n": 2,
+   "replace": true,
+   "event": "diff"
+  },
+  "answer_value": 0.4444444444444444
+ },
+ {
+  "id": "probability-004",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "サイコロを2回振るとき、少なくとも1回は5の目が出る確率を求めよ。",
+  "choices": [
+   "11/36",
+   "11/42",
+   "1/6",
+   "25/36",
+   "1/3"
+  ],
+  "answer": 0,
+  "explanation": "余事象（1回も出ない）の確率は (5/6)^2 = 25/36\n1 − 25/36 = 11/36\n答え：11/36",
+  "basis": "exam_spec「確率」at_least_once型（program生成・推定）",
+  "params": {
+   "pattern": "at_least_once",
+   "kind": "die",
+   "n": 2,
+   "face": 5
+  },
+  "answer_value": 0.3055555555555556
+ },
+ {
+  "id": "probability-005",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "7本のくじの中に当たりが3本入っている。AとBがこの順に1本ずつくじを引く（引いたくじは戻さない）。Bだけが当たる確率を求めよ。",
+  "choices": [
+   "2/7",
+   "11/42",
+   "4/7",
+   "9/49",
+   "1/4"
+  ],
+  "answer": 0,
+  "explanation": "AとBの引き方は 7 × 6 = 42通り。\nBだけが当たる引き方は 12通り。\n確率 = 12/42 = 2/7\n答え：2/7",
+  "basis": "exam_spec「確率」lottery型（program生成・推定）",
+  "params": {
+   "pattern": "lottery",
+   "N": 7,
+   "a": 3,
+   "event": "only_B"
+  },
+  "answer_value": 0.2857142857142857
+ },
+ {
+  "id": "probability-006",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "サイコロを2個同時に振る。出た目の和が11以上になる確率を求めよ。",
+  "choices": [
+   "1/9",
+   "1/14",
+   "1/12",
+   "1/18",
+   "1/7"
+  ],
+  "answer": 2,
+  "explanation": "目の出方は全部で 6^2 = 36通り。\n和が11以上になるのは 3通り。\n確率 = 3/36 = 1/12\n答え：1/12",
+  "basis": "exam_spec「確率」dice_sum型（program生成・推定）",
+  "params": {
+   "pattern": "dice_sum",
+   "dice": 2,
+   "op": "ge",
+   "k": 11
+  },
+  "answer_value": 0.08333333333333333
+ },
+ {
+  "id": "probability-007",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "サイコロを2個同時に振る。出た目の積が6の倍数になる確率を求めよ。",
+  "choices": [
+   "5/14",
+   "5/6",
+   "7/12",
+   "5/12",
+   "4/9"
+  ],
+  "answer": 3,
+  "explanation": "目の出方は全部で36通り。\n積が6の倍数になるのは 15通り。\n確率 = 15/36 = 5/12\n答え：5/12",
+  "basis": "exam_spec「確率」dice_product型（program生成・推定）",
+  "params": {
+   "pattern": "dice_product",
+   "op": "mult",
+   "k": 6
+  },
+  "answer_value": 0.4166666666666667
+ },
+ {
+  "id": "probability-008",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "袋の中に赤玉3個、白玉2個が入っている。この袋から玉を1個ずつ、戻さずに2個取り出す。赤玉がちょうど1個であるである確率を求めよ。",
+  "choices": [
+   "4/5",
+   "1/2",
+   "12/25",
+   "3/5",
+   "2/5"
+  ],
+  "answer": 3,
+  "explanation": "全体の取り出し方（順序を区別）は 5 × 4 通り。\n条件に合う取り出し方を数えて割ると 3/5。\n戻さない場合なので、2回目以降は残りの玉の数が変わることに注意。\n答え：3/5",
+  "basis": "exam_spec「確率」balls型（program生成・推定）",
+  "params": {
+   "pattern": "balls",
+   "red": 3,
+   "white": 2,
+   "blue": 0,
+   "n": 2,
+   "replace": false,
+   "event": "one_red"
+  },
+  "answer_value": 0.6
+ },
+ {
+  "id": "probability-009",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "硬貨を4回投げるとき、少なくとも1回は表が出る確率を求めよ。",
+  "choices": [
+   "15/22",
+   "1/16",
+   "15/16",
+   "1/2",
+   "7/8"
+  ],
+  "answer": 2,
+  "explanation": "余事象（1回も出ない）の確率は (1/2)^4 = 1/16\n1 − 1/16 = 15/16\n答え：15/16",
+  "basis": "exam_spec「確率」at_least_once型（program生成・推定）",
+  "params": {
+   "pattern": "at_least_once",
+   "kind": "coin",
+   "n": 4,
+   "face": 0
+  },
+  "answer_value": 0.9375
+ },
+ {
+  "id": "probability-010",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "7本のくじの中に当たりが2本入っている。AとBがこの順に1本ずつくじを引く（引いたくじは戻さない）。Bだけが当たる確率を求めよ。",
+  "choices": [
+   "10/21",
+   "5/21",
+   "11/42",
+   "2/21",
+   "3/14"
+  ],
+  "answer": 1,
+  "explanation": "AとBの引き方は 7 × 6 = 42通り。\nBだけが当たる引き方は 10通り。\n確率 = 10/42 = 5/21\n答え：5/21",
+  "basis": "exam_spec「確率」lottery型（program生成・推定）",
+  "params": {
+   "pattern": "lottery",
+   "N": 7,
+   "a": 2,
+   "event": "only_B"
+  },
+  "answer_value": 0.23809523809523808
+ },
+ {
+  "id": "probability-011",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "サイコロを2個同時に振る。出た目の和が4になる確率を求めよ。",
+  "choices": [
+   "1/12",
+   "1/6",
+   "1/14",
+   "1/7",
+   "1/9"
+  ],
+  "answer": 0,
+  "explanation": "目の出方は全部で 6^2 = 36通り。\n和が4になるのは 3通り。\n確率 = 3/36 = 1/12\n答え：1/12",
+  "basis": "exam_spec「確率」dice_sum型（program生成・推定）",
+  "params": {
+   "pattern": "dice_sum",
+   "dice": 2,
+   "op": "eq",
+   "k": 4
+  },
+  "answer_value": 0.08333333333333333
+ },
+ {
+  "id": "probability-012",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "サイコロを2個同時に振る。出た目の積が2の倍数になる確率を求めよ。",
+  "choices": [
+   "7/9",
+   "13/18",
+   "9/14",
+   "1/4",
+   "3/4"
+  ],
+  "answer": 4,
+  "explanation": "目の出方は全部で36通り。\n積が2の倍数になるのは 27通り。\n確率 = 27/36 = 3/4\n答え：3/4",
+  "basis": "exam_spec「確率」dice_product型（program生成・推定）",
+  "params": {
+   "pattern": "dice_product",
+   "op": "mult",
+   "k": 2
+  },
+  "answer_value": 0.75
+ },
+ {
+  "id": "probability-013",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "袋の中に赤玉5個、白玉4個が入っている。この袋から玉を1個ずつ、取り出すたびに袋へ戻しながら2個取り出す。2個の色が異なるである確率を求めよ。",
+  "choices": [
+   "20/41",
+   "13/27",
+   "40/81",
+   "41/81",
+   "5/9"
+  ],
+  "answer": 2,
+  "explanation": "全体の取り出し方（順序を区別）は 9^2 通り。\n条件に合う取り出し方を数えて割ると 40/81。\n戻す場合なので、毎回の条件が同じことに注意。\n答え：40/81",
+  "basis": "exam_spec「確率」balls型（program生成・推定）",
+  "params": {
+   "pattern": "balls",
+   "red": 5,
+   "white": 4,
+   "blue": 0,
+   "n": 2,
+   "replace": true,
+   "event": "diff"
+  },
+  "answer_value": 0.49382716049382713
+ },
+ {
+  "id": "probability-014",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "硬貨を5回投げるとき、少なくとも1回は表が出る確率を求めよ。",
+  "choices": [
+   "15/16",
+   "1/2",
+   "31/32",
+   "31/38",
+   "1/32"
+  ],
+  "answer": 2,
+  "explanation": "余事象（1回も出ない）の確率は (1/2)^5 = 1/32\n1 − 1/32 = 31/32\n答え：31/32",
+  "basis": "exam_spec「確率」at_least_once型（program生成・推定）",
+  "params": {
+   "pattern": "at_least_once",
+   "kind": "coin",
+   "n": 5,
+   "face": 0
+  },
+  "answer_value": 0.96875
+ },
+ {
+  "id": "probability-015",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "5本のくじの中に当たりが2本入っている。AとBがこの順に1本ずつくじを引く（引いたくじは戻さない）。少なくとも1人が当たる確率を求めよ。",
+  "choices": [
+   "1/5",
+   "7/10",
+   "3/4",
+   "7/13",
+   "13/20"
+  ],
+  "answer": 1,
+  "explanation": "AとBの引き方は 5 × 4 = 20通り。\n少なくとも1人が当たる引き方は 14通り。\n確率 = 14/20 = 7/10\n答え：7/10",
+  "basis": "exam_spec「確率」lottery型（program生成・推定）",
+  "params": {
+   "pattern": "lottery",
+   "N": 5,
+   "a": 2,
+   "event": "at_least_one"
+  },
+  "answer_value": 0.7
+ },
+ {
+  "id": "probability-016",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "サイコロを3個同時に振る。出た目の和が13以下になる確率を求めよ。",
+  "choices": [
+   "181/216",
+   "91/108",
+   "35/216",
+   "181/222",
+   "5/6"
+  ],
+  "answer": 0,
+  "explanation": "目の出方は全部で 6^3 = 216通り。\n和が13以下になるのは 181通り。\n確率 = 181/216 = 181/216\n答え：181/216",
+  "basis": "exam_spec「確率」dice_sum型（program生成・推定）",
+  "params": {
+   "pattern": "dice_sum",
+   "dice": 3,
+   "op": "le",
+   "k": 13
+  },
+  "answer_value": 0.8379629629629629
+ },
+ {
+  "id": "probability-017",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "サイコロを2個同時に振る。出た目の積が8以上になる確率を求めよ。",
+  "choices": [
+   "23/36",
+   "11/18",
+   "7/18",
+   "11/21",
+   "7/12"
+  ],
+  "answer": 1,
+  "explanation": "目の出方は全部で36通り。\n積が8以上になるのは 22通り。\n確率 = 22/36 = 11/18\n答え：11/18",
+  "basis": "exam_spec「確率」dice_product型（program生成・推定）",
+  "params": {
+   "pattern": "dice_product",
+   "op": "ge",
+   "k": 8
+  },
+  "answer_value": 0.6111111111111112
+ },
+ {
+  "id": "probability-018",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "袋の中に赤玉2個、白玉3個、青玉1個が入っている。この袋から玉を1個ずつ、戻さずに2個取り出す。2個とも同じ色であるである確率を求めよ。",
+  "choices": [
+   "1/5",
+   "1/3",
+   "11/15",
+   "4/15",
+   "7/18"
+  ],
+  "answer": 3,
+  "explanation": "全体の取り出し方（順序を区別）は 6 × 5 通り。\n条件に合う取り出し方を数えて割ると 4/15。\n戻さない場合なので、2回目以降は残りの玉の数が変わることに注意。\n答え：4/15",
+  "basis": "exam_spec「確率」balls型（program生成・推定）",
+  "params": {
+   "pattern": "balls",
+   "red": 2,
+   "white": 3,
+   "blue": 1,
+   "n": 2,
+   "replace": false,
+   "event": "same"
+  },
+  "answer_value": 0.26666666666666666
+ },
+ {
+  "id": "probability-019",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "サイコロを2回振るとき、少なくとも1回は3の目が出る確率を求めよ。",
+  "choices": [
+   "11/36",
+   "25/36",
+   "1/6",
+   "1/3",
+   "5/18"
+  ],
+  "answer": 0,
+  "explanation": "余事象（1回も出ない）の確率は (5/6)^2 = 25/36\n1 − 25/36 = 11/36\n答え：11/36",
+  "basis": "exam_spec「確率」at_least_once型（program生成・推定）",
+  "params": {
+   "pattern": "at_least_once",
+   "kind": "die",
+   "n": 2,
+   "face": 3
+  },
+  "answer_value": 0.3055555555555556
+ },
+ {
+  "id": "probability-020",
+  "category": "probability",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "12本のくじの中に当たりが6本入っている。AとBがこの順に1本ずつくじを引く（引いたくじは戻さない）。少なくとも1人が当たる確率を求めよ。",
+  "choices": [
+   "3/11",
+   "101/132",
+   "1/4",
+   "17/23",
+   "17/22"
+  ],
+  "answer": 4,
+  "explanation": "AとBの引き方は 12 × 11 = 132通り。\n少なくとも1人が当たる引き方は 102通り。\n確率 = 102/132 = 17/22\n答え：17/22",
+  "basis": "exam_spec「確率」lottery型（program生成・推定）",
+  "params": {
+   "pattern": "lottery",
+   "N": 12,
+   "a": 6,
+   "event": "at_least_one"
+  },
+  "answer_value": 0.7727272727272727
+ },
+ {
+  "id": "combinations-001",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "4人の中から3人を選んで、1列に並べる。並べ方は何通りか。",
+  "choices": [
+   "64通り",
+   "4通り",
+   "72通り",
+   "12通り",
+   "24通り"
+  ],
+  "answer": 4,
+  "explanation": "4P3 = 4 × 3 × 2 = 24\n答え：24通り",
+  "basis": "exam_spec「場合の数」perm型（program生成・推定）",
+  "params": {
+   "pattern": "perm",
+   "n": 4,
+   "k": 3
+  },
+  "answer_value": 24
+ },
+ {
+  "id": "combinations-002",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "6人の候補者の中から、委員を2人選ぶ。選び方は何通りか。",
+  "choices": [
+   "15通り",
+   "30通り",
+   "7通り",
+   "12通り",
+   "20通り"
+  ],
+  "answer": 0,
+  "explanation": "6C2 = 6 × 5 ÷ 2 = 15\n答え：15通り",
+  "basis": "exam_spec「場合の数」comb型（program生成・推定）",
+  "params": {
+   "pattern": "comb",
+   "n": 6,
+   "k": 2
+  },
+  "answer_value": 15
+ },
+ {
+  "id": "combinations-003",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "男性5人、女性5人のグループから、男性1人と女性1人を選んで委員会を作る。選び方は何通りか。",
+  "choices": [
+   "27通り",
+   "45通り",
+   "10通り",
+   "25通り",
+   "50通り"
+  ],
+  "answer": 3,
+  "explanation": "男性：5C1 = 5通り、女性：5C1 = 5通り\n積の法則より 5 × 5 = 25\n答え：25通り",
+  "basis": "exam_spec「場合の数」comb_gender型（program生成・推定）",
+  "params": {
+   "pattern": "comb_gender",
+   "m": 5,
+   "w": 5,
+   "a": 1,
+   "b": 1
+  },
+  "answer_value": 25
+ },
+ {
+  "id": "combinations-004",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "4人が円形のテーブルに着席する。回転して重なる並び方は同じものとみなすとき、座り方は何通りか。",
+  "choices": [
+   "2通り",
+   "3通り",
+   "6通り",
+   "24通り",
+   "12通り"
+  ],
+  "answer": 2,
+  "explanation": "1人の位置を固定すると、残り3人の並び方は (4−1)! = 6\n答え：6通り",
+  "basis": "exam_spec「場合の数」circular型（program生成・推定）",
+  "params": {
+   "pattern": "circular",
+   "n": 4
+  },
+  "answer_value": 6
+ },
+ {
+  "id": "combinations-005",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "「AABBC」の5文字をすべて使って1列に並べる。異なる文字列は何通りできるか。",
+  "choices": [
+   "35通り",
+   "120通り",
+   "60通り",
+   "10通り",
+   "30通り"
+  ],
+  "answer": 4,
+  "explanation": "5文字を並べる 5! を、同じ文字の並べ替え 2!・2! で割る。\n120 ÷ 4 = 30\n答え：30通り",
+  "basis": "exam_spec「場合の数」multiset_perm型（program生成・推定）",
+  "params": {
+   "pattern": "multiset_perm",
+   "word": "AABBC"
+  },
+  "answer_value": 30
+ },
+ {
+  "id": "combinations-006",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "4人が1列に並ぶとき、AさんとBさんが隣り合う並び方は何通りか。",
+  "choices": [
+   "6通り",
+   "4通り",
+   "24通り",
+   "12通り",
+   "13通り"
+  ],
+  "answer": 3,
+  "explanation": "AとBを1組にまとめて 3個を並べる：(4−1)! = 6通り\nA・Bの順序が2通りなので 6 × 2 = 12\n答え：12通り",
+  "basis": "exam_spec「場合の数」adjacent型（program生成・推定）",
+  "params": {
+   "pattern": "adjacent",
+   "n": 4
+  },
+  "answer_value": 12
+ },
+ {
+  "id": "combinations-007",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "5人が1列に並ぶとき、AさんとBさんが隣り合わない並び方は何通りか。",
+  "choices": [
+   "96通り",
+   "72通り",
+   "24通り",
+   "48通り",
+   "60通り"
+  ],
+  "answer": 1,
+  "explanation": "全体 5! = 120通り\nAとBが隣り合う並び方は 2 × 24 = 48通り\n120 − 48 = 72\n答え：72通り",
+  "basis": "exam_spec「場合の数」not_adjacent型（program生成・推定）",
+  "params": {
+   "pattern": "not_adjacent",
+   "n": 5
+  },
+  "answer_value": 72
+ },
+ {
+  "id": "combinations-008",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "7人の中から3人の代表を選ぶとき、特定のAさんが必ず含まれる選び方は何通りか。",
+  "choices": [
+   "35通り",
+   "20通り",
+   "15通り",
+   "21通り",
+   "45通り"
+  ],
+  "answer": 2,
+  "explanation": "Aさんは確定なので、残り6人から2人を選ぶ。\n6C2 = 15\n答え：15通り",
+  "basis": "exam_spec「場合の数」include_person型（program生成・推定）",
+  "params": {
+   "pattern": "include_person",
+   "n": 7,
+   "k": 3
+  },
+  "answer_value": 15
+ },
+ {
+  "id": "combinations-009",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "7人の中から4人を選んで、1列に並べる。並べ方は何通りか。",
+  "choices": [
+   "840通り",
+   "210通り",
+   "5,040通り",
+   "2,401通り",
+   "3,360通り"
+  ],
+  "answer": 0,
+  "explanation": "7P4 = 7 × 6 × 5 × 4 = 840\n答え：840通り",
+  "basis": "exam_spec「場合の数」perm型（program生成・推定）",
+  "params": {
+   "pattern": "perm",
+   "n": 7,
+   "k": 4
+  },
+  "answer_value": 840
+ },
+ {
+  "id": "combinations-010",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "6人の候補者の中から、委員を3人選ぶ。選び方は何通りか。",
+  "choices": [
+   "30通り",
+   "20通り",
+   "15通り",
+   "120通り",
+   "16通り"
+  ],
+  "answer": 1,
+  "explanation": "6C3 = 6 × 5 × 4 ÷ 6 = 20\n答え：20通り",
+  "basis": "exam_spec「場合の数」comb型（program生成・推定）",
+  "params": {
+   "pattern": "comb",
+   "n": 6,
+   "k": 3
+  },
+  "answer_value": 20
+ },
+ {
+  "id": "combinations-011",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "男性3人、女性5人のグループから、男性2人と女性1人を選んで委員会を作る。選び方は何通りか。",
+  "choices": [
+   "8通り",
+   "15通り",
+   "28通り",
+   "56通り",
+   "30通り"
+  ],
+  "answer": 1,
+  "explanation": "男性：3C2 = 3通り、女性：5C1 = 5通り\n積の法則より 3 × 5 = 15\n答え：15通り",
+  "basis": "exam_spec「場合の数」comb_gender型（program生成・推定）",
+  "params": {
+   "pattern": "comb_gender",
+   "m": 3,
+   "w": 5,
+   "a": 2,
+   "b": 1
+  },
+  "answer_value": 15
+ },
+ {
+  "id": "combinations-012",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "6人が円形のテーブルに着席する。回転して重なる並び方は同じものとみなすとき、座り方は何通りか。",
+  "choices": [
+   "60通り",
+   "240通り",
+   "360通り",
+   "720通り",
+   "120通り"
+  ],
+  "answer": 4,
+  "explanation": "1人の位置を固定すると、残り5人の並び方は (6−1)! = 120\n答え：120通り",
+  "basis": "exam_spec「場合の数」circular型（program生成・推定）",
+  "params": {
+   "pattern": "circular",
+   "n": 6
+  },
+  "answer_value": 120
+ },
+ {
+  "id": "combinations-013",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "「AABBCC」の6文字をすべて使って1列に並べる。異なる文字列は何通りできるか。",
+  "choices": [
+   "360通り",
+   "96通り",
+   "720通り",
+   "90通り",
+   "15通り"
+  ],
+  "answer": 3,
+  "explanation": "6文字を並べる 6! を、同じ文字の並べ替え 2!・2!・2! で割る。\n720 ÷ 8 = 90\n答え：90通り",
+  "basis": "exam_spec「場合の数」multiset_perm型（program生成・推定）",
+  "params": {
+   "pattern": "multiset_perm",
+   "word": "AABBCC"
+  },
+  "answer_value": 90
+ },
+ {
+  "id": "combinations-014",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "5人が1列に並ぶとき、AさんとBさんが隣り合う並び方は何通りか。",
+  "choices": [
+   "72通り",
+   "24通り",
+   "12通り",
+   "48通り",
+   "120通り"
+  ],
+  "answer": 3,
+  "explanation": "AとBを1組にまとめて 4個を並べる：(5−1)! = 24通り\nA・Bの順序が2通りなので 24 × 2 = 48\n答え：48通り",
+  "basis": "exam_spec「場合の数」adjacent型（program生成・推定）",
+  "params": {
+   "pattern": "adjacent",
+   "n": 5
+  },
+  "answer_value": 48
+ },
+ {
+  "id": "combinations-015",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "8人が1列に並ぶとき、AさんとBさんが隣り合わない並び方は何通りか。",
+  "choices": [
+   "10,080通り",
+   "35,280通り",
+   "20,160通り",
+   "5,040通り",
+   "30,240通り"
+  ],
+  "answer": 4,
+  "explanation": "全体 8! = 40320通り\nAとBが隣り合う並び方は 2 × 5040 = 10080通り\n40320 − 10080 = 30240\n答え：30240通り",
+  "basis": "exam_spec「場合の数」not_adjacent型（program生成・推定）",
+  "params": {
+   "pattern": "not_adjacent",
+   "n": 8
+  },
+  "answer_value": 30240
+ },
+ {
+  "id": "combinations-016",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "8人の中から2人の代表を選ぶとき、特定のAさんが必ず含まれる選び方は何通りか。",
+  "choices": [
+   "28通り",
+   "7通り",
+   "21通り",
+   "14通り",
+   "8通り"
+  ],
+  "answer": 1,
+  "explanation": "Aさんは確定なので、残り7人から1人を選ぶ。\n7C1 = 7\n答え：7通り",
+  "basis": "exam_spec「場合の数」include_person型（program生成・推定）",
+  "params": {
+   "pattern": "include_person",
+   "n": 8,
+   "k": 2
+  },
+  "answer_value": 7
+ },
+ {
+  "id": "combinations-017",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "7人の中から3人を選んで、1列に並べる。並べ方は何通りか。",
+  "choices": [
+   "35通り",
+   "630通り",
+   "5,040通り",
+   "210通り",
+   "343通り"
+  ],
+  "answer": 3,
+  "explanation": "7P3 = 7 × 6 × 5 = 210\n答え：210通り",
+  "basis": "exam_spec「場合の数」perm型（program生成・推定）",
+  "params": {
+   "pattern": "perm",
+   "n": 7,
+   "k": 3
+  },
+  "answer_value": 210
+ },
+ {
+  "id": "combinations-018",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "8人の候補者の中から、委員を2人選ぶ。選び方は何通りか。",
+  "choices": [
+   "9通り",
+   "28通り",
+   "8通り",
+   "16通り",
+   "56通り"
+  ],
+  "answer": 1,
+  "explanation": "8C2 = 8 × 7 ÷ 2 = 28\n答え：28通り",
+  "basis": "exam_spec「場合の数」comb型（program生成・推定）",
+  "params": {
+   "pattern": "comb",
+   "n": 8,
+   "k": 2
+  },
+  "answer_value": 28
+ },
+ {
+  "id": "combinations-019",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "男性3人、女性6人のグループから、男性2人と女性1人を選んで委員会を作る。選び方は何通りか。",
+  "choices": [
+   "84通り",
+   "19通り",
+   "9通り",
+   "36通り",
+   "18通り"
+  ],
+  "answer": 4,
+  "explanation": "男性：3C2 = 3通り、女性：6C1 = 6通り\n積の法則より 3 × 6 = 18\n答え：18通り",
+  "basis": "exam_spec「場合の数」comb_gender型（program生成・推定）",
+  "params": {
+   "pattern": "comb_gender",
+   "m": 3,
+   "w": 6,
+   "a": 2,
+   "b": 1
+  },
+  "answer_value": 18
+ },
+ {
+  "id": "combinations-020",
+  "category": "combinations",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "5人が円形のテーブルに着席する。回転して重なる並び方は同じものとみなすとき、座り方は何通りか。",
+  "choices": [
+   "60通り",
+   "6通り",
+   "24通り",
+   "120通り",
+   "48通り"
+  ],
+  "answer": 2,
+  "explanation": "1人の位置を固定すると、残り4人の並び方は (5−1)! = 24\n答え：24通り",
+  "basis": "exam_spec「場合の数」circular型（program生成・推定）",
+  "params": {
+   "pattern": "circular",
+   "n": 5
+  },
+  "answer_value": 24
+ },
+ {
+  "id": "inference-001",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "A〜Dの4人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) AとDの間にちょうど2人がゴールした\n(2) Bは2番目にゴールしていない\n(3) Aは1番目にゴールしていない\nAは何番目にゴールしたか。",
+  "choices": [
+   "4番目",
+   "2番目",
+   "決定できない",
+   "3番目",
+   "1番目"
+  ],
+  "answer": 0,
+  "explanation": "条件を満たすゴール順は1通りに決まる：D → C → B → A（左が1番目）\nAは4番目\n答え：4番目",
+  "basis": "exam_spec「推論」order_pos_of型（program生成・推定）",
+  "params": {
+   "pattern": "order_pos_of",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "conds": [
+    [
+     "between",
+     "A",
+     "D",
+     2
+    ],
+    [
+     "not_pos",
+     "B",
+     2
+    ],
+    [
+     "not_pos",
+     "A",
+     1
+    ]
+   ],
+   "ask": "pos",
+   "who": "A"
+  },
+  "answer_value": 4
+ },
+ {
+  "id": "inference-002",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "A〜Dの4人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) BはDより先にゴールした\n(2) Dは3番目にゴールしていない\n(3) Cは2番目にゴールした\n(4) Bは3番目にゴールしていない\n1番目にゴールしたのは誰か。",
+  "choices": [
+   "B",
+   "A",
+   "D",
+   "決定できない",
+   "C"
+  ],
+  "answer": 0,
+  "explanation": "条件を満たすゴール順は1通りに決まる：B → C → A → D（左が1番目）\n1番目はB\n答え：B",
+  "basis": "exam_spec「推論」order_who_at型（program生成・推定）",
+  "params": {
+   "pattern": "order_who_at",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "conds": [
+    [
+     "before",
+     "B",
+     "D"
+    ],
+    [
+     "not_pos",
+     "D",
+     3
+    ],
+    [
+     "pos",
+     "C",
+     2
+    ],
+    [
+     "not_pos",
+     "B",
+     3
+    ]
+   ],
+   "ask": "who",
+   "p": 1
+  },
+  "answer_value": 1
+ },
+ {
+  "id": "inference-003",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) CはBより先にゴールした\n(2) CはEの直後にゴールした\nこのとき、確実に言えるものはどれか。",
+  "choices": [
+   "Bは2番目にゴールしていない",
+   "AとCの間にちょうど2人がゴールした",
+   "Bは4番目にゴールしていない",
+   "Dは2番目にゴールした",
+   "Dは3番目にゴールしていない"
+  ],
+  "answer": 0,
+  "explanation": "条件を満たす並びは12通りある。\n・Bは2番目にゴールしていない：条件を満たす12通りの並びのすべてで成り立つ。\n・AとCの間にちょうど2人がゴールした：成り立たない並びがある（例：A → E → C → B → D）。\n・Bは4番目にゴールしていない：成り立たない並びがある（例：A → E → C → B → D）。\n・Dは2番目にゴールした：成り立たない並びがある（例：A → E → C → B → D）。\n・Dは3番目にゴールしていない：成り立たない並びがある（例：E → C → D → A → B）。\n答え：Bは2番目にゴールしていない",
+  "basis": "exam_spec「推論」certain_true型（program生成・推定）",
+  "params": {
+   "pattern": "certain_true",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "before",
+     "C",
+     "B"
+    ],
+    [
+     "right_after",
+     "C",
+     "E"
+    ]
+   ],
+   "stmts": [
+    [
+     "not_pos",
+     "B",
+     2
+    ],
+    [
+     "between",
+     "A",
+     "C",
+     2
+    ],
+    [
+     "not_pos",
+     "B",
+     4
+    ],
+    [
+     "pos",
+     "D",
+     2
+    ],
+    [
+     "not_pos",
+     "D",
+     3
+    ]
+   ],
+   "mode": "true"
+  },
+  "answer_value": 0
+ },
+ {
+  "id": "inference-004",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) Bは4番目にゴールしていない\n(2) Cは1番目にゴールしていない\n(3) AとCの間にちょうど1人がゴールした\n(4) AはDより先にゴールした\nこのとき、確実に誤りであると言えるものはどれか。",
+  "choices": [
+   "AとEは連続してゴールした",
+   "BとCの間にちょうど1人がゴールした",
+   "Bは2番目にゴールしていない",
+   "AはDの直後にゴールした",
+   "Cは4番目にゴールしていない"
+  ],
+  "answer": 3,
+  "explanation": "条件を満たす並びは12通りある。\n・AとEは連続してゴールした：成り立つ並びがある（例：A → E → C → D → B）。\n・BとCの間にちょうど1人がゴールした：成り立つ並びがある（例：A → D → C → E → B）。\n・Bは2番目にゴールしていない：成り立つ並びがある（例：A → D → C → E → B）。\n・AはDの直後にゴールした：条件を満たす12通りの並びのすべてで成り立たない。\n・Cは4番目にゴールしていない：成り立つ並びがある（例：A → B → C → D → E）。\n答え：AはDの直後にゴールした",
+  "basis": "exam_spec「推論」certain_false型（program生成・推定）",
+  "params": {
+   "pattern": "certain_false",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "not_pos",
+     "B",
+     4
+    ],
+    [
+     "not_pos",
+     "C",
+     1
+    ],
+    [
+     "between",
+     "A",
+     "C",
+     1
+    ],
+    [
+     "before",
+     "A",
+     "D"
+    ]
+   ],
+   "stmts": [
+    [
+     "adj",
+     "A",
+     "E"
+    ],
+    [
+     "between",
+     "B",
+     "C",
+     1
+    ],
+    [
+     "not_pos",
+     "B",
+     2
+    ],
+    [
+     "right_after",
+     "A",
+     "D"
+    ],
+    [
+     "not_pos",
+     "C",
+     4
+    ]
+   ],
+   "mode": "false"
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "inference-005",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) DはAより先にゴールした\n(2) DはBより先にゴールした\n(3) BとCの間にちょうど3人がゴールした\n(4) EはDより先にゴールした\nEは何番目にゴールしたか。",
+  "choices": [
+   "2番目",
+   "3番目",
+   "1番目",
+   "5番目",
+   "4番目"
+  ],
+  "answer": 0,
+  "explanation": "条件を満たすゴール順は1通りに決まる：C → E → D → A → B（左が1番目）\nEは2番目\n答え：2番目",
+  "basis": "exam_spec「推論」order_pos_of型（program生成・推定）",
+  "params": {
+   "pattern": "order_pos_of",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "before",
+     "D",
+     "A"
+    ],
+    [
+     "before",
+     "D",
+     "B"
+    ],
+    [
+     "between",
+     "B",
+     "C",
+     3
+    ],
+    [
+     "before",
+     "E",
+     "D"
+    ]
+   ],
+   "ask": "pos",
+   "who": "E"
+  },
+  "answer_value": 2
+ },
+ {
+  "id": "inference-006",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) CはAより先にゴールした\n(2) Dは5番目にゴールしていない\n(3) CとDは連続してゴールした\n(4) DはEの直後にゴールした\n(5) Cは3番目にゴールしていない\n1番目にゴールしたのは誰か。",
+  "choices": [
+   "B",
+   "E",
+   "D",
+   "C",
+   "A"
+  ],
+  "answer": 0,
+  "explanation": "条件を満たすゴール順は1通りに決まる：B → E → D → C → A（左が1番目）\n1番目はB\n答え：B",
+  "basis": "exam_spec「推論」order_who_at型（program生成・推定）",
+  "params": {
+   "pattern": "order_who_at",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "before",
+     "C",
+     "A"
+    ],
+    [
+     "not_pos",
+     "D",
+     5
+    ],
+    [
+     "adj",
+     "C",
+     "D"
+    ],
+    [
+     "right_after",
+     "D",
+     "E"
+    ],
+    [
+     "not_pos",
+     "C",
+     3
+    ]
+   ],
+   "ask": "who",
+   "p": 1
+  },
+  "answer_value": 1
+ },
+ {
+  "id": "inference-007",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) Bは4番目にゴールしていない\n(2) EはCの直後にゴールした\n(3) Dは3番目にゴールしていない\n(4) AとEの間にちょうど1人がゴールした\nこのとき、確実に言えるものはどれか。",
+  "choices": [
+   "DとEは連続してゴールした",
+   "CとDの間にちょうど3人がゴールした",
+   "AとCの間にちょうど3人がゴールした",
+   "CとEは連続してゴールした",
+   "AとBの間にちょうど2人がゴールした"
+  ],
+  "answer": 3,
+  "explanation": "条件を満たす並びは7通りある。\n・DとEは連続してゴールした：成り立たない並びがある（例：B → D → A → C → E）。\n・CとDの間にちょうど3人がゴールした：成り立たない並びがある（例：A → C → E → D → B）。\n・AとCの間にちょうど3人がゴールした：成り立たない並びがある（例：A → C → E → D → B）。\n・CとEは連続してゴールした：条件を満たす7通りの並びのすべてで成り立つ。\n・AとBの間にちょうど2人がゴールした：成り立たない並びがある（例：A → C → E → D → B）。\n答え：CとEは連続してゴールした",
+  "basis": "exam_spec「推論」certain_true型（program生成・推定）",
+  "params": {
+   "pattern": "certain_true",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "not_pos",
+     "B",
+     4
+    ],
+    [
+     "right_after",
+     "E",
+     "C"
+    ],
+    [
+     "not_pos",
+     "D",
+     3
+    ],
+    [
+     "between",
+     "A",
+     "E",
+     1
+    ]
+   ],
+   "stmts": [
+    [
+     "adj",
+     "D",
+     "E"
+    ],
+    [
+     "between",
+     "C",
+     "D",
+     3
+    ],
+    [
+     "between",
+     "A",
+     "C",
+     3
+    ],
+    [
+     "adj",
+     "C",
+     "E"
+    ],
+    [
+     "between",
+     "A",
+     "B",
+     2
+    ]
+   ],
+   "mode": "true"
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "inference-008",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) Cは1番目にゴールしていない\n(2) Eは1番目にゴールした\n(3) Bは4番目にゴールしていない\n(4) Aは5番目にゴールした\nこのとき、確実に誤りであると言えるものはどれか。",
+  "choices": [
+   "Aは1番目にゴールした",
+   "CとEの間にちょうど2人がゴールした",
+   "Bは2番目にゴールした",
+   "DはCの直後にゴールした",
+   "Dは3番目にゴールした"
+  ],
+  "answer": 0,
+  "explanation": "条件を満たす並びは4通りある。\n・Aは1番目にゴールした：条件を満たす4通りの並びのすべてで成り立たない。\n・CとEの間にちょうど2人がゴールした：成り立つ並びがある（例：E → B → D → C → A）。\n・Bは2番目にゴールした：成り立つ並びがある（例：E → B → C → D → A）。\n・DはCの直後にゴールした：成り立つ並びがある（例：E → B → C → D → A）。\n・Dは3番目にゴールした：成り立つ並びがある（例：E → B → D → C → A）。\n答え：Aは1番目にゴールした",
+  "basis": "exam_spec「推論」certain_false型（program生成・推定）",
+  "params": {
+   "pattern": "certain_false",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "not_pos",
+     "C",
+     1
+    ],
+    [
+     "pos",
+     "E",
+     1
+    ],
+    [
+     "not_pos",
+     "B",
+     4
+    ],
+    [
+     "pos",
+     "A",
+     5
+    ]
+   ],
+   "stmts": [
+    [
+     "pos",
+     "A",
+     1
+    ],
+    [
+     "between",
+     "C",
+     "E",
+     2
+    ],
+    [
+     "pos",
+     "B",
+     2
+    ],
+    [
+     "right_after",
+     "D",
+     "C"
+    ],
+    [
+     "pos",
+     "D",
+     3
+    ]
+   ],
+   "mode": "false"
+  },
+  "answer_value": 0
+ },
+ {
+  "id": "inference-009",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) Dは4番目にゴールしていない\n(2) CとDは連続してゴールした\n(3) DはEより先にゴールした\n(4) BとDの間にちょうど2人がゴールした\n(5) DとEの間にちょうど3人がゴールした\nDは何番目にゴールしたか。",
+  "choices": [
+   "1番目",
+   "3番目",
+   "2番目",
+   "5番目",
+   "4番目"
+  ],
+  "answer": 0,
+  "explanation": "条件を満たすゴール順は1通りに決まる：D → C → A → B → E（左が1番目）\nDは1番目\n答え：1番目",
+  "basis": "exam_spec「推論」order_pos_of型（program生成・推定）",
+  "params": {
+   "pattern": "order_pos_of",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "not_pos",
+     "D",
+     4
+    ],
+    [
+     "adj",
+     "C",
+     "D"
+    ],
+    [
+     "before",
+     "D",
+     "E"
+    ],
+    [
+     "between",
+     "B",
+     "D",
+     2
+    ],
+    [
+     "between",
+     "D",
+     "E",
+     3
+    ]
+   ],
+   "ask": "pos",
+   "who": "D"
+  },
+  "answer_value": 1
+ },
+ {
+  "id": "inference-010",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) DはEの直後にゴールした\n(2) AとEは連続してゴールした\n(3) Aは3番目にゴールしていない\n(4) Dは4番目にゴールしていない\n(5) BとDの間にちょうど1人がゴールした\n3番目にゴールしたのは誰か。",
+  "choices": [
+   "B",
+   "D",
+   "C",
+   "A",
+   "E"
+  ],
+  "answer": 1,
+  "explanation": "条件を満たすゴール順は1通りに決まる：A → E → D → C → B（左が1番目）\n3番目はD\n答え：D",
+  "basis": "exam_spec「推論」order_who_at型（program生成・推定）",
+  "params": {
+   "pattern": "order_who_at",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "right_after",
+     "D",
+     "E"
+    ],
+    [
+     "adj",
+     "A",
+     "E"
+    ],
+    [
+     "not_pos",
+     "A",
+     3
+    ],
+    [
+     "not_pos",
+     "D",
+     4
+    ],
+    [
+     "between",
+     "B",
+     "D",
+     1
+    ]
+   ],
+   "ask": "who",
+   "p": 3
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "inference-011",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) DはBの直後にゴールした\n(2) AはBより先にゴールした\n(3) Bは4番目にゴールしていない\nこのとき、確実に言えるものはどれか。",
+  "choices": [
+   "AとBの間にちょうど1人がゴールした",
+   "Cは5番目にゴールした",
+   "AとBの間にちょうど2人がゴールした",
+   "AとEは連続してゴールした",
+   "BとDは連続してゴールした"
+  ],
+  "answer": 4,
+  "explanation": "条件を満たす並びは6通りある。\n・AとBの間にちょうど1人がゴールした：成り立たない並びがある（例：A → B → D → C → E）。\n・Cは5番目にゴールした：成り立たない並びがある（例：A → B → D → C → E）。\n・AとBの間にちょうど2人がゴールした：成り立たない並びがある（例：A → B → D → C → E）。\n・AとEは連続してゴールした：成り立たない並びがある（例：A → B → D → C → E）。\n・BとDは連続してゴールした：条件を満たす6通りの並びのすべてで成り立つ。\n答え：BとDは連続してゴールした",
+  "basis": "exam_spec「推論」certain_true型（program生成・推定）",
+  "params": {
+   "pattern": "certain_true",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "right_after",
+     "D",
+     "B"
+    ],
+    [
+     "before",
+     "A",
+     "B"
+    ],
+    [
+     "not_pos",
+     "B",
+     4
+    ]
+   ],
+   "stmts": [
+    [
+     "between",
+     "A",
+     "B",
+     1
+    ],
+    [
+     "pos",
+     "C",
+     5
+    ],
+    [
+     "between",
+     "A",
+     "B",
+     2
+    ],
+    [
+     "adj",
+     "A",
+     "E"
+    ],
+    [
+     "adj",
+     "B",
+     "D"
+    ]
+   ],
+   "mode": "true"
+  },
+  "answer_value": 4
+ },
+ {
+  "id": "inference-012",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) BとCは連続してゴールした\n(2) CはEの直後にゴールした\nこのとき、確実に誤りであると言えるものはどれか。",
+  "choices": [
+   "DとEの間にちょうど1人がゴールした",
+   "Cは3番目にゴールしていない",
+   "CとDの間にちょうど2人がゴールした",
+   "BはCより先にゴールした",
+   "Eは1番目にゴールしていない"
+  ],
+  "answer": 3,
+  "explanation": "条件を満たす並びは6通りある。\n・DとEの間にちょうど1人がゴールした：成り立つ並びがある（例：D → A → E → C → B）。\n・Cは3番目にゴールしていない：成り立つ並びがある（例：A → D → E → C → B）。\n・CとDの間にちょうど2人がゴールした：成り立つ並びがある（例：D → A → E → C → B）。\n・BはCより先にゴールした：条件を満たす6通りの並びのすべてで成り立たない。\n・Eは1番目にゴールしていない：成り立つ並びがある（例：A → D → E → C → B）。\n答え：BはCより先にゴールした",
+  "basis": "exam_spec「推論」certain_false型（program生成・推定）",
+  "params": {
+   "pattern": "certain_false",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "adj",
+     "B",
+     "C"
+    ],
+    [
+     "right_after",
+     "C",
+     "E"
+    ]
+   ],
+   "stmts": [
+    [
+     "between",
+     "D",
+     "E",
+     1
+    ],
+    [
+     "not_pos",
+     "C",
+     3
+    ],
+    [
+     "between",
+     "C",
+     "D",
+     2
+    ],
+    [
+     "before",
+     "B",
+     "C"
+    ],
+    [
+     "not_pos",
+     "E",
+     1
+    ]
+   ],
+   "mode": "false"
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "inference-013",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) BとEの間にちょうど1人がゴールした\n(2) AとCは連続してゴールした\n(3) Eは5番目にゴールしていない\n(4) CはEの直後にゴールした\nBは何番目にゴールしたか。",
+  "choices": [
+   "3番目",
+   "4番目",
+   "5番目",
+   "2番目",
+   "1番目"
+  ],
+  "answer": 4,
+  "explanation": "条件を満たすゴール順は1通りに決まる：B → D → E → C → A（左が1番目）\nBは1番目\n答え：1番目",
+  "basis": "exam_spec「推論」order_pos_of型（program生成・推定）",
+  "params": {
+   "pattern": "order_pos_of",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "between",
+     "B",
+     "E",
+     1
+    ],
+    [
+     "adj",
+     "A",
+     "C"
+    ],
+    [
+     "not_pos",
+     "E",
+     5
+    ],
+    [
+     "right_after",
+     "C",
+     "E"
+    ]
+   ],
+   "ask": "pos",
+   "who": "B"
+  },
+  "answer_value": 1
+ },
+ {
+  "id": "inference-014",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) AはCの直後にゴールした\n(2) Cは2番目にゴールしていない\n(3) CはBの直後にゴールした\n(4) AはEより先にゴールした\n4番目にゴールしたのは誰か。",
+  "choices": [
+   "E",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "answer": 4,
+  "explanation": "条件を満たすゴール順は1通りに決まる：D → B → C → A → E（左が1番目）\n4番目はA\n答え：A",
+  "basis": "exam_spec「推論」order_who_at型（program生成・推定）",
+  "params": {
+   "pattern": "order_who_at",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "right_after",
+     "A",
+     "C"
+    ],
+    [
+     "not_pos",
+     "C",
+     2
+    ],
+    [
+     "right_after",
+     "C",
+     "B"
+    ],
+    [
+     "before",
+     "A",
+     "E"
+    ]
+   ],
+   "ask": "who",
+   "p": 4
+  },
+  "answer_value": 0
+ },
+ {
+  "id": "inference-015",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) BとCの間にちょうど3人がゴールした\n(2) CとDの間にちょうど2人がゴールした\nこのとき、確実に言えるものはどれか。",
+  "choices": [
+   "BはAの直後にゴールした",
+   "Bは5番目にゴールしていない",
+   "Eは1番目にゴールしていない",
+   "CはEより先にゴールした",
+   "CはAより先にゴールした"
+  ],
+  "answer": 2,
+  "explanation": "条件を満たす並びは4通りある。\n・BはAの直後にゴールした：成り立たない並びがある（例：B → D → A → E → C）。\n・Bは5番目にゴールしていない：成り立たない並びがある（例：C → A → E → D → B）。\n・Eは1番目にゴールしていない：条件を満たす4通りの並びのすべてで成り立つ。\n・CはEより先にゴールした：成り立たない並びがある（例：B → D → A → E → C）。\n・CはAより先にゴールした：成り立たない並びがある（例：B → D → A → E → C）。\n答え：Eは1番目にゴールしていない",
+  "basis": "exam_spec「推論」certain_true型（program生成・推定）",
+  "params": {
+   "pattern": "certain_true",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "between",
+     "B",
+     "C",
+     3
+    ],
+    [
+     "between",
+     "C",
+     "D",
+     2
+    ]
+   ],
+   "stmts": [
+    [
+     "right_after",
+     "B",
+     "A"
+    ],
+    [
+     "not_pos",
+     "B",
+     5
+    ],
+    [
+     "not_pos",
+     "E",
+     1
+    ],
+    [
+     "before",
+     "C",
+     "E"
+    ],
+    [
+     "before",
+     "C",
+     "A"
+    ]
+   ],
+   "mode": "true"
+  },
+  "answer_value": 2
+ },
+ {
+  "id": "inference-016",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) BとCの間にちょうど2人がゴールした\n(2) Dは2番目にゴールしていない\n(3) Dは1番目にゴールしていない\n(4) CはBより先にゴールした\n(5) Cは2番目にゴールしていない\nこのとき、確実に誤りであると言えるものはどれか。",
+  "choices": [
+   "BとEは連続してゴールした",
+   "AはEより先にゴールした",
+   "DはBより先にゴールした",
+   "CはEの直後にゴールした",
+   "AとCは連続してゴールした"
+  ],
+  "answer": 3,
+  "explanation": "条件を満たす並びは4通りある。\n・BとEは連続してゴールした：成り立つ並びがある（例：C → A → D → B → E）。\n・AはEより先にゴールした：成り立つ並びがある（例：C → A → D → B → E）。\n・DはBより先にゴールした：成り立つ並びがある（例：C → A → D → B → E）。\n・CはEの直後にゴールした：条件を満たす4通りの並びのすべてで成り立たない。\n・AとCは連続してゴールした：成り立つ並びがある（例：C → A → D → B → E）。\n答え：CはEの直後にゴールした",
+  "basis": "exam_spec「推論」certain_false型（program生成・推定）",
+  "params": {
+   "pattern": "certain_false",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "between",
+     "B",
+     "C",
+     2
+    ],
+    [
+     "not_pos",
+     "D",
+     2
+    ],
+    [
+     "not_pos",
+     "D",
+     1
+    ],
+    [
+     "before",
+     "C",
+     "B"
+    ],
+    [
+     "not_pos",
+     "C",
+     2
+    ]
+   ],
+   "stmts": [
+    [
+     "adj",
+     "B",
+     "E"
+    ],
+    [
+     "before",
+     "A",
+     "E"
+    ],
+    [
+     "before",
+     "D",
+     "B"
+    ],
+    [
+     "right_after",
+     "C",
+     "E"
+    ],
+    [
+     "adj",
+     "A",
+     "C"
+    ]
+   ],
+   "mode": "false"
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "inference-017",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "A〜Fの6人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) AはBの直後にゴールした\n(2) DとEは連続してゴールした\n(3) AとFの間にちょうど1人がゴールした\n(4) Cは6番目にゴールしていない\n(5) EはDより先にゴールした\n(6) EとFの間にちょうど4人がゴールした\nFは何番目にゴールしたか。",
+  "choices": [
+   "3番目",
+   "6番目",
+   "1番目",
+   "5番目",
+   "4番目"
+  ],
+  "answer": 1,
+  "explanation": "条件を満たすゴール順は1通りに決まる：E → D → B → A → C → F（左が1番目）\nFは6番目\n答え：6番目",
+  "basis": "exam_spec「推論」order_pos_of型（program生成・推定）",
+  "params": {
+   "pattern": "order_pos_of",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "conds": [
+    [
+     "right_after",
+     "A",
+     "B"
+    ],
+    [
+     "adj",
+     "D",
+     "E"
+    ],
+    [
+     "between",
+     "A",
+     "F",
+     1
+    ],
+    [
+     "not_pos",
+     "C",
+     6
+    ],
+    [
+     "before",
+     "E",
+     "D"
+    ],
+    [
+     "between",
+     "E",
+     "F",
+     4
+    ]
+   ],
+   "ask": "pos",
+   "who": "F"
+  },
+  "answer_value": 6
+ },
+ {
+  "id": "inference-018",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "A〜Fの6人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) AとEの間にちょうど1人がゴールした\n(2) BとCの間にちょうど3人がゴールした\n(3) Bは6番目にゴールしていない\n(4) Dは2番目にゴールしていない\n(5) BとEの間にちょうど2人がゴールした\n(6) BとDの間にちょうど4人がゴールした\n2番目にゴールしたのは誰か。",
+  "choices": [
+   "E",
+   "B",
+   "C",
+   "D",
+   "A"
+  ],
+  "answer": 4,
+  "explanation": "条件を満たすゴール順は1通りに決まる：B → A → F → E → C → D（左が1番目）\n2番目はA\n答え：A",
+  "basis": "exam_spec「推論」order_who_at型（program生成・推定）",
+  "params": {
+   "pattern": "order_who_at",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "conds": [
+    [
+     "between",
+     "A",
+     "E",
+     1
+    ],
+    [
+     "between",
+     "B",
+     "C",
+     3
+    ],
+    [
+     "not_pos",
+     "B",
+     6
+    ],
+    [
+     "not_pos",
+     "D",
+     2
+    ],
+    [
+     "between",
+     "B",
+     "E",
+     2
+    ],
+    [
+     "between",
+     "B",
+     "D",
+     4
+    ]
+   ],
+   "ask": "who",
+   "p": 2
+  },
+  "answer_value": 0
+ },
+ {
+  "id": "inference-019",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) EはBの直後にゴールした\n(2) DはCより先にゴールした\n(3) Cは5番目にゴールしていない\nこのとき、確実に言えるものはどれか。",
+  "choices": [
+   "BとDの間にちょうど1人がゴールした",
+   "Bは4番目にゴールしていない",
+   "Aは5番目にゴールした",
+   "BとEは連続してゴールした",
+   "DはAより先にゴールした"
+  ],
+  "answer": 3,
+  "explanation": "条件を満たす並びは6通りある。\n・BとDの間にちょうど1人がゴールした：成り立たない並びがある（例：D → A → C → B → E）。\n・Bは4番目にゴールしていない：成り立たない並びがある（例：A → D → C → B → E）。\n・Aは5番目にゴールした：成り立たない並びがある（例：A → D → C → B → E）。\n・BとEは連続してゴールした：条件を満たす6通りの並びのすべてで成り立つ。\n・DはAより先にゴールした：成り立たない並びがある（例：A → D → C → B → E）。\n答え：BとEは連続してゴールした",
+  "basis": "exam_spec「推論」certain_true型（program生成・推定）",
+  "params": {
+   "pattern": "certain_true",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "right_after",
+     "E",
+     "B"
+    ],
+    [
+     "before",
+     "D",
+     "C"
+    ],
+    [
+     "not_pos",
+     "C",
+     5
+    ]
+   ],
+   "stmts": [
+    [
+     "between",
+     "B",
+     "D",
+     1
+    ],
+    [
+     "not_pos",
+     "B",
+     4
+    ],
+    [
+     "pos",
+     "A",
+     5
+    ],
+    [
+     "adj",
+     "B",
+     "E"
+    ],
+    [
+     "before",
+     "D",
+     "A"
+    ]
+   ],
+   "mode": "true"
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "inference-020",
+  "category": "inference",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "A〜Eの5人が1列に並んで走り、順にゴールした（同時ゴールはない）。次の条件がわかっている。\n(1) Dは2番目にゴールしていない\n(2) BはAより先にゴールした\n(3) CとDの間にちょうど3人がゴールした\nこのとき、確実に誤りであると言えるものはどれか。",
+  "choices": [
+   "CはEの直後にゴールした",
+   "BとEは連続してゴールした",
+   "Dは3番目にゴールした",
+   "BはDより先にゴールした",
+   "DはEの直後にゴールした"
+  ],
+  "answer": 2,
+  "explanation": "条件を満たす並びは6通りある。\n・CはEの直後にゴールした：成り立つ並びがある（例：D → B → A → E → C）。\n・BとEは連続してゴールした：成り立つ並びがある（例：C → B → E → A → D）。\n・Dは3番目にゴールした：条件を満たす6通りの並びのすべてで成り立たない。\n・BはDより先にゴールした：成り立つ並びがある（例：C → B → A → E → D）。\n・DはEの直後にゴールした：成り立つ並びがある（例：C → B → A → E → D）。\n答え：Dは3番目にゴールした",
+  "basis": "exam_spec「推論」certain_false型（program生成・推定）",
+  "params": {
+   "pattern": "certain_false",
+   "names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "conds": [
+    [
+     "not_pos",
+     "D",
+     2
+    ],
+    [
+     "before",
+     "B",
+     "A"
+    ],
+    [
+     "between",
+     "C",
+     "D",
+     3
+    ]
+   ],
+   "stmts": [
+    [
+     "right_after",
+     "C",
+     "E"
+    ],
+    [
+     "adj",
+     "B",
+     "E"
+    ],
+    [
+     "pos",
+     "D",
+     3
+    ],
+    [
+     "before",
+     "B",
+     "D"
+    ],
+    [
+     "right_after",
+     "D",
+     "E"
+    ]
+   ],
+   "mode": "false"
+  },
+  "answer_value": 2
+ },
+ {
+  "id": "table_graph-001",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。2024年度の北部は、2024年度の全6区分の合計に対して何%を占めるか。",
+  "choices": [
+   "34%",
+   "16%",
+   "84%",
+   "10%",
+   "14%"
+  ],
+  "answer": 4,
+  "explanation": "2024年度の合計 = 50 + 50 + 75 + 50 + 70 + 205 = 500\n北部 ÷ 合計 = 70 ÷ 500 × 100 = 14%\n答え：14%",
+  "basis": "exam_spec「表・グラフの読み取り」share型（program生成・推定）",
+  "params": {
+   "pattern": "share",
+   "rows": [
+    "東部",
+    "中部",
+    "沿岸部",
+    "南部",
+    "北部",
+    "西部"
+   ],
+   "cols": [
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     50,
+     455
+    ],
+    [
+     50,
+     110
+    ],
+    [
+     75,
+     375
+    ],
+    [
+     50,
+     275
+    ],
+    [
+     70,
+     500
+    ],
+    [
+     205,
+     370
+    ]
+   ],
+   "col": 0,
+   "row": 4
+  },
+  "answer_value": 14,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "東部",
+     50,
+     455
+    ],
+    [
+     "中部",
+     50,
+     110
+    ],
+    [
+     "沿岸部",
+     75,
+     375
+    ],
+    [
+     "南部",
+     50,
+     275
+    ],
+    [
+     "北部",
+     70,
+     500
+    ],
+    [
+     "西部",
+     205,
+     370
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-002",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。沿岸部の2024年度は、前年度（2023年度）と比べて何%増加したか。",
+  "choices": [
+   "10%",
+   "20%",
+   "17%",
+   "255%",
+   "120%"
+  ],
+  "answer": 1,
+  "explanation": "増加率 = (1530 − 1275) ÷ 1275 × 100 = 255 ÷ 1275 × 100 = 20%\n答え：20%",
+  "basis": "exam_spec「表・グラフの読み取り」growth型（program生成・推定）",
+  "params": {
+   "pattern": "growth",
+   "rows": [
+    "東部",
+    "北部",
+    "南部",
+    "沿岸部",
+    "中部"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     680,
+     612,
+     765,
+     918
+    ],
+    [
+     560,
+     644,
+     805,
+     966
+    ],
+    [
+     1160,
+     1392,
+     1740,
+     1566
+    ],
+    [
+     1020,
+     1275,
+     1530,
+     1377
+    ],
+    [
+     560,
+     532,
+     665,
+     798
+    ]
+   ],
+   "row": 3,
+   "col": 2
+  },
+  "answer_value": 20,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "東部",
+     680,
+     612,
+     765,
+     918
+    ],
+    [
+     "北部",
+     560,
+     644,
+     805,
+     966
+    ],
+    [
+     "南部",
+     1160,
+     1392,
+     1740,
+     1566
+    ],
+    [
+     "沿岸部",
+     1020,
+     1275,
+     1530,
+     1377
+    ],
+    [
+     "中部",
+     560,
+     532,
+     665,
+     798
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-003",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "次の表は「工種別 年間施工件数（件）」である。2025年度について、前年度（2024年度）からの増減量（増加が最大）が最も大きい区分はどれか。",
+  "choices": [
+   "躯体",
+   "設備",
+   "外構",
+   "基礎",
+   "内装"
+  ],
+  "answer": 2,
+  "explanation": "躯体：1539−1620 = -81\n設備：1320−1056 = 264\n内装：1914−1740 = 174\n外構：2070−1800 = 270\n基礎：1134−945 = 189\n最大は外構\n答え：外構",
+  "basis": "exam_spec「表・グラフの読み取り」argmax型（program生成・推定）",
+  "params": {
+   "pattern": "argmax",
+   "rows": [
+    "躯体",
+    "設備",
+    "内装",
+    "外構",
+    "基礎"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     1080,
+     1296,
+     1620,
+     1539
+    ],
+    [
+     800,
+     880,
+     1056,
+     1320
+    ],
+    [
+     1160,
+     1392,
+     1740,
+     1914
+    ],
+    [
+     1200,
+     1440,
+     1800,
+     2070
+    ],
+    [
+     840,
+     1050,
+     945,
+     1134
+    ]
+   ],
+   "col": 3,
+   "kind": "amount"
+  },
+  "answer_value": 3,
+  "table": {
+   "caption": "工種別 年間施工件数（件）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "躯体",
+     1080,
+     1296,
+     1620,
+     1539
+    ],
+    [
+     "設備",
+     800,
+     880,
+     1056,
+     1320
+    ],
+    [
+     "内装",
+     1160,
+     1392,
+     1740,
+     1914
+    ],
+    [
+     "外構",
+     1200,
+     1440,
+     1800,
+     2070
+    ],
+    [
+     "基礎",
+     840,
+     1050,
+     945,
+     1134
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-004",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。表から読み取れることとして正しいものはどれか。",
+  "choices": [
+   "全区分の合計は、2023年度の方が2025年度より大きい",
+   "学校の2022年度は、住宅の2022年度より大きい",
+   "全区分の合計は、2024年度の方が2022年度より大きい",
+   "事務所の2024年度は、住宅の2024年度より大きい",
+   "2024年度で最も大きいのは店舗である"
+  ],
+  "answer": 2,
+  "explanation": "・全区分の合計は、2023年度の方が2025年度より大きい：誤り\n・学校の2022年度は、住宅の2022年度より大きい：誤り\n・全区分の合計は、2024年度の方が2022年度より大きい：正しい\n・事務所の2024年度は、住宅の2024年度より大きい：誤り\n・2024年度で最も大きいのは店舗である：誤り\n答え：全区分の合計は、2024年度の方が2022年度より大きい",
+  "basis": "exam_spec「表・グラフの読み取り」statement型（program生成・推定）",
+  "params": {
+   "pattern": "statement",
+   "rows": [
+    "住宅",
+    "工場",
+    "店舗",
+    "事務所",
+    "学校",
+    "病院"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     960,
+     1200,
+     1380,
+     1587
+    ],
+    [
+     1160,
+     1450,
+     1305,
+     1566
+    ],
+    [
+     640,
+     800,
+     960,
+     864
+    ],
+    [
+     440,
+     484,
+     605,
+     726
+    ],
+    [
+     480,
+     528,
+     660,
+     726
+    ],
+    [
+     880,
+     1056,
+     1320,
+     1650
+    ]
+   ],
+   "stmts": [
+    [
+     "total_gt",
+     1,
+     3
+    ],
+    [
+     "gt",
+     4,
+     0,
+     0
+    ],
+    [
+     "total_gt",
+     2,
+     0
+    ],
+    [
+     "gt",
+     3,
+     0,
+     2
+    ],
+    [
+     "max_item",
+     2,
+     2
+    ]
+   ]
+  },
+  "answer_value": 2,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "住宅",
+     960,
+     1200,
+     1380,
+     1587
+    ],
+    [
+     "工場",
+     1160,
+     1450,
+     1305,
+     1566
+    ],
+    [
+     "店舗",
+     640,
+     800,
+     960,
+     864
+    ],
+    [
+     "事務所",
+     440,
+     484,
+     605,
+     726
+    ],
+    [
+     "学校",
+     480,
+     528,
+     660,
+     726
+    ],
+    [
+     "病院",
+     880,
+     1056,
+     1320,
+     1650
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-005",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 90,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。2025年度の中部は、2025年度の全6区分の合計に対して何%を占めるか。",
+  "choices": [
+   "18.07%",
+   "135%",
+   "22.5%",
+   "29.03%",
+   "91.84%"
+  ],
+  "answer": 2,
+  "explanation": "2025年度の合計 = 245 + 245 + 100 + 95 + 225 + 90 = 1000\n中部 ÷ 合計 = 225 ÷ 1000 × 100 = 22.5%\n答え：22.5%",
+  "basis": "exam_spec「表・グラフの読み取り」share型（program生成・推定）",
+  "params": {
+   "pattern": "share",
+   "rows": [
+    "沿岸部",
+    "東部",
+    "北部",
+    "西部",
+    "中部",
+    "南部"
+   ],
+   "cols": [
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     760,
+     245
+    ],
+    [
+     750,
+     245
+    ],
+    [
+     465,
+     100
+    ],
+    [
+     700,
+     95
+    ],
+    [
+     320,
+     225
+    ],
+    [
+     690,
+     90
+    ]
+   ],
+   "col": 1,
+   "row": 4
+  },
+  "answer_value": 22.5,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "沿岸部",
+     760,
+     245
+    ],
+    [
+     "東部",
+     750,
+     245
+    ],
+    [
+     "北部",
+     465,
+     100
+    ],
+    [
+     "西部",
+     700,
+     95
+    ],
+    [
+     "中部",
+     320,
+     225
+    ],
+    [
+     "南部",
+     690,
+     90
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-006",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。病院の2024年度は、前年度（2023年度）と比べて何%増加したか。",
+  "choices": [
+   "5%",
+   "9%",
+   "10%",
+   "110%",
+   "95%"
+  ],
+  "answer": 2,
+  "explanation": "増加率 = (1045 − 950) ÷ 950 × 100 = 95 ÷ 950 × 100 = 10%\n答え：10%",
+  "basis": "exam_spec「表・グラフの読み取り」growth型（program生成・推定）",
+  "params": {
+   "pattern": "growth",
+   "rows": [
+    "店舗",
+    "工場",
+    "住宅",
+    "事務所",
+    "病院"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     640,
+     576,
+     720,
+     864
+    ],
+    [
+     360,
+     450,
+     495,
+     594
+    ],
+    [
+     720,
+     648,
+     810,
+     972
+    ],
+    [
+     640,
+     800,
+     1000,
+     1050
+    ],
+    [
+     760,
+     950,
+     1045,
+     1254
+    ]
+   ],
+   "row": 4,
+   "col": 2
+  },
+  "answer_value": 10,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "店舗",
+     640,
+     576,
+     720,
+     864
+    ],
+    [
+     "工場",
+     360,
+     450,
+     495,
+     594
+    ],
+    [
+     "住宅",
+     720,
+     648,
+     810,
+     972
+    ],
+    [
+     "事務所",
+     640,
+     800,
+     1000,
+     1050
+    ],
+    [
+     "病院",
+     760,
+     950,
+     1045,
+     1254
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-007",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「工種別 年間施工件数（件）」である。2025年度について、前年度（2024年度）からの増加率（減少の場合はマイナス）が最も大きい区分はどれか。",
+  "choices": [
+   "外装",
+   "躯体",
+   "設備",
+   "基礎",
+   "内装"
+  ],
+  "answer": 0,
+  "explanation": "基礎：(1596−1330)÷1330×100 = 20%\n設備：(396−330)÷330×100 = 20%\n外装：(1035−828)÷828×100 = 25%\n躯体：(1242−1035)÷1035×100 = 20%\n内装：(858−715)÷715×100 = 20%\n最大は外装\n答え：外装",
+  "basis": "exam_spec「表・グラフの読み取り」argmax型（program生成・推定）",
+  "params": {
+   "pattern": "argmax",
+   "rows": [
+    "基礎",
+    "設備",
+    "外装",
+    "躯体",
+    "内装"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     1120,
+     1064,
+     1330,
+     1596
+    ],
+    [
+     220,
+     264,
+     330,
+     396
+    ],
+    [
+     800,
+     920,
+     828,
+     1035
+    ],
+    [
+     920,
+     828,
+     1035,
+     1242
+    ],
+    [
+     520,
+     572,
+     715,
+     858
+    ]
+   ],
+   "col": 3,
+   "kind": "rate"
+  },
+  "answer_value": 2,
+  "table": {
+   "caption": "工種別 年間施工件数（件）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "基礎",
+     1120,
+     1064,
+     1330,
+     1596
+    ],
+    [
+     "設備",
+     220,
+     264,
+     330,
+     396
+    ],
+    [
+     "外装",
+     800,
+     920,
+     828,
+     1035
+    ],
+    [
+     "躯体",
+     920,
+     828,
+     1035,
+     1242
+    ],
+    [
+     "内装",
+     520,
+     572,
+     715,
+     858
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-008",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。表から読み取れることとして正しいものはどれか。",
+  "choices": [
+   "東部の2024年度は、北部の2024年度より大きい",
+   "中部の2022年度は、西部の2022年度より大きい",
+   "東部の2025年度は、西部の2025年度より大きい",
+   "東部は、表の期間を通じて毎年度増加している",
+   "東部の2025年度は、2022年度の2倍以上である"
+  ],
+  "answer": 3,
+  "explanation": "・東部の2024年度は、北部の2024年度より大きい：誤り\n・中部の2022年度は、西部の2022年度より大きい：誤り\n・東部の2025年度は、西部の2025年度より大きい：誤り\n・東部は、表の期間を通じて毎年度増加している：正しい\n・東部の2025年度は、2022年度の2倍以上である：誤り\n答え：東部は、表の期間を通じて毎年度増加している",
+  "basis": "exam_spec「表・グラフの読み取り」statement型（program生成・推定）",
+  "params": {
+   "pattern": "statement",
+   "rows": [
+    "西部",
+    "南部",
+    "東部",
+    "中部",
+    "沿岸部",
+    "北部"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     960,
+     1200,
+     1260,
+     1323
+    ],
+    [
+     840,
+     924,
+     1155,
+     1386
+    ],
+    [
+     480,
+     600,
+     660,
+     693
+    ],
+    [
+     480,
+     552,
+     690,
+     828
+    ],
+    [
+     360,
+     450,
+     495,
+     594
+    ],
+    [
+     880,
+     968,
+     1210,
+     1089
+    ]
+   ],
+   "stmts": [
+    [
+     "gt",
+     2,
+     5,
+     2
+    ],
+    [
+     "gt",
+     3,
+     0,
+     0
+    ],
+    [
+     "gt",
+     2,
+     0,
+     3
+    ],
+    [
+     "inc_all",
+     2
+    ],
+    [
+     "double",
+     2,
+     0,
+     3
+    ]
+   ]
+  },
+  "answer_value": 3,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "西部",
+     960,
+     1200,
+     1260,
+     1323
+    ],
+    [
+     "南部",
+     840,
+     924,
+     1155,
+     1386
+    ],
+    [
+     "東部",
+     480,
+     600,
+     660,
+     693
+    ],
+    [
+     "中部",
+     480,
+     552,
+     690,
+     828
+    ],
+    [
+     "沿岸部",
+     360,
+     450,
+     495,
+     594
+    ],
+    [
+     "北部",
+     880,
+     968,
+     1210,
+     1089
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-009",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。2025年度の西部は、2025年度の全5区分の合計に対して何%を占めるか。",
+  "choices": [
+   "23%",
+   "58%",
+   "75%",
+   "15%",
+   "18%"
+  ],
+  "answer": 3,
+  "explanation": "2025年度の合計 = 130 + 115 + 75 + 60 + 120 = 500\n西部 ÷ 合計 = 75 ÷ 500 × 100 = 15%\n答え：15%",
+  "basis": "exam_spec「表・グラフの読み取り」share型（program生成・推定）",
+  "params": {
+   "pattern": "share",
+   "rows": [
+    "沿岸部",
+    "東部",
+    "西部",
+    "中部",
+    "北部"
+   ],
+   "cols": [
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     60,
+     420,
+     130
+    ],
+    [
+     100,
+     100,
+     115
+    ],
+    [
+     390,
+     495,
+     75
+    ],
+    [
+     85,
+     170,
+     60
+    ],
+    [
+     240,
+     235,
+     120
+    ]
+   ],
+   "col": 2,
+   "row": 2
+  },
+  "answer_value": 15,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "沿岸部",
+     60,
+     420,
+     130
+    ],
+    [
+     "東部",
+     100,
+     100,
+     115
+    ],
+    [
+     "西部",
+     390,
+     495,
+     75
+    ],
+    [
+     "中部",
+     85,
+     170,
+     60
+    ],
+    [
+     "北部",
+     240,
+     235,
+     120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-010",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「工種別 年間施工件数（件）」である。基礎の2025年度は、前年度（2024年度）と比べて何%増加したか。",
+  "choices": [
+   "20%",
+   "120%",
+   "17%",
+   "10%",
+   "83%"
+  ],
+  "answer": 0,
+  "explanation": "増加率 = (1188 − 990) ÷ 990 × 100 = 198 ÷ 990 × 100 = 20%\n答え：20%",
+  "basis": "exam_spec「表・グラフの読み取り」growth型（program生成・推定）",
+  "params": {
+   "pattern": "growth",
+   "rows": [
+    "外構",
+    "内装",
+    "外装",
+    "躯体",
+    "設備",
+    "基礎"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     920,
+     1104,
+     1380,
+     1311
+    ],
+    [
+     1000,
+     1150,
+     1035,
+     1242
+    ],
+    [
+     1040,
+     936,
+     1170,
+     1287
+    ],
+    [
+     500,
+     575,
+     690,
+     621
+    ],
+    [
+     880,
+     968,
+     1210,
+     1452
+    ],
+    [
+     720,
+     792,
+     990,
+     1188
+    ]
+   ],
+   "row": 5,
+   "col": 3
+  },
+  "answer_value": 20,
+  "table": {
+   "caption": "工種別 年間施工件数（件）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "外構",
+     920,
+     1104,
+     1380,
+     1311
+    ],
+    [
+     "内装",
+     1000,
+     1150,
+     1035,
+     1242
+    ],
+    [
+     "外装",
+     1040,
+     936,
+     1170,
+     1287
+    ],
+    [
+     "躯体",
+     500,
+     575,
+     690,
+     621
+    ],
+    [
+     "設備",
+     880,
+     968,
+     1210,
+     1452
+    ],
+    [
+     "基礎",
+     720,
+     792,
+     990,
+     1188
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-011",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。2025年度について、前年度（2024年度）からの増加率（減少の場合はマイナス）が最も大きい区分はどれか。",
+  "choices": [
+   "中部",
+   "西部",
+   "北部",
+   "南部",
+   "東部"
+  ],
+  "answer": 4,
+  "explanation": "南部：(1728−1440)÷1440×100 = 20%\n西部：(882−735)÷735×100 = 20%\n北部：(1950−1625)÷1625×100 = 20%\n中部：(1794−1560)÷1560×100 = 15%\n東部：(575−460)÷460×100 = 25%\n沿岸部：(342−360)÷360×100 = -5%\n最大は東部\n答え：東部",
+  "basis": "exam_spec「表・グラフの読み取り」argmax型（program生成・推定）",
+  "params": {
+   "pattern": "argmax",
+   "rows": [
+    "南部",
+    "西部",
+    "北部",
+    "中部",
+    "東部",
+    "沿岸部"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     960,
+     1152,
+     1440,
+     1728
+    ],
+    [
+     560,
+     588,
+     735,
+     882
+    ],
+    [
+     1040,
+     1300,
+     1625,
+     1950
+    ],
+    [
+     1040,
+     1300,
+     1560,
+     1794
+    ],
+    [
+     320,
+     400,
+     460,
+     575
+    ],
+    [
+     240,
+     288,
+     360,
+     342
+    ]
+   ],
+   "col": 3,
+   "kind": "rate"
+  },
+  "answer_value": 4,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "南部",
+     960,
+     1152,
+     1440,
+     1728
+    ],
+    [
+     "西部",
+     560,
+     588,
+     735,
+     882
+    ],
+    [
+     "北部",
+     1040,
+     1300,
+     1625,
+     1950
+    ],
+    [
+     "中部",
+     1040,
+     1300,
+     1560,
+     1794
+    ],
+    [
+     "東部",
+     320,
+     400,
+     460,
+     575
+    ],
+    [
+     "沿岸部",
+     240,
+     288,
+     360,
+     342
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-012",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「工種別 年間施工件数（件）」である。表から読み取れることとして正しいものはどれか。",
+  "choices": [
+   "2024年度で最も大きいのは基礎である",
+   "基礎の2024年度は、2023年度の2倍以上である",
+   "外装の2022年度は、外構の2022年度より大きい",
+   "外装は、表の期間を通じて毎年度増加している",
+   "2023年度で最も大きいのは設備である"
+  ],
+  "answer": 4,
+  "explanation": "・2024年度で最も大きいのは基礎である：誤り\n・基礎の2024年度は、2023年度の2倍以上である：誤り\n・外装の2022年度は、外構の2022年度より大きい：誤り\n・外装は、表の期間を通じて毎年度増加している：誤り\n・2023年度で最も大きいのは設備である：正しい\n答え：2023年度で最も大きいのは設備である",
+  "basis": "exam_spec「表・グラフの読み取り」statement型（program生成・推定）",
+  "params": {
+   "pattern": "statement",
+   "rows": [
+    "内装",
+    "基礎",
+    "外装",
+    "設備",
+    "外構"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     300,
+     330,
+     396,
+     495
+    ],
+    [
+     480,
+     552,
+     690,
+     759
+    ],
+    [
+     260,
+     325,
+     390,
+     351
+    ],
+    [
+     800,
+     880,
+     924,
+     1155
+    ],
+    [
+     440,
+     550,
+     605,
+     726
+    ]
+   ],
+   "stmts": [
+    [
+     "max_item",
+     2,
+     1
+    ],
+    [
+     "double",
+     1,
+     1,
+     2
+    ],
+    [
+     "gt",
+     2,
+     4,
+     0
+    ],
+    [
+     "inc_all",
+     2
+    ],
+    [
+     "max_item",
+     1,
+     3
+    ]
+   ]
+  },
+  "answer_value": 4,
+  "table": {
+   "caption": "工種別 年間施工件数（件）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "内装",
+     300,
+     330,
+     396,
+     495
+    ],
+    [
+     "基礎",
+     480,
+     552,
+     690,
+     759
+    ],
+    [
+     "外装",
+     260,
+     325,
+     390,
+     351
+    ],
+    [
+     "設備",
+     800,
+     880,
+     924,
+     1155
+    ],
+    [
+     "外構",
+     440,
+     550,
+     605,
+     726
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-013",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「工種別 年間施工件数（件）」である。2025年度の内装は、2025年度の全5区分の合計に対して何%を占めるか。",
+  "choices": [
+   "56%",
+   "20%",
+   "100%",
+   "12%",
+   "18%"
+  ],
+  "answer": 1,
+  "explanation": "2025年度の合計 = 30 + 30 + 50 + 50 + 90 = 250\n内装 ÷ 合計 = 50 ÷ 250 × 100 = 20%\n答え：20%",
+  "basis": "exam_spec「表・グラフの読み取り」share型（program生成・推定）",
+  "params": {
+   "pattern": "share",
+   "rows": [
+    "設備",
+    "外装",
+    "内装",
+    "基礎",
+    "躯体"
+   ],
+   "cols": [
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     130,
+     65,
+     30
+    ],
+    [
+     170,
+     70,
+     30
+    ],
+    [
+     50,
+     90,
+     50
+    ],
+    [
+     240,
+     70,
+     50
+    ],
+    [
+     135,
+     115,
+     90
+    ]
+   ],
+   "col": 2,
+   "row": 2
+  },
+  "answer_value": 20,
+  "table": {
+   "caption": "工種別 年間施工件数（件）",
+   "headers": [
+    "区分",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "設備",
+     130,
+     65,
+     30
+    ],
+    [
+     "外装",
+     170,
+     70,
+     30
+    ],
+    [
+     "内装",
+     50,
+     90,
+     50
+    ],
+    [
+     "基礎",
+     240,
+     70,
+     50
+    ],
+    [
+     "躯体",
+     135,
+     115,
+     90
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-014",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。店舗の2023年度は、前年度（2022年度）と比べて何%増加したか。",
+  "choices": [
+   "10%",
+   "9%",
+   "91%",
+   "5%",
+   "110%"
+  ],
+  "answer": 0,
+  "explanation": "増加率 = (1320 − 1200) ÷ 1200 × 100 = 120 ÷ 1200 × 100 = 10%\n答え：10%",
+  "basis": "exam_spec「表・グラフの読み取り」growth型（program生成・推定）",
+  "params": {
+   "pattern": "growth",
+   "rows": [
+    "病院",
+    "住宅",
+    "店舗",
+    "工場",
+    "事務所"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     1000,
+     1150,
+     1380,
+     1242
+    ],
+    [
+     640,
+     672,
+     840,
+     1050
+    ],
+    [
+     1200,
+     1320,
+     1452,
+     1815
+    ],
+    [
+     240,
+     228,
+     285,
+     342
+    ],
+    [
+     820,
+     984,
+     1230,
+     1476
+    ]
+   ],
+   "row": 2,
+   "col": 1
+  },
+  "answer_value": 10,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "病院",
+     1000,
+     1150,
+     1380,
+     1242
+    ],
+    [
+     "住宅",
+     640,
+     672,
+     840,
+     1050
+    ],
+    [
+     "店舗",
+     1200,
+     1320,
+     1452,
+     1815
+    ],
+    [
+     "工場",
+     240,
+     228,
+     285,
+     342
+    ],
+    [
+     "事務所",
+     820,
+     984,
+     1230,
+     1476
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-015",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「工種別 年間施工件数（件）」である。2024年度について、前年度（2023年度）からの増減量（増加が最大）が最も大きい区分はどれか。",
+  "choices": [
+   "外構",
+   "外装",
+   "基礎",
+   "躯体",
+   "設備"
+  ],
+  "answer": 0,
+  "explanation": "外構：1620−1296 = 324\n躯体：1230−984 = 246\n設備：1188−1320 = -132\n基礎：1110−888 = 222\n外装：1008−960 = 48\n最大は外構\n答え：外構",
+  "basis": "exam_spec「表・グラフの読み取り」argmax型（program生成・推定）",
+  "params": {
+   "pattern": "argmax",
+   "rows": [
+    "外構",
+    "躯体",
+    "設備",
+    "基礎",
+    "外装"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     1080,
+     1296,
+     1620,
+     1458
+    ],
+    [
+     820,
+     984,
+     1230,
+     1107
+    ],
+    [
+     1100,
+     1320,
+     1188,
+     1485
+    ],
+    [
+     740,
+     888,
+     1110,
+     1221
+    ],
+    [
+     800,
+     960,
+     1008,
+     1260
+    ]
+   ],
+   "col": 2,
+   "kind": "amount"
+  },
+  "answer_value": 0,
+  "table": {
+   "caption": "工種別 年間施工件数（件）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "外構",
+     1080,
+     1296,
+     1620,
+     1458
+    ],
+    [
+     "躯体",
+     820,
+     984,
+     1230,
+     1107
+    ],
+    [
+     "設備",
+     1100,
+     1320,
+     1188,
+     1485
+    ],
+    [
+     "基礎",
+     740,
+     888,
+     1110,
+     1221
+    ],
+    [
+     "外装",
+     800,
+     960,
+     1008,
+     1260
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-016",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。表から読み取れることとして正しいものはどれか。",
+  "choices": [
+   "西部は、表の期間を通じて毎年度増加している",
+   "沿岸部の2025年度は、東部の2025年度より大きい",
+   "東部の2023年度は、2022年度の2倍以上である",
+   "西部の2025年度は、2024年度の2倍以上である",
+   "2024年度で最も大きいのは西部である"
+  ],
+  "answer": 1,
+  "explanation": "・西部は、表の期間を通じて毎年度増加している：誤り\n・沿岸部の2025年度は、東部の2025年度より大きい：正しい\n・東部の2023年度は、2022年度の2倍以上である：誤り\n・西部の2025年度は、2024年度の2倍以上である：誤り\n・2024年度で最も大きいのは西部である：誤り\n答え：沿岸部の2025年度は、東部の2025年度より大きい",
+  "basis": "exam_spec「表・グラフの読み取り」statement型（program生成・推定）",
+  "params": {
+   "pattern": "statement",
+   "rows": [
+    "西部",
+    "中部",
+    "北部",
+    "沿岸部",
+    "東部"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     840,
+     756,
+     945,
+     1134
+    ],
+    [
+     840,
+     756,
+     945,
+     1134
+    ],
+    [
+     580,
+     696,
+     870,
+     783
+    ],
+    [
+     920,
+     1104,
+     1380,
+     1656
+    ],
+    [
+     500,
+     625,
+     750,
+     675
+    ]
+   ],
+   "stmts": [
+    [
+     "inc_all",
+     0
+    ],
+    [
+     "gt",
+     3,
+     4,
+     3
+    ],
+    [
+     "double",
+     4,
+     0,
+     1
+    ],
+    [
+     "double",
+     0,
+     2,
+     3
+    ],
+    [
+     "max_item",
+     2,
+     0
+    ]
+   ]
+  },
+  "answer_value": 1,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "西部",
+     840,
+     756,
+     945,
+     1134
+    ],
+    [
+     "中部",
+     840,
+     756,
+     945,
+     1134
+    ],
+    [
+     "北部",
+     580,
+     696,
+     870,
+     783
+    ],
+    [
+     "沿岸部",
+     920,
+     1104,
+     1380,
+     1656
+    ],
+    [
+     "東部",
+     500,
+     625,
+     750,
+     675
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-017",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。2024年度の学校は、2024年度の全5区分の合計に対して何%を占めるか。",
+  "choices": [
+   "7.11%",
+   "19.5%",
+   "42.5%",
+   "8.5%",
+   "28%"
+  ],
+  "answer": 3,
+  "explanation": "2024年度の合計 = 195 + 280 + 275 + 165 + 85 = 1000\n学校 ÷ 合計 = 85 ÷ 1000 × 100 = 8.5%\n答え：8.5%",
+  "basis": "exam_spec「表・グラフの読み取り」share型（program生成・推定）",
+  "params": {
+   "pattern": "share",
+   "rows": [
+    "工場",
+    "事務所",
+    "店舗",
+    "住宅",
+    "学校"
+   ],
+   "cols": [
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     1000,
+     195,
+     420
+    ],
+    [
+     70,
+     280,
+     65
+    ],
+    [
+     385,
+     275,
+     1000
+    ],
+    [
+     745,
+     165,
+     160
+    ],
+    [
+     60,
+     85,
+     110
+    ]
+   ],
+   "col": 1,
+   "row": 4
+  },
+  "answer_value": 8.5,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "工場",
+     1000,
+     195,
+     420
+    ],
+    [
+     "事務所",
+     70,
+     280,
+     65
+    ],
+    [
+     "店舗",
+     385,
+     275,
+     1000
+    ],
+    [
+     "住宅",
+     745,
+     165,
+     160
+    ],
+    [
+     "学校",
+     60,
+     85,
+     110
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-018",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 105,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。病院の2024年度は、前年度（2023年度）と比べて何%増加したか。",
+  "choices": [
+   "83%",
+   "10%",
+   "275%",
+   "20%",
+   "17%"
+  ],
+  "answer": 3,
+  "explanation": "増加率 = (1650 − 1375) ÷ 1375 × 100 = 275 ÷ 1375 × 100 = 20%\n答え：20%",
+  "basis": "exam_spec「表・グラフの読み取り」growth型（program生成・推定）",
+  "params": {
+   "pattern": "growth",
+   "rows": [
+    "住宅",
+    "学校",
+    "事務所",
+    "病院",
+    "工場"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     880,
+     1100,
+     1265,
+     1518
+    ],
+    [
+     1180,
+     1475,
+     1770,
+     2124
+    ],
+    [
+     440,
+     484,
+     605,
+     726
+    ],
+    [
+     1100,
+     1375,
+     1650,
+     1980
+    ],
+    [
+     560,
+     504,
+     630,
+     693
+    ]
+   ],
+   "row": 3,
+   "col": 2
+  },
+  "answer_value": 20,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "住宅",
+     880,
+     1100,
+     1265,
+     1518
+    ],
+    [
+     "学校",
+     1180,
+     1475,
+     1770,
+     2124
+    ],
+    [
+     "事務所",
+     440,
+     484,
+     605,
+     726
+    ],
+    [
+     "病院",
+     1100,
+     1375,
+     1650,
+     1980
+    ],
+    [
+     "工場",
+     560,
+     504,
+     630,
+     693
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-019",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。2025年度について、前年度（2024年度）からの増減量（増加が最大）が最も大きい区分はどれか。",
+  "choices": [
+   "住宅",
+   "工場",
+   "店舗",
+   "病院",
+   "学校"
+  ],
+  "answer": 4,
+  "explanation": "学校：2310−1848 = 462\n店舗：810−648 = 162\n工場：972−810 = 162\n住宅：1782−1485 = 297\n病院：1845−1476 = 369\n最大は学校\n答え：学校",
+  "basis": "exam_spec「表・グラフの読み取り」argmax型（program生成・推定）",
+  "params": {
+   "pattern": "argmax",
+   "rows": [
+    "学校",
+    "店舗",
+    "工場",
+    "住宅",
+    "病院"
+   ],
+   "cols": [
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     1120,
+     1344,
+     1680,
+     1848,
+     2310
+    ],
+    [
+     360,
+     432,
+     540,
+     648,
+     810
+    ],
+    [
+     600,
+     750,
+     675,
+     810,
+     972
+    ],
+    [
+     1100,
+     990,
+     1188,
+     1485,
+     1782
+    ],
+    [
+     820,
+     1025,
+     1230,
+     1476,
+     1845
+    ]
+   ],
+   "col": 4,
+   "kind": "amount"
+  },
+  "answer_value": 0,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "学校",
+     1120,
+     1344,
+     1680,
+     1848,
+     2310
+    ],
+    [
+     "店舗",
+     360,
+     432,
+     540,
+     648,
+     810
+    ],
+    [
+     "工場",
+     600,
+     750,
+     675,
+     810,
+     972
+    ],
+    [
+     "住宅",
+     1100,
+     990,
+     1188,
+     1485,
+     1782
+    ],
+    [
+     "病院",
+     820,
+     1025,
+     1230,
+     1476,
+     1845
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-020",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。表から読み取れることとして正しいものはどれか。",
+  "choices": [
+   "東部の2021年度は、北部の2021年度より大きい",
+   "2022年度で最も大きいのは東部である",
+   "北部は、表の期間を通じて毎年度増加している",
+   "中部の2021年度は、東部の2021年度より大きい",
+   "中部の2021年度は、北部の2021年度より大きい"
+  ],
+  "answer": 2,
+  "explanation": "・東部の2021年度は、北部の2021年度より大きい：誤り\n・2022年度で最も大きいのは東部である：誤り\n・北部は、表の期間を通じて毎年度増加している：正しい\n・中部の2021年度は、東部の2021年度より大きい：誤り\n・中部の2021年度は、北部の2021年度より大きい：誤り\n答え：北部は、表の期間を通じて毎年度増加している",
+  "basis": "exam_spec「表・グラフの読み取り」statement型（program生成・推定）",
+  "params": {
+   "pattern": "statement",
+   "rows": [
+    "東部",
+    "北部",
+    "沿岸部",
+    "西部",
+    "中部"
+   ],
+   "cols": [
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     800,
+     760,
+     950,
+     1140,
+     1026
+    ],
+    [
+     1040,
+     1144,
+     1430,
+     1716,
+     2145
+    ],
+    [
+     400,
+     440,
+     396,
+     495,
+     594
+    ],
+    [
+     1060,
+     1325,
+     1590,
+     1908,
+     2385
+    ],
+    [
+     360,
+     432,
+     540,
+     648,
+     810
+    ]
+   ],
+   "stmts": [
+    [
+     "gt",
+     0,
+     1,
+     0
+    ],
+    [
+     "max_item",
+     1,
+     0
+    ],
+    [
+     "inc_all",
+     1
+    ],
+    [
+     "gt",
+     4,
+     0,
+     0
+    ],
+    [
+     "gt",
+     4,
+     1,
+     0
+    ]
+   ]
+  },
+  "answer_value": 2,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "東部",
+     800,
+     760,
+     950,
+     1140,
+     1026
+    ],
+    [
+     "北部",
+     1040,
+     1144,
+     1430,
+     1716,
+     2145
+    ],
+    [
+     "沿岸部",
+     400,
+     440,
+     396,
+     495,
+     594
+    ],
+    [
+     "西部",
+     1060,
+     1325,
+     1590,
+     1908,
+     2385
+    ],
+    [
+     "中部",
+     360,
+     432,
+     540,
+     648,
+     810
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-021",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "次の表は「工種別 年間施工件数（件）」である。2025年度の外構は、2025年度の全5区分の合計に対して何%を占めるか。",
+  "choices": [
+   "22%",
+   "10%",
+   "26%",
+   "36%",
+   "50%"
+  ],
+  "answer": 1,
+  "explanation": "2025年度の合計 = 55 + 65 + 25 + 70 + 35 = 250\n外構 ÷ 合計 = 25 ÷ 250 × 100 = 10%\n答え：10%",
+  "basis": "exam_spec「表・グラフの読み取り」share型（program生成・推定）",
+  "params": {
+   "pattern": "share",
+   "rows": [
+    "基礎",
+    "躯体",
+    "外構",
+    "設備",
+    "内装"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     205,
+     175,
+     105,
+     55
+    ],
+    [
+     115,
+     200,
+     105,
+     65
+    ],
+    [
+     90,
+     235,
+     235,
+     25
+    ],
+    [
+     150,
+     120,
+     230,
+     70
+    ],
+    [
+     250,
+     75,
+     65,
+     35
+    ]
+   ],
+   "col": 3,
+   "row": 2
+  },
+  "answer_value": 10,
+  "table": {
+   "caption": "工種別 年間施工件数（件）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "基礎",
+     205,
+     175,
+     105,
+     55
+    ],
+    [
+     "躯体",
+     115,
+     200,
+     105,
+     65
+    ],
+    [
+     "外構",
+     90,
+     235,
+     235,
+     25
+    ],
+    [
+     "設備",
+     150,
+     120,
+     230,
+     70
+    ],
+    [
+     "内装",
+     250,
+     75,
+     65,
+     35
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-022",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。住宅の2024年度は、前年度（2023年度）と比べて何%増加したか。",
+  "choices": [
+   "125%",
+   "13%",
+   "25%",
+   "20%",
+   "80%"
+  ],
+  "answer": 2,
+  "explanation": "増加率 = (1150 − 920) ÷ 920 × 100 = 230 ÷ 920 × 100 = 25%\n答え：25%",
+  "basis": "exam_spec「表・グラフの読み取り」growth型（program生成・推定）",
+  "params": {
+   "pattern": "growth",
+   "rows": [
+    "工場",
+    "学校",
+    "住宅",
+    "病院",
+    "事務所",
+    "店舗"
+   ],
+   "cols": [
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     600,
+     750,
+     900,
+     855,
+     1026
+    ],
+    [
+     640,
+     608,
+     760,
+     684,
+     855
+    ],
+    [
+     640,
+     800,
+     920,
+     1150,
+     1035
+    ],
+    [
+     1200,
+     1440,
+     1656,
+     2070,
+     1863
+    ],
+    [
+     320,
+     400,
+     500,
+     475,
+     570
+    ],
+    [
+     800,
+     1000,
+     1050,
+     1260,
+     1449
+    ]
+   ],
+   "row": 2,
+   "col": 3
+  },
+  "answer_value": 25,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "工場",
+     600,
+     750,
+     900,
+     855,
+     1026
+    ],
+    [
+     "学校",
+     640,
+     608,
+     760,
+     684,
+     855
+    ],
+    [
+     "住宅",
+     640,
+     800,
+     920,
+     1150,
+     1035
+    ],
+    [
+     "病院",
+     1200,
+     1440,
+     1656,
+     2070,
+     1863
+    ],
+    [
+     "事務所",
+     320,
+     400,
+     500,
+     475,
+     570
+    ],
+    [
+     "店舗",
+     800,
+     1000,
+     1050,
+     1260,
+     1449
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-023",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。2024年度について、前年度（2023年度）からの増加率（減少の場合はマイナス）が最も大きい区分はどれか。",
+  "choices": [
+   "住宅",
+   "病院",
+   "工場",
+   "店舗",
+   "事務所"
+  ],
+  "answer": 3,
+  "explanation": "工場：(1380−1150)÷1150×100 = 20%\n事務所：(1380−1200)÷1200×100 = 15%\n住宅：(1485−1350)÷1350×100 = 10%\n店舗：(825−660)÷660×100 = 25%\n病院：(1815−1650)÷1650×100 = 10%\n学校：(1932−1610)÷1610×100 = 20%\n最大は店舗\n答え：店舗",
+  "basis": "exam_spec「表・グラフの読み取り」argmax型（program生成・推定）",
+  "params": {
+   "pattern": "argmax",
+   "rows": [
+    "工場",
+    "事務所",
+    "住宅",
+    "店舗",
+    "病院",
+    "学校"
+   ],
+   "cols": [
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     800,
+     1000,
+     1150,
+     1380,
+     1449
+    ],
+    [
+     800,
+     960,
+     1200,
+     1380,
+     1656
+    ],
+    [
+     900,
+     1125,
+     1350,
+     1485,
+     1782
+    ],
+    [
+     480,
+     528,
+     660,
+     825,
+     990
+    ],
+    [
+     1100,
+     1375,
+     1650,
+     1815,
+     2178
+    ],
+    [
+     1120,
+     1288,
+     1610,
+     1932,
+     2415
+    ]
+   ],
+   "col": 3,
+   "kind": "rate"
+  },
+  "answer_value": 3,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "工場",
+     800,
+     1000,
+     1150,
+     1380,
+     1449
+    ],
+    [
+     "事務所",
+     800,
+     960,
+     1200,
+     1380,
+     1656
+    ],
+    [
+     "住宅",
+     900,
+     1125,
+     1350,
+     1485,
+     1782
+    ],
+    [
+     "店舗",
+     480,
+     528,
+     660,
+     825,
+     990
+    ],
+    [
+     "病院",
+     1100,
+     1375,
+     1650,
+     1815,
+     2178
+    ],
+    [
+     "学校",
+     1120,
+     1288,
+     1610,
+     1932,
+     2415
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-024",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "次の表は「用途別 新築着工床面積（千m²）」である。表から読み取れることとして正しいものはどれか。",
+  "choices": [
+   "工場の2022年度は、2021年度の2倍以上である",
+   "住宅の2025年度は、2023年度の2倍以上である",
+   "学校の2025年度は、2024年度の2倍以上である",
+   "店舗の2023年度は、学校の2023年度より大きい",
+   "2021年度で最も大きいのは住宅である"
+  ],
+  "answer": 3,
+  "explanation": "・工場の2022年度は、2021年度の2倍以上である：誤り\n・住宅の2025年度は、2023年度の2倍以上である：誤り\n・学校の2025年度は、2024年度の2倍以上である：誤り\n・店舗の2023年度は、学校の2023年度より大きい：正しい\n・2021年度で最も大きいのは住宅である：誤り\n答え：店舗の2023年度は、学校の2023年度より大きい",
+  "basis": "exam_spec「表・グラフの読み取り」statement型（program生成・推定）",
+  "params": {
+   "pattern": "statement",
+   "rows": [
+    "店舗",
+    "工場",
+    "学校",
+    "事務所",
+    "住宅",
+    "病院"
+   ],
+   "cols": [
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     1180,
+     1416,
+     1770,
+     2124,
+     2655
+    ],
+    [
+     860,
+     1075,
+     1290,
+     1548,
+     1935
+    ],
+    [
+     800,
+     880,
+     792,
+     990,
+     1089
+    ],
+    [
+     500,
+     625,
+     750,
+     675,
+     810
+    ],
+    [
+     480,
+     600,
+     720,
+     756,
+     945
+    ],
+    [
+     480,
+     432,
+     540,
+     675,
+     810
+    ]
+   ],
+   "stmts": [
+    [
+     "double",
+     1,
+     0,
+     1
+    ],
+    [
+     "double",
+     4,
+     2,
+     4
+    ],
+    [
+     "double",
+     2,
+     3,
+     4
+    ],
+    [
+     "gt",
+     0,
+     2,
+     2
+    ],
+    [
+     "max_item",
+     0,
+     4
+    ]
+   ]
+  },
+  "answer_value": 3,
+  "table": {
+   "caption": "用途別 新築着工床面積（千m²）",
+   "headers": [
+    "区分",
+    "2021年度",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "店舗",
+     1180,
+     1416,
+     1770,
+     2124,
+     2655
+    ],
+    [
+     "工場",
+     860,
+     1075,
+     1290,
+     1548,
+     1935
+    ],
+    [
+     "学校",
+     800,
+     880,
+     792,
+     990,
+     1089
+    ],
+    [
+     "事務所",
+     500,
+     625,
+     750,
+     675,
+     810
+    ],
+    [
+     "住宅",
+     480,
+     600,
+     720,
+     756,
+     945
+    ],
+    [
+     "病院",
+     480,
+     432,
+     540,
+     675,
+     810
+    ]
+   ]
+  }
+ },
+ {
+  "id": "table_graph-025",
+  "category": "table_graph",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 120,
+  "question": "次の表は「地域別 電力使用量（百万kWh）」である。2022年度の西部は、2022年度の全6区分の合計に対して何%を占めるか。",
+  "choices": [
+   "10%",
+   "12%",
+   "22%",
+   "72%",
+   "55%"
+  ],
+  "answer": 1,
+  "explanation": "2022年度の合計 = 50 + 55 + 55 + 40 + 20 + 30 = 250\n西部 ÷ 合計 = 30 ÷ 250 × 100 = 12%\n答え：12%",
+  "basis": "exam_spec「表・グラフの読み取り」share型（program生成・推定）",
+  "params": {
+   "pattern": "share",
+   "rows": [
+    "南部",
+    "中部",
+    "東部",
+    "北部",
+    "沿岸部",
+    "西部"
+   ],
+   "cols": [
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "values": [
+    [
+     50,
+     70,
+     150,
+     225
+    ],
+    [
+     55,
+     240,
+     95,
+     210
+    ],
+    [
+     55,
+     235,
+     185,
+     205
+    ],
+    [
+     40,
+     65,
+     75,
+     165
+    ],
+    [
+     20,
+     230,
+     235,
+     115
+    ],
+    [
+     30,
+     225,
+     120,
+     70
+    ]
+   ],
+   "col": 0,
+   "row": 5
+  },
+  "answer_value": 12,
+  "table": {
+   "caption": "地域別 電力使用量（百万kWh）",
+   "headers": [
+    "区分",
+    "2022年度",
+    "2023年度",
+    "2024年度",
+    "2025年度"
+   ],
+   "rows": [
+    [
+     "南部",
+     50,
+     70,
+     150,
+     225
+    ],
+    [
+     "中部",
+     55,
+     240,
+     95,
+     210
+    ],
+    [
+     "東部",
+     55,
+     235,
+     185,
+     205
+    ],
+    [
+     "北部",
+     40,
+     65,
+     75,
+     165
+    ],
+    [
+     "沿岸部",
+     20,
+     230,
+     235,
+     115
+    ],
+    [
+     "西部",
+     30,
+     225,
+     120,
+     70
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sets-001",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 60,
+  "question": "ある部署の社員26人にアンケートをとった。「電車通勤」と答えた人は14人、「バス通勤」と答えた人は17人、どちらにも当てはまらない人は3人であった。両方に当てはまる人は何人か。",
+  "choices": [
+   "23人",
+   "8人",
+   "3人",
+   "5人",
+   "31人"
+  ],
+  "answer": 1,
+  "explanation": "少なくとも一方に当てはまる人 = 26 − 3 = 23人\n両方 = 14 + 17 − 23 = 8人\n答え：8人",
+  "basis": "exam_spec「集合」two_both型（program生成・推定）",
+  "params": {
+   "pattern": "two_both",
+   "N": 26,
+   "a": 14,
+   "b": 17,
+   "w": 3
+  },
+  "answer_value": 8
+ },
+ {
+  "id": "sets-002",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 60,
+  "question": "ある部署の社員24人にアンケートをとった。「電車通勤」と答えた人は18人、「バス通勤」と答えた人は12人で、両方に当てはまる人は9人であった。どちらにも当てはまらない人は何人か。",
+  "choices": [
+   "3人",
+   "2人",
+   "6人",
+   "4人",
+   "12人"
+  ],
+  "answer": 0,
+  "explanation": "少なくとも一方 = 18 + 12 − 9 = 21人\nどちらでもない = 24 − 21 = 3人\n答え：3人",
+  "basis": "exam_spec「集合」two_neither型（program生成・推定）",
+  "params": {
+   "pattern": "two_neither",
+   "N": 24,
+   "a": 18,
+   "b": 12,
+   "z": 9
+  },
+  "answer_value": 3
+ },
+ {
+  "id": "sets-003",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 60,
+  "question": "ある部署の社員24人にアンケートをとった。「英語が得意」と答えた人は10人、「数学が得意」と答えた人は8人、どちらにも当てはまらない人は8人であった。「英語が得意」だけに当てはまる人は何人か。",
+  "choices": [
+   "6人",
+   "2人",
+   "10人",
+   "11人",
+   "8人"
+  ],
+  "answer": 4,
+  "explanation": "少なくとも一方 = 24 − 8 = 16人\n両方 = 10 + 8 − 16 = 2人\n英語が得意のみ = 10 − 2 = 8人\n答え：8人",
+  "basis": "exam_spec「集合」two_only型（program生成・推定）",
+  "params": {
+   "pattern": "two_only",
+   "N": 24,
+   "a": 10,
+   "b": 8,
+   "w": 8
+  },
+  "answer_value": 8
+ },
+ {
+  "id": "sets-004",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある学科の学生65人に趣味を尋ねた。「読書」が36人、「映画鑑賞」が21人、「スポーツ」が33人。「読書と映画鑑賞」の両方が8人、「映画鑑賞とスポーツ」の両方が8人、「スポーツと読書」の両方が17人（いずれも3つとも該当する人を含む）、3つすべてが3人であった。少なくとも1つに当てはまる人は何人か。",
+  "choices": [
+   "63人",
+   "60人",
+   "65人",
+   "90人",
+   "57人"
+  ],
+  "answer": 1,
+  "explanation": "包除原理：36 + 21 + 33 − 8 − 8 − 17 + 3 = 60人\n答え：60人",
+  "basis": "exam_spec「集合」three_union型（program生成・推定）",
+  "params": {
+   "pattern": "three_union",
+   "N": 65,
+   "A": 36,
+   "B": 21,
+   "C": 33,
+   "AB": 8,
+   "BC": 8,
+   "CA": 17,
+   "ABC": 3,
+   "kind": "union"
+  },
+  "answer_value": 60
+ },
+ {
+  "id": "sets-005",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある学科の学生61人に趣味を尋ねた。「読書」が34人、「映画鑑賞」が30人、「スポーツ」が28人。「読書と映画鑑賞」の両方が21人、「映画鑑賞とスポーツ」の両方が12人、「スポーツと読書」の両方が11人（いずれも3つとも該当する人を含む）、3つすべてが8人であった。3つのどれにも当てはまらない人は何人か。",
+  "choices": [
+   "5人",
+   "4人",
+   "6人",
+   "13人",
+   "8人"
+  ],
+  "answer": 0,
+  "explanation": "少なくとも1つ：34 + 30 + 28 − 21 − 12 − 11 + 8 = 56人\nどれも該当しない = 61 − 56 = 5人\n答え：5人",
+  "basis": "exam_spec「集合」three_neither型（program生成・推定）",
+  "params": {
+   "pattern": "three_neither",
+   "N": 61,
+   "A": 34,
+   "B": 30,
+   "C": 28,
+   "AB": 21,
+   "BC": 12,
+   "CA": 11,
+   "ABC": 8,
+   "kind": "neither"
+  },
+  "answer_value": 5
+ },
+ {
+  "id": "sets-006",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある学科の学生49人に趣味を尋ねた。「読書」が20人、「映画鑑賞」が25人、「スポーツ」が22人。「読書と映画鑑賞」の両方が5人、「映画鑑賞とスポーツ」の両方が12人、「スポーツと読書」の両方が10人（いずれも3つとも該当する人を含む）、3つすべてが2人であった。ちょうど1つだけに当てはまる人は何人か。",
+  "choices": [
+   "40人",
+   "21人",
+   "22人",
+   "19人",
+   "13人"
+  ],
+  "answer": 3,
+  "explanation": "ちょうど1つ = 20 + 25 + 22 − 2×(5 + 12 + 10) + 3×2 = 19人\n答え：19人",
+  "basis": "exam_spec「集合」three_exactly_one型（program生成・推定）",
+  "params": {
+   "pattern": "three_exactly_one",
+   "N": 49,
+   "A": 20,
+   "B": 25,
+   "C": 22,
+   "AB": 5,
+   "BC": 12,
+   "CA": 10,
+   "ABC": 2,
+   "kind": "exactly_one"
+  },
+  "answer_value": 19
+ },
+ {
+  "id": "sets-007",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある部署の社員65人にアンケートをとった。「CADを使える」と答えた人は35人、「構造計算ソフトを使える」と答えた人は35人、どちらにも当てはまらない人は15人であった。両方に当てはまる人は何人か。",
+  "choices": [
+   "22人",
+   "5人",
+   "20人",
+   "70人",
+   "50人"
+  ],
+  "answer": 2,
+  "explanation": "少なくとも一方に当てはまる人 = 65 − 15 = 50人\n両方 = 35 + 35 − 50 = 20人\n答え：20人",
+  "basis": "exam_spec「集合」two_both型（program生成・推定）",
+  "params": {
+   "pattern": "two_both",
+   "N": 65,
+   "a": 35,
+   "b": 35,
+   "w": 15
+  },
+  "answer_value": 20
+ },
+ {
+  "id": "sets-008",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある部署の社員47人にアンケートをとった。「国内旅行の経験がある」と答えた人は26人、「海外旅行の経験がある」と答えた人は19人で、両方に当てはまる人は11人であった。どちらにも当てはまらない人は何人か。",
+  "choices": [
+   "16人",
+   "13人",
+   "14人",
+   "24人",
+   "2人"
+  ],
+  "answer": 1,
+  "explanation": "少なくとも一方 = 26 + 19 − 11 = 34人\nどちらでもない = 47 − 34 = 13人\n答え：13人",
+  "basis": "exam_spec「集合」two_neither型（program生成・推定）",
+  "params": {
+   "pattern": "two_neither",
+   "N": 47,
+   "a": 26,
+   "b": 19,
+   "z": 11
+  },
+  "answer_value": 13
+ },
+ {
+  "id": "sets-009",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある部署の社員58人にアンケートをとった。「英語が得意」と答えた人は35人、「数学が得意」と答えた人は36人、どちらにも当てはまらない人は7人であった。「英語が得意」だけに当てはまる人は何人か。",
+  "choices": [
+   "16人",
+   "36人",
+   "14人",
+   "15人",
+   "35人"
+  ],
+  "answer": 3,
+  "explanation": "少なくとも一方 = 58 − 7 = 51人\n両方 = 35 + 36 − 51 = 20人\n英語が得意のみ = 35 − 20 = 15人\n答え：15人",
+  "basis": "exam_spec「集合」two_only型（program生成・推定）",
+  "params": {
+   "pattern": "two_only",
+   "N": 58,
+   "a": 35,
+   "b": 36,
+   "w": 7
+  },
+  "answer_value": 15
+ },
+ {
+  "id": "sets-010",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある学科の学生65人に趣味を尋ねた。「読書」が26人、「映画鑑賞」が42人、「スポーツ」が31人。「読書と映画鑑賞」の両方が21人、「映画鑑賞とスポーツ」の両方が21人、「スポーツと読書」の両方が15人（いずれも3つとも該当する人を含む）、3つすべてが12人であった。少なくとも1つに当てはまる人は何人か。",
+  "choices": [
+   "99人",
+   "54人",
+   "66人",
+   "65人",
+   "42人"
+  ],
+  "answer": 1,
+  "explanation": "包除原理：26 + 42 + 31 − 21 − 21 − 15 + 12 = 54人\n答え：54人",
+  "basis": "exam_spec「集合」three_union型（program生成・推定）",
+  "params": {
+   "pattern": "three_union",
+   "N": 65,
+   "A": 26,
+   "B": 42,
+   "C": 31,
+   "AB": 21,
+   "BC": 21,
+   "CA": 15,
+   "ABC": 12,
+   "kind": "union"
+  },
+  "answer_value": 54
+ },
+ {
+  "id": "sets-011",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 75,
+  "question": "ある学科の学生55人に趣味を尋ねた。「読書」が29人、「映画鑑賞」が21人、「スポーツ」が21人。「読書と映画鑑賞」の両方が11人、「映画鑑賞とスポーツ」の両方が8人、「スポーツと読書」の両方が13人（いずれも3つとも該当する人を含む）、3つすべてが2人であった。3つのどれにも当てはまらない人は何人か。",
+  "choices": [
+   "14人",
+   "16人",
+   "17人",
+   "15人",
+   "12人"
+  ],
+  "answer": 0,
+  "explanation": "少なくとも1つ：29 + 21 + 21 − 11 − 8 − 13 + 2 = 41人\nどれも該当しない = 55 − 41 = 14人\n答え：14人",
+  "basis": "exam_spec「集合」three_neither型（program生成・推定）",
+  "params": {
+   "pattern": "three_neither",
+   "N": 55,
+   "A": 29,
+   "B": 21,
+   "C": 21,
+   "AB": 11,
+   "BC": 8,
+   "CA": 13,
+   "ABC": 2,
+   "kind": "neither"
+  },
+  "answer_value": 14
+ },
+ {
+  "id": "sets-012",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "ある学科の学生70人に趣味を尋ねた。「読書」が50人、「映画鑑賞」が25人、「スポーツ」が34人。「読書と映画鑑賞」の両方が16人、「映画鑑賞とスポーツ」の両方が6人、「スポーツと読書」の両方が23人（いずれも3つとも該当する人を含む）、3つすべてが2人であった。ちょうど1つだけに当てはまる人は何人か。",
+  "choices": [
+   "27人",
+   "19人",
+   "64人",
+   "25人",
+   "28人"
+  ],
+  "answer": 3,
+  "explanation": "ちょうど1つ = 50 + 25 + 34 − 2×(16 + 6 + 23) + 3×2 = 25人\n答え：25人",
+  "basis": "exam_spec「集合」three_exactly_one型（program生成・推定）",
+  "params": {
+   "pattern": "three_exactly_one",
+   "N": 70,
+   "A": 50,
+   "B": 25,
+   "C": 34,
+   "AB": 16,
+   "BC": 6,
+   "CA": 23,
+   "ABC": 2,
+   "kind": "exactly_one"
+  },
+  "answer_value": 25
+ },
+ {
+  "id": "sets-013",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "ある部署の社員59人にアンケートをとった。「英語が得意」と答えた人は39人、「数学が得意」と答えた人は38人、どちらにも当てはまらない人は4人であった。両方に当てはまる人は何人か。",
+  "choices": [
+   "77人",
+   "55人",
+   "18人",
+   "22人",
+   "24人"
+  ],
+  "answer": 3,
+  "explanation": "少なくとも一方に当てはまる人 = 59 − 4 = 55人\n両方 = 39 + 38 − 55 = 22人\n答え：22人",
+  "basis": "exam_spec「集合」two_both型（program生成・推定）",
+  "params": {
+   "pattern": "two_both",
+   "N": 59,
+   "a": 39,
+   "b": 38,
+   "w": 4
+  },
+  "answer_value": 22
+ },
+ {
+  "id": "sets-014",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "ある部署の社員81人にアンケートをとった。「国内旅行の経験がある」と答えた人は35人、「海外旅行の経験がある」と答えた人は48人で、両方に当てはまる人は15人であった。どちらにも当てはまらない人は何人か。",
+  "choices": [
+   "12人",
+   "28人",
+   "13人",
+   "16人",
+   "14人"
+  ],
+  "answer": 2,
+  "explanation": "少なくとも一方 = 35 + 48 − 15 = 68人\nどちらでもない = 81 − 68 = 13人\n答え：13人",
+  "basis": "exam_spec「集合」two_neither型（program生成・推定）",
+  "params": {
+   "pattern": "two_neither",
+   "N": 81,
+   "a": 35,
+   "b": 48,
+   "z": 15
+  },
+  "answer_value": 13
+ },
+ {
+  "id": "sets-015",
+  "category": "sets",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 90,
+  "question": "ある部署の社員100人にアンケートをとった。「国内旅行の経験がある」と答えた人は52人、「海外旅行の経験がある」と答えた人は62人、どちらにも当てはまらない人は12人であった。「国内旅行の経験がある」だけに当てはまる人は何人か。",
+  "choices": [
+   "52人",
+   "36人",
+   "26人",
+   "53人",
+   "27人"
+  ],
+  "answer": 2,
+  "explanation": "少なくとも一方 = 100 − 12 = 88人\n両方 = 52 + 62 − 88 = 26人\n国内旅行の経験があるのみ = 52 − 26 = 26人\n答え：26人",
+  "basis": "exam_spec「集合」two_only型（program生成・推定）",
+  "params": {
+   "pattern": "two_only",
+   "N": 100,
+   "a": 52,
+   "b": 62,
+   "w": 12
+  },
+  "answer_value": 26
+ },
+ {
+  "id": "work_rate-001",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "ある仕事を、Aが1人ですると6日、Bが1人ですると3日かかる。2人で一緒にこの仕事をすると、何日で終わるか。",
+  "choices": [
+   "5日",
+   "3日",
+   "1日",
+   "2日",
+   "9日"
+  ],
+  "answer": 3,
+  "explanation": "全体を18とおくと、1日の仕事量は A：3、B：6\n合計 9/日なので 18 ÷ 9 = 2日\n答え：2日",
+  "basis": "exam_spec「仕事算」joint型（program生成・推定）",
+  "params": {
+   "pattern": "joint",
+   "days": [
+    6,
+    3
+   ]
+  },
+  "answer_value": 2
+ },
+ {
+  "id": "work_rate-002",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 70,
+  "question": "ある仕事を、Aだけですると30日、Bだけですると15日かかる。最初にAだけが16日働き、残りをBだけで仕上げた。Bは何日働いたか。",
+  "choices": [
+   "6日",
+   "9日",
+   "8日",
+   "14日",
+   "7日"
+  ],
+  "answer": 4,
+  "explanation": "Aが16日で終えた割合は 16/30。残りは 14/30。\nBは全体を15日でするので、15 × 14/30 = 7日\n答え：7日",
+  "basis": "exam_spec「仕事算」handoff型（program生成・推定）",
+  "params": {
+   "pattern": "handoff",
+   "x": 30,
+   "y": 15,
+   "p": 16
+  },
+  "answer_value": 7
+ },
+ {
+  "id": "work_rate-003",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "空の水槽に、給水管だけを開くと6分で満水になる。また、満水の水槽は、排水管だけを開くと18分で空になる。給水管と排水管を両方開いて空の水槽に水を入れると、満水になるまで何分かかるか。",
+  "choices": [
+   "5分",
+   "12分",
+   "15分",
+   "9分",
+   "24分"
+  ],
+  "answer": 3,
+  "explanation": "満水を18とおくと、給水は毎分3、排水は毎分1\n実際の増加は毎分 3 − 1 = 2\n18 ÷ 2 = 9分\n答え：9分",
+  "basis": "exam_spec「仕事算」tank型（program生成・推定）",
+  "params": {
+   "pattern": "tank",
+   "x": 6,
+   "y": 18
+  },
+  "answer_value": 9
+ },
+ {
+  "id": "work_rate-004",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "ある仕事を、Aだけですると14日、Bだけですると17日かかる。2人で毎日一緒に働いて仕事を始めたとき、仕事が終わるのは何日目か。（1日単位で数え、終わる日も1日と数える）",
+  "choices": [
+   "7日目",
+   "13日目",
+   "9日目",
+   "8日目",
+   "10日目"
+  ],
+  "answer": 3,
+  "explanation": "全体を238とおくと、Aは毎日17、Bは毎日14、合計 31/日\n238 ÷ 31 = 7.68 日 → 切り上げて8日目\n答え：8日目",
+  "basis": "exam_spec「仕事算」end_day型（program生成・推定）",
+  "params": {
+   "pattern": "end_day",
+   "x": 14,
+   "y": 17
+  },
+  "answer_value": 8
+ },
+ {
+  "id": "work_rate-005",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "ある仕事を、Aが1人ですると5日、Bが1人ですると20日かかる。2人で一緒にこの仕事をすると、何日で終わるか。",
+  "choices": [
+   "5日",
+   "3日",
+   "4日",
+   "25日",
+   "13日"
+  ],
+  "answer": 2,
+  "explanation": "全体を20とおくと、1日の仕事量は A：4、B：1\n合計 5/日なので 20 ÷ 5 = 4日\n答え：4日",
+  "basis": "exam_spec「仕事算」joint型（program生成・推定）",
+  "params": {
+   "pattern": "joint",
+   "days": [
+    5,
+    20
+   ]
+  },
+  "answer_value": 4
+ },
+ {
+  "id": "work_rate-006",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "ある仕事を、Aだけですると12日、Bだけですると24日かかる。最初にAだけが8日働き、残りをBだけで仕上げた。Bは何日働いたか。",
+  "choices": [
+   "9日",
+   "4日",
+   "8日",
+   "16日",
+   "10日"
+  ],
+  "answer": 2,
+  "explanation": "Aが8日で終えた割合は 8/12。残りは 4/12。\nBは全体を24日でするので、24 × 4/12 = 8日\n答え：8日",
+  "basis": "exam_spec「仕事算」handoff型（program生成・推定）",
+  "params": {
+   "pattern": "handoff",
+   "x": 12,
+   "y": 24,
+   "p": 8
+  },
+  "answer_value": 8
+ },
+ {
+  "id": "work_rate-007",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 85,
+  "question": "空の水槽に、給水管だけを開くと6分で満水になる。また、満水の水槽は、排水管だけを開くと24分で空になる。給水管と排水管を両方開いて空の水槽に水を入れると、満水になるまで何分かかるか。",
+  "choices": [
+   "14分",
+   "30分",
+   "5分",
+   "8分",
+   "18分"
+  ],
+  "answer": 3,
+  "explanation": "満水を48とおくと、給水は毎分8、排水は毎分2\n実際の増加は毎分 8 − 2 = 6\n48 ÷ 6 = 8分\n答え：8分",
+  "basis": "exam_spec「仕事算」tank型（program生成・推定）",
+  "params": {
+   "pattern": "tank",
+   "x": 6,
+   "y": 24
+  },
+  "answer_value": 8
+ },
+ {
+  "id": "work_rate-008",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "ある仕事を、Aだけですると19日、Bだけですると26日かかる。2人で毎日一緒に働いて仕事を始めたとき、仕事が終わるのは何日目か。（1日単位で数え、終わる日も1日と数える）",
+  "choices": [
+   "18日目",
+   "12日目",
+   "10日目",
+   "11日目",
+   "13日目"
+  ],
+  "answer": 3,
+  "explanation": "全体を494とおくと、Aは毎日26、Bは毎日19、合計 45/日\n494 ÷ 45 = 10.98 日 → 切り上げて11日目\n答え：11日目",
+  "basis": "exam_spec「仕事算」end_day型（program生成・推定）",
+  "params": {
+   "pattern": "end_day",
+   "x": 19,
+   "y": 26
+  },
+  "answer_value": 11
+ },
+ {
+  "id": "work_rate-009",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "ある仕事を、Aが1人ですると8日、Bが1人ですると40日、Cが1人ですると20日かかる。3人で一緒にこの仕事をすると、何日で終わるか。",
+  "choices": [
+   "4日",
+   "48日",
+   "8日",
+   "6日",
+   "5日"
+  ],
+  "answer": 4,
+  "explanation": "全体を40とおくと、1日の仕事量は A：5、B：1、C：2\n合計 8/日なので 40 ÷ 8 = 5日\n答え：5日",
+  "basis": "exam_spec「仕事算」joint型（program生成・推定）",
+  "params": {
+   "pattern": "joint",
+   "days": [
+    8,
+    40,
+    20
+   ]
+  },
+  "answer_value": 5
+ },
+ {
+  "id": "work_rate-010",
+  "category": "work_rate",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 100,
+  "question": "ある仕事を、Aだけですると24日、Bだけですると30日かかる。最初にAだけが20日働き、残りをBだけで仕上げた。Bは何日働いたか。",
+  "choices": [
+   "5日",
+   "25日",
+   "7日",
+   "10日",
+   "3日"
+  ],
+  "answer": 0,
+  "explanation": "Aが20日で終えた割合は 20/24。残りは 4/24。\nBは全体を30日でするので、30 × 4/24 = 5日\n答え：5日",
+  "basis": "exam_spec「仕事算」handoff型（program生成・推定）",
+  "params": {
+   "pattern": "handoff",
+   "x": 24,
+   "y": 30,
+   "p": 20
+  },
+  "answer_value": 5
+ },
+ {
+  "id": "concentration-001",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "6%の食塩水100gと、12%の食塩水200gを混ぜた。できた食塩水の濃度は何%か。",
+  "choices": [
+   "9%",
+   "6%",
+   "8%",
+   "11%",
+   "10%"
+  ],
+  "answer": 4,
+  "explanation": "食塩の量：100 × 6/100 = 6g、200 × 12/100 = 24g（合計 30g）\n食塩水の量：300g\n濃度 = 30 ÷ 300 × 100 = 10%\n答え：10%",
+  "basis": "exam_spec「濃度」mix型（program生成・推定）",
+  "params": {
+   "pattern": "mix",
+   "a": 100,
+   "b": 200,
+   "p": 6,
+   "q": 12
+  },
+  "answer_value": 10
+ },
+ {
+  "id": "concentration-002",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "easy",
+  "est_time_sec": 75,
+  "question": "9%の食塩水150gに、水120gを加えた。できた食塩水の濃度は何%か。",
+  "choices": [
+   "45%",
+   "5%",
+   "6%",
+   "4%",
+   "11%"
+  ],
+  "answer": 1,
+  "explanation": "食塩の量は変わらない：150 × 9/100 = 13.5g\n食塩水は 150 + 120 = 270g\n濃度 = 13.5 ÷ 270 × 100 = 5%\n答え：5%",
+  "basis": "exam_spec「濃度」add_water型（program生成・推定）",
+  "params": {
+   "pattern": "add_water",
+   "a": 150,
+   "p": 9,
+   "w": 120
+  },
+  "answer_value": 5
+ },
+ {
+  "id": "concentration-003",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "10%の食塩水350gから、水を150g蒸発させた。残った食塩水の濃度は何%か。",
+  "choices": [
+   "17.5%",
+   "25%",
+   "23.33%",
+   "20%",
+   "7%"
+  ],
+  "answer": 0,
+  "explanation": "食塩の量は変わらない：350 × 10/100 = 35g\n蒸発後の食塩水は 350 − 150 = 200g\n濃度 = 35 ÷ 200 × 100 = 17.5%\n答え：17.5%",
+  "basis": "exam_spec「濃度」evaporate型（program生成・推定）",
+  "params": {
+   "pattern": "evaporate",
+   "a": 350,
+   "p": 10,
+   "w": 150
+  },
+  "answer_value": 17.5
+ },
+ {
+  "id": "concentration-004",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "13%の食塩水200gに水を加えて、10%の食塩水にしたい。水を何g加えればよいか。",
+  "choices": [
+   "60g",
+   "46g",
+   "154g",
+   "260g",
+   "6g"
+  ],
+  "answer": 0,
+  "explanation": "食塩の量：200 × 13/100 = 26g\n10%にするには食塩水全体が 26 ÷ 10/100 = 260g\n加える水 = 260 − 200 = 60g\n答え：60g",
+  "basis": "exam_spec「濃度」target_water型（program生成・推定）",
+  "params": {
+   "pattern": "target_water",
+   "a": 200,
+   "p": 13,
+   "q": 10
+  },
+  "answer_value": 60
+ },
+ {
+  "id": "concentration-005",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "6%の食塩水100gに、15%の食塩水を混ぜて9%の食塩水にしたい。15%の食塩水を何g混ぜればよいか。",
+  "choices": [
+   "50g",
+   "33g",
+   "150g",
+   "100g",
+   "200g"
+  ],
+  "answer": 0,
+  "explanation": "混ぜる量を□gとすると、食塩の量について\n100 × 6/100 + □ × 15/100 = (100 + □) × 9/100\n600 + 15□ = 900 + 9□ より 6□ = 300\n□ = 50\n答え：50g",
+  "basis": "exam_spec「濃度」target_mix型（program生成・推定）",
+  "params": {
+   "pattern": "target_mix",
+   "a": 100,
+   "p": 6,
+   "q": 15,
+   "t": 9
+  },
+  "answer_value": 50
+ },
+ {
+  "id": "concentration-006",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "10%の食塩水50gと、16%の食塩水250gを混ぜた。できた食塩水の濃度は何%か。",
+  "choices": [
+   "16%",
+   "15%",
+   "6%",
+   "13%",
+   "11%"
+  ],
+  "answer": 1,
+  "explanation": "食塩の量：50 × 10/100 = 5g、250 × 16/100 = 40g（合計 45g）\n食塩水の量：300g\n濃度 = 45 ÷ 300 × 100 = 15%\n答え：15%",
+  "basis": "exam_spec「濃度」mix型（program生成・推定）",
+  "params": {
+   "pattern": "mix",
+   "a": 50,
+   "b": 250,
+   "p": 10,
+   "q": 16
+  },
+  "answer_value": 15
+ },
+ {
+  "id": "concentration-007",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "normal",
+  "est_time_sec": 90,
+  "question": "9%の食塩水450gに、水50gを加えた。できた食塩水の濃度は何%か。",
+  "choices": [
+   "4%",
+   "8.1%",
+   "0.9%",
+   "10.13%",
+   "81%"
+  ],
+  "answer": 1,
+  "explanation": "食塩の量は変わらない：450 × 9/100 = 40.5g\n食塩水は 450 + 50 = 500g\n濃度 = 40.5 ÷ 500 × 100 = 8.1%\n答え：8.1%",
+  "basis": "exam_spec「濃度」add_water型（program生成・推定）",
+  "params": {
+   "pattern": "add_water",
+   "a": 450,
+   "p": 9,
+   "w": 50
+  },
+  "answer_value": 8.1
+ },
+ {
+  "id": "concentration-008",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "6%の食塩水200gから、水を100g蒸発させた。残った食塩水の濃度は何%か。",
+  "choices": [
+   "16%",
+   "12%",
+   "4%",
+   "13%",
+   "3%"
+  ],
+  "answer": 1,
+  "explanation": "食塩の量は変わらない：200 × 6/100 = 12g\n蒸発後の食塩水は 200 − 100 = 100g\n濃度 = 12 ÷ 100 × 100 = 12%\n答え：12%",
+  "basis": "exam_spec「濃度」evaporate型（program生成・推定）",
+  "params": {
+   "pattern": "evaporate",
+   "a": 200,
+   "p": 6,
+   "w": 100
+  },
+  "answer_value": 12
+ },
+ {
+  "id": "concentration-009",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "10%の食塩水400gに水を加えて、5%の食塩水にしたい。水を何g加えればよいか。",
+  "choices": [
+   "800g",
+   "200g",
+   "20g",
+   "400g",
+   "450g"
+  ],
+  "answer": 3,
+  "explanation": "食塩の量：400 × 10/100 = 40g\n5%にするには食塩水全体が 40 ÷ 5/100 = 800g\n加える水 = 800 − 400 = 400g\n答え：400g",
+  "basis": "exam_spec「濃度」target_water型（program生成・推定）",
+  "params": {
+   "pattern": "target_water",
+   "a": 400,
+   "p": 10,
+   "q": 5
+  },
+  "answer_value": 400
+ },
+ {
+  "id": "concentration-010",
+  "category": "concentration",
+  "section": "nonverbal",
+  "difficulty": "hard",
+  "est_time_sec": 105,
+  "question": "5%の食塩水300gに、14%の食塩水を混ぜて12%の食塩水にしたい。14%の食塩水を何g混ぜればよいか。",
+  "choices": [
+   "1,050g",
+   "233g",
+   "1,150g",
+   "300g",
+   "67g"
+  ],
+  "answer": 0,
+  "explanation": "混ぜる量を□gとすると、食塩の量について\n300 × 5/100 + □ × 14/100 = (300 + □) × 12/100\n1500 + 14□ = 3600 + 12□ より 2□ = 2100\n□ = 1,050\n答え：1,050g",
+  "basis": "exam_spec「濃度」target_mix型（program生成・推定）",
+  "params": {
+   "pattern": "target_mix",
+   "a": 300,
+   "p": 5,
+   "q": 14,
+   "t": 12
+  },
+  "answer_value": 1050
+ }
+]
