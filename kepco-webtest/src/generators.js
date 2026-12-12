@@ -188,7 +188,7 @@ P.ratio_percentage.part_of_whole = (r, d) => {
     { s: (N, p) => `ある建物の延床面積は${num(N)}m²で、そのうち${p}%が事務所として使われている。事務所部分の面積は何m²か。`, u: 'm²' },
     { s: (N, p) => `工事の請負額は${num(N)}万円で、その${p}%が材料費である。材料費は何万円か。`, u: '万円' },
     { s: (N, p) => `技術職員${num(N)}人のうち、${p}%が一級建築士の資格を持つ。有資格者は何人か。`, u: '人' }]);
-  const p = d < 2 ? r.pick(d === 0 ? [10, 20, 25, 30, 40, 50, 60, 70, 80] : [5, 15, 35, 45, 55, 65, 75, 85, 95, 12, 18, 24]) : r.pick([12.5, 37.5, 62.5, 87.5, 18, 35, 42, 66, 7.5]);
+  const p = d < 2 ? r.pick(d === 0 ? [10, 20, 25, 30, 40, 50, 60, 70, 80] : [5, 15, 35, 45, 55, 65, 75, 85, 95, 12, 18, 24]) : r.pick([12.5, 37.5, 62.5, 87.5, 7.5, 2.5, 17.5]);
   const N = r.ri(d === 0 ? 5 : 10, d === 0 ? 100 : 100 * (d + 1)) * (d === 2 ? 40 : 20);
   const ans = rd(N * p / 100); need(isInt(ans * 10));
   return {
@@ -422,12 +422,13 @@ P.probability.balls = (r, d) => {
   const cur = enumr(replace); need(cur[0] > 0 && cur[0] < cur[1]);
   const alt = enumr(!replace);
   const evT = { all_red: `${n}個とも赤玉である`, same: `${n}個とも同じ色である`, diff: '2個の色が異なる', one_red: '赤玉がちょうど1個である' }[ev];
+  const totN = (replace ? Array(n).fill(balls.length) : Array.from({ length: n }, (_, i) => balls.length - i)).reduce((x, y) => x * y, 1), hitN = cur[0] * totN / cur[1];
   const cnts = `赤玉${red}個、白玉${white}個` + (blue ? `、青玉${blue}個` : '');
   const tot = balls.length;
   const o = { ans: cur, fmt: frs, valid: v => v[0] >= 1 && v[1] >= 1 && v[0] < v[1], wrongs: [alt, fr(cur[1] - cur[0], cur[1]), fr(cur[0] + 1, cur[1]), fr(Math.max(1, cur[0] - 1), cur[1]), fr(red, tot)] };
   return Object.assign(o, {
-    q: `袋の中に${cnts}が入っている。この袋から玉を${replace ? '1個ずつ、取り出すたびに袋へ戻しながら' : '1個ずつ、戻さずに'}${n}個取り出す。${evT}である確率を求めよ。`,
-    exp: `全体の取り出し方（順序を区別）は ${replace ? tot + '^' + n : Array.from({ length: n }, (_, i) => tot - i).join(' × ')} 通り。\n条件に合う取り出し方を数えて割ると ${frs(cur)}。\n${replace ? '戻す' : '戻さない'}場合なので、${replace ? '毎回の条件が同じ' : '2回目以降は残りの玉の数が変わる'}ことに注意。` + ans_(frs(cur)),
+    q: `袋の中に${cnts}が入っている。この袋から玉を${replace ? '1個ずつ、取り出すたびに袋へ戻しながら' : '1個ずつ、戻さずに'}${n}個取り出す。${evT}確率を求めよ。`,
+    exp: `全体の取り出し方（順序を区別）は ${replace ? tot + '^' + n : Array.from({ length: n }, (_, i) => tot - i).join(' × ')} = ${totN}通り。\n条件に合う取り出し方は ${hitN}通りなので、確率 = ${hitN}/${totN}${frs(cur) === hitN + '/' + totN ? '' : ' = ' + frs(cur)}。\n${replace ? '戻す' : '戻さない'}場合なので、${replace ? '毎回の条件が同じ' : '2回目以降は残りの玉の数が変わる'}ことに注意。` + ans_(frs(cur)),
     params: { red, white, blue, n, replace, event: ev }
   });
 };
@@ -450,7 +451,7 @@ P.probability.lottery = (r, d) => {
   o.wrongs.push(fr(a * a, N * N), fr(a * (a - 1), N * N), fr(N * N - (N - a) ** 2, N * N), fr(a * a, N * (N - 1)));
   return Object.assign(o, {
     q: `${N}本のくじの中に当たりが${a}本入っている。AとBがこの順に1本ずつくじを引く（引いたくじは戻さない）。${evT}確率を求めよ。`,
-    exp: `AとBの引き方は ${N} × ${N - 1} = ${N * (N - 1)}通り。\n${evT}引き方は ${cnt}通り。\n確率 = ${cnt}/${N * (N - 1)} = ${frs(o.ans)}` + (ev === 'second_hit' ? `\n（くじ引きは順番によらず当たる確率は同じ ${frs(A1)}）` : '') + ans_(frs(o.ans)), params: { N, a, event: ev }
+    exp: `AとBの引き方は ${N} × ${N - 1} = ${N * (N - 1)}通り。\n${evT}引き方は ${cnt}通り${ev === 'at_least_one' ? `（全体から2人ともはずれる ${N - a} × ${N - a - 1} = ${(N - a) * (N - a - 1)}通りを引く）` : ''}。\n確率 = ${cnt}/${N * (N - 1)} = ${frs(o.ans)}` + (ev === 'second_hit' ? `\n（くじ引きは順番によらず当たる確率は同じ ${frs(A1)}）` : '') + ans_(frs(o.ans)), params: { N, a, event: ev }
   });
 };
 
